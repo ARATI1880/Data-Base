@@ -89,7 +89,7 @@
   .tree-name:hover{background:var(--panel-2)}
   .tree-name.active{background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);font-weight:600}
   .tree-row .cnt{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;flex:none}
-  .lvl1{padding-left:14px}.lvl2{padding-left:28px}
+  .lvl1{padding-left:14px}.lvl2{padding-left:28px}.lvl3{padding-left:42px}
 
   .health{display:flex;flex-direction:column;gap:6px}
   .health button{border:1px solid var(--border);background:var(--panel-2);border-radius:10px;padding:8px 10px;cursor:pointer;
@@ -282,7 +282,7 @@
       <section class="kpis" id="kpis"></section>
 
       <section class="charts">
-        <div class="panel chart"><h2>Questions by topic</h2><div id="topicChart" class="bars"></div></div>
+        <div class="panel chart"><h2>Questions by subject</h2><div id="topicChart" class="bars"></div></div>
         <div class="panel chart"><h2>Difficulty</h2><div id="diffChart" class="donut-wrap"></div></div>
         <div class="panel chart"><h2>Language coverage</h2><div id="langChart" class="bars"></div></div>
       </section>
@@ -324,10 +324,12 @@ const LS_KEY = 'assam-db-local-v1';
 const MIN_WORDS = 35;
 const STOP = new Set(['the','and','of','in','to','a','an','is','was','were','by','for','on','at','as','with','from','that','this','which','who','what','when','where','it','its','his','her','their','are','be','been','has','had','have','not','or','but','if','then','than','into','during','after','before','between','under','over','also','all','any','can','could','did','do','does','how','more','most','no','only','other','some','such','these','those','up','out','about','against','because','while','through','both','each','few','own','same','so','too','very','will','would','should','may','might','must','one','two','আৰু','এই','সেই','এটা','হৈছে','আছিল','কৰা']);
 
+const CONFIG = {chunk_size:500, search_buckets:1, base_url:'', search_base_url:''};
 const S = {
   mode:'empty', manifest:null, chunks:null, searchIndex:null, chunkCache:new Map(),
+  bucketCache:new Map(),
   dupIds:new Set(),
-  scope:{topic:'',subtopic:'',subsubtopic:''}, expanded:new Set(),
+  scope:{subject:'',topic:'',subtopic:'',subsubtopic:''}, expanded:new Set(),
   filters:{q:'',difficulty:'',lang:'',verified:false,flagged:false,bookmarked:false,issue:''},
   viewLang:'en', page:1, pageSize:20,
   results:[], resultTotal:0, paged:'server',
@@ -344,6 +346,7 @@ const sleep = ms => new Promise(r=>setTimeout(r,ms));
 const tokenize = text => (text||'').toLowerCase().split(/[\s\u200c\u200d]+/)
   .map(t=>t.replace(/^[.,;:!?()[\]{}"'“”‘’—–\-/\\|<>*#%&+=~`^]+|[.,;:!?()[\]{}"'“”‘’—–\-/\\|<>*#%&+=~`^]+$/g,''))
   .filter(t=>t.length>=2 && !STOP.has(t));
+function djb2(s){let h=5381;for(let i=0;i<s.length;i++){h=((h*33)+s.charCodeAt(i))>>>0;}return h;}
 
 function loadLocal(){
   try{const s=JSON.parse(localStorage.getItem(LS_KEY)||'{}');
@@ -376,31 +379,37 @@ async function fetchText(url){
 /* memory index for local files */
 function buildMemoryIndex(records,chunk=CHUNK){
   const recs=records.map(normalize).sort((a,b)=>{
-    const ka=[a.topic||'',a.subtopic||'',a.subsubtopic||'',a.id||''].join('\u0000');
-    const kb=[b.topic||'',b.subtopic||'',b.subsubtopic||'',b.id||''].join('\u0000');
+    const ka=[a.subject||'',a.topic||'',a.subtopic||'',a.subsubtopic||'',a.id||''].join('\u0000');
+    const kb=[b.subject||'',b.topic||'',b.subtopic||'',b.subsubtopic||'',b.id||''].join('\u0000');
     return ka<kb?-1:ka>kb?1:0;
   });
   const chunks=[];for(let i=0;i<recs.length;i+=chunk)chunks.push(recs.slice(i,i+chunk));
-  const tree={};
+  const subjects={};
   recs.forEach((r,i)=>{
-    const page=Math.floor(i/chunk),topic=r.topic||'Uncategorised',sub=r.subtopic||'',subsub=r.subsubtopic||'',v=r.verified?1:0;
-    const n=tree[topic]||=( {name:topic,count:0,verified:0,first_page:page,first_index:i,subtopics:{}} );
-    n.count++;n.verified+=v;
+    const page=Math.floor(i/chunk),subject=r.subject||'Uncategorised',topic=r.topic||'Uncategorised',sub=r.subtopic||'',subsub=r.subsubtopic||'',v=r.verified?1:0;
+    const sn=subjects[subject]||=( {name:subject,count:0,verified:0,first_page:page,first_index:i,topics:{}} );
+    sn.count++;sn.verified+=v;
+    const tn=sn.topics[topic]||=( {name:topic,count:0,verified:0,first_page:page,first_index:i,subtopics:{}} );
+    tn.count++;tn.verified+=v;
     if(sub){
-      const sn=n.subtopics[sub]||=( {name:sub,count:0,verified:0,first_page:page,first_index:i,subsubtopics:{}} );
-      sn.count++;sn.verified+=v;
+      const st=tn.subtopics[sub]||=( {name:sub,count:0,verified:0,first_page:page,first_index:i,subsubtopics:{}} );
+      st.count++;st.verified+=v;
       if(subsub){
-        const ss=sn.subsubtopics[subsub]||=( {name:subsub,count:0,verified:0,first_page:page,first_index:i} );
+        const ss=st.subsubtopics[subsub]||=( {name:subsub,count:0,verified:0,first_page:page,first_index:i} );
         ss.count++;ss.verified+=v;
       }
     }
   });
-  const fin=n=>{
-    if(n.subtopics && !Array.isArray(n.subtopics)) n.subtopics=Object.values(n.subtopics).map(fin).sort((a,b)=>a.name.localeCompare(b.name));
-    if(n.subsubtopics && !Array.isArray(n.subsubtopics)) n.subsubtopics=Object.values(n.subsubtopics).sort((a,b)=>a.name.localeCompare(b.name));
-    return n;
-  };
-  const treeList=Object.values(tree).map(fin).sort((a,b)=>a.name.localeCompare(b.name));
+  const subjectList=Object.values(subjects).map(s=>{
+    s.topics=Object.values(s.topics).map(t=>{
+      t.subtopics=Object.values(t.subtopics).map(st=>{
+        st.subsubtopics=Object.values(st.subsubtopics).sort((a,b)=>a.name.localeCompare(b.name));
+        return st;
+      }).sort((a,b)=>a.name.localeCompare(b.name));
+      return t;
+    }).sort((a,b)=>a.name.localeCompare(b.name));
+    return s;
+  }).sort((a,b)=>a.name.localeCompare(b.name));
   const dup=new Map();recs.forEach(r=>{const k=(r.question.en||'').trim().toLowerCase();dup.set(k,(dup.get(k)||0)+1);});
   const dupIds=recs.filter(r=>dup.get((r.question.en||'').trim().toLowerCase())>1).map(r=>r.id);
   const health={
@@ -413,26 +422,28 @@ function buildMemoryIndex(records,chunk=CHUNK){
   let wc=0,n=0;recs.forEach(r=>['en','as'].forEach(l=>{if(r.explanation[l]){wc+=words(r.explanation[l]);n++;}}));
   const langs=[...new Set(recs.flatMap(r=>Object.keys(r.question)))].sort();
   const countBy=(fn)=>{const o={};recs.forEach(x=>{const k=fn(x);o[k]=(o[k]||0)+1;});return o;};
-  const manifest={version:1,updated:new Date().toISOString(),total:recs.length,
+  const manifest={version:2,updated:new Date().toISOString(),total:recs.length,
     verified:recs.filter(r=>r.verified).length,chunk_size:chunk,total_pages:chunks.length,languages:langs,
     counts:{difficulty:countBy(r=>r.difficulty||''),
       language:Object.fromEntries(langs.map(l=>[l,recs.filter(r=>l in r.question).length])),
       period:countBy(r=>r.period||'')},
-    health,avg_words:n?+(wc/n).toFixed(1):0,topics:treeList.length,
-    subtopics:treeList.reduce((a,t)=>a+(t.subtopics||[]).length,0),tree:treeList,
-    duplicate_ids:dupIds,search_index:true};
+    health,avg_words:n?+(wc/n).toFixed(1):0,subjects_count:subjectList.length,
+    topics:subjectList.reduce((a,s)=>a+s.topics.length,0),
+    subtopics:subjectList.reduce((a,s)=>a+s.topics.reduce((b,t)=>b+t.subtopics.length,0),0),
+    subjects:subjectList,duplicate_ids:dupIds,search:{buckets:1,dir:'search'}};
   const idx=new Map();
   recs.forEach((r,i)=>{const page=Math.floor(i/chunk);for(const t of new Set(tokenize(recordText(r)))){if(!idx.has(t))idx.set(t,new Set());idx.get(t).add(page);}});
   return {manifest,chunks,searchIndex:idx};
 }
 function recordText(r){
-  const parts=[r.topic||'',r.subtopic||'',r.subsubtopic||''];
+  const parts=[r.subject||'',r.topic||'',r.subtopic||'',r.subsubtopic||''];
   ['en','as','hi'].forEach(l=>{if(!r.question)return;parts.push(r.question[l]||'');parts.push(...(r.options[l]||[]));parts.push(r.explanation[l]||'');});
   return parts.join(' ').toLowerCase();
 }
 
 /* data loading */
 async function boot(){
+  try{const c=await fetchJSON('data/config.json');if(c)Object.assign(CONFIG,c);}catch{}
   try{const m=await fetchJSON('data/manifest.json');
     if(m&&typeof m.total==='number'){S.mode='remote';S.manifest=m;afterManifest();return;}}catch{}
   for(const url of ['data/assam_history.json','data/sample.json']){
@@ -447,7 +458,7 @@ function useMemory(records){
 function afterManifest(){
   const m=S.manifest;
   S.dupIds=new Set(m.duplicate_ids||[]);
-  $('#subtitle').textContent=`${m.total.toLocaleString()} questions · ${m.topics} topics · ${(m.languages||[]).join(' + ').toUpperCase()}`;
+  $('#subtitle').textContent=`${m.total.toLocaleString()} questions · ${m.subjects_count||1} subjects · ${m.topics} topics · ${(m.languages||[]).join(' + ').toUpperCase()}`;
   $('#downloadFull').style.display=S.mode==='remote'?'':'none';
   $('#livePill').style.display=S.mode==='remote'?'inline-flex':'none';
   renderKPIs();renderCharts();renderTree();renderHealth();renderScopeBar();refresh();
@@ -455,17 +466,19 @@ function afterManifest(){
 
 /* scope */
 function findScopeNode(){
-  const {topic,subtopic,subsubtopic}=S.scope,m=S.manifest;if(!m||!topic)return null;
-  const t=(m.tree||[]).find(x=>x.name===topic);if(!t)return null;
+  const {subject,topic,subtopic,subsubtopic}=S.scope,m=S.manifest;if(!m||!subject)return null;
+  const s=(m.subjects||[]).find(x=>x.name===subject);if(!s)return null;
+  if(!topic)return s;
+  const t=(s.topics||[]).find(x=>x.name===topic);if(!t)return null;
   if(!subtopic)return t;
-  const s=(t.subtopics||[]).find(x=>x.name===subtopic);if(!s)return null;
-  if(!subsubtopic)return s;
-  return (s.subsubtopics||[]).find(x=>x.name===subsubtopic)||null;
+  const st=(t.subtopics||[]).find(x=>x.name===subtopic);if(!st)return null;
+  if(!subsubtopic)return st;
+  return (st.subsubtopics||[]).find(x=>x.name===subsubtopic)||null;
 }
 function scopeRange(){
   const n=findScopeNode();
   if(!n)return{start:0,count:S.manifest?S.manifest.total:0,label:'All questions'};
-  const label=[S.scope.topic,S.scope.subtopic,S.scope.subsubtopic].filter(Boolean).join(' › ');
+  const label=[S.scope.subject,S.scope.topic,S.scope.subtopic,S.scope.subsubtopic].filter(Boolean).join(' › ');
   return{start:n.first_index||0,count:n.count||0,label};
 }
 function scopePageBounds(range){
@@ -478,17 +491,19 @@ function scopePageBounds(range){
 async function loadChunk(page){
   if(S.mode==='memory')return S.chunks[page]||[];
   if(S.chunkCache.has(page))return S.chunkCache.get(page);
-  const data=await fetchJSON(`data/chunks/page-${String(page).padStart(5,'0')}.json`,false);
+  const base=(CONFIG.base_url||'data').replace(/\/$/,'');
+  const data=await fetchJSON(`${base}/chunks/page-${String(page).padStart(5,'0')}.json`,false);
   S.chunkCache.set(page,data);
   if(S.chunkCache.size>200){const k=S.chunkCache.keys().next().value;S.chunkCache.delete(k);}
   return data;
 }
-async function getSearchIndex(){
-  if(S.searchIndex)return S.searchIndex;
-  if(!S.manifest||!S.manifest.search_index)return null;
-  const obj=await fetchJSON('data/search-index.json',false);
-  S.searchIndex=new Map(Object.entries(obj).map(([k,v])=>[k,new Set(v)]));
-  return S.searchIndex;
+async function getBucket(b){
+  if(S.bucketCache.has(b))return S.bucketCache.get(b);
+  const base=(CONFIG.search_base_url||CONFIG.base_url||'data').replace(/\/$/,'');
+  let obj=null;
+  try{obj=await fetchJSON(`${base}/search/b${String(b).padStart(3,'0')}.json`,false);}catch{}
+  S.bucketCache.set(b,obj);
+  return obj;
 }
 
 /* query engine */
@@ -516,6 +531,7 @@ async function renderBrowse(id){
 }
 function matchFilters(r){
   const f=S.filters;
+  if(S.scope.subject&&r.subject!==S.scope.subject)return false;
   if(S.scope.topic&&r.topic!==S.scope.topic)return false;
   if(S.scope.subtopic&&r.subtopic!==S.scope.subtopic)return false;
   if(S.scope.subsubtopic&&r.subsubtopic!==S.scope.subsubtopic)return false;
@@ -545,9 +561,18 @@ async function candidatePages(){
   const {first,last}=scopePageBounds(range);
   const all=[];for(let p=first;p<=last;p++)all.push(p);
   if(!S.filters.q)return all;
-  const idx=await getSearchIndex(),toks=tokenize(S.filters.q);
-  if(!idx||!toks.length)return all;
-  const sets=toks.map(t=>idx.get(t));
+  const toks=tokenize(S.filters.q);if(!toks.length)return all;
+  let sets=[];
+  if(S.mode==='memory'&&S.searchIndex){
+    sets=toks.map(t=>S.searchIndex.get(t));
+  }else{
+    const buckets=(S.manifest.search&&S.manifest.search.buckets)||CONFIG.search_buckets||1;
+    for(const t of toks){
+      const obj=await getBucket(djb2(t)%buckets);
+      if(!obj||!obj[t])return[];
+      sets.push(new Set(obj[t]));
+    }
+  }
   if(sets.some(s=>!s))return[];
   let inter=new Set(sets[0]);
   for(let i=1;i<sets.length;i++)inter=new Set([...inter].filter(p=>sets[i].has(p)));
@@ -585,9 +610,9 @@ function renderKPIs(){
     {k:'Questions',v:m.total.toLocaleString(),s:'in database',accent:true},
     {k:'Verified',v:m.verified.toLocaleString(),s:pct+'% verified'},
     {k:'Languages',v:(m.languages||[]).length,s:(m.languages||[]).join(' · ')||'—'},
+    {k:'Subjects',v:m.subjects_count||1,s:'top level'},
     {k:'Topics',v:m.topics,s:'categories'},
     {k:'Subtopics',v:m.subtopics,s:'sub-categories'},
-    {k:'Avg explanation',v:m.avg_words,s:'words / language'},
   ];
   $('#kpis').innerHTML=kpis.map(x=>`<div class="kpi ${x.accent?'accent':''}"><div class="k">${x.k}</div><div class="v">${x.v}</div><div class="s">${esc(x.s)}</div></div>`).join('');
 }
@@ -599,7 +624,7 @@ function bars(data){
 }
 function renderCharts(){
   const m=S.manifest;if(!m)return;
-  $('#topicChart').innerHTML=bars(Object.fromEntries((m.tree||[]).map(t=>[t.name,t.count])));
+  $('#topicChart').innerHTML=bars(Object.fromEntries((m.subjects||[]).map(s=>[s.name,s.count])));
   const byDiff={easy:0,medium:0,hard:0};Object.entries(m.counts?.difficulty||{}).forEach(([k,v])=>{if(byDiff[k]!=null)byDiff[k]=v;});
   const colors={easy:'var(--good)',medium:'var(--warn)',hard:'var(--bad)'};
   const total=Object.values(byDiff).reduce((a,b)=>a+b,0)||1;
@@ -618,15 +643,22 @@ function treeRow(level,name,count,scope,key,active,hasChildren,expanded){
 }
 function renderTree(){
   const m=S.manifest;if(!m){$('#tree').innerHTML='';return;}
-  let html=treeRow(0,'All questions',m.total,{},null,!S.scope.topic,false,false);
-  (m.tree||[]).forEach(t=>{
-    const tKey='t:'+t.name,tOpen=S.expanded.has(tKey);
-    html+=treeRow(0,t.name,t.count,{topic:t.name},tKey,S.scope.topic===t.name&&!S.scope.subtopic,(t.subtopics||[]).length>0,tOpen);
-    if(tOpen)(t.subtopics||[]).forEach(s=>{
-      const sKey='s:'+t.name+'|'+s.name,sOpen=S.expanded.has(sKey);
-      html+=treeRow(1,s.name,s.count,{topic:t.name,subtopic:s.name},sKey,S.scope.topic===t.name&&S.scope.subtopic===s.name&&!S.scope.subsubtopic,(s.subsubtopics||[]).length>0,sOpen);
-      if(sOpen)(s.subsubtopics||[]).forEach(ss=>{
-        html+=treeRow(2,ss.name,ss.count,{topic:t.name,subtopic:s.name,subsubtopic:ss.name},null,S.scope.topic===t.name&&S.scope.subtopic===s.name&&S.scope.subsubtopic===ss.name,false,false);
+  let html=treeRow(0,'All questions',m.total,{},null,!S.scope.subject,false,false);
+  (m.subjects||[]).forEach(sub=>{
+    const sk='su:'+sub.name,so=S.expanded.has(sk);
+    html+=treeRow(0,sub.name,sub.count,{subject:sub.name},sk,S.scope.subject===sub.name&&!S.scope.topic,(sub.topics||[]).length>0,so);
+    if(!so)return;
+    (sub.topics||[]).forEach(t=>{
+      const tk='t:'+sub.name+'|'+t.name,to=S.expanded.has(tk);
+      html+=treeRow(1,t.name,t.count,{subject:sub.name,topic:t.name},tk,S.scope.subject===sub.name&&S.scope.topic===t.name&&!S.scope.subtopic,(t.subtopics||[]).length>0,to);
+      if(!to)return;
+      (t.subtopics||[]).forEach(st=>{
+        const stk='st:'+sub.name+'|'+t.name+'|'+st.name,sto=S.expanded.has(stk);
+        html+=treeRow(2,st.name,st.count,{subject:sub.name,topic:t.name,subtopic:st.name},stk,S.scope.subject===sub.name&&S.scope.topic===t.name&&S.scope.subtopic===st.name&&!S.scope.subsubtopic,(st.subsubtopics||[]).length>0,sto);
+        if(!sto)return;
+        (st.subsubtopics||[]).forEach(ss=>{
+          html+=treeRow(3,ss.name,ss.count,{subject:sub.name,topic:t.name,subtopic:st.name,subsubtopic:ss.name},null,S.scope.subject===sub.name&&S.scope.topic===t.name&&S.scope.subtopic===st.name&&S.scope.subsubtopic===ss.name,false,false);
+        });
       });
     });
   });
@@ -640,7 +672,8 @@ function renderHealth(){
 }
 function renderScopeBar(){
   const s=S.scope,range=scopeRange();
-  const parts=[`<button class="crumb ${!s.topic?'active':''}" data-crumb="all">All</button>`];
+  const parts=[`<button class="crumb ${!s.subject?'active':''}" data-crumb="all">All</button>`];
+  if(s.subject)parts.push('<span class="crumb-sep">›</span>',`<button class="crumb ${!s.topic?'active':''}" data-crumb="subject">${esc(s.subject)}</button>`);
   if(s.topic)parts.push('<span class="crumb-sep">›</span>',`<button class="crumb ${!s.subtopic?'active':''}" data-crumb="topic">${esc(s.topic)}</button>`);
   if(s.subtopic)parts.push('<span class="crumb-sep">›</span>',`<button class="crumb ${!s.subsubtopic?'active':''}" data-crumb="subtopic">${esc(s.subtopic)}</button>`);
   if(s.subsubtopic)parts.push('<span class="crumb-sep">›</span>',`<button class="crumb active" data-crumb="subsubtopic">${esc(s.subsubtopic)}</button>`);
@@ -815,16 +848,18 @@ function init(){
     const tg=e.target.closest('.tree-toggle');
     if(tg){const k=tg.dataset.key;if(!k)return;S.expanded.has(k)?S.expanded.delete(k):S.expanded.add(k);renderTree();return;}
     const b=e.target.closest('.tree-name');if(!b)return;
-    S.scope={topic:b.dataset.topic||'',subtopic:b.dataset.subtopic||'',subsubtopic:b.dataset.subsubtopic||''};
-    if(S.scope.topic)S.expanded.add('t:'+S.scope.topic);
-    if(S.scope.subtopic)S.expanded.add('s:'+S.scope.topic+'|'+S.scope.subtopic);
+    S.scope={subject:b.dataset.subject||'',topic:b.dataset.topic||'',subtopic:b.dataset.subtopic||'',subsubtopic:b.dataset.subsubtopic||''};
+    if(S.scope.subject)S.expanded.add('su:'+S.scope.subject);
+    if(S.scope.topic)S.expanded.add('t:'+S.scope.subject+'|'+S.scope.topic);
+    if(S.scope.subtopic)S.expanded.add('st:'+S.scope.subject+'|'+S.scope.topic+'|'+S.scope.subtopic);
     renderTree();renderScopeBar();refresh();
   });
   $('#scopeBar').addEventListener('click',e=>{
     const b=e.target.closest('.crumb');if(!b)return;const c=b.dataset.crumb;
-    if(c==='all')S.scope={topic:'',subtopic:'',subsubtopic:''};
-    if(c==='topic')S.scope={topic:S.scope.topic,subtopic:'',subsubtopic:''};
-    if(c==='subtopic')S.scope={topic:S.scope.topic,subtopic:S.scope.subtopic,subsubtopic:''};
+    if(c==='all')S.scope={subject:'',topic:'',subtopic:'',subsubtopic:''};
+    if(c==='subject')S.scope={subject:S.scope.subject,topic:'',subtopic:'',subsubtopic:''};
+    if(c==='topic')S.scope={subject:S.scope.subject,topic:S.scope.topic,subtopic:'',subsubtopic:''};
+    if(c==='subtopic')S.scope={subject:S.scope.subject,topic:S.scope.topic,subtopic:S.scope.subtopic,subsubtopic:''};
     renderTree();renderScopeBar();refresh();
   });
   $('#health').addEventListener('click',e=>{const b=e.target.closest('button[data-issue]');if(!b)return;

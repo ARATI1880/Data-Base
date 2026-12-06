@@ -81,31 +81,52 @@ python -m http.server 8000
 GitHub Pages: Settings -> Pages -> Deploy from branch -> `master` / root.
 The dashboard then lives at `https://<user>.github.io/Data-Base/`.
 
-## Scale architecture (100k+ questions)
+## Scale architecture (up to 5,000,000 questions)
 
 The dashboard never loads the whole dataset. `scripts/index_build.py` writes:
 
 ```
-data/manifest.json        counts + category tree + page map (KB-sized)
-data/chunks/page-*.json   500 questions per shard
-data/search-index.json    token -> page numbers
+data/config.json           chunk size, search buckets, optional CDN base URLs
+data/manifest.json         counts + subject tree + page map (KB-sized)
+data/chunks/page-*.json    500 questions per shard
+data/search/b*.json        token -> page numbers, split into buckets
 ```
 
-The dashboard loads the manifest first, then only the chunk(s) needed for the
-current page. Search uses the token index to pick candidate pages and scans them
-with a progress bar; **Scan more** extends the scan.
+Hierarchy: `subject` -> `topic` -> `subtopic` -> `subsubtopic`. Records are sorted
+by that hierarchy, so every node maps to a contiguous page range. The dashboard
+loads the manifest, then only the chunk(s) it needs.
+
+Search uses hashed buckets (`djb2 % N`), so a query downloads only the few
+buckets for its words. At 50,000 questions: manifest ~20 KB, each chunk ~750 KB,
+and the whole search index ~800 KB across 25 buckets.
 
 ```bash
 python scripts/build.py --input data/generated.jsonl --output data/assam_history.json ...
-python scripts/index_build.py --input data/assam_history.json --outdir data
+python scripts/index_build.py --input data/assam_history.json --outdir data --chunk 500
 ```
 
-- Commit `manifest.json`, `chunks/` and `search-index.json`. The full
-  `assam_history.json` is only used by the "Download full dataset" link; if it
-  grows past GitHub's 100 MB file limit, drop it from git and rely on chunks.
-- Categories support three levels: `topic` -> `subtopic` -> `subsubtopic`.
-- A global search scans at most 60 pages (30,000 questions) at a time; use
-  **Scan more** for broader queries.
+### 5 million questions: storage
+
+At ~0.8-1.2 KB per bilingual record, 5M records are ~4-6 GB.
+
+- GitHub keeps individual files under 100 MB (chunks are ~0.5 MB, fine), but a
+  repository is only recommended up to ~1 GB and may reject very large pushes.
+- Recommended for 5M: keep code + manifest on GitHub Pages, host `chunks/` and
+  `search/` on Hugging Face Datasets, Cloudflare R2 or S3, then set:
+
+```bash
+python scripts/index_build.py --input data/assam_history.json --outdir data \
+  --base-url https://cdn.example.com/assam \
+  --search-base-url https://cdn.example.com/assam
+```
+
+`data/config.json` stores those URLs; the dashboard fetches chunks/search from
+there while `manifest.json` stays local.
+
+- Alternative: Git LFS (paid beyond 1 GB) or split by subject into separate repos.
+- Chunks are 500 records; 5M = 10,000 files. Use `--chunk 2000` to cut file count.
+- A global search scans at most 60 pages (30,000 questions) per query; **Scan more**
+  extends it.
 
 ## Cost and time for 20,000
 

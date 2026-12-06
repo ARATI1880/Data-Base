@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
-"""Build a scalable index for the dashboard.
+"""Build a scalable, sharded index for the dashboard.
 
 Outputs:
-  data/manifest.json          counts + category tree + page map (small)
+  data/config.json            chunk size, search buckets, optional base URLs
+  data/manifest.json          counts + subject/topic tree + page map (small)
   data/chunks/page-XXXXX.json sharded questions (CHUNK per file)
-  data/search-index.json      token -> page numbers (optional)
+  data/search/bXXX.json       token -> page numbers, split into buckets
 
-Records are sorted by topic/subtopic/subsubtopic/id so each category occupies a
-contiguous page range. The dashboard reads the manifest for counts and fetches
-only the pages it needs.
+Records are sorted by subject/topic/subtopic/subsubtopic/id so every category
+occupies a contiguous range. The dashboard reads the manifest for counts and
+fetches only the pages and search buckets it needs.
+
+For very large datasets the chunks/search files can live on external storage
+(Hugging Face, Cloudflare R2, S3). Pass --base-url and --search-base-url.
 """
 import argparse
 import json
@@ -45,8 +49,15 @@ def tokens(text: str):
             yield t
 
 
+def bucket_of(token: str, buckets: int) -> int:
+    h = 5381
+    for ch in token:
+        h = ((h * 33) + ord(ch)) & 0xFFFFFFFF
+    return h % buckets
+
+
 def record_text(r: dict) -> str:
-    parts = [r.get("topic", ""), r.get("subtopic", ""), r.get("subsubtopic", "")]
+    parts = [r.get("subject", ""), r.get("topic", ""), r.get("subtopic", ""), r.get("subsubtopic", "")]
     for lang in ("en", "as", "hi"):
         q = r.get("question", {})
         o = r.get("options", {})
@@ -67,9 +78,11 @@ def load_records(path: Path) -> list:
     return [json.loads(line) for line in text.splitlines() if line.strip()]
 
 
-def build(records: list, outdir: Path, chunk_size: int, make_search: bool) -> dict:
+def build(records: list, outdir: Path, chunk_size: int, make_search: bool,
+          buckets: int, base_url: str, search_base_url: str) -> dict:
     records.sort(key=lambda r: (
-        r.get("topic", ""), r.get("subtopic", "") or "", r.get("subsubtopic", "") or "", r.get("id", "")
+        r.get("subject", ""), r.get("topic", ""), r.get("subtopic", "") or "",
+        r.get("subsubtopic", "") or "", r.get("id", ""),
     ))
     chunks_dir = outdir / "chunks"
     chunks_dir.mkdir(parents=True, exist_ok=True)
@@ -83,42 +96,55 @@ def build(records: list, outdir: Path, chunk_size: int, make_search: bool) -> di
             json.dumps(part, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
         )
 
-    tree = {}
+    subjects = {}
     for idx, r in enumerate(records):
         page = idx // chunk_size
+        subject = r.get("subject") or "Uncategorised"
         topic = r.get("topic") or "Uncategorised"
         sub = r.get("subtopic") or ""
         subsub = r.get("subsubtopic") or ""
         verified = 1 if r.get("verified") else 0
-        node = tree.setdefault(topic, {
-            "name": topic, "count": 0, "verified": 0, "first_page": page, "first_index": idx, "subtopics": {}
+
+        sn = subjects.setdefault(subject, {
+            "name": subject, "count": 0, "verified": 0, "first_page": page,
+            "first_index": idx, "topics": {},
         })
-        node["count"] += 1
-        node["verified"] += verified
+        sn["count"] += 1
+        sn["verified"] += verified
+        tn = sn["topics"].setdefault(topic, {
+            "name": topic, "count": 0, "verified": 0, "first_page": page,
+            "first_index": idx, "subtopics": {},
+        })
+        tn["count"] += 1
+        tn["verified"] += verified
         if sub:
-            sn = node["subtopics"].setdefault(sub, {
-                "name": sub, "count": 0, "verified": 0, "first_page": page, "first_index": idx, "subsubtopics": {}
+            st = tn["subtopics"].setdefault(sub, {
+                "name": sub, "count": 0, "verified": 0, "first_page": page,
+                "first_index": idx, "subsubtopics": {},
             })
-            sn["count"] += 1
-            sn["verified"] += verified
+            st["count"] += 1
+            st["verified"] += verified
             if subsub:
-                ssn = sn["subsubtopics"].setdefault(subsub, {
-                    "name": subsub, "count": 0, "verified": 0, "first_page": page, "first_index": idx
+                ss = st["subsubtopics"].setdefault(subsub, {
+                    "name": subsub, "count": 0, "verified": 0, "first_page": page,
+                    "first_index": idx,
                 })
-                ssn["count"] += 1
-                ssn["verified"] += verified
+                ss["count"] += 1
+                ss["verified"] += verified
 
-    def finalize(node):
-        node["subtopics"] = sorted(
-            (finalize(s) for s in node["subtopics"].values()), key=lambda x: x["name"]
-        ) if isinstance(node.get("subtopics"), dict) else node.get("subtopics", [])
-        if isinstance(node.get("subsubtopics"), dict):
-            node["subsubtopics"] = sorted(
-                node["subsubtopics"].values(), key=lambda x: x["name"]
-            )
-        return node
-
-    tree_list = sorted((finalize(n) for n in tree.values()), key=lambda x: x["name"])
+    subject_list = []
+    for sn in subjects.values():
+        topics = []
+        for tn in sn["topics"].values():
+            subs = []
+            for st in tn["subtopics"].values():
+                st["subsubtopics"] = sorted(st["subsubtopics"].values(), key=lambda x: x["name"])
+                subs.append(st)
+            tn["subtopics"] = sorted(subs, key=lambda x: x["name"])
+            topics.append(tn)
+        sn["topics"] = sorted(topics, key=lambda x: x["name"])
+        subject_list.append(sn)
+    subject_list.sort(key=lambda x: x["name"])
 
     health = {
         "unverified": sum(1 for r in records if not r.get("verified")),
@@ -133,21 +159,28 @@ def build(records: list, outdir: Path, chunk_size: int, make_search: bool) -> di
         ),
     }
     dup = Counter((r.get("question") or {}).get("en", "").strip().lower() for r in records)
-    health["dup"] = sum(1 for r in records if dup[(r.get("question") or {}).get("en", "").strip().lower()] > 1)
+    health["dup"] = sum(
+        1 for r in records
+        if dup[(r.get("question") or {}).get("en", "").strip().lower()] > 1
+    )
     dup_ids = [
         r.get("id") for r in records
         if dup[(r.get("question") or {}).get("en", "").strip().lower()] > 1
     ]
 
     langs = sorted({l for r in records for l in (r.get("question") or {})})
-    avg_words = 0.0
-    vals = [words((r.get("explanation") or {}).get(l, "")) for r in records for l in ("en", "as")
-            if (r.get("explanation") or {}).get(l)]
-    if vals:
-        avg_words = round(sum(vals) / len(vals), 1)
+    vals = [
+        words((r.get("explanation") or {}).get(l, ""))
+        for r in records for l in ("en", "as")
+        if (r.get("explanation") or {}).get(l)
+    ]
+    avg_words = round(sum(vals) / len(vals), 1) if vals else 0.0
+
+    topic_count = sum(len(s["topics"]) for s in subject_list)
+    subtopic_count = sum(len(t["subtopics"]) for s in subject_list for t in s["topics"])
 
     manifest = {
-        "version": 1,
+        "version": 2,
         "updated": datetime.now(timezone.utc).isoformat(),
         "total": len(records),
         "verified": sum(1 for r in records if r.get("verified")),
@@ -161,11 +194,12 @@ def build(records: list, outdir: Path, chunk_size: int, make_search: bool) -> di
         },
         "health": health,
         "avg_words": avg_words,
-        "topics": len(tree_list),
-        "subtopics": sum(len(t.get("subtopics", [])) for t in tree_list),
-        "tree": tree_list,
+        "subjects_count": len(subject_list),
+        "topics": topic_count,
+        "subtopics": subtopic_count,
+        "subjects": subject_list,
         "duplicate_ids": dup_ids,
-        "search_index": bool(make_search),
+        "search": {"buckets": buckets, "dir": "search"} if make_search else None,
     }
 
     if make_search:
@@ -174,10 +208,32 @@ def build(records: list, outdir: Path, chunk_size: int, make_search: bool) -> di
             page = idx // chunk_size
             for tok in set(tokens(record_text(r))):
                 index[tok].add(page)
-        payload = {tok: sorted(pages) for tok, pages in index.items()}
-        (outdir / "search-index.json").write_text(
-            json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
-        )
+        search_dir = outdir / "search"
+        search_dir.mkdir(parents=True, exist_ok=True)
+        for old in search_dir.glob("b*.json"):
+            old.unlink()
+        groups = defaultdict(dict)
+        for tok, pages in index.items():
+            groups[bucket_of(tok, buckets)][tok] = sorted(pages)
+        for b, payload in groups.items():
+            (search_dir / f"b{b:03d}.json").write_text(
+                json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
+            )
+
+    config_path = outdir / "config.json"
+    existing = {}
+    if config_path.exists():
+        try:
+            existing = json.loads(config_path.read_text(encoding="utf-8"))
+        except Exception:
+            existing = {}
+    config = {
+        "chunk_size": chunk_size,
+        "search_buckets": buckets,
+        "base_url": base_url if base_url is not None else existing.get("base_url", ""),
+        "search_base_url": search_base_url if search_base_url is not None else existing.get("search_base_url", ""),
+    }
+    config_path.write_text(json.dumps(config, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     (outdir / "manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
@@ -190,6 +246,10 @@ def main() -> int:
     parser.add_argument("--input", default="data/assam_history.json")
     parser.add_argument("--outdir", default="data")
     parser.add_argument("--chunk", type=int, default=CHUNK)
+    parser.add_argument("--buckets", type=int, default=0,
+                        help="search buckets (0 = auto from size, max 256)")
+    parser.add_argument("--base-url", default=None, help="CDN/base URL for chunks")
+    parser.add_argument("--search-base-url", default=None, help="CDN/base URL for search buckets")
     parser.add_argument("--no-search-index", action="store_true")
     args = parser.parse_args()
 
@@ -197,13 +257,17 @@ def main() -> int:
     if not records:
         print("No records found")
         return 1
-    manifest = build(records, Path(args.outdir), args.chunk, not args.no_search_index)
-    print(f"records   {manifest['total']}")
-    print(f"pages     {manifest['total_pages']} (chunk {manifest['chunk_size']})")
-    print(f"topics    {manifest['topics']} | subtopics {manifest['subtopics']}")
-    print(f"manifest  -> {Path(args.outdir) / 'manifest.json'}")
-    if manifest["search_index"]:
-        print(f"search    -> {Path(args.outdir) / 'search-index.json'}")
+    make_search = not args.no_search_index
+    buckets = args.buckets or (max(1, min(256, math.ceil(len(records) / 2000))) if make_search else 1)
+    manifest = build(records, Path(args.outdir), args.chunk, make_search, buckets,
+                     args.base_url, args.search_base_url)
+    print(f"records    {manifest['total']}")
+    print(f"pages      {manifest['total_pages']} (chunk {manifest['chunk_size']})")
+    print(f"subjects   {manifest['subjects_count']} | topics {manifest['topics']} | subtopics {manifest['subtopics']}")
+    print(f"manifest   -> {Path(args.outdir) / 'manifest.json'}")
+    if make_search:
+        print(f"search     -> {Path(args.outdir) / 'search'} ({buckets} buckets)")
+    print(f"config     -> {Path(args.outdir) / 'config.json'}")
     return 0
 
 

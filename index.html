@@ -872,9 +872,9 @@ function renderAuto(d){
     :'Read-only on GitHub Pages. Run python scripts/server.py locally to start/stop.'));
   const check=AUTO.checkLog&&Date.now()-AUTO.checkLog.at<30000?AUTO.checkLog.text:null;
   $('#autoLog').textContent=check||((d.recent||[]).slice(-6).join('\n'))||'No log yet.';
-  $('#autoStart').disabled=!AUTO.backend||running||AUTO.busy;
-  $('#autoStop').disabled=!AUTO.backend||!running||AUTO.busy;
-  $('#autoCheck').disabled=!AUTO.backend||AUTO.busy;
+  $('#autoStart').disabled=running||AUTO.busy;
+  $('#autoStop').disabled=!running||AUTO.busy;
+  $('#autoCheck').disabled=AUTO.busy;
 }
 async function autoStatus(){
   let d=null,backend=false;
@@ -885,6 +885,10 @@ async function autoStatus(){
   renderAuto(d);
 }
 async function autoPost(path,body){
+  if(!AUTO.backend){
+    AUTO.flash={text:'Local server not connected. Run: python scripts/server.py',at:Date.now()};
+    renderAuto(AUTO.last);return;
+  }
   AUTO.busy=true;renderAuto(AUTO.last);
   try{
     const r=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body||{})});

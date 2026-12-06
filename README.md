@@ -81,6 +81,32 @@ python -m http.server 8000
 GitHub Pages: Settings -> Pages -> Deploy from branch -> `master` / root.
 The dashboard then lives at `https://<user>.github.io/Data-Base/`.
 
+## Scale architecture (100k+ questions)
+
+The dashboard never loads the whole dataset. `scripts/index_build.py` writes:
+
+```
+data/manifest.json        counts + category tree + page map (KB-sized)
+data/chunks/page-*.json   500 questions per shard
+data/search-index.json    token -> page numbers
+```
+
+The dashboard loads the manifest first, then only the chunk(s) needed for the
+current page. Search uses the token index to pick candidate pages and scans them
+with a progress bar; **Scan more** extends the scan.
+
+```bash
+python scripts/build.py --input data/generated.jsonl --output data/assam_history.json ...
+python scripts/index_build.py --input data/assam_history.json --outdir data
+```
+
+- Commit `manifest.json`, `chunks/` and `search-index.json`. The full
+  `assam_history.json` is only used by the "Download full dataset" link; if it
+  grows past GitHub's 100 MB file limit, drop it from git and rely on chunks.
+- Categories support three levels: `topic` -> `subtopic` -> `subsubtopic`.
+- A global search scans at most 60 pages (30,000 questions) at a time; use
+  **Scan more** for broader queries.
+
 ## Cost and time for 20,000
 
 English generation: ~3M output + 2M input tokens. Assamese translation adds

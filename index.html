@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#f4f6fb; --panel:#ffffff; --panel-2:#f8fafc; --text:#0f172a; --muted:#64748b;
+    --bg:#f4f6fb; --panel:#fff; --panel-2:#f8fafc; --text:#0f172a; --muted:#64748b;
     --border:#e2e8f0; --accent:#4f46e5; --accent-2:#0891b2; --good:#16a34a;
     --warn:#d97706; --bad:#dc2626; --shadow:0 1px 2px rgba(15,23,42,.06),0 10px 30px rgba(15,23,42,.07);
     --radius:16px;
@@ -22,41 +22,35 @@
   }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0}
-  body{
-    background:var(--bg); color:var(--text);
-    font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Assamese","Noto Sans Bengali",sans-serif;
-    font-size:14px; line-height:1.5; -webkit-font-smoothing:antialiased;
-  }
+  body{background:var(--bg);color:var(--text);
+    font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Bengali",sans-serif;
+    font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
   button,input,select{font:inherit;color:inherit}
   h1,h2,h3{margin:0}
   .muted{color:var(--muted)}
+  .hidden{display:none !important}
   .app{min-height:100vh;display:flex;flex-direction:column}
 
-  /* Top bar */
-  .topbar{
-    position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:14px;
-    padding:12px 18px;background:color-mix(in srgb,var(--panel) 88%,transparent);
-    backdrop-filter:blur(12px);border-bottom:1px solid var(--border);flex-wrap:wrap;
-  }
+  .topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:14px;padding:12px 18px;
+    background:color-mix(in srgb,var(--panel) 88%,transparent);backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--border);flex-wrap:wrap}
   .brand{display:flex;align-items:center;gap:10px;min-width:0}
-  .logo{
-    width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
-    background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;
-    font-weight:700;font-size:18px;box-shadow:var(--shadow);flex:none;
-  }
+  .logo{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;font-weight:700;font-size:18px;
+    box-shadow:var(--shadow);flex:none}
   .brand h1{font-size:16px;font-weight:700;letter-spacing:-.2px;white-space:nowrap}
   .brand p{margin:0;font-size:11.5px;color:var(--muted)}
   .top-actions{margin-left:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
   .live-pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);
     border:1px solid var(--border);border-radius:999px;padding:4px 10px;background:var(--panel-2)}
-  .live-pill .dot{width:7px;height:7px;border-radius:50%;background:var(--good);box-shadow:0 0 0 0 rgba(22,163,74,.6);animation:pulse 2s infinite}
+  .live-pill .dot{width:7px;height:7px;border-radius:50%;background:var(--good);animation:pulse 2s infinite}
   @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(22,163,74,.5)}70%{box-shadow:0 0 0 7px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
   .clock{font-variant-numeric:tabular-nums;font-size:12.5px;color:var(--muted)}
   .seg{display:inline-flex;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--panel-2)}
   .seg button{border:0;background:transparent;padding:6px 10px;font-size:12.5px;cursor:pointer;color:var(--muted)}
   .seg button.active{background:var(--accent);color:#fff}
   .btn{border:1px solid var(--border);background:var(--panel-2);border-radius:10px;padding:7px 12px;cursor:pointer;
-    display:inline-flex;align-items:center;gap:6px;font-size:13px;transition:.15s}
+    display:inline-flex;align-items:center;gap:6px;font-size:13px;transition:.15s;text-decoration:none;color:inherit}
   .btn:hover{border-color:var(--accent);color:var(--accent)}
   .btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;border:0}
   .btn.primary:hover{filter:brightness(1.06);color:#fff}
@@ -66,19 +60,19 @@
   .icon-btn:hover{border-color:var(--accent);color:var(--accent)}
   .menu-wrap{position:relative}
   .menu{position:absolute;right:0;top:calc(100% + 6px);background:var(--panel);border:1px solid var(--border);
-    border-radius:12px;box-shadow:var(--shadow);padding:6px;display:none;min-width:150px;z-index:40}
+    border-radius:12px;box-shadow:var(--shadow);padding:6px;display:none;min-width:200px;z-index:40}
   .menu.open{display:block}
-  .menu button{display:block;width:100%;text-align:left;border:0;background:transparent;padding:8px 10px;border-radius:8px;cursor:pointer}
-  .menu button:hover{background:var(--panel-2)}
+  .menu button,.menu a{display:block;width:100%;text-align:left;border:0;background:transparent;padding:8px 10px;
+    border-radius:8px;cursor:pointer;text-decoration:none;color:inherit;font-size:13px}
+  .menu button:hover,.menu a:hover{background:var(--panel-2)}
+  .menu .sep{height:1px;background:var(--border);margin:5px 4px}
 
-  /* Layout */
-  .layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:18px;padding:18px;align-items:start}
+  .layout{display:grid;grid-template-columns:300px minmax(0,1fr);gap:18px;padding:18px;align-items:start}
   .sidebar{display:flex;flex-direction:column;gap:14px;position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto}
   .content{display:flex;flex-direction:column;gap:16px;min-width:0}
   .panel{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px}
   .panel h2{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:10px}
 
-  /* Filters */
   .input,select{width:100%;border:1px solid var(--border);background:var(--panel-2);border-radius:10px;padding:8px 10px;outline:none}
   .input:focus,select:focus{border-color:var(--accent)}
   .field{margin-top:10px}
@@ -86,12 +80,17 @@
   .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
   .check{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:13px;cursor:pointer}
   .check input{accent-color:var(--accent);width:15px;height:15px}
-  .tree{display:flex;flex-direction:column;gap:2px;max-height:230px;overflow:auto}
-  .tree button{border:0;background:transparent;text-align:left;padding:6px 8px;border-radius:8px;cursor:pointer;
-    display:flex;justify-content:space-between;gap:8px;font-size:12.5px;width:100%}
-  .tree button:hover{background:var(--panel-2)}
-  .tree button.active{background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);font-weight:600}
-  .tree .cnt{color:var(--muted);font-variant-numeric:tabular-nums}
+
+  .tree{display:flex;flex-direction:column;gap:1px;max-height:320px;overflow:auto}
+  .tree-row{display:flex;align-items:center;gap:2px}
+  .tree-toggle{border:0;background:transparent;cursor:pointer;width:20px;color:var(--muted);font-size:11px;flex:none}
+  .tree-name{flex:1;text-align:left;border:0;background:transparent;padding:5px 6px;border-radius:8px;cursor:pointer;
+    font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .tree-name:hover{background:var(--panel-2)}
+  .tree-name.active{background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);font-weight:600}
+  .tree-row .cnt{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;flex:none}
+  .lvl1{padding-left:14px}.lvl2{padding-left:28px}
+
   .health{display:flex;flex-direction:column;gap:6px}
   .health button{border:1px solid var(--border);background:var(--panel-2);border-radius:10px;padding:8px 10px;cursor:pointer;
     display:flex;justify-content:space-between;align-items:center;font-size:12.5px}
@@ -100,7 +99,13 @@
   .health .n.zero{color:var(--good)}
   .health .n.bad{color:var(--bad)}
 
-  /* KPIs */
+  .scope-bar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:10px 14px}
+  .crumb{border:0;background:transparent;cursor:pointer;color:var(--muted);font-size:13px;padding:3px 5px;border-radius:7px}
+  .crumb:hover{background:var(--panel-2)}
+  .crumb.active{color:var(--text);font-weight:600}
+  .crumb-sep{color:var(--muted);font-size:12px}
+  .scope-count{margin-left:auto;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+
   .kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
   .kpi{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:12px;box-shadow:var(--shadow)}
   .kpi .k{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
@@ -108,10 +113,9 @@
   .kpi .s{font-size:11px;color:var(--muted)}
   .kpi.accent .v{background:linear-gradient(135deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
 
-  /* Charts */
   .charts{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px}
-  .bars{display:flex;flex-direction:column;gap:8px}
-  .bar-row{display:grid;grid-template-columns:130px 1fr 34px;gap:8px;align-items:center;font-size:12px}
+  .bars{display:flex;flex-direction:column;gap:8px;max-height:220px;overflow:auto}
+  .bar-row{display:grid;grid-template-columns:130px 1fr 40px;gap:8px;align-items:center;font-size:12px}
   .bar-label{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted)}
   .bar-track{height:9px;background:var(--panel-2);border-radius:999px;overflow:hidden;border:1px solid var(--border)}
   .bar-fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2));border-radius:999px}
@@ -123,7 +127,6 @@
   .legend span{display:inline-flex;align-items:center;gap:6px}
   .swatch{width:10px;height:10px;border-radius:3px;display:inline-block}
 
-  /* List */
   .list-panel{padding:0;overflow:hidden}
   .list-head{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--border);flex-wrap:wrap}
   .list-head h2{font-size:14px;text-transform:none;letter-spacing:0;color:var(--text);margin:0}
@@ -134,7 +137,8 @@
   .qcard:hover{background:var(--panel-2)}
   .qcard-main{min-width:0}
   .qcard-meta{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:5px}
-  .badge{font-size:10.5px;padding:2px 7px;border-radius:999px;border:1px solid var(--border);color:var(--muted);background:var(--panel-2);white-space:nowrap}
+  .badge{font-size:10.5px;padding:2px 7px;border-radius:999px;border:1px solid var(--border);color:var(--muted);
+    background:var(--panel-2);white-space:nowrap}
   .badge.id{font-variant-numeric:tabular-nums}
   .badge.easy{color:var(--good);border-color:color-mix(in srgb,var(--good) 40%,var(--border))}
   .badge.medium{color:var(--warn);border-color:color-mix(in srgb,var(--warn) 40%,var(--border))}
@@ -151,13 +155,17 @@
   .empty{padding:40px 20px;text-align:center;color:var(--muted)}
   .empty h3{color:var(--text);margin-bottom:6px}
 
-  /* Pagination */
+  .progress-wrap{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--border);font-size:12px;color:var(--muted)}
+  .progress{flex:1;height:6px;background:var(--panel-2);border-radius:999px;overflow:hidden;border:1px solid var(--border)}
+  .progress > div{height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .2s}
+  .scan-more{padding:12px;text-align:center;border-top:1px solid var(--border)}
+  .scan-note{font-size:11.5px;color:var(--muted)}
+
   .pagination{display:flex;align-items:center;justify-content:center;gap:6px;padding:12px;flex-wrap:wrap}
   .pagination button{border:1px solid var(--border);background:var(--panel-2);border-radius:8px;min-width:32px;height:32px;cursor:pointer}
   .pagination button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
   .pagination button:disabled{opacity:.45;cursor:not-allowed}
 
-  /* Modal */
   .overlay{position:fixed;inset:0;background:rgba(2,6,23,.55);backdrop-filter:blur(2px);display:none;z-index:50}
   .overlay.show{display:block}
   .modal{position:fixed;inset:0;display:none;place-items:center;padding:16px;z-index:60}
@@ -175,9 +183,7 @@
   .opt.correct .letter{background:var(--good);color:#fff}
   .explain{margin-top:10px;font-size:13px;color:var(--text)}
   .kv{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 
-  /* Toast */
   .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);opacity:0;pointer-events:none;
     background:var(--text);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:13px;z-index:80;transition:.25s;box-shadow:var(--shadow)}
   .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
@@ -190,7 +196,7 @@
   }
   @media (max-width:860px){
     .layout{grid-template-columns:1fr;padding:12px}
-    .sidebar{position:fixed;left:0;top:0;bottom:0;width:290px;max-width:86vw;z-index:45;background:var(--bg);
+    .sidebar{position:fixed;left:0;top:0;bottom:0;width:300px;max-width:86vw;z-index:45;background:var(--bg);
       padding:14px;overflow:auto;transform:translateX(-105%);transition:.25s;max-height:none}
     .sidebar.open{transform:none}
     .mobile-only{display:grid}
@@ -199,18 +205,13 @@
     .charts{grid-template-columns:1fr}
     .charts .chart:first-child{grid-column:auto}
     .bar-row{grid-template-columns:96px 1fr 30px}
-    .grid2{grid-template-columns:1fr}
   }
   @media (max-width:520px){
-    .brand h1{font-size:14px}
-    .brand p{display:none}
-    .topbar{padding:10px 12px;gap:8px}
-    .top-actions{gap:6px}
+    .brand h1{font-size:14px}.brand p{display:none}
+    .topbar{padding:10px 12px;gap:8px}.top-actions{gap:6px}
     .btn{padding:6px 9px;font-size:12px}
-    .kpis{grid-template-columns:1fr 1fr}
-    .kpi .v{font-size:20px}
-    .qcard{grid-template-columns:1fr}
-    .qcard-actions{justify-content:flex-end}
+    .kpis{grid-template-columns:1fr 1fr}.kpi .v{font-size:20px}
+    .qcard{grid-template-columns:1fr}.qcard-actions{justify-content:flex-end}
   }
 </style>
 </head>
@@ -220,10 +221,7 @@
     <button class="icon-btn mobile-only" id="menuBtn" aria-label="Filters">☰</button>
     <div class="brand">
       <div class="logo">অ</div>
-      <div>
-        <h1>Assam History DB</h1>
-        <p id="subtitle">Loading…</p>
-      </div>
+      <div><h1>Assam History DB</h1><p id="subtitle">Loading…</p></div>
     </div>
     <div class="top-actions">
       <span class="live-pill" id="livePill"><span class="dot"></span> Live</span>
@@ -233,15 +231,17 @@
         <button data-lang="as">অসমীয়া</button>
         <button data-lang="both">Both</button>
       </div>
-      <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
+      <button class="icon-btn" id="themeBtn" aria-label="Theme">🌙</button>
       <label class="btn" for="fileInput">Open data</label>
       <input id="fileInput" type="file" accept=".json,.jsonl,.txt" hidden>
       <div class="menu-wrap">
         <button class="btn primary" id="exportBtn">Export ▾</button>
         <div class="menu" id="exportMenu">
-          <button data-format="json">JSON</button>
-          <button data-format="jsonl">JSONL</button>
-          <button data-format="csv">CSV</button>
+          <button data-format="json">Export results · JSON</button>
+          <button data-format="jsonl">Export results · JSONL</button>
+          <button data-format="csv">Export results · CSV</button>
+          <div class="sep"></div>
+          <a id="downloadFull" href="data/assam_history.json" download>Download full dataset</a>
         </div>
       </div>
     </div>
@@ -251,9 +251,7 @@
     <aside class="sidebar" id="sidebar">
       <div class="panel">
         <h2>Search &amp; filters</h2>
-        <input id="search" class="input" placeholder="Search question, option, topic…" autocomplete="off">
-        <div class="field"><label>Topic</label><select id="topicSel"></select></div>
-        <div class="field"><label>Subtopic</label><select id="subtopicSel"></select></div>
+        <input id="search" class="input" placeholder="Search all questions…" autocomplete="off">
         <div class="field row2">
           <div><label>Difficulty</label>
             <select id="diffSel"><option value="">All</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select>
@@ -265,12 +263,12 @@
         <label class="check"><input type="checkbox" id="verifiedOnly"> Verified only</label>
         <label class="check"><input type="checkbox" id="flaggedOnly"> Flagged</label>
         <label class="check"><input type="checkbox" id="bookmarkedOnly"> Bookmarked</label>
-        <div class="field"><button class="btn ghost block" id="resetBtn">Reset filters</button></div>
+        <div class="field"><button class="btn block" id="resetBtn">Reset filters</button></div>
       </div>
 
       <div class="panel">
-        <h2>Topics</h2>
-        <div id="topicTree" class="tree"></div>
+        <h2>Categories</h2>
+        <div id="tree" class="tree"></div>
       </div>
 
       <div class="panel">
@@ -280,6 +278,7 @@
     </aside>
 
     <main class="content">
+      <div class="panel scope-bar" id="scopeBar"></div>
       <section class="kpis" id="kpis"></section>
 
       <section class="charts">
@@ -292,12 +291,7 @@
         <div class="list-head">
           <h2 id="resultsTitle">Questions</h2>
           <div class="list-tools">
-            <span id="lastUpdated" class="muted" style="font-size:11.5px"></span>
-            <select id="sortSel">
-              <option value="id">Sort: ID</option>
-              <option value="topic">Sort: Topic</option>
-              <option value="difficulty">Sort: Difficulty</option>
-            </select>
+            <span id="scanNote" class="scan-note"></span>
             <select id="pageSizeSel">
               <option value="10">10 / page</option>
               <option value="20" selected>20 / page</option>
@@ -306,7 +300,12 @@
             </select>
           </div>
         </div>
+        <div id="progressWrap" class="progress-wrap hidden">
+          <div class="progress"><div id="progressBar"></div></div>
+          <span id="progressText"></span>
+        </div>
         <div id="list" class="list"></div>
+        <div id="scanMoreWrap" class="scan-more hidden"><button class="btn" id="scanMore">Scan more pages</button></div>
         <div class="pagination" id="pagination"></div>
       </section>
     </main>
@@ -318,247 +317,358 @@
 <div class="toast" id="toast"></div>
 
 <script>
-const SOURCES = ['data/assam_history.json', 'data/sample.json'];
+const CHUNK = 500;
+const RESULT_CAP = 5000;
+const SCAN_STEP = 60;
 const LS_KEY = 'assam-db-local-v1';
 const MIN_WORDS = 35;
+const STOP = new Set(['the','and','of','in','to','a','an','is','was','were','by','for','on','at','as','with','from','that','this','which','who','what','when','where','it','its','his','her','their','are','be','been','has','had','have','not','or','but','if','then','than','into','during','after','before','between','under','over','also','all','any','can','could','did','do','does','how','more','most','no','only','other','some','such','these','those','up','out','about','against','because','while','through','both','each','few','own','same','so','too','very','will','would','should','may','might','must','one','two','আৰু','এই','সেই','এটা','হৈছে','আছিল','কৰা']);
 
-const state = {
-  raw: [], filtered: [], filters: {q:'',topic:'',subtopic:'',difficulty:'',lang:'',verified:false,flagged:false,bookmarked:false,issue:''},
-  viewLang: 'en', sort: 'id', page: 1, pageSize: 20,
-  sourceUrl: null, lastStats: null, live: true, dupSet: new Set(),
-  local: {flagged:new Set(), bookmarked:new Set()},
+const S = {
+  mode:'empty', manifest:null, chunks:null, searchIndex:null, chunkCache:new Map(),
+  dupIds:new Set(),
+  scope:{topic:'',subtopic:'',subsubtopic:''}, expanded:new Set(),
+  filters:{q:'',difficulty:'',lang:'',verified:false,flagged:false,bookmarked:false,issue:''},
+  viewLang:'en', page:1, pageSize:20,
+  results:[], resultTotal:0, paged:'server',
+  scanCap:SCAN_STEP, scanInfo:null,
+  local:{flagged:new Set(),bookmarked:new Set()},
+  reqId:0,
 };
 
-const $ = (s, el=document) => el.querySelector(s);
-const $$ = (s, el=document) => [...el.querySelectorAll(s)];
-const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = (s,el=document)=>el.querySelector(s);
+const $$ = (s,el=document)=>[...el.querySelectorAll(s)];
+const esc = s => String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const words = s => (s||'').trim().split(/\s+/).filter(Boolean).length;
-const norm = s => (s||'').trim().toLowerCase().replace(/\s+/g,' ');
+const sleep = ms => new Promise(r=>setTimeout(r,ms));
+const tokenize = text => (text||'').toLowerCase().split(/[\s\u200c\u200d]+/)
+  .map(t=>t.replace(/^[.,;:!?()[\]{}"'“”‘’—–\-/\\|<>*#%&+=~`^]+|[.,;:!?()[\]{}"'“”‘’—–\-/\\|<>*#%&+=~`^]+$/g,''))
+  .filter(t=>t.length>=2 && !STOP.has(t));
 
 function loadLocal(){
-  try {
-    const s = JSON.parse(localStorage.getItem(LS_KEY) || '{}');
-    state.local.flagged = new Set(s.flagged || []);
-    state.local.bookmarked = new Set(s.bookmarked || []);
-  } catch {}
+  try{const s=JSON.parse(localStorage.getItem(LS_KEY)||'{}');
+    S.local.flagged=new Set(s.flagged||[]);S.local.bookmarked=new Set(s.bookmarked||[]);}catch{}
 }
-function saveLocal(){
-  localStorage.setItem(LS_KEY, JSON.stringify({
-    flagged: [...state.local.flagged], bookmarked: [...state.local.bookmarked]
-  }));
-}
+function saveLocal(){localStorage.setItem(LS_KEY,JSON.stringify({flagged:[...S.local.flagged],bookmarked:[...S.local.bookmarked]}));}
 
 function normalize(r){
-  const nested = r.question && typeof r.question === 'object';
-  const q = nested ? {...r.question} : {en: r.question || ''};
-  const o = nested ? {...r.options} : {en: r.options || []};
-  const e = nested ? {...r.explanation} : {en: r.explanation || ''};
-  return {
-    ...r,
-    question: q, options: o, explanation: e,
-    languages: r.languages || Object.keys(q),
-    answer_index: Number(r.answer_index),
-    verified: !!r.verified,
-  };
+  const nested=r.question && typeof r.question==='object';
+  const q=nested?{...r.question}:{en:r.question||''};
+  const o=nested?{...r.options}:{en:r.options||[]};
+  const e=nested?{...r.explanation}:{en:r.explanation||''};
+  return {...r,question:q,options:o,explanation:e,languages:r.languages||Object.keys(q),
+    answer_index:Number(r.answer_index),verified:!!r.verified};
 }
-
 function parseData(text){
-  const t = text.trim();
-  if (!t) return [];
-  if (t.startsWith('[')) return JSON.parse(t);
-  return t.split('\n').filter(Boolean).map(l => JSON.parse(l));
+  const t=text.trim(); if(!t)return[];
+  if(t.startsWith('['))return JSON.parse(t);
+  return t.split('\n').filter(Boolean).map(l=>JSON.parse(l));
 }
-
+async function fetchJSON(url,bust=true){
+  const res=await fetch(url+(bust?(url.includes('?')?'&':'?')+'t='+Date.now():''),{cache:'no-store'});
+  if(!res.ok)throw new Error('HTTP '+res.status); return res.json();
+}
 async function fetchText(url){
-  const res = await fetch(url + (url.includes('?')?'&':'?') + 't=' + Date.now(), {cache:'no-store'});
-  if (!res.ok) throw new Error('HTTP ' + res.status);
-  return res.text();
+  const res=await fetch(url+(url.includes('?')?'&':'?')+'t='+Date.now(),{cache:'no-store'});
+  if(!res.ok)throw new Error('HTTP '+res.status); return res.text();
 }
 
-function setData(records, sourceUrl, opts={}){
-  state.raw = records.map(normalize);
-  state.sourceUrl = sourceUrl;
-  const dup = new Map();
-  state.raw.forEach(r => { const k = norm(r.question.en); dup.set(k, (dup.get(k)||0)+1); });
-  state.dupSet = new Set([...dup.entries()].filter(([,n]) => n>1).map(([k]) => k));
-  buildTopicOptions();
-  if (!opts.keepFilters) resetFilterState();
-  applyFilters();
-  const t = state.raw.length ? new Date().toLocaleString() : '—';
-  $('#lastUpdated').textContent = state.raw.length ? 'updated ' + t : '';
-  $('#subtitle').textContent = state.raw.length
-    ? `${state.raw.length.toLocaleString()} questions · ${new Set(state.raw.map(r=>r.topic)).size} topics · EN + AS`
-    : 'No data loaded';
-  if (sourceUrl) { $('#livePill').style.display='inline-flex'; } else { $('#livePill').style.display='none'; }
+/* memory index for local files */
+function buildMemoryIndex(records,chunk=CHUNK){
+  const recs=records.map(normalize).sort((a,b)=>{
+    const ka=[a.topic||'',a.subtopic||'',a.subsubtopic||'',a.id||''].join('\u0000');
+    const kb=[b.topic||'',b.subtopic||'',b.subsubtopic||'',b.id||''].join('\u0000');
+    return ka<kb?-1:ka>kb?1:0;
+  });
+  const chunks=[];for(let i=0;i<recs.length;i+=chunk)chunks.push(recs.slice(i,i+chunk));
+  const tree={};
+  recs.forEach((r,i)=>{
+    const page=Math.floor(i/chunk),topic=r.topic||'Uncategorised',sub=r.subtopic||'',subsub=r.subsubtopic||'',v=r.verified?1:0;
+    const n=tree[topic]||=( {name:topic,count:0,verified:0,first_page:page,first_index:i,subtopics:{}} );
+    n.count++;n.verified+=v;
+    if(sub){
+      const sn=n.subtopics[sub]||=( {name:sub,count:0,verified:0,first_page:page,first_index:i,subsubtopics:{}} );
+      sn.count++;sn.verified+=v;
+      if(subsub){
+        const ss=sn.subsubtopics[subsub]||=( {name:subsub,count:0,verified:0,first_page:page,first_index:i} );
+        ss.count++;ss.verified+=v;
+      }
+    }
+  });
+  const fin=n=>{
+    if(n.subtopics && !Array.isArray(n.subtopics)) n.subtopics=Object.values(n.subtopics).map(fin).sort((a,b)=>a.name.localeCompare(b.name));
+    if(n.subsubtopics && !Array.isArray(n.subsubtopics)) n.subsubtopics=Object.values(n.subsubtopics).sort((a,b)=>a.name.localeCompare(b.name));
+    return n;
+  };
+  const treeList=Object.values(tree).map(fin).sort((a,b)=>a.name.localeCompare(b.name));
+  const dup=new Map();recs.forEach(r=>{const k=(r.question.en||'').trim().toLowerCase();dup.set(k,(dup.get(k)||0)+1);});
+  const dupIds=recs.filter(r=>dup.get((r.question.en||'').trim().toLowerCase())>1).map(r=>r.id);
+  const health={
+    unverified:recs.filter(r=>!r.verified).length,
+    missing_as:recs.filter(r=>!r.question.as).length,
+    short_exp:recs.filter(r=>['en','as'].some(l=>r.explanation[l]&&words(r.explanation[l])<MIN_WORDS)).length,
+    bad_answer:recs.filter(r=>!(Number.isInteger(r.answer_index)&&r.answer_index>=0&&r.answer_index<=3)).length,
+    dup:dupIds.length,
+  };
+  let wc=0,n=0;recs.forEach(r=>['en','as'].forEach(l=>{if(r.explanation[l]){wc+=words(r.explanation[l]);n++;}}));
+  const langs=[...new Set(recs.flatMap(r=>Object.keys(r.question)))].sort();
+  const countBy=(fn)=>{const o={};recs.forEach(x=>{const k=fn(x);o[k]=(o[k]||0)+1;});return o;};
+  const manifest={version:1,updated:new Date().toISOString(),total:recs.length,
+    verified:recs.filter(r=>r.verified).length,chunk_size:chunk,total_pages:chunks.length,languages:langs,
+    counts:{difficulty:countBy(r=>r.difficulty||''),
+      language:Object.fromEntries(langs.map(l=>[l,recs.filter(r=>l in r.question).length])),
+      period:countBy(r=>r.period||'')},
+    health,avg_words:n?+(wc/n).toFixed(1):0,topics:treeList.length,
+    subtopics:treeList.reduce((a,t)=>a+(t.subtopics||[]).length,0),tree:treeList,
+    duplicate_ids:dupIds,search_index:true};
+  const idx=new Map();
+  recs.forEach((r,i)=>{const page=Math.floor(i/chunk);for(const t of new Set(tokenize(recordText(r)))){if(!idx.has(t))idx.set(t,new Set());idx.get(t).add(page);}});
+  return {manifest,chunks,searchIndex:idx};
+}
+function recordText(r){
+  const parts=[r.topic||'',r.subtopic||'',r.subsubtopic||''];
+  ['en','as','hi'].forEach(l=>{if(!r.question)return;parts.push(r.question[l]||'');parts.push(...(r.options[l]||[]));parts.push(r.explanation[l]||'');});
+  return parts.join(' ').toLowerCase();
 }
 
-function resetFilterState(){
-  state.filters = {q:'',topic:'',subtopic:'',difficulty:'',lang:'',verified:false,flagged:false,bookmarked:false,issue:''};
-  state.page = 1;
-  $('#search').value=''; $('#topicSel').value=''; $('#subtopicSel').value='';
-  $('#diffSel').value=''; $('#langSel').value='';
-  $('#verifiedOnly').checked=false; $('#flaggedOnly').checked=false; $('#bookmarkedOnly').checked=false;
-}
-
-function buildTopicOptions(){
-  const topics = [...new Set(state.raw.map(r => r.topic))].sort();
-  const sel = $('#topicSel');
-  sel.innerHTML = '<option value="">All topics</option>' + topics.map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('');
-  fillSubtopicOptions();
-  const tree = $('#topicTree');
-  const counts = {};
-  state.raw.forEach(r => counts[r.topic] = (counts[r.topic]||0)+1);
-  tree.innerHTML = topics.map(t => `<button data-topic="${esc(t)}"><span>${esc(t)}</span><span class="cnt">${counts[t]}</span></button>`).join('') || '<span class="muted" style="padding:6px">No topics</span>';
-}
-function fillSubtopicOptions(){
-  const topic = $('#topicSel').value;
-  const subs = [...new Set(state.raw.filter(r => !topic || r.topic===topic).map(r => r.subtopic).filter(Boolean))].sort();
-  $('#subtopicSel').innerHTML = '<option value="">All subtopics</option>' + subs.map(s=>`<option value="${esc(s)}">${esc(s)}</option>`).join('');
-}
-
-function issueMatch(r, issue){
-  switch(issue){
-    case 'unverified': return !r.verified;
-    case 'missing_as': return !r.question.as;
-    case 'short_exp': return ['en','as'].some(l => r.explanation[l] && words(r.explanation[l]) < MIN_WORDS);
-    case 'bad_answer': return !(Number.isInteger(r.answer_index) && r.answer_index>=0 && r.answer_index<=3);
-    case 'dup': return state.dupSet.has(norm(r.question.en));
-    default: return true;
+/* data loading */
+async function boot(){
+  try{const m=await fetchJSON('data/manifest.json');
+    if(m&&typeof m.total==='number'){S.mode='remote';S.manifest=m;afterManifest();return;}}catch{}
+  for(const url of ['data/assam_history.json','data/sample.json']){
+    try{const recs=parseData(await fetchText(url));if(recs.length){useMemory(recs);return;}}catch{}
   }
+  S.mode='empty';renderAll();
+}
+function useMemory(records){
+  const {manifest,chunks,searchIndex}=buildMemoryIndex(records);
+  S.mode='memory';S.manifest=manifest;S.chunks=chunks;S.searchIndex=searchIndex;afterManifest();
+}
+function afterManifest(){
+  const m=S.manifest;
+  S.dupIds=new Set(m.duplicate_ids||[]);
+  $('#subtitle').textContent=`${m.total.toLocaleString()} questions · ${m.topics} topics · ${(m.languages||[]).join(' + ').toUpperCase()}`;
+  $('#downloadFull').style.display=S.mode==='remote'?'':'none';
+  $('#livePill').style.display=S.mode==='remote'?'inline-flex':'none';
+  renderKPIs();renderCharts();renderTree();renderHealth();renderScopeBar();refresh();
 }
 
-function passes(r){
-  const f = state.filters;
-  if (f.topic && r.topic !== f.topic) return false;
-  if (f.subtopic && r.subtopic !== f.subtopic) return false;
-  if (f.difficulty && r.difficulty !== f.difficulty) return false;
-  if (f.lang === 'en' && !r.question.en) return false;
-  if (f.lang === 'as' && !r.question.as) return false;
-  if (f.lang === 'both' && !(r.question.en && r.question.as)) return false;
-  if (f.verified && !r.verified) return false;
-  if (f.flagged && !state.local.flagged.has(r.id)) return false;
-  if (f.bookmarked && !state.local.bookmarked.has(r.id)) return false;
-  if (f.issue && !issueMatch(r, f.issue)) return false;
-  if (f.q){
-    const hay = [r.id,r.topic,r.subtopic,r.period,r.difficulty,r.question.en,r.question.as,
-      (r.options.en||[]).join(' '),(r.options.as||[]).join(' '),r.explanation.en,r.explanation.as,r.source]
-      .join(' ').toLowerCase();
-    if (!hay.includes(f.q.toLowerCase())) return false;
-  }
+/* scope */
+function findScopeNode(){
+  const {topic,subtopic,subsubtopic}=S.scope,m=S.manifest;if(!m||!topic)return null;
+  const t=(m.tree||[]).find(x=>x.name===topic);if(!t)return null;
+  if(!subtopic)return t;
+  const s=(t.subtopics||[]).find(x=>x.name===subtopic);if(!s)return null;
+  if(!subsubtopic)return s;
+  return (s.subsubtopics||[]).find(x=>x.name===subsubtopic)||null;
+}
+function scopeRange(){
+  const n=findScopeNode();
+  if(!n)return{start:0,count:S.manifest?S.manifest.total:0,label:'All questions'};
+  const label=[S.scope.topic,S.scope.subtopic,S.scope.subsubtopic].filter(Boolean).join(' › ');
+  return{start:n.first_index||0,count:n.count||0,label};
+}
+function scopePageBounds(range){
+  const first=Math.floor(range.start/CHUNK);
+  const last=Math.floor((range.start+Math.max(range.count,1)-1)/CHUNK);
+  return{first,last};
+}
+
+/* chunk loading */
+async function loadChunk(page){
+  if(S.mode==='memory')return S.chunks[page]||[];
+  if(S.chunkCache.has(page))return S.chunkCache.get(page);
+  const data=await fetchJSON(`data/chunks/page-${String(page).padStart(5,'0')}.json`,false);
+  S.chunkCache.set(page,data);
+  if(S.chunkCache.size>200){const k=S.chunkCache.keys().next().value;S.chunkCache.delete(k);}
+  return data;
+}
+async function getSearchIndex(){
+  if(S.searchIndex)return S.searchIndex;
+  if(!S.manifest||!S.manifest.search_index)return null;
+  const obj=await fetchJSON('data/search-index.json',false);
+  S.searchIndex=new Map(Object.entries(obj).map(([k,v])=>[k,new Set(v)]));
+  return S.searchIndex;
+}
+
+/* query engine */
+function isBrowseMode(){
+  const f=S.filters;
+  return !f.q&&!f.difficulty&&!f.lang&&!f.verified&&!f.flagged&&!f.bookmarked&&!f.issue;
+}
+async function refresh(){
+  if(!S.manifest)return;
+  const id=++S.reqId;S.page=1;S.scanCap=SCAN_STEP;S.scanInfo=null;
+  if(isBrowseMode())await renderBrowse(id);else await runQuery(id);
+}
+async function renderBrowse(id){
+  const range=scopeRange(),total=range.count;
+  S.paged='server';S.resultTotal=total;
+  if(!total){S.results=[];renderResults();return;}
+  const start=(S.page-1)*S.pageSize,end=Math.min(start+S.pageSize,total);
+  const absStart=range.start+start,absEnd=range.start+end;
+  const first=Math.floor(absStart/CHUNK),last=Math.floor((absEnd-1)/CHUNK);
+  let recs=[];for(let p=first;p<=last;p++)recs.push(...await loadChunk(p));
+  if(id!==S.reqId)return;
+  const offset=absStart-first*CHUNK;
+  S.results=recs.slice(offset,offset+(absEnd-absStart));
+  renderResults();
+}
+function matchFilters(r){
+  const f=S.filters;
+  if(S.scope.topic&&r.topic!==S.scope.topic)return false;
+  if(S.scope.subtopic&&r.subtopic!==S.scope.subtopic)return false;
+  if(S.scope.subsubtopic&&r.subsubtopic!==S.scope.subsubtopic)return false;
+  if(f.difficulty&&r.difficulty!==f.difficulty)return false;
+  if(f.lang==='en'&&!r.question.en)return false;
+  if(f.lang==='as'&&!r.question.as)return false;
+  if(f.lang==='both'&&!(r.question.en&&r.question.as))return false;
+  if(f.verified&&!r.verified)return false;
+  if(f.flagged&&!S.local.flagged.has(r.id))return false;
+  if(f.bookmarked&&!S.local.bookmarked.has(r.id))return false;
+  if(f.issue&&!issueMatch(r,f.issue))return false;
+  if(f.q){const toks=tokenize(f.q);if(!toks.length)return true;const hay=recordText(r);if(!toks.every(t=>hay.includes(t)))return false;}
   return true;
 }
-
-const DIFF_ORDER = {easy:0, medium:1, hard:2};
-function sortRecords(){
-  const s = state.sort;
-  state.filtered.sort((a,b)=>{
-    if (s==='topic') return a.topic.localeCompare(b.topic) || a.id.localeCompare(b.id);
-    if (s==='difficulty') return (DIFF_ORDER[a.difficulty]??9)-(DIFF_ORDER[b.difficulty]??9) || a.id.localeCompare(b.id);
-    return a.id.localeCompare(b.id);
-  });
+function issueMatch(r,issue){
+  switch(issue){
+    case 'unverified':return !r.verified;
+    case 'missing_as':return !r.question.as;
+    case 'short_exp':return ['en','as'].some(l=>r.explanation[l]&&words(r.explanation[l])<MIN_WORDS);
+    case 'bad_answer':return !(Number.isInteger(r.answer_index)&&r.answer_index>=0&&r.answer_index<=3);
+    case 'dup':return S.dupIds.has(r.id);
+    default:return true;
+  }
+}
+async function candidatePages(){
+  const range=scopeRange();if(!range.count)return[];
+  const {first,last}=scopePageBounds(range);
+  const all=[];for(let p=first;p<=last;p++)all.push(p);
+  if(!S.filters.q)return all;
+  const idx=await getSearchIndex(),toks=tokenize(S.filters.q);
+  if(!idx||!toks.length)return all;
+  const sets=toks.map(t=>idx.get(t));
+  if(sets.some(s=>!s))return[];
+  let inter=new Set(sets[0]);
+  for(let i=1;i<sets.length;i++)inter=new Set([...inter].filter(p=>sets[i].has(p)));
+  return[...inter].filter(p=>p>=first&&p<=last).sort((a,b)=>a-b);
+}
+async function runQuery(id){
+  const pages=await candidatePages();if(id!==S.reqId)return;
+  const scanPages=pages.slice(0,S.scanCap),matches=[];let stop=false;
+  showProgress(true,0,scanPages.length);
+  for(let i=0;i<scanPages.length;i++){
+    const recs=await loadChunk(scanPages[i]);
+    for(const r of recs){if(matchFilters(r)){matches.push(r);if(matches.length>=RESULT_CAP){stop=true;break;}}}
+    if(id!==S.reqId)return;
+    if(stop)break;
+    if(i%5===4||i===scanPages.length-1){showProgress(true,i+1,scanPages.length);await sleep(0);}
+  }
+  showProgress(false);
+  S.paged='client';S.results=matches;S.resultTotal=matches.length;
+  S.scanInfo={scanned:Math.min(S.scanCap,pages.length),total:pages.length,capped:pages.length>S.scanCap||stop};
+  renderResults();
+  $('#scanMoreWrap').classList.toggle('hidden',!(pages.length>S.scanCap));
+}
+function showProgress(show,done,total){
+  const w=$('#progressWrap');w.classList.toggle('hidden',!show);if(!show)return;
+  const pct=total?Math.round(done/total*100):0;
+  $('#progressBar').style.width=pct+'%';
+  $('#progressText').textContent=`Scanning ${done.toLocaleString()} / ${total.toLocaleString()} pages (${pct}%)`;
 }
 
-function applyFilters(){
-  state.filtered = state.raw.filter(passes);
-  sortRecords();
-  state.page = 1;
-  renderKPI(); renderCharts(); renderHealth(); renderResults();
-}
-
-function renderKPI(){
-  const recs = state.filtered;
-  const total = recs.length;
-  const verified = recs.filter(r=>r.verified).length;
-  const langs = new Set(); recs.forEach(r=>Object.keys(r.question).forEach(l=>langs.add(l)));
-  const topics = new Set(recs.map(r=>r.topic)).size;
-  const subs = new Set(recs.map(r=>r.subtopic).filter(Boolean)).size;
-  let wc=0,n=0; recs.forEach(r=>['en','as'].forEach(l=>{ if(r.explanation[l]){wc+=words(r.explanation[l]);n++;} }));
-  const avg = n ? (wc/n).toFixed(1) : '0';
-  const kpis = [
-    {k:'Questions', v:total.toLocaleString(), s:`of ${state.raw.length.toLocaleString()} total`, accent:true},
-    {k:'Verified', v:verified.toLocaleString(), s:`${total?Math.round(verified/total*100):0}% of shown`},
-    {k:'Languages', v:langs.size, s:[...langs].join(' · ')||'—'},
-    {k:'Topics', v:topics, s:'categories'},
-    {k:'Subtopics', v:subs, s:'sub-categories'},
-    {k:'Avg explanation', v:avg, s:'words / language'},
+/* rendering */
+function renderKPIs(){
+  const m=S.manifest;if(!m)return;
+  const pct=m.total?Math.round(m.verified/m.total*100):0;
+  const kpis=[
+    {k:'Questions',v:m.total.toLocaleString(),s:'in database',accent:true},
+    {k:'Verified',v:m.verified.toLocaleString(),s:pct+'% verified'},
+    {k:'Languages',v:(m.languages||[]).length,s:(m.languages||[]).join(' · ')||'—'},
+    {k:'Topics',v:m.topics,s:'categories'},
+    {k:'Subtopics',v:m.subtopics,s:'sub-categories'},
+    {k:'Avg explanation',v:m.avg_words,s:'words / language'},
   ];
-  $('#kpis').innerHTML = kpis.map(x=>`<div class="kpi ${x.accent?'accent':''}"><div class="k">${x.k}</div><div class="v">${x.v}</div><div class="s">${esc(x.s)}</div></div>`).join('');
+  $('#kpis').innerHTML=kpis.map(x=>`<div class="kpi ${x.accent?'accent':''}"><div class="k">${x.k}</div><div class="v">${x.v}</div><div class="s">${esc(x.s)}</div></div>`).join('');
 }
-
 function bars(data){
-  const entries = Object.entries(data).sort((a,b)=>b[1]-a[1]);
-  const max = Math.max(...entries.map(e=>e[1]), 1);
-  if (!entries.length) return '<span class="muted">No data</span>';
+  const entries=Object.entries(data||{}).sort((a,b)=>b[1]-a[1]);
+  const max=Math.max(...entries.map(e=>e[1]),1);
+  if(!entries.length)return'<span class="muted">No data</span>';
   return entries.map(([k,v])=>`<div class="bar-row"><span class="bar-label" title="${esc(k)}">${esc(k)}</span><div class="bar-track"><div class="bar-fill" style="width:${(v/max*100).toFixed(1)}%"></div></div><span class="bar-val">${v}</span></div>`).join('');
 }
 function renderCharts(){
-  const recs = state.filtered;
-  const byTopic = {}; recs.forEach(r=>byTopic[r.topic]=(byTopic[r.topic]||0)+1);
-  $('#topicChart').innerHTML = bars(byTopic);
-
-  const byDiff = {easy:0,medium:0,hard:0}; recs.forEach(r=>{ if(byDiff[r.difficulty]!=null) byDiff[r.difficulty]++; });
-  const colors = {easy:'var(--good)',medium:'var(--warn)',hard:'var(--bad)'};
-  const total = Object.values(byDiff).reduce((a,b)=>a+b,0) || 1;
-  const r0=40, c=2*Math.PI*r0; let off=0, segs='';
-  Object.entries(byDiff).forEach(([k,v])=>{ const len=c*(v/total);
-    if(v>0) segs+=`<circle r="${r0}" cx="50" cy="50" fill="none" stroke="${colors[k]}" stroke-width="12" stroke-dasharray="${len} ${c-len}" stroke-dashoffset="${-off}" transform="rotate(-90 50 50)"/>`;
-    off+=len;
+  const m=S.manifest;if(!m)return;
+  $('#topicChart').innerHTML=bars(Object.fromEntries((m.tree||[]).map(t=>[t.name,t.count])));
+  const byDiff={easy:0,medium:0,hard:0};Object.entries(m.counts?.difficulty||{}).forEach(([k,v])=>{if(byDiff[k]!=null)byDiff[k]=v;});
+  const colors={easy:'var(--good)',medium:'var(--warn)',hard:'var(--bad)'};
+  const total=Object.values(byDiff).reduce((a,b)=>a+b,0)||1;
+  const r0=40,c=2*Math.PI*r0;let off=0,segs='';
+  Object.entries(byDiff).forEach(([k,v])=>{const len=c*(v/total);
+    if(v>0)segs+=`<circle r="${r0}" cx="50" cy="50" fill="none" stroke="${colors[k]}" stroke-width="12" stroke-dasharray="${len} ${c-len}" stroke-dashoffset="${-off}" transform="rotate(-90 50 50)"/>`;
+    off+=len;});
+  const legend=Object.entries(byDiff).map(([k,v])=>`<span><span class="swatch" style="background:${colors[k]}"></span>${k} <b>${v}</b></span>`).join('');
+  $('#diffChart').innerHTML=`<svg viewBox="0 0 100 100" class="donut">${segs}<text x="50" y="50" text-anchor="middle" dy=".35em" class="donut-total">${total}</text></svg><div class="legend">${legend}</div>`;
+  $('#langChart').innerHTML=bars(m.counts?.language||{});
+}
+function treeRow(level,name,count,scope,key,active,hasChildren,expanded){
+  const attrs=Object.entries(scope).map(([k,v])=>`data-${k}="${esc(v)}"`).join(' ');
+  const toggle=hasChildren?`<button class="tree-toggle" data-key="${esc(key)}">${expanded?'▾':'▸'}</button>`:'<span class="tree-toggle"></span>';
+  return `<div class="tree-row lvl${level}">${toggle}<button class="tree-name ${active?'active':''}" ${attrs}>${esc(name)}</button><span class="cnt">${count.toLocaleString()}</span></div>`;
+}
+function renderTree(){
+  const m=S.manifest;if(!m){$('#tree').innerHTML='';return;}
+  let html=treeRow(0,'All questions',m.total,{},null,!S.scope.topic,false,false);
+  (m.tree||[]).forEach(t=>{
+    const tKey='t:'+t.name,tOpen=S.expanded.has(tKey);
+    html+=treeRow(0,t.name,t.count,{topic:t.name},tKey,S.scope.topic===t.name&&!S.scope.subtopic,(t.subtopics||[]).length>0,tOpen);
+    if(tOpen)(t.subtopics||[]).forEach(s=>{
+      const sKey='s:'+t.name+'|'+s.name,sOpen=S.expanded.has(sKey);
+      html+=treeRow(1,s.name,s.count,{topic:t.name,subtopic:s.name},sKey,S.scope.topic===t.name&&S.scope.subtopic===s.name&&!S.scope.subsubtopic,(s.subsubtopics||[]).length>0,sOpen);
+      if(sOpen)(s.subsubtopics||[]).forEach(ss=>{
+        html+=treeRow(2,ss.name,ss.count,{topic:t.name,subtopic:s.name,subsubtopic:ss.name},null,S.scope.topic===t.name&&S.scope.subtopic===s.name&&S.scope.subsubtopic===ss.name,false,false);
+      });
+    });
   });
-  const legend = Object.entries(byDiff).map(([k,v])=>`<span><span class="swatch" style="background:${colors[k]}"></span>${k} <b>${v}</b></span>`).join('');
-  $('#diffChart').innerHTML = `<svg viewBox="0 0 100 100" class="donut">${segs}<text x="50" y="50" text-anchor="middle" dy=".35em" class="donut-total">${total}</text></svg><div class="legend">${legend}</div>`;
-
-  const byLang = {}; recs.forEach(r=>Object.keys(r.question).forEach(l=>byLang[l]=(byLang[l]||0)+1));
-  $('#langChart').innerHTML = bars(byLang);
+  $('#tree').innerHTML=html;
 }
-
 function renderHealth(){
-  const recs = state.raw;
-  const h = {
-    unverified: recs.filter(r=>!r.verified).length,
-    missing_as: recs.filter(r=>!r.question.as).length,
-    short_exp: recs.filter(r=>['en','as'].some(l=>r.explanation[l] && words(r.explanation[l])<MIN_WORDS)).length,
-    dup: recs.filter(r=>state.dupSet.has(norm(r.question.en))).length,
-    bad_answer: recs.filter(r=>!(Number.isInteger(r.answer_index)&&r.answer_index>=0&&r.answer_index<=3)).length,
-  };
-  const labels = {unverified:'Unverified', missing_as:'Missing Assamese', short_exp:`Explanation < ${MIN_WORDS} words`, dup:'Duplicate questions', bad_answer:'Invalid answer index'};
-  $('#health').innerHTML = Object.entries(h).map(([k,v])=>
-    `<button data-issue="${k}"><span>${labels[k]}</span><span class="n ${v===0?'zero':'bad'}">${v}</span></button>`
-  ).join('');
+  const h=S.manifest?.health||{};
+  const labels={unverified:'Unverified',missing_as:'Missing Assamese',short_exp:`Explanation < ${MIN_WORDS} words`,dup:'Duplicate questions',bad_answer:'Invalid answer index'};
+  $('#health').innerHTML=Object.keys(labels).map(k=>{const v=h[k]||0;
+    return `<button data-issue="${k}"><span>${labels[k]}</span><span class="n ${v===0?'zero':'bad'}">${v}</span></button>`;}).join('');
 }
-
+function renderScopeBar(){
+  const s=S.scope,range=scopeRange();
+  const parts=[`<button class="crumb ${!s.topic?'active':''}" data-crumb="all">All</button>`];
+  if(s.topic)parts.push('<span class="crumb-sep">›</span>',`<button class="crumb ${!s.subtopic?'active':''}" data-crumb="topic">${esc(s.topic)}</button>`);
+  if(s.subtopic)parts.push('<span class="crumb-sep">›</span>',`<button class="crumb ${!s.subsubtopic?'active':''}" data-crumb="subtopic">${esc(s.subtopic)}</button>`);
+  if(s.subsubtopic)parts.push('<span class="crumb-sep">›</span>',`<button class="crumb active" data-crumb="subsubtopic">${esc(s.subsubtopic)}</button>`);
+  $('#scopeBar').innerHTML=parts.join('')+`<span class="scope-count">${range.count.toLocaleString()} questions</span>`;
+}
 function pickQuestion(r){
-  if (state.viewLang==='as') return `<p class="qtext as">${esc(r.question.as || '(Assamese missing)')}</p>`;
-  if (state.viewLang==='both'){
-    return `<p class="qtext">${esc(r.question.en || '(English missing)')}</p>` +
-           `<p class="qtext as" style="margin-top:3px;color:var(--muted)">${esc(r.question.as || '(Assamese missing)')}</p>`;
-  }
-  return `<p class="qtext">${esc(r.question.en || '(English missing)')}</p>`;
+  if(S.viewLang==='as')return`<p class="qtext as">${esc(r.question.as||'(Assamese missing)')}</p>`;
+  if(S.viewLang==='both')return`<p class="qtext">${esc(r.question.en||'(English missing)')}</p><p class="qtext as" style="margin-top:3px;color:var(--muted)">${esc(r.question.as||'(Assamese missing)')}</p>`;
+  return`<p class="qtext">${esc(r.question.en||'(English missing)')}</p>`;
 }
-
-function langBadges(r){
-  return Object.keys(r.question).map(l=>`<span class="badge">${l.toUpperCase()}</span>`).join('');
-}
-
 function renderResults(){
-  const start = (state.page-1)*state.pageSize;
-  const items = state.filtered.slice(start, start+state.pageSize);
-  const list = $('#list');
-  if (!state.filtered.length){
-    list.innerHTML = `<div class="empty"><h3>No questions match</h3><p>Try clearing filters or loading a data file.</p></div>`;
-  } else {
-    list.innerHTML = items.map(r=>`
+  const items=S.paged==='server'?S.results:S.results.slice((S.page-1)*S.pageSize,S.page*S.pageSize);
+  if(!items.length){
+    $('#list').innerHTML=`<div class="empty"><h3>No questions match</h3><p>Try a different category, clear filters, or scan more pages.</p></div>`;
+  }else{
+    $('#list').innerHTML=items.map(r=>`
       <article class="qcard" data-id="${esc(r.id)}">
         <div class="qcard-main">
           <div class="qcard-meta">
             <span class="badge id">${esc(r.id)}</span>
             <span class="badge ${esc(r.difficulty)}">${esc(r.difficulty)}</span>
             ${r.verified?'<span class="badge ok">✓ verified</span>':'<span class="badge warn">unverified</span>'}
-            ${langBadges(r)}
-            ${state.local.flagged.has(r.id)?'<span class="badge flag">⚑ flagged</span>':''}
-            ${state.local.bookmarked.has(r.id)?'<span class="badge book">★ bookmarked</span>':''}
+            ${Object.keys(r.question).map(l=>`<span class="badge">${l.toUpperCase()}</span>`).join('')}
+            ${S.local.flagged.has(r.id)?'<span class="badge flag">⚑ flagged</span>':''}
+            ${S.local.bookmarked.has(r.id)?'<span class="badge book">★</span>':''}
           </div>
           ${pickQuestion(r)}
-          <p class="qsub">${esc(r.topic)}${r.subtopic?' › '+esc(r.subtopic):''}</p>
+          <p class="qsub">${esc(r.topic||'')}${r.subtopic?' › '+esc(r.subtopic):''}${r.subsubtopic?' › '+esc(r.subsubtopic):''}</p>
         </div>
         <div class="qcard-actions">
           <button class="icon-btn" data-act="flag" title="Flag">⚑</button>
@@ -567,236 +677,183 @@ function renderResults(){
         </div>
       </article>`).join('');
   }
-  $('#resultsTitle').textContent = `${state.filtered.length.toLocaleString()} question${state.filtered.length===1?'':'s'}`;
+  const total=S.paged==='server'?S.resultTotal:S.results.length;
+  $('#resultsTitle').textContent=`${total.toLocaleString()} question${total===1?'':'s'}`;
+  const note=$('#scanNote');
+  if(S.scanInfo){note.textContent=`Scanned ${S.scanInfo.scanned.toLocaleString()} / ${S.scanInfo.total.toLocaleString()} pages${S.scanInfo.capped?' · capped':''}`;}
+  else note.textContent='';
   renderPagination();
 }
-
 function renderPagination(){
-  const pages = Math.max(1, Math.ceil(state.filtered.length / state.pageSize));
-  const p = state.page;
-  if (pages <= 1){ $('#pagination').innerHTML=''; return; }
-  const btn = (n,label,dis,active) => `<button data-page="${n}" ${dis?'disabled':''} class="${active?'active':''}">${label}</button>`;
-  let html = btn(p-1,'‹',p<=1,false);
-  const nums = new Set([1,pages,p,p-1,p+1].filter(n=>n>=1&&n<=pages));
-  let last=0;
-  [...nums].sort((a,b)=>a-b).forEach(n=>{
-    if (n-last>1) html += '<span class="muted" style="padding:0 4px">…</span>';
-    html += btn(n,n,false,n===p); last=n;
-  });
-  html += btn(p+1,'›',p>=pages,false);
-  $('#pagination').innerHTML = html;
+  const totalItems=S.paged==='server'?S.resultTotal:S.results.length;
+  const pages=Math.max(1,Math.ceil(totalItems/S.pageSize));
+  if(pages<=1){$('#pagination').innerHTML='';return;}
+  const p=S.page;
+  const btn=(n,label,dis,active)=>`<button data-page="${n}" ${dis?'disabled':''} class="${active?'active':''}">${label}</button>`;
+  let html=btn(p-1,'‹',p<=1,false);
+  const nums=new Set([1,pages,p,p-1,p+1].filter(n=>n>=1&&n<=pages));let last=0;
+  [...nums].sort((a,b)=>a-b).forEach(n=>{if(n-last>1)html+='<span class="muted" style="padding:0 4px">…</span>';html+=btn(n,n,false,n===p);last=n;});
+  html+=btn(p+1,'›',p>=pages,false);
+  $('#pagination').innerHTML=html;
 }
 
+/* modal */
 function openModal(id){
-  const r = state.raw.find(x=>x.id===id);
-  if (!r) return;
-  const langBlock = (lang, label) => {
-    if (!r.question[lang]) return '';
-    const opts = r.options[lang] || [];
-    return `<div class="lang-block">
-      <h4>${label}</h4>
+  const r=S.results.find(x=>x.id===id);if(!r)return;
+  const block=(lang,label)=>{
+    if(!r.question[lang])return'';
+    const opts=r.options[lang]||[];
+    return `<div class="lang-block"><h4>${label}</h4>
       <p style="margin:0 0 8px;font-weight:600">${esc(r.question[lang])}</p>
       ${opts.map((o,i)=>`<div class="opt ${i===r.answer_index?'correct':''}"><span class="letter">${'ABCD'[i]}</span><span>${esc(o)}</span></div>`).join('')}
-      <div class="explain"><b>Explanation:</b> ${esc(r.explanation[lang]||'—')}</div>
-    </div>`;
+      <div class="explain"><b>Explanation:</b> ${esc(r.explanation[lang]||'—')}</div></div>`;
   };
-  $('#modalCard').innerHTML = `
-    <div class="modal-head">
-      <div>
-        <h2>${esc(r.id)}</h2>
-        <div class="qcard-meta" style="margin-top:6px">
-          <span class="badge ${esc(r.difficulty)}">${esc(r.difficulty)}</span>
-          ${r.verified?'<span class="badge ok">✓ verified</span>':'<span class="badge warn">unverified</span>'}
-          <span class="badge">${esc(r.topic)}</span>
-          ${r.subtopic?`<span class="badge">${esc(r.subtopic)}</span>`:''}
-          <span class="badge">${esc(r.period)}</span>
-        </div>
-      </div>
-      <button class="icon-btn modal-close" id="modalClose">✕</button>
-    </div>
-    ${langBlock('en','English')}
-    ${langBlock('as','অসমীয়া')}
-    <div class="kv">
-      <span class="badge">Answer index: ${r.answer_index}</span>
-      ${r.source?`<span class="badge">Source: ${esc(r.source)}</span>`:''}
-    </div>
+  $('#modalCard').innerHTML=`
+    <div class="modal-head"><div><h2>${esc(r.id)}</h2>
+      <div class="qcard-meta" style="margin-top:6px">
+        <span class="badge ${esc(r.difficulty)}">${esc(r.difficulty)}</span>
+        ${r.verified?'<span class="badge ok">✓ verified</span>':'<span class="badge warn">unverified</span>'}
+        <span class="badge">${esc(r.topic||'')}</span>
+        ${r.subtopic?`<span class="badge">${esc(r.subtopic)}</span>`:''}
+        ${r.period?`<span class="badge">${esc(r.period)}</span>`:''}
+      </div></div>
+      <button class="icon-btn modal-close" id="modalClose">✕</button></div>
+    ${block('en','English')}${block('as','অসমীয়া')}
+    <div class="kv"><span class="badge">Answer index: ${r.answer_index}</span>${r.source?`<span class="badge">Source: ${esc(r.source)}</span>`:''}</div>
     <div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap">
-      <button class="btn" id="modalFlag">${state.local.flagged.has(r.id)?'Unflag':'⚑ Flag'}</button>
-      <button class="btn" id="modalBook">${state.local.bookmarked.has(r.id)?'★ Unbookmark':'★ Bookmark'}</button>
+      <button class="btn" id="modalFlag">${S.local.flagged.has(r.id)?'Unflag':'⚑ Flag'}</button>
+      <button class="btn" id="modalBook">${S.local.bookmarked.has(r.id)?'★ Unbookmark':'★ Bookmark'}</button>
       <button class="btn" id="modalCopy">Copy JSON</button>
     </div>`;
   $('#modal').classList.add('show');
-  $('#modalClose').onclick = closeModal;
-  $('#modalFlag').onclick = ()=>{ toggleSet(state.local.flagged, r.id); saveLocal(); openModal(id); applyFilters(); };
-  $('#modalBook').onclick = ()=>{ toggleSet(state.local.bookmarked, r.id); saveLocal(); openModal(id); applyFilters(); };
-  $('#modalCopy').onclick = async ()=>{ try{ await navigator.clipboard.writeText(JSON.stringify(r,null,2)); toast('Copied JSON'); }catch{ toast('Copy failed'); } };
+  $('#modalClose').onclick=closeModal;
+  $('#modalFlag').onclick=()=>{toggleSet(S.local.flagged,r.id);saveLocal();openModal(id);refresh();};
+  $('#modalBook').onclick=()=>{toggleSet(S.local.bookmarked,r.id);saveLocal();openModal(id);refresh();};
+  $('#modalCopy').onclick=async()=>{try{await navigator.clipboard.writeText(JSON.stringify(r,null,2));toast('Copied JSON');}catch{toast('Copy failed');}};
 }
-function closeModal(){ $('#modal').classList.remove('show'); }
-function toggleSet(set, id){ set.has(id) ? set.delete(id) : set.add(id); }
+function closeModal(){$('#modal').classList.remove('show');}
+function toggleSet(set,id){set.has(id)?set.delete(id):set.add(id);}
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');
+  clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('show'),2200);}
 
-function toast(msg){
-  const t = $('#toast'); t.textContent = msg; t.classList.add('show');
-  clearTimeout(toast._t); toast._t = setTimeout(()=>t.classList.remove('show'), 2200);
-}
-
-/* Export */
-function csvCell(v){ const s = String(v==null?'':v); return /[",\n]/.test(s) ? '"'+s.replace(/"/g,'""')+'"' : s; }
+/* export */
+function csvCell(v){const s=String(v==null?'':v);return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;}
 function flatten(r){
-  const row = {id:r.id, subject:r.subject, topic:r.topic, subtopic:r.subtopic||'', period:r.period,
-    difficulty:r.difficulty, answer_index:r.answer_index, verified:r.verified, source:r.source||''};
-  ['en','as'].forEach(l=>{
-    if(!r.question[l]) return;
-    row['question_'+l]=r.question[l];
+  const row={id:r.id,subject:r.subject,topic:r.topic,subtopic:r.subtopic||'',subsubtopic:r.subsubtopic||'',
+    period:r.period,difficulty:r.difficulty,answer_index:r.answer_index,verified:r.verified,source:r.source||''};
+  ['en','as'].forEach(l=>{if(!r.question[l])return;row['question_'+l]=r.question[l];
     (r.options[l]||[]).forEach((o,i)=>row['option_'+'abcd'[i]+'_'+l]=o);
-    row['answer_'+l]=(r.options[l]||[])[r.answer_index]||'';
-    row['explanation_'+l]=r.explanation[l]||'';
-  });
+    row['answer_'+l]=(r.options[l]||[])[r.answer_index]||'';row['explanation_'+l]=r.explanation[l]||'';});
   return row;
 }
 function exportData(format){
-  const recs = state.filtered.length ? state.filtered : state.raw;
-  if (!recs.length){ toast('Nothing to export'); return; }
-  let blob, name;
-  if (format==='csv'){
-    const rows = recs.map(flatten);
-    const cols = [...new Set(rows.flatMap(Object.keys))];
-    const csv = [cols.join(','), ...rows.map(r=>cols.map(c=>csvCell(r[c])).join(','))].join('\n');
-    blob = new Blob(['\ufeff'+csv], {type:'text/csv;charset=utf-8'});
-    name = 'assam_history.csv';
-  } else if (format==='jsonl'){
-    blob = new Blob([recs.map(r=>JSON.stringify(r)).join('\n')+'\n'], {type:'application/jsonl'});
-    name = 'assam_history.jsonl';
-  } else {
-    blob = new Blob([JSON.stringify(recs,null,2)], {type:'application/json'});
-    name = 'assam_history.json';
+  const recs=S.results;if(!recs.length){toast('Nothing to export');return;}
+  let blob,name;
+  if(format==='csv'){
+    const rows=recs.map(flatten),cols=[...new Set(rows.flatMap(Object.keys))];
+    const csv=[cols.join(','),...rows.map(r=>cols.map(c=>csvCell(r[c])).join(','))].join('\n');
+    blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'});name='assam_history.csv';
+  }else if(format==='jsonl'){
+    blob=new Blob([recs.map(r=>JSON.stringify(r)).join('\n')+'\n'],{type:'application/jsonl'});name='assam_history.jsonl';
+  }else{
+    blob=new Blob([JSON.stringify(recs,null,2)],{type:'application/json'});name='assam_history.json';
   }
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob); a.download = name; a.click();
-  setTimeout(()=>URL.revokeObjectURL(a.href), 1000);
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
   toast(`Exported ${recs.length} questions as ${format.toUpperCase()}`);
 }
 
-/* Live tracking */
-async function pollStats(){
-  if (!state.live || !state.sourceUrl) return;
-  try {
-    const res = await fetch('data/stats.json?t='+Date.now(), {cache:'no-store'});
-    if (!res.ok) return;
-    const s = await res.json();
-    if (!state.lastStats || s.total !== state.lastStats.total || s.updated !== state.lastStats.updated){
-      state.lastStats = s;
-      const text = await fetchText(state.sourceUrl);
-      setData(parseData(text), state.sourceUrl, {keepFilters:true});
-      $('#lastUpdated').textContent = 'updated ' + new Date(s.updated).toLocaleString();
-    }
-  } catch {}
+/* live */
+async function poll(){
+  if(S.mode!=='remote'||!S.manifest)return;
+  try{const m=await fetchJSON('data/manifest.json');
+    if(m.updated!==S.manifest.updated){S.manifest=m;S.chunkCache.clear();afterManifest();toast('Data updated');}}catch{}
 }
 
-/* Wiring */
+/* wiring */
 function init(){
   loadLocal();
-  $('#themeBtn').textContent = document.documentElement.dataset.theme === 'dark' ? '☀️' : '🌙';
+  const savedTheme=localStorage.getItem('assam-db-theme');
+  if(savedTheme){document.documentElement.dataset.theme=savedTheme;}
+  else if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches){document.documentElement.dataset.theme='dark';}
+  $('#themeBtn').textContent=document.documentElement.dataset.theme==='dark'?'☀️':'🌙';
 
-  $('#search').addEventListener('input', e=>{ state.filters.q=e.target.value.trim(); applyFilters(); });
-  $('#topicSel').addEventListener('change', e=>{ state.filters.topic=e.target.value; state.filters.subtopic=''; fillSubtopicOptions(); applyFilters(); });
-  $('#subtopicSel').addEventListener('change', e=>{ state.filters.subtopic=e.target.value; applyFilters(); });
-  $('#diffSel').addEventListener('change', e=>{ state.filters.difficulty=e.target.value; applyFilters(); });
-  $('#langSel').addEventListener('change', e=>{ state.filters.lang=e.target.value; applyFilters(); });
-  $('#verifiedOnly').addEventListener('change', e=>{ state.filters.verified=e.target.checked; applyFilters(); });
-  $('#flaggedOnly').addEventListener('change', e=>{ state.filters.flagged=e.target.checked; applyFilters(); });
-  $('#bookmarkedOnly').addEventListener('change', e=>{ state.filters.bookmarked=e.target.checked; applyFilters(); });
-  $('#resetBtn').addEventListener('click', ()=>{ resetFilterState(); applyFilters(); });
-  $('#sortSel').addEventListener('change', e=>{ state.sort=e.target.value; applyFilters(); });
-  $('#pageSizeSel').addEventListener('change', e=>{ state.pageSize=+e.target.value; state.page=1; renderResults(); });
+  let qTimer;
+  $('#search').addEventListener('input',e=>{clearTimeout(qTimer);const v=e.target.value.trim();qTimer=setTimeout(()=>{S.filters.q=v;refresh();},300);});
+  $('#diffSel').addEventListener('change',e=>{S.filters.difficulty=e.target.value;refresh();});
+  $('#langSel').addEventListener('change',e=>{S.filters.lang=e.target.value;refresh();});
+  $('#verifiedOnly').addEventListener('change',e=>{S.filters.verified=e.target.checked;refresh();});
+  $('#flaggedOnly').addEventListener('change',e=>{S.filters.flagged=e.target.checked;refresh();});
+  $('#bookmarkedOnly').addEventListener('change',e=>{S.filters.bookmarked=e.target.checked;refresh();});
+  $('#resetBtn').addEventListener('click',()=>{
+    S.filters={q:'',difficulty:'',lang:'',verified:false,flagged:false,bookmarked:false,issue:''};
+    $('#search').value='';$('#diffSel').value='';$('#langSel').value='';
+    $('#verifiedOnly').checked=false;$('#flaggedOnly').checked=false;$('#bookmarkedOnly').checked=false;
+    refresh();
+  });
+  $('#pageSizeSel').addEventListener('change',e=>{S.pageSize=+e.target.value;S.page=1;
+    if(isBrowseMode())renderBrowse(S.reqId);else renderResults();});
 
-  $('#langSeg').addEventListener('click', e=>{
-    const b = e.target.closest('button[data-lang]'); if(!b) return;
-    state.viewLang = b.dataset.lang;
-    $$('#langSeg button').forEach(x=>x.classList.toggle('active', x===b));
-    renderResults();
+  $('#langSeg').addEventListener('click',e=>{const b=e.target.closest('button[data-lang]');if(!b)return;
+    S.viewLang=b.dataset.lang;$$('#langSeg button').forEach(x=>x.classList.toggle('active',x===b));renderResults();});
+  $('#themeBtn').addEventListener('click',()=>{
+    const dark=document.documentElement.dataset.theme==='dark';
+    document.documentElement.dataset.theme=dark?'light':'dark';
+    $('#themeBtn').textContent=dark?'🌙':'☀️';
+    localStorage.setItem('assam-db-theme',dark?'light':'dark');
   });
 
-  $('#themeBtn').addEventListener('click', ()=>{
-    const dark = document.documentElement.dataset.theme === 'dark';
-    document.documentElement.dataset.theme = dark ? 'light' : 'dark';
-    $('#themeBtn').textContent = dark ? '🌙' : '☀️';
-    localStorage.setItem('assam-db-theme', dark ? 'light' : 'dark');
-  });
-  const savedTheme = localStorage.getItem('assam-db-theme');
-  if (savedTheme){ document.documentElement.dataset.theme = savedTheme; $('#themeBtn').textContent = savedTheme==='dark'?'☀️':'🌙'; }
-  else if (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches){
-    document.documentElement.dataset.theme='dark'; $('#themeBtn').textContent='☀️';
-  }
+  $('#exportBtn').addEventListener('click',e=>{e.stopPropagation();$('#exportMenu').classList.toggle('open');});
+  $('#exportMenu').addEventListener('click',e=>{const b=e.target.closest('button[data-format]');if(!b)return;
+    exportData(b.dataset.format);$('#exportMenu').classList.remove('open');});
+  document.addEventListener('click',()=>$('#exportMenu').classList.remove('open'));
 
-  $('#exportBtn').addEventListener('click', e=>{ e.stopPropagation(); $('#exportMenu').classList.toggle('open'); });
-  $('#exportMenu').addEventListener('click', e=>{
-    const b = e.target.closest('button[data-format]'); if(!b) return;
-    exportData(b.dataset.format); $('#exportMenu').classList.remove('open');
-  });
-  document.addEventListener('click', ()=> $('#exportMenu').classList.remove('open'));
+  $('#fileInput').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;
+    try{useMemory(parseData(await f.text()));toast('Loaded '+S.manifest.total+' questions');}catch{toast('Could not read file');}});
 
-  $('#fileInput').addEventListener('change', async e=>{
-    const file = e.target.files[0]; if(!file) return;
-    try {
-      const text = await file.text();
-      setData(parseData(text), null);
-      toast('Loaded ' + state.raw.length + ' questions');
-    } catch(err){ toast('Could not read file'); }
+  $('#tree').addEventListener('click',e=>{
+    const tg=e.target.closest('.tree-toggle');
+    if(tg){const k=tg.dataset.key;if(!k)return;S.expanded.has(k)?S.expanded.delete(k):S.expanded.add(k);renderTree();return;}
+    const b=e.target.closest('.tree-name');if(!b)return;
+    S.scope={topic:b.dataset.topic||'',subtopic:b.dataset.subtopic||'',subsubtopic:b.dataset.subsubtopic||''};
+    if(S.scope.topic)S.expanded.add('t:'+S.scope.topic);
+    if(S.scope.subtopic)S.expanded.add('s:'+S.scope.topic+'|'+S.scope.subtopic);
+    renderTree();renderScopeBar();refresh();
   });
-
-  $('#topicTree').addEventListener('click', e=>{
-    const b = e.target.closest('button[data-topic]'); if(!b) return;
-    const t = b.dataset.topic;
-    $('#topicSel').value = state.filters.topic === t ? '' : t;
-    state.filters.topic = $('#topicSel').value;
-    state.filters.subtopic=''; fillSubtopicOptions(); applyFilters();
-    $$('#topicTree button').forEach(x=>x.classList.toggle('active', x.dataset.topic===state.filters.topic));
+  $('#scopeBar').addEventListener('click',e=>{
+    const b=e.target.closest('.crumb');if(!b)return;const c=b.dataset.crumb;
+    if(c==='all')S.scope={topic:'',subtopic:'',subsubtopic:''};
+    if(c==='topic')S.scope={topic:S.scope.topic,subtopic:'',subsubtopic:''};
+    if(c==='subtopic')S.scope={topic:S.scope.topic,subtopic:S.scope.subtopic,subsubtopic:''};
+    renderTree();renderScopeBar();refresh();
   });
-
-  $('#health').addEventListener('click', e=>{
-    const b = e.target.closest('button[data-issue]'); if(!b) return;
-    const issue = b.dataset.issue;
-    state.filters.issue = state.filters.issue === issue ? '' : issue;
-    applyFilters();
-  });
-
-  $('#list').addEventListener('click', e=>{
-    const card = e.target.closest('.qcard'); if(!card) return;
-    const id = card.dataset.id;
-    const act = e.target.closest('button[data-act]')?.dataset.act;
-    if (act==='flag'){ toggleSet(state.local.flagged,id); saveLocal(); applyFilters(); return; }
-    if (act==='book'){ toggleSet(state.local.bookmarked,id); saveLocal(); applyFilters(); return; }
+  $('#health').addEventListener('click',e=>{const b=e.target.closest('button[data-issue]');if(!b)return;
+    const issue=b.dataset.issue;S.filters.issue=S.filters.issue===issue?'':issue;refresh();});
+  $('#list').addEventListener('click',e=>{
+    const card=e.target.closest('.qcard');if(!card)return;
+    const id=card.dataset.id,act=e.target.closest('button[data-act]')?.dataset.act;
+    if(act==='flag'){toggleSet(S.local.flagged,id);saveLocal();refresh();return;}
+    if(act==='book'){toggleSet(S.local.bookmarked,id);saveLocal();refresh();return;}
     openModal(id);
   });
-  $('#pagination').addEventListener('click', e=>{
-    const b = e.target.closest('button[data-page]'); if(!b || b.disabled) return;
-    state.page = +b.dataset.page; renderResults(); window.scrollTo({top:0,behavior:'smooth'});
+  $('#pagination').addEventListener('click',e=>{
+    const b=e.target.closest('button[data-page]');if(!b||b.disabled)return;
+    S.page=+b.dataset.page;
+    if(isBrowseMode())renderBrowse(S.reqId);else renderResults();
+    window.scrollTo({top:0,behavior:'smooth'});
   });
-  $('#modal').addEventListener('click', e=>{ if(e.target.id==='modal') closeModal(); });
-  document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeModal(); });
+  $('#scanMore').addEventListener('click',()=>{S.scanCap+=SCAN_STEP;runQuery(S.reqId);});
+  $('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
 
-  $('#menuBtn').addEventListener('click', ()=>{ $('#sidebar').classList.toggle('open'); $('#overlay').classList.toggle('show'); });
-  $('#overlay').addEventListener('click', ()=>{ $('#sidebar').classList.remove('open'); $('#overlay').classList.remove('show'); });
+  $('#menuBtn').addEventListener('click',()=>{$('#sidebar').classList.toggle('open');$('#overlay').classList.toggle('show');});
+  $('#overlay').addEventListener('click',()=>{$('#sidebar').classList.remove('open');$('#overlay').classList.remove('show');});
 
-  setInterval(()=>{ $('#clock').textContent = new Date().toLocaleTimeString(); }, 1000);
-  $('#clock').textContent = new Date().toLocaleTimeString();
-  setInterval(pollStats, 10000);
-
+  setInterval(()=>{$('#clock').textContent=new Date().toLocaleTimeString();},1000);
+  $('#clock').textContent=new Date().toLocaleTimeString();
+  setInterval(poll,15000);
   boot();
 }
-
-async function boot(){
-  for (const url of SOURCES){
-    try {
-      const text = await fetchText(url);
-      const recs = parseData(text);
-      if (recs.length){ setData(recs, url); return; }
-    } catch {}
-  }
-  setData([], null);
-  $('#list').innerHTML = `<div class="empty"><h3>No data file found</h3><p>Run <code>python -m http.server</code> from the repo root, or click <b>Open data</b> and choose a JSON/JSONL file.</p></div>`;
-}
-
 init();
 </script>
 </body>

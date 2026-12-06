@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "updated": "2026-12-06T22:27:50.071128+00:00",
+  "total": 6,
+  "verified": 6,
+  "chunk_size": 500,
+  "total_pages": 1,
+  "languages": [
+    "as",
+    "en"
+  ],
+  "counts": {
+    "difficulty": {
+      "easy": 2,
+      "medium": 2,
+      "hard": 2
+    },
+    "language": {
+      "as": 6,
+      "en": 6
+    },
+    "period": {
+      "Medieval": 6
+    }
+  },
+  "health": {
+    "unverified": 0,
+    "missing_as": 0,
+    "short_exp": 0,
+    "bad_answer": 0,
+    "dup": 0
+  },
+  "avg_words": 46.2,
+  "topics": 1,
+  "subtopics": 2,
+  "tree": [
+    {
+      "name": "Ahom Kingdom",
+      "count": 6,
+      "verified": 6,
+      "first_page": 0,
+      "first_index": 0,
+      "subtopics": [
+        {
+          "name": "Battle of Saraighat",
+          "count": 3,
+          "verified": 3,
+          "first_page": 0,
+          "first_index": 0,
+          "subsubtopics": [],
+          "subtopics": []
+        },
+        {
+          "name": "Foundation by Sukaphaa and early expansion",
+          "count": 3,
+          "verified": 3,
+          "first_page": 0,
+          "first_index": 3,
+          "subsubtopics": [],
+          "subtopics": []
+        }
+      ]
+    }
+  ],
+  "duplicate_ids": [],
+  "search_index": true
+}

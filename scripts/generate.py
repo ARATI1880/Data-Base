@@ -146,6 +146,19 @@ def distribute(total: int, n: int) -> list[int]:
     return [base + (1 if i < rem else 0) for i in range(n)]
 
 
+def write_stats(path: Path | None, calls: int, written: int, dropped: int,
+                quota_exhausted: bool = False) -> None:
+    if path is None:
+        return
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({
+        "calls": calls,
+        "written": written,
+        "dropped": dropped,
+        "quota_exhausted": quota_exhausted,
+    }) + "\n", encoding="utf-8")
+
+
 def call_model(client, model: str, prompt: str, attempts: int = 6) -> list | None:
     from google.genai import types
     from gemini_retry import generate_json
@@ -162,6 +175,9 @@ def call_model(client, model: str, prompt: str, attempts: int = 6) -> list | Non
         )
         return batch if isinstance(batch, list) else None
     except Exception as exc:  # noqa: BLE001
+        from gemini_retry import QuotaExhausted
+        if isinstance(exc, QuotaExhausted):
+            raise
         print(f"  [skip] {str(exc)[:90]}")
         return None
 
@@ -175,6 +191,8 @@ def main() -> int:
     parser.add_argument("--sleep", type=float, default=1.0)
     parser.add_argument("--max-calls", type=int, default=0,
                         help="stop after N API calls (0 = no limit)")
+    parser.add_argument("--stats", type=Path, default=None,
+                        help="write JSON run stats here")
     parser.add_argument("--dry-run", action="store_true",
                         help="print quotas and exit without calling the API")
     args = parser.parse_args()
@@ -213,8 +231,11 @@ def main() -> int:
     done = sum(counts.values())
     print(f"resuming: {done} records already present")
 
+    from gemini_retry import QuotaExhausted
+
     calls = 0
     written = dropped = 0
+    quota_exhausted = False
     with args.out.open("a", encoding="utf-8") as fh:
         for topic, sub, period, quota in quotas:
             need = quota - counts.get(f"{topic}||{sub}", 0)
@@ -222,6 +243,7 @@ def main() -> int:
                 if args.max_calls and calls >= args.max_calls:
                     print(f"reached --max-calls={args.max_calls}, stopping")
                     fh.flush()
+                    write_stats(args.stats, calls, written, dropped, quota_exhausted)
                     print(f"\nDone. wrote {written}, dropped {dropped}.")
                     return 0
 
@@ -231,7 +253,12 @@ def main() -> int:
                     min_words=min_words + 5, language=language,
                 )
                 calls += 1
-                batch = call_model(client, model, prompt)
+                try:
+                    batch = call_model(client, model, prompt)
+                except QuotaExhausted:
+                    print("  daily quota exhausted, stopping")
+                    quota_exhausted = True
+                    break
                 if batch is None:
                     print(f"  [skip] {sub}: no response")
                     time.sleep(args.sleep * 3)
@@ -261,7 +288,10 @@ def main() -> int:
                 print(f"  {topic} / {sub}: +{accepted} (need {max(need, 0)}) "
                       f"| total {done + written}")
                 time.sleep(args.sleep)
+            if quota_exhausted:
+                break
 
+    write_stats(args.stats, calls, written, dropped, quota_exhausted)
     print(f"\nDone. wrote {written}, dropped {dropped}, calls {calls}.")
     return 0
 

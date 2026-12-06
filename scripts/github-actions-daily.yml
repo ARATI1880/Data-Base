@@ -1,0 +1,49 @@
+name: Daily question generation
+
+on:
+  schedule:
+    # 08:15 UTC = 00:15 Pacific = 13:45 IST, just after the daily quota reset
+    - cron: "15 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-generation
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DAILY_REQUESTS: "500"
+        run: bash scripts/run_daily.sh
+
+      - name: Commit data
+        run: |
+          git config user.name "openhands"
+          git config user.email "openhands@all-hands.dev"
+          git add data/generated.jsonl data/verification.jsonl data/bilingual.jsonl \
+                  data/assam_history.json data/manifest.json data/chunks data/search \
+                  data/config.json data/stats.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "no changes"
+            exit 0
+          fi
+          git commit -m "Daily generation $(date -u +%F)"
+          git push

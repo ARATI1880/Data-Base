@@ -9,6 +9,20 @@ import re
 import time
 
 
+class QuotaExhausted(Exception):
+    """Raised when the daily request quota is exhausted."""
+
+
+def is_daily_quota(exc: Exception) -> bool:
+    text = str(exc).lower()
+    return (
+        "requests per day" in text
+        or "perday" in text
+        or "per day" in text
+        or ("quota" in text and "day" in text)
+    )
+
+
 def retry_delay(exc: Exception) -> int | None:
     text = str(exc)
     m = re.search(r"retryDelay['\"]?\s*[:=]\s*['\"]?(\d+)", text)
@@ -31,6 +45,8 @@ def generate_json(client, model, contents, config, attempts: int = 6,
             )
             return json.loads(resp.text)
         except Exception as exc:  # noqa: BLE001
+            if is_daily_quota(exc):
+                raise QuotaExhausted(str(exc)) from exc
             last = exc
             delay = retry_delay(exc)
             if delay is None:

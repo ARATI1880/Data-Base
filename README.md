@@ -50,13 +50,60 @@ Every record has 4 options, one correct answer, and an explanation of at least
 schema/question.schema.json   bilingual JSON Schema
 data/plan.json                20,000 target + quotas + languages
 scripts/generate.py           English generation (plan-driven, resumable)
-scripts/verify.py             independent re-solve to catch wrong keys
-scripts/translate.py          add Assamese (resumable)
+scripts/verify.py             batched independent re-solve to catch wrong keys
+scripts/translate.py          batched Assamese translation (resumable)
 scripts/build.py              merge shards -> validated JSON + stats
 scripts/validate.py           rule checker (per language)
 scripts/export.py             export to CSV / SQLite / JSONL
+scripts/pipeline.py           quota-aware daily pipeline
+scripts/run_daily.sh          one-shot wrapper for cron / GitHub Actions
+scripts/github-actions-daily.yml   workflow template (copy to .github/workflows/)
 data/sample.json              two valid bilingual records
 ```
+
+## Daily automation (quota-aware)
+
+`scripts/pipeline.py` runs **generate -> verify -> translate -> build -> index**
+and tracks API calls in `data/pipeline_state.json` against a daily limit.
+
+- `--once` runs until the daily budget is used (for cron / GitHub Actions).
+- `--loop` keeps running: when the quota is exhausted it sleeps until the next
+  Pacific-midnight reset and starts again.
+- Each stage gets a share of the budget (default 20% generate, 40% verify,
+  40% translate). Every stage is batched: 25 questions per generation request,
+  20 per verification request, 15 per translation request.
+- Everything is resumable: JSONL files are appended, so a crash or restart
+  continues where it stopped.
+
+```bash
+# show the plan without calling the API
+python scripts/pipeline.py --dry-run
+
+# one day, stop at 500 requests
+python scripts/pipeline.py --once --daily-requests 500
+
+# always-on machine: work, sleep until reset, repeat
+python scripts/pipeline.py --loop --daily-requests 500
+```
+
+### Cron
+
+```cron
+15 13 * * * cd /path/to/Data-Base && bash scripts/run_daily.sh >> data/cron.log 2>&1
+```
+
+13:15 IST = 00:15 Pacific, just after the quota reset.
+
+### GitHub Actions
+
+`scripts/github-actions-daily.yml` runs every day at 08:15 UTC (13:45 IST),
+runs the pipeline, commits the new data and pushes.
+
+To enable it, copy the file to `.github/workflows/daily.yml` (GitHub UI or a
+token with `workflow` scope), then add `GEMINI_API_KEY` under
+Settings -> Secrets and variables -> Actions.
+
+GitHub pauses scheduled workflows after 60 days without repository activity.
 
 ## Dashboard (data manager preview)
 

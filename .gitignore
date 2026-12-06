@@ -2,7 +2,9 @@
 __pycache__/
 *.pyc
 .venv/
-data/generated.jsonl
 data/*.tmp
 data/export/
+data/pipeline.log
+data/pipeline_state.json
+data/.pipeline_stats/
 .openhands/

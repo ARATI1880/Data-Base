@@ -116,21 +116,24 @@ def allocate(remaining: int, shares: dict[str, float]) -> dict[str, int]:
     active = {k: v for k, v in shares.items() if v > 0}
     if not active or remaining <= 0:
         return {k: 0 for k in shares}
-    total = sum(active.values())
     out = {k: 0 for k in shares}
-    left = remaining
-    keys = list(active)
-    for i, key in enumerate(keys):
-        if i == len(keys) - 1:
-            out[key] = left
-        else:
-            value = int(remaining * active[key] / total)
-            out[key] = value
-            left -= value
-    for key in keys:
-        if out[key] == 0 and remaining >= len(keys):
+    if remaining < len(active):
+        for key in sorted(active, key=lambda k: active[k], reverse=True)[:remaining]:
             out[key] = 1
-            left -= 1
+        return out
+
+    total = sum(active.values())
+    left = remaining
+    for key, share in active.items():
+        value = int(remaining * share / total)
+        out[key] = value
+        left -= value
+    order = sorted(active, key=lambda k: (remaining * active[k] / total) - out[k], reverse=True)
+    i = 0
+    while left > 0:
+        out[order[i % len(order)]] += 1
+        left -= 1
+        i += 1
     return out
 
 

@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "updated": "2026-12-06T22:34:16.425026+00:00",
-  "total": 6,
+  "updated": "2026-12-06T23:05:20.951693+00:00",
+  "total": 16,
   "verified": 6,
   "chunk_size": 500,
   "total_pages": 1,
@@ -11,58 +11,110 @@
   ],
   "counts": {
     "difficulty": {
-      "easy": 2,
-      "medium": 2,
-      "hard": 2
+      "hard": 9,
+      "medium": 4,
+      "easy": 3
     },
     "language": {
       "as": 6,
-      "en": 6
+      "en": 16
     },
     "period": {
-      "Medieval": 6
+      "Medieval": 12,
+      "Modern": 3,
+      "Contemporary": 1
     }
   },
   "health": {
-    "unverified": 0,
-    "missing_as": 0,
-    "short_exp": 0,
+    "unverified": 10,
+    "missing_as": 10,
+    "short_exp": 10,
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 46.2,
+  "avg_words": 44.2,
   "subjects_count": 1,
-  "topics": 1,
-  "subtopics": 2,
+  "topics": 3,
+  "subtopics": 6,
   "subjects": [
     {
       "name": "Assam History",
-      "count": 6,
+      "count": 16,
       "verified": 6,
       "first_page": 0,
       "first_index": 0,
       "topics": [
         {
           "name": "Ahom Kingdom",
-          "count": 6,
+          "count": 12,
           "verified": 6,
           "first_page": 0,
           "first_index": 0,
           "subtopics": [
             {
-              "name": "Battle of Saraighat",
-              "count": 3,
-              "verified": 3,
+              "name": "Ahom administration and the Paik system",
+              "count": 2,
+              "verified": 0,
               "first_page": 0,
               "first_index": 0,
               "subsubtopics": []
             },
             {
-              "name": "Foundation by Sukaphaa and early expansion",
+              "name": "Ahom-Mughal conflicts and the Battle of Saraighat",
+              "count": 2,
+              "verified": 0,
+              "first_page": 0,
+              "first_index": 2,
+              "subsubtopics": []
+            },
+            {
+              "name": "Battle of Saraighat",
               "count": 3,
               "verified": 3,
               "first_page": 0,
-              "first_index": 3,
+              "first_index": 4,
+              "subsubtopics": []
+            },
+            {
+              "name": "Foundation by Sukaphaa and early expansion",
+              "count": 5,
+              "verified": 3,
+              "first_page": 0,
+              "first_index": 7,
+              "subsubtopics": []
+            }
+          ]
+        },
+        {
+          "name": "Modern Assam and British Rule",
+          "count": 3,
+          "verified": 0,
+          "first_page": 0,
+          "first_index": 12,
+          "subtopics": [
+            {
+              "name": "Burmese invasion and the Treaty of Yandabo",
+              "count": 3,
+              "verified": 0,
+              "first_page": 0,
+              "first_index": 12,
+              "subsubtopics": []
+            }
+          ]
+        },
+        {
+          "name": "Post-Independence Assam",
+          "count": 1,
+          "verified": 0,
+          "first_page": 0,
+          "first_index": 15,
+          "subtopics": [
+            {
+              "name": "Assam Movement and the Assam Accord of 1985",
+              "count": 1,
+              "verified": 0,
+              "first_page": 0,
+              "first_index": 15,
               "subsubtopics": []
             }
           ]

@@ -1,17 +1,19 @@
 {
-  "total": 6,
+  "total": 16,
   "verified": 6,
-  "updated": "2026-12-06T22:14:52.553326+00:00",
+  "updated": "2026-12-06T23:05:20.916834+00:00",
   "by_topic": {
-    "Ahom Kingdom": 6
+    "Ahom Kingdom": 12,
+    "Modern Assam and British Rule": 3,
+    "Post-Independence Assam": 1
   },
   "by_difficulty": {
-    "easy": 2,
-    "medium": 2,
-    "hard": 2
+    "easy": 3,
+    "medium": 4,
+    "hard": 9
   },
   "by_language": {
     "as": 6,
-    "en": 6
+    "en": 16
   }
 }

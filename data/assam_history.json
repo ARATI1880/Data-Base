@@ -220,5 +220,285 @@
     },
     "source": "Mughal-Ahom Conflicts",
     "verified": true
+  },
+  {
+    "id": "AS-HIS-000007",
+    "subject": "Assam History",
+    "topic": "Ahom Kingdom",
+    "subtopic": "Foundation by Sukaphaa and early expansion",
+    "period": "Medieval",
+    "difficulty": "hard",
+    "languages": [
+      "en"
+    ],
+    "question": {
+      "en": "What is the Ahom kingdom?"
+    },
+    "options": {
+      "en": [
+        "a labour system used by the Ahom administration",
+        "signed in 1826 and ended the First Anglo-Burmese War",
+        "fought in 1671 between the Ahom army led by Lachit Borphukan and the Mughal forces",
+        "founded by Sukaphaa in 1228 CE in the Brahmaputra valley"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The Ahom kingdom was founded by Sukaphaa in 1228 CE in the Brahmaputra valley. This point belongs to the topic Ahom Kingdom, specifically Foundation by Sukaphaa and early expansion, and it forms part of the wider history of Assam."
+    },
+    "source": "The Ahom kingdom was founded by Sukaphaa in 1228 CE in the Brahmaputra valley.",
+    "verified": false
+  },
+  {
+    "id": "AS-HIS-000008",
+    "subject": "Assam History",
+    "topic": "Ahom Kingdom",
+    "subtopic": "Foundation by Sukaphaa and early expansion",
+    "period": "Medieval",
+    "difficulty": "hard",
+    "languages": [
+      "en"
+    ],
+    "question": {
+      "en": "Fill in the blank: The Ahom kingdom was founded by Sukaphaa in _____ CE in the Brahmaputra valley?"
+    },
+    "options": {
+      "en": [
+        "1228",
+        "1232",
+        "1226",
+        "1230"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The Ahom kingdom was founded by Sukaphaa in 1228 CE in the Brahmaputra valley. This point belongs to the topic Ahom Kingdom, specifically Foundation by Sukaphaa and early expansion, and it forms part of the wider history of Assam."
+    },
+    "source": "The Ahom kingdom was founded by Sukaphaa in 1228 CE in the Brahmaputra valley.",
+    "verified": false
+  },
+  {
+    "id": "AS-HIS-000009",
+    "subject": "Assam History",
+    "topic": "Ahom Kingdom",
+    "subtopic": "Ahom-Mughal conflicts and the Battle of Saraighat",
+    "period": "Medieval",
+    "difficulty": "hard",
+    "languages": [
+      "en"
+    ],
+    "question": {
+      "en": "What is the Battle of Saraighat?"
+    },
+    "options": {
+      "en": [
+        "fought in 1671 between the Ahom army led by Lachit Borphukan and the Mughal forces",
+        "signed in 1826 and ended the First Anglo-Burmese War",
+        "a labour system used by the Ahom administration",
+        "founded by Sukaphaa in 1228 CE in the Brahmaputra valley"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The Battle of Saraighat was fought in 1671 between the Ahom army led by Lachit Borphukan and the Mughal forces. This point belongs to the topic Ahom Kingdom, specifically Ahom-Mughal conflicts and the Battle of Saraighat, and it forms part of the wider history of Assam."
+    },
+    "source": "The Battle of Saraighat was fought in 1671 between the Ahom army led by Lachit Borphukan and the Mughal forces.",
+    "verified": false
+  },
+  {
+    "id": "AS-HIS-000010",
+    "subject": "Assam History",
+    "topic": "Ahom Kingdom",
+    "subtopic": "Ahom-Mughal conflicts and the Battle of Saraighat",
+    "period": "Medieval",
+    "difficulty": "hard",
+    "languages": [
+      "en"
+    ],
+    "question": {
+      "en": "Fill in the blank: The Battle of Saraighat was fought in _____ between the Ahom army led by Lachit Borphukan and the Mughal forces?"
+    },
+    "options": {
+      "en": [
+        "1669",
+        "1671",
+        "1673",
+        "1675"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The Battle of Saraighat was fought in 1671 between the Ahom army led by Lachit Borphukan and the Mughal forces. This point belongs to the topic Ahom Kingdom, specifically Ahom-Mughal conflicts and the Battle of Saraighat, and it forms part of the wider history of Assam."
+    },
+    "source": "The Battle of Saraighat was fought in 1671 between the Ahom army led by Lachit Borphukan and the Mughal forces.",
+    "verified": false
+  },
+  {
+    "id": "AS-HIS-000011",
+    "subject": "Assam History",
+    "topic": "Ahom Kingdom",
+    "subtopic": "Ahom administration and the Paik system",
+    "period": "Medieval",
+    "difficulty": "hard",
+    "languages": [
+      "en"
+    ],
+    "question": {
+      "en": "What is the Paik system?"
+    },
+    "options": {
+      "en": [
+        "a labour system used by the Ahom administration",
+        "signed in 1826 and ended the First Anglo-Burmese War",
+        "founded by Viswa Singha",
+        "founded by Sukaphaa in 1228 CE in the Brahmaputra valley"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The Paik system was a labour system used by the Ahom administration. This point belongs to the topic Ahom Kingdom, specifically Ahom administration and the Paik system, and it forms part of the wider history of Assam."
+    },
+    "source": "The Paik system was a labour system used by the Ahom administration.",
+    "verified": false
+  },
+  {
+    "id": "AS-HIS-000012",
+    "subject": "Assam History",
+    "topic": "Ahom Kingdom",
+    "subtopic": "Ahom administration and the Paik system",
+    "period": "Medieval",
+    "difficulty": "medium",
+    "languages": [
+      "en"
+    ],
+    "question": {
+      "en": "Fill in the blank: The Paik system was a labour system used by the Ahom _____?"
+    },
+    "options": {
+      "en": [
+        "Bhaskaravarman",
+        "signed in 1985",
+        "administration",
+        "Lachit Borphukan"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The Paik system was a labour system used by the Ahom administration. This point belongs to the topic Ahom Kingdom, specifically Ahom administration and the Paik system, and it forms part of the wider history of Assam."
+    },
+    "source": "The Paik system was a labour system used by the Ahom administration.",
+    "verified": false
+  },
+  {
+    "id": "AS-HIS-000013",
+    "subject": "Assam History",
+    "topic": "Modern Assam and British Rule",
+    "subtopic": "Burmese invasion and the Treaty of Yandabo",
+    "period": "Modern",
+    "difficulty": "hard",
+    "languages": [
+      "en"
+    ],
+    "question": {
+      "en": "What is the Treaty of Yandabo?"
+    },
+    "options": {
+      "en": [
+        "a labour system used by the Ahom administration",
+        "founded by Viswa Singha",
+        "signed in 1826 and ended the First Anglo-Burmese War",
+        "founded by Sukaphaa in 1228 CE in the Brahmaputra valley"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The Treaty of Yandabo was signed in 1826 and ended the First Anglo-Burmese War. This point belongs to the topic Modern Assam and British Rule, specifically Burmese invasion and the Treaty of Yandabo, and it forms part of the wider history of Assam."
+    },
+    "source": "The Treaty of Yandabo was signed in 1826 and ended the First Anglo-Burmese War.",
+    "verified": false
+  },
+  {
+    "id": "AS-HIS-000014",
+    "subject": "Assam History",
+    "topic": "Modern Assam and British Rule",
+    "subtopic": "Burmese invasion and the Treaty of Yandabo",
+    "period": "Modern",
+    "difficulty": "hard",
+    "languages": [
+      "en"
+    ],
+    "question": {
+      "en": "Fill in the blank: The Treaty of Yandabo was signed in _____ and ended the First Anglo-Burmese War?"
+    },
+    "options": {
+      "en": [
+        "1830",
+        "1828",
+        "1826",
+        "1824"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The Treaty of Yandabo was signed in 1826 and ended the First Anglo-Burmese War. This point belongs to the topic Modern Assam and British Rule, specifically Burmese invasion and the Treaty of Yandabo, and it forms part of the wider history of Assam."
+    },
+    "source": "The Treaty of Yandabo was signed in 1826 and ended the First Anglo-Burmese War.",
+    "verified": false
+  },
+  {
+    "id": "AS-HIS-000015",
+    "subject": "Assam History",
+    "topic": "Modern Assam and British Rule",
+    "subtopic": "Burmese invasion and the Treaty of Yandabo",
+    "period": "Modern",
+    "difficulty": "medium",
+    "languages": [
+      "en"
+    ],
+    "question": {
+      "en": "Fill in the blank: The _____ annexed Assam after the Treaty of Yandabo?"
+    },
+    "options": {
+      "en": [
+        "British",
+        "Yandabo",
+        "Sattras",
+        "dynasty"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The British annexed Assam after the Treaty of Yandabo. This point belongs to the topic Modern Assam and British Rule, specifically Burmese invasion and the Treaty of Yandabo, and it forms part of the wider history of Assam."
+    },
+    "source": "The British annexed Assam after the Treaty of Yandabo.",
+    "verified": false
+  },
+  {
+    "id": "AS-HIS-000016",
+    "subject": "Assam History",
+    "topic": "Post-Independence Assam",
+    "subtopic": "Assam Movement and the Assam Accord of 1985",
+    "period": "Contemporary",
+    "difficulty": "easy",
+    "languages": [
+      "en"
+    ],
+    "question": {
+      "en": "What is the Assam Accord?"
+    },
+    "options": {
+      "en": [
+        "signed in 1985",
+        "administration",
+        "Bhaskaravarman",
+        "Lachit Borphukan"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The Assam Accord was signed in 1985. This point belongs to the topic Post-Independence Assam, specifically Assam Movement and the Assam Accord of 1985, and it forms part of the wider history of Assam. Understanding such events helps explain the political, social, and cultural development of the region over time."
+    },
+    "source": "The Assam Accord was signed in 1985.",
+    "verified": false
   }
 ]

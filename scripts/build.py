@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Merge generated JSONL shards into one validated JSON file.
 
-Drops invalid records, de-duplicates by id and question, sorts by id, and
-prints stats (counts per topic, difficulty and language, average explanation
-length).
+Drops invalid records, de-duplicates by id and English question, sorts by id,
+and prints stats (per topic, difficulty, language coverage, average
+explanation length per language).
 
 Usage:
-    python scripts/build.py --input data/generated.jsonl --output data/assam_history.json
+    python scripts/build.py --input data/bilingual.jsonl --output data/assam_history.json
     python scripts/build.py --input data/part-*.jsonl --output data/assam_history.json
 """
 import argparse
@@ -33,8 +33,11 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", nargs="+", type=Path, required=True)
     parser.add_argument("--output", type=Path, default=Path("data/assam_history.json"))
+    parser.add_argument("--require", nargs="*", default=["en"],
+                        help="languages every kept record must contain")
     args = parser.parse_args()
 
+    require = tuple(args.require)
     records: list[dict] = []
     seen_ids: set[str] = set()
     seen_q: set[str] = set()
@@ -42,11 +45,11 @@ def main() -> int:
 
     for path in args.input:
         for rec in load(path):
-            if validate_record(rec):
+            if validate_record(rec, require):
                 dropped += 1
                 continue
             rid = rec["id"]
-            key = norm(rec["question"])
+            key = norm(rec["question"]["en"])
             if rid in seen_ids or key in seen_q:
                 dropped += 1
                 continue
@@ -62,17 +65,17 @@ def main() -> int:
     )
 
     print(f"wrote {len(records)} records to {args.output} ({dropped} dropped)")
-    if records:
-        by_topic = Counter(r["topic"] for r in records)
-        by_diff = Counter(r["difficulty"] for r in records)
-        by_lang = Counter(r["language"] for r in records)
-        avg_words = sum(words(r["explanation"]) for r in records) / len(records)
-        print(f"avg explanation: {avg_words:.1f} words")
-        print(f"difficulty: {dict(by_diff)}")
-        print(f"language: {dict(by_lang)}")
-        print("by topic:")
-        for topic, count in by_topic.most_common():
-            print(f"  {count:5d}  {topic}")
+    if not records:
+        return 0
+
+    print(f"difficulty: {dict(Counter(r['difficulty'] for r in records))}")
+    for lang in sorted({l for r in records for l in r["question"]}):
+        have = sum(1 for r in records if lang in r["question"])
+        avg = sum(words(r["explanation"][lang]) for r in records if lang in r["explanation"]) / max(have, 1)
+        print(f"{lang}: {have}/{len(records)} records, avg explanation {avg:.1f} words")
+    print("by topic:")
+    for topic, count in Counter(r["topic"] for r in records).most_common():
+        print(f"  {count:5d}  {topic}")
     return 0
 
 

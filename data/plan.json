@@ -1,6 +1,7 @@
 {
   "target_total": 20000,
   "language": "en",
+  "languages": ["en", "as"],
   "model": "gemini-2.5-flash",
   "min_explanation_words": 35,
   "topics": [

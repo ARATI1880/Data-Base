@@ -96,11 +96,11 @@ def clean_record(raw: dict, topic: str, subtopic: str, period: str,
         "subtopic": subtopic,
         "period": period if period in PERIODS else "Modern",
         "difficulty": difficulty,
-        "language": language,
-        "question": question,
-        "options": options,
+        "languages": [language],
+        "question": {language: question},
+        "options": {language: options},
         "answer_index": answer,
-        "explanation": explanation,
+        "explanation": {language: explanation},
         "source": str(raw.get("source", "")).strip(),
     }
 
@@ -123,7 +123,10 @@ def load_seen(path: Path) -> tuple[set[str], set[str], dict[str, int]]:
         except json.JSONDecodeError:
             continue
         ids.add(rec.get("id", ""))
-        hashes.add(qhash(rec.get("question", "")))
+        q = rec.get("question", "")
+        if isinstance(q, dict):
+            q = q.get("en", "") or next(iter(q.values()), "")
+        hashes.add(qhash(str(q)))
         k = key_of(rec)
         counts[k] = counts.get(k, 0) + 1
     return ids, hashes, counts

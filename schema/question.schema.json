@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://example.com/assam-history/question.schema.json",
-  "title": "Assam History MCQ",
+  "title": "Assam History MCQ (bilingual)",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -10,7 +10,7 @@
     "topic",
     "period",
     "difficulty",
-    "language",
+    "languages",
     "question",
     "options",
     "answer_index",
@@ -40,35 +40,60 @@
       "type": "string",
       "enum": ["easy", "medium", "hard"]
     },
-    "language": {
-      "type": "string",
-      "enum": ["en", "hi", "as"]
+    "languages": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "enum": ["en", "as", "hi"] },
+      "description": "Languages present in this record"
     },
     "question": {
-      "type": "string",
-      "minLength": 10,
-      "description": "Must end with a question mark"
+      "type": "object",
+      "required": ["en"],
+      "additionalProperties": false,
+      "properties": {
+        "en": { "type": "string", "minLength": 10 },
+        "as": { "type": "string", "minLength": 10 },
+        "hi": { "type": "string", "minLength": 10 }
+      }
     },
     "options": {
-      "type": "array",
-      "minItems": 4,
-      "maxItems": 4,
-      "items": { "type": "string", "minLength": 1 },
-      "description": "Exactly four unique options"
+      "type": "object",
+      "required": ["en"],
+      "additionalProperties": false,
+      "properties": {
+        "en": { "$ref": "#/$defs/fourOptions" },
+        "as": { "$ref": "#/$defs/fourOptions" },
+        "hi": { "$ref": "#/$defs/fourOptions" }
+      }
     },
     "answer_index": {
       "type": "integer",
       "minimum": 0,
       "maximum": 3,
-      "description": "Zero-based index into options"
+      "description": "Zero-based index into every options array"
     },
     "explanation": {
-      "type": "string",
-      "description": "Minimum 35 words; explains why the answer is correct"
+      "type": "object",
+      "required": ["en"],
+      "additionalProperties": false,
+      "properties": {
+        "en": { "type": "string" },
+        "as": { "type": "string" },
+        "hi": { "type": "string" }
+      }
     },
     "source": {
       "type": "string",
-      "description": "Optional citation, e.g. book, archive, or URL"
+      "description": "Optional citation"
+    }
+  },
+  "$defs": {
+    "fourOptions": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": { "type": "string", "minLength": 1 }
     }
   }
 }

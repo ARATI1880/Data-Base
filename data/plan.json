@@ -1,7 +1,10 @@
 {
   "target_total": 20000,
   "language": "en",
-  "languages": ["en", "as"],
+  "languages": [
+    "en",
+    "as"
+  ],
   "model": "gemini-3.5-flash-lite",
   "min_explanation_words": 35,
   "topics": [
@@ -88,6 +91,391 @@
         "Bihu and folk traditions",
         "Assamese literature and Buranji writing",
         "Traditional crafts, music and dance"
+      ]
+    }
+  ],
+  "subjects": [
+    {
+      "subject": "Assam History",
+      "id_prefix": "AS-HIS",
+      "periods": [
+        "Ancient",
+        "Medieval",
+        "Modern",
+        "Contemporary"
+      ],
+      "topics": [
+        {
+          "topic": "Ahom Kingdom",
+          "period": "Medieval",
+          "target": 6000,
+          "subtopics": [
+            "Foundation by Sukaphaa and early expansion",
+            "Ahom administration and the Paik system",
+            "Ahom-Mughal conflicts and the Battle of Saraighat",
+            "Major Ahom kings and their contributions",
+            "Moamoria rebellion and the decline of Ahom rule",
+            "Ahom society, Buranji and culture"
+          ]
+        },
+        {
+          "topic": "Modern Assam and British Rule",
+          "period": "Modern",
+          "target": 4000,
+          "subtopics": [
+            "Burmese invasion and the Treaty of Yandabo",
+            "British annexation and administrative changes",
+            "Revenue, land settlement and the tea industry",
+            "Peasant revolts: Phulaguri and Patharughat",
+            "Education, printing and the Assamese language movement",
+            "Partition of Bengal and its impact on Assam"
+          ]
+        },
+        {
+          "topic": "Freedom Movement in Assam",
+          "period": "Modern",
+          "target": 2600,
+          "subtopics": [
+            "Non-Cooperation and Khilafat movement in Assam",
+            "Civil Disobedience movement in Assam",
+            "Quit India movement in Assam",
+            "Congress and Muslim League politics in Assam",
+            "Key Assam leaders and their role in the national movement"
+          ]
+        },
+        {
+          "topic": "Ancient Kamarupa",
+          "period": "Ancient",
+          "target": 2400,
+          "subtopics": [
+            "Pragjyotisha and early historical references",
+            "Varman dynasty from Pushyavarman to Bhaskaravarman",
+            "Xuanzang's account of Kamarupa",
+            "Salasthambha and Pala dynasties",
+            "Religion, inscriptions and society of ancient Assam"
+          ]
+        },
+        {
+          "topic": "Other Medieval Kingdoms",
+          "period": "Medieval",
+          "target": 2000,
+          "subtopics": [
+            "Koch dynasty and Koch Hajo",
+            "Kachari and Dimasa kingdom",
+            "Chutiya kingdom",
+            "Karbi and other communities in medieval Assam"
+          ]
+        },
+        {
+          "topic": "Post-Independence Assam",
+          "period": "Contemporary",
+          "target": 1600,
+          "subtopics": [
+            "Assam after 1947 and states reorganisation",
+            "Language movement of 1960",
+            "Assam Movement and the Assam Accord of 1985",
+            "Bodo movement and autonomy",
+            "Contemporary Assam politics and economy"
+          ]
+        },
+        {
+          "topic": "Art, Culture and Religion",
+          "period": "Medieval",
+          "target": 1400,
+          "subtopics": [
+            "Srimanta Sankardev and Vaishnavism",
+            "Sattras, Namghars and the Bhakti tradition",
+            "Bihu and folk traditions",
+            "Assamese literature and Buranji writing",
+            "Traditional crafts, music and dance"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "GK",
+      "id_prefix": "GK",
+      "periods": [
+        "General"
+      ],
+      "topics": [
+        {
+          "topic": "Indian Polity",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Constitution and its features",
+            "Fundamental rights and duties",
+            "Parliament and state legislature",
+            "President and Prime Minister",
+            "Judiciary",
+            "Panchayati Raj"
+          ]
+        },
+        {
+          "topic": "Indian Geography",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Physical features and mountains",
+            "Rivers and drainage",
+            "Climate and monsoon",
+            "States and capitals",
+            "Soils and natural vegetation",
+            "Minerals and industries"
+          ]
+        },
+        {
+          "topic": "Indian History",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Ancient India",
+            "Medieval India",
+            "Modern India",
+            "Freedom struggle",
+            "Important personalities",
+            "Art and architecture"
+          ]
+        },
+        {
+          "topic": "Science and Technology",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Physics",
+            "Chemistry",
+            "Biology",
+            "Space and defence",
+            "Computers and internet",
+            "Everyday science"
+          ]
+        },
+        {
+          "topic": "Economy",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Basic economic concepts",
+            "Budget and taxation",
+            "Banking and finance",
+            "Agriculture",
+            "Industry and trade",
+            "Government schemes"
+          ]
+        },
+        {
+          "topic": "Sports and Culture",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Sports and tournaments",
+            "Awards and honours",
+            "Art and culture",
+            "Festivals",
+            "Important days",
+            "Books and authors"
+          ]
+        },
+        {
+          "topic": "Current Affairs",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "National affairs",
+            "International affairs",
+            "Government schemes",
+            "Appointments",
+            "Summits and organisations",
+            "Reports and indices"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "id_prefix": "MATH",
+      "periods": [
+        "General"
+      ],
+      "topics": [
+        {
+          "topic": "Arithmetic",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Number system",
+            "Percentage",
+            "Profit and loss",
+            "Ratio and proportion",
+            "Average",
+            "Time and work",
+            "Speed and distance",
+            "Simple and compound interest"
+          ]
+        },
+        {
+          "topic": "Algebra",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Linear equations",
+            "Quadratic equations",
+            "Polynomials",
+            "Sequences and series",
+            "Sets and functions"
+          ]
+        },
+        {
+          "topic": "Geometry",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Lines and angles",
+            "Triangles",
+            "Circles",
+            "Quadrilaterals",
+            "Coordinate geometry"
+          ]
+        },
+        {
+          "topic": "Mensuration",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Area of plane figures",
+            "Surface area",
+            "Volume",
+            "Perimeter"
+          ]
+        },
+        {
+          "topic": "Data Interpretation",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Tables",
+            "Bar graphs",
+            "Line graphs",
+            "Pie charts",
+            "Probability and statistics"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "English",
+      "id_prefix": "ENG",
+      "periods": [
+        "General"
+      ],
+      "topics": [
+        {
+          "topic": "Grammar",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Tense",
+            "Articles",
+            "Prepositions",
+            "Subject-verb agreement",
+            "Active and passive voice",
+            "Direct and indirect speech",
+            "Modals"
+          ]
+        },
+        {
+          "topic": "Vocabulary",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Synonyms",
+            "Antonyms",
+            "One-word substitution",
+            "Idioms and phrases",
+            "Spelling",
+            "Word formation"
+          ]
+        },
+        {
+          "topic": "Comprehension",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Passage comprehension",
+            "Cloze test",
+            "Para jumbles"
+          ]
+        },
+        {
+          "topic": "Sentence Correction",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Error spotting",
+            "Sentence improvement",
+            "Fill in the blanks"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "Reasoning",
+      "id_prefix": "REAS",
+      "periods": [
+        "General"
+      ],
+      "topics": [
+        {
+          "topic": "Verbal Reasoning",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Analogy",
+            "Classification",
+            "Series",
+            "Coding-decoding",
+            "Blood relations",
+            "Direction sense",
+            "Syllogism"
+          ]
+        },
+        {
+          "topic": "Non-Verbal Reasoning",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Mirror images",
+            "Water images",
+            "Paper folding",
+            "Figure series",
+            "Embedded figures"
+          ]
+        },
+        {
+          "topic": "Quantitative Aptitude",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Number series",
+            "Simplification",
+            "Approximation",
+            "Data sufficiency",
+            "Permutation and combination"
+          ]
+        },
+        {
+          "topic": "Logical Deduction",
+          "period": "General",
+          "target": 0,
+          "subtopics": [
+            "Statements and conclusions",
+            "Puzzles",
+            "Seating arrangement",
+            "Input-output",
+            "Logical sequence"
+          ]
+        }
       ]
     }
   ]

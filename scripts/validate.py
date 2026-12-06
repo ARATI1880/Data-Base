@@ -16,6 +16,13 @@ import sys
 from pathlib import Path
 
 MIN_EXPLANATION_WORDS = 35
+SUBJECTS = {
+    "Assam History": "AS-HIS",
+    "GK": "GK",
+    "Mathematics": "MATH",
+    "English": "ENG",
+    "Reasoning": "REAS",
+}
 REQUIRED = (
     "id",
     "subject",
@@ -29,9 +36,9 @@ REQUIRED = (
     "explanation",
 )
 DIFFICULTIES = {"easy", "medium", "hard"}
-PERIODS = {"Ancient", "Medieval", "Modern", "Contemporary"}
+PERIODS = {"Ancient", "Medieval", "Modern", "Contemporary", "General"}
 LANGS = {"en", "as", "hi"}
-ID_RE = re.compile(r"^AS-HIS-\d{6}$")
+ID_RE = re.compile(r"^(AS-HIS|GK|MATH|ENG|REAS)-[0-9]{6}$")
 
 
 def words(text: str) -> int:
@@ -80,10 +87,14 @@ def validate_record(rec: dict, require: tuple[str, ...] = ("en",)) -> list[str]:
     if errors:
         return errors
 
-    if not isinstance(rec["id"], str) or not ID_RE.match(rec["id"]):
-        errors.append("id must match AS-HIS-NNNNNN")
-    if rec["subject"] != "Assam History":
-        errors.append("subject must be 'Assam History'")
+    subject = rec.get("subject")
+    prefix = SUBJECTS.get(subject)
+    if not prefix:
+        errors.append(f"subject must be one of {sorted(SUBJECTS)}")
+    elif not isinstance(rec["id"], str) or not ID_RE.match(rec["id"]):
+        errors.append("id must match <PREFIX>-NNNNNN")
+    elif not rec["id"].startswith(prefix + "-"):
+        errors.append(f"id prefix must be {prefix}")
     if rec["period"] not in PERIODS:
         errors.append(f"period must be one of {sorted(PERIODS)}")
     if rec["difficulty"] not in DIFFICULTIES:

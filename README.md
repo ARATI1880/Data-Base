@@ -349,3 +349,19 @@ SQLite table `questions` has `question_en/as`, `option_a..d_en/as`,
 
 Do not copy text from copyrighted guidebooks. Use facts (not wording) from
 public-domain or licensed sources, and keep the source for each question.
+
+## Subjects
+
+The database now accepts five subjects, each with its own stable ID prefix:
+
+| Subject | ID prefix | Period values |
+| --- | --- | --- |
+| Assam History | `AS-HIS` | Ancient / Medieval / Modern / Contemporary |
+| GK | `GK` | General |
+| Mathematics | `MATH` | General |
+| English | `ENG` | General |
+| Reasoning | `REAS` | General |
+
+Per-subject topic plans live in `data/plan.json` under `subjects`. Existing
+Assam History records and IDs remain valid. The validator checks that each
+record's `subject` matches the prefix of its `id`.

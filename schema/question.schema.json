@@ -28,6 +28,10 @@
       "minLength": 2,
       "description": "e.g. Ahom Kingdom, Koch Dynasty, Freedom Movement"
     },
+    "subtopic": {
+      "type": "string",
+      "description": "Optional finer topic, e.g. Battle of Saraighat"
+    },
     "period": {
       "type": "string",
       "enum": ["Ancient", "Medieval", "Modern", "Contemporary"]

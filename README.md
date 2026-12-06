@@ -1,52 +1,51 @@
 # Assam History Question Bank
 
-Goal: a validated JSON question bank of Assam history MCQs. Each record has 4
-options, one correct answer, and an explanation of at least 35 words.
+Target: **20,000 validated Assam history MCQs**. Each record has 4 options, one
+correct answer, and an explanation of at least 35 words.
 
-## What you actually need
+## Locked decisions
+
+| Item | Value |
+|---|---|
+| Total questions | **20,000** |
+| Allocation | `data/plan.json` (7 topics, 36 subtopics) |
+| Explanation | minimum 35 words (generator asks for 40+) |
+| Language | `en` (change `language` in plan to `hi` or `as`) |
+| Model | `gemini-2.5-flash` (change in plan) |
+
+## What you need
 
 | Item | Why | Cost |
 |---|---|---|
-| Google account + **Gemini API key** (AI Studio) or Vertex AI with billing | Generates and verifies questions | See cost table below |
-| **GitHub** account | Version control, issues, releases, CI | Free |
+| Google account + **Gemini API key** (aistudio.google.com) | Generate + verify | ~$8–20 for 20k |
+| **GitHub** account | Version control, releases | Free |
 | Python 3.10+ | Runs the scripts | Free |
-| **Source material** (books, Assam State Archives, NCERT/SCERT, peer-reviewed papers) | Facts must come from somewhere; the model alone will hallucinate | Free–₹ |
-| **Subject expert** (Assam history teacher) | Reviews a sample for accuracy | Optional, strongly advised |
-| **Hugging Face** account (optional) | Host the final 200 MB+ dataset | Free |
-| Budget for 2–3 passes | Generate, then verify, then dedup | See below |
+| **Source material** (Assam State Archives, SCERT/NCERT, standard history books) | Facts must be grounded | Free–₹ |
+| **Subject expert** | Review a random 1–2% sample | Optional, advised |
 
-### Reality check on "5 lakh"
+## Cost and time for 20,000
 
-Assam history has roughly **5,000–20,000 distinct verifiable facts**. Getting to
-500,000 unique questions means ~25–100 variations per fact (who/what/when,
-assertion–reason, negative, match-the-following). That is possible, but:
+One question is roughly 150 output tokens, so 20k ≈ **3M output + 2M input**.
 
-- Pure LLM generation will **duplicate and hallucinate**. Plan for a verification
-  pass and embedding-based dedup.
-- 500,000 records × ~400 bytes ≈ **200 MB**. GitHub blocks files over 100 MB, so
-  split into shards (`part-0001.jsonl` ...) or use Git LFS / Hugging Face.
-- A realistic path: **20k–50k gold questions** first, then template-based
-  augmentation to reach 500k.
+| Model | Input /1M | Output /1M | One pass | With verify pass |
+|---|---|---|---|---|
+| Gemini 2.5 Flash-Lite | $0.10 | $0.40 | ~$1.5 | ~$3 |
+| Gemini 2.5 Flash | $0.30 | $2.50 | ~$8 | ~$18 |
+| Gemini 2.5 Pro | $1.25 | $10.00 | ~$33 | ~$80 |
 
-### Cost estimate (one full pass, ~75M output tokens)
-
-| Model | Input /1M | Output /1M | Rough cost |
-|---|---|---|---|
-| Gemini 2.5 Flash-Lite | $0.10 | $0.40 | ~$35 |
-| Gemini 2.5 Flash | $0.30 | $2.50 | ~$200 |
-| Gemini 2.5 Pro | $1.25 | $10.00 | ~$800 |
-
-Batch API is ~50% cheaper but async. Add 2–3× for verification and retries.
-Check current prices at <https://ai.google.dev/pricing>.
+Batch API is ~50% cheaper (async). Time: 20,000 / 25 per call = **800 calls**;
+at 10 requests/minute that is ~80 minutes plus retries. Live prices:
+<https://ai.google.dev/pricing>
 
 ## Repo layout
 
 ```
 schema/question.schema.json   JSON Schema for one record
-scripts/generate.py           Gemini generator (resumable, validated)
-scripts/validate.py           Rule checker for JSON / JSONL
-data/sample.json              Two valid example records
-data/topics.txt               Starter topic list
+data/plan.json                20,000 target + per-topic quotas
+scripts/generate.py           plan-driven, resumable Gemini generator
+scripts/build.py              merge shards -> validated JSON + stats
+scripts/validate.py           rule checker for JSON / JSONL
+data/sample.json              two valid example records
 ```
 
 ## Record format
@@ -55,15 +54,16 @@ data/topics.txt               Starter topic list
 {
   "id": "AS-HIS-000001",
   "subject": "Assam History",
-  "topic": "Treaty of Yandabo",
-  "period": "Modern",
+  "topic": "Ahom Kingdom",
+  "subtopic": "Foundation by Sukaphaa and early expansion",
+  "period": "Medieval",
   "difficulty": "easy",
   "language": "en",
-  "question": "In which year was the Treaty of Yandabo signed?",
-  "options": ["1824", "1826", "1828", "1830"],
-  "answer_index": 1,
+  "question": "Who founded the Ahom kingdom in 1228 CE?",
+  "options": ["Sukaphaa", "Rudra Singha", "Gadadhar Singha", "Pratap Singha"],
+  "answer_index": 0,
   "explanation": "At least 35 words explaining why the answer is correct...",
-  "source": "Treaty of Yandabo, 1826"
+  "source": "Ahom Buranji tradition"
 }
 ```
 
@@ -72,30 +72,47 @@ data/topics.txt               Starter topic list
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env            # add your GEMINI_API_KEY
 export GEMINI_API_KEY=...
 
-# validate the samples
-python scripts/validate.py data/sample.json
+# 1. inspect the 20k quota split (no API call)
+python scripts/generate.py --plan data/plan.json --dry-run
 
-# generate (resumable: re-run to continue)
-python scripts/generate.py --topics data/topics.txt --per-topic 40 \
-    --batches 5 --out data/generated.jsonl
+# 2. generate (resumable: re-run to continue, stops at 20,000)
+python scripts/generate.py --plan data/plan.json --out data/generated.jsonl
 
-# validate generated output
-python scripts/validate.py data/generated.jsonl --strict
+# 3. merge + validate into the final JSON
+python scripts/build.py --input data/generated.jsonl --output data/assam_history.json
+
+# 4. optional strict check
+python scripts/validate.py data/assam_history.json --strict
 ```
+
+To split work across runs or machines, write separate files
+(`data/part-01.jsonl`, ...) and pass them all to `build.py` with a glob.
+
+## Topic allocation (20,000)
+
+| Topic | Questions |
+|---|---|
+| Ahom Kingdom | 6,000 |
+| Modern Assam and British Rule | 4,000 |
+| Freedom Movement in Assam | 2,600 |
+| Ancient Kamarupa | 2,400 |
+| Other Medieval Kingdoms | 2,000 |
+| Post-Independence Assam | 1,600 |
+| Art, Culture and Religion | 1,400 |
+| **Total** | **20,000** |
 
 ## Roadmap
 
-1. Build a fact sheet per topic from reliable sources (cite each fact).
-2. Generate questions grounded on the fact sheet, not on the model's memory.
-3. Validate + dedup (validator here, embeddings for near-duplicates).
+1. Ground each subtopic in reliable sources and keep a fact sheet.
+2. Generate with `generate.py`, validate every record automatically.
+3. Dedup: exact here; add embedding-based near-duplicate check if needed.
 4. Expert review of a random 1–2% sample; fix systematic errors.
-5. Shard into ≤50 MB files, tag a GitHub release, optionally push to Hugging Face.
-6. Optional: load into SQLite/Postgres and build a quiz app on top.
+5. Build final JSON, tag a GitHub release, optionally push to Hugging Face.
+6. Optional: load into SQLite/Postgres and build a quiz app.
 
 ## Licensing
 
 Do not copy text from copyrighted guidebooks. Use facts (not wording) from
-public-domain or licensed sources, and record the source for each question.
+public-domain or licensed sources, and keep the source for each question.

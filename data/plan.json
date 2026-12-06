@@ -1,0 +1,93 @@
+{
+  "target_total": 20000,
+  "language": "en",
+  "model": "gemini-2.5-flash",
+  "min_explanation_words": 35,
+  "topics": [
+    {
+      "topic": "Ahom Kingdom",
+      "period": "Medieval",
+      "target": 6000,
+      "subtopics": [
+        "Foundation by Sukaphaa and early expansion",
+        "Ahom administration and the Paik system",
+        "Ahom-Mughal conflicts and the Battle of Saraighat",
+        "Major Ahom kings and their contributions",
+        "Moamoria rebellion and the decline of Ahom rule",
+        "Ahom society, Buranji and culture"
+      ]
+    },
+    {
+      "topic": "Modern Assam and British Rule",
+      "period": "Modern",
+      "target": 4000,
+      "subtopics": [
+        "Burmese invasion and the Treaty of Yandabo",
+        "British annexation and administrative changes",
+        "Revenue, land settlement and the tea industry",
+        "Peasant revolts: Phulaguri and Patharughat",
+        "Education, printing and the Assamese language movement",
+        "Partition of Bengal and its impact on Assam"
+      ]
+    },
+    {
+      "topic": "Freedom Movement in Assam",
+      "period": "Modern",
+      "target": 2600,
+      "subtopics": [
+        "Non-Cooperation and Khilafat movement in Assam",
+        "Civil Disobedience movement in Assam",
+        "Quit India movement in Assam",
+        "Congress and Muslim League politics in Assam",
+        "Key Assam leaders and their role in the national movement"
+      ]
+    },
+    {
+      "topic": "Ancient Kamarupa",
+      "period": "Ancient",
+      "target": 2400,
+      "subtopics": [
+        "Pragjyotisha and early historical references",
+        "Varman dynasty from Pushyavarman to Bhaskaravarman",
+        "Xuanzang's account of Kamarupa",
+        "Salasthambha and Pala dynasties",
+        "Religion, inscriptions and society of ancient Assam"
+      ]
+    },
+    {
+      "topic": "Other Medieval Kingdoms",
+      "period": "Medieval",
+      "target": 2000,
+      "subtopics": [
+        "Koch dynasty and Koch Hajo",
+        "Kachari and Dimasa kingdom",
+        "Chutiya kingdom",
+        "Karbi and other communities in medieval Assam"
+      ]
+    },
+    {
+      "topic": "Post-Independence Assam",
+      "period": "Contemporary",
+      "target": 1600,
+      "subtopics": [
+        "Assam after 1947 and states reorganisation",
+        "Language movement of 1960",
+        "Assam Movement and the Assam Accord of 1985",
+        "Bodo movement and autonomy",
+        "Contemporary Assam politics and economy"
+      ]
+    },
+    {
+      "topic": "Art, Culture and Religion",
+      "period": "Medieval",
+      "target": 1400,
+      "subtopics": [
+        "Srimanta Sankardev and Vaishnavism",
+        "Sattras, Namghars and the Bhakti tradition",
+        "Bihu and folk traditions",
+        "Assamese literature and Buranji writing",
+        "Traditional crafts, music and dance"
+      ]
+    }
+  ]
+}

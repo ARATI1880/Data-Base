@@ -1,0 +1,17 @@
+{
+  "total": 6,
+  "verified": 6,
+  "updated": "2026-12-06T22:14:52.553326+00:00",
+  "by_topic": {
+    "Ahom Kingdom": 6
+  },
+  "by_difficulty": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 2
+  },
+  "by_language": {
+    "as": 6,
+    "en": 6
+  }
+}

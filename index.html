@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Assam History DB · Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f6fb; --panel:#ffffff; --panel-2:#f8fafc; --text:#0f172a; --muted:#64748b;
+    --border:#e2e8f0; --accent:#4f46e5; --accent-2:#0891b2; --good:#16a34a;
+    --warn:#d97706; --bad:#dc2626; --shadow:0 1px 2px rgba(15,23,42,.06),0 10px 30px rgba(15,23,42,.07);
+    --radius:16px;
+  }
+  [data-theme="dark"]{
+    --bg:#0b1020; --panel:#111a2e; --panel-2:#0e1626; --text:#e6ebf7; --muted:#93a1b8;
+    --border:#1e2a44; --accent:#818cf8; --accent-2:#22d3ee; --good:#4ade80;
+    --warn:#fbbf24; --bad:#f87171; --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 34px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--text);
+    font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Assamese","Noto Sans Bengali",sans-serif;
+    font-size:14px; line-height:1.5; -webkit-font-smoothing:antialiased;
+  }
+  button,input,select{font:inherit;color:inherit}
+  h1,h2,h3{margin:0}
+  .muted{color:var(--muted)}
+  .app{min-height:100vh;display:flex;flex-direction:column}
+
+  /* Top bar */
+  .topbar{
+    position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:14px;
+    padding:12px 18px;background:color-mix(in srgb,var(--panel) 88%,transparent);
+    backdrop-filter:blur(12px);border-bottom:1px solid var(--border);flex-wrap:wrap;
+  }
+  .brand{display:flex;align-items:center;gap:10px;min-width:0}
+  .logo{
+    width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;
+    font-weight:700;font-size:18px;box-shadow:var(--shadow);flex:none;
+  }
+  .brand h1{font-size:16px;font-weight:700;letter-spacing:-.2px;white-space:nowrap}
+  .brand p{margin:0;font-size:11.5px;color:var(--muted)}
+  .top-actions{margin-left:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .live-pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);
+    border:1px solid var(--border);border-radius:999px;padding:4px 10px;background:var(--panel-2)}
+  .live-pill .dot{width:7px;height:7px;border-radius:50%;background:var(--good);box-shadow:0 0 0 0 rgba(22,163,74,.6);animation:pulse 2s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(22,163,74,.5)}70%{box-shadow:0 0 0 7px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
+  .clock{font-variant-numeric:tabular-nums;font-size:12.5px;color:var(--muted)}
+  .seg{display:inline-flex;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--panel-2)}
+  .seg button{border:0;background:transparent;padding:6px 10px;font-size:12.5px;cursor:pointer;color:var(--muted)}
+  .seg button.active{background:var(--accent);color:#fff}
+  .btn{border:1px solid var(--border);background:var(--panel-2);border-radius:10px;padding:7px 12px;cursor:pointer;
+    display:inline-flex;align-items:center;gap:6px;font-size:13px;transition:.15s}
+  .btn:hover{border-color:var(--accent);color:var(--accent)}
+  .btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;border:0}
+  .btn.primary:hover{filter:brightness(1.06);color:#fff}
+  .btn.block{width:100%;justify-content:center}
+  .icon-btn{border:1px solid var(--border);background:var(--panel-2);border-radius:10px;width:34px;height:34px;
+    display:grid;place-items:center;cursor:pointer;font-size:15px;transition:.15s}
+  .icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .menu-wrap{position:relative}
+  .menu{position:absolute;right:0;top:calc(100% + 6px);background:var(--panel);border:1px solid var(--border);
+    border-radius:12px;box-shadow:var(--shadow);padding:6px;display:none;min-width:150px;z-index:40}
+  .menu.open{display:block}
+  .menu button{display:block;width:100%;text-align:left;border:0;background:transparent;padding:8px 10px;border-radius:8px;cursor:pointer}
+  .menu button:hover{background:var(--panel-2)}
+
+  /* Layout */
+  .layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:18px;padding:18px;align-items:start}
+  .sidebar{display:flex;flex-direction:column;gap:14px;position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto}
+  .content{display:flex;flex-direction:column;gap:16px;min-width:0}
+  .panel{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px}
+  .panel h2{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:10px}
+
+  /* Filters */
+  .input,select{width:100%;border:1px solid var(--border);background:var(--panel-2);border-radius:10px;padding:8px 10px;outline:none}
+  .input:focus,select:focus{border-color:var(--accent)}
+  .field{margin-top:10px}
+  .field label{display:block;font-size:11.5px;color:var(--muted);margin-bottom:4px}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .check{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:13px;cursor:pointer}
+  .check input{accent-color:var(--accent);width:15px;height:15px}
+  .tree{display:flex;flex-direction:column;gap:2px;max-height:230px;overflow:auto}
+  .tree button{border:0;background:transparent;text-align:left;padding:6px 8px;border-radius:8px;cursor:pointer;
+    display:flex;justify-content:space-between;gap:8px;font-size:12.5px;width:100%}
+  .tree button:hover{background:var(--panel-2)}
+  .tree button.active{background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);font-weight:600}
+  .tree .cnt{color:var(--muted);font-variant-numeric:tabular-nums}
+  .health{display:flex;flex-direction:column;gap:6px}
+  .health button{border:1px solid var(--border);background:var(--panel-2);border-radius:10px;padding:8px 10px;cursor:pointer;
+    display:flex;justify-content:space-between;align-items:center;font-size:12.5px}
+  .health button:hover{border-color:var(--accent)}
+  .health .n{font-weight:700;font-variant-numeric:tabular-nums}
+  .health .n.zero{color:var(--good)}
+  .health .n.bad{color:var(--bad)}
+
+  /* KPIs */
+  .kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+  .kpi{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:12px;box-shadow:var(--shadow)}
+  .kpi .k{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .kpi .v{font-size:24px;font-weight:750;letter-spacing:-.5px;margin-top:2px}
+  .kpi .s{font-size:11px;color:var(--muted)}
+  .kpi.accent .v{background:linear-gradient(135deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+  /* Charts */
+  .charts{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px}
+  .bars{display:flex;flex-direction:column;gap:8px}
+  .bar-row{display:grid;grid-template-columns:130px 1fr 34px;gap:8px;align-items:center;font-size:12px}
+  .bar-label{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted)}
+  .bar-track{height:9px;background:var(--panel-2);border-radius:999px;overflow:hidden;border:1px solid var(--border)}
+  .bar-fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2));border-radius:999px}
+  .bar-val{text-align:right;font-variant-numeric:tabular-nums}
+  .donut-wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .donut{width:112px;height:112px;flex:none}
+  .donut-total{fill:var(--text);font-size:16px;font-weight:700}
+  .legend{display:flex;flex-direction:column;gap:6px;font-size:12px}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .swatch{width:10px;height:10px;border-radius:3px;display:inline-block}
+
+  /* List */
+  .list-panel{padding:0;overflow:hidden}
+  .list-head{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--border);flex-wrap:wrap}
+  .list-head h2{font-size:14px;text-transform:none;letter-spacing:0;color:var(--text);margin:0}
+  .list-tools{margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .list-tools select{width:auto;padding:6px 8px;font-size:12.5px}
+  .list{display:flex;flex-direction:column}
+  .qcard{display:grid;grid-template-columns:1fr auto;gap:10px;padding:12px 14px;border-bottom:1px solid var(--border);cursor:pointer;transition:.12s}
+  .qcard:hover{background:var(--panel-2)}
+  .qcard-main{min-width:0}
+  .qcard-meta{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:5px}
+  .badge{font-size:10.5px;padding:2px 7px;border-radius:999px;border:1px solid var(--border);color:var(--muted);background:var(--panel-2);white-space:nowrap}
+  .badge.id{font-variant-numeric:tabular-nums}
+  .badge.easy{color:var(--good);border-color:color-mix(in srgb,var(--good) 40%,var(--border))}
+  .badge.medium{color:var(--warn);border-color:color-mix(in srgb,var(--warn) 40%,var(--border))}
+  .badge.hard{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,var(--border))}
+  .badge.ok{color:var(--good)}
+  .badge.warn{color:var(--warn)}
+  .badge.flag{color:var(--bad)}
+  .badge.book{color:var(--accent-2)}
+  .qtext{margin:0;font-size:13.5px;font-weight:550;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  .qtext.as{font-size:14px}
+  .qsub{margin:4px 0 0;font-size:11.5px;color:var(--muted)}
+  .qcard-actions{display:flex;gap:6px;align-items:flex-start}
+  .qcard-actions .icon-btn{width:30px;height:30px;font-size:13px}
+  .empty{padding:40px 20px;text-align:center;color:var(--muted)}
+  .empty h3{color:var(--text);margin-bottom:6px}
+
+  /* Pagination */
+  .pagination{display:flex;align-items:center;justify-content:center;gap:6px;padding:12px;flex-wrap:wrap}
+  .pagination button{border:1px solid var(--border);background:var(--panel-2);border-radius:8px;min-width:32px;height:32px;cursor:pointer}
+  .pagination button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .pagination button:disabled{opacity:.45;cursor:not-allowed}
+
+  /* Modal */
+  .overlay{position:fixed;inset:0;background:rgba(2,6,23,.55);backdrop-filter:blur(2px);display:none;z-index:50}
+  .overlay.show{display:block}
+  .modal{position:fixed;inset:0;display:none;place-items:center;padding:16px;z-index:60}
+  .modal.show{display:grid}
+  .modal-card{background:var(--panel);border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow);
+    width:min(920px,100%);max-height:90vh;overflow:auto;padding:18px}
+  .modal-head{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px}
+  .modal-head h2{font-size:16px;margin:0}
+  .modal-close{margin-left:auto}
+  .lang-block{border:1px solid var(--border);border-radius:12px;padding:12px;margin-top:10px;background:var(--panel-2)}
+  .lang-block h4{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+  .opt{display:flex;gap:8px;padding:7px 9px;border-radius:9px;border:1px solid var(--border);margin-top:6px;background:var(--panel)}
+  .opt.correct{border-color:var(--good);background:color-mix(in srgb,var(--good) 12%,var(--panel))}
+  .opt .letter{width:20px;height:20px;border-radius:6px;display:grid;place-items:center;background:var(--panel-2);font-size:11px;font-weight:700;flex:none}
+  .opt.correct .letter{background:var(--good);color:#fff}
+  .explain{margin-top:10px;font-size:13px;color:var(--text)}
+  .kv{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+
+  /* Toast */
+  .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);opacity:0;pointer-events:none;
+    background:var(--text);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:13px;z-index:80;transition:.25s;box-shadow:var(--shadow)}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  .mobile-only{display:none}
+  @media (max-width:1100px){
+    .kpis{grid-template-columns:repeat(3,1fr)}
+    .charts{grid-template-columns:1fr 1fr}
+    .charts .chart:first-child{grid-column:1/-1}
+  }
+  @media (max-width:860px){
+    .layout{grid-template-columns:1fr;padding:12px}
+    .sidebar{position:fixed;left:0;top:0;bottom:0;width:290px;max-width:86vw;z-index:45;background:var(--bg);
+      padding:14px;overflow:auto;transform:translateX(-105%);transition:.25s;max-height:none}
+    .sidebar.open{transform:none}
+    .mobile-only{display:grid}
+    .clock{display:none}
+    .kpis{grid-template-columns:repeat(2,1fr)}
+    .charts{grid-template-columns:1fr}
+    .charts .chart:first-child{grid-column:auto}
+    .bar-row{grid-template-columns:96px 1fr 30px}
+    .grid2{grid-template-columns:1fr}
+  }
+  @media (max-width:520px){
+    .brand h1{font-size:14px}
+    .brand p{display:none}
+    .topbar{padding:10px 12px;gap:8px}
+    .top-actions{gap:6px}
+    .btn{padding:6px 9px;font-size:12px}
+    .kpis{grid-template-columns:1fr 1fr}
+    .kpi .v{font-size:20px}
+    .qcard{grid-template-columns:1fr}
+    .qcard-actions{justify-content:flex-end}
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <button class="icon-btn mobile-only" id="menuBtn" aria-label="Filters">☰</button>
+    <div class="brand">
+      <div class="logo">অ</div>
+      <div>
+        <h1>Assam History DB</h1>
+        <p id="subtitle">Loading…</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <span class="live-pill" id="livePill"><span class="dot"></span> Live</span>
+      <span class="clock" id="clock"></span>
+      <div class="seg" id="langSeg">
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="as">অসমীয়া</button>
+        <button data-lang="both">Both</button>
+      </div>
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
+      <label class="btn" for="fileInput">Open data</label>
+      <input id="fileInput" type="file" accept=".json,.jsonl,.txt" hidden>
+      <div class="menu-wrap">
+        <button class="btn primary" id="exportBtn">Export ▾</button>
+        <div class="menu" id="exportMenu">
+          <button data-format="json">JSON</button>
+          <button data-format="jsonl">JSONL</button>
+          <button data-format="csv">CSV</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="panel">
+        <h2>Search &amp; filters</h2>
+        <input id="search" class="input" placeholder="Search question, option, topic…" autocomplete="off">
+        <div class="field"><label>Topic</label><select id="topicSel"></select></div>
+        <div class="field"><label>Subtopic</label><select id="subtopicSel"></select></div>
+        <div class="field row2">
+          <div><label>Difficulty</label>
+            <select id="diffSel"><option value="">All</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select>
+          </div>
+          <div><label>Language</label>
+            <select id="langSel"><option value="">Any</option><option value="en">English</option><option value="as">Assamese</option><option value="both">Both</option></select>
+          </div>
+        </div>
+        <label class="check"><input type="checkbox" id="verifiedOnly"> Verified only</label>
+        <label class="check"><input type="checkbox" id="flaggedOnly"> Flagged</label>
+        <label class="check"><input type="checkbox" id="bookmarkedOnly"> Bookmarked</label>
+        <div class="field"><button class="btn ghost block" id="resetBtn">Reset filters</button></div>
+      </div>
+
+      <div class="panel">
+        <h2>Topics</h2>
+        <div id="topicTree" class="tree"></div>
+      </div>
+
+      <div class="panel">
+        <h2>Data health</h2>
+        <div id="health" class="health"></div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <section class="kpis" id="kpis"></section>
+
+      <section class="charts">
+        <div class="panel chart"><h2>Questions by topic</h2><div id="topicChart" class="bars"></div></div>
+        <div class="panel chart"><h2>Difficulty</h2><div id="diffChart" class="donut-wrap"></div></div>
+        <div class="panel chart"><h2>Language coverage</h2><div id="langChart" class="bars"></div></div>
+      </section>
+
+      <section class="panel list-panel">
+        <div class="list-head">
+          <h2 id="resultsTitle">Questions</h2>
+          <div class="list-tools">
+            <span id="lastUpdated" class="muted" style="font-size:11.5px"></span>
+            <select id="sortSel">
+              <option value="id">Sort: ID</option>
+              <option value="topic">Sort: Topic</option>
+              <option value="difficulty">Sort: Difficulty</option>
+            </select>
+            <select id="pageSizeSel">
+              <option value="10">10 / page</option>
+              <option value="20" selected>20 / page</option>
+              <option value="50">50 / page</option>
+              <option value="100">100 / page</option>
+            </select>
+          </div>
+        </div>
+        <div id="list" class="list"></div>
+        <div class="pagination" id="pagination"></div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<div class="overlay" id="overlay"></div>
+<div class="modal" id="modal"><div class="modal-card" id="modalCard"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const SOURCES = ['data/assam_history.json', 'data/sample.json'];
+const LS_KEY = 'assam-db-local-v1';
+const MIN_WORDS = 35;
+
+const state = {
+  raw: [], filtered: [], filters: {q:'',topic:'',subtopic:'',difficulty:'',lang:'',verified:false,flagged:false,bookmarked:false,issue:''},
+  viewLang: 'en', sort: 'id', page: 1, pageSize: 20,
+  sourceUrl: null, lastStats: null, live: true, dupSet: new Set(),
+  local: {flagged:new Set(), bookmarked:new Set()},
+};
+
+const $ = (s, el=document) => el.querySelector(s);
+const $$ = (s, el=document) => [...el.querySelectorAll(s)];
+const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const words = s => (s||'').trim().split(/\s+/).filter(Boolean).length;
+const norm = s => (s||'').trim().toLowerCase().replace(/\s+/g,' ');
+
+function loadLocal(){
+  try {
+    const s = JSON.parse(localStorage.getItem(LS_KEY) || '{}');
+    state.local.flagged = new Set(s.flagged || []);
+    state.local.bookmarked = new Set(s.bookmarked || []);
+  } catch {}
+}
+function saveLocal(){
+  localStorage.setItem(LS_KEY, JSON.stringify({
+    flagged: [...state.local.flagged], bookmarked: [...state.local.bookmarked]
+  }));
+}
+
+function normalize(r){
+  const nested = r.question && typeof r.question === 'object';
+  const q = nested ? {...r.question} : {en: r.question || ''};
+  const o = nested ? {...r.options} : {en: r.options || []};
+  const e = nested ? {...r.explanation} : {en: r.explanation || ''};
+  return {
+    ...r,
+    question: q, options: o, explanation: e,
+    languages: r.languages || Object.keys(q),
+    answer_index: Number(r.answer_index),
+    verified: !!r.verified,
+  };
+}
+
+function parseData(text){
+  const t = text.trim();
+  if (!t) return [];
+  if (t.startsWith('[')) return JSON.parse(t);
+  return t.split('\n').filter(Boolean).map(l => JSON.parse(l));
+}
+
+async function fetchText(url){
+  const res = await fetch(url + (url.includes('?')?'&':'?') + 't=' + Date.now(), {cache:'no-store'});
+  if (!res.ok) throw new Error('HTTP ' + res.status);
+  return res.text();
+}
+
+function setData(records, sourceUrl, opts={}){
+  state.raw = records.map(normalize);
+  state.sourceUrl = sourceUrl;
+  const dup = new Map();
+  state.raw.forEach(r => { const k = norm(r.question.en); dup.set(k, (dup.get(k)||0)+1); });
+  state.dupSet = new Set([...dup.entries()].filter(([,n]) => n>1).map(([k]) => k));
+  buildTopicOptions();
+  if (!opts.keepFilters) resetFilterState();
+  applyFilters();
+  const t = state.raw.length ? new Date().toLocaleString() : '—';
+  $('#lastUpdated').textContent = state.raw.length ? 'updated ' + t : '';
+  $('#subtitle').textContent = state.raw.length
+    ? `${state.raw.length.toLocaleString()} questions · ${new Set(state.raw.map(r=>r.topic)).size} topics · EN + AS`
+    : 'No data loaded';
+  if (sourceUrl) { $('#livePill').style.display='inline-flex'; } else { $('#livePill').style.display='none'; }
+}
+
+function resetFilterState(){
+  state.filters = {q:'',topic:'',subtopic:'',difficulty:'',lang:'',verified:false,flagged:false,bookmarked:false,issue:''};
+  state.page = 1;
+  $('#search').value=''; $('#topicSel').value=''; $('#subtopicSel').value='';
+  $('#diffSel').value=''; $('#langSel').value='';
+  $('#verifiedOnly').checked=false; $('#flaggedOnly').checked=false; $('#bookmarkedOnly').checked=false;
+}
+
+function buildTopicOptions(){
+  const topics = [...new Set(state.raw.map(r => r.topic))].sort();
+  const sel = $('#topicSel');
+  sel.innerHTML = '<option value="">All topics</option>' + topics.map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('');
+  fillSubtopicOptions();
+  const tree = $('#topicTree');
+  const counts = {};
+  state.raw.forEach(r => counts[r.topic] = (counts[r.topic]||0)+1);
+  tree.innerHTML = topics.map(t => `<button data-topic="${esc(t)}"><span>${esc(t)}</span><span class="cnt">${counts[t]}</span></button>`).join('') || '<span class="muted" style="padding:6px">No topics</span>';
+}
+function fillSubtopicOptions(){
+  const topic = $('#topicSel').value;
+  const subs = [...new Set(state.raw.filter(r => !topic || r.topic===topic).map(r => r.subtopic).filter(Boolean))].sort();
+  $('#subtopicSel').innerHTML = '<option value="">All subtopics</option>' + subs.map(s=>`<option value="${esc(s)}">${esc(s)}</option>`).join('');
+}
+
+function issueMatch(r, issue){
+  switch(issue){
+    case 'unverified': return !r.verified;
+    case 'missing_as': return !r.question.as;
+    case 'short_exp': return ['en','as'].some(l => r.explanation[l] && words(r.explanation[l]) < MIN_WORDS);
+    case 'bad_answer': return !(Number.isInteger(r.answer_index) && r.answer_index>=0 && r.answer_index<=3);
+    case 'dup': return state.dupSet.has(norm(r.question.en));
+    default: return true;
+  }
+}
+
+function passes(r){
+  const f = state.filters;
+  if (f.topic && r.topic !== f.topic) return false;
+  if (f.subtopic && r.subtopic !== f.subtopic) return false;
+  if (f.difficulty && r.difficulty !== f.difficulty) return false;
+  if (f.lang === 'en' && !r.question.en) return false;
+  if (f.lang === 'as' && !r.question.as) return false;
+  if (f.lang === 'both' && !(r.question.en && r.question.as)) return false;
+  if (f.verified && !r.verified) return false;
+  if (f.flagged && !state.local.flagged.has(r.id)) return false;
+  if (f.bookmarked && !state.local.bookmarked.has(r.id)) return false;
+  if (f.issue && !issueMatch(r, f.issue)) return false;
+  if (f.q){
+    const hay = [r.id,r.topic,r.subtopic,r.period,r.difficulty,r.question.en,r.question.as,
+      (r.options.en||[]).join(' '),(r.options.as||[]).join(' '),r.explanation.en,r.explanation.as,r.source]
+      .join(' ').toLowerCase();
+    if (!hay.includes(f.q.toLowerCase())) return false;
+  }
+  return true;
+}
+
+const DIFF_ORDER = {easy:0, medium:1, hard:2};
+function sortRecords(){
+  const s = state.sort;
+  state.filtered.sort((a,b)=>{
+    if (s==='topic') return a.topic.localeCompare(b.topic) || a.id.localeCompare(b.id);
+    if (s==='difficulty') return (DIFF_ORDER[a.difficulty]??9)-(DIFF_ORDER[b.difficulty]??9) || a.id.localeCompare(b.id);
+    return a.id.localeCompare(b.id);
+  });
+}
+
+function applyFilters(){
+  state.filtered = state.raw.filter(passes);
+  sortRecords();
+  state.page = 1;
+  renderKPI(); renderCharts(); renderHealth(); renderResults();
+}
+
+function renderKPI(){
+  const recs = state.filtered;
+  const total = recs.length;
+  const verified = recs.filter(r=>r.verified).length;
+  const langs = new Set(); recs.forEach(r=>Object.keys(r.question).forEach(l=>langs.add(l)));
+  const topics = new Set(recs.map(r=>r.topic)).size;
+  const subs = new Set(recs.map(r=>r.subtopic).filter(Boolean)).size;
+  let wc=0,n=0; recs.forEach(r=>['en','as'].forEach(l=>{ if(r.explanation[l]){wc+=words(r.explanation[l]);n++;} }));
+  const avg = n ? (wc/n).toFixed(1) : '0';
+  const kpis = [
+    {k:'Questions', v:total.toLocaleString(), s:`of ${state.raw.length.toLocaleString()} total`, accent:true},
+    {k:'Verified', v:verified.toLocaleString(), s:`${total?Math.round(verified/total*100):0}% of shown`},
+    {k:'Languages', v:langs.size, s:[...langs].join(' · ')||'—'},
+    {k:'Topics', v:topics, s:'categories'},
+    {k:'Subtopics', v:subs, s:'sub-categories'},
+    {k:'Avg explanation', v:avg, s:'words / language'},
+  ];
+  $('#kpis').innerHTML = kpis.map(x=>`<div class="kpi ${x.accent?'accent':''}"><div class="k">${x.k}</div><div class="v">${x.v}</div><div class="s">${esc(x.s)}</div></div>`).join('');
+}
+
+function bars(data){
+  const entries = Object.entries(data).sort((a,b)=>b[1]-a[1]);
+  const max = Math.max(...entries.map(e=>e[1]), 1);
+  if (!entries.length) return '<span class="muted">No data</span>';
+  return entries.map(([k,v])=>`<div class="bar-row"><span class="bar-label" title="${esc(k)}">${esc(k)}</span><div class="bar-track"><div class="bar-fill" style="width:${(v/max*100).toFixed(1)}%"></div></div><span class="bar-val">${v}</span></div>`).join('');
+}
+function renderCharts(){
+  const recs = state.filtered;
+  const byTopic = {}; recs.forEach(r=>byTopic[r.topic]=(byTopic[r.topic]||0)+1);
+  $('#topicChart').innerHTML = bars(byTopic);
+
+  const byDiff = {easy:0,medium:0,hard:0}; recs.forEach(r=>{ if(byDiff[r.difficulty]!=null) byDiff[r.difficulty]++; });
+  const colors = {easy:'var(--good)',medium:'var(--warn)',hard:'var(--bad)'};
+  const total = Object.values(byDiff).reduce((a,b)=>a+b,0) || 1;
+  const r0=40, c=2*Math.PI*r0; let off=0, segs='';
+  Object.entries(byDiff).forEach(([k,v])=>{ const len=c*(v/total);
+    if(v>0) segs+=`<circle r="${r0}" cx="50" cy="50" fill="none" stroke="${colors[k]}" stroke-width="12" stroke-dasharray="${len} ${c-len}" stroke-dashoffset="${-off}" transform="rotate(-90 50 50)"/>`;
+    off+=len;
+  });
+  const legend = Object.entries(byDiff).map(([k,v])=>`<span><span class="swatch" style="background:${colors[k]}"></span>${k} <b>${v}</b></span>`).join('');
+  $('#diffChart').innerHTML = `<svg viewBox="0 0 100 100" class="donut">${segs}<text x="50" y="50" text-anchor="middle" dy=".35em" class="donut-total">${total}</text></svg><div class="legend">${legend}</div>`;
+
+  const byLang = {}; recs.forEach(r=>Object.keys(r.question).forEach(l=>byLang[l]=(byLang[l]||0)+1));
+  $('#langChart').innerHTML = bars(byLang);
+}
+
+function renderHealth(){
+  const recs = state.raw;
+  const h = {
+    unverified: recs.filter(r=>!r.verified).length,
+    missing_as: recs.filter(r=>!r.question.as).length,
+    short_exp: recs.filter(r=>['en','as'].some(l=>r.explanation[l] && words(r.explanation[l])<MIN_WORDS)).length,
+    dup: recs.filter(r=>state.dupSet.has(norm(r.question.en))).length,
+    bad_answer: recs.filter(r=>!(Number.isInteger(r.answer_index)&&r.answer_index>=0&&r.answer_index<=3)).length,
+  };
+  const labels = {unverified:'Unverified', missing_as:'Missing Assamese', short_exp:`Explanation < ${MIN_WORDS} words`, dup:'Duplicate questions', bad_answer:'Invalid answer index'};
+  $('#health').innerHTML = Object.entries(h).map(([k,v])=>
+    `<button data-issue="${k}"><span>${labels[k]}</span><span class="n ${v===0?'zero':'bad'}">${v}</span></button>`
+  ).join('');
+}
+
+function pickQuestion(r){
+  if (state.viewLang==='as') return `<p class="qtext as">${esc(r.question.as || '(Assamese missing)')}</p>`;
+  if (state.viewLang==='both'){
+    return `<p class="qtext">${esc(r.question.en || '(English missing)')}</p>` +
+           `<p class="qtext as" style="margin-top:3px;color:var(--muted)">${esc(r.question.as || '(Assamese missing)')}</p>`;
+  }
+  return `<p class="qtext">${esc(r.question.en || '(English missing)')}</p>`;
+}
+
+function langBadges(r){
+  return Object.keys(r.question).map(l=>`<span class="badge">${l.toUpperCase()}</span>`).join('');
+}
+
+function renderResults(){
+  const start = (state.page-1)*state.pageSize;
+  const items = state.filtered.slice(start, start+state.pageSize);
+  const list = $('#list');
+  if (!state.filtered.length){
+    list.innerHTML = `<div class="empty"><h3>No questions match</h3><p>Try clearing filters or loading a data file.</p></div>`;
+  } else {
+    list.innerHTML = items.map(r=>`
+      <article class="qcard" data-id="${esc(r.id)}">
+        <div class="qcard-main">
+          <div class="qcard-meta">
+            <span class="badge id">${esc(r.id)}</span>
+            <span class="badge ${esc(r.difficulty)}">${esc(r.difficulty)}</span>
+            ${r.verified?'<span class="badge ok">✓ verified</span>':'<span class="badge warn">unverified</span>'}
+            ${langBadges(r)}
+            ${state.local.flagged.has(r.id)?'<span class="badge flag">⚑ flagged</span>':''}
+            ${state.local.bookmarked.has(r.id)?'<span class="badge book">★ bookmarked</span>':''}
+          </div>
+          ${pickQuestion(r)}
+          <p class="qsub">${esc(r.topic)}${r.subtopic?' › '+esc(r.subtopic):''}</p>
+        </div>
+        <div class="qcard-actions">
+          <button class="icon-btn" data-act="flag" title="Flag">⚑</button>
+          <button class="icon-btn" data-act="book" title="Bookmark">★</button>
+          <button class="icon-btn" data-act="view" title="Open">↗</button>
+        </div>
+      </article>`).join('');
+  }
+  $('#resultsTitle').textContent = `${state.filtered.length.toLocaleString()} question${state.filtered.length===1?'':'s'}`;
+  renderPagination();
+}
+
+function renderPagination(){
+  const pages = Math.max(1, Math.ceil(state.filtered.length / state.pageSize));
+  const p = state.page;
+  if (pages <= 1){ $('#pagination').innerHTML=''; return; }
+  const btn = (n,label,dis,active) => `<button data-page="${n}" ${dis?'disabled':''} class="${active?'active':''}">${label}</button>`;
+  let html = btn(p-1,'‹',p<=1,false);
+  const nums = new Set([1,pages,p,p-1,p+1].filter(n=>n>=1&&n<=pages));
+  let last=0;
+  [...nums].sort((a,b)=>a-b).forEach(n=>{
+    if (n-last>1) html += '<span class="muted" style="padding:0 4px">…</span>';
+    html += btn(n,n,false,n===p); last=n;
+  });
+  html += btn(p+1,'›',p>=pages,false);
+  $('#pagination').innerHTML = html;
+}
+
+function openModal(id){
+  const r = state.raw.find(x=>x.id===id);
+  if (!r) return;
+  const langBlock = (lang, label) => {
+    if (!r.question[lang]) return '';
+    const opts = r.options[lang] || [];
+    return `<div class="lang-block">
+      <h4>${label}</h4>
+      <p style="margin:0 0 8px;font-weight:600">${esc(r.question[lang])}</p>
+      ${opts.map((o,i)=>`<div class="opt ${i===r.answer_index?'correct':''}"><span class="letter">${'ABCD'[i]}</span><span>${esc(o)}</span></div>`).join('')}
+      <div class="explain"><b>Explanation:</b> ${esc(r.explanation[lang]||'—')}</div>
+    </div>`;
+  };
+  $('#modalCard').innerHTML = `
+    <div class="modal-head">
+      <div>
+        <h2>${esc(r.id)}</h2>
+        <div class="qcard-meta" style="margin-top:6px">
+          <span class="badge ${esc(r.difficulty)}">${esc(r.difficulty)}</span>
+          ${r.verified?'<span class="badge ok">✓ verified</span>':'<span class="badge warn">unverified</span>'}
+          <span class="badge">${esc(r.topic)}</span>
+          ${r.subtopic?`<span class="badge">${esc(r.subtopic)}</span>`:''}
+          <span class="badge">${esc(r.period)}</span>
+        </div>
+      </div>
+      <button class="icon-btn modal-close" id="modalClose">✕</button>
+    </div>
+    ${langBlock('en','English')}
+    ${langBlock('as','অসমীয়া')}
+    <div class="kv">
+      <span class="badge">Answer index: ${r.answer_index}</span>
+      ${r.source?`<span class="badge">Source: ${esc(r.source)}</span>`:''}
+    </div>
+    <div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap">
+      <button class="btn" id="modalFlag">${state.local.flagged.has(r.id)?'Unflag':'⚑ Flag'}</button>
+      <button class="btn" id="modalBook">${state.local.bookmarked.has(r.id)?'★ Unbookmark':'★ Bookmark'}</button>
+      <button class="btn" id="modalCopy">Copy JSON</button>
+    </div>`;
+  $('#modal').classList.add('show');
+  $('#modalClose').onclick = closeModal;
+  $('#modalFlag').onclick = ()=>{ toggleSet(state.local.flagged, r.id); saveLocal(); openModal(id); applyFilters(); };
+  $('#modalBook').onclick = ()=>{ toggleSet(state.local.bookmarked, r.id); saveLocal(); openModal(id); applyFilters(); };
+  $('#modalCopy').onclick = async ()=>{ try{ await navigator.clipboard.writeText(JSON.stringify(r,null,2)); toast('Copied JSON'); }catch{ toast('Copy failed'); } };
+}
+function closeModal(){ $('#modal').classList.remove('show'); }
+function toggleSet(set, id){ set.has(id) ? set.delete(id) : set.add(id); }
+
+function toast(msg){
+  const t = $('#toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(toast._t); toast._t = setTimeout(()=>t.classList.remove('show'), 2200);
+}
+
+/* Export */
+function csvCell(v){ const s = String(v==null?'':v); return /[",\n]/.test(s) ? '"'+s.replace(/"/g,'""')+'"' : s; }
+function flatten(r){
+  const row = {id:r.id, subject:r.subject, topic:r.topic, subtopic:r.subtopic||'', period:r.period,
+    difficulty:r.difficulty, answer_index:r.answer_index, verified:r.verified, source:r.source||''};
+  ['en','as'].forEach(l=>{
+    if(!r.question[l]) return;
+    row['question_'+l]=r.question[l];
+    (r.options[l]||[]).forEach((o,i)=>row['option_'+'abcd'[i]+'_'+l]=o);
+    row['answer_'+l]=(r.options[l]||[])[r.answer_index]||'';
+    row['explanation_'+l]=r.explanation[l]||'';
+  });
+  return row;
+}
+function exportData(format){
+  const recs = state.filtered.length ? state.filtered : state.raw;
+  if (!recs.length){ toast('Nothing to export'); return; }
+  let blob, name;
+  if (format==='csv'){
+    const rows = recs.map(flatten);
+    const cols = [...new Set(rows.flatMap(Object.keys))];
+    const csv = [cols.join(','), ...rows.map(r=>cols.map(c=>csvCell(r[c])).join(','))].join('\n');
+    blob = new Blob(['\ufeff'+csv], {type:'text/csv;charset=utf-8'});
+    name = 'assam_history.csv';
+  } else if (format==='jsonl'){
+    blob = new Blob([recs.map(r=>JSON.stringify(r)).join('\n')+'\n'], {type:'application/jsonl'});
+    name = 'assam_history.jsonl';
+  } else {
+    blob = new Blob([JSON.stringify(recs,null,2)], {type:'application/json'});
+    name = 'assam_history.json';
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = name; a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href), 1000);
+  toast(`Exported ${recs.length} questions as ${format.toUpperCase()}`);
+}
+
+/* Live tracking */
+async function pollStats(){
+  if (!state.live || !state.sourceUrl) return;
+  try {
+    const res = await fetch('data/stats.json?t='+Date.now(), {cache:'no-store'});
+    if (!res.ok) return;
+    const s = await res.json();
+    if (!state.lastStats || s.total !== state.lastStats.total || s.updated !== state.lastStats.updated){
+      state.lastStats = s;
+      const text = await fetchText(state.sourceUrl);
+      setData(parseData(text), state.sourceUrl, {keepFilters:true});
+      $('#lastUpdated').textContent = 'updated ' + new Date(s.updated).toLocaleString();
+    }
+  } catch {}
+}
+
+/* Wiring */
+function init(){
+  loadLocal();
+  $('#themeBtn').textContent = document.documentElement.dataset.theme === 'dark' ? '☀️' : '🌙';
+
+  $('#search').addEventListener('input', e=>{ state.filters.q=e.target.value.trim(); applyFilters(); });
+  $('#topicSel').addEventListener('change', e=>{ state.filters.topic=e.target.value; state.filters.subtopic=''; fillSubtopicOptions(); applyFilters(); });
+  $('#subtopicSel').addEventListener('change', e=>{ state.filters.subtopic=e.target.value; applyFilters(); });
+  $('#diffSel').addEventListener('change', e=>{ state.filters.difficulty=e.target.value; applyFilters(); });
+  $('#langSel').addEventListener('change', e=>{ state.filters.lang=e.target.value; applyFilters(); });
+  $('#verifiedOnly').addEventListener('change', e=>{ state.filters.verified=e.target.checked; applyFilters(); });
+  $('#flaggedOnly').addEventListener('change', e=>{ state.filters.flagged=e.target.checked; applyFilters(); });
+  $('#bookmarkedOnly').addEventListener('change', e=>{ state.filters.bookmarked=e.target.checked; applyFilters(); });
+  $('#resetBtn').addEventListener('click', ()=>{ resetFilterState(); applyFilters(); });
+  $('#sortSel').addEventListener('change', e=>{ state.sort=e.target.value; applyFilters(); });
+  $('#pageSizeSel').addEventListener('change', e=>{ state.pageSize=+e.target.value; state.page=1; renderResults(); });
+
+  $('#langSeg').addEventListener('click', e=>{
+    const b = e.target.closest('button[data-lang]'); if(!b) return;
+    state.viewLang = b.dataset.lang;
+    $$('#langSeg button').forEach(x=>x.classList.toggle('active', x===b));
+    renderResults();
+  });
+
+  $('#themeBtn').addEventListener('click', ()=>{
+    const dark = document.documentElement.dataset.theme === 'dark';
+    document.documentElement.dataset.theme = dark ? 'light' : 'dark';
+    $('#themeBtn').textContent = dark ? '🌙' : '☀️';
+    localStorage.setItem('assam-db-theme', dark ? 'light' : 'dark');
+  });
+  const savedTheme = localStorage.getItem('assam-db-theme');
+  if (savedTheme){ document.documentElement.dataset.theme = savedTheme; $('#themeBtn').textContent = savedTheme==='dark'?'☀️':'🌙'; }
+  else if (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches){
+    document.documentElement.dataset.theme='dark'; $('#themeBtn').textContent='☀️';
+  }
+
+  $('#exportBtn').addEventListener('click', e=>{ e.stopPropagation(); $('#exportMenu').classList.toggle('open'); });
+  $('#exportMenu').addEventListener('click', e=>{
+    const b = e.target.closest('button[data-format]'); if(!b) return;
+    exportData(b.dataset.format); $('#exportMenu').classList.remove('open');
+  });
+  document.addEventListener('click', ()=> $('#exportMenu').classList.remove('open'));
+
+  $('#fileInput').addEventListener('change', async e=>{
+    const file = e.target.files[0]; if(!file) return;
+    try {
+      const text = await file.text();
+      setData(parseData(text), null);
+      toast('Loaded ' + state.raw.length + ' questions');
+    } catch(err){ toast('Could not read file'); }
+  });
+
+  $('#topicTree').addEventListener('click', e=>{
+    const b = e.target.closest('button[data-topic]'); if(!b) return;
+    const t = b.dataset.topic;
+    $('#topicSel').value = state.filters.topic === t ? '' : t;
+    state.filters.topic = $('#topicSel').value;
+    state.filters.subtopic=''; fillSubtopicOptions(); applyFilters();
+    $$('#topicTree button').forEach(x=>x.classList.toggle('active', x.dataset.topic===state.filters.topic));
+  });
+
+  $('#health').addEventListener('click', e=>{
+    const b = e.target.closest('button[data-issue]'); if(!b) return;
+    const issue = b.dataset.issue;
+    state.filters.issue = state.filters.issue === issue ? '' : issue;
+    applyFilters();
+  });
+
+  $('#list').addEventListener('click', e=>{
+    const card = e.target.closest('.qcard'); if(!card) return;
+    const id = card.dataset.id;
+    const act = e.target.closest('button[data-act]')?.dataset.act;
+    if (act==='flag'){ toggleSet(state.local.flagged,id); saveLocal(); applyFilters(); return; }
+    if (act==='book'){ toggleSet(state.local.bookmarked,id); saveLocal(); applyFilters(); return; }
+    openModal(id);
+  });
+  $('#pagination').addEventListener('click', e=>{
+    const b = e.target.closest('button[data-page]'); if(!b || b.disabled) return;
+    state.page = +b.dataset.page; renderResults(); window.scrollTo({top:0,behavior:'smooth'});
+  });
+  $('#modal').addEventListener('click', e=>{ if(e.target.id==='modal') closeModal(); });
+  document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeModal(); });
+
+  $('#menuBtn').addEventListener('click', ()=>{ $('#sidebar').classList.toggle('open'); $('#overlay').classList.toggle('show'); });
+  $('#overlay').addEventListener('click', ()=>{ $('#sidebar').classList.remove('open'); $('#overlay').classList.remove('show'); });
+
+  setInterval(()=>{ $('#clock').textContent = new Date().toLocaleTimeString(); }, 1000);
+  $('#clock').textContent = new Date().toLocaleTimeString();
+  setInterval(pollStats, 10000);
+
+  boot();
+}
+
+async function boot(){
+  for (const url of SOURCES){
+    try {
+      const text = await fetchText(url);
+      const recs = parseData(text);
+      if (recs.length){ setData(recs, url); return; }
+    } catch {}
+  }
+  setData([], null);
+  $('#list').innerHTML = `<div class="empty"><h3>No data file found</h3><p>Run <code>python -m http.server</code> from the repo root, or click <b>Open data</b> and choose a JSON/JSONL file.</p></div>`;
+}
+
+init();
+</script>
+</body>
+</html>

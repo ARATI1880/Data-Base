@@ -14,6 +14,7 @@ import argparse
 import json
 import sys
 from collections import Counter
+from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -97,6 +98,23 @@ def main() -> int:
     print("by topic:")
     for topic, count in Counter(r["topic"] for r in records).most_common():
         print(f"  {count:5d}  {topic}")
+
+    stats = {
+        "total": len(records),
+        "verified": sum(1 for r in records if r.get("verified")),
+        "updated": datetime.now(timezone.utc).isoformat(),
+        "by_topic": dict(Counter(r["topic"] for r in records)),
+        "by_difficulty": dict(Counter(r["difficulty"] for r in records)),
+        "by_language": {
+            lang: sum(1 for r in records if lang in r["question"])
+            for lang in sorted({l for r in records for l in r["question"]})
+        },
+    }
+    stats_path = args.output.parent / "stats.json"
+    stats_path.write_text(
+        json.dumps(stats, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+    print(f"stats   -> {stats_path}")
     return 0
 
 

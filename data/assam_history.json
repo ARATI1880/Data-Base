@@ -1,0 +1,224 @@
+[
+  {
+    "id": "AS-HIS-000001",
+    "subject": "Assam History",
+    "topic": "Ahom Kingdom",
+    "subtopic": "Foundation by Sukaphaa and early expansion",
+    "period": "Medieval",
+    "difficulty": "easy",
+    "languages": [
+      "as",
+      "en"
+    ],
+    "question": {
+      "en": "Who was the founder of the Ahom kingdom in Assam?",
+      "as": "অসমৰ আহোম ৰাজ্যৰ প্ৰতিষ্ঠাপক কোন আছিল?"
+    },
+    "options": {
+      "en": [
+        "Sukaphaa",
+        "Suhungmung",
+        "Pratap Singha",
+        "Rudra Singha"
+      ],
+      "as": [
+        "চ্যুকাফা",
+        "চ্যুহুংমুং",
+        "প্ৰতাপ সিংহ",
+        "ৰুদ্ৰ সিংহ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Sukaphaa was the founder of the Ahom kingdom. In 1228 CE, he led a small group of followers from Mong Mao across the Patkai mountains into Assam, where he laid the foundation of a powerful dynasty that ruled the region for nearly six centuries.",
+      "as": "চ্যুকাফা আছিল আহোম ৰাজ্যৰ প্ৰতিষ্ঠাপক। ১২২৮ চনত তেওঁ মং মাওৰ পৰা কেইজনমান অনুগামী লৈ পাটকাই পৰ্বত পাৰ হৈ অসমলৈ আহে আৰু ইয়াত এটা শক্তিশালী ৰাজবংশৰ প্ৰতিষ্ঠা কৰে যিটোৱে প্ৰায় ছয় শতিকা ধৰি এই অঞ্চলত শাসন কৰিছিল।"
+    },
+    "source": "Ahom History",
+    "verified": true
+  },
+  {
+    "id": "AS-HIS-000002",
+    "subject": "Assam History",
+    "topic": "Ahom Kingdom",
+    "subtopic": "Foundation by Sukaphaa and early expansion",
+    "period": "Medieval",
+    "difficulty": "medium",
+    "languages": [
+      "as",
+      "en"
+    ],
+    "question": {
+      "en": "In which year did Chaolung Sukaphaa establish the first Ahom capital at Charaideo?",
+      "as": "চাউলুং চ্যুফাই কোন চনত চৰাইদেউত প্ৰথম আহোম ৰাজধানী প্ৰতিষ্ঠা কৰিছিল?"
+    },
+    "options": {
+      "en": [
+        "1216 CE",
+        "1228 CE",
+        "1253 CE",
+        "1281 CE"
+      ],
+      "as": [
+        "১২১৬ খ্ৰীষ্টাব্দ",
+        "১২২৮ খ্ৰীষ্টাব্দ",
+        "১২৫৩ খ্ৰীষ্টাব্দ",
+        "১২৮১ খ্ৰীষ্টাব্দ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "After years of movement and consolidation through Upper Assam, Sukaphaa finally established his permanent capital at Charaideo in 1253 CE. This site became the spiritual and political heart of the early Ahom kingdom, marking a crucial step in their territorial permanence.",
+      "as": "উজন অসমৰ মাজেৰে দীৰ্ঘদিন ধৰি যাত্ৰা আৰু সংহতকৰণৰ অন্তত চ্যুফাই অৱশেষত ১২৫৩ খ্ৰীষ্টাব্দত চৰাইদেউত তেওঁৰ স্থায়ী ৰাজধানী স্থাপন কৰে। এই স্থানটো প্ৰাৰম্ভিক আহোম ৰাজ্যৰ আধ্যাত্মিক আৰু ৰাজনৈতিক কেন্দ্ৰ হৈ পৰিছিল, যিয়ে তেওঁলোকৰ ভৌগোলিক স্থায়িত্বৰ ক্ষেত্ৰত এক গুৰুত্বপূৰ্ণ পদক্ষেপ চিহ্নিত কৰিছিল।"
+    },
+    "source": "Medieval Assam History",
+    "verified": true
+  },
+  {
+    "id": "AS-HIS-000003",
+    "subject": "Assam History",
+    "topic": "Ahom Kingdom",
+    "subtopic": "Foundation by Sukaphaa and early expansion",
+    "period": "Medieval",
+    "difficulty": "hard",
+    "languages": [
+      "as",
+      "en"
+    ],
+    "question": {
+      "en": "Which indigenous community offered the earliest resistance to Sukaphaa's forces during their early expansion in Upper Assam?",
+      "as": "উজনী অসমত স্বৰ্গদেউ চ্যুকাফাৰ প্ৰাৰম্ভিক সম্প্ৰসাৰণৰ সময়ত কোনটো থলুৱা জনগোষ্ঠীয়ে আটাইতকৈ প্ৰথম প্ৰতিৰোধ আগবঢ়াইছিল?"
+    },
+    "options": {
+      "en": [
+        "Kacharis",
+        "Chhutiyas",
+        "Morans and Borahis",
+        "Koches"
+      ],
+      "as": [
+        "কছাৰী",
+        "চুতীয়া",
+        "ম মৰাণ আৰু বৰাহী",
+        "কোচ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "During the early expansion phase after crossing the Patkai range, Sukaphaa and his followers encountered local indigenous groups, primarily the Morans and the Borahis. By adopting a policy of conciliation, intermarriage, and gradual assimilation rather than sheer destruction, Sukaphaa successfully integrated these communities into the nascent Ahom state.",
+      "as": "পাটকাই পৰ্বত পাৰ হোৱাৰ পিছত প্ৰাৰম্ভিক সম্প্ৰসাৰণৰ পৰ্যায়ত চ্যুকাফা আৰু তেও মূলত থলুৱা জনগোষ্ঠী বিশেষকৈ মৰাণ আৰু বৰাহীসকলৰ সন্মুখীন হৈছিল। কেৱল ধ্বংসাত্মক নীতি নলৈ মিত্ৰতা, বিবাহ আৰু ক্ৰমশঃ একত্ৰীকৰণৰ নীতি গ্ৰহণ কৰি চ্যুকাফায়ে এই জনগোষ্ঠীসমূহক নৱগঠিত আহোম ৰাজ্যত সফলভাৱে চামিল কৰিছিল।"
+    },
+    "source": "Political History of Assam",
+    "verified": true
+  },
+  {
+    "id": "AS-HIS-000004",
+    "subject": "Assam History",
+    "topic": "Ahom Kingdom",
+    "subtopic": "Battle of Saraighat",
+    "period": "Medieval",
+    "difficulty": "easy",
+    "languages": [
+      "as",
+      "en"
+    ],
+    "question": {
+      "en": "Which Ahom commander is most famously credited with leading the Ahom forces to victory in the Battle of Saraighat?",
+      "as": "শৰাইঘাটৰ যুদ্ধত আহোম বাহিনীক বিজয়ৰ পথলৈ নেতৃত্ব দিয়াৰ বাবে কোনগৰাকী আহোম সেনাপতি সৰ্বাধিক খ্যাতি লাভ কৰিছে?"
+    },
+    "options": {
+      "en": [
+        "Pratap Singha",
+        "Lachit Borphukan",
+        "Badan Chandra Borphukan",
+        "Momai Tamuli Barbarua"
+      ],
+      "as": [
+        "প্ৰতাপ সিংহ",
+        "লাচিত বৰফুকন",
+        "বদন চন্দ্ৰ বৰফুকন",
+        "মমাই তামূলী বৰবৰুৱা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Lachit Borphukan was the brilliant military commander (Borphukan) of the Ahom kingdom who orchestrated the historic victory at the Battle of Saraighat in 1671. Despite being severely ill, his strategic brilliance, tactical use of the Brahmaputra river, and inspiring leadership enabled the Ahoms to decisively defeat the Mughal invasion led by Ram Singh I.",
+      "as": "লাচিত বৰফুকন আছিল আহোম ৰাজ্যৰ এজন প্ৰতিভাশালী সেনাপতি (বৰফুকন), যিয়ে ১৬৭১ চনত শৰাইঘাটৰ যুদ্ধত ঐতিহাসিক বিজয় লাভ কৰাত নেতৃত্ব দিছিল। গুৰুতৰভাৱে অসুস্থ হৈ থকা স্বত্বেও তেওঁৰ সামৰিক কৌশল, ব্ৰহ্মপুত্ৰ নদীৰ সঠিক ব্যৱহাৰ আৰু অনুপ্ৰেৰণাদায়ক নেতৃত্বৰ বলত আহোমে ৰামসিংহই নেতৃত্ব দিয়া মোগল আক্ৰমণক নিশ্চিতভাৱে পৰাস্ত কৰিবলৈ সক্ষম হৈছিল।"
+    },
+    "source": "Ahom History",
+    "verified": true
+  },
+  {
+    "id": "AS-HIS-000005",
+    "subject": "Assam History",
+    "topic": "Ahom Kingdom",
+    "subtopic": "Battle of Saraighat",
+    "period": "Medieval",
+    "difficulty": "medium",
+    "languages": [
+      "as",
+      "en"
+    ],
+    "question": {
+      "en": "In which year was the pivotal naval Battle of Saraighat fought on the Brahmaputra River?",
+      "as": "ব্রহ্মপুত্ৰ নদীৰ ওপৰত ঐতিহাসিক শৰাইঘাটৰ গুৰুত্বপূৰ্ণ নৌ-যুদ্ধ কোন চনত সংঘটিত হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "1615",
+        "1671",
+        "1682",
+        "1714"
+      ],
+      "as": [
+        "1615",
+        "1671",
+        "1682",
+        "1714"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The Battle of Saraighat was fought in the year 1671. It was a crucial naval battle fought on the Brahmaputra River at Saraighat (now in Guwahati), where the Ahom army successfully halted the expansionist ambitions of the Mughal Empire under Emperor Aurangzeb, who had dispatched Raja Ram Singh I to subjugate the region.",
+      "as": "শৰাইঘাটৰ যুদ্ধ ১৬৭১ চনত সংঘটিত হৈছিল। বৰ্তমান গুৱাহাটীৰ অন্তৰ্গত শৰাইঘাটত ব্ৰহ্মপুত্ৰ নদীৰ বুকুত এই গুৰুত্বপূৰ্ণ নৌ-যুদ্ধখন হৈছিল, য'ত টাই-আহোম সেনাই সম্ৰাট ঔৰংজেৱৰ অধীনস্থ মুোগল সাম্ৰাজ্যৰ সম্প্ৰসাৰণবাদী আক্ৰমণ সফলভাৱে প্ৰতিহত কৰিছিল। ঔৰংজেৱে এই অঞ্চল দখল কৰিবলৈ ৰাজা ৰাম সিং প্ৰথমক পঠিয়াইছিল যদিও আহোম সেনাপতি লাচিত বৰফুকনৰ নেতৃত্বত অসমীয়া সেনাই তেওঁলোকক পৰাজিত কৰে।"
+    },
+    "source": "Medieval Assam History",
+    "verified": true
+  },
+  {
+    "id": "AS-HIS-000006",
+    "subject": "Assam History",
+    "topic": "Ahom Kingdom",
+    "subtopic": "Battle of Saraighat",
+    "period": "Medieval",
+    "difficulty": "hard",
+    "languages": [
+      "as",
+      "en"
+    ],
+    "question": {
+      "en": "Who was the Mughal general sent by Emperor Aurangzeb to lead the massive imperial expedition against the Ahom kingdom that culminated at Saraighat?",
+      "as": "মোগল সম্ৰাট ঔৰংজেৱে আহোম ৰাজ্যৰ বিৰুদ্ধে বিশাল সাম্ৰাজ্যবাদী অভিযানৰ নেতৃত্ব দিবলৈ কোনজন মোগল সেনাপতি পঠিওৱাইছিল যি শৰাইঘাটত পৰিণত হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "Mir Jumla",
+        "Raja Ram Singh I",
+        "Shaista Khan",
+        "Shuja-ud-Din"
+      ],
+      "as": [
+        "মিৰ জুমলা",
+        "ৰাজা ৰাম সিং প্ৰথম",
+        "চায়েস্তা খাঁ",
+        "সুজা-উদ্‌-দিন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Raja Ram Singh I of Amber was dispatched by the Mughal Emperor Aurangzeb to avenge the earlier Mughal losses and recapture Guwahati from the Ahoms. However, Ram Singh I was outmaneuvered by the legendary Ahom general Lachit Borphukan during the protracted campaign, culminating in the decisive Mughal defeat at Saraighat in 1671.",
+      "as": "আমবাৰৰ ৰাজা ৰাম সিং প্ৰথমক মোগল সম্ৰাট ঔৰংজেৱে পূৰ্বৰ মোগলৰ পৰাজয়ৰ প্ৰতিশোধ ল'বলৈ আৰু আহোমসকলৰ পৰা গুৱাহাটী পুনৰ দখল কৰিবলৈ প্ৰেৰণ কৰিছিল। কিন্তু দীৰ্ঘদিনীয়া অভিযানৰ সময়ত ৰাম সিং প্ৰথম আহোমৰ কিংবদন্তি সেনাপতি লাচিত বৰফুকনৰ ওচৰত কৌশলগতভাৱে পৰাজিত হয়, যাৰ ফলত ১৬৭১ চনত শৰাইঘাটত মোগলৰ নিৰ্ণায়ক পৰাজয় ঘটে।"
+    },
+    "source": "Mughal-Ahom Conflicts",
+    "verified": true
+  }
+]

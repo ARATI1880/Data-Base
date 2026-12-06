@@ -58,6 +58,29 @@ scripts/export.py             export to CSV / SQLite / JSONL
 data/sample.json              two valid bilingual records
 ```
 
+## Dashboard (data manager preview)
+
+`index.html` is a self-contained, responsive dashboard (no build step).
+
+- KPI cards: questions, verified, languages, topics, subtopics, avg words
+- Charts: by topic, difficulty, language coverage
+- Search + filters: topic, subtopic, difficulty, language, verified, flagged, bookmarked
+- Language switch: English / Assamese / Both
+- Question detail modal with both languages and the correct option highlighted
+- Data health: unverified, missing Assamese, short explanations, duplicates, bad answer index
+- Flag / bookmark (saved in the browser), copy JSON
+- Export the current view to JSON / JSONL / CSV
+- Live tracking: polls `data/stats.json` every 10s and reloads when the build changes
+- Works offline via **Open data** (choose any JSON/JSONL file)
+
+```bash
+python -m http.server 8000
+# open http://localhost:8000
+```
+
+GitHub Pages: Settings -> Pages -> Deploy from branch -> `master` / root.
+The dashboard then lives at `https://<user>.github.io/Data-Base/`.
+
 ## Cost and time for 20,000
 
 English generation: ~3M output + 2M input tokens. Assamese translation adds

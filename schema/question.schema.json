@@ -86,6 +86,10 @@
     "source": {
       "type": "string",
       "description": "Optional citation"
+    },
+    "verified": {
+      "type": "boolean",
+      "description": "True when the answer passed the independent check"
     }
   },
   "$defs": {

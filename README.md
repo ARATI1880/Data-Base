@@ -50,9 +50,11 @@ Every record has 4 options, one correct answer, and an explanation of at least
 schema/question.schema.json   bilingual JSON Schema
 data/plan.json                20,000 target + quotas + languages
 scripts/generate.py           English generation (plan-driven, resumable)
+scripts/verify.py             independent re-solve to catch wrong keys
 scripts/translate.py          add Assamese (resumable)
 scripts/build.py              merge shards -> validated JSON + stats
 scripts/validate.py           rule checker (per language)
+scripts/export.py             export to CSV / SQLite / JSONL
 data/sample.json              two valid bilingual records
 ```
 
@@ -83,20 +85,61 @@ python scripts/generate.py --plan data/plan.json --dry-run
 # 2. generate English (resumable, stops at 20,000)
 python scripts/generate.py --plan data/plan.json --out data/generated.jsonl
 
-# 3. translate to Assamese (resumable)
+# 3. independently re-solve each question to catch wrong answer keys
+python scripts/verify.py --input data/generated.jsonl \
+    --out data/verification.jsonl --runs 2
+
+# 4. translate to Assamese (resumable)
 python scripts/translate.py --input data/generated.jsonl \
     --output data/bilingual.jsonl --to as
 
-# 4. merge + validate into the final JSON
+# 5. merge + validate, keeping only verified answers
 python scripts/build.py --input data/bilingual.jsonl \
-    --output data/assam_history.json --require en as
+    --output data/assam_history.json --require en as \
+    --verification data/verification.jsonl --require-pass
 
-# 5. optional strict check
+# 6. optional strict check
 python scripts/validate.py data/assam_history.json --require en as --strict
+
+# 7. export for other projects
+python scripts/export.py --input data/assam_history.json --outdir data/export
 ```
 
 Split work across runs or machines by writing `data/part-01.jsonl`, ... and
 passing them all to `build.py` with a glob.
+
+## Accuracy (no wrong answers)
+
+Automated generation alone cannot guarantee zero wrong answers, especially on
+regional history. The pipeline reduces errors in layers:
+
+1. **Independent re-solve** (`verify.py`): the model answers each question
+   without seeing the stored key, twice, once with shuffled options. The stored
+   answer must match every pick, otherwise the record is `fail` or `uncertain`.
+2. **Build gate** (`build.py --require-pass`): only `pass` records enter the
+   final JSON; `verified: true` is set on them.
+3. **Expert review**: a human checks all `fail`/`uncertain` records and a
+   random 1–2% of the rest. This is the only step that can approach 100%.
+
+Keep `data/verification.jsonl` in the repo as an audit trail.
+
+## Export to any project
+
+The final JSON is already portable. `export.py` also produces:
+
+| Format | File | Use |
+|---|---|---|
+| JSON | `assam_history.json` | any app, direct import |
+| JSONL | `questions.jsonl` | streaming / fine-tuning |
+| CSV | `questions.csv` | Excel, Google Sheets, no-code tools |
+| SQLite | `questions.db` | mobile apps, SQL queries |
+
+```bash
+python scripts/export.py --input data/assam_history.json --outdir data/export
+```
+
+SQLite table `questions` has `question_en/as`, `option_a..d_en/as`,
+`answer_en/as`, `explanation_en/as`, plus `topic`, `difficulty`, `verified`.
 
 ## Topic allocation (20,000 unique questions)
 

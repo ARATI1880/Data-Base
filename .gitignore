@@ -4,3 +4,4 @@ __pycache__/
 .venv/
 data/generated.jsonl
 data/*.tmp
+data/export/

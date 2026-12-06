@@ -40,7 +40,7 @@ jobs:
           git config user.email "openhands@all-hands.dev"
           git add data/generated.jsonl data/verification.jsonl data/bilingual.jsonl \
                   data/assam_history.json data/manifest.json data/chunks data/search \
-                  data/config.json data/stats.json 2>/dev/null || true
+                  data/config.json data/stats.json data/pipeline_status.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "no changes"
             exit 0

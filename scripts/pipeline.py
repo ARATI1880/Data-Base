@@ -13,6 +13,7 @@ Examples:
 Run --once from cron/GitHub Actions; use --loop for an always-on machine.
 """
 import argparse
+import atexit
 import json
 import os
 import subprocess
@@ -66,6 +67,31 @@ def save_state(path: Path, state: dict) -> None:
     state["updated"] = now_pacific().isoformat()
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
+
+
+def write_status(path: Path, state: dict, info: dict, running: bool,
+                 mode: str, last_error: str | None = None) -> None:
+    try:
+        recent = []
+        log_path = path.parent / "pipeline.log"
+        if log_path.exists():
+            recent = [
+                line for line in log_path.read_text(encoding="utf-8", errors="ignore").splitlines()
+                if line.strip()
+            ][-12:]
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({
+            "updated": now_pacific().isoformat(),
+            "running": running,
+            "mode": mode,
+            "pid": os.getpid(),
+            "state": state,
+            "pending": info,
+            "last_error": last_error,
+            "recent": recent,
+        }, indent=2) + "\n", encoding="utf-8")
+    except Exception:
+        pass
 
 
 def reset_if_new_day(state: dict) -> bool:
@@ -266,6 +292,7 @@ def run_cycle(args, state: dict, log_path: Path) -> str:
     if quota:
         state["used"] = int(state["limit"])
     save_state(args.state, state)
+    write_status(args.status_file, state, pending(args), True, args.mode_label)
 
     if args.build_every_cycle:
         build_and_index(args, log_path)
@@ -289,6 +316,7 @@ def main() -> int:
     parser.add_argument("--bilingual", type=Path, default=ROOT / "data/bilingual.jsonl")
     parser.add_argument("--final", type=Path, default=ROOT / "data/assam_history.json")
     parser.add_argument("--state", type=Path, default=ROOT / "data/pipeline_state.json")
+    parser.add_argument("--status-file", type=Path, default=ROOT / "data/pipeline_status.json")
     parser.add_argument("--log", type=Path, default=ROOT / "data/pipeline.log")
     parser.add_argument("--daily-requests", type=int, default=500)
     parser.add_argument("--model", default="gemini-3.5-flash-lite")
@@ -311,6 +339,12 @@ def main() -> int:
 
     state = load_state(args.state, args.daily_requests)
     reset_if_new_day(state)
+    args.mode_label = "loop" if args.loop else "once"
+
+    if not args.dry_run:
+        write_status(args.status_file, state, pending(args), True, args.mode_label)
+        atexit.register(lambda: write_status(
+            args.status_file, state, pending(args), False, args.mode_label))
 
     if args.dry_run:
         info = pending(args)

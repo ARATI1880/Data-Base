@@ -1,0 +1,23 @@
+{
+  "updated": null,
+  "running": false,
+  "mode": "once",
+  "pid": null,
+  "state": {
+    "date": null,
+    "used": 0,
+    "limit": 500,
+    "cycles": 0
+  },
+  "pending": {
+    "generated": 0,
+    "verified": 0,
+    "translated": 0,
+    "plan_total": 20000,
+    "gen_pending": 20000,
+    "verify_pending": 0,
+    "translate_pending": 0
+  },
+  "last_error": null,
+  "recent": []
+}

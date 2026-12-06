@@ -58,6 +58,8 @@ scripts/export.py             export to CSV / SQLite / JSONL
 scripts/pipeline.py           quota-aware daily pipeline
 scripts/run_daily.sh          one-shot wrapper for cron / GitHub Actions
 scripts/github-actions-daily.yml   workflow template (copy to .github/workflows/)
+scripts/server.py             local dashboard server + automation API
+data/pipeline_status.json     last pipeline status for the dashboard
 data/sample.json              two valid bilingual records
 ```
 
@@ -104,6 +106,37 @@ token with `workflow` scope), then add `GEMINI_API_KEY` under
 Settings -> Secrets and variables -> Actions.
 
 GitHub pauses scheduled workflows after 60 days without repository activity.
+
+## Automation panel (start / stop / live status)
+
+The dashboard sidebar has an **Automation** panel. On GitHub Pages it is
+read-only and shows the last committed `data/pipeline_status.json`. To start
+and stop the pipeline and see live logs, run the local server:
+
+```bash
+python scripts/server.py
+# open http://127.0.0.1:8000
+```
+
+The panel shows today's used/limit, pending generation, verified and translated
+counts, running/idle/error state, the last error, and the last log lines.
+
+- **Start** runs `pipeline.py --once` (one day of work, then stops).
+- **Stop** terminates the running pipeline.
+- The page polls `/api/status` every 5 seconds.
+
+API endpoints:
+
+```
+GET  /api/status
+GET  /api/health
+POST /api/start   {"mode":"once"|"loop","daily_requests":500}
+POST /api/stop
+```
+
+The server binds to `127.0.0.1` by default and has **no authentication**. Do not
+expose it publicly. For a remote machine, use a reverse proxy with auth, or use
+cron / GitHub Actions instead.
 
 ## Dashboard (data manager preview)
 

@@ -27,6 +27,8 @@ from types import SimpleNamespace
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
+sys.path.insert(0, str(ROOT / "scripts"))
+import doctor  # noqa: E402
 PID_FILE = DATA / "pipeline.pid"
 STATE_FILE = DATA / "pipeline_state.json"
 STATUS_FILE = DATA / "pipeline_status.json"
@@ -79,12 +81,19 @@ def tail(lines: int = 12) -> list[str]:
     return [line for line in text if line.strip()][-lines:]
 
 
+def readiness() -> tuple[bool, list[str]]:
+    checks = doctor.quick_checks()
+    failed = [f"{c['name']}: {c['detail']}" for c in checks if not c["ok"]]
+    return all(c["ok"] for c in checks), failed
+
+
 def status_payload() -> dict:
     pid = current_pid()
     running = pid_alive(pid)
     extra = read_json(STATUS_FILE)
     state = read_json(STATE_FILE) or extra.get("state", {})
     recent = tail()
+    ready, reasons = readiness()
     last_error = extra.get("last_error")
     if not last_error:
         for line in reversed(recent):
@@ -101,6 +110,8 @@ def status_payload() -> dict:
         "mode": extra.get("mode"),
         "last_error": last_error,
         "recent": recent,
+        "ready": ready,
+        "reasons": reasons,
     }
 
 
@@ -123,6 +134,9 @@ class Handler(SimpleHTTPRequestHandler):
     def do_GET(self):
         if self.path.startswith("/api/status"):
             return self.send_json(status_payload())
+        if self.path.startswith("/api/check"):
+            checks = doctor.run_checks(api=("api=1" in self.path))
+            return self.send_json({"ready": all(c["ok"] for c in checks), "checks": checks})
         if self.path.startswith("/api/health"):
             return self.send_json({"ok": True})
         return super().do_GET()
@@ -138,7 +152,11 @@ class Handler(SimpleHTTPRequestHandler):
         if pid_alive(current_pid()):
             return self.send_json({"error": "pipeline is already running"}, 409)
         if not os.environ.get("GEMINI_API_KEY"):
-            return self.send_json({"error": "GEMINI_API_KEY is not set for this server"}, 400)
+            _, reasons = readiness()
+            return self.send_json({
+                "error": "GEMINI_API_KEY is not set. Add it to .env or export it, then restart the server.",
+                "reasons": reasons,
+            }, 400)
 
         length = int(self.headers.get("Content-Length", "0") or 0)
         try:
@@ -188,6 +206,7 @@ def main() -> int:
     if args.host not in ("127.0.0.1", "localhost"):
         print("WARNING: this server has no auth; do not expose it publicly", file=sys.stderr)
 
+    doctor.load_env()
     server = ThreadingHTTPServer((args.host, args.port), Handler)
     print(f"Dashboard + automation API: http://{args.host}:{args.port}")
     try:

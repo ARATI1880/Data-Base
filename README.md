@@ -59,6 +59,7 @@ scripts/pipeline.py           quota-aware daily pipeline
 scripts/run_daily.sh          one-shot wrapper for cron / GitHub Actions
 scripts/github-actions-daily.yml   workflow template (copy to .github/workflows/)
 scripts/server.py             local dashboard server + automation API
+scripts/doctor.py             readiness check (key, deps, plan, API)
 data/pipeline_status.json     last pipeline status for the dashboard
 data/sample.json              two valid bilingual records
 ```
@@ -123,7 +124,38 @@ counts, running/idle/error state, the last error, and the last log lines.
 
 - **Start** runs `pipeline.py --once` (one day of work, then stops).
 - **Stop** terminates the running pipeline.
+- **Check** runs the readiness checks and prints PASS/FAIL in the log box.
 - The page polls `/api/status` every 5 seconds.
+
+### Readiness check
+
+Before pressing Start, check that the system is ready:
+
+```bash
+python scripts/doctor.py          # config checks, no API call
+python scripts/doctor.py --api    # also validates the key with one tiny request
+```
+
+Example output when the key is missing:
+
+```
+PASS  Python 3.10+: 3.13.15
+PASS  google-genai: installed
+FAIL  GEMINI_API_KEY: missing — add it to .env or export it, then restart
+PASS  data/plan.json: 20,000 target · 7 topics · 36 subtopics
+PASS  data/config.json: chunk 500 · buckets 1
+PASS  data/ writable: yes
+
+Not ready: GEMINI_API_KEY
+```
+
+`server.py` and `pipeline.py` load `.env` automatically. So the simplest fix is:
+
+```bash
+cp .env.example .env
+# edit .env and set GEMINI_API_KEY=...
+python scripts/server.py
+```
 
 API endpoints:
 

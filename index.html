@@ -111,6 +111,9 @@
   .auto-bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .3s}
   .auto-actions{display:flex;gap:6px}
   .auto-actions .btn{flex:1;justify-content:center;padding:6px 8px;font-size:12px}
+  .auto-ready{font-size:11.5px;font-weight:600;color:var(--muted)}
+  .auto-ready.ok{color:var(--good)}
+  .auto-ready.bad{color:var(--bad)}
   .auto-note{font-size:11px;color:var(--muted);line-height:1.35}
   .auto-log{font:11px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--panel-2);border:1px solid var(--border);border-radius:8px;padding:6px 8px;max-height:110px;overflow:auto;white-space:pre-wrap;color:var(--muted)}
 
@@ -299,6 +302,7 @@
             <span id="autoState">Checking…</span>
             <span class="muted" id="autoBackend" style="margin-left:auto;font-size:11px"></span>
           </div>
+          <div class="auto-ready" id="autoReady">Checking readiness…</div>
           <div class="auto-grid">
             <div>Today <b id="autoUsed">—</b></div>
             <div>Pending <b id="autoPending">—</b></div>
@@ -309,6 +313,7 @@
           <div class="auto-actions">
             <button class="btn primary" id="autoStart" onclick="autoPost('/api/start',{mode:'once',daily_requests:500})">Start</button>
             <button class="btn" id="autoStop" onclick="autoPost('/api/stop',{})">Stop</button>
+            <button class="btn" id="autoCheck" onclick="autoCheck()">Check</button>
           </div>
           <div class="auto-note" id="autoNote"></div>
           <div class="auto-log" id="autoLog">No log yet.</div>
@@ -843,7 +848,7 @@ async function poll(){
 }
 
 /* automation panel */
-const AUTO={backend:false,running:false,busy:false,last:null,timer:null,flash:null};
+const AUTO={backend:false,running:false,busy:false,last:null,timer:null,flash:null,checkLog:null};
 function renderAuto(d){
   const dot=$('#autoDot'),state=$('#autoState'),backend=$('#autoBackend');
   if(!d){dot.className='auto-dot';state.textContent='No status yet';backend.textContent='';return;}
@@ -851,6 +856,9 @@ function renderAuto(d){
   dot.className='auto-dot '+(err?'err':running?'run':'off');
   state.textContent=err?'Error':running?'Running':'Idle';
   backend.textContent=AUTO.backend?'· local':'· read-only';
+  const ready=!!d.ready;
+  $('#autoReady').className='auto-ready '+(ready?'ok':'bad');
+  $('#autoReady').textContent=ready?'Ready to run':'Not ready: '+((d.reasons||[]).join('; ')||'unknown');
   const s=d.state||{},p=d.pending||{};
   $('#autoUsed').textContent=`${(s.used??0).toLocaleString()} / ${(s.limit??0).toLocaleString()}`;
   $('#autoPending').textContent=(p.gen_pending??0).toLocaleString();
@@ -862,14 +870,17 @@ function renderAuto(d){
   $('#autoNote').textContent=flash||(err?String(err).slice(0,200):(AUTO.backend
     ?'Start/Stop controls the local pipeline.'
     :'Read-only on GitHub Pages. Run python scripts/server.py locally to start/stop.'));
-  $('#autoLog').textContent=((d.recent||[]).slice(-6).join('\n'))||'No log yet.';
+  const check=AUTO.checkLog&&Date.now()-AUTO.checkLog.at<30000?AUTO.checkLog.text:null;
+  $('#autoLog').textContent=check||((d.recent||[]).slice(-6).join('\n'))||'No log yet.';
   $('#autoStart').disabled=!AUTO.backend||running||AUTO.busy;
   $('#autoStop').disabled=!AUTO.backend||!running||AUTO.busy;
+  $('#autoCheck').disabled=!AUTO.backend||AUTO.busy;
 }
 async function autoStatus(){
   let d=null,backend=false;
   try{const r=await fetch('/api/status',{cache:'no-store'});if(r.ok){d=await r.json();backend=true;}}catch{}
   if(!d){try{d=await fetchJSON('data/pipeline_status.json');}catch{}}
+  if(d&&!backend){d={...d,ready:false,reasons:['local server not connected']};}
   AUTO.backend=backend;AUTO.last=d;AUTO.running=!!(d&&d.running);
   renderAuto(d);
 }
@@ -881,6 +892,21 @@ async function autoPost(path,body){
     if(!r.ok)throw new Error(j.error||('HTTP '+r.status));
     AUTO.flash={text:path.includes('start')?'Started.':'Stopped.',at:Date.now()};
   }catch(e){AUTO.flash={text:'Action failed: '+e.message,at:Date.now()};}
+  AUTO.busy=false;await autoStatus();
+}
+async function autoCheck(){
+  if(!AUTO.backend){
+    AUTO.flash={text:'Local server not connected. Run: python scripts/server.py',at:Date.now()};
+    renderAuto(AUTO.last);return;
+  }
+  AUTO.busy=true;renderAuto(AUTO.last);
+  try{
+    const r=await fetch('/api/check',{cache:'no-store'});
+    const j=await r.json();
+    const lines=(j.checks||[]).map(c=>`${c.ok?'PASS':'FAIL'} ${c.name}: ${c.detail}`);
+    AUTO.checkLog={text:lines.join('\n'),at:Date.now()};
+    AUTO.flash={text:j.ready?'All checks passed.':'Some checks failed — see log.',at:Date.now()};
+  }catch(e){AUTO.flash={text:'Check failed: '+e.message,at:Date.now()};}
   AUTO.busy=false;await autoStatus();
 }
 function initAuto(){

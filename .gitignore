@@ -5,3 +5,4 @@ __pycache__/
 data/generated.jsonl
 data/*.tmp
 data/export/
+.openhands/

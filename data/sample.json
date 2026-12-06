@@ -1,0 +1,28 @@
+[
+  {
+    "id": "AS-HIS-000001",
+    "subject": "Assam History",
+    "topic": "Treaty of Yandabo",
+    "period": "Modern",
+    "difficulty": "easy",
+    "language": "en",
+    "question": "In which year was the Treaty of Yandabo signed, ending the First Anglo-Burmese War?",
+    "options": ["1824", "1826", "1828", "1830"],
+    "answer_index": 1,
+    "explanation": "The Treaty of Yandabo was signed on 24 February 1826 between the British East India Company and the Burmese kingdom, formally ending the First Anglo-Burmese War. Under its terms Burma gave up its claims over Assam and Manipur, and the British gradually extended administrative control over the Brahmaputra valley, marking the beginning of colonial rule in Assam.",
+    "source": "Treaty of Yandabo, 1826"
+  },
+  {
+    "id": "AS-HIS-000002",
+    "subject": "Assam History",
+    "topic": "Ahom Kingdom",
+    "period": "Medieval",
+    "difficulty": "easy",
+    "language": "en",
+    "question": "Who founded the Ahom kingdom in the Brahmaputra valley in 1228 CE?",
+    "options": ["Sukaphaa", "Rudra Singha", "Gadadhar Singha", "Pratap Singha"],
+    "answer_index": 0,
+    "explanation": "Sukaphaa, a Tai prince from Mong Mao, crossed the Patkai hills and established the Ahom kingdom in the Brahmaputra valley in 1228 CE. His arrival is regarded as the beginning of nearly six centuries of Ahom rule, which shaped the political, social, and cultural history of Assam until British annexation in the nineteenth century.",
+    "source": "Ahom Buranji tradition"
+  }
+]

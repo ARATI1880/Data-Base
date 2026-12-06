@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/assam-history/question.schema.json",
+  "title": "Assam History MCQ",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "subject",
+    "topic",
+    "period",
+    "difficulty",
+    "language",
+    "question",
+    "options",
+    "answer_index",
+    "explanation"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^AS-HIS-[0-9]{6}$",
+      "description": "Stable unique id, e.g. AS-HIS-000123"
+    },
+    "subject": { "type": "string", "const": "Assam History" },
+    "topic": {
+      "type": "string",
+      "minLength": 2,
+      "description": "e.g. Ahom Kingdom, Koch Dynasty, Freedom Movement"
+    },
+    "period": {
+      "type": "string",
+      "enum": ["Ancient", "Medieval", "Modern", "Contemporary"]
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["easy", "medium", "hard"]
+    },
+    "language": {
+      "type": "string",
+      "enum": ["en", "hi", "as"]
+    },
+    "question": {
+      "type": "string",
+      "minLength": 10,
+      "description": "Must end with a question mark"
+    },
+    "options": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Exactly four unique options"
+    },
+    "answer_index": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Zero-based index into options"
+    },
+    "explanation": {
+      "type": "string",
+      "description": "Minimum 35 words; explains why the answer is correct"
+    },
+    "source": {
+      "type": "string",
+      "description": "Optional citation, e.g. book, archive, or URL"
+    }
+  }
+}

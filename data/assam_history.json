@@ -220,5 +220,745 @@
     },
     "source": "Mughal-Ahom Conflicts",
     "verified": true
+  },
+  {
+    "id": "GK-000001",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which sport is the Durand Cup associated with?",
+      "as": "ডুৰাণ্ড কাপ কোন খেলাৰ সৈতে জড়িত?"
+    },
+    "options": {
+      "en": [
+        "Football",
+        "Cricket",
+        "Hockey",
+        "Tennis"
+      ],
+      "as": [
+        "ফুটবল",
+        "ক্ৰিকেট",
+        "হকী",
+        "টেনিছ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The Durand Cup is one of the oldest football tournaments in India. It was first held in 1888 and is named after Sir Mortimer Durand. The tournament is organised for Indian football clubs and has been a major stage for domestic football talent. Therefore, the Durand Cup is associated with football, not cricket, hockey or tennis.",
+      "as": "ডুৰাণ্ড কাপ ভাৰতৰ অন্যতম পুৰণি ফুটবল প্ৰতিযোগিতা। ১৮৮৮ চনত প্ৰথমবাৰৰ বাবে অনুষ্ঠিত হৈছিল আৰু ইয়াৰ নামকৰণ কৰা হৈছে ছাৰ মৰ্টিমাৰ ডুৰাণ্ডৰ নামেৰে। ভাৰতীয় ফুটবল ক্লাবৰ বাবে আয়োজিত এই প্ৰতিযোগিতাখন ঘৰুৱা ফুটবল প্ৰতিভাৰ বাবে এক ডাঙৰ মঞ্চ হিচাপে পৰিগণিত হৈছে। গতিকে ডুৰাণ্ড কাপ ক্ৰিকেট, হকী বা টেনিছৰ লগত নহয়, ফুটবলৰ লগত জড়িত।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000002",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which sport is the Ranji Trophy associated with?",
+      "as": "ৰঞ্জি ট্ৰফি কোন খেলাৰ সৈতে জড়িত?"
+    },
+    "options": {
+      "en": [
+        "Football",
+        "Cricket",
+        "Hockey",
+        "Badminton"
+      ],
+      "as": [
+        "ফুটবল",
+        "ক্ৰিকেট",
+        "হকী",
+        "বেডমিণ্টন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The Ranji Trophy is India's premier domestic first-class cricket championship. It is named after Kumar Shri Ranjitsinhji, a famous Indian cricketer who played for England. The tournament features state and regional teams and is used to select players for the national team. Therefore, the Ranji Trophy is associated with cricket.",
+      "as": "ৰঞ্জি ট্ৰফী হৈছে ভাৰতৰ প্ৰিমিয়াৰ ঘৰুৱা প্ৰথম শ্ৰেণীৰ ক্ৰিকেট চেম্পিয়নশ্বিপ। ইংলেণ্ডৰ হৈ খেলা ভাৰতীয় ক্ৰিকেটাৰ কুমাৰ শ্ৰী ৰঞ্জিতসিংহজীৰ নামেৰে ইয়াৰ নামকৰণ কৰা হৈছে। এই প্ৰতিযোগিতাত ৰাজ্যিক আৰু আঞ্চলিক দলসমূহে অংশগ্ৰহণ কৰে আৰু ৰাষ্ট্ৰীয় দলৰ বাবে খেলুৱৈ নিৰ্বাচনৰ বাবে ব্যৱহাৰ কৰা হয়। সেয়ে ক্ৰিকেটৰ লগত ৰঞ্জী ট্ৰফীৰ সম্পৰ্ক আছে।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000003",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which sport is the Santosh Trophy associated with?",
+      "as": "সন্তোষ ট্ৰফি কোন খেলাৰ সৈতে জড়িত?"
+    },
+    "options": {
+      "en": [
+        "Cricket",
+        "Hockey",
+        "Football",
+        "Basketball"
+      ],
+      "as": [
+        "ক্ৰিকেট",
+        "হকী",
+        "ফুটবল",
+        "বাস্কেটবল"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The Santosh Trophy is a national football competition in India. It is contested by state and regional football associations and is named after Maharaja Santosh Chandra Gajapati Narayan Deo. The tournament has helped identify talented footballers from different parts of the country. Therefore, the Santosh Trophy is associated with football.",
+      "as": "সন্তোষ ট্ৰফী ভাৰতৰ ৰাষ্ট্ৰীয় ফুটবল প্ৰতিযোগিতা। ৰাজ্যিক আৰু আঞ্চলিক ফুটবল সন্থাই প্ৰতিদ্বন্দ্বিতা কৰা এইখন মহাৰাজা সন্তোষ চন্দ্ৰ গজাপতি নাৰায়ণ দেওৰ নামেৰে নামাকৰণ কৰা হৈছে। এই প্ৰতিযোগিতাখনে দেশৰ বিভিন্ন প্ৰান্তৰ প্ৰতিভাৱান ফুটবলাৰক চিনাক্ত কৰাত সহায় কৰিছে। গতিকে সন্তোষ ট্ৰফী ফুটবলৰ লগত জড়িত।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000004",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which sport is the Thomas Cup associated with?",
+      "as": "থমাছ কাপ কোন খেলাৰ সৈতে জড়িত?"
+    },
+    "options": {
+      "en": [
+        "Badminton",
+        "Tennis",
+        "Squash",
+        "Table Tennis"
+      ],
+      "as": [
+        "বেডমিণ্টন",
+        "টেনিছ",
+        "স্কোয়াছ",
+        "টেবুল টেনিছ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The Thomas Cup is the world team championship for men's badminton. It was first held in 1949 and is named after Sir George Thomas, a former badminton player. The tournament is organised by the Badminton World Federation and is held every two years. Therefore, the Thomas Cup is associated with men's badminton.",
+      "as": "পুৰুষৰ বেডমিণ্টনৰ বিশ্ব দলীয় চেম্পিয়নশ্বিপ হৈছে থমাছ কাপ। ১৯৪৯ চনত প্ৰথমবাৰৰ বাবে অনুষ্ঠিত হোৱা এই অনুষ্ঠানৰ নামকৰণ কৰা হৈছে প্ৰাক্তন বেডমিণ্টন খেলুৱৈ ছাৰ জৰ্জ থমাছৰ নামেৰে। বেডমিণ্টন ৱৰ্ল্ড ফেডাৰেচনৰ উদ্যোগত এই প্ৰতিযোগিতাখন প্ৰতি দুবছৰৰ মূৰে মূৰে অনুষ্ঠিত হয়। সেয়েহে পুৰুষৰ বেডমিণ্টনৰ লগত থমাছ কাপৰ সম্পৰ্ক আছে।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000005",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which sport is the Uber Cup associated with?",
+      "as": "উবাৰ কাপ কোন খেলাৰ সৈতে জড়িত?"
+    },
+    "options": {
+      "en": [
+        "Tennis",
+        "Badminton",
+        "Hockey",
+        "Cricket"
+      ],
+      "as": [
+        "টেনিছ",
+        "বেডমিণ্টন",
+        "হকী",
+        "ক্ৰিকেট"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The Uber Cup is the world team championship for women's badminton. It was first held in 1957 and is named after Betty Uber, a former English badminton player. The tournament is organised by the Badminton World Federation and is held every two years alongside the Thomas Cup. Therefore, the Uber Cup is associated with women's badminton.",
+      "as": "উবেৰ কাপ হৈছে মহিলা বেডমিণ্টনৰ বিশ্ব দলীয় চেম্পিয়নশ্বিপ। ১৯৫৭ চনত প্ৰথমবাৰৰ বাবে অনুষ্ঠিত হোৱা এই খেলখনৰ নামকৰণ কৰা হৈছে ইংৰাজ বেডমিণ্টনৰ প্ৰাক্তন খেলুৱৈ বেটী উবেৰৰ নামেৰে। বেডমিণ্টন বিশ্ব ফেডাৰেচনৰ উদ্যোগত প্ৰতি দুবছৰৰ মূৰে মূৰে থমাছ কাপৰ সমান্তৰালকৈ অনুষ্ঠিত হয় এই প্ৰতিযোগিতা। সেয়েহে উবেৰ কাপৰ লগত মহিলা বেডমিণ্টনৰ সম্পৰ্ক আছে।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000006",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which sport is the Aga Khan Cup associated with?",
+      "as": "আগা খাঁ কাপ কোন খেলাৰ সৈতে জড়িত?"
+    },
+    "options": {
+      "en": [
+        "Football",
+        "Polo",
+        "Hockey",
+        "Cricket"
+      ],
+      "as": [
+        "ফুটবল",
+        "পোলো",
+        "হকী",
+        "ক্ৰিকেট"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The Aga Khan Cup is a prestigious hockey tournament in India. It was donated by the Aga Khan and has been contested by leading hockey teams. The cup is associated with the development of Indian hockey and has featured many national-level players. Therefore, the Aga Khan Cup is associated with hockey.",
+      "as": "আগা খান কাপ ভাৰতৰ এক সন্মানীয় হকী প্ৰতিযোগিতা। আগা খানে দান কৰা এইখন আগশাৰীৰ হকী দলসমূহে প্ৰতিদ্বন্দ্বিতা কৰিছে। ভাৰতীয় হকীৰ বিকাশৰ সৈতে জড়িত এই কাপত ৰাষ্ট্ৰীয় পৰ্যায়ৰ বহু খেলুৱৈয়ে অংশগ্ৰহণ কৰিছে। গতিকে আগা খান কাপৰ লগত হকীৰ সম্পৰ্ক আছে।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000007",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which sport is the Davis Cup associated with?",
+      "as": "ডেভিছ কাপ কোন খেলাৰ সৈতে জড়িত?"
+    },
+    "options": {
+      "en": [
+        "Tennis",
+        "Badminton",
+        "Squash",
+        "Hockey"
+      ],
+      "as": [
+        "টেনিছ",
+        "বেডমিণ্টন",
+        "স্কোয়াছ",
+        "হকী"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The Davis Cup is the premier international team competition in men's tennis. It was founded in 1900 and is named after Dwight F. Davis, an American tennis player. Teams from different countries compete in a knockout format over the course of the year. Therefore, the Davis Cup is associated with tennis.",
+      "as": "ডেভিছ কাপ হৈছে পুৰুষৰ টেনিছৰ প্ৰিমিয়াৰ আন্তঃৰাষ্ট্ৰীয় দলীয় প্ৰতিযোগিতা। ১৯০০ চনত প্ৰতিষ্ঠা হোৱা এইখন আমেৰিকান টেনিছ খেলুৱৈ ড্ৱাইট এফ ডেভিছৰ নামেৰে নামাকৰণ কৰা হৈছে। বছৰটোৰ ভিতৰত বিভিন্ন দেশৰ দলসমূহে নকআউট ফৰ্মেটত প্ৰতিযোগিতাত অংশগ্ৰহণ কৰে। সেয়েহে ডেভিছ কাপৰ সৈতে টেনিছৰ সম্পৰ্ক আছে।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000008",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which sport is the Ryder Cup associated with?",
+      "as": "ৰাইডাৰ কাপ কোন খেলাৰ সৈতে জড়িত?"
+    },
+    "options": {
+      "en": [
+        "Tennis",
+        "Cricket",
+        "Polo",
+        "Golf"
+      ],
+      "as": [
+        "টেনিছ",
+        "ক্ৰিকেট",
+        "পোলো",
+        "গলফ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The Ryder Cup is a biennial team competition between golfers from Europe and the United States. It was first held in 1927 and is named after Samuel Ryder, an English businessman. The event is one of the most popular team events in professional golf. Therefore, the Ryder Cup is associated with golf.",
+      "as": "ৰাইডাৰ কাপ হৈছে ইউৰোপ আৰু আমেৰিকাৰ গলফাৰৰ মাজত দ্বিবাৰ্ষিকভাৱে অনুষ্ঠিত হোৱা দলীয় প্ৰতিযোগিতা। ১৯২৭ চনত প্ৰথমবাৰৰ বাবে অনুষ্ঠিত হোৱা এই অনুষ্ঠানৰ নামকৰণ কৰা হৈছে ইংৰাজ ব্যৱসায়ী চেমুৱেল ৰাইডাৰৰ নামেৰে। পেছাদাৰী গ’ল্ফৰ অন্যতম জনপ্ৰিয় দলীয় ইভেণ্ট। গতিকে ৰাইডাৰ কাপ গলফৰ লগত জড়িত।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000009",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "In which year did the modern Olympic Games begin?",
+      "as": "আধুনিক অলিম্পিক খেল কেতিয়া আৰম্ভ হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "1900",
+        "1896",
+        "1924",
+        "1888"
+      ],
+      "as": [
+        "১৯০০",
+        "১৮৯৬",
+        "১৯২৪",
+        "১৮৮৮"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The modern Olympic Games began in 1896 in Athens, Greece. They were revived by Pierre de Coubertin, who wanted to promote international sportsmanship and peace. The first modern Games featured athletes from fourteen countries and included nine sports. Therefore, 1896 is the correct year for the beginning of the modern Olympics.",
+      "as": "১৮৯৬ চনত গ্ৰীচৰ এথেন্সত আধুনিক অলিম্পিক গেমছ আৰম্ভ হয়। আন্তঃৰাষ্ট্ৰীয় ক্ৰীড়া আৰু শান্তিৰ প্ৰসাৰ ঘটাব বিচৰা পিয়েৰ ডি ক’বাৰ্টিনে তেওঁলোকক পুনৰ সজীৱ কৰি তুলিছিল। প্ৰথম আধুনিক গেমছত চৈধ্যখন দেশৰ খেলুৱৈয়ে অংশগ্ৰহণ কৰিছিল আৰু ইয়াত ৯টা খেল অন্তৰ্ভুক্ত কৰা হৈছিল। গতিকে আধুনিক অলিম্পিকৰ আৰম্ভণিৰ বাবে ১৮৯৬ চনটোৱেই সঠিক বছৰ।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000010",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Where were the first Asian Games held?",
+      "as": "প্ৰথম এছিয়ান গেমছ ক'ত অনুষ্ঠিত হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "Manila",
+        "Tokyo",
+        "New Delhi",
+        "Jakarta"
+      ],
+      "as": [
+        "মেনিলা",
+        "টকিঅ’",
+        "নতুন দিল্লী",
+        "জাকাৰ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The first Asian Games were held in New Delhi, India, in 1951. The event was organised to bring together athletes from Asian countries and to promote regional cooperation through sport. New Delhi hosted the Games again in 1982. Therefore, New Delhi is the correct answer for the first Asian Games.",
+      "as": "১৯৫১ চনত ভাৰতৰ নতুন দিল্লীত অনুষ্ঠিত হোৱা প্ৰথম এছিয়ান গেমছ এছিয়ান দেশৰ খেলুৱৈসকলক একত্ৰিত কৰাৰ লগতে ক্ৰীড়াৰ জৰিয়তে আঞ্চলিক সহযোগিতা বৃদ্ধিৰ বাবে আয়োজন কৰা হৈছিল। ১৯৮২ চনত নতুন দিল্লীয়ে পুনৰ এই গেমছ আয়োজন কৰিছিল।সেয়েহে প্ৰথম এছিয়ান গেমছৰ বাবে নতুন দিল্লী হৈছে শুদ্ধ উত্তৰ।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000011",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which country is the birthplace of cricket?",
+      "as": "ক্ৰিকেট খেলাৰ জন্ম কোন দেশত?"
+    },
+    "options": {
+      "en": [
+        "England",
+        "Australia",
+        "India",
+        "South Africa"
+      ],
+      "as": [
+        "ইংলেণ্ড",
+        "অষ্ট্ৰেলিয়া",
+        "ভাৰত",
+        "দক্ষিণ আফ্ৰিকা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Cricket originated in England and was played there as early as the sixteenth century. The modern rules were developed in England, and the first international matches were organised by English teams. The sport later spread to Australia, India, South Africa and other countries through British influence. Therefore, England is considered the birthplace of cricket.",
+      "as": "ইংলেণ্ডৰ পৰাই ক্ৰিকেটৰ উৎপত্তি হৈছিল আৰু ষোড়শ শতিকাৰ পৰাই তাত ক্ৰিকেট খেলা হৈছিল। ইংলেণ্ডত আধুনিক নিয়ম বিকশিত কৰা হৈছিল আৰু ইংৰাজ দলৰ দ্বাৰা প্ৰথম আন্তঃৰাষ্ট্ৰীয় খেলৰ আয়োজন কৰা হৈছিল। পৰৱৰ্তী সময়ত ব্ৰিটিছৰ প্ৰভাৱত এই খেলবিধ অষ্ট্ৰেলিয়া, ভাৰত, দক্ষিণ আফ্ৰিকা আদি দেশলৈ বিয়পি পৰে। সেয়েহে ইংলেণ্ডক ক্ৰিকেটৰ জন্মস্থান বুলি গণ্য কৰা হয়।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000012",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "How many players are there in a basketball team on the court?",
+      "as": "বাস্কেটবল খেলাত প্ৰতি দলত কিমানজন খেলুৱৈ থাকে?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "5",
+        "7",
+        "11"
+      ],
+      "as": [
+        "৬",
+        "৫",
+        "৭",
+        "১১"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A basketball team has five players on the court at a time. The five positions are usually point guard, shooting guard, small forward, power forward and centre. A team may have more players on the bench, but only five can play during the game. Therefore, the correct number is five.",
+      "as": "এটা বাস্কেটবল দলৰ ক’ৰ্টত একেলগে পাঁচজন খেলুৱৈ থাকে। এই পাঁচটা স্থান সাধাৰণতে পইণ্ট গাৰ্ড, শ্বুটিং গাৰ্ড, সৰু ফৰৱাৰ্ড, পাৱাৰ ফৰৱাৰ্ড আৰু চেণ্টাৰ। এটা দলৰ বেঞ্চত বেছি খেলুৱৈ থাকিব পাৰে, কিন্তু খেলৰ সময়ত মাত্ৰ পাঁচজনহে খেলিব পাৰে। গতিকে শুদ্ধ সংখ্যা পাঁচ।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000013",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "How many players are there in a volleyball team on the court?",
+      "as": "ভলিবল খেলাত প্ৰতি দলত কিমানজন খেলুৱৈ থাকে?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "7",
+        "6",
+        "9"
+      ],
+      "as": [
+        "৫",
+        "৭",
+        "৬",
+        "৯"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A volleyball team has six players on the court at a time. The players rotate positions after winning the serve, and each team may have substitutes on the bench. The six players are divided into front-row and back-row roles. Therefore, the correct number is six.",
+      "as": "এটা ভলীবল দলৰ ক’ৰ্টত এটা সময়ত ছয়জন খেলুৱৈ থাকে। চাৰ্ভ জয় কৰাৰ পিছত খেলুৱৈসকলে পজিচন ঘূৰাই লয়, আৰু প্ৰতিটো দলৰ বেঞ্চত বিকল্প থাকিব পাৰে। এই ছয়জন খেলুৱৈক সন্মুখৰ শাৰী আৰু পিছৰ শাৰীৰ ভূমিকাত ভাগ কৰা হৈছে। গতিকে শুদ্ধ সংখ্যাটো ছয়।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000014",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "How many players are there in a polo team?",
+      "as": "পোলো খেলাত প্ৰতি দলত কিমানজন খেলুৱৈ থাকে?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "as": [
+        "৪",
+        "৫",
+        "৬",
+        "৭"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A polo team has four players riding horses on the field at a time. The players are usually numbered one to four and have different attacking and defensive roles. The game is played in periods called chukkers. Therefore, the correct number of players in a polo team is four.",
+      "as": "এটা প’ল’ দলত খেলপথাৰত ঘোঁৰাত উঠি এবাৰত চাৰিজন খেলুৱৈ থাকে। সাধাৰণতে খেলুৱৈসকলৰ সংখ্যা একৰ পৰা চাৰিটা আৰু তেওঁলোকৰ আক্ৰমণাত্মক আৰু ৰক্ষণশীল ভূমিকা বেলেগ বেলেগ। এই খেলখন চুকেৰ নামৰ পিৰিয়ডত খেলা হয়। গতিকে প’ল’ দল এটাত খেলুৱৈৰ শুদ্ধ সংখ্যা হ’ল চাৰিজন।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000015",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "How many players are there in a water polo team?",
+      "as": "ৱাটাৰ পোলোত কিমানজন খেলুৱৈ থাকে?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "6",
+        "4",
+        "7"
+      ],
+      "as": [
+        "৫",
+        "৬",
+        "৪",
+        "৭"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "A water polo team has seven players in the water at a time, including one goalkeeper. The other six players are field players who attack and defend. Teams may also have substitutes on the bench. Therefore, the correct number of players in a water polo team is seven.",
+      "as": "এটা ৱাটাৰ প’ল’ দলত এজন গ’লৰক্ষককে ধৰি এটা সময়ত পানীত সাতজন খেলুৱৈ থাকে। বাকী ছয়জন খেলুৱৈ হৈছে আক্ৰমণ আৰু ৰক্ষা কৰা ফিল্ড খেলুৱৈ। দলসমূহৰ বেঞ্চত বিকল্প খেলুৱৈও থাকিব পাৰে। গতিকে ৱাটাৰ প’ল’ দল এটাত খেলুৱৈৰ শুদ্ধ সংখ্যা হ’ল সাতজন।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000016",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "The term 'Bull's eye' is associated with which sport?",
+      "as": "'বুল আই' শব্দটো কোন খেলাৰ সৈতে জড়িত?"
+    },
+    "options": {
+      "en": [
+        "Archery",
+        "Shooting",
+        "Darts",
+        "Golf"
+      ],
+      "as": [
+        "আৰ্চাৰী",
+        "শ্বুটিং",
+        "ডাৰ্টছ",
+        "গলফ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The term 'Bull's eye' refers to the centre of a target and is most commonly associated with shooting. In shooting competitions, hitting the bull's eye earns the highest score. The term is also used in archery and darts, but it is especially associated with shooting. Therefore, shooting is the correct answer.",
+      "as": "‘বুলৰ চকু’ শব্দটোৱে লক্ষ্যৰ কেন্দ্ৰটোক বুজায় আৰু ইয়াক বেছিভাগেই গুলীচালনাৰ লগত জড়িত। শ্বুটিং প্ৰতিযোগিতাত ম’হৰ চকুত খুন্দা মাৰিলে সৰ্বাধিক নম্বৰ পোৱা যায়। ধনুৰ্বিদ আৰু ডাৰ্টতো এই শব্দটো ব্যৱহাৰ কৰা হয় যদিও ইয়াক বিশেষকৈ গুলী চলোৱাৰ লগত জড়িত। গতিকে গুলীচালনাই শুদ্ধ উত্তৰ।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000017",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "The term 'Butterfly stroke' is associated with which sport?",
+      "as": "'বাটাৰফ্লাই ষ্ট্ৰোক' কথাটো কোন খেলাৰ সৈতে জড়িত?"
+    },
+    "options": {
+      "en": [
+        "Rowing",
+        "Diving",
+        "Swimming",
+        "Sailing"
+      ],
+      "as": [
+        "ৰ’য়িং",
+        "ডাইভিং",
+        "সাঁতোৰ",
+        "ছেইলিং"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The butterfly stroke is a swimming style in which both arms move together over the water while the legs perform a dolphin kick. It is one of the four main competitive swimming strokes and requires strength and coordination. Therefore, the butterfly stroke is associated with swimming.",
+      "as": "বাটাৰফ্লাই ষ্ট্ৰ’ক হৈছে সাঁতোৰৰ শৈলী, য’ত দুয়োখন হাত একেলগে পানীৰ ওপৰেৰে গতি কৰে আৰু ভৰি দুখনে ডলফিন কিক কৰে। ই চাৰিটা মূল প্ৰতিযোগিতামূলক সাঁতোৰ ষ্ট্ৰ’কৰ ভিতৰত অন্যতম আৰু ইয়াৰ বাবে শক্তি আৰু সমন্বয়ৰ প্ৰয়োজন। গতিকে পখিলাৰ আঘাত সাঁতোৰৰ লগত জড়িত।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000018",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "The term 'Checkmate' is used in which game?",
+      "as": "চেকমেট (Checkmate) শব্দটো কোন খেলাত ব্যৱহাৰ হয়?"
+    },
+    "options": {
+      "en": [
+        "Chess",
+        "Carrom",
+        "Ludo",
+        "Poker"
+      ],
+      "as": [
+        "দবা",
+        "কেৰাম",
+        "লুডো",
+        "প’কাৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Checkmate is a term used in chess. It occurs when a player's king is under attack and cannot escape, block the attack or capture the attacking piece. A checkmate ends the game and the player who delivers it wins. Therefore, the term is associated with chess.",
+      "as": "চেকমেট হৈছে দবা খেলত ব্যৱহৃত শব্দ। ই তেতিয়া হয় যেতিয়া কোনো খেলুৱৈৰ ৰজা আক্ৰমণৰ বলি হয় আৰু পলায়ন কৰিব নোৱাৰে, আক্ৰমণ বন্ধ কৰিব নোৱাৰে বা আক্ৰমণকাৰী টুকুৰাটো ধৰিব নোৱাৰে। এটা চেকমেটে খেলখন শেষ কৰে আৰু ইয়াক ডেলিভাৰী কৰা খেলুৱৈজন জয়ী হয়। গতিকে এই শব্দটো দবা খেলৰ লগত জড়িত।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000019",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the national sport of India?",
+      "as": "ভাৰতৰ ৰাষ্ট্ৰীয় খেল কি?"
+    },
+    "options": {
+      "en": [
+        "Cricket",
+        "Football",
+        "Kabaddi",
+        "Hockey"
+      ],
+      "as": [
+        "ক্ৰিকেট",
+        "ফুটবল",
+        "কবাডী",
+        "হকী"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Hockey is widely regarded as the national sport of India because of its historical achievements, including eight Olympic gold medals. However, the Government of India has not officially declared any sport as the national sport. Cricket, football and kabaddi are also very popular. Therefore, hockey is the commonly accepted answer.",
+      "as": "অলিম্পিকৰ আঠটা স্বৰ্ণ পদককে ধৰি ঐতিহাসিক সাফল্যৰ বাবে হকিক ভাৰতৰ ৰাষ্ট্ৰীয় ক্ৰীড়া হিচাপে বহুলভাৱে গণ্য কৰা হয়। কিন্তু ভাৰত চৰকাৰে আনুষ্ঠানিকভাৱে কোনো খেলক ৰাষ্ট্ৰীয় ক্ৰীড়া হিচাপে ঘোষণা কৰা নাই। ক্ৰিকেট, ফুটবল, কাবাডীও অতি জনপ্ৰিয়। সেয়ে হকীয়েই সৰ্বসাধাৰণে গ্ৰহণ কৰা উত্তৰ।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
+  },
+  {
+    "id": "GK-000020",
+    "subject": "GK",
+    "topic": "Sports and Culture",
+    "subtopic": "Sports and tournaments",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "How many rings are there on the Olympic flag?",
+      "as": "অলিম্পিক পতাকাত কিমানটা বৃত্ত থাকে?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "as": [
+        "৪",
+        "৫",
+        "৬",
+        "৭"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The Olympic flag has five interlocking rings. The rings represent the five inhabited continents and the colours are blue, yellow, black, green and red. The rings are interlocked to symbolise unity among nations through sport. Therefore, the correct number of rings is five.",
+      "as": "অলিম্পিকৰ পতাকাত পাঁচটা আন্তঃসংলগ্ন আঙঠি আছে। আঙঠিবোৰে পাঁচখন বসতিপ্ৰধান মহাদেশক প্ৰতিনিধিত্ব কৰে আৰু ৰংবোৰ নীলা, হালধীয়া, ক’লা, সেউজীয়া আৰু ৰঙা। ক্ৰীড়াৰ জৰিয়তে জাতিসমূহৰ মাজত ঐক্যৰ প্ৰতীক হিচাপে আঙঠিবোৰ আন্তঃসংলগ্ন কৰা হৈছে। গতিকে আঙঠিৰ শুদ্ধ সংখ্যা পাঁচটা।"
+    },
+    "source": "General Knowledge — Sports & Trophies (photo)",
+    "verified": true
   }
 ]

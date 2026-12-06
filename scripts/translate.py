@@ -81,7 +81,7 @@ def main() -> int:
     parser.add_argument("--input", type=Path, required=True)
     parser.add_argument("--output", type=Path, default=Path("data/bilingual.jsonl"))
     parser.add_argument("--to", default="as", choices=["as", "hi", "en"])
-    parser.add_argument("--model", default="gemini-2.5-flash")
+    parser.add_argument("--model", default="gemini-3.5-flash-lite")
     parser.add_argument("--sleep", type=float, default=0.5)
     args = parser.parse_args()
 
@@ -115,26 +115,25 @@ def main() -> int:
                 explanation=rec["explanation"]["en"],
             )
 
+            from gemini_retry import generate_json
+
             result = None
             for attempt in range(1, 4):
                 try:
-                    resp = client.models.generate_content(
-                        model=args.model,
-                        contents=prompt,
-                        config=types.GenerateContentConfig(
+                    obj = generate_json(
+                        client, args.model, prompt,
+                        types.GenerateContentConfig(
                             system_instruction=SYSTEM,
                             response_mime_type="application/json",
                             temperature=0.3,
                         ),
                     )
-                    obj = json.loads(resp.text)
                     if valid_translation(obj):
                         result = obj
                         break
-                    raise ValueError("invalid translation")
+                    print(f"  [retry {attempt}/3] {rec['id']}: invalid translation")
                 except Exception as exc:  # noqa: BLE001
-                    print(f"  [retry {attempt}/3] {rec['id']}: {exc}")
-                    time.sleep(2 * attempt)
+                    print(f"  [retry {attempt}/3] {rec['id']}: {str(exc)[:90]}")
 
             if result is None:
                 failed += 1

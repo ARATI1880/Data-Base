@@ -146,28 +146,24 @@ def distribute(total: int, n: int) -> list[int]:
     return [base + (1 if i < rem else 0) for i in range(n)]
 
 
-def call_model(client, model: str, prompt: str, attempts: int = 3) -> list | None:
+def call_model(client, model: str, prompt: str, attempts: int = 6) -> list | None:
     from google.genai import types
+    from gemini_retry import generate_json
 
-    for attempt in range(1, attempts + 1):
-        try:
-            resp = client.models.generate_content(
-                model=model,
-                contents=prompt,
-                config=types.GenerateContentConfig(
-                    system_instruction=SYSTEM,
-                    response_mime_type="application/json",
-                    temperature=0.9,
-                ),
-            )
-            batch = json.loads(resp.text)
-            if isinstance(batch, list):
-                return batch
-            raise ValueError("response is not a JSON array")
-        except Exception as exc:  # noqa: BLE001
-            print(f"  [retry {attempt}/{attempts}] {exc}")
-            time.sleep(2 * attempt)
-    return None
+    try:
+        batch = generate_json(
+            client, model, prompt,
+            types.GenerateContentConfig(
+                system_instruction=SYSTEM,
+                response_mime_type="application/json",
+                temperature=0.9,
+            ),
+            attempts=attempts,
+        )
+        return batch if isinstance(batch, list) else None
+    except Exception as exc:  # noqa: BLE001
+        print(f"  [skip] {str(exc)[:90]}")
+        return None
 
 
 def main() -> int:
@@ -247,7 +243,7 @@ def main() -> int:
                     if rec is None:
                         dropped += 1
                         continue
-                    h = qhash(rec["question"])
+                    h = qhash(rec["question"][language])
                     if h in seen_hashes:
                         dropped += 1
                         continue

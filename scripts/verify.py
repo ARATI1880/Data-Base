@@ -60,27 +60,26 @@ def load_jsonl(path: Path) -> list[dict]:
 
 def ask(client, model: str, question: str, options: list[str]) -> tuple[int, float] | None:
     from google.genai import types
+    from gemini_retry import generate_json
 
     prompt = PROMPT.format(
         question=question, o0=options[0], o1=options[1], o2=options[2], o3=options[3]
     )
     try:
-        resp = client.models.generate_content(
-            model=model,
-            contents=prompt,
-            config=types.GenerateContentConfig(
+        obj = generate_json(
+            client, model, prompt,
+            types.GenerateContentConfig(
                 system_instruction=SYSTEM,
                 response_mime_type="application/json",
                 temperature=0.0,
             ),
         )
-        obj = json.loads(resp.text)
         idx = int(obj["answer_index"])
         conf = float(obj.get("confidence", 0.5))
         if 0 <= idx <= 3:
             return idx, conf
     except Exception as exc:  # noqa: BLE001
-        print(f"  [warn] {exc}")
+        print(f"  [warn] {str(exc)[:90]}")
     return None
 
 
@@ -88,7 +87,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, required=True)
     parser.add_argument("--out", type=Path, default=Path("data/verification.jsonl"))
-    parser.add_argument("--model", default="gemini-2.5-flash")
+    parser.add_argument("--model", default="gemini-3.5-flash-lite")
     parser.add_argument("--runs", type=int, default=2,
                         help="independent solves per question (>=2 recommended)")
     parser.add_argument("--sleep", type=float, default=0.3)

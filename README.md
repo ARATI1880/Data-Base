@@ -12,7 +12,7 @@ Every record has 4 options, one correct answer, and an explanation of at least
 | Languages | **en + as** (Hindi slot also supported) |
 | Allocation | `data/plan.json` (7 topics, 36 subtopics) |
 | Explanation | minimum 35 words per language |
-| Model | `gemini-2.5-flash` |
+| Model | `gemini-3.5-flash-lite` |
 
 ## How two languages work
 

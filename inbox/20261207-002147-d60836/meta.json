@@ -43,10 +43,11 @@
     {
       "name": "005.jpg",
       "original": "Screenshot_2026-02-27-13-35-17-450_com.facebook.katana.jpg",
-      "status": "extracted",
+      "status": "done",
       "size": 1323848,
       "error": null,
-      "pages": 1
+      "pages": 1,
+      "done_at": 1796604017.4473882
     },
     {
       "name": "006.jpg",
@@ -57,11 +58,11 @@
       "pages": 1
     }
   ],
-  "records": 47,
+  "records": 59,
   "last_save": {
-    "added": 13,
+    "added": 12,
     "dropped": 0,
-    "total": 73,
+    "total": 85,
     "validate_ok": true
   }
 }

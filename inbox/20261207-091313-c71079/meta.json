@@ -8,9 +8,10 @@
     {
       "name": "001.pdf",
       "original": "math-page.pdf",
-      "status": "uploaded",
+      "status": "done",
       "size": 1060,
-      "error": null
+      "error": null,
+      "done_at": 1796634800.3851907
     }
   ],
   "answer_key": {

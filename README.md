@@ -365,3 +365,9 @@ The database now accepts five subjects, each with its own stable ID prefix:
 Per-subject topic plans live in `data/plan.json` under `subjects`. Existing
 Assam History records and IDs remain valid. The validator checks that each
 record's `subject` matches the prefix of its `id`.
+
+## Languages
+
+Uploads may be in **Assamese, Hindi, Bengali or English**, but every stored
+record is normalised to **English + Assamese** (`en`, `as`). Hindi and Bengali
+are source languages only; they are translated before saving.

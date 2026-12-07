@@ -5233,5 +5233,1259 @@
     },
     "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
     "verified": true
+  },
+  {
+    "id": "MATH-000048",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $3\\frac{1}{4} \\div \\left[1\\frac{1}{4} - \\frac{1}{2}\\left\\{2\\frac{1}{2} - \\left(\\frac{1}{4} - \\frac{1}{6}\\right)\\right\\}\\right]$?",
+      "as": "$3\\frac{1}{4} \\div \\left[1\\frac{1}{4} - \\frac{1}{2}\\বাওঁ\\{2\\frac{1}{2} - \\বাওঁ(\\frac{1}{4} - \\frac{1}{6}\\right)\\right\\}\\right]$ কি?"
+    },
+    "options": {
+      "en": [
+        "78",
+        "72",
+        "64",
+        "68"
+      ],
+      "as": [
+        "৭৮",
+        "৭২",
+        "৬৪",
+        "৬৮"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "First solve the innermost bracket: $\\frac{1}{4}-\\frac{1}{6}=\\frac{1}{12}$. Then $2\\frac{1}{2}-\\frac{1}{12}=\\frac{29}{12}$, half of it is $\\frac{29}{24}$, and $1\\frac{1}{4}-\\frac{29}{24}=\\frac{1}{24}$. Finally, $3\\frac{1}{4} \\div \\frac{1}{24}=78$. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "প্ৰথমে ভিতৰৰ বন্ধনীটো সমাধান কৰক: $\\frac{1}{4}-\\frac{1}{6}=\\frac{1}{12}$। তাৰ পিছত $2\\frac{1}{2}-\\frac{1}{12}=\\frac{29}{12}$, ইয়াৰ আধা $\\frac{29}{24}$, আৰু $1\\frac{1}{4}-\\frac{29}{24}=\\frac{1}{24}$। শেষত, $3\\frac{1}{4} \\div \\frac{1}{24}=78$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000049",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $12 \\div \\frac{1}{2} + 0.5 \\times \\frac{5}{2} - 2$?",
+      "as": "$12 \\div \\frac{1}{2} + 0.5 \\times \\frac{5}{2} - 2$ কি?"
+    },
+    "options": {
+      "en": [
+        "25.23",
+        "25",
+        "23.25",
+        "23"
+      ],
+      "as": [
+        "২৫.২৩",
+        "২৫",
+        "২৩.২৫",
+        "২৩"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "$12 \\div \\frac{1}{2}=24$ and $0.5 \\times \\frac{5}{2}=1.25$. Then $24+1.25-2=23.25$. Therefore, the value is $23.25$. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "$12 \\div \\frac{1}{2}=24$ আৰু $0.5 \\times \\frac{5}{2}=1.25$। তাৰ পিছত $২৪+১.২৫-২=২৩.২৫$। গতিকে মূল্য $23.25$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000050",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Which statement is true?",
+      "as": "কোনটো কথা সত্য?"
+    },
+    "options": {
+      "en": [
+        "$1.14 > 1.2$",
+        "$1.143 > 1.15$",
+        "$1.14 < 1.2$",
+        "$1.14 < 1.040$"
+      ],
+      "as": [
+        "$১.১৪ > ১.২$",
+        "$১.১৪৩ > ১.১৫$",
+        "$১.১৪ < ১.২$",
+        "$১.১৪ < ১.০৪০$"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Compare the decimals: $1.14$ is less than $1.20$, so $1.14<1.2$ is true. The other statements are false because $1.143<1.15$ and $1.14>1.040$. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "দশমিক তুলনা কৰক: $1.14$ $1.20$ তকৈ কম, গতিকে $1.14<1.2$ সঁচা। আন বিবৃতিবোৰ মিছা কাৰণ $1.143<1.15$ আৰু $1.14>1.040$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000051",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What should be subtracted from $0.1$ to get $0.03$?",
+      "as": "$0.1$ ৰ পৰা কি বিয়োগ কৰি $0.03$ পাব লাগে?"
+    },
+    "options": {
+      "en": [
+        "0.7",
+        "0.07",
+        "0.007",
+        "7"
+      ],
+      "as": [
+        "০.৭",
+        "০.০৭",
+        "০.০০৭",
+        "৭"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the number be $x$. Then $0.1-x=0.03$, so $x=0.1-0.03=0.07$. Therefore, $0.07$ must be subtracted. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "সংখ্যাটো $x$ হওক। তাৰ পিছত $0.1-x=0.03$, গতিকে $x=0.1-0.03=0.07$। গতিকে $0.07$ বিয়োগ কৰিব লাগিব। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000052",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $0.4 \\times 0.4 \\times 0.4$?",
+      "as": "$0.4 \\times 0.4 \\times 0.4$ কি?"
+    },
+    "options": {
+      "en": [
+        "6.4",
+        "0.64",
+        "0.064",
+        "0.0064"
+      ],
+      "as": [
+        "৬.৪",
+        "০.৬৪",
+        "০.০৬৪",
+        "০.০০৬৪"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "First $0.4 \\times 0.4=0.16$. Then $0.16 \\times 0.4=0.064$. Therefore, the value is $0.064$. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "প্ৰথম $0.4 \\গুণ 0.4=0.16$। তাৰ পিছত $0.16 \\গুণ 0.4=0.064$। গতিকে মূল্য $0.064$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000053",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $1.02 \\div 6$?",
+      "as": "$1.02 \\div 6$ কি?"
+    },
+    "options": {
+      "en": [
+        "1.7",
+        "0.17",
+        "0.017",
+        "17"
+      ],
+      "as": [
+        "১.৭",
+        "০.১৭",
+        "০.০১৭",
+        "১৭"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Divide: $1.02 \\div 6=0.17$. Checking, $0.17 \\times 6=1.02$. Therefore, the value is $0.17$. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "বিভাজন: $১.০২ \\div ৬=০.১৭$। পৰীক্ষা কৰি আছে, $0.17 \\গুণ 6=1.02$। গতিকে মূল্য $0.17$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000054",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Which expression is equal to $2.53 \\times 0.154$?",
+      "as": "কোনটো এক্সপ্ৰেচন $2.53 \\times 0.154$ ৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "$253 \times 0.00154$",
+        "$25.3 \times 1.54$",
+        "$253 \times 0.0154$",
+        "$25.3 \times 0.154$"
+      ],
+      "as": [
+        "$২৫৩ imes ০.০০১৫৪$",
+        "$২৫.৩ imes ১.৫৪$",
+        "$২৫৩ imes ০.০১৫৪$",
+        "$২৫.৩ imes ০.১৫৪$"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "$2.53 \\times 0.154=0.38962$. Also $253 \\times 0.00154=0.38962$, because moving the decimal two places right in one factor and two places left in the other keeps the product the same. This confirms the correct option and rules out the other three choices.",
+      "as": "$২.৫৩ \\গুণ ০.১৫৪=০.৩৮৯৬২$। লগতে $253 \\times 0.00154=0.38962$, কাৰণ দশমিকটো এটা গুণকত দুটা স্থান সোঁফালে আৰু আনটোত দুটা ঠাই বাওঁফালে স্থানান্তৰ কৰিলে উৎপাদনটো একেই থাকে। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000055",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $\\frac{6.5 \\times 4.7 + 6.5 \\times 5.3}{1.3 \\times 7.9 - 1.3 \\times 6.9}$?",
+      "as": "$\\frac{6.5 \\times 4.7 + 6.5 \\times 5.3}{1.3 \\times 7.9 - 1.3 \\times 6.9}$ কি?"
+    },
+    "options": {
+      "en": [
+        "3.9",
+        "39",
+        "34.45",
+        "50"
+      ],
+      "as": [
+        "৩.৯",
+        "৩৯",
+        "৩৪.৪৫",
+        "৫০"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The numerator is $6.5(4.7+5.3)=6.5 \\times 10=65$. The denominator is $1.3(7.9-6.9)=1.3 \\times 1=1.3$. Therefore, the value is $\\frac{65}{1.3}=50$. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "লৱটো হৈছে $6.5(4.7+5.3)=6.5 \\গুণ 10=65$। হৰটো হ’ল $১.৩(৭.৯-৬.৯)=১.৩ \\গুণ ১=১.৩$। গতিকে মানটো হ’ল $\\frac{65}{1.3}=50$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000056",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "The sum of two numbers is 50 and one number is $\\frac{2}{5}$ of the other. What are the numbers?",
+      "as": "দুটা সংখ্যাৰ যোগফল ৫০ আৰু এটা সংখ্যা আনটোৰ $\\frac{2}{5}$। সংখ্যাবোৰ কি কি?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{115}{7}, \\frac{235}{7}$",
+        "$\\frac{150}{7}, \\frac{200}{7}$",
+        "$\\frac{240}{7}, \\frac{110}{7}$",
+        "$\\frac{250}{7}, \\frac{100}{7}$"
+      ],
+      "as": [
+        "$\\frac{115}{7}, \\frac{235}{7}$",
+        "$\\frac{150}{7}, \\frac{200}{7}$",
+        "$\\frac{240}{7}, \\frac{110}{7}$",
+        "$\\frac{250}{7}, \\frac{100}{7}$"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the numbers be $x$ and $\\frac{2x}{5}$. Then $x+\\frac{2x}{5}=50$, so $\\frac{7x}{5}=50$ and $x=\\frac{250}{7}$. The other number is $\\frac{100}{7}$. Therefore, the numbers are $\\frac{250}{7}$ and $\\frac{100}{7}$. This confirms the correct option and rules out the other three choices.",
+      "as": "সংখ্যাবোৰ $x$ আৰু $\\frac{2x}{5}$ হওক। তাৰ পিছত $x+\\frac{2x}{5}=50$, গতিকে $\\frac{7x}{5}=50$ আৰু $x=\\frac{250}{7}$। আনটো সংখ্যা হ’ল $\\frac{100}{7}$। গতিকে সংখ্যাবোৰ হ’ল $\\frac{250}{7}$ আৰু $\\frac{100}{7}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000057",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is the LCM of $0.54$, $1.8$ and $7.2$?",
+      "as": "$0.54$, $1.8$ আৰু $7.2$ ৰ LCM কিমান?"
+    },
+    "options": {
+      "en": [
+        "21.6",
+        "2.16",
+        "216",
+        "0.216"
+      ],
+      "as": [
+        "২১.৬",
+        "২.১৬",
+        "২১৬",
+        "০.২১৬"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Write the decimals as fractions: $\\frac{54}{100}$, $\\frac{18}{10}$ and $\\frac{72}{10}$. LCM $=$ LCM of numerators $/$ HCF of denominators $=\\frac{216}{10}=21.6$. Therefore, the LCM is $21.6$. This confirms the correct option and rules out the other three choices.",
+      "as": "দশমিকবোৰ ভগ্নাংশ হিচাপে লিখা: $\\frac{54}{100}$, $\\frac{18}{10}$ আৰু $\\frac{72}{10}$। LCM $=$ লৱৰ LCM $/$ হৰৰ HCF $=\\frac{216}{10}=21.6$। গতিকে LCM ৰ মূল্য $21.6$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000058",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is the HCF of $1.08$, $0.36$ and $0.9$?",
+      "as": "$1.08$, $0.36$ আৰু $0.9$ ৰ HCF কিমান?"
+    },
+    "options": {
+      "en": [
+        "0.03",
+        "0.09",
+        "0.18",
+        "0.108"
+      ],
+      "as": [
+        "০.০৩",
+        "০.০৯",
+        "০.১৮",
+        "০.১০৮"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Write as $\\frac{108}{100}$, $\\frac{36}{100}$ and $\\frac{90}{100}$. HCF $=$ HCF of numerators $/$ LCM of denominators $=\\frac{18}{100}=0.18$. Therefore, the HCF is $0.18$. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "$\\frac{108}{100}$, $\\frac{36}{100}$ আৰু $\\frac{90}{100}$ হিচাপে লিখা। HCF $=$ লৱৰ HCF $/$ হৰৰ LCM $=\\frac{18}{100}=0.18$। গতিকে HCF ৰ মূল্য $0.18$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000059",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "If $4137 \\div 1.75 = 2364$, then what is $41.37 \\div 17.5$?",
+      "as": "যদি $4137 \\div 1.75 = 2364$, তেন্তে $41.37 \\div 17.5$ কি?"
+    },
+    "options": {
+      "en": [
+        "23.64",
+        "2.364",
+        "0.2364",
+        "236.4"
+      ],
+      "as": [
+        "২৩.৬৪",
+        "২.৩৬৪",
+        "০.২৩৬৪",
+        "২৩৬.৪"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Both the dividend and divisor are divided by $100$, so the quotient is also divided by $100$: $2364 \\div 1000=2.364$. Therefore, the value is $2.364$. This confirms the correct option and rules out the other three choices.",
+      "as": "লভ্যাংশ আৰু হৰণকাৰী দুয়োটাকে $100$ ৰে ভাগ কৰা হয়, গতিকে ভাগফলকো $100$ ৰে ভাগ কৰা হয়: $2364 \\div 1000=2.364$। গতিকে মূল্য $2.364$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000060",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Which number is equal to $\\frac{0.1}{0.01} + \\frac{0.01}{0.1}$?",
+      "as": "কোনটো সংখ্যা $\\frac{0.1}{0.01} + \\frac{0.01}{0.1}$ ৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "10.1",
+        "1.10",
+        "1.01",
+        "10.01"
+      ],
+      "as": [
+        "১০.১",
+        "১.১০",
+        "১.০১",
+        "১০.০১"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "$\\frac{0.1}{0.01}=10$ and $\\frac{0.01}{0.1}=0.1$. Their sum is $10+0.1=10.1$. Therefore, the correct number is $10.1$. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "$\\frac{0.1}{0.01}=10$ আৰু $\\frac{0.01}{0.1}=0.1$। তেওঁলোকৰ যোগফল হৈছে $10+0.1=10.1$। গতিকে শুদ্ধ সংখ্যাটো হ’ল $10.1$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000061",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "If $0.111$ is approximately $\\frac{1}{9}$, then which fraction is $0.777$ approximately equal to?",
+      "as": "যদি $0.111$ প্ৰায় $\\frac{1}{9}$ হয়, তেন্তে কোনটো ভগ্নাংশৰ প্ৰায় সমান $0.777$?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{5}{9}$",
+        "$\\frac{7}{9}$",
+        "$\\frac{2}{9}$",
+        "$\\frac{1}{9}$"
+      ],
+      "as": [
+        "$\\frac{5}{9}$",
+        "$\\frac{7}{9}$",
+        "$\\frac{2}{9}$",
+        "$\\frac{1}{9}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since $0.777=7 \\times 0.111$ and $0.111 \\approx \\frac{1}{9}$, we get $0.777 \\approx 7 \\times \\frac{1}{9}=\\frac{7}{9}$. Therefore, the correct fraction is $\\frac{7}{9}$. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "যিহেতু $0.777=7 \\times 0.111$ আৰু $0.111 \\approx \\frac{1}{9}$, আমি $0.777 \\প্ৰায় 7 \\গুণ \\frac{1}{9}=\\frac{7}{9}$ পাম। গতিকে শুদ্ধ ভগ্নাংশটো হ’ল $\\frac{7}{9}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000062",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "A basket has $2.5$ kg of mangoes and $4.25$ kg of oranges. What is the difference between the quantities?",
+      "as": "এটা টোপোলাত ২.৫$ কিলোগ্ৰাম আম আৰু ৪.২৫$ কিলোগ্ৰাম কমলা থাকে। পৰিমাণৰ মাজত পাৰ্থক্য কি?"
+    },
+    "options": {
+      "en": [
+        "2.2 kg",
+        "6.75 kg",
+        "1.75 kg",
+        "2.25 kg"
+      ],
+      "as": [
+        "২.২ কেজি",
+        "৬.৭৫ কেজি",
+        "১.৭৫ কেজি",
+        "২.২৫ কেজি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Subtract the smaller quantity from the larger: $4.25-2.5=1.75$ kg. Therefore, the difference is $1.75$ kg. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "Subtract the smaller quantity from the larger: $4.25-2.5=1.75$ kg. Therefore, the difference is $1.75$ kg. ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000063",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $1000(1 + 0.1 + 0.01 + 0.001)$?",
+      "as": "$১০০০(১ + ০.১ + ০.০১ + ০.০০১)$ কি?"
+    },
+    "options": {
+      "en": [
+        "111.1",
+        "1.111",
+        "11.11",
+        "1111"
+      ],
+      "as": [
+        "১১১.১",
+        "১.১১১",
+        "১১.১১",
+        "১১১১"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The sum inside the bracket is $1+0.1+0.01+0.001=1.111$. Multiplying by $1000$ gives $1111$. Therefore, the value is $1111$. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "ব্ৰেকেটৰ ভিতৰৰ যোগফল হৈছে $1+0.1+0.01+0.001=1.111$। $1000$ ৰে গুণ কৰিলে $1111$ পোৱা যায়। গতিকে মূল্য $1111$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000064",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Which is the largest among $0.9$, $0.06$, $0.12$ and $0.30$?",
+      "as": "$0.9$, $0.06$, $0.12$ আৰু $0.30$ ৰ ভিতৰত কোনটো আটাইতকৈ ডাঙৰ?"
+    },
+    "options": {
+      "en": [
+        "0.9",
+        "0.06",
+        "0.12",
+        "0.30"
+      ],
+      "as": [
+        "০.৯",
+        "০.০৬",
+        "০.১২",
+        "০.৩০"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Compare the decimals: $0.9=0.90$, which is greater than $0.30$, $0.12$ and $0.06$. Therefore, $0.9$ is the largest number. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "দশমিক তুলনা কৰক: $0.9=0.90$, যিটো $0.30$, $0.12$ আৰু $0.06$ তকৈ ডাঙৰ। গতিকে $0.9$ সৰ্বাধিক সংখ্যা। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000065",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Which is the smallest among $2.4$, $1.957$, $1.96$ and $2.04$?",
+      "as": "$2.4$, $1.957$, $1.96$ আৰু $2.04$ ৰ ভিতৰত কোনটো আটাইতকৈ সৰু?"
+    },
+    "options": {
+      "en": [
+        "2.4",
+        "1.957",
+        "1.96",
+        "2.04"
+      ],
+      "as": [
+        "২.৪",
+        "১.৯৫৭",
+        "১.৯৬",
+        "২.০৪"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Compare the decimals: $1.957$ is less than $1.96$, $2.04$ and $2.4$. Therefore, $1.957$ is the smallest number. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "দশমিক তুলনা কৰক: $1.957$ $1.96$, $2.04$ আৰু $2.4$ তকৈ কম। গতিকে $1.957$ আটাইতকৈ সৰু সংখ্যা। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000066",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "If $205 \\times 21 = 4305$, then what is $2.1 \\times 2.05$?",
+      "as": "যদি $205 \\times 21 = 4305$, তেন্তে $2.1 \\times 2.05$ কি?"
+    },
+    "options": {
+      "en": [
+        "4.305",
+        "43.05",
+        "430.5",
+        "0.4305"
+      ],
+      "as": [
+        "৪.৩০৫",
+        "৪৩.০৫",
+        "৪৩০.৫",
+        "০.৪৩০৫"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "$2.1 \\times 2.05$ has three decimal places, so shift the decimal point three places left in $4305$: $4.305$. Therefore, the value is $4.305$. This confirms the correct option and rules out the other three choices.",
+      "as": "$2.1 \\times 2.05$ ৰ তিনিটা দশমিক স্থান আছে, গতিকে দশমিক বিন্দুটো $4305$ ত বাকী থকা তিনিটা স্থানলৈ স্থানান্তৰ কৰক: $4.305$ । গতিকে মূল্য $4.305$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000067",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "If $\\frac{1}{3.718} = 0.2689$, then what is $\\frac{1}{0.0003718}$?",
+      "as": "যদি $\\frac{1}{3.718} = 0.2689$, তেন্তে $\\frac{1}{0.0003718}$ কি?"
+    },
+    "options": {
+      "en": [
+        "2689",
+        "26890",
+        "268.9",
+        "26.89"
+      ],
+      "as": [
+        "২৬৮৯",
+        "২৬৮৯০ নম্বৰত",
+        "২৬৮.৯",
+        "২৬.৮৯"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "$0.0003718=3.718 \\times 10^{-4}$. Its reciprocal is $\\frac{1}{3.718} \\times 10^{4}=0.2689 \\times 10000=2689$. Therefore, the value is $2689$. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "$০.০০০৩৭১৮=৩.৭১৮ \\গুণ ১০^{-৪}$। ইয়াৰ পাৰস্পৰিক হৈছে $\\frac{1}{3.718} \\times 10^{4}=0.2689 \\times 10000=2689$। গতিকে মূল্য $2689$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000068",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $4 - \\frac{5}{1 + \\frac{1}{3 + \\frac{1}{2}}}$?",
+      "as": "$4 - \\frac{5}{1 + \\frac{1}{3 + \\frac{1}{2}}}$ কি?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{1}{9}$",
+        "$\\frac{31}{9}$",
+        "$\\frac{35}{9}$",
+        "$\\frac{4}{9}$"
+      ],
+      "as": [
+        "$\\frac{1}{9}$",
+        "$\\frac{31}{9}$",
+        "$\\frac{35}{9}$",
+        "$\\frac{4}{9}$"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Start inside: $3+\\frac{1}{2}=\\frac{7}{2}$, so $\\frac{1}{7/2}=\\frac{2}{7}$. Then $1+\\frac{2}{7}=\\frac{9}{7}$ and $\\frac{5}{9/7}=\\frac{35}{9}$. Finally, $4-\\frac{35}{9}=\\frac{36-35}{9}=\\frac{1}{9}$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "ভিতৰৰ পৰা আৰম্ভ কৰক: $3+\\frac{1}{2}=\\frac{7}{2}$, গতিকে $\\frac{1}{7/2}=\\frac{2}{7}$। তাৰ পিছত $1+\\frac{2}{7}=\\frac{9}{7}$ আৰু $\\frac{5}{9/7}=\\frac{35}{9}$। শেষত, $4-\\frac{35}{9}=\\frac{36-35}{9}=\\frac{1}{9}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000069",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $2\\frac{2}{25}$ as a decimal?",
+      "as": "দশমিক হিচাপে $2\\frac{2}{25}$ কি?"
+    },
+    "options": {
+      "en": [
+        "2.8",
+        "2.08",
+        "0.28",
+        "2.008"
+      ],
+      "as": [
+        "২.৮",
+        "২.০৮",
+        "০.২৮",
+        "২.০০৮"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The fraction $\\frac{2}{25}$ equals $\\frac{8}{100}=0.08$. Therefore, $2\\frac{2}{25}=2.08$, not $2.8$ or $0.28$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "$\\frac{2}{25}$ ভগ্নাংশটো $\\frac{8}{100}=0.08$ ৰ সমান। গতিকে $2\\frac{2}{25}=2.08$, $2.8$ বা $0.28$ নহয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000070",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $1.007 - 0.7$?",
+      "as": "$১.০০৭ - ০.৭$ কি?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "0.37",
+        "0.307",
+        "1.707"
+      ],
+      "as": [
+        "১",
+        "০.৩৭",
+        "০.৩০৭",
+        "১.৭০৭"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Write $0.7$ as $0.700$ and subtract: $1.007-0.700=0.307$. Therefore, the value is $0.307$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "$0.7$ $0.700$ বুলি লিখি বিয়োগ কৰক: $1.007-0.700=0.307$। গতিকে মূল্য $0.307$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000071",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What should be added to $3.07$ to get $3.5$?",
+      "as": "$3.5$ পাবলৈ $3.07$ ত কি যোগ কৰিব লাগে?"
+    },
+    "options": {
+      "en": [
+        "0.57",
+        "0.34",
+        "0.43",
+        "0.02"
+      ],
+      "as": [
+        "০.৫৭",
+        "০.৩৪",
+        "০.৪৩",
+        "০.০২"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Subtract: $3.5-3.07=0.43$. Therefore, $0.43$ must be added to $3.07$ to get $3.5$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "বিয়োগ কৰক: $৩.৫-৩.০৭=০.৪৩$। গতিকে $3.5$ পাবলৈ $3.07$ ত $0.43$ যোগ কৰিব লাগিব। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000072",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $2.08 \\div 0.16$?",
+      "as": "$2.08 \\div 0.16$ কি?"
+    },
+    "options": {
+      "en": [
+        "13",
+        "0.13",
+        "1.3",
+        "130"
+      ],
+      "as": [
+        "১৩",
+        "০.১৩",
+        "১.৩",
+        "১৩০"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Multiply both numbers by $100$: $\\frac{208}{16}=13$. Therefore, the value is $13$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "দুয়োটা সংখ্যাকে $100$ ৰে গুণ কৰক: $\\frac{208}{16}=13$। গতিকে মূল্য $13$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000073",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $0.351 \\times 0.867 + 0.351 \\times 0.133$?",
+      "as": "$০.৩৫১ \\গুণ ০.৮৬৭ + ০.৩৫১ \\গুণ ০.১৩৩$ কি?"
+    },
+    "options": {
+      "en": [
+        "0.827",
+        "3.51897",
+        "8.97351",
+        "0.351"
+      ],
+      "as": [
+        "০.৮২৭",
+        "৩.৫১৮৯৭",
+        "৮.৯৭৩৫১",
+        "০.৩৫১"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Take $0.351$ common: $0.351(0.867+0.133)=0.351 \\times 1=0.351$. Therefore, the value is $0.351$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "$0.351$ সাধাৰণ লওক: $0.351(0.867+0.133)=0.351 \\times 1=0.351$। গতিকে মূল্য $0.351$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000074",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $(25.732)^2 - (15.732)^2$?",
+      "as": "$(২৫.৭৩২)^২ - (১৫.৭৩২)^২$ কি?"
+    },
+    "options": {
+      "en": [
+        "414.64",
+        "41.464",
+        "4146.4",
+        "4.1464"
+      ],
+      "as": [
+        "৪১৪.৬৪",
+        "৪১.৪৬৪",
+        "৪১৪৬.৪",
+        "৪.১৪৬৪"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Use $a^2-b^2=(a-b)(a+b)$: $(25.732-15.732)(25.732+15.732)=10 \\times 41.464=414.64$. Therefore, the value is $414.64$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "$a^2-b^2=(a-b)(a+b)$ ব্যৱহাৰ কৰক: $(25.732-15.732)(25.732+15.732)=10 \\গুণ 41.464=414.64$। গতিকে মূল্য $৪১৪.৬৪$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000075",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $8.32 \\times 0.999$?",
+      "as": "$8.32 \\times 0.999$ কি?"
+    },
+    "options": {
+      "en": [
+        "0.831168",
+        "8.31168",
+        "83.1168",
+        "none of these"
+      ],
+      "as": [
+        "০.৮৩১১৬৮",
+        "৮.৩১১৬৮",
+        "৮৩.১১৬৮",
+        "এইবোৰৰ কোনোটোৱেই নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "$0.999=1-0.001$. So $8.32 \\times 0.999=8.32-0.00832=8.31168$. Therefore, the value is $8.31168$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "$০.৯৯৯=১-০.০০১$। গতিকে $৮.৩২ \\গুণ ০.৯৯৯=৮.৩২-০.০০৮৩২=৮.৩১১৬৮$। গতিকে মূল্য $8.31168$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000076",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $\\frac{5.68}{0.4}$?",
+      "as": "$\\frac{5.68}{0.4}$ কি?"
+    },
+    "options": {
+      "en": [
+        "142",
+        "1.42",
+        "14.2",
+        "0.142"
+      ],
+      "as": [
+        "১৪২",
+        "১.৪২",
+        "১৪.২",
+        "০.১৪২"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Multiply numerator and denominator by $10$: $\\frac{56.8}{4}=14.2$. Therefore, the value is $14.2$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "লৱ আৰু হৰক $10$ ৰে গুণ কৰক: $\\frac{56.8}{4}=14.2$। গতিকে মূল্য $14.2$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000077",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $\\frac{0.382}{0.2}$?",
+      "as": "$\\frac{0.382}{0.2}$ কি?"
+    },
+    "options": {
+      "en": [
+        "0.191",
+        "1.91",
+        "19.1",
+        "191"
+      ],
+      "as": [
+        "০.১৯১",
+        "১.৯১",
+        "১৯.১",
+        "১৯১"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Multiply numerator and denominator by $10$: $\\frac{3.82}{2}=1.91$. Therefore, the value is $1.91$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "লৱ আৰু হৰক $10$ ৰে গুণ কৰক: $\\frac{3.82}{2}=1.91$। গতিকে মূল্য $1.91$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000078",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $\\frac{792}{0.8}$?",
+      "as": "$\\frac{792}{0.8}$ কি?"
+    },
+    "options": {
+      "en": [
+        "0.99",
+        "9.9",
+        "90.9",
+        "990"
+      ],
+      "as": [
+        "০.৯৯",
+        "৯.৯",
+        "৯০.৯",
+        "৯৯০"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Multiply numerator and denominator by $10$: $\\frac{7920}{8}=990$. Therefore, the value is $990$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "লৱ আৰু হৰক $10$ ৰে গুণ কৰক: $\\frac{7920}{8}=990$। গতিকে মূল্য $990$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000079",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "If $168 \\times 32 = 5376$, then what is $5.376 \\div 16.8$?",
+      "as": "যদি $168 \\times 32 = 5376$, তেন্তে $5.376 \\div 16.8$ কি?"
+    },
+    "options": {
+      "en": [
+        "0.032",
+        "0.32",
+        "32",
+        "3.2"
+      ],
+      "as": [
+        "০.০৩২",
+        "০.৩২",
+        "৩২",
+        "৩.২"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "$5.376 \\div 16.8=\\frac{5.376}{16.8}=0.32$. Checking, $0.32 \\times 16.8=5.376$. Therefore, the value is $0.32$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "$৫.৩৭৬ \\div ১৬.৮=\\frac{৫.৩৭৬}{১৬.৮}=০.৩২$। পৰীক্ষা কৰি আছে, $০.৩২ \\গুণ ১৬.৮=৫.৩৭৬$। গতিকে মূল্য $0.32$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000080",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Which list of fractions is arranged in descending order?",
+      "as": "ভগ্নাংশৰ কোনখন তালিকা অৱনমিত ক্ৰমত সজোৱা হৈছে?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{5}{7}, \\frac{4}{7}, \\frac{3}{5}, \\frac{2}{5}$",
+        "$\\frac{4}{7}, \\frac{5}{7}, \\frac{2}{5}, \\frac{3}{5}$",
+        "$\\frac{2}{5}, \\frac{3}{5}, \\frac{4}{7}, \\frac{5}{7}$",
+        "$\\frac{5}{7}, \\frac{3}{5}, \\frac{4}{7}, \\frac{2}{5}$"
+      ],
+      "as": [
+        "$\\frac{5}{7}, \\frac{4}{7}, \\frac{3}{5}, \\frac{2}{5}$",
+        "$\\frac{4}{7}, \\frac{5}{7}, \\frac{2}{5}, \\frac{3}{5}$",
+        "$\\frac{2}{5}, \\frac{3}{5}, \\frac{4}{7}, \\frac{5}{7}$",
+        "$\\frac{5}{7}, \\frac{3}{5}, \\frac{4}{7}, \\frac{2}{5}$"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Convert to decimals: $\\frac{5}{7} \\approx 0.714$, $\\frac{3}{5}=0.6$, $\\frac{4}{7} \\approx 0.571$ and $\\frac{2}{5}=0.4$. In descending order: $\\frac{5}{7}, \\frac{3}{5}, \\frac{4}{7}, \\frac{2}{5}$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "দশমিকলৈ ৰূপান্তৰ কৰক: $\\frac{5}{7} \\প্ৰায় 0.714$, $\\frac{3}{5}=0.6$, $\\frac{4}{7} \\প্ৰায় 0.571$ আৰু $\\frac{2}{5}=0.4$। অৱনমিত ক্ৰমত: $\\frac{5}{7}, \\frac{3}{5}, \\frac{4}{7}, \\frac{2}{5}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
+    "verified": true
   }
 ]

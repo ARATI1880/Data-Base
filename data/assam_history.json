@@ -960,5 +960,2484 @@
     },
     "source": "General Knowledge — Sports & Trophies (photo)",
     "verified": true
+  },
+  {
+    "id": "GK-000021",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of Austria?",
+      "as": "অষ্ট্ৰিয়াৰ মুদ্ৰাৰ নাম কি?"
+    },
+    "options": {
+      "en": [
+        "US Dollar",
+        "Euro",
+        "Pound Sterling",
+        "Swiss Franc"
+      ],
+      "as": [
+        "আমেৰিকান ডলাৰ",
+        "ইউৰো",
+        "পাউণ্ড ষ্টাৰ্লিং",
+        "ছুইছ ফ্ৰাংক"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The official currency of Austria is the euro. Austria is a member of the European Union and adopted the euro in 1999, replacing the Austrian schilling. The euro is issued by the European Central Bank and is used by many EU member states. Therefore, the correct answer is the euro, not the dollar, pound or franc.",
+      "as": "অষ্ট্ৰিয়াৰ চৰকাৰী মুদ্ৰা হৈছে ইউৰো। অষ্ট্ৰিয়া ইউৰোপীয় সংঘৰ সদস্য আৰু ১৯৯৯ চনত অষ্ট্ৰিয়াৰ শ্বিলিঙৰ ঠাইত ইউৰো গ্ৰহণ কৰে। ইউৰোপীয় কেন্দ্ৰীয় বেংকে জাৰি কৰা ইউৰো আৰু ইউৰোপীয় ইউনিয়নৰ বহু সদস্য ৰাষ্ট্ৰই ইয়াক ব্যৱহাৰ কৰে। গতিকে শুদ্ধ উত্তৰটো হ’ল ইউৰো, ডলাৰ, পাউণ্ড বা ফ্ৰাংক নহয়।"
+    },
+    "source": "Facebook screenshot — currencies (batch 20261207-002147-d60836, 001.jpg)",
+    "verified": true
+  },
+  {
+    "id": "GK-000022",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of Australia?",
+      "as": "অষ্ট্ৰেলিয়াৰ মুদ্ৰাৰ নাম কি?"
+    },
+    "options": {
+      "en": [
+        "Euro",
+        "Pound Sterling",
+        "Australian Dollar",
+        "Japanese Yen"
+      ],
+      "as": [
+        "ইউৰো",
+        "পাউণ্ড ষ্টাৰ্লিং",
+        "অষ্ট্ৰেলিয়ান ডলাৰ",
+        "জাপানী ইয়েন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The official currency of Australia is the Australian dollar. It is issued by the Reserve Bank of Australia and is represented by the symbol A$. The Australian dollar is also used in several Pacific island countries. Therefore, the correct answer is the Australian dollar, not the euro, pound or yen.",
+      "as": "অষ্ট্ৰেলিয়াৰ চৰকাৰী মুদ্ৰা হৈছে অষ্ট্ৰেলিয়ান ডলাৰ। ইয়াক অষ্ট্ৰেলিয়াৰ ৰিজাৰ্ভ বেংকে জাৰি কৰে আৰু ইয়াক A$ চিহ্নৰে প্ৰতিনিধিত্ব কৰে। প্ৰশান্ত মহাসাগৰীয় দ্বীপপুঞ্জৰ কেইবাখনো দেশতো অষ্ট্ৰেলিয়ান ডলাৰ ব্যৱহাৰ কৰা হয়। গতিকে শুদ্ধ উত্তৰটো হ’ল অষ্ট্ৰেলিয়ান ডলাৰ, ইউৰো, পাউণ্ড বা য়েন নহয়।"
+    },
+    "source": "Facebook screenshot — currencies (batch 20261207-002147-d60836, 001.jpg)",
+    "verified": true
+  },
+  {
+    "id": "GK-000023",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of the United States?",
+      "as": "আমেৰিকা যুক্তৰাষ্ট্ৰৰ মুদ্ৰাৰ নাম কি?"
+    },
+    "options": {
+      "en": [
+        "US Dollar",
+        "Euro",
+        "Pound Sterling",
+        "Canadian Dollar"
+      ],
+      "as": [
+        "আমেৰিকান ডলাৰ",
+        "ইউৰো",
+        "পাউণ্ড ষ্টাৰ্লিং",
+        "কানাডিয়ান ডলাৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The official currency of the United States is the US dollar. It is issued by the Federal Reserve and is represented by the symbol $. The US dollar is one of the most widely used reserve currencies in the world. Therefore, the correct answer is the US dollar, not the euro, pound or Canadian dollar.",
+      "as": "আমেৰিকাৰ চৰকাৰী মুদ্ৰা হৈছে আমেৰিকান ডলাৰ। ইয়াক ফেডাৰেল ৰিজাৰ্ভে জাৰি কৰে আৰু ইয়াক $ চিহ্নৰে প্ৰতিনিধিত্ব কৰে। আমেৰিকান ডলাৰ বিশ্বৰ ভিতৰতে সৰ্বাধিক ব্যৱহৃত ৰিজাৰ্ভ মুদ্ৰাৰ ভিতৰত অন্যতম। গতিকে শুদ্ধ উত্তৰটো হ’ল ইউৰো, পাউণ্ড বা কানাডিয়ান ডলাৰ নহয়, ইউৰো, পাউণ্ড বা কানাডিয়ান ডলাৰ নহয়।"
+    },
+    "source": "Facebook screenshot — currencies (batch 20261207-002147-d60836, 001.jpg)",
+    "verified": true
+  },
+  {
+    "id": "GK-000024",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of Singapore?",
+      "as": "ছিংগাপুৰৰ মুদ্ৰাৰ নাম কি?"
+    },
+    "options": {
+      "en": [
+        "Malaysian Ringgit",
+        "Thai Baht",
+        "Indonesian Rupiah",
+        "Singapore Dollar"
+      ],
+      "as": [
+        "মালয়েছিয়ান ৰিংগিট",
+        "থাই বাত",
+        "ইন্দোনেছিয়ান ৰুপিয়া",
+        "ছিংগাপুৰ ডলাৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The official currency of Singapore is the Singapore dollar. It is issued by the Monetary Authority of Singapore and is represented by the symbol S$. Singapore is a major financial centre, and its currency is widely traded in foreign exchange markets. Therefore, the correct answer is the Singapore dollar.",
+      "as": "ছিংগাপুৰৰ চৰকাৰী মুদ্ৰা হৈছে ছিংগাপুৰ ডলাৰ। ইয়াক ছিংগাপুৰৰ মুদ্ৰা কৰ্তৃপক্ষই জাৰি কৰে আৰু ইয়াক S$ চিহ্নৰে প্ৰতিনিধিত্ব কৰে। ছিংগাপুৰ এটা প্ৰধান বিত্তীয় কেন্দ্ৰ, আৰু ইয়াৰ মুদ্ৰাৰ বৈদেশিক মুদ্ৰাৰ বজাৰত ব্যাপক ব্যৱসায় হয়। গতিকে শুদ্ধ উত্তৰটো হ’ল ছিংগাপুৰ ডলাৰ।"
+    },
+    "source": "Facebook screenshot — currencies (batch 20261207-002147-d60836, 001.jpg)",
+    "verified": true
+  },
+  {
+    "id": "GK-000025",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of Saudi Arabia?",
+      "as": "ছৌদি আৰবৰ মুদ্ৰাৰ নাম কি?"
+    },
+    "options": {
+      "en": [
+        "Kuwaiti Dinar",
+        "Saudi Riyal",
+        "UAE Dirham",
+        "Iranian Rial"
+      ],
+      "as": [
+        "কুৱেইটী দিনাৰ",
+        "ছৌদি ৰিয়াল",
+        "সংযুক্ত আৰব আমিৰাতৰ দিৰহাম",
+        "ইৰানী ৰিয়াল"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The official currency of Saudi Arabia is the Saudi riyal. It is issued by the Saudi Central Bank and is subdivided into 100 halalas. The riyal is pegged to the US dollar, which helps stabilise the country's oil-based economy. Therefore, the correct answer is the Saudi riyal, not the dinar, dirham or rial.",
+      "as": "ছৌদি আৰৱৰ চৰকাৰী মুদ্ৰা হৈছে ছৌদি ৰিয়াল। ইয়াক ছৌদি কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ইয়াক ১০০টা হালালাত বিভক্ত কৰা হৈছে। ৰিয়াল আমেৰিকান ডলাৰৰ সৈতে সংযুক্ত কৰা হৈছে, যিয়ে দেশৰ তেলভিত্তিক অৰ্থনীতি সুস্থিৰ কৰাত সহায় কৰে। গতিকে শুদ্ধ উত্তৰটো হ’ল ছৌদি ৰিয়াল, দিনাৰ, দিৰহাম বা ৰিয়াল নহয়।"
+    },
+    "source": "Facebook screenshot — currencies (batch 20261207-002147-d60836, 001.jpg)",
+    "verified": true
+  },
+  {
+    "id": "GK-000026",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of Japan?",
+      "as": "জাপানৰ মুদ্ৰাৰ নাম কি?"
+    },
+    "options": {
+      "en": [
+        "Chinese Yuan",
+        "South Korean Won",
+        "Japanese Yen",
+        "Thai Baht"
+      ],
+      "as": [
+        "চীনা ইউয়ান",
+        "দক্ষিণ কোৰিয়ান ৱন",
+        "জাপানী ইয়েন",
+        "থাই বাত"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The official currency of Japan is the Japanese yen. It is issued by the Bank of Japan and is represented by the symbol ¥. The yen is one of the most traded currencies in the world and is often used as a reserve currency. Therefore, the correct answer is the Japanese yen, not the yuan, won or baht.",
+      "as": "জাপানৰ চৰকাৰী মুদ্ৰা হৈছে জাপানী য়েন। ইয়াক বেংক অৱ জাপানে জাৰি কৰে আৰু ইয়াক ¥ চিহ্নৰে প্ৰতিনিধিত্ব কৰে। য়েন বিশ্বৰ অন্যতম ব্যৱসায়িক মুদ্ৰা আৰু ইয়াক প্ৰায়ে সংৰক্ষিত মুদ্ৰা হিচাপে ব্যৱহাৰ কৰা হয়। গতিকে শুদ্ধ উত্তৰ জাপানী য়েন, ইউয়ান, ৱন বা বাট নহয়।"
+    },
+    "source": "Facebook screenshot — currencies (batch 20261207-002147-d60836, 001.jpg)",
+    "verified": true
+  },
+  {
+    "id": "GK-000027",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of Thailand?",
+      "as": "থাইলেণ্ডৰ মুদ্ৰাৰ নাম কি?"
+    },
+    "options": {
+      "en": [
+        "Thai Baht",
+        "Malaysian Ringgit",
+        "Vietnamese Dong",
+        "Philippine Peso"
+      ],
+      "as": [
+        "থাই বাত",
+        "মালয়েছিয়ান ৰিংগিট",
+        "ভিয়েটনামী ডং",
+        "ফিলিপাইনী পেছো"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The official currency of Thailand is the Thai baht. It is issued by the Bank of Thailand and is represented by the symbol ฿. The baht is subdivided into 100 satang and is widely used in tourism and trade in Southeast Asia. Therefore, the correct answer is the Thai baht, not the ringgit, dong or peso.",
+      "as": "থাইলেণ্ডৰ চৰকাৰী মুদ্ৰা হৈছে থাই বাট। ইয়াক বেংক অৱ থাইলেণ্ডে জাৰি কৰে আৰু ইয়াক ฿ চিহ্নৰে প্ৰতিনিধিত্ব কৰে। ১০০ টা সাতাঙত বিভক্ত এই বাট দক্ষিণ-পূব এছিয়াৰ পৰ্যটন আৰু বাণিজ্যত বহুলভাৱে ব্যৱহাৰ কৰা হয়। গতিকে শুদ্ধ উত্তৰটো হ’ল থাই বাট, ৰিংগিট, ডং বা পেছ’ নহয়।"
+    },
+    "source": "Facebook screenshot — currencies (batch 20261207-002147-d60836, 001.jpg)",
+    "verified": true
+  },
+  {
+    "id": "GK-000028",
+    "subject": "GK",
+    "topic": "Indian Polity",
+    "subtopic": "Constitution and its features",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Who is known as the chief architect of the Indian Constitution?",
+      "as": "ভাৰতীয় সংবিধানৰ মুখ্য স্থপতি হিচাপে কোনক জনা যায়?"
+    },
+    "options": {
+      "en": [
+        "Dr. B. R. Ambedkar",
+        "Jawaharlal Nehru",
+        "Dr. Rajendra Prasad",
+        "Sardar Vallabhbhai Patel"
+      ],
+      "as": [
+        "ড° বি আৰ আম্বেদকাৰ",
+        "জৱাহৰলাল নেহৰু",
+        "ড° ৰাজেন্দ্ৰ প্ৰসাদ",
+        "চৰ্দাৰ বল্লভভাই পেটেল"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Dr. B. R. Ambedkar is known as the chief architect of the Indian Constitution. He chaired the Drafting Committee of the Constituent Assembly and played a leading role in framing the Constitution. He also worked for social justice and the rights of disadvantaged groups. Therefore, Dr. B. R. Ambedkar is the correct answer.",
+      "as": "ড° বি আৰ আম্বেদকাৰ ভাৰতীয় সংবিধানৰ মুখ্য স্থপতি হিচাপে পৰিচিত। সংবিধান সভাৰ খচৰা সমিতিৰ অধ্যক্ষতা কৰি সংবিধান প্ৰণয়নত অগ্ৰণী ভূমিকা পালন কৰিছিল। সামাজিক ন্যায় আৰু বঞ্চিত গোটৰ অধিকাৰৰ বাবেও তেওঁ কাম কৰিছিল। গতিকে ড° বি আৰ আম্বেদকাৰ শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 002.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000029",
+    "subject": "GK",
+    "topic": "Indian Polity",
+    "subtopic": "Constitution and its features",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "How many words are there in the original Indian Constitution?",
+      "as": "মূল ভাৰতীয় সংবিধানত কিমান শব্দ আছে?"
+    },
+    "options": {
+      "en": [
+        "1,00,000",
+        "1,46,385",
+        "2,00,000",
+        "1,25,000"
+      ],
+      "as": [
+        "১,০০,০০০ টকা",
+        "১,৪৬,৩৮৫ টকা",
+        "২,০০,০০০ টকা",
+        "১,২৫,০০০ টকা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The original Indian Constitution contained about 1,46,385 words. It is one of the longest written constitutions in the world. The large size is due to detailed provisions on fundamental rights, directive principles, federalism and administration. Therefore, 1,46,385 is the correct answer.",
+      "as": "মূল ভাৰতীয় সংবিধানত প্ৰায় ১,৪৬,৩৮৫টা শব্দ আছিল। ই বিশ্বৰ ভিতৰতে দীঘলীয়াকৈ লিখা সংবিধানসমূহৰ ভিতৰত অন্যতম। বৃহৎ আকাৰৰ কাৰণ হৈছে মৌলিক অধিকাৰ, নিৰ্দেশনামূলক নীতি, ফেডাৰেলিজম আৰু প্ৰশাসনৰ বিশদ বিধান। গতিকে ১,৪৬,৩৮৫ শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 002.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000030",
+    "subject": "GK",
+    "topic": "Indian Polity",
+    "subtopic": "Constitution and its features",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "How many pages are there in the original Indian Constitution?",
+      "as": "মূল ভাৰতীয় সংবিধানত কিমান পৃষ্ঠা আছে?"
+    },
+    "options": {
+      "en": [
+        "200",
+        "251",
+        "300",
+        "275"
+      ],
+      "as": [
+        "২০০",
+        "২৫১",
+        "৩০০ টকা",
+        "২৭৫"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The original Indian Constitution had 251 pages. It was handwritten and beautifully decorated by artists such as Nandalal Bose. The pages included the Preamble and the detailed Articles and Schedules. Therefore, 251 is the correct answer.",
+      "as": "মূল ভাৰতীয় সংবিধানৰ ২৫১ পৃষ্ঠা আছিল। নন্দলাল বসুৰ দৰে শিল্পীয়ে হাতে লিখা আৰু সুন্দৰকৈ সজাই তুলিছিল। পৃষ্ঠাবোৰত প্ৰস্তাৱনা আৰু বিশদ প্ৰবন্ধ আৰু সূচীসমূহ অন্তৰ্ভুক্ত কৰা হৈছিল। গতিকে ২৫১ টা শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 002.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000031",
+    "subject": "GK",
+    "topic": "Indian Polity",
+    "subtopic": "Constitution and its features",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "How many signatures are there on the original Indian Constitution?",
+      "as": "মূল ভাৰতীয় সংবিধানত কিমান স্বাক্ষৰ আছে?"
+    },
+    "options": {
+      "en": [
+        "250",
+        "284",
+        "300",
+        "350"
+      ],
+      "as": [
+        "২৫০",
+        "২৮৪",
+        "৩০০ টকা",
+        "৩৫০"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The original Indian Constitution bears 284 signatures. These signatures belong to the members of the Constituent Assembly who adopted the Constitution. The document was signed on 24 January 1950, two days before it came into force. Therefore, 284 is the correct answer.",
+      "as": "মূল ভাৰতীয় সংবিধানত ২৮৪ টা স্বাক্ষৰ আছে। এই স্বাক্ষৰসমূহ সংবিধান গ্ৰহণ কৰা সংবিধান সভাৰ সদস্যসকলৰ। এই নথিখন বলবৎ হোৱাৰ দুদিন পূৰ্বে ১৯৫০ চনৰ ২৪ জানুৱাৰীত স্বাক্ষৰিত হৈছিল। গতিকে ২৮৪ টা শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 002.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000032",
+    "subject": "GK",
+    "topic": "Indian Polity",
+    "subtopic": "Constitution and its features",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "How long did it take to prepare the Indian Constitution?",
+      "as": "ভাৰতীয় সংবিধান প্রস্তুত কৰিবলৈ কিমান সময় লাগিল?"
+    },
+    "options": {
+      "en": [
+        "1 year 11 months 18 days",
+        "2 years 11 months 18 days",
+        "3 years 11 months 18 days",
+        "2 years 10 months 18 days"
+      ],
+      "as": [
+        "১ বছৰ ১১ মাহ ১৮ দিন",
+        "২ বছৰ ১১ মাহ ১৮ দিন",
+        "৩ বছৰ ১১ মাহ ১৮ দিন",
+        "২ বছৰ ১০ মাহ ১৮ দিন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The Constituent Assembly took 2 years, 11 months and 18 days to prepare the Indian Constitution. It held eleven sessions and debated the draft clause by clause. The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950. Therefore, the correct duration is 2 years 11 months 18 days.",
+      "as": "ভাৰতীয় সংবিধান প্রস্তুত কৰিবলৈ সংবিধান সভাৰ সময় লাগিছিল ২ বছৰ ১১ মাহ ১৮ দিন৷ ইয়াত এঘাৰটা অধিৱেশন অনুষ্ঠিত হৈছিল আৰু খচৰা দফাক দফা অনুসৰি বিতৰ্ক কৰা হৈছিল। ১৯৪৯ চনৰ ২৬ নৱেম্বৰত গৃহীত হোৱা সংবিধানখন ১৯৫০ চনৰ ২৬ জানুৱাৰীৰ পৰা বলবৎ হয়।সেয়েহে শুদ্ধ সময়সীমা হ’ল ২ বছৰ ১১ মাহ ১৮ দিন।"
+    },
+    "source": "Facebook screenshot — 002.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000033",
+    "subject": "GK",
+    "topic": "Indian Polity",
+    "subtopic": "Constitution and its features",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the weight of the original Indian Constitution?",
+      "as": "মূল ভাৰতীয় সংবিধানৰ ওজন কিমান?"
+    },
+    "options": {
+      "en": [
+        "25 kg",
+        "30 kg",
+        "32 kg",
+        "35 kg"
+      ],
+      "as": [
+        "২৫ কেজি",
+        "৩০ কেজি",
+        "৩২ কেজি",
+        "৩৫ কেজি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The original Indian Constitution weighs about 32 kilograms. It was handwritten on large sheets and bound in a heavy cover. The weight reflects the length and detail of the document. Therefore, 32 kilograms is the correct answer.",
+      "as": "মূল ভাৰতীয় সংবিধানৰ ওজন প্ৰায় ৩২ কিলোগ্ৰাম। ডাঙৰ ডাঙৰ চাদৰত হাতেৰে লিখা আৰু গধুৰ আৱৰণেৰে বান্ধি থোৱা আছিল। ওজনে নথিখনৰ দৈৰ্ঘ্য আৰু বিৱৰণ প্ৰতিফলিত কৰে। গতিকে ৩২ কিলোগ্ৰাম শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 002.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000034",
+    "subject": "GK",
+    "topic": "Indian Polity",
+    "subtopic": "Constitution and its features",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "How much did it cost to prepare the Indian Constitution?",
+      "as": "ভাৰতীয় সংবিধান প্রস্তুত কৰিবলৈ কিমান খৰচ হ’ল?"
+    },
+    "options": {
+      "en": [
+        "50 lakh rupees",
+        "64 lakh rupees",
+        "75 lakh rupees",
+        "1 crore rupees"
+      ],
+      "as": [
+        "৫০ লাখ টকা।",
+        "৬৪ লাখ টকা।",
+        "৭৫ লাখ টকা।",
+        "১ কোটি টকা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The preparation of the Indian Constitution cost about 64 lakh rupees. The expenditure covered the work of the Constituent Assembly, drafting, calligraphy, illustration and printing. The final document was adopted in 1949. Therefore, 64 lakh rupees is the correct answer.",
+      "as": "ভাৰতীয় সংবিধান প্রস্তুতত প্রায় ৬৪ লাখ টকা খৰচ হৈছিল৷ এই ব্যয়ৰ বাবে সংবিধান সভাৰ কাম, খচৰা, কেলিগ্ৰাফী, চিত্রকল্প আৰু ছপা আদি সামৰি লোৱা হৈছিল। ১৯৪৯ চনত চূড়ান্ত নথি গৃহীত হয়।সেয়েহে ৬৪ লাখ টকা শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 002.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000035",
+    "subject": "GK",
+    "topic": "Indian Polity",
+    "subtopic": "Constitution and its features",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "When was the first meeting of the Constituent Assembly held?",
+      "as": "সংবিধান সভাৰ প্রথমখন বৈঠক কেতিয়া অনুষ্ঠিত হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "9 December 1946",
+        "26 November 1949",
+        "26 January 1950",
+        "15 August 1947"
+      ],
+      "as": [
+        "৯ ডিচেম্বৰ ১৯৪৬",
+        "২৬ নৱেম্বৰ ১৯৪৯",
+        "১৯৫০ চনৰ ২৬ জানুৱাৰী",
+        "১৯৪৭ চনৰ ১৫ আগষ্ট"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The first meeting of the Constituent Assembly was held on 9 December 1946. Dr. Sachchidananda Sinha presided over the first session. The Assembly then began the work of framing the Constitution. Therefore, 9 December 1946 is the correct answer.",
+      "as": "১৯৪৬ চনৰ ৯ ডিচেম্বৰত সংবিধান সভাৰ প্ৰথমখন বৈঠক অনুষ্ঠিত হয়।প্ৰথম অধিৱেশনৰ সভাপতিত্ব ড° সচ্চিদানন্দ সিনহাই। তাৰ পিছত বিধানসভাই সংবিধান গঠনৰ কাম আৰম্ভ কৰে। গতিকে ১৯৪৬ চনৰ ৯ ডিচেম্বৰ তাৰিখটো শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 002.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000036",
+    "subject": "GK",
+    "topic": "Indian Polity",
+    "subtopic": "Constitution and its features",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "When was the Indian Constitution adopted?",
+      "as": "ভাৰতীয় সংবিধান কেতিয়া গৃহীত হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "26 November 1949",
+        "26 January 1950",
+        "9 December 1946",
+        "15 August 1947"
+      ],
+      "as": [
+        "২৬ নৱেম্বৰ ১৯৪৯",
+        "১৯৫০ চনৰ ২৬ জানুৱাৰী",
+        "৯ ডিচেম্বৰ ১৯৪৬",
+        "১৯৪৭ চনৰ ১৫ আগষ্ট"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The Indian Constitution was adopted on 26 November 1949. The Constituent Assembly passed the final draft on that day. It came into force on 26 January 1950, which is celebrated as Republic Day. Therefore, 26 November 1949 is the correct answer for adoption.",
+      "as": "১৯৪৯ চনৰ ২৬ নৱেম্বৰত ভাৰতীয় সংবিধান গৃহীত হয়।সেইদিনাই সংবিধান সভাই চূড়ান্ত খচৰা গৃহীত কৰে। ১৯৫০ চনৰ ২৬ জানুৱাৰীৰ পৰা ই বলবৎ হয়, যিটো গণৰাজ্য দিৱস হিচাপে পালন কৰা হয়। গতিকে ১৯৪৯ চনৰ ২৬ নৱেম্বৰ তাৰিখটো গ্ৰহণৰ বাবে শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 002.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000037",
+    "subject": "GK",
+    "topic": "Indian Polity",
+    "subtopic": "Constitution and its features",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "When did the Indian Constitution come into force?",
+      "as": "ভাৰতীয় সংবিধান কেতিয়া বলবৎ হ’ল?"
+    },
+    "options": {
+      "en": [
+        "26 November 1949",
+        "9 December 1946",
+        "26 January 1950",
+        "15 August 1947"
+      ],
+      "as": [
+        "২৬ নৱেম্বৰ ১৯৪৯",
+        "৯ ডিচেম্বৰ ১৯৪৬",
+        "১৯৫০ চনৰ ২৬ জানুৱাৰী",
+        "১৯৪৭ চনৰ ১৫ আগষ্ট"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The Indian Constitution came into force on 26 January 1950. This date is celebrated every year as Republic Day. It replaced the Government of India Act 1935 and made India a republic. Therefore, 26 January 1950 is the correct answer.",
+      "as": "১৯৫০ চনৰ ২৬ জানুৱাৰীৰ পৰা ভাৰতীয় সংবিধান বলবৎ হয়।এই তাৰিখটো প্ৰতি বছৰে গণৰাজ্য দিৱস হিচাপে পালন কৰা হয়। ই ১৯৩৫ চনৰ ভাৰত চৰকাৰ আইনৰ ঠাইত ভাৰতক গণৰাজ্য হিচাপে গঢ়ি তুলিছিল। গতিকে ১৯৫০ চনৰ ২৬ জানুৱাৰী তাৰিখটো শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 002.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000038",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of India?",
+      "as": "ভাৰতৰ মুদ্ৰা কি?"
+    },
+    "options": {
+      "en": [
+        "Indian Rupee",
+        "US Dollar",
+        "Euro",
+        "Pound Sterling"
+      ],
+      "as": [
+        "ভাৰতীয় টকা",
+        "ইউ এছ ডলাৰ",
+        "ইউৰো",
+        "পাউণ্ড ষ্টাৰলিং"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The official currency of India is the Indian Rupee. It is issued by the country's central bank and is used for all domestic transactions. The Indian Rupee is recognised in international foreign exchange markets. Therefore, the Indian Rupee is the correct answer, not the other options.",
+      "as": "ভাৰতৰ চৰকাৰী মুদ্ৰা হৈছে ভাৰতীয় টকা। ইয়াক দেশৰ কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ঘৰুৱা সকলো লেনদেনৰ বাবে ব্যৱহাৰ কৰা হয়। আন্তঃৰাষ্ট্ৰীয় বৈদেশিক মুদ্ৰাৰ বজাৰত ভাৰতীয় টকা স্বীকৃতি লাভ কৰিছে। গতিকে ভাৰতীয় টকাটোৱেই শুদ্ধ উত্তৰ, আন বিকল্পবোৰ নহয়।"
+    },
+    "source": "Facebook screenshot — 003.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000039",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of Bangladesh?",
+      "as": "বাংলাদেশৰ মুদ্ৰা কি?"
+    },
+    "options": {
+      "en": [
+        "Indian Rupee",
+        "Bangladeshi Taka",
+        "Pakistani Rupee",
+        "Nepalese Rupee"
+      ],
+      "as": [
+        "ভাৰতীয় টকা",
+        "বাংলাদেশী টাকা",
+        "পাকিস্তানী টকা",
+        "নেপালী টকা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The official currency of Bangladesh is the Bangladeshi Taka. It is issued by the country's central bank and is used for all domestic transactions. The Bangladeshi Taka is recognised in international foreign exchange markets. Therefore, the Bangladeshi Taka is the correct answer, not the other options.",
+      "as": "বাংলাদেশৰ চৰকাৰী মুদ্ৰা হৈছে বাংলাদেশী টাকা। ইয়াক দেশৰ কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ঘৰুৱা সকলো লেনদেনৰ বাবে ব্যৱহাৰ কৰা হয়। আন্তঃৰাষ্ট্ৰীয় বৈদেশিক মুদ্ৰাৰ বজাৰত বাংলাদেশী টাকা স্বীকৃতি লাভ কৰিছে। গতিকে বাংলাদেশী টাকাটোৱেই শুদ্ধ উত্তৰ, আন বিকল্পবোৰ নহয়।"
+    },
+    "source": "Facebook screenshot — 003.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000040",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of Pakistan?",
+      "as": "পাকিস্তানৰ মুদ্ৰা কি?"
+    },
+    "options": {
+      "en": [
+        "Indian Rupee",
+        "Bangladeshi Taka",
+        "Pakistani Rupee",
+        "Sri Lankan Rupee"
+      ],
+      "as": [
+        "ভাৰতীয় টকা",
+        "বাংলাদেশী টাকা",
+        "পাকিস্তানী টকা",
+        "শ্ৰীলংকা টকা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The official currency of Pakistan is the Pakistani Rupee. It is issued by the country's central bank and is used for all domestic transactions. The Pakistani Rupee is recognised in international foreign exchange markets. Therefore, the Pakistani Rupee is the correct answer, not the other options.",
+      "as": "পাকিস্তানৰ চৰকাৰী মুদ্ৰা হৈছে পাকিস্তানী টকা। ইয়াক দেশৰ কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ঘৰুৱা সকলো লেনদেনৰ বাবে ব্যৱহাৰ কৰা হয়। আন্তঃৰাষ্ট্ৰীয় বৈদেশিক মুদ্ৰাৰ বজাৰত পাকিস্তানী টকা স্বীকৃতি লাভ কৰিছে। গতিকে পাকিস্তানী টকাটোৱেই শুদ্ধ উত্তৰ, আন বিকল্পবোৰ নহয়।"
+    },
+    "source": "Facebook screenshot — 003.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000041",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of Nepal?",
+      "as": "নেপালৰ মুদ্ৰা কি?"
+    },
+    "options": {
+      "en": [
+        "Indian Rupee",
+        "Bangladeshi Taka",
+        "Pakistani Rupee",
+        "Nepalese Rupee"
+      ],
+      "as": [
+        "ভাৰতীয় টকা",
+        "বাংলাদেশী টাকা",
+        "পাকিস্তানী টকা",
+        "নেপালী টকা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The official currency of Nepal is the Nepalese Rupee. It is issued by the country's central bank and is used for all domestic transactions. The Nepalese Rupee is recognised in international foreign exchange markets. Therefore, the Nepalese Rupee is the correct answer, not the other options.",
+      "as": "নেপালৰ চৰকাৰী মুদ্ৰা হৈছে নেপালী টকা। ইয়াক দেশৰ কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ঘৰুৱা সকলো লেনদেনৰ বাবে ব্যৱহাৰ কৰা হয়। আন্তঃৰাষ্ট্ৰীয় বৈদেশিক মুদ্ৰাৰ বজাৰত স্বীকৃতি লাভ কৰিছে নেপালী টকা। গতিকে নেপালী টকাই শুদ্ধ উত্তৰ, আন বিকল্পবোৰ নহয়।"
+    },
+    "source": "Facebook screenshot — 003.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000042",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of Sri Lanka?",
+      "as": "শ্ৰীলংকাৰ মুদ্ৰা কি?"
+    },
+    "options": {
+      "en": [
+        "Sri Lankan Rupee",
+        "Indian Rupee",
+        "Nepalese Rupee",
+        "Bangladeshi Taka"
+      ],
+      "as": [
+        "শ্ৰীলংকা টকা",
+        "ভাৰতীয় টকা",
+        "নেপালী টকা",
+        "বাংলাদেশী টাকা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The official currency of Sri Lanka is the Sri Lankan Rupee. It is issued by the country's central bank and is used for all domestic transactions. The Sri Lankan Rupee is recognised in international foreign exchange markets. Therefore, the Sri Lankan Rupee is the correct answer, not the other options.",
+      "as": "শ্ৰীলংকাৰ চৰকাৰী মুদ্ৰা হৈছে শ্ৰীলংকা টকা। ইয়াক দেশৰ কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ঘৰুৱা সকলো লেনদেনৰ বাবে ব্যৱহাৰ কৰা হয়। আন্তঃৰাষ্ট্ৰীয় বৈদেশিক মুদ্ৰাৰ বজাৰত স্বীকৃতি লাভ কৰিছে শ্ৰীলংকাৰ টকা। গতিকে শ্ৰীলংকাৰ টকা শুদ্ধ উত্তৰ, আন বিকল্পবোৰ নহয়।"
+    },
+    "source": "Facebook screenshot — 003.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000044",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of Canada?",
+      "as": "কানাডাৰ মুদ্ৰা কি?"
+    },
+    "options": {
+      "en": [
+        "US Dollar",
+        "Euro",
+        "Canadian Dollar",
+        "Australian Dollar"
+      ],
+      "as": [
+        "ইউ এছ ডলাৰ",
+        "ইউৰো",
+        "কানাডাৰ ডলাৰ",
+        "অষ্ট্ৰেলিয়ান ডলাৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The official currency of Canada is the Canadian Dollar. It is issued by the country's central bank and is used for all domestic transactions. The Canadian Dollar is recognised in international foreign exchange markets. Therefore, the Canadian Dollar is the correct answer, not the other options.",
+      "as": "কানাডাৰ চৰকাৰী মুদ্ৰা হৈছে কানাডিয়ান ডলাৰ। ইয়াক দেশৰ কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ঘৰুৱা সকলো লেনদেনৰ বাবে ব্যৱহাৰ কৰা হয়। আন্তঃৰাষ্ট্ৰীয় বৈদেশিক মুদ্ৰাৰ বজাৰত কানাডাৰ ডলাৰ স্বীকৃতি লাভ কৰিছে। গতিকে কানাডাৰ ডলাৰটোৱেই শুদ্ধ উত্তৰ, আন বিকল্পবোৰ নহয়।"
+    },
+    "source": "Facebook screenshot — 003.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000045",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of United Kingdom?",
+      "as": "যুক্তৰাজ্যৰ মুদ্ৰা কিমান?"
+    },
+    "options": {
+      "en": [
+        "Pound Sterling",
+        "Euro",
+        "US Dollar",
+        "Swiss Franc"
+      ],
+      "as": [
+        "পাউণ্ড ষ্টাৰলিং",
+        "ইউৰো",
+        "ইউ এছ ডলাৰ",
+        "চুইছ ফ্ৰাংক"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The official currency of United Kingdom is the Pound Sterling. It is issued by the country's central bank and is used for all domestic transactions. The Pound Sterling is recognised in international foreign exchange markets. Therefore, the Pound Sterling is the correct answer, not the other options.",
+      "as": "যুক্তৰাজ্যৰ চৰকাৰী মুদ্ৰা হৈছে পাউণ্ড ষ্টাৰলিং। ইয়াক দেশৰ কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ঘৰুৱা সকলো লেনদেনৰ বাবে ব্যৱহাৰ কৰা হয়। আন্তঃৰাষ্ট্ৰীয় বৈদেশিক মুদ্ৰাৰ বজাৰত পাউণ্ড ষ্টাৰলিঙে স্বীকৃতি লাভ কৰিছে। গতিকে পাউণ্ড ষ্টাৰলিংটোৱেই শুদ্ধ উত্তৰ, আন বিকল্পবোৰ নহয়।"
+    },
+    "source": "Facebook screenshot — 003.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000046",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of European Union?",
+      "as": "ইউৰোপীয় সংঘৰ মুদ্ৰা কি?"
+    },
+    "options": {
+      "en": [
+        "Pound Sterling",
+        "Euro",
+        "US Dollar",
+        "Swiss Franc"
+      ],
+      "as": [
+        "পাউণ্ড ষ্টাৰলিং",
+        "ইউৰো",
+        "ইউ এছ ডলাৰ",
+        "চুইছ ফ্ৰাংক"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The official currency of European Union is the Euro. It is issued by the country's central bank and is used for all domestic transactions. The Euro is recognised in international foreign exchange markets. Therefore, the Euro is the correct answer, not the other options.",
+      "as": "ইউৰোপীয় সংঘৰ চৰকাৰী মুদ্ৰা হৈছে ইউৰো। ইয়াক দেশৰ কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ঘৰুৱা সকলো লেনদেনৰ বাবে ব্যৱহাৰ কৰা হয়। আন্তঃৰাষ্ট্ৰীয় বৈদেশিক মুদ্ৰাৰ বজাৰত ইউৰো স্বীকৃতি লাভ কৰিছে। গতিকে ইউৰোটোৱেই শুদ্ধ উত্তৰ, আন বিকল্পবোৰ নহয়।"
+    },
+    "source": "Facebook screenshot — 003.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000047",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of China?",
+      "as": "চীনৰ মুদ্ৰা কি?"
+    },
+    "options": {
+      "en": [
+        "Japanese Yen",
+        "South Korean Won",
+        "Hong Kong Dollar",
+        "Chinese Yuan"
+      ],
+      "as": [
+        "জাপানীজ য়েন",
+        "দক্ষিণ কোৰিয়াৰ ৱন",
+        "হংকং ডলাৰ",
+        "চীনা ইউয়ান"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The official currency of China is the Chinese Yuan. It is issued by the country's central bank and is used for all domestic transactions. The Chinese Yuan is recognised in international foreign exchange markets. Therefore, the Chinese Yuan is the correct answer, not the other options.",
+      "as": "চীনৰ চৰকাৰী মুদ্ৰা হৈছে চীনা ইউয়ান। ইয়াক দেশৰ কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ঘৰুৱা সকলো লেনদেনৰ বাবে ব্যৱহাৰ কৰা হয়। আন্তঃৰাষ্ট্ৰীয় বৈদেশিক মুদ্ৰাৰ বজাৰত চীনৰ ইউয়ান স্বীকৃতি লাভ কৰিছে। গতিকে চীনা ইউয়ানটোৱেই শুদ্ধ উত্তৰ, আন বিকল্পবোৰ নহয়।"
+    },
+    "source": "Facebook screenshot — 003.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000048",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of Russia?",
+      "as": "ৰাছিয়াৰ মুদ্ৰা কি?"
+    },
+    "options": {
+      "en": [
+        "Russian Ruble",
+        "Euro",
+        "Chinese Yuan",
+        "Turkish Lira"
+      ],
+      "as": [
+        "ৰাছিয়ান ৰুবল",
+        "ইউৰো",
+        "চীনা ইউয়ান",
+        "তুৰ্কী লিৰা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The official currency of Russia is the Russian Ruble. It is issued by the country's central bank and is used for all domestic transactions. The Russian Ruble is recognised in international foreign exchange markets. Therefore, the Russian Ruble is the correct answer, not the other options.",
+      "as": "ৰাছিয়াৰ চৰকাৰী মুদ্ৰা হৈছে ৰাছিয়ান ৰুবল। ইয়াক দেশৰ কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ঘৰুৱা সকলো লেনদেনৰ বাবে ব্যৱহাৰ কৰা হয়। আন্তঃৰাষ্ট্ৰীয় বৈদেশিক মুদ্ৰাৰ বজাৰত ৰাছিয়াৰ ৰুবল স্বীকৃতি লাভ কৰিছে। গতিকে ৰাছিয়ান ৰুবলটোৱেই শুদ্ধ উত্তৰ, আন বিকল্পবোৰ নহয়।"
+    },
+    "source": "Facebook screenshot — 003.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000049",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of United Arab Emirates?",
+      "as": "সংযুক্ত আৰব আমিৰশ্বাহীৰ মুদ্ৰা কিমান?"
+    },
+    "options": {
+      "en": [
+        "Saudi Riyal",
+        "Kuwaiti Dinar",
+        "UAE Dirham",
+        "Qatari Riyal"
+      ],
+      "as": [
+        "ছৌদি ৰিয়াল",
+        "কুৱেইট দিনাৰ",
+        "ইউ এ ই ডিৰহাম",
+        "কাটাৰী ৰিয়াল"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The official currency of United Arab Emirates is the UAE Dirham. It is issued by the country's central bank and is used for all domestic transactions. The UAE Dirham is recognised in international foreign exchange markets. Therefore, the UAE Dirham is the correct answer, not the other options.",
+      "as": "সংযুক্ত আৰব আমিৰশ্বাহীৰ চৰকাৰী মুদ্ৰা হৈছে ইউ এ ই ডিৰহাম। ইয়াক দেশৰ কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ঘৰুৱা সকলো লেনদেনৰ বাবে ব্যৱহাৰ কৰা হয়। আন্তঃৰাষ্ট্ৰীয় বৈদেশিক মুদ্ৰাৰ বজাৰত স্বীকৃতি লাভ কৰিছে ইউ এ ইৰ দিৰহামে। গতিকে ইউ এ ইৰ দিৰহামটোৱেই শুদ্ধ উত্তৰ, আন বিকল্পবোৰ নহয়।"
+    },
+    "source": "Facebook screenshot — 003.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000050",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of Kuwait?",
+      "as": "কুৱেইটৰ মুদ্ৰা কিমান?"
+    },
+    "options": {
+      "en": [
+        "Saudi Riyal",
+        "UAE Dirham",
+        "Iraqi Dinar",
+        "Kuwaiti Dinar"
+      ],
+      "as": [
+        "ছৌদি ৰিয়াল",
+        "ইউ এ ই ডিৰহাম",
+        "ইৰাকী দিনাৰ",
+        "কুৱেইট দিনাৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The official currency of Kuwait is the Kuwaiti Dinar. It is issued by the country's central bank and is used for all domestic transactions. The Kuwaiti Dinar is recognised in international foreign exchange markets. Therefore, the Kuwaiti Dinar is the correct answer, not the other options.",
+      "as": "কুৱেইটৰ চৰকাৰী মুদ্ৰা হৈছে কুৱেইট দিনাৰ। ইয়াক দেশৰ কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ঘৰুৱা সকলো লেনদেনৰ বাবে ব্যৱহাৰ কৰা হয়। আন্তঃৰাষ্ট্ৰীয় বৈদেশিক মুদ্ৰাৰ বজাৰত কুৱেইট দিনাৰ স্বীকৃতি লাভ কৰিছে। গতিকে কুৱেইটৰ দিনাৰ শুদ্ধ উত্তৰ, আন বিকল্প নহয়।"
+    },
+    "source": "Facebook screenshot — 003.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000051",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of Iraq?",
+      "as": "ইৰাকৰ মুদ্ৰা কি?"
+    },
+    "options": {
+      "en": [
+        "Iraqi Dinar",
+        "Kuwaiti Dinar",
+        "Iranian Rial",
+        "Saudi Riyal"
+      ],
+      "as": [
+        "ইৰাকী দিনাৰ",
+        "কুৱেইট দিনাৰ",
+        "ইৰাণী ৰিয়েল",
+        "ছৌদি ৰিয়াল"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The official currency of Iraq is the Iraqi Dinar. It is issued by the country's central bank and is used for all domestic transactions. The Iraqi Dinar is recognised in international foreign exchange markets. Therefore, the Iraqi Dinar is the correct answer, not the other options.",
+      "as": "ইৰাকৰ চৰকাৰী মুদ্ৰা হৈছে ইৰাকী দিনাৰ। ইয়াক দেশৰ কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ঘৰুৱা সকলো লেনদেনৰ বাবে ব্যৱহাৰ কৰা হয়। আন্তঃৰাষ্ট্ৰীয় বৈদেশিক মুদ্ৰাৰ বজাৰত ইৰাকী দিনাৰ স্বীকৃতি লাভ কৰিছে। গতিকে ইৰাকী দিনাৰ শুদ্ধ উত্তৰ, আন বিকল্প নহয়।"
+    },
+    "source": "Facebook screenshot — 003.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000052",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of Iran?",
+      "as": "ইৰাণৰ মুদ্ৰা কি?"
+    },
+    "options": {
+      "en": [
+        "Iraqi Dinar",
+        "Iranian Rial",
+        "Turkish Lira",
+        "Saudi Riyal"
+      ],
+      "as": [
+        "ইৰাকী দিনাৰ",
+        "ইৰাণী ৰিয়েল",
+        "তুৰ্কী লিৰা",
+        "ছৌদি ৰিয়াল"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The official currency of Iran is the Iranian Rial. It is issued by the country's central bank and is used for all domestic transactions. The Iranian Rial is recognised in international foreign exchange markets. Therefore, the Iranian Rial is the correct answer, not the other options.",
+      "as": "ইৰাণৰ চৰকাৰী মুদ্ৰা হৈছে ইৰাণী ৰিয়েল। ইয়াক দেশৰ কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ঘৰুৱা সকলো লেনদেনৰ বাবে ব্যৱহাৰ কৰা হয়। আন্তঃৰাষ্ট্ৰীয় বৈদেশিক মুদ্ৰাৰ বজাৰত ইৰাণৰ ৰিয়েল স্বীকৃতি লাভ কৰিছে। গতিকে ইৰাণী ৰিয়েল শুদ্ধ উত্তৰ, আন বিকল্প নহয়।"
+    },
+    "source": "Facebook screenshot — 003.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000053",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of Turkey?",
+      "as": "তুৰস্কৰ মুদ্ৰা কি?"
+    },
+    "options": {
+      "en": [
+        "Euro",
+        "Iranian Rial",
+        "Turkish Lira",
+        "Russian Ruble"
+      ],
+      "as": [
+        "ইউৰো",
+        "ইৰাণী ৰিয়েল",
+        "তুৰ্কী লিৰা",
+        "ৰাছিয়ান ৰুবল"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The official currency of Turkey is the Turkish Lira. It is issued by the country's central bank and is used for all domestic transactions. The Turkish Lira is recognised in international foreign exchange markets. Therefore, the Turkish Lira is the correct answer, not the other options.",
+      "as": "তুৰস্কৰ চৰকাৰী মুদ্ৰা হৈছে তুৰ্কী লিৰা। ইয়াক দেশৰ কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ঘৰুৱা সকলো লেনদেনৰ বাবে ব্যৱহাৰ কৰা হয়। আন্তঃৰাষ্ট্ৰীয় বৈদেশিক মুদ্ৰাৰ বজাৰত স্বীকৃতি লাভ কৰিছে তুৰ্কী লিৰা। গতিকে তুৰ্কী লিৰাহে শুদ্ধ উত্তৰ, আন বিকল্পবোৰ নহয়।"
+    },
+    "source": "Facebook screenshot — 003.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000054",
+    "subject": "GK",
+    "topic": "Economy",
+    "subtopic": "Banking and finance",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the currency of South Korea?",
+      "as": "দক্ষিণ কোৰিয়াৰ মুদ্ৰা কি?"
+    },
+    "options": {
+      "en": [
+        "Japanese Yen",
+        "Chinese Yuan",
+        "Thai Baht",
+        "South Korean Won"
+      ],
+      "as": [
+        "জাপানীজ য়েন",
+        "চীনা ইউয়ান",
+        "থাই বাট",
+        "দক্ষিণ কোৰিয়াৰ ৱন"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The official currency of South Korea is the South Korean Won. It is issued by the country's central bank and is used for all domestic transactions. The South Korean Won is recognised in international foreign exchange markets. Therefore, the South Korean Won is the correct answer, not the other options.",
+      "as": "দক্ষিণ কোৰিয়াৰ চৰকাৰী মুদ্ৰা হৈছে দক্ষিণ কোৰিয়াৰ ৱন। ইয়াক দেশৰ কেন্দ্ৰীয় বেংকে জাৰি কৰা আৰু ঘৰুৱা সকলো লেনদেনৰ বাবে ব্যৱহাৰ কৰা হয়। দক্ষিণ কোৰিয়াৰ ৱন আন্তঃৰাষ্ট্ৰীয় বৈদেশিক মুদ্ৰাৰ বজাৰত স্বীকৃতি লাভ কৰিছে। গতিকে দক্ষিণ কোৰিয়াৰ ৱনটোৱেই শুদ্ধ উত্তৰ, আন বিকল্পবোৰ নহয়।"
+    },
+    "source": "Facebook screenshot — 003.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000055",
+    "subject": "GK",
+    "topic": "Indian Geography",
+    "subtopic": "National symbols of India",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the national river of India?",
+      "as": "ভাৰতৰ জাতীয় নদী কি?"
+    },
+    "options": {
+      "en": [
+        "Ganga",
+        "Yamuna",
+        "Brahmaputra",
+        "Godavari"
+      ],
+      "as": [
+        "গংগা",
+        "যমুনা",
+        "ব্ৰহ্মপুত্ৰ",
+        "গোদাৱৰী"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The Ganga is regarded as the national river of India. It flows through several states and supports millions of people through agriculture, transport and religious practices. The river is deeply connected to Indian culture and civilisation. Therefore, the Ganga is the correct answer.",
+      "as": "গংগাক ভাৰতৰ জাতীয় নদী হিচাপে গণ্য কৰা হয়। ই কেইবাখনো ৰাজ্যৰ মাজেৰে বৈ গৈ কৃষি, পৰিবহণ আৰু ধৰ্মীয় পদ্ধতিৰ জৰিয়তে লাখ লাখ লোকক সহায় কৰে। ভাৰতীয় সংস্কৃতি আৰু সভ্যতাৰ সৈতে এই নদীখন গভীৰভাৱে জড়িত। গতিকে গংগা শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 004.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000056",
+    "subject": "GK",
+    "topic": "Indian Geography",
+    "subtopic": "National symbols of India",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the national highway of India?",
+      "as": "ভাৰতৰ ৰাষ্ট্ৰীয় ঘাইপথ কি?"
+    },
+    "options": {
+      "en": [
+        "NH 27",
+        "NH 44",
+        "NH 48",
+        "NH 16"
+      ],
+      "as": [
+        "২৭ নং ৰাষ্ট্ৰীয় ঘাইপথ",
+        "৪৪ নং ৰাষ্ট্ৰীয় ঘাইপথ",
+        "৪৮ নং ৰাষ্ট্ৰীয় ঘাইপথ",
+        "১৬ নং ৰাষ্ট্ৰীয় ঘাইপথ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "NH 44 is the longest national highway in India and is often called the national highway. It runs from Srinagar in the north to Kanyakumari in the south, connecting major cities. It plays a key role in transport and trade. Therefore, NH 44 is the correct answer.",
+      "as": "৪৪ নং ৰাষ্ট্ৰীয় ঘাইপথ ভাৰতৰ আটাইতকৈ দীঘল ৰাষ্ট্ৰীয় ঘাইপথ আৰু ইয়াক প্ৰায়ে ৰাষ্ট্ৰীয় ঘাইপথ বুলি কোৱা হয়। উত্তৰে শ্ৰীনগৰৰ পৰা দক্ষিণে কন্যাকুমাৰীলৈকে প্ৰধান চহৰসমূহক সংযোগ কৰি ই বিস্তৃত হৈ আছে। পৰিবহণ আৰু বাণিজ্যত ই মূল ভূমিকা পালন কৰে। গতিকে ৪৪ নং ৰাষ্ট্ৰীয় ঘাইপথৰ শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 004.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000057",
+    "subject": "GK",
+    "topic": "Indian Geography",
+    "subtopic": "National symbols of India",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the national bird of India?",
+      "as": "ভাৰতৰ জাতীয় চৰাই কি?"
+    },
+    "options": {
+      "en": [
+        "Parrot",
+        "Sparrow",
+        "Peacock",
+        "Eagle"
+      ],
+      "as": [
+        "ভাটৌ",
+        "চৰাই",
+        "ময়ুৰ",
+        "ঈগল"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The Indian peacock is the national bird of India. It was declared the national bird in 1963 and is protected under the Wildlife Protection Act. The peacock symbolises beauty, grace and the country's rich biodiversity. Therefore, the peacock is the correct answer.",
+      "as": "ভাৰতীয় ময়ুৰ ভাৰতৰ জাতীয় চৰাই। ১৯৬৩ চনত ইয়াক ৰাষ্ট্ৰীয় চৰাই হিচাপে ঘোষণা কৰা হৈছিল আৰু বন্যপ্ৰাণী সুৰক্ষা আইনৰ অধীনত ইয়াক সুৰক্ষিত কৰা হৈছে। ময়ুৰে সৌন্দৰ্য্য, কৃপা আৰু দেশৰ চহকী জৈৱ বৈচিত্ৰ্যৰ প্ৰতীক। গতিকে ময়ুৰ শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 004.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000058",
+    "subject": "GK",
+    "topic": "Indian Geography",
+    "subtopic": "National symbols of India",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the national aquatic animal of India?",
+      "as": "ভাৰতৰ জাতীয় জলজ প্ৰাণী কি?"
+    },
+    "options": {
+      "en": [
+        "Whale",
+        "Shark",
+        "Crocodile",
+        "Dolphin"
+      ],
+      "as": [
+        "তিমি মাছ",
+        "শ্বাৰ্ক",
+        "কুমিৰ",
+        "ডলফিন"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The Ganges river dolphin is the national aquatic animal of India. It is found mainly in the Ganga and Brahmaputra river systems and is an endangered species. It is protected by conservation programmes. Therefore, the dolphin is the correct answer.",
+      "as": "গংগা নদীৰ ডলফিন ভাৰতৰ জাতীয় জলজ প্ৰাণী। ই প্ৰধানকৈ গংগা আৰু ব্ৰহ্মপুত্ৰ নদী ব্যৱস্থাত পোৱা যায় আৰু ই এক বিলুপ্তপ্ৰায় প্ৰজাতি। ইয়াক সংৰক্ষণ কাৰ্যসূচীৰ দ্বাৰা সুৰক্ষিত কৰা হয়। গতিকে ডলফিনটোৱেই শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 004.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000059",
+    "subject": "GK",
+    "topic": "Indian Geography",
+    "subtopic": "National symbols of India",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the national tree of India?",
+      "as": "ভাৰতৰ জাতীয় গছ কি?"
+    },
+    "options": {
+      "en": [
+        "Banyan",
+        "Neem",
+        "Peepal",
+        "Mango"
+      ],
+      "as": [
+        "বন্যাণ",
+        "নিম",
+        "peepal",
+        "আমলখি"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The banyan tree is the national tree of India. It is a large, long-living tree that symbolises strength, longevity and shelter. The banyan is deeply rooted in Indian culture and is often planted near temples and villages. Therefore, the banyan is the correct answer.",
+      "as": "বেন গছ ভাৰতৰ জাতীয় গছ। শক্তি, দীৰ্ঘায়ু আৰু আশ্ৰয়ৰ প্ৰতীক ডাঙৰ, দীৰ্ঘজীৱী গছ। ভাৰতীয় সংস্কৃতিত গভীৰভাৱে শিপাই থকা এই বেনয়ান প্ৰায়ে মন্দিৰ আৰু গাঁৱৰ ওচৰত ৰোপণ কৰা হয়। সেয়ে বন্যৰ শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 004.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000060",
+    "subject": "GK",
+    "topic": "Indian Geography",
+    "subtopic": "National symbols of India",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the national animal of India?",
+      "as": "ভাৰতৰ জাতীয় প্ৰাণী কি?"
+    },
+    "options": {
+      "en": [
+        "Lion",
+        "Tiger",
+        "Elephant",
+        "Leopard"
+      ],
+      "as": [
+        "সিংহ",
+        "বাঘ",
+        "হাতী",
+        "নাহৰফুটুকী"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The tiger is the national animal of India. It was adopted as the national animal in 1973 and is protected under Project Tiger. The tiger symbolises power, strength and the country's wildlife heritage. Therefore, the tiger is the correct answer.",
+      "as": "বাঘ ভাৰতৰ জাতীয় প্ৰাণী। ১৯৭৩ চনত ইয়াক জাতীয় প্ৰাণী হিচাপে গ্ৰহণ কৰা হয় আৰু ইয়াক প্ৰজেক্ট টাইগাৰৰ অধীনত সুৰক্ষিত কৰা হয়। শক্তি, শক্তি আৰু দেশৰ বন্যপ্ৰাণী ঐতিহ্যৰ প্ৰতীক বাঘ। গতিকে বাঘটোৱেই শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 004.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000061",
+    "subject": "GK",
+    "topic": "Indian Geography",
+    "subtopic": "National symbols of India",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the national flower of India?",
+      "as": "ভাৰতৰ জাতীয় ফুল কি?"
+    },
+    "options": {
+      "en": [
+        "Rose",
+        "Sunflower",
+        "Lotus",
+        "Marigold"
+      ],
+      "as": [
+        "ৰোজ",
+        "সূৰ্য্যমুখী",
+        "পদুম",
+        "মেৰিগল্ড"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The lotus is the national flower of India. It is a sacred flower in Indian culture and symbolises purity, enlightenment and rebirth. The lotus grows in water and is associated with several Indian traditions. Therefore, the lotus is the correct answer.",
+      "as": "পদ্ম ভাৰতৰ জাতীয় ফুল। ই ভাৰতীয় সংস্কৃতিৰ এক পবিত্ৰ ফুল আৰু পবিত্ৰতা, জ্ঞান আৰু পুনৰ্জন্মৰ প্ৰতীক। এই পদুম পানীত গজে আৰু ভাৰতৰ কেইবাটাও পৰম্পৰাৰ লগত জড়িত। গতিকে পদুম শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 004.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000062",
+    "subject": "GK",
+    "topic": "Indian Geography",
+    "subtopic": "National symbols of India",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the national food of India?",
+      "as": "ভাৰতৰ জাতীয় খাদ্য কি?"
+    },
+    "options": {
+      "en": [
+        "Biryani",
+        "Poha",
+        "Pulao",
+        "Khichdi"
+      ],
+      "as": [
+        "বিৰিয়ানী",
+        "বিস্ফোৰণ",
+        "পুলাও",
+        "খিচদি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Khichdi is popularly regarded as the national food of India. It is a simple dish made from rice and lentils and is cooked in many regional variations. It represents India's diversity and healthy traditional food. Therefore, khichdi is the correct answer.",
+      "as": "খিচড়ীক জনপ্ৰিয়ভাৱে ভাৰতৰ জাতীয় খাদ্য হিচাপে গণ্য কৰা হয়। চাউল আৰু মচুৰ দাইলৰ পৰা তৈয়াৰী ই এক সাধাৰণ খাদ্য আৰু ইয়াক বহুতো আঞ্চলিক ভিন্নতাত ৰন্ধা হয়। ই ভাৰতৰ বৈচিত্ৰ্য আৰু স্বাস্থ্যসন্মত পৰম্পৰাগত খাদ্যক প্ৰতিনিধিত্ব কৰে। সেয়ে খিচড়ি শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 004.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000063",
+    "subject": "GK",
+    "topic": "Indian Geography",
+    "subtopic": "National symbols of India",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the national museum of India?",
+      "as": "ভাৰতৰ ৰাষ্ট্ৰীয় সংগ্ৰহালয় কি?"
+    },
+    "options": {
+      "en": [
+        "Delhi Museum",
+        "Mumbai Museum",
+        "Kolkata Museum",
+        "Chennai Museum"
+      ],
+      "as": [
+        "দিল্লী সংগ্ৰহালয়",
+        "মুম্বাই সংগ্ৰহালয়",
+        "কলকাতা সংগ্ৰহালয়",
+        "চেন্নাই সংগ্ৰহালয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The National Museum in Delhi is regarded as the national museum of India. It houses a large collection of art, archaeology and cultural artefacts from across the country. It is an important centre for heritage and education. Therefore, the Delhi Museum is the correct answer.",
+      "as": "দিল্লীৰ ৰাষ্ট্ৰীয় সংগ্ৰহালয়ক ভাৰতৰ ৰাষ্ট্ৰীয় সংগ্ৰহালয় হিচাপে গণ্য কৰা হয়। ইয়াত দেশৰ বিভিন্ন প্ৰান্তৰ শিল্প, প্ৰত্নতত্ত্ব আৰু সাংস্কৃতিক সামগ্ৰীৰ বৃহৎ সংগ্ৰহ আছে। ঐতিহ্য আৰু শিক্ষাৰ বাবে ই এক গুৰুত্বপূৰ্ণ কেন্দ্ৰ। গতিকে দিল্লী সংগ্ৰহালয়ৰ শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 004.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000064",
+    "subject": "GK",
+    "topic": "Indian Geography",
+    "subtopic": "National symbols of India",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the national fruit of India?",
+      "as": "ভাৰতৰ জাতীয় ফল কি?"
+    },
+    "options": {
+      "en": [
+        "Banana",
+        "Mango",
+        "Apple",
+        "Orange"
+      ],
+      "as": [
+        "কল",
+        "আমলখি",
+        "আপেল",
+        "কমলা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The mango is the national fruit of India. It is grown in many parts of the country and has great cultural and economic importance. The mango is known as the king of fruits in India. Therefore, the mango is the correct answer.",
+      "as": "আম ভাৰতৰ জাতীয় ফল। দেশৰ বহু ঠাইত ইয়াৰ খেতি কৰা হয় আৰু ইয়াৰ সাংস্কৃতিক আৰু অৰ্থনৈতিক গুৰুত্ব অতিশয় বেছি। ভাৰতত এই আমক ফলৰ ৰজা বুলি জনা যায়। গতিকে আমলখিয়েই শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 004.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000065",
+    "subject": "GK",
+    "topic": "Indian Geography",
+    "subtopic": "National symbols of India",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the national snake of India?",
+      "as": "ভাৰতৰ জাতীয় সাপ কি?"
+    },
+    "options": {
+      "en": [
+        "Python",
+        "Rat Snake",
+        "King Cobra",
+        "Viper"
+      ],
+      "as": [
+        "পাইথন",
+        "নিগনি সাপ",
+        "ৰজা কোব্ৰা",
+        "ভাইপাৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The king cobra is regarded as the national snake of India. It is the world's longest venomous snake and is found in forests and wetlands. It is protected under wildlife laws. Therefore, the king cobra is the correct answer.",
+      "as": "ৰজা কব্ৰাক ভাৰতৰ জাতীয় সাপ হিচাপে গণ্য কৰা হয়। ই বিশ্বৰ আটাইতকৈ দীঘল বিষাক্ত সাপ আৰু হাবি আৰু জলাশয়ত পোৱা যায়। বন্যপ্ৰাণী আইনৰ অধীনত ইয়াক সুৰক্ষিত কৰা হৈছে। গতিকে ৰজা কব্ৰা শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 004.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000066",
+    "subject": "GK",
+    "topic": "Indian Geography",
+    "subtopic": "National symbols of India",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the national song of India?",
+      "as": "ভাৰতৰ জাতীয় গীত কি?"
+    },
+    "options": {
+      "en": [
+        "Jana Gana Mana",
+        "Sare Jahan Se Achha",
+        "Ekla Chalo Re",
+        "Vande Mataram"
+      ],
+      "as": [
+        "জন গণ মন",
+        "সমগ্ৰ পৃথিৱীতকৈ ভাল",
+        "একলা চালো ৰে",
+        "বন্দে মাতৰম"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Vande Mataram is the national song of India. It was written by Bankim Chandra Chatterjee and played an important role in the freedom movement. It is sung with respect on national occasions. Therefore, Vande Mataram is the correct answer.",
+      "as": "বন্দে মাতৰম ভাৰতৰ জাতীয় গীত। বাংকিম চন্দ্ৰ চেটাৰ্জীয়ে ৰচনা কৰা এই ছবিখনে স্বাধীনতা আন্দোলনত গুৰুত্বপূৰ্ণ ভূমিকা পালন কৰিছিল। জাতীয় অনুষ্ঠানত ইয়াক সন্মানেৰে গোৱা হয়। গতিকে বন্দে মাতৰম শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 004.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000067",
+    "subject": "GK",
+    "topic": "Indian Geography",
+    "subtopic": "National symbols of India",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "What is the national anthem of India?",
+      "as": "ভাৰতৰ জাতীয় সংগীত কি?"
+    },
+    "options": {
+      "en": [
+        "Jana Gana Mana",
+        "Vande Mataram",
+        "Sare Jahan Se Achha",
+        "Amar Sonar Bangla"
+      ],
+      "as": [
+        "জন গণ মন",
+        "বন্দে মাতৰম",
+        "সমগ্ৰ পৃথিৱীতকৈ ভাল",
+        "অমৰ সোনাৰ বাংলা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Jana Gana Mana is the national anthem of India. It was composed by Rabindranath Tagore and adopted as the anthem in 1950. It is sung on national occasions and represents the unity of the country. Therefore, Jana Gana Mana is the correct answer.",
+      "as": "জন গণ মন ভাৰতৰ জাতীয় সংগীত। ৰবীন্দ্ৰনাথ ঠাকুৰে ৰচনা কৰি ১৯৫০ চনত গীত হিচাপে গ্ৰহণ কৰা এই গীতটো জাতীয় অনুষ্ঠানত গোৱা আৰু দেশৰ ঐক্যক প্ৰতিনিধিত্ব কৰে। গতিকে জন গণ মন শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 004.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000068",
+    "subject": "GK",
+    "topic": "Culture and Heritage",
+    "subtopic": "Important days of Assam",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "When is International Labour Day celebrated?",
+      "as": "আন্তঃৰাষ্ট্ৰীয় শ্ৰমিক দিৱস কেতিয়া পালন কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "1 May",
+        "1 April",
+        "1 June",
+        "1 July"
+      ],
+      "as": [
+        "১ মে'",
+        "১ এপ্ৰিল",
+        "১ জুন",
+        "১ জুলাই"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "International Labour Day is celebrated on 1 May every year. It honours workers and the labour movement and is observed in many countries. The day reminds us of the contribution of workers to society. Therefore, 1 May is the correct answer.",
+      "as": "প্ৰতি বছৰে ১ মে’ত আন্তঃৰাষ্ট্ৰীয় শ্ৰমিক দিৱস পালন কৰা হয়। ইয়াত শ্ৰমিক আৰু শ্ৰমিক আন্দোলনক সন্মান জনোৱা হয় আৰু বহু দেশত ইয়াক পালন কৰা হয়। দিনটোৱে আমাক সমাজলৈ শ্ৰমিকৰ অৱদানৰ কথা মনত পেলাই দিয়ে। গতিকে ১ মে'ৰ শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 005.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000069",
+    "subject": "GK",
+    "topic": "Culture and Heritage",
+    "subtopic": "Important days of Assam",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "When is International Tea Day celebrated?",
+      "as": "আন্তঃৰাষ্ট্ৰীয় চাহ দিৱস কেতিয়া পালন কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "21 April",
+        "21 May",
+        "21 June",
+        "21 July"
+      ],
+      "as": [
+        "২১ এপ্ৰিল",
+        "২১ মে'",
+        "২১ জুন",
+        "২১ জুলাই"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "International Tea Day is celebrated on 21 May. It highlights the importance of tea production, trade and the workers involved in the tea industry. Assam is a major tea-producing region in India. Therefore, 21 May is the correct answer.",
+      "as": "২১ মে'ত আন্তঃৰাষ্ট্ৰীয় চাহ দিৱস পালন কৰা হয়। ইয়াত চাহ উৎপাদন, বাণিজ্য আৰু চাহ উদ্যোগৰ লগত জড়িত শ্ৰমিকসকলৰ গুৰুত্বৰ ওপৰত আলোকপাত কৰা হৈছে। অসম ভাৰতৰ এটা প্ৰধান চাহ উৎপাদনকাৰী অঞ্চল। গতিকে ২১ মে'ৰ শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 005.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000070",
+    "subject": "GK",
+    "topic": "Culture and Heritage",
+    "subtopic": "Important days of Assam",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "When is World Environment Day celebrated?",
+      "as": "বিশ্ব পৰিৱেশ দিৱস কেতিয়া পালন কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "5 May",
+        "5 July",
+        "5 June",
+        "5 August"
+      ],
+      "as": [
+        "৫ মে'",
+        "৫ জুলাই",
+        "৫ জুন",
+        "৫ আগষ্ট"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "World Environment Day is observed on 5 June every year. It encourages awareness and action for protecting the environment. The United Nations leads the observance, and many countries organise tree planting and clean-up drives. Therefore, 5 June is the correct answer.",
+      "as": "প্ৰতি বছৰে ৫ জুন তাৰিখে বিশ্ব পৰিবেশ দিৱস পালন কৰা হয়। পৰিৱেশ সুৰক্ষাৰ বাবে সজাগতা আৰু কাৰ্য্যক উৎসাহিত কৰে। ৰাষ্ট্ৰসংঘই এই পালনৰ নেতৃত্ব দিয়ে আৰু বহু দেশে বৃক্ষৰোপণ আৰু চাফাই অভিযানৰ আয়োজন কৰে। গতিকে ৫ জুন তাৰিখটো শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 005.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000071",
+    "subject": "GK",
+    "topic": "Culture and Heritage",
+    "subtopic": "Important days of Assam",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "When is International Yoga Day celebrated?",
+      "as": "আন্তঃৰাষ্ট্ৰীয় যোগ দিৱস কেতিয়া পালন কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "21 May",
+        "21 July",
+        "21 August",
+        "21 June"
+      ],
+      "as": [
+        "২১ মে'",
+        "২১ জুলাই",
+        "২১ আগষ্ট",
+        "২১ জুন"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "International Yoga Day is celebrated on 21 June. It promotes the practice of yoga for physical and mental well-being. The day was adopted by the United Nations in 2014 and is observed worldwide. Therefore, 21 June is the correct answer.",
+      "as": "২১ জুনত আন্তঃৰাষ্ট্ৰীয় যোগ দিৱস পালন কৰা হয়। ই শাৰীৰিক আৰু মানসিক সুস্থতাৰ বাবে যোগাভ্যাসক প্ৰসাৰিত কৰে। ২০১৪ চনত ৰাষ্ট্ৰসংঘই গ্ৰহণ কৰা এই দিৱস বিশ্বজুৰি পালন কৰা হয়। গতিকে ২১ জুন তাৰিখটো শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 005.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000072",
+    "subject": "GK",
+    "topic": "Culture and Heritage",
+    "subtopic": "Important days of Assam",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "When is Independence Day celebrated?",
+      "as": "স্বাধীনতা দিৱস কেতিয়া পালন কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "15 August",
+        "15 July",
+        "15 September",
+        "15 October"
+      ],
+      "as": [
+        "১৫ আগষ্ট",
+        "১৫ জুলাই",
+        "১৫ ছেপ্টেম্বৰ",
+        "১৫ অক্টোবৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "India celebrates Independence Day on 15 August every year. It marks the end of British rule in 1947. The Prime Minister hoists the national flag at the Red Fort and addresses the nation. Therefore, 15 August is the correct answer.",
+      "as": "ভাৰতবৰ্ষই প্ৰতি বছৰে ১৫ আগষ্টত স্বাধীনতা দিৱস পালন কৰে। ১৯৪৭ চনত ব্ৰিটিছ শাসনৰ অন্ত পৰে।প্ৰধানমন্ত্ৰীয়ে লালকিল্লাত ৰাষ্ট্ৰীয় পতাকা উত্তোলন কৰি জাতিটোক সম্বোধন কৰে। গতিকে ১৫ আগষ্টৰ শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 005.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000073",
+    "subject": "GK",
+    "topic": "Culture and Heritage",
+    "subtopic": "Important days of Assam",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "When is National Sports Day celebrated?",
+      "as": "ৰাষ্ট্ৰীয় ক্ৰীড়া দিৱস কেতিয়া পালন কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "29 July",
+        "29 August",
+        "29 September",
+        "29 October"
+      ],
+      "as": [
+        "২৯ জুলাই",
+        "২৯ আগষ্ট",
+        "২৯ ছেপ্টেম্বৰ",
+        "২৯ অক্টোবৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "National Sports Day is celebrated on 29 August in India. It marks the birth anniversary of hockey legend Major Dhyan Chand. The day promotes sports and fitness across the country. Therefore, 29 August is the correct answer.",
+      "as": "ভাৰতত ২৯ আগষ্টত ৰাষ্ট্ৰীয় ক্ৰীড়া দিৱস পালন কৰা হয়। ইয়াত হকী কিংবদন্তি মেজৰ ধ্যান চান্দৰ জন্ম বাৰ্ষিকী উপলক্ষে। এই দিৱসত সমগ্ৰ দেশতে ক্ৰীড়া আৰু ফিটনেছৰ প্ৰচাৰ কৰা হয়। গতিকে ২৯ আগষ্টৰ শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 005.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000074",
+    "subject": "GK",
+    "topic": "Culture and Heritage",
+    "subtopic": "Important days of Assam",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "When is Teachers' Day celebrated?",
+      "as": "শিক্ষক দিৱস কেতিয়া পালন কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "5 August",
+        "5 October",
+        "5 September",
+        "5 November"
+      ],
+      "as": [
+        "৫ আগষ্ট",
+        "৫ অক্টোবৰ",
+        "৫ ছেপ্টেম্বৰ",
+        "৫ নৱেম্বৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Teachers' Day is celebrated on 5 September in India. It marks the birth anniversary of Dr. Sarvepalli Radhakrishnan, a great teacher and former President. Students honour their teachers on this day. Therefore, 5 September is the correct answer.",
+      "as": "ভাৰতত ৫ ছেপ্টেম্বৰত শিক্ষক দিৱস পালন কৰা হয়। মহান শিক্ষক তথা প্ৰাক্তন ৰাষ্ট্ৰপতি ড° সৰ্বেপল্লী ৰাধাকৃষ্ণনৰ জন্ম জয়ন্তী উপলক্ষে। আজিৰ দিনটোত ছাত্ৰ-ছাত্ৰীসকলে শিক্ষক-শিক্ষয়িত্ৰীক সন্মান জনায়। গতিকে ৫ ছেপ্টেম্বৰ শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 005.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000075",
+    "subject": "GK",
+    "topic": "Culture and Heritage",
+    "subtopic": "Important days of Assam",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "When is Gandhi Jayanti celebrated?",
+      "as": "গান্ধী জয়ন্তী কেতিয়া পালন কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "2 September",
+        "2 November",
+        "2 December",
+        "2 October"
+      ],
+      "as": [
+        "২ ছেপ্টেম্বৰ",
+        "২ নৱেম্বৰ",
+        "২ ডিচেম্বৰ",
+        "২ অক্টোবৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Gandhi Jayanti is celebrated on 2 October every year. It marks the birth anniversary of Mahatma Gandhi, the leader of India's non-violent freedom movement. The day is observed with prayers and tributes. Therefore, 2 October is the correct answer.",
+      "as": "প্ৰতি বছৰে ২ অক্টোবৰত গান্ধী জয়ন্তী পালন কৰা হয়। ভাৰতৰ অহিংস স্বাধীনতা আন্দোলনৰ নেতা মহাত্মা গান্ধীৰ জন্ম জয়ন্তী উপলক্ষে। প্ৰাৰ্থনা আৰু শ্ৰদ্ধাঞ্জলিৰে এই দিৱস পালন কৰা হয়। গতিকে ২ অক্টোবৰৰ শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 005.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000076",
+    "subject": "GK",
+    "topic": "Culture and Heritage",
+    "subtopic": "Important days of Assam",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "When is Lachit Divas celebrated?",
+      "as": "লাচিত দিৱস কেতিয়া পালন কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "24 November",
+        "24 October",
+        "24 December",
+        "24 January"
+      ],
+      "as": [
+        "২৪ নৱেম্বৰ",
+        "২৪ অক্টোবৰ",
+        "২৪ ডিচেম্বৰ",
+        "২৪ জানুৱাৰী"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Lachit Divas is celebrated on 24 November in Assam. It honours Lachit Borphukan, the Ahom general who fought against the Mughals in the Battle of Saraighat. The day celebrates his bravery and leadership. Therefore, 24 November is the correct answer.",
+      "as": "অসমত ২৪ নৱেম্বৰত লাচিত দিৱস পালন কৰা হয়। ইয়াত শৰাইঘাটৰ যুদ্ধত মোগলৰ বিৰুদ্ধে যুঁজ দিয়া আহোম সেনাপতি লাচিত বৰফুকনক সন্মান জনোৱা হয়। এই দিৱসত তেওঁৰ বীৰত্ব আৰু নেতৃত্বক উদযাপন কৰা হয়। গতিকে ২৪ নৱেম্বৰ শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 005.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000077",
+    "subject": "GK",
+    "topic": "Culture and Heritage",
+    "subtopic": "Important days of Assam",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "When is Constitution Day celebrated?",
+      "as": "সংবিধান দিৱস কেতিয়া পালন কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "26 October",
+        "26 November",
+        "26 December",
+        "26 January"
+      ],
+      "as": [
+        "২৬ অক্টোবৰ",
+        "২৬ নৱেম্বৰ",
+        "২৬ ডিচেম্বৰ",
+        "২৬ জানুৱাৰী"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Constitution Day is celebrated on 26 November in India. It marks the adoption of the Indian Constitution in 1949. The day is also known as Samvidhan Divas and is observed with readings of the Preamble. Therefore, 26 November is the correct answer.",
+      "as": "ভাৰতত ২৬ নৱেম্বৰত সংবিধান দিৱস পালন কৰা হয়। ১৯৪৯ চনত ভাৰতীয় সংবিধান গৃহীত হোৱাৰ উপলক্ষে এই দিনটোক সম্বিধান দিৱস বুলিও কোৱা হয় আৰু প্ৰস্তাৱনা পাঠৰ সৈতে এই দিনটো পালন কৰা হয়। গতিকে ২৬ নৱেম্বৰত শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 005.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000078",
+    "subject": "GK",
+    "topic": "Culture and Heritage",
+    "subtopic": "Important days of Assam",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "When is Assam Day celebrated?",
+      "as": "অসম দিৱস কেতিয়া পালন কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "2 November",
+        "2 January",
+        "2 December",
+        "2 February"
+      ],
+      "as": [
+        "২ নৱেম্বৰ",
+        "২ জানুৱাৰী",
+        "২ ডিচেম্বৰ",
+        "২ ফেব্ৰুৱাৰী"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Assam Day is celebrated on 2 December. It marks the formation of Assam as a state and celebrates the state's culture and heritage. The day is observed with various cultural programmes. Therefore, 2 December is the correct answer.",
+      "as": "২ ডিচেম্বৰত অসম দিৱস পালন কৰা হয়। ই অসমক ৰাজ্য হিচাপে গঠন কৰাৰ লগতে ৰাজ্যখনৰ সংস্কৃতি আৰু ঐতিহ্যক উদযাপন কৰে। বিভিন্ন সাংস্কৃতিক কাৰ্যসূচীৰে এই দিৱস পালন কৰা হয়। গতিকে ২ ডিচেম্বৰত শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 005.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000079",
+    "subject": "GK",
+    "topic": "Culture and Heritage",
+    "subtopic": "Important days of Assam",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "When is Human Rights Day celebrated?",
+      "as": "মানৱ অধিকাৰ দিৱস কেতিয়া পালন কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "10 November",
+        "10 January",
+        "10 February",
+        "10 December"
+      ],
+      "as": [
+        "১০ নৱেম্বৰ",
+        "১০ জানুৱাৰী",
+        "১০ ফেব্ৰুৱাৰী",
+        "১০ ডিচেম্বৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Human Rights Day is observed on 10 December every year. It marks the adoption of the Universal Declaration of Human Rights by the United Nations in 1948. The day promotes equality, dignity and freedom. Therefore, 10 December is the correct answer.",
+      "as": "প্ৰতি বছৰে ১০ ডিচেম্বৰত মানৱ অধিকাৰ দিৱস পালন কৰা হয়। ১৯৪৮ চনত ৰাষ্ট্ৰসংঘই মানৱ অধিকাৰৰ সাৰ্বজনীন ঘোষণাপত্ৰ গ্ৰহণ কৰাৰ উপলক্ষে এই দিৱসটোৱে সমতা, মৰ্যাদা আৰু স্বাধীনতাক প্ৰসাৰিত কৰে। গতিকে ১০ ডিচেম্বৰত শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 005.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000080",
+    "subject": "GK",
+    "topic": "Science and Technology",
+    "subtopic": "Chemistry",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which acid is found in tamarind?",
+      "as": "অমিতাত কোনটো এচিড পোৱা যায়?"
+    },
+    "options": {
+      "en": [
+        "Tartaric acid",
+        "Citric acid",
+        "Malic acid",
+        "Lactic acid"
+      ],
+      "as": [
+        "টাৰটাৰিক এচিড",
+        "চাইট্ৰিক এচিড",
+        "মেলিক এচিড",
+        "লেক্টিক এচিড"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Tamarind contains tartaric acid, which gives it a sour taste. Tartaric acid is a naturally occurring organic acid used in food and beverages. It is also used in baking and as an antioxidant. Therefore, tartaric acid is the correct answer.",
+      "as": "অমিতাত টাৰটাৰিক এচিড থাকে, যাৰ ফলত ইয়াৰ টেঙা সোৱাদ পোৱা যায়। টাৰটাৰিক এচিড হৈছে খাদ্য আৰু পানীয়ত ব্যৱহাৰ কৰা প্ৰাকৃতিকভাৱে পোৱা জৈৱিক এচিড। ইয়াক বেকিঙত আৰু এন্টিঅক্সিডেন্ট হিচাপেও ব্যৱহাৰ কৰা হয়। গতিকে টাৰটাৰিক এচিড শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 006.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000081",
+    "subject": "GK",
+    "topic": "Science and Technology",
+    "subtopic": "Chemistry",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which acid is found in amla?",
+      "as": "আমলাত কোনটো এচিড পোৱা যায়?"
+    },
+    "options": {
+      "en": [
+        "Citric acid",
+        "Oxalic acid",
+        "Tartaric acid",
+        "Acetic acid"
+      ],
+      "as": [
+        "চাইট্ৰিক এচিড",
+        "অক্সালিক এচিড",
+        "টাৰটাৰিক এচিড",
+        "এচিটিক এচিড"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Amla contains oxalic acid, which contributes to its sour taste. Oxalic acid is a naturally occurring organic acid found in many plants. It is used in cleaning products and as a reducing agent. Therefore, oxalic acid is the correct answer.",
+      "as": "আমলাত অক্সালিক এচিড থাকে, যিয়ে ইয়াৰ টেঙা সোৱাদত অৰিহণা যোগায়। অক্সালিক এচিড বহু উদ্ভিদত পোৱা প্ৰাকৃতিকভাৱে পোৱা জৈৱিক এচিড। ইয়াক চাফাই সামগ্ৰীত আৰু হ্ৰাসকাৰী হিচাপে ব্যৱহাৰ কৰা হয়। গতিকে অক্সালিক এচিড শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 006.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000082",
+    "subject": "GK",
+    "topic": "Science and Technology",
+    "subtopic": "Chemistry",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which acid is found in apple?",
+      "as": "আপেলত কোনটো এচিড পোৱা যায়?"
+    },
+    "options": {
+      "en": [
+        "Citric acid",
+        "Lactic acid",
+        "Malic acid",
+        "Formic acid"
+      ],
+      "as": [
+        "চাইট্ৰিক এচিড",
+        "লেক্টিক এচিড",
+        "মেলিক এচিড",
+        "ফৰ্মিক এচিড"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Apple contains malic acid, which gives it a tart flavour. Malic acid is a natural organic acid found in many fruits and is used as a food additive. It also helps regulate acidity in the body. Therefore, malic acid is the correct answer.",
+      "as": "আপেলত মেলিক এচিড থাকে, যাৰ ফলত ইয়াৰ টেঙা সোৱাদ পোৱা যায়। মেলিক এচিড বহু ফলমূলত পোৱা প্ৰাকৃতিক জৈৱিক এচিড আৰু ইয়াক খাদ্য সংযোজক হিচাপে ব্যৱহাৰ কৰা হয়। লগতে শৰীৰৰ এচিডিটি নিয়ন্ত্ৰণ কৰাত সহায় কৰে। গতিকে মেলিক এচিড শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 006.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000083",
+    "subject": "GK",
+    "topic": "Science and Technology",
+    "subtopic": "Chemistry",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which acid is found in lemon juice?",
+      "as": "নেমুৰ ৰসত কোনটো এচিড পোৱা যায়?"
+    },
+    "options": {
+      "en": [
+        "Malic acid",
+        "Tartaric acid",
+        "Oxalic acid",
+        "Citric acid"
+      ],
+      "as": [
+        "মেলিক এচিড",
+        "টাৰটাৰিক এচিড",
+        "অক্সালিক এচিড",
+        "চাইট্ৰিক এচিড"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Lemon juice contains citric acid, which gives it a sharp sour taste. Citric acid is a weak organic acid widely used in food, drinks and cleaning products. It is also an important intermediate in metabolism. Therefore, citric acid is the correct answer.",
+      "as": "নেমুৰ ৰসত চাইট্ৰিক এচিড থাকে, যাৰ ফলত ইয়াৰ চোকা টেঙা সোৱাদ পোৱা যায়। ছাইট্ৰিক এচিড হৈছে খাদ্য, পানীয় আৰু চাফাই সামগ্ৰীত বহুলভাৱে ব্যৱহৃত দুৰ্বল জৈৱিক এচিড। বিপাকীয় ক্ৰিয়াতো ই এক গুৰুত্বপূৰ্ণ মধ্যৱৰ্তী পদাৰ্থ। গতিকে চাইট্ৰিক এচিড শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 006.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000084",
+    "subject": "GK",
+    "topic": "Science and Technology",
+    "subtopic": "Chemistry",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which acid is found in orange?",
+      "as": "কমলাত কোনটো এচিড পোৱা যায়?"
+    },
+    "options": {
+      "en": [
+        "Ascorbic acid",
+        "Citric acid",
+        "Malic acid",
+        "Tannic acid"
+      ],
+      "as": [
+        "এস্কৰবিক এচিড",
+        "চাইট্ৰিক এচিড",
+        "মেলিক এচিড",
+        "টেনিক এচিড"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Orange contains ascorbic acid, also known as vitamin C. Ascorbic acid is an antioxidant that supports the immune system and is found in many citrus fruits. It is also used as a food preservative. Therefore, ascorbic acid is the correct answer.",
+      "as": "কমলাত এস্কৰবিক এচিড থাকে, যাক ভিটামিন চি বুলিও কোৱা হয়।এস্কৰবিক এচিড হৈছে ৰোগ প্ৰতিৰোধ ক্ষমতাক সহায় কৰা এন্টিঅক্সিডেন্ট আৰু বহু ছাইট্ৰাছ ফলত পোৱা যায়। ইয়াক খাদ্য সংৰক্ষক হিচাপেও ব্যৱহাৰ কৰা হয়। গতিকে এস্কৰবিক এচিড শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 006.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000085",
+    "subject": "GK",
+    "topic": "Science and Technology",
+    "subtopic": "Chemistry",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which acid is found in milk?",
+      "as": "গাখীৰত কোনটো এচিড পোৱা যায়?"
+    },
+    "options": {
+      "en": [
+        "Acetic acid",
+        "Lactic acid",
+        "Formic acid",
+        "Citric acid"
+      ],
+      "as": [
+        "এচিটিক এচিড",
+        "লেক্টিক এচিড",
+        "ফৰ্মিক এচিড",
+        "চাইট্ৰিক এচিড"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Milk contains lactic acid, which is produced when lactose is fermented by bacteria. Lactic acid gives curd and buttermilk their sour taste and is used in food preservation. Therefore, lactic acid is the correct answer.",
+      "as": "গাখীৰত লেক্টিক এচিড থাকে, যিটো বেক্টেৰিয়াই লেক্ট’জ কিম্বন কৰিলে উৎপন্ন হয়। লেক্টিক এচিডে দৈ আৰু মাখনক টেঙা সোৱাদ দিয়ে আৰু খাদ্য সংৰক্ষণত ব্যৱহাৰ কৰা হয়। গতিকে লেক্টিক এচিড শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 006.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000086",
+    "subject": "GK",
+    "topic": "Science and Technology",
+    "subtopic": "Chemistry",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which acid is found in tea?",
+      "as": "চাহত কোনটো এচিড পোৱা যায়?"
+    },
+    "options": {
+      "en": [
+        "Citric acid",
+        "Malic acid",
+        "Tannic acid",
+        "Oxalic acid"
+      ],
+      "as": [
+        "চাইট্ৰিক এচিড",
+        "মেলিক এচিড",
+        "টেনিক এচিড",
+        "অক্সালিক এচিড"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Tea contains tannic acid, which contributes to its astringent taste and colour. Tannic acid is a natural polyphenol found in tea, coffee and some fruits. It is also used in leather processing. Therefore, tannic acid is the correct answer.",
+      "as": "চাহত টেনিক এচিড থাকে, যিয়ে ইয়াৰ এষ্ট্ৰিংজেণ্ট সোৱাদ আৰু ৰংত অৰিহণা যোগায়। টেনিক এচিড চাহ, কফি আৰু কিছুমান ফলমূলত পোৱা প্ৰাকৃতিক পলিফিনল। চামৰাৰ প্ৰক্ৰিয়াকৰণতো ইয়াক ব্যৱহাৰ কৰা হয়। গতিকে টেনিক এচিড শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 006.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000087",
+    "subject": "GK",
+    "topic": "Science and Technology",
+    "subtopic": "Chemistry",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which acid is found in vinegar?",
+      "as": "ভিনেগাৰত কোনটো এচিড পোৱা যায়?"
+    },
+    "options": {
+      "en": [
+        "Formic acid",
+        "Lactic acid",
+        "Citric acid",
+        "Acetic acid"
+      ],
+      "as": [
+        "ফৰ্মিক এচিড",
+        "লেক্টিক এচিড",
+        "চাইট্ৰিক এচিড",
+        "এচিটিক এচিড"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Vinegar contains acetic acid, which gives it a sour taste and preservative properties. Acetic acid is produced by the fermentation of ethanol and is widely used in cooking and cleaning. Therefore, acetic acid is the correct answer.",
+      "as": "ভিনেগাৰত এচিটিক এচিড থাকে, যাৰ ফলত ইয়াক টেঙা সোৱাদ আৰু সংৰক্ষক গুণ দিয়ে। ইথানলৰ কিম্বন দ্বাৰা এচিটিক এচিড উৎপন্ন হয় আৰু ইয়াক ৰন্ধা-বঢ়া আৰু চাফ-চিকুণ কৰাত বহুলভাৱে ব্যৱহাৰ কৰা হয়। গতিকে এচিটিক এচিড শুদ্ধ উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 006.jpg",
+    "verified": true
+  },
+  {
+    "id": "GK-000088",
+    "subject": "GK",
+    "topic": "Science and Technology",
+    "subtopic": "Chemistry",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "question": {
+      "en": "Which acid is found in an ant bite?",
+      "as": "পিঁপৰাৰ কামোৰত কোনটো এচিড পোৱা যায়?"
+    },
+    "options": {
+      "en": [
+        "Formic acid",
+        "Acetic acid",
+        "Lactic acid",
+        "Citric acid"
+      ],
+      "as": [
+        "ফৰ্মিক এচিড",
+        "এচিটিক এচিড",
+        "লেক্টিক এচিড",
+        "চাইট্ৰিক এচিড"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "An ant bite contains formic acid, which causes a burning sensation and irritation. Formic acid is the simplest carboxylic acid and is injected by some ants as a defence mechanism. Therefore, formic acid is the correct answer.",
+      "as": "পিঁপৰাৰ কামোৰত ফৰ্মিক এচিড থাকে, যাৰ ফলত জ্বলা-পোৰা আৰু বিৰক্তিৰ সৃষ্টি হয়। ফৰ্মিক এচিড হৈছে আটাইতকৈ সহজ কাৰ্বক্সিলিক এচিড আৰু ইয়াক কিছুমান পিঁপৰায়ে প্ৰতিৰক্ষা ব্যৱস্থা হিচাপে বেজী দিয়ে। গতিকে ফৰ্মিক এচিড শুদ্ধ উত্তৰ। এই অতিৰিক্ত বিৱৰণে নিশ্চিত কৰে যে চাৰিটা পছন্দৰ ভিতৰত নিৰ্বাচিত বিকল্পটোৱেই কিয় আটাইতকৈ সঠিক উত্তৰ।"
+    },
+    "source": "Facebook screenshot — 006.jpg",
+    "verified": true
   }
 ]

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-06T23:54:06.109823+00:00",
-  "total": 26,
-  "verified": 26,
+  "updated": "2026-12-07T00:41:37.665472+00:00",
+  "total": 93,
+  "verified": 93,
   "chunk_size": 500,
   "total_pages": 1,
   "languages": [
@@ -11,17 +11,17 @@
   ],
   "counts": {
     "difficulty": {
-      "easy": 19,
-      "medium": 5,
+      "easy": 64,
+      "medium": 27,
       "hard": 2
     },
     "language": {
-      "as": 26,
-      "en": 26
+      "as": 93,
+      "en": 93
     },
     "period": {
       "Medieval": 6,
-      "General": 20
+      "General": 87
     }
   },
   "health": {
@@ -31,10 +31,10 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 46.5,
+  "avg_words": 43.7,
   "subjects_count": 2,
-  "topics": 2,
-  "subtopics": 3,
+  "topics": 7,
+  "subtopics": 8,
   "subjects": [
     {
       "name": "Assam History",
@@ -72,24 +72,109 @@
     },
     {
       "name": "GK",
-      "count": 20,
-      "verified": 20,
+      "count": 87,
+      "verified": 87,
       "first_page": 0,
       "first_index": 6,
       "topics": [
+        {
+          "name": "Culture and Heritage",
+          "count": 12,
+          "verified": 12,
+          "first_page": 0,
+          "first_index": 6,
+          "subtopics": [
+            {
+              "name": "Important days of Assam",
+              "count": 12,
+              "verified": 12,
+              "first_page": 0,
+              "first_index": 6,
+              "subsubtopics": []
+            }
+          ]
+        },
+        {
+          "name": "Economy",
+          "count": 23,
+          "verified": 23,
+          "first_page": 0,
+          "first_index": 18,
+          "subtopics": [
+            {
+              "name": "Banking and finance",
+              "count": 23,
+              "verified": 23,
+              "first_page": 0,
+              "first_index": 18,
+              "subsubtopics": []
+            }
+          ]
+        },
+        {
+          "name": "Indian Geography",
+          "count": 13,
+          "verified": 13,
+          "first_page": 0,
+          "first_index": 41,
+          "subtopics": [
+            {
+              "name": "National symbols of India",
+              "count": 13,
+              "verified": 13,
+              "first_page": 0,
+              "first_index": 41,
+              "subsubtopics": []
+            }
+          ]
+        },
+        {
+          "name": "Indian Polity",
+          "count": 10,
+          "verified": 10,
+          "first_page": 0,
+          "first_index": 54,
+          "subtopics": [
+            {
+              "name": "Constitution and its features",
+              "count": 10,
+              "verified": 10,
+              "first_page": 0,
+              "first_index": 54,
+              "subsubtopics": []
+            }
+          ]
+        },
+        {
+          "name": "Science and Technology",
+          "count": 9,
+          "verified": 9,
+          "first_page": 0,
+          "first_index": 64,
+          "subtopics": [
+            {
+              "name": "Chemistry",
+              "count": 9,
+              "verified": 9,
+              "first_page": 0,
+              "first_index": 64,
+              "subsubtopics": []
+            }
+          ]
+        },
         {
           "name": "Sports and Culture",
           "count": 20,
           "verified": 20,
           "first_page": 0,
-          "first_index": 6,
+          "first_index": 73,
           "subtopics": [
             {
               "name": "Sports and tournaments",
               "count": 20,
               "verified": 20,
               "first_page": 0,
-              "first_index": 6,
+              "first_index": 73,
               "subsubtopics": []
             }
           ]

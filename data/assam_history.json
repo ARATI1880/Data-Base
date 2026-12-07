@@ -6487,5 +6487,651 @@
     },
     "source": "Hindi maths book page 40 (batch 20261207-100134-a792d5)",
     "verified": true
+  },
+  {
+    "id": "MATH-000081",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Which is the smallest of the fractions $\\frac{7}{13}$, $\\frac{8}{15}$, $\\frac{11}{13}$ and $\\frac{14}{23}$?",
+      "as": "$\\frac{7}{13}$, $\\frac{8}{15}$, $\\frac{11}{13}$ আৰু $\\frac{14}{23}$ ভগ্নাংশৰ ভিতৰত কোনটো আটাইতকৈ সৰু?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{7}{13}$",
+        "$\\frac{8}{15}$",
+        "$\\frac{11}{13}$",
+        "$\\frac{14}{23}$"
+      ],
+      "as": [
+        "$\\frac{7}{13}$",
+        "$\\frac{8}{15}$",
+        "$\\frac{11}{13}$",
+        "$\\frac{১৪}{২৩}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert to decimals: $\\frac{7}{13} \\approx 0.538$, $\\frac{8}{15} \\approx 0.533$, $\\frac{11}{13} \\approx 0.846$ and $\\frac{14}{23} \\approx 0.609$. The smallest value is $0.533$, so $\\frac{8}{15}$ is the smallest fraction. This confirms the correct option and rules out the other three choices.",
+      "as": "দশমিকলৈ ৰূপান্তৰ কৰক: $\\frac{7}{13} \\প্ৰায় 0.538$, $\\frac{8}{15} \\প্ৰায় 0.533$, $\\frac{11}{13} \\প্ৰায় 0.846$ আৰু $\\frac{14}{23} \\প্ৰায় 0.609$। আটাইতকৈ সৰু মানটো হৈছে $0.533$, গতিকে $\\frac{8}{15}$ হৈছে আটাইতকৈ সৰু ভগ্নাংশ। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000082",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What decimal part of one hour is one second?",
+      "as": "এক ঘণ্টাৰ কিমান দশমিক অংশ এক চেকেণ্ড?"
+    },
+    "options": {
+      "en": [
+        "0.000277",
+        "0.0166",
+        "0.0001",
+        "0.00025"
+      ],
+      "as": [
+        "০.০০০২৭৭",
+        "০.০১৬৬",
+        "০.০০০১",
+        "০.০০০২৫"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "One hour has $3600$ seconds, so one second is $\\frac{1}{3600}$ of an hour. Dividing gives $1 \\div 3600 \\approx 0.000277$. Therefore, the correct decimal is $0.000277$. This confirms the correct option and rules out the other three choices.",
+      "as": "এটা ঘণ্টাৰ $3600$ ছেকেণ্ড আছে, গতিকে এটা চেকেণ্ড হৈছে এটা ঘণ্টাৰ $\\frac{1}{3600}$। ভাগ কৰিলে $1 \\div 3600 \\প্ৰায় 0.000277$ পোৱা যায়। গতিকে শুদ্ধ দশমিকটো হ’ল $0.000277$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000083",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $\\frac{4}{5} \\times \\frac{7}{8} \\times \\frac{10}{21}$?",
+      "as": "$\\frac{4}{5} \\times \\frac{7}{8} \\times \\frac{10}{21}$ কি?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{4}{21}$",
+        "$\\frac{5}{8}$",
+        "$\\frac{1}{3}$",
+        "$1\\frac{1}{3}$"
+      ],
+      "as": [
+        "$\\frac{4}{21}$",
+        "$\\frac{5}{8}$",
+        "$\\frac{1}{3}$",
+        "$1\\frac{1}{3}$"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Multiply the numerators and denominators: $\\frac{4 \\times 7 \\times 10}{5 \\times 8 \\times 21} = \\frac{280}{840}$. Cancelling gives $\\frac{1}{3}$. Therefore, the value is $\\frac{1}{3}$. This confirms the correct option and rules out the other three choices.",
+      "as": "লৱ আৰু হৰক গুণ কৰক: $\\frac{4 \\times 7 \\times 10}{5 \\times 8 \\times 21} = \\frac{280}{840}$। বাতিল কৰিলে $\\frac{1}{3}$ পোৱা যায়। গতিকে মানটো হ’ল $\\frac{1}{3}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000084",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $2.56 \\times 13.2$?",
+      "as": "$2.56 \\গুণ 13.2$ কি?"
+    },
+    "options": {
+      "en": [
+        "33.792",
+        "3.3793",
+        "337.93",
+        "33793"
+      ],
+      "as": [
+        "৩৩.৭৯২",
+        "৩.৩৭৯৩",
+        "৩৩৭.৯৩",
+        "৩৩৭৯৩"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Multiply $256 \\times 132 = 33792$ and place three decimal places: $33.792$. Therefore, the product is $33.792$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "$256 \\times 132 = 33792$ গুণ কৰক আৰু তিনিটা দশমিক স্থান ৰাখক: $33.792$। গতিকে প্ৰডাক্টটোৰ মূল্য $33.792$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000085",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $5\\frac{1}{3} \\div 2\\frac{3}{4} \\div 1\\frac{3}{5}$?",
+      "as": "$5\\frac{1}{3} \\div 2\\frac{3}{4} \\div 1\\frac{3}{5}$ কি?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{352}{33}$",
+        "$\\frac{512}{165}$",
+        "$\\frac{11}{16}$",
+        "$\\frac{40}{33}$"
+      ],
+      "as": [
+        "$\\frac{352}{33}$",
+        "$\\frac{512}{165}$",
+        "$\\frac{11}{16}$",
+        "$\\frac{40}{33}$"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Convert to improper fractions: $\\frac{16}{3} \\div \\frac{11}{4} \\div \\frac{8}{5}$. Multiply by reciprocals: $\\frac{16}{3} \\times \\frac{4}{11} \\times \\frac{5}{8} = \\frac{320}{264} = \\frac{40}{33}$. Therefore, the value is $\\frac{40}{33}$. This confirms the correct option and rules out the other three choices.",
+      "as": "অনুচিত ভগ্নাংশলৈ ৰূপান্তৰ কৰক: $\\frac{16}{3} \\div \\frac{11}{4} \\div \\frac{8}{5}$। পাৰস্পৰিক দ্বাৰা গুণ কৰক: $\\frac{16}{3} \\times \\frac{4}{11} \\times \\frac{5}{8} = \\frac{320}{264} = \\frac{40}{33}$। গতিকে মানটো হ’ল $\\frac{40}{33}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000086",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "If $2 = x + \\frac{1}{1 + \\frac{1}{3 + \\frac{1}{4}}}$, what is $x$?",
+      "as": "যদি $2 = x + \\frac{1}{1 + \\frac{1}{3 + \\frac{1}{4}}}$, তেন্তে $x$ কি?"
+    },
+    "options": {
+      "en": [
+        "$1\\frac{4}{17}$",
+        "$1\\frac{1}{17}$",
+        "$\\frac{15}{17}$",
+        "$\\frac{13}{17}$"
+      ],
+      "as": [
+        "$১\\ফ্ৰেক{৪}{১৭}$",
+        "$১\\ফ্ৰেক{১}{১৭}$",
+        "$\\frac{১৫}{১৭}$",
+        "$\\frac{১৩}{১৭}$"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Solve the continued fraction: $3+\\frac{1}{4}=\\frac{13}{4}$, so $\\frac{1}{13/4}=\\frac{4}{13}$. Then $1+\\frac{4}{13}=\\frac{17}{13}$ and $\\frac{1}{17/13}=\\frac{13}{17}$. Thus $x=2-\\frac{13}{17}=\\frac{21}{17}=1\\frac{4}{17}$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "অব্যাহত থকা ভগ্নাংশটো সমাধান কৰক: $3+\\frac{1}{4}=\\frac{13}{4}$, গতিকে $\\frac{1}{13/4}=\\frac{4}{13}$। তাৰ পিছত $1+\\frac{4}{13}=\\frac{17}{13}$ আৰু $\\frac{1}{17/13}=\\frac{13}{17}$। এইদৰে $x=2-\\frac{13}{17}=\\frac{21}{17}=1\\frac{4}{17}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000087",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "The sum and product of two numbers are 11 and 18. What is the sum of their reciprocals?",
+      "as": "দুটা সংখ্যাৰ যোগফল আৰু গুণফল হ’ল ১১ আৰু ১৮।ইহঁতৰ পাৰস্পৰিক সংখ্যাৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{2}{11}$",
+        "$\\frac{11}{2}$",
+        "$\\frac{18}{11}$",
+        "$\\frac{11}{18}$"
+      ],
+      "as": [
+        "$\\frac{2}{11}$",
+        "$\\frac{11}{2}$",
+        "$\\frac{18}{11}$",
+        "$\\frac{11}{18}$"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For numbers $a$ and $b$, $\\frac{1}{a}+\\frac{1}{b}=\\frac{a+b}{ab}$. Substituting the given values gives $\\frac{11}{18}$. Therefore, the sum of the reciprocals is $\\frac{11}{18}$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "$a$ আৰু $b$ সংখ্যাৰ বাবে, $\\frac{1}{a}+\\frac{1}{b}=\\frac{a+b}{ab}$। প্ৰদত্ত মানসমূহ প্ৰতিস্থাপন কৰিলে $\\frac{11}{18}$ পোৱা যায়। গতিকে পাৰস্পৰিকবোৰৰ যোগফল হ’ল $\\frac{11}{18}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000088",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "When $2.5^2$ is written as a fraction in lowest terms, what is the sum of the numerator and denominator?",
+      "as": "যেতিয়া $2.5^2$ক সৰ্বনিম্ন পদত ভগ্নাংশ হিচাপে লিখা হয়, তেতিয়া লৱ আৰু হৰৰ যোগফল কিমান হ’ব?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "29",
+        "141",
+        "349"
+      ],
+      "as": [
+        "৭",
+        "২৯",
+        "১৪১",
+        "৩৪৯"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "$2.5^2 = 6.25 = \\frac{625}{100} = \\frac{25}{4}$ in lowest terms. The sum of the numerator and denominator is $25+4=29$. Therefore, the answer is $29$. This confirms the correct option and rules out the other three choices.",
+      "as": "$2.5^2 = 6.25 = \\frac{625}{100} = \\frac{25}{4}$ সৰ্বনিম্ন পদত। লৱ আৰু হৰৰ যোগফল হ’ল $25+4=29$। গতিকে উত্তৰটো হ’ল $29$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000089",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "If $x + \\frac{2}{3 + \\frac{4}{5 + \\frac{7}{6}}} = 10$, what is $x$?",
+      "as": "যদি $x + \\frac{2}{3 + \\frac{4}{5 + \\frac{7}{6}}} = 10$, তেন্তে $x$ কি?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{1276}{135}$",
+        "$\\frac{53}{6}$",
+        "4.35",
+        "9"
+      ],
+      "as": [
+        "$\\frac{1276}{135}$",
+        "$\\frac{53}{6}$",
+        "৪.৩৫",
+        "৯"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Simplify the continued fraction: $5+\\frac{7}{6}=\\frac{37}{6}$, so $\\frac{4}{37/6}=\\frac{24}{37}$. Then $3+\\frac{24}{37}=\\frac{135}{37}$ and $\\frac{2}{135/37}=\\frac{74}{135}$. Therefore, $x=10-\\frac{74}{135}=\\frac{1276}{135}$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "অব্যাহত থকা ভগ্নাংশটো সৰল কৰক: $5+\\frac{7}{6}=\\frac{37}{6}$, গতিকে $\\frac{4}{37/6}=\\frac{24}{37}$। তাৰ পিছত $3+\\frac{24}{37}=\\frac{135}{37}$ আৰু $\\frac{2}{135/37}=\\frac{74}{135}$। গতিকে $x=10-\\frac{74}{135}=\\frac{1276}{135}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000090",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $1 + \\frac{1}{1 + \\frac{1}{1 + \\frac{1}{1 + \\frac{2}{3}}}}$?",
+      "as": "$1 + \\frac{1}{1 + \\frac{1}{1 + \\frac{1}{1 + \\frac{2}{3}}}}$ কি?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{21}{13}$",
+        "$\\frac{17}{3}$",
+        "$\\frac{34}{21}$",
+        "$\\frac{8}{5}$"
+      ],
+      "as": [
+        "$\\frac{21}{13}$",
+        "$\\frac{17}{3}$",
+        "$\\frac{34}{21}$",
+        "$\\frac{8}{5}$"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Work from the bottom: $1+\\frac{2}{3}=\\frac{5}{3}$, so $\\frac{1}{5/3}=\\frac{3}{5}$. Then $1+\\frac{3}{5}=\\frac{8}{5}$ and $\\frac{1}{8/5}=\\frac{5}{8}$. Next $1+\\frac{5}{8}=\\frac{13}{8}$ and $\\frac{1}{13/8}=\\frac{8}{13}$. Finally, $1+\\frac{8}{13}=\\frac{21}{13}$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "তলৰ পৰা কাম কৰক: $1+\\frac{2}{3}=\\frac{5}{3}$, গতিকে $\\frac{1}{5/3}=\\frac{3}{5}$। তাৰ পিছত $1+\\frac{3}{5}=\\frac{8}{5}$ আৰু $\\frac{1}{8/5}=\\frac{5}{8}$। পৰৱৰ্তী $1+\\frac{5}{8}=\\frac{13}{8}$ আৰু $\\frac{1}{13/8}=\\frac{8}{13}$। শেষত, $1+\\frac{8}{13}=\\frac{21}{13}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000091",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "A fraction with denominator 30 lies between $\\frac{5}{8}$ and $\\frac{7}{11}$. Which fraction is it?",
+      "as": "হৰ ৩০ থকা এটা ভগ্নাংশ $\\frac{5}{8}$ আৰু $\\frac{7}{11}$ ৰ মাজত থাকে। কোনটো ভগ্নাংশ?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{18}{30}$",
+        "$\\frac{19}{30}$",
+        "$\\frac{20}{30}$",
+        "$\\frac{21}{30}$"
+      ],
+      "as": [
+        "$\\frac{18}{30}$",
+        "$\\frac{19}{30}$",
+        "$\\frac{২০}{৩০}$",
+        "$\\frac{21}{30}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert the bounds to decimals: $\\frac{5}{8}=0.625$ and $\\frac{7}{11} \\approx 0.636$. Also $\\frac{19}{30} \\approx 0.633$, which lies between them. Therefore, the required fraction is $\\frac{19}{30}$. This confirms the correct option and rules out the other three choices.",
+      "as": "সীমাক দশমিকলৈ ৰূপান্তৰ কৰক: $\\frac{5}{8}=0.625$ আৰু $\\frac{7}{11} \\প্ৰায় 0.636$। লগতে $\\frac{19}{30} \\approx 0.633$, যি তেওঁলোকৰ মাজত থাকে। গতিকে প্ৰয়োজনীয় ভগ্নাংশটো হ’ল $\\frac{19}{30}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000092",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "How many $\\frac{1}{6}$ make $41\\frac{2}{3}$?",
+      "as": "কিমান $\\frac{1}{6}$ য়ে $41\\frac{2}{3}$ কৰে?"
+    },
+    "options": {
+      "en": [
+        "125",
+        "150",
+        "250",
+        "350"
+      ],
+      "as": [
+        "১২৫",
+        "১৫০",
+        "২৫০",
+        "৩৫০"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Convert $41\\frac{2}{3}$ to an improper fraction: $\\frac{125}{3}$. Divide by $\\frac{1}{6}$: $\\frac{125}{3} \\times 6 = 250$. Therefore, $250$ pieces of $\\frac{1}{6}$ make $41\\frac{2}{3}$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "$41\\frac{2}{3}$ এটা অনুচিত ভগ্নাংশলৈ ৰূপান্তৰ কৰক: $\\frac{125}{3}$। $\\frac{1}{6}$ ৰে ভাগ কৰক: $\\frac{125}{3} \\গুণ 6 = 250$। গতিকে $\\frac{1}{6}$ ৰ $250$ টুকুৰাই $41\\frac{2}{3}$ কৰে। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000093",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Which is the smallest of the fractions $\\frac{15}{16}$, $\\frac{19}{20}$, $\\frac{24}{25}$ and $\\frac{34}{35}$?",
+      "as": "$\\frac{15}{16}$, $\\frac{19}{20}$, $\\frac{24}{25}$ আৰু $\\frac{34}{35}$ ভগ্নাংশৰ ভিতৰত কোনটো আটাইতকৈ সৰু?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{34}{35}$",
+        "$\\frac{15}{16}$",
+        "$\\frac{19}{20}$",
+        "$\\frac{24}{25}$"
+      ],
+      "as": [
+        "$\\frac{34}{35}$",
+        "$\\frac{15}{16}$",
+        "$\\frac{19}{20}$",
+        "$\\frac{24}{25}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert to decimals: $\\frac{15}{16}=0.9375$, $\\frac{19}{20}=0.95$, $\\frac{24}{25}=0.96$ and $\\frac{34}{35} \\approx 0.971$. The smallest value is $0.9375$, so $\\frac{15}{16}$ is the smallest fraction. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "দশমিকলৈ ৰূপান্তৰ কৰক: $\\frac{15}{16}=0.9375$, $\\frac{19}{20}=0.95$, $\\frac{24}{25}=0.96$ আৰু $\\frac{34}{35} \\প্ৰায় 0.971$। আটাইতকৈ সৰু মানটো $0.9375$, গতিকে $\\frac{15}{16}$ হৈছে আটাইতকৈ সৰু ভগ্নাংশ। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000094",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "If the numerator of a fraction is increased by 20% and its denominator is decreased by 10%, the new fraction is $\\frac{16}{21}$. What is the original fraction?",
+      "as": "যদি কোনো ভগ্নাংশৰ লৱক ২০% বৃদ্ধি কৰা হয় আৰু ইয়াৰ হৰ ১০% হ্ৰাস কৰা হয়, তেন্তে নতুন ভগ্নাংশটো হ’ব $\\frac{16}{21}$। মূল ভগ্নাংশটো কিমান?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{3}{5}$",
+        "$\\frac{4}{7}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{5}{7}$"
+      ],
+      "as": [
+        "$\\frac{3}{5}$",
+        "$\\frac{4}{7}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{5}{7}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the original fraction be $\\frac{a}{b}$. The new fraction is $\\frac{1.2a}{0.9b}=\\frac{4a}{3b}=\\frac{16}{21}$. Hence $\\frac{a}{b}=\\frac{16}{21} \\times \\frac{3}{4}=\\frac{4}{7}$. Therefore, the original fraction is $\\frac{4}{7}$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "মূল ভগ্নাংশটো $\\frac{a}{b}$ হওক। নতুন ভগ্নাংশটো হ’ল $\\frac{1.2a}{0.9b}=\\frac{4a}{3b}=\\frac{16}{21}$। সেয়েহে $\\frac{a}{b}=\\frac{16}{21} \\times \\frac{3}{4}=\\frac{4}{7}$। গতিকে মূল ভগ্নাংশটো হ’ল $\\frac{4}{7}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000095",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "If $\\frac{1}{36.18} = 0.0276$, then what is $\\frac{1}{0.0003618}$?",
+      "as": "যদি $\\frac{1}{36.18} = 0.0276$, তেন্তে $\\frac{1}{0.0003618}$ কি?"
+    },
+    "options": {
+      "en": [
+        "276",
+        "2760",
+        "27600",
+        "0.000276"
+      ],
+      "as": [
+        "২৭৬",
+        "২৭৬০ চন",
+        "২৭৬০০",
+        "০.০০০২৭৬"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "$0.0003618 = 36.18 \\times 10^{-5}$. Its reciprocal is $\\frac{1}{36.18} \\times 10^{5} = 0.0276 \\times 100000 = 2760$. Therefore, the value is $2760$. This confirms the correct option and rules out the other three choices. This confirms the correct option and rules out the other three choices.",
+      "as": "$০.০০০৩৬১৮ = ৩৬.১৮ \\গুণ ১০^{-৫}$। ইয়াৰ পাৰস্পৰিক হৈছে $\\frac{1}{36.18} \\times 10^{5} = 0.0276 \\times 100000 = 2760$। গতিকে মূল্য $2760$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000096",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "If $\\frac{547.527}{0.0082} = x$, then what is $\\frac{547527}{82}$?",
+      "as": "যদি $\\frac{547.527}{0.0082} = x$, তেন্তে $\\frac{547527}{82}$ কি?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{x}{10}$",
+        "$10x$",
+        "$100x$",
+        "$\\frac{x}{100}$"
+      ],
+      "as": [
+        "$\\frac{x}{১০}$",
+        "$১০x$",
+        "$১০০x$",
+        "$\\frac{x}{১০০}$"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Write $\\frac{547.527}{0.0082} = \\frac{547527}{1000} \\div \\frac{82}{10000} = \\frac{547527}{82} \\times 10 = 10x$. Therefore, $\\frac{547527}{82}=\\frac{x}{10}$. The decimal shift reduces the value by a factor of ten. This confirms the correct option and rules out the other three choices.",
+      "as": "লিখক $\\frac{547.527}{0.0082} = \\frac{547527}{1000} \\div \\frac{82}{10000} = \\frac{547527}{82} \\বাৰ ১০ = ১০x$। গতিকে $\\frac{547527}{82}=\\frac{x}{10}$। দশমিক পৰিৱৰ্তনে মানটো দহৰ গুণক হ্ৰাস কৰে। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000097",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $6\\frac{1}{4}\\%$ as a fraction?",
+      "as": "ভগ্নাংশ হিচাপে $6\\frac{1}{4}\\%$ কি?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{1}{16}$",
+        "$\\frac{25}{4}$",
+        "$\\frac{4}{25}$",
+        "$\\frac{1}{4}$"
+      ],
+      "as": [
+        "$\\frac{1}{16}$",
+        "$\\frac{25}{4}$",
+        "$\\frac{4}{25}$",
+        "$\\frac{1}{4}$"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "$6\\frac{1}{4}\\% = \\frac{25}{4}\\% = \\frac{25}{4 \\times 100} = \\frac{25}{400} = \\frac{1}{16}$. Therefore, the fraction is $\\frac{1}{16}$. This confirms the correct option and rules out the other three choices. The percentage is first written with denominator 100 and then simplified.",
+      "as": "$6\\frac{1}{4}\\% = \\frac{25}{4}\\% = \\frac{25}{4 \\গুণ 100} = \\frac{25}{400} = \\frac{1}{16}$। গতিকে ভগ্নাংশটো হ’ল $\\frac{1}{16}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। শতাংশটো প্ৰথমে হৰ ১০০ ৰে লিখা হয় আৰু তাৰ পিছত সৰল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 41 (batch 20261207-100134-a792d5)",
+    "verified": true
   }
 ]

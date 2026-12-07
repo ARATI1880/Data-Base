@@ -80,9 +80,10 @@
     {
       "name": "010.jpg",
       "original": "IMG_20261207_143142.jpg",
-      "status": "uploaded",
+      "status": "done",
       "size": 450048,
-      "error": null
+      "error": null,
+      "done_at": 1796636832.6340272
     },
     {
       "name": "011.jpg",

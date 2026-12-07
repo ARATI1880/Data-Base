@@ -3,9 +3,7 @@
   "language": "en",
   "languages": [
     "en",
-    "as",
-    "hi",
-    "bn"
+    "as"
   ],
   "model": "gemini-3.5-flash-lite",
   "min_explanation_words": 35,

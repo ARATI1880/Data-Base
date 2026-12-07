@@ -8,9 +8,10 @@
     {
       "name": "001.jpg",
       "original": "IMG_20261207_143304.jpg",
-      "status": "uploaded",
+      "status": "done",
       "size": 375594,
-      "error": null
+      "error": null,
+      "done_at": 1796636799.2467217
     },
     {
       "name": "002.jpg",
@@ -104,5 +105,12 @@
       "error": null
     }
   ],
-  "answer_key": null
+  "answer_key": null,
+  "records": 28,
+  "last_save": {
+    "added": 1,
+    "dropped": 0,
+    "total": 121,
+    "validate_ok": true
+  }
 }

@@ -1,0 +1,16 @@
+{
+  "batch_id": "20261207-001825-1825ef",
+  "subject": "GK",
+  "created": 1796602705.3734303,
+  "repo": "ARATI1880/Data-Base",
+  "branch": "master",
+  "files": [
+    {
+      "name": "001.pdf",
+      "original": "sample.pdf",
+      "status": "uploaded",
+      "size": 1223,
+      "error": null
+    }
+  ]
+}

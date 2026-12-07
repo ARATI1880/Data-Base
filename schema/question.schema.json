@@ -67,7 +67,8 @@
         "enum": [
           "en",
           "as",
-          "hi"
+          "hi",
+          "bn"
         ]
       },
       "description": "Languages present in this record"
@@ -90,6 +91,10 @@
         "hi": {
           "type": "string",
           "minLength": 10
+        },
+        "bn": {
+          "type": "string",
+          "minLength": 10
         }
       }
     },
@@ -107,6 +112,9 @@
           "$ref": "#/$defs/fourOptions"
         },
         "hi": {
+          "$ref": "#/$defs/fourOptions"
+        },
+        "bn": {
           "$ref": "#/$defs/fourOptions"
         }
       }
@@ -131,6 +139,9 @@
           "type": "string"
         },
         "hi": {
+          "type": "string"
+        },
+        "bn": {
           "type": "string"
         }
       }

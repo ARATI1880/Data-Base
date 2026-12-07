@@ -37,7 +37,7 @@ REQUIRED = (
 )
 DIFFICULTIES = {"easy", "medium", "hard"}
 PERIODS = {"Ancient", "Medieval", "Modern", "Contemporary", "General"}
-LANGS = {"en", "as", "hi"}
+LANGS = {"en", "as", "hi", "bn"}
 ID_RE = re.compile(r"^(AS-HIS|GK|MATH|ENG|REAS)-[0-9]{6}$")
 
 

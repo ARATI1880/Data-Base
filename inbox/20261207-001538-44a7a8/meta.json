@@ -8,9 +8,11 @@
     {
       "name": "001.pdf",
       "original": "sample.pdf",
-      "status": "uploaded",
+      "status": "done",
       "size": 1223,
-      "error": null
+      "error": null,
+      "pages": 1,
+      "done_at": 1796602543.8704858
     }
   ]
 }

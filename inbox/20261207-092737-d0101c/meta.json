@@ -112,9 +112,10 @@
     {
       "name": "014.jpg",
       "original": "IMG_20261207_143124.jpg",
-      "status": "uploaded",
+      "status": "done",
       "size": 420403,
-      "error": null
+      "error": null,
+      "done_at": 1796636846.7324102
     }
   ],
   "answer_key": null,

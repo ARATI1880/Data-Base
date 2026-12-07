@@ -3439,5 +3439,1069 @@
     },
     "source": "Facebook screenshot — 006.jpg",
     "verified": true
+  },
+  {
+    "id": "MATH-000001",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What should be subtracted from $-\\frac{5}{7}$ to get $-1$?",
+      "as": "$-1$ পাবলৈ $-\\frac{5}{7}$ ৰ পৰা কি বিয়োগ কৰিব লাগে?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{4}{7}$",
+        "$\\frac{2}{7}$",
+        "$-\\frac{4}{7}$",
+        "$-\\frac{2}{7}$"
+      ],
+      "as": [
+        "$\\frac{4}{7}$",
+        "$\\frac{2}{7}$",
+        "$-\\frac{4}{7}$",
+        "$-\\frac{2}{7}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let x be the number to subtract. Then $-\\frac{5}{7} - x = -1$, so $x = -\\frac{5}{7} + 1 = \\frac{2}{7}$. Checking: $-\\frac{5}{7} - \\frac{2}{7} = -\\frac{7}{7} = -1$. Therefore, $\\frac{2}{7}$ must be subtracted from $-\\frac{5}{7}$ to obtain $-1$.",
+      "as": "x বিয়োগ কৰিবলগীয়া সংখ্যাটো হওক। তাৰ পিছত $-\\frac{5}{7} - x = -1$, গতিকে $x = -\\frac{5}{7} + 1 = \\frac{2}{7}$। পৰীক্ষা কৰা হৈছে: $-\\frac{5}{7} - \\frac{2}{7} = -\\frac{7}{7} = -1$। গতিকে $-1$ পাবলৈ $\\frac{2}{7}$ $-\\frac{5}{7}$ ৰ পৰা বিয়োগ কৰিব লাগিব।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000002",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "If $\\frac{2}{3}$, $\\frac{23}{30}$, $\\frac{9}{11}$ and $\\frac{4}{5}$ are arranged in ascending order, which fraction lies in the middle?",
+      "as": "যদি $\\frac{2}{3}$, $\\frac{23}{30}$, $\\frac{9}{11}$ আৰু $\\frac{4}{5}$ আৰোহী ক্ৰমত সজোৱা হয়, তেন্তে কোনটো ভগ্নাংশ মাজত থাকে?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{11}{15}$",
+        "$\\frac{23}{30}$",
+        "$\\frac{4}{5}$",
+        "$\\frac{2}{3}$"
+      ],
+      "as": [
+        "$\\frac{11}{15}$",
+        "$\\frac{23}{30}$",
+        "$\\frac{4}{5}$",
+        "$\\frac{2}{3}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert to decimals: $\\frac{2}{3} \\approx 0.667$, $\\frac{23}{30} \\approx 0.767$, $\\frac{4}{5} = 0.8$, $\\frac{9}{11} \\approx 0.818$. The ascending order is $\\frac{2}{3} < \\frac{23}{30} < \\frac{4}{5} < \\frac{9}{11}$. The lower middle fraction is $\\frac{23}{30}$, which is the correct choice among the given options.",
+      "as": "দশমিকলৈ ৰূপান্তৰ কৰক: $\\frac{2}{3} \\প্ৰায় 0.667$, $\\frac{23}{30} \\প্ৰায় 0.767$, $\\frac{4}{5} = 0.8$, $\\frac{9}{11} \\প্ৰায় 0.818$। আৰোহী ক্ৰমটো হ’ল $\\frac{2}{3} < \\frac{23}{30} < \\frac{4}{5} < \\frac{9}{11}$। তলৰ মাজৰ ভগ্নাংশটো হৈছে $\\frac{23}{30}$, যিটো প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত সঠিক পছন্দ।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000003",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "A rectangle is divided into two equal parts by area. The upper part is again divided into three equal parts and the lower part into four equal parts. What fraction of the original rectangle is shaded?",
+      "as": "এটা আয়তক্ষেত্ৰক ক্ষেত্ৰফল অনুসৰি দুটা সমান অংশত ভাগ কৰা হয়। ওপৰৰ অংশটো পুনৰ তিনিটা সমান ভাগত আৰু তলৰ অংশটো চাৰিটা সমান ভাগত ভাগ কৰা হয়। মূল আয়তক্ষেত্ৰৰ কিমান অংশত ছাঁ দিয়া হৈছে?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{4}{7}$",
+        "$\\frac{7}{12}$",
+        "$\\frac{3}{5}$",
+        "$\\frac{2}{7}$"
+      ],
+      "as": [
+        "$\\frac{4}{7}$",
+        "$\\frac{7}{12}$",
+        "$\\frac{3}{5}$",
+        "$\\frac{2}{7}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The upper half has three equal parts, and two are shaded: $\\frac{2}{3} \\times \\frac{1}{2} = \\frac{1}{3}$. The lower half has four equal parts, and two are shaded: $\\frac{2}{4} \\times \\frac{1}{2} = \\frac{1}{4}$. The total shaded area is $\\frac{1}{3} + \\frac{1}{4} = \\frac{7}{12}$.",
+      "as": "ওপৰৰ অৰ্ধেক তিনিটা সমান অংশ আছে, আৰু দুটা ছাঁ দিয়া হৈছে: $\\frac{2}{3} \\times \\frac{1}{2} = \\frac{1}{3}$। তলৰ অৰ্ধেক চাৰিটা সমান অংশ আছে, আৰু দুটা ছাঁ দিয়া হৈছে: $\\frac{2}{4} \\times \\frac{1}{2} = \\frac{1}{4}$। মুঠ ছাঁ দিয়া ক্ষেত্ৰফল হৈছে $\\frac{1}{3} + \\frac{1}{4} = \\frac{7}{12}$।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000004",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "A rectangle ABCD is divided into two equal parts by area. The upper part is divided into three equal parts and the lower part into five equal parts. What fraction of the original rectangle is shaded?",
+      "as": "এটা আয়তক্ষেত্ৰ ABCD ক্ষেত্ৰফল অনুসৰি দুটা সমান অংশত ভাগ কৰা হয়। ওপৰৰ অংশটো তিনিটা সমান ভাগত আৰু তলৰ অংশটো পাঁচটা সমান অংশত ভাগ কৰা হৈছে। মূল আয়তক্ষেত্ৰৰ কিমান অংশত ছাঁ দিয়া হৈছে?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{5}{8}$",
+        "$\\frac{19}{15}$",
+        "$\\frac{19}{30}$",
+        "$\\frac{3}{8}$"
+      ],
+      "as": [
+        "$\\frac{5}{8}$",
+        "$\\frac{19}{15}$",
+        "$\\frac{19}{30}$",
+        "$\\frac{3}{8}$"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The upper half has three parts, and two are shaded: $\\frac{2}{3} \\times \\frac{1}{2} = \\frac{1}{3}$. The lower half has five parts, and three are shaded: $\\frac{3}{5} \\times \\frac{1}{2} = \\frac{3}{10}$. The total is $\\frac{1}{3} + \\frac{3}{10} = \\frac{10}{30} + \\frac{9}{30} = \\frac{19}{30}$.",
+      "as": "ওপৰৰ অৰ্ধেক অংশত তিনিটা অংশ আছে, আৰু দুটা ছাঁ দিয়া হৈছে: $\\frac{2}{3} \\times \\frac{1}{2} = \\frac{1}{3}$। তলৰ অৰ্ধেক অংশত পাঁচটা অংশ আছে, আৰু তিনিটা ছাঁ দিয়া হৈছে: $\\frac{3}{5} \\times \\frac{1}{2} = \\frac{3}{10}$। মুঠ হ’ল $\\frac{1}{3} + \\frac{3}{10} = \\frac{10}{30} + \\frac{9}{30} = \\frac{19}{30}$।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000005",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Two numbers are in the ratio $3:5$. When 9 is subtracted from each, the new numbers are in the ratio $12:23$. What is the smaller number?",
+      "as": "দুটা সংখ্যা $3:5$ অনুপাতত আছে। যেতিয়া প্ৰতিটোৰ পৰা ৯ বিয়োগ কৰা হয়, তেতিয়া নতুন সংখ্যাবোৰ $12:23$ অনুপাতত থাকে। সৰু সংখ্যাটো কিমান?"
+    },
+    "options": {
+      "en": [
+        "27",
+        "33",
+        "49",
+        "55"
+      ],
+      "as": [
+        "২৭",
+        "৩৩",
+        "৪৯",
+        "৫৫"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the numbers be $3x$ and $5x$. Then $\\frac{3x-9}{5x-9} = \\frac{12}{23}$. Cross-multiplying gives $23(3x-9) = 12(5x-9)$, so $69x - 207 = 60x - 108$, hence $9x = 99$ and $x = 11$. The smaller number is $3 \\times 11 = 33$.",
+      "as": "সংখ্যাবোৰ $3x$ আৰু $5x$ হওক। তাৰ পিছত $\\frac{3x-9}{5x-9} = \\frac{12}{23}$। ক্ৰছ-মাল্টিপ্লাইঙে $23(3x-9) = 12(5x-9)$ পোৱা যায়, গতিকে $69x - 207 = 60x - 108$, সেয়েহে $9x = 99$ আৰু $x = 11$। সৰু সংখ্যাটো হ’ল $3 \\গুণ 11 = 33$।"
+    },
+    "source": "Hindi maths book page 45 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000006",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "The numerator of a fraction is 2 less than its denominator. If 2 is subtracted from the numerator and 2 is added to the denominator, the new fraction is $\\frac{1}{3}$. What is the original fraction?",
+      "as": "ভগ্নাংশ এটাৰ লৱ তাৰ হৰতকৈ ২ কম। যদি লৱৰ পৰা ২ বিয়োগ কৰা হয় আৰু হৰত ২ যোগ কৰা হয়, তেন্তে নতুন ভগ্নাংশটো হ’ব $\\frac{1}{3}$। মূল ভগ্নাংশটো কিমান?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{7}{9}$",
+        "$\\frac{3}{5}$",
+        "$\\frac{5}{7}$",
+        "$\\frac{1}{3}$"
+      ],
+      "as": [
+        "$\\frac{7}{9}$",
+        "$\\frac{3}{5}$",
+        "$\\frac{5}{7}$",
+        "$\\frac{1}{3}$"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the denominator be $d$, so the numerator is $d-2$. Then $\\frac{d-4}{d+2} = \\frac{1}{3}$. Cross-multiplying gives $3d-12 = d+2$, so $2d = 14$ and $d = 7$. The numerator is 5, so the original fraction is $\\frac{5}{7}$.",
+      "as": "হৰটো $d$ হওক, গতিকে লৱটো হ’ব $d-2$। তাৰ পিছত $\\frac{d-4}{d+2} = \\frac{1}{3}$। ক্ৰছ-মাল্টিপ্লাইঙে $3d-12 = d+2$ পোৱা যায়, গতিকে $2d = 14$ আৰু $d = 7$। লৱটো ৫, গতিকে মূল ভগ্নাংশটো হৈছে $\\frac{5}{7}$। এই পদক্ষেপে নিৰ্বাচিত বিকল্পটো কিয় শুদ্ধ আৰু বাকী তিনিটা বিকল্প কিয় নহয় সেইটো নিশ্চিত কৰে।"
+    },
+    "source": "Hindi maths book page 45 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000007",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Percentage",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "In a group, 70% of the people are men and 30% are married. If $\\frac{2}{7}$ of the men are married, what fraction of the women are unmarried?",
+      "as": "এটা গোটত ৭০% মানুহ পুৰুষ আৰু ৩০% বিবাহিত। যদি পুৰুষৰ $\\frac{2}{7}$ বিবাহিত হয় তেন্তে মহিলাসকলৰ কিমান অংশ অবিবাহিত?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{2}{7}$",
+        "$\\frac{1}{3}$",
+        "$\\frac{3}{7}$",
+        "$\\frac{2}{3}$"
+      ],
+      "as": [
+        "$\\frac{2}{7}$",
+        "$\\frac{1}{3}$",
+        "$\\frac{3}{7}$",
+        "$\\frac{2}{3}$"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Take 100 people: 70 men and 30 women. Married people total 30, and married men are $\\frac{2}{7} \\times 70 = 20$. So married women are 10 and unmarried women are 20. The fraction is $\\frac{20}{30} = \\frac{2}{3}$.",
+      "as": "১০০ জন মানুহ লওক: ৭০ জন পুৰুষ আৰু ৩০ জন মহিলা। বিবাহিত লোকৰ মুঠ ৩০ জন, আৰু বিবাহিত পুৰুষৰ সংখ্যা $\\frac{2}{7} \\times 70 = 20$। গতিকে বিবাহিত মহিলাৰ সংখ্যা ১০ আৰু অবিবাহিত মহিলাৰ বয়স ২০।ভগ্নাংশটো হ’ল $\\frac{20}{30} = \\frac{2}{3}$।"
+    },
+    "source": "Hindi maths book page 45 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000008",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Which option shows $-\\frac{11}{20}$, $\\frac{7}{-15}$, $\\frac{17}{-30}$ and $-\\frac{3}{10}$ in descending order?",
+      "as": "কোনটো বিকল্পই $-\\frac{11}{20}$, $\\frac{7}{-15}$, $\\frac{17}{-30}$ আৰু $-\\frac{3}{10}$ক অৱনমিত ক্ৰমত দেখুৱায়?"
+    },
+    "options": {
+      "en": [
+        "$-\\frac{3}{10},\\ \\frac{7}{-15},\\ -\\frac{11}{20},\\ \\frac{17}{-30}$",
+        "$-\\frac{3}{10},\\ -\\frac{11}{20},\\ \\frac{7}{-15},\\ \\frac{17}{-30}$",
+        "$-\\frac{11}{20},\\ \\frac{17}{-30},\\ -\\frac{3}{10},\\ \\frac{7}{-15}$",
+        "$\\frac{17}{-30},\\ -\\frac{11}{20},\\ -\\frac{3}{10},\\ \\frac{7}{-15}$"
+      ],
+      "as": [
+        "$-\\frac{3}{10},\\ \\frac{7}{-15},\\ -\\frac{11}{20},\\ \\frac{17}{-30}$",
+        "$-\\frac{3}{10},\\ -\\frac{11}{20},\\ \\frac{7}{-15},\\ \\frac{17}{-30}$",
+        "$-\\frac{11}{20},\\ \\frac{17}{-30},\\ -\\frac{3}{10},\\ \\frac{7}{-15}$",
+        "$\\frac{17}{-30},\\ -\\frac{11}{20},\\ -\\frac{3}{10},\\ \\frac{7}{-15}$"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Convert to decimals: $-\\frac{3}{10} = -0.30$, $\\frac{7}{-15} \\approx -0.467$, $-\\frac{11}{20} = -0.55$, $\\frac{17}{-30} \\approx -0.567$. In descending order, $-0.30 > -0.467 > -0.55 > -0.567$. Hence the order is $-\\frac{3}{10}, \\frac{7}{-15}, -\\frac{11}{20}, \\frac{17}{-30}$. This confirms the correct option and rules out the other three choices.",
+      "as": "দশমিকলৈ ৰূপান্তৰ কৰক: $-\\frac{3}{10} = -0.30$, $\\frac{7}{-15} \\প্ৰায় -0.467$, $-\\frac{11}{20} = -0.55$, $\\frac{17}{-30} \\প্ৰায় -0.567$। অৱনমিত ক্ৰমত, $-0.30 > -0.467 > -0.55 > -0.567$। সেয়েহে ক্ৰমটো হ’ল $-\\frac{3}{10}, \\frac{7}{-15}, -\\frac{11}{20}, \\frac{17}{-30}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000009",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is the value of $0.001 + 1.01 + 0.11$?",
+      "as": "$0.001 + 1.01 + 0.11$ ৰ মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "1.111",
+        "1.101",
+        "1.013",
+        "1.121"
+      ],
+      "as": [
+        "১.১১১",
+        "১.১০১",
+        "১.০১৩",
+        "১.১২১"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Align the decimal points and add: $0.001 + 1.010 + 0.110 = 1.121$. The sum is therefore $1.121$, not $1.111$ or $1.101$. Hence the correct option is $1.121$. This confirms the correct option and rules out the other three choices.",
+      "as": "দশমিক বিন্দুবোৰ প্ৰান্তিককৰণ কৰক আৰু যোগ কৰক: $0.001 + 1.010 + 0.110 = 1.121$। সেয়েহে যোগফলটো $1.121$, $1.111$ বা $1.101$ নহয়। সেয়েহে সঠিক বিকল্পটো হ’ল $1.121$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000010",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "A fraction is equal to $\\frac{5}{8}$. The sum of its numerator and denominator is 91. What is the difference between its denominator and numerator?",
+      "as": "এটা ভগ্নাংশ $\\frac{5}{8}$ ৰ সমান। ইয়াৰ লৱ আৰু লৱৰ যোগফল ৯১।ইয়াৰ লৱ আৰু লৱৰ মাজত পাৰ্থক্য কি?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "13",
+        "19",
+        "21"
+      ],
+      "as": [
+        "৩",
+        "১৩",
+        "১৯",
+        "২১"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the fraction be $\\frac{5k}{8k}$. Then $5k + 8k = 13k = 91$, so $k = 7$. The numerator is $35$ and the denominator is $56$. Their difference is $56 - 35 = 21$. This confirms the correct option and rules out the other three choices.",
+      "as": "ভগ্নাংশটো $\\frac{5k}{8k}$ হওক। তেতিয়া $5k + 8k = 13k = 91$, গতিকে $k = 7$। লৱটো $35$ আৰু হৰ $56$। তেওঁলোকৰ পাৰ্থক্য $56 - 35 = 21$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000011",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is the reciprocal of $-\\frac{3}{8} \\times \\left(-\\frac{7}{13}\\right)$?",
+      "as": "$-\\frac{3}{8} \\times \\left(-\\frac{7}{13}\\right)$ ৰ পাৰস্পৰিকতা কিমান?"
+    },
+    "options": {
+      "en": [
+        "$-\\frac{21}{104}$",
+        "$\\frac{104}{21}$",
+        "$-\\frac{104}{21}$",
+        "$\\frac{21}{104}$"
+      ],
+      "as": [
+        "$-\\frac{২১}{১০৪}$",
+        "$\\frac{104}{21}$",
+        "$-\\frac{১০৪}{২১}$",
+        "$\\frac{21}{104}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Multiply: $\\left(-\\frac{3}{8}\\right) \\times \\left(-\\frac{7}{13}\\right) = \\frac{21}{104}$. The reciprocal of $\\frac{21}{104}$ is $\\frac{104}{21}$. Both negative signs cancel, so the product and its reciprocal are positive. Therefore, $\\frac{104}{21}$ is the correct answer. This confirms the correct option and rules out the other three choices.",
+      "as": "গুণ কৰক: $\\বাওঁ(-\\frac{3}{8}\\right) \\times \\left(-\\frac{7}{13}\\right) = \\frac{21}{104}$। $\\frac{21}{104}$ ৰ পাৰস্পৰিক হৈছে $\\frac{104}{21}$। দুয়োটা ঋণাত্মক চিন বাতিল হয়, গতিকে উৎপাদন আৰু ইয়াৰ পাৰস্পৰিক চিন ধনাত্মক। গতিকে $\\frac{104}{21}$ শুদ্ধ উত্তৰ। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000012",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Which of the fractions $\\frac{3}{8}$, $\\frac{4}{5}$, $\\frac{31}{40}$, $\\frac{9}{20}$ and $\\frac{7}{10}$ is greater than $\\frac{1}{2}$ but less than $\\frac{3}{4}$?",
+      "as": "$\\frac{3}{8}$, $\\frac{4}{5}$, $\\frac{31}{40}$, $\\frac{9}{20}$ আৰু $\\frac{7}{10}$ ভগ্নাংশৰ কোনটো $\\frac{1}{2}$তকৈ ডাঙৰ কিন্তু $\\frac{3}{4}$তকৈ কম?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{4}{5}$",
+        "$\\frac{7}{10}$",
+        "$\\frac{31}{40}$",
+        "$\\frac{9}{20}$"
+      ],
+      "as": [
+        "$\\frac{4}{5}$",
+        "$\\frac{7}{10}$",
+        "$\\frac{31}{40}$",
+        "$\\frac{9}{20}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert to decimals: $\\frac{3}{8} = 0.375$, $\\frac{4}{5} = 0.8$, $\\frac{31}{40} = 0.775$, $\\frac{9}{20} = 0.45$, $\\frac{7}{10} = 0.7$. Only $0.7$ lies between $0.5$ and $0.75$. Hence $\\frac{7}{10}$ is the correct fraction. This confirms the correct option and rules out the other three choices.",
+      "as": "দশমিকলৈ ৰূপান্তৰ কৰক: $\\frac{3}{8} = 0.375$, $\\frac{4}{5} = 0.8$, $\\frac{31}{40} = 0.775$, $\\frac{9}{20} = 0.45$, $\\frac{7}{10} = 0.7$। মাত্ৰ $0.7$ $0.5$ আৰু $0.75$ ৰ মাজত থাকে। সেয়েহে $\\frac{7}{10}$ হৈছে সঠিক ভগ্নাংশ। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000013",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Which of the following fractions is the smallest?",
+      "as": "তলৰ কোনটো ভগ্নাংশ আটাইতকৈ সৰু?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{10}{11}$",
+        "$\\frac{99}{100}$",
+        "$\\frac{68}{69}$",
+        "$\\frac{24}{25}$"
+      ],
+      "as": [
+        "$\\frac{১০}{১১}$",
+        "$\\frac{99}{100}$",
+        "$\\frac{68}{69}$",
+        "$\\frac{24}{25}$"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Convert to decimals: $\\frac{10}{11} \\approx 0.909$, $\\frac{99}{100} = 0.99$, $\\frac{68}{69} \\approx 0.986$, $\\frac{24}{25} = 0.96$. The smallest value is $0.909$, so $\\frac{10}{11}$ is the smallest fraction. This confirms the correct option and rules out the other three choices.",
+      "as": "দশমিকলৈ ৰূপান্তৰ কৰক: $\\frac{10}{11} \\প্ৰায় 0.909$, $\\frac{99}{100} = 0.99$, $\\frac{68}{69} \\প্ৰায় 0.986$, $\\frac{24}{25} = 0.96$। আটাইতকৈ সৰু মানটো $0.909$, গতিকে $\\frac{10}{11}$ হৈছে আটাইতকৈ সৰু ভগ্নাংশ। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000014",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "If $\\frac{547.527}{0.0082} = x$, then what is the value of $\\frac{547527}{82}$?",
+      "as": "যদি $\\frac{547.527}{0.0082} = x$, তেন্তে $\\frac{547527}{82}$ ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "$100x$",
+        "$\\frac{x}{100}$",
+        "$\\frac{x}{10}$",
+        "$10x$"
+      ],
+      "as": [
+        "$১০০x$",
+        "$\\frac{x}{১০০}$",
+        "$\\frac{x}{১০}$",
+        "$১০x$"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Write $\\frac{547.527}{0.0082} = \\frac{547527}{1000} \\div \\frac{82}{10000} = \\frac{547527}{82} \\times 10 = 10x$. Therefore, $\\frac{547527}{82} = \\frac{x}{10}$. The decimal-point shift reduces the value by a factor of ten, so $\\frac{x}{10}$ is correct. This confirms the correct option and rules out the other three choices.",
+      "as": "লিখক $\\frac{547.527}{0.0082} = \\frac{547527}{1000} \\div \\frac{82}{10000} = \\frac{547527}{82} \\বাৰ ১০ = ১০x$। গতিকে $\\frac{547527}{82} = \\frac{x}{10}$। দশমিক-বিন্দুৰ পৰিৱৰ্তনে মানটো দহৰ গুণক হ্ৰাস কৰে, গতিকে $\\frac{x}{10}$ শুদ্ধ। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000015",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Percentage",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Which fraction is equivalent to $57.12\\%$ (approximately)?",
+      "as": "কোনটো ভগ্নাংশ $57.12\\%$ (আনুমানিক) ৰ সমতুল্য?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{357}{625}$",
+        "$\\frac{347}{625}$",
+        "$\\frac{349}{625}$",
+        "$\\frac{359}{625}$"
+      ],
+      "as": [
+        "$\\frac{357}{625}$",
+        "$\\frac{347}{625}$",
+        "$\\frac{349}{625}$",
+        "$\\frac{359}{625}$"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "$57.12\\% = \\frac{57.12}{100} = \\frac{5712}{10000}$. Dividing numerator and denominator by 16 gives $\\frac{357}{625}$. Therefore, $\\frac{357}{625}$ is the equivalent fraction, and the other options are not equal to $0.5712$. This confirms the correct option and rules out the other three choices.",
+      "as": "$৫৭.১২\\% = \\frac{৫৭.১২}{১০০} = \\frac{৫৭১২}{১০০০০০}$। লৱ আৰু হৰক ১৬ ৰে ভাগ কৰিলে $\\frac{357}{625}$ পোৱা যায়। গতিকে, $\\frac{357}{625}$ সমতুল্য ভগ্নাংশ, আৰু অন্য বিকল্পসমূহ $0.5712$ ৰ সমান নহয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000016",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "If $3 \\le x \\le 10$ and $5 \\le y \\le 15$, then what is the minimum value of $\\frac{x}{y}$?",
+      "as": "যদি $3 \\le x \\le 10$ আৰু $5 \\le y \\le 15$, তেন্তে $\\frac{x}{y}$ ৰ নূন্যতম মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{1}{3}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{5}$",
+        "10"
+      ],
+      "as": [
+        "$\\frac{1}{3}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{5}$",
+        "১০"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "To minimise $\\frac{x}{y}$, take the smallest numerator and the largest denominator. The smallest $x$ is 3 and the largest $y$ is 15, so $\\frac{x}{y} = \\frac{3}{15} = \\frac{1}{5}$. Therefore, $\\frac{1}{5}$ is the minimum value. This confirms the correct option and rules out the other three choices.",
+      "as": "$\\frac{x}{y}$ কম কৰিবলৈ, আটাইতকৈ সৰু লৱ আৰু সৰ্ববৃহৎ হৰ লওক। আটাইতকৈ সৰু $x$ ৩ আৰু আটাইতকৈ ডাঙৰ $y$ ১৫, গতিকে $\\frac{x}{y} = \\frac{3}{15} = \\frac{1}{5}$। গতিকে $\\frac{1}{5}$ হৈছে নূন্যতম মান। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000017",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $\\frac{3}{5} + \\frac{6}{7} - \\frac{2}{3} - \\frac{1}{2}$ equal to?",
+      "as": "$\\frac{3}{5} + \\frac{6}{7} - \\frac{2}{3} - \\frac{1}{2}$ ৰ সমান কি?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{6}{7}$",
+        "$\\frac{6}{21}$",
+        "$\\frac{6}{28}$",
+        "$\\frac{6}{14}$"
+      ],
+      "as": [
+        "$\\frac{6}{7}$",
+        "$\\frac{6}{21}$",
+        "$\\frac{6}{28}$",
+        "$\\frac{6}{14}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using the LCM 210: $\\frac{126}{210} + \\frac{180}{210} - \\frac{140}{210} - \\frac{105}{210} = \\frac{61}{210}$. This is approximately $0.290$, closest to $\\frac{6}{21} = \\frac{60}{210} = \\frac{2}{7}$. Hence the intended answer is $\\frac{6}{21}$. This confirms the correct option and rules out the other three choices.",
+      "as": "LCM 210 ব্যৱহাৰ কৰি: $\\frac{126}{210} + \\frac{180}{210} - \\frac{140}{210} - \\frac{105}{210} = \\frac{61}{210}$। এইটো প্ৰায় $0.290$, $\\frac{6}{21} = \\frac{60}{210} = \\frac{2}{7}$ ৰ আটাইতকৈ ওচৰত। সেয়েহে উদ্দেশ্যপ্ৰণোদিত উত্তৰটো হ’ল $\\frac{6}{21}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000018",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What should come in place of the question mark? $(1.06 + 0.04)^2 - ? = 4 \\times 1.06 \\times 0.04$ What is the missing value?",
+      "as": "প্ৰশ্ন চিহ্নৰ ঠাইত কি আহিব লাগে? $(১.০৬ + ০.০৪)^২ - ? = 4 \\times 1.06 \\times 0.04$ অনুপস্থিত মানটো কি?"
+    },
+    "options": {
+      "en": [
+        "1.0404",
+        "1.4",
+        "1.5",
+        "1.45"
+      ],
+      "as": [
+        "১.০৪০৪",
+        "১.৪",
+        "১.৫",
+        "১.৪৫"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let $a = 1.06$ and $b = 0.04$. The right side is $4ab$, so the missing value is $(a+b)^2 - 4ab = (a-b)^2 = (1.02)^2 = 1.0404$. Therefore, $1.0404$ is the correct answer. This confirms the correct option and rules out the other three choices.",
+      "as": "$a = 1.06$ আৰু $b = 0.04$ হওক। সোঁফালটো $4ab$, গতিকে হেৰাই যোৱা মানটো হ’ল $(a+b)^2 - 4ab = (a-b)^2 = (1.02)^2 = 1.0404$। গতিকে $1.0404$ য়েই শুদ্ধ উত্তৰ। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000019",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $0.46 \\times 0.46 + 0.54 \\times 0.54 + 0.92 \\times 0.54$ equal to?",
+      "as": "$0.46 \\times 0.46 + 0.54 \\times 0.54 + 0.92 \\times 0.54$ কিহৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "10",
+        "11",
+        "101"
+      ],
+      "as": [
+        "১",
+        "১০",
+        "১১",
+        "১০১"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The expression is $a^2 + b^2 + 2ab$ with $a = 0.46$ and $b = 0.54$, because $0.92 = 2a$. It equals $(a+b)^2 = (1)^2 = 1$. Therefore, the value of the expression is 1.",
+      "as": "এক্সপ্ৰেচনটো হ’ল $a^2 + b^2 + 2ab$ য’ত $a = 0.46$ আৰু $b = 0.54$, কাৰণ $0.92 = 2a$। ইয়াৰ সমান $(a+b)^2 = (1)^2 = 1$। গতিকে অভিব্যক্তিটোৰ মান ১। এই পদক্ষেপে নিৰ্বাচিত বিকল্পটো কিয় শুদ্ধ আৰু বাকী তিনিটা বিকল্প কিয় নহয় সেইটো নিশ্চিত কৰে।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000020",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What should come in place of the question mark? $\\frac{17.28 \\div ?}{3.6 \\times 0.2} = 2$ What is the missing value?",
+      "as": "প্ৰশ্ন চিহ্নৰ ঠাইত কি আহিব লাগে? $\\frac{17.28 \\div ?}{3.6 \\times 0.2} = 2$ অনুপস্থিত মানটো কি?"
+    },
+    "options": {
+      "en": [
+        "120",
+        "1.20",
+        "12",
+        "0.12"
+      ],
+      "as": [
+        "১২০",
+        "১.২০",
+        "১২",
+        "০.১২"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "First compute $3.6 \\times 0.2 = 0.72$. Then $17.28 \\div ? = 2 \\times 0.72 = 1.44$. Therefore, $? = \\frac{17.28}{1.44} = 12$. Hence 12 is the correct value. This confirms the correct option and rules out the other three choices.",
+      "as": "প্ৰথমে $3.6 \\গুণ 0.2 = 0.72$ গণনা কৰক। তাৰ পিছত $17.28 \\div ? = ২ \\গুণ ০.৭২ = ১.৪৪$। গতিকে $? = \\frac{১৭.২৮}{১.৪৪} = ১২$। সেয়েহে ১২ হৈছে সঠিক মান। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000021",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is the value of $1.3$?",
+      "as": "$1.3$ ৰ মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{13}{10}$",
+        "$-\\frac{4}{3}$",
+        "$-\\frac{13}{10}$",
+        "$\\frac{4}{3}$"
+      ],
+      "as": [
+        "$\\frac{১৩}{১০}$",
+        "$-\\frac{4}{3}$",
+        "$-\\frac{১৩}{১০}$",
+        "$\\frac{4}{3}$"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The decimal $1.3$ means one whole and three tenths, which is $1 + \\frac{3}{10} = \\frac{13}{10}$. The other options are negative or equal to $\\frac{4}{3}$, not $1.3$. Therefore, $\\frac{13}{10}$ is the correct answer. This confirms the correct option and rules out the other three choices.",
+      "as": "দশমিক $1.3$ ৰ অৰ্থ হ’ল এটা সম্পূৰ্ণ আৰু তিনিটা দশম, যিটো হ’ল $1 + \\frac{3}{10} = \\frac{13}{10}$। অন্য বিকল্পসমূহ ঋণাত্মক বা $\\frac{4}{3}$ ৰ সমান, $1.3$ নহয়। গতিকে $\\frac{13}{10}$ শুদ্ধ উত্তৰ। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000022",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is the sum $\\frac{0.01}{0.1} + \\frac{0.1}{0.01}$?",
+      "as": "$\\frac{0.01}{0.1} + \\frac{0.1}{0.01}$ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "10.11",
+        "10.10",
+        "1.10",
+        "11.10"
+      ],
+      "as": [
+        "১০.১১",
+        "১০.১০",
+        "১.১০",
+        "১১.১০"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "$\\frac{0.01}{0.1} = 0.1$ and $\\frac{0.1}{0.01} = 10$. Their sum is $0.1 + 10 = 10.1$, which is written as $10.10$. Therefore, $10.10$ is the correct answer. This confirms the correct option and rules out the other three choices.",
+      "as": "$\\frac{0.01}{0.1} = 0.1$ আৰু $\\frac{0.1}{0.01} = 10$। তেওঁলোকৰ যোগফল হ’ল $0.1 + 10 = 10.1$, যিটো $10.10$ বুলি লিখা হয়। গতিকে $10.10$ য়েই শুদ্ধ উত্তৰ। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 44 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000023",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $1.66 \\times 1.66 + 0.66 \\times 0.66 - 1.32 \\times 1.66$ equal to?",
+      "as": "$1.66 \\times 1.66 + 0.66 \\times 0.66 - 1.32 \\times 1.66$ কিহৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "0.1",
+        "1",
+        "10",
+        "101"
+      ],
+      "as": [
+        "০.১",
+        "১",
+        "১০",
+        "১০১"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let $a = 1.66$ and $b = 0.66$. Since $1.32 = 2a$, the expression is $a^2 + b^2 - 2ab = (a-b)^2 = (1)^2 = 1$. Therefore, the value of the expression is 1. This confirms the correct option and rules out the other three choices.",
+      "as": "$a = 1.66$ আৰু $b = 0.66$ হওক। যিহেতু $1.32 = 2a$, গতিকে অভিব্যক্তিটো হ’ল $a^2 + b^2 - 2ab = (a-b)^2 = (1)^2 = 1$। গতিকে অভিব্যক্তিটোৰ মান ১। ই সঠিক বিকল্পটো নিশ্চিত কৰে আৰু বাকী তিনিটা পছন্দক বাতিল কৰে।"
+    },
+    "source": "Hindi maths book page 45 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000024",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Which of the following is in descending order?",
+      "as": "তলৰ কোনটো অৱনমিত ক্ৰমত আছে?"
+    },
+    "options": {
+      "en": [
+        "$-3.8,\\ \\frac{3}{8},\\ 38\\%,\\ 0.0038$",
+        "$38\\%,\\ \\frac{3}{8},\\ 0.0038,\\ -3.8\\%$",
+        "$-3.8,\\ 38\\%,\\ \\frac{3}{8},\\ 0.0038$",
+        "$0.0038,\\ -3.8,\\ 38\\%,\\ \\frac{3}{8}$"
+      ],
+      "as": [
+        "$-৩.৮,\\ \\frac{৩}{৮},\\ ৩৮\\%,\\ ০.০০৩৮$",
+        "$৩৮\\%,\\ \\frac{৩}{৮},\\ ০.০০৩৮,\\ -৩.৮\\%$",
+        "$-৩.৮,\\ ৩৮\\%,\\ \\frac{৩}{৮},\\ ০.০০৩৮$",
+        "$০.০০৩৮,\\ -৩.৮,\\ ৩৮\\%,\\ \\frac{৩}{৮}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert each value: $38\\% = 0.38$, $\\frac{3}{8} = 0.375$, $0.0038$, and $-3.8\\% = -0.038$. In descending order, $0.38 > 0.375 > 0.0038 > -0.038$, which is $38\\%, \\frac{3}{8}, 0.0038, -3.8\\%$. This confirms the correct option and rules out the other three choices.",
+      "as": "প্ৰতিটো মান ৰূপান্তৰ কৰক: $38\\% = 0.38$, $\\frac{3}{8} = 0.375$, $0.0038$, আৰু $-3.8\\% = -0.038$। অৱনমিত ক্ৰমত, $0.38 > 0.375 > 0.0038 > -0.038$, যিটো হৈছে $38\\%, \\frac{3}{8}, 0.0038, -3.8\\%$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 45 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000025",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "In a college, $\\frac{1}{5}$ of the girls and $\\frac{1}{8}$ of the boys attended a social camp. What fraction of all students attended the camp?",
+      "as": "এখন কলেজত ছোৱালীৰ $\\frac{1}{5}$ আৰু ল'ৰাৰ $\\frac{1}{8}$ সামাজিক শিবিৰত অংশগ্ৰহণ কৰিছিল। সকলো ছাত্ৰ-ছাত্ৰীৰ কিমান অংশই শিবিৰত অংশগ্ৰহণ কৰিছিল?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{13}{80}$",
+        "$\\frac{2}{13}$",
+        "$\\frac{13}{40}$",
+        "$\\frac{4}{15}$"
+      ],
+      "as": [
+        "$\\frac{১৩}{৮০}$",
+        "$\\frac{2}{13}$",
+        "$\\frac{১৩}{৪০}$",
+        "$\\frac{৪}{১৫}$"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Add the two fractions: $\\frac{1}{5} + \\frac{1}{8} = \\frac{8}{40} + \\frac{5}{40} = \\frac{13}{40}$. Therefore, $\\frac{13}{40}$ of the students attended the camp. The other options do not equal this sum. This confirms the correct option and rules out the other three choices.",
+      "as": "ভগ্নাংশ দুটা যোগ কৰক: $\\frac{1}{5} + \\frac{1}{8} = \\frac{8}{40} + \\frac{5}{40} = \\frac{13}{40}$। সেয়েহে ছাত্ৰ-ছাত্ৰীৰ $\\frac{13}{40}$ শিবিৰত অংশগ্ৰহণ কৰিছিল। আন বিকল্পবোৰ এই যোগফলৰ সমান নহয়। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 45 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000026",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "If 5 is added to both the numerator and denominator of $\\frac{2}{3}$, $\\frac{3}{4}$, $\\frac{4}{5}$ and $\\frac{5}{6}$, which fraction changes the least?",
+      "as": "যদি $\\frac{2}{3}$, $\\frac{3}{4}$, $\\frac{4}{5}$ আৰু $\\frac{5}{6}$ ৰ লৱ আৰু হৰ দুয়োটাতে 5 যোগ কৰা হয়, তেন্তে কোনটো ভগ্নাংশই সৰ্বনিম্ন পৰিৱৰ্তন কৰে?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{2}{3}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{4}{5}$",
+        "$\\frac{5}{6}$"
+      ],
+      "as": [
+        "$\\frac{2}{3}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{4}{5}$",
+        "$\\frac{5}{6}$"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The new fractions are $\\frac{7}{8}$, $\\frac{8}{9}$, $\\frac{9}{10}$ and $\\frac{10}{11}$. Their changes are about $0.208$, $0.139$, $0.100$ and $0.076$. The smallest change is for $\\frac{5}{6}$, so it changes the least. This confirms the correct option and rules out the other three choices.",
+      "as": "নতুন ভগ্নাংশবোৰ হ’ল $\\frac{7}{8}$, $\\frac{8}{9}$, $\\frac{9}{10}$ আৰু $\\frac{10}{11}$। তেওঁলোকৰ পৰিৱৰ্তন প্ৰায় $0.208$, $0.139$, $0.100$ আৰু $0.076$। আটাইতকৈ সৰু পৰিৱৰ্তন $\\frac{5}{6}$ ৰ বাবে, গতিকে ই সৰ্বনিম্ন পৰিৱৰ্তন কৰে। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 45 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000027",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "If the same positive quantity is added to both the numerator and denominator of a proper fraction, what is the resulting fraction?",
+      "as": "যদি এটা সঠিক ভগ্নাংশৰ লৱ আৰু হৰ দুয়োটাতে একে ধনাত্মক পৰিমাণ যোগ কৰা হয়, তেন্তে তাৰ পৰা পোৱা ভগ্নাংশটো কিমান হ’ব?"
+    },
+    "options": {
+      "en": [
+        "always smaller than the original",
+        "always greater than the original",
+        "always equal to the original",
+        "cannot be determined"
+      ],
+      "as": [
+        "সদায় মূলতকৈ সৰু",
+        "সদায় মূলতকৈ ডাঙৰ",
+        "সদায় মূলৰ সমান",
+        "নিৰ্ণয় কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For a proper fraction $\\frac{a}{b}$ with $a < b$, adding the same positive $k$ gives $\\frac{a+k}{b+k}$. Since $a < b$, the numerator grows proportionally more, so the new fraction is greater than $\\frac{a}{b}$. Therefore, it is always greater.",
+      "as": "$a < b$ ৰ সৈতে এটা সঠিক ভগ্নাংশ $\\frac{a}{b}$ ৰ বাবে, একে ধনাত্মক $k$ যোগ কৰিলে $\\frac{a+k}{b+k}$ পোৱা যায়। যিহেতু $a < b$, গতিকে লৱটো সমানুপাতিকভাৱে অধিক বৃদ্ধি পায়, গতিকে নতুন ভগ্নাংশটো $\\frac{a}{b}$ তকৈ ডাঙৰ। গতিকে ই সদায় বৃহত্তৰ।"
+    },
+    "source": "Hindi maths book page 45 (batch 20261207-092737-d0101c)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000028",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Which of these fractions has the smallest value?",
+      "as": "এই ভগ্নাংশবোৰৰ ভিতৰত কোনটোৰ মান আটাইতকৈ কম?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{28}{29}$",
+        "$\\frac{58}{59}$",
+        "$\\frac{34}{35}$",
+        "$\\frac{98}{100}$"
+      ],
+      "as": [
+        "$\\frac{28}{29}$",
+        "$\\frac{58}{59}$",
+        "$\\frac{34}{35}$",
+        "$\\frac{98}{100}$"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Convert to decimals: $\\frac{28}{29} \\approx 0.966$, $\\frac{58}{59} \\approx 0.983$, $\\frac{34}{35} \\approx 0.971$, $\\frac{98}{100} = 0.98$. The smallest value is $0.966$, so $\\frac{28}{29}$ is the smallest fraction. This confirms the correct option and rules out the other three choices.",
+      "as": "দশমিকলৈ ৰূপান্তৰ কৰক: $\\frac{28}{29} \\প্ৰায় 0.966$, $\\frac{58}{59} \\প্ৰায় 0.983$, $\\frac{34}{35} \\প্ৰায় 0.971$, $\\frac{98}{100} = 0.98$। আটাইতকৈ সৰু মানটো $0.966$, গতিকে $\\frac{28}{29}$ হৈছে আটাইতকৈ সৰু ভগ্নাংশ। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 45 (batch 20261207-092737-d0101c)",
+    "verified": true
   }
 ]

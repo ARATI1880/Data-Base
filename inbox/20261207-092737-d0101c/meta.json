@@ -1,0 +1,108 @@
+{
+  "batch_id": "20261207-092737-d0101c",
+  "subject": "Mathematics",
+  "created": 1796635657.3966417,
+  "repo": "ARATI1880/Data-Base",
+  "branch": "master",
+  "files": [
+    {
+      "name": "001.jpg",
+      "original": "IMG_20261207_143304.jpg",
+      "status": "uploaded",
+      "size": 375594,
+      "error": null
+    },
+    {
+      "name": "002.jpg",
+      "original": "IMG_20261207_143253.jpg",
+      "status": "uploaded",
+      "size": 391790,
+      "error": null
+    },
+    {
+      "name": "003.jpg",
+      "original": "IMG_20261207_143249.jpg",
+      "status": "uploaded",
+      "size": 394747,
+      "error": null
+    },
+    {
+      "name": "004.jpg",
+      "original": "IMG_20261207_143214.jpg",
+      "status": "uploaded",
+      "size": 392710,
+      "error": null
+    },
+    {
+      "name": "005.jpg",
+      "original": "IMG_20261207_143218.jpg",
+      "status": "uploaded",
+      "size": 392366,
+      "error": null
+    },
+    {
+      "name": "006.jpg",
+      "original": "IMG_20261207_143225.jpg",
+      "status": "uploaded",
+      "size": 382855,
+      "error": null
+    },
+    {
+      "name": "007.jpg",
+      "original": "IMG_20261207_143232.jpg",
+      "status": "uploaded",
+      "size": 369815,
+      "error": null
+    },
+    {
+      "name": "008.jpg",
+      "original": "IMG_20261207_143205.jpg",
+      "status": "uploaded",
+      "size": 444310,
+      "error": null
+    },
+    {
+      "name": "009.jpg",
+      "original": "IMG_20261207_143201.jpg",
+      "status": "uploaded",
+      "size": 477393,
+      "error": null
+    },
+    {
+      "name": "010.jpg",
+      "original": "IMG_20261207_143142.jpg",
+      "status": "uploaded",
+      "size": 450048,
+      "error": null
+    },
+    {
+      "name": "011.jpg",
+      "original": "IMG_20261207_143138.jpg",
+      "status": "uploaded",
+      "size": 466738,
+      "error": null
+    },
+    {
+      "name": "012.jpg",
+      "original": "IMG_20261207_143108.jpg",
+      "status": "uploaded",
+      "size": 390228,
+      "error": null
+    },
+    {
+      "name": "013.jpg",
+      "original": "IMG_20261207_143120.jpg",
+      "status": "uploaded",
+      "size": 487164,
+      "error": null
+    },
+    {
+      "name": "014.jpg",
+      "original": "IMG_20261207_143124.jpg",
+      "status": "uploaded",
+      "size": 420403,
+      "error": null
+    }
+  ],
+  "answer_key": null
+}

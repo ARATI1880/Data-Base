@@ -24,9 +24,10 @@
     {
       "name": "003.jpg",
       "original": "IMG_20261207_152641.jpg",
-      "status": "uploaded",
+      "status": "done",
       "size": 424535,
-      "error": null
+      "error": null,
+      "done_at": 1796639807.6279871
     },
     {
       "name": "004.jpg",
@@ -106,11 +107,11 @@
       "error": null
     }
   ],
-  "records": 52,
+  "records": 68,
   "last_save": {
-    "added": 13,
-    "dropped": 20,
-    "total": 173,
-    "validate_ok": true
+    "added": 0,
+    "dropped": 1,
+    "total": 189,
+    "validate_ok": null
   }
 }

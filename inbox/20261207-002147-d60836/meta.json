@@ -26,10 +26,11 @@
     {
       "name": "003.jpg",
       "original": "Screenshot_2026-01-28-12-26-04-757_com.facebook.katana.jpg",
-      "status": "failed",
+      "status": "done",
       "size": 566302,
       "error": "only 17 of 20 added",
-      "pages": 1
+      "pages": 1,
+      "done_at": 1796604109.2611282
     },
     {
       "name": "004.jpg",

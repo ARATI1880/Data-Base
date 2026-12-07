@@ -1,6 +1,6 @@
 {
   "batch_id": "20261207-002147-d60836",
-  "subject": "Assam History",
+  "subject": "GK",
   "created": 1796602907.7576447,
   "repo": "ARATI1880/Data-Base",
   "branch": "master",
@@ -8,44 +8,58 @@
     {
       "name": "001.jpg",
       "original": "Screenshot_2026-01-29-18-44-01-095_com.facebook.katana.jpg",
-      "status": "uploaded",
+      "status": "done",
       "size": 759068,
-      "error": null
+      "error": null,
+      "pages": 1,
+      "done_at": 1796603101.4722142
     },
     {
       "name": "002.jpg",
       "original": "Screenshot_2026-01-29-13-31-51-323_com.facebook.katana.jpg",
-      "status": "uploaded",
+      "status": "extracted",
       "size": 615618,
-      "error": null
+      "error": null,
+      "pages": 1
     },
     {
       "name": "003.jpg",
       "original": "Screenshot_2026-01-28-12-26-04-757_com.facebook.katana.jpg",
-      "status": "uploaded",
+      "status": "extracted",
       "size": 566302,
-      "error": null
+      "error": null,
+      "pages": 1
     },
     {
       "name": "004.jpg",
       "original": "Screenshot_2026-02-28-08-40-21-163_com.facebook.katana.jpg",
-      "status": "uploaded",
+      "status": "extracted",
       "size": 491745,
-      "error": null
+      "error": null,
+      "pages": 1
     },
     {
       "name": "005.jpg",
       "original": "Screenshot_2026-02-27-13-35-17-450_com.facebook.katana.jpg",
-      "status": "uploaded",
+      "status": "extracted",
       "size": 1323848,
-      "error": null
+      "error": null,
+      "pages": 1
     },
     {
       "name": "006.jpg",
       "original": "FB_IMG_1772413371575.jpg",
-      "status": "uploaded",
+      "status": "extracted",
       "size": 64224,
-      "error": null
+      "error": null,
+      "pages": 1
     }
-  ]
+  ],
+  "records": 7,
+  "last_save": {
+    "added": 7,
+    "dropped": 0,
+    "total": 7,
+    "validate_ok": true
+  }
 }

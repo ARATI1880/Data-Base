@@ -32,9 +32,10 @@
     {
       "name": "004.jpg",
       "original": "IMG_20261207_143214.jpg",
-      "status": "uploaded",
+      "status": "done",
       "size": 392710,
-      "error": null
+      "error": null,
+      "done_at": 1796636810.5999029
     },
     {
       "name": "005.jpg",

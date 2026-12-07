@@ -8,9 +8,10 @@
     {
       "name": "001.jpg",
       "original": "IMG_20261207_152549.jpg",
-      "status": "uploaded",
+      "status": "done",
       "size": 460525,
-      "error": null
+      "error": null,
+      "done_at": 1796638987.136033
     },
     {
       "name": "002.jpg",
@@ -103,5 +104,12 @@
       "size": 380456,
       "error": null
     }
-  ]
+  ],
+  "records": 19,
+  "last_save": {
+    "added": 19,
+    "dropped": 0,
+    "total": 140,
+    "validate_ok": true
+  }
 }

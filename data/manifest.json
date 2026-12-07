@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-07T10:31:58.125749+00:00",
-  "total": 173,
-  "verified": 173,
+  "updated": "2026-12-07T10:37:04.467889+00:00",
+  "total": 190,
+  "verified": 190,
   "chunk_size": 500,
   "total_pages": 1,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 88,
+      "medium": 105,
       "hard": 2
     },
     "language": {
-      "as": 173,
-      "en": 173
+      "as": 190,
+      "en": 190
     },
     "period": {
       "Medieval": 6,
-      "General": 167
+      "General": 184
     }
   },
   "health": {
@@ -31,7 +31,7 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 41.8,
+  "avg_words": 41.7,
   "subjects_count": 3,
   "topics": 8,
   "subtopics": 11,
@@ -183,22 +183,22 @@
     },
     {
       "name": "Mathematics",
-      "count": 80,
-      "verified": 80,
+      "count": 97,
+      "verified": 97,
       "first_page": 0,
       "first_index": 93,
       "topics": [
         {
           "name": "Arithmetic",
-          "count": 80,
-          "verified": 80,
+          "count": 97,
+          "verified": 97,
           "first_page": 0,
           "first_index": 93,
           "subtopics": [
             {
               "name": "Fractions and decimals",
-              "count": 76,
-              "verified": 76,
+              "count": 93,
+              "verified": 93,
               "first_page": 0,
               "first_index": 93,
               "subsubtopics": []
@@ -208,7 +208,7 @@
               "count": 2,
               "verified": 2,
               "first_page": 0,
-              "first_index": 169,
+              "first_index": 186,
               "subsubtopics": []
             },
             {
@@ -216,7 +216,7 @@
               "count": 2,
               "verified": 2,
               "first_page": 0,
-              "first_index": 171,
+              "first_index": 188,
               "subsubtopics": []
             }
           ]

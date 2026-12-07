@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-07T10:22:52.021925+00:00",
-  "total": 140,
-  "verified": 140,
+  "updated": "2026-12-07T10:31:58.125749+00:00",
+  "total": 173,
+  "verified": 173,
   "chunk_size": 500,
   "total_pages": 1,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 55,
+      "medium": 88,
       "hard": 2
     },
     "language": {
-      "as": 140,
-      "en": 140
+      "as": 173,
+      "en": 173
     },
     "period": {
       "Medieval": 6,
-      "General": 134
+      "General": 167
     }
   },
   "health": {
@@ -31,7 +31,7 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 42.6,
+  "avg_words": 41.8,
   "subjects_count": 3,
   "topics": 8,
   "subtopics": 11,
@@ -183,22 +183,22 @@
     },
     {
       "name": "Mathematics",
-      "count": 47,
-      "verified": 47,
+      "count": 80,
+      "verified": 80,
       "first_page": 0,
       "first_index": 93,
       "topics": [
         {
           "name": "Arithmetic",
-          "count": 47,
-          "verified": 47,
+          "count": 80,
+          "verified": 80,
           "first_page": 0,
           "first_index": 93,
           "subtopics": [
             {
               "name": "Fractions and decimals",
-              "count": 44,
-              "verified": 44,
+              "count": 76,
+              "verified": 76,
               "first_page": 0,
               "first_index": 93,
               "subsubtopics": []
@@ -208,15 +208,15 @@
               "count": 2,
               "verified": 2,
               "first_page": 0,
-              "first_index": 137,
+              "first_index": 169,
               "subsubtopics": []
             },
             {
               "name": "Ratio and proportion",
-              "count": 1,
-              "verified": 1,
+              "count": 2,
+              "verified": 2,
               "first_page": 0,
-              "first_index": 139,
+              "first_index": 171,
               "subsubtopics": []
             }
           ]

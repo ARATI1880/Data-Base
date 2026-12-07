@@ -153,6 +153,24 @@
     "verified": {
       "type": "boolean",
       "description": "True when the answer passed the independent check"
+    },
+    "format": {
+      "type": "string",
+      "enum": [
+        "text",
+        "latex",
+        "mixed"
+      ],
+      "default": "text",
+      "description": "Use latex/mixed when question, options or explanation contain $...$ / \\(...\\) maths."
+    },
+    "diagram_svg": {
+      "type": "string",
+      "description": "Inline SVG for shape-based reasoning questions (starts with <svg)."
+    },
+    "diagram_alt": {
+      "type": "string",
+      "description": "Short text description of the diagram for accessibility/search."
     }
   },
   "$defs": {

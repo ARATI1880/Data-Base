@@ -100,6 +100,16 @@ def validate_record(rec: dict, require: tuple[str, ...] = ("en",)) -> list[str]:
     if rec["difficulty"] not in DIFFICULTIES:
         errors.append("difficulty must be easy/medium/hard")
 
+    fmt = rec.get("format", "text")
+    if fmt not in {"text", "latex", "mixed"}:
+        errors.append("format must be text/latex/mixed")
+    svg = rec.get("diagram_svg")
+    if svg is not None:
+        if not isinstance(svg, str) or not svg.strip().lower().startswith("<svg"):
+            errors.append("diagram_svg must be an inline <svg> string")
+        if not str(rec.get("diagram_alt", "")).strip():
+            errors.append("diagram_alt is required when diagram_svg is present")
+
     langs = rec["languages"]
     if not isinstance(langs, list) or not langs or any(l not in LANGS for l in langs):
         errors.append("languages must be a non-empty list of en/as/hi")

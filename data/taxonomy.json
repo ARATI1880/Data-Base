@@ -1,0 +1,225 @@
+{
+  "Mathematics": {
+    "Arithmetic": [
+      "Number system",
+      "LCM and HCF",
+      "Fractions and decimals",
+      "Percentage",
+      "Ratio and proportion",
+      "Average",
+      "Profit and loss",
+      "Simple interest",
+      "Compound interest",
+      "Time and work",
+      "Time and distance",
+      "Mixture and alligation"
+    ],
+    "Algebra": [
+      "Linear equations",
+      "Quadratic equations",
+      "Polynomials",
+      "Exponents and powers",
+      "Logarithms",
+      "Sequences and series",
+      "Inequalities"
+    ],
+    "Geometry": [
+      "Lines and angles",
+      "Triangles",
+      "Circles",
+      "Quadrilaterals",
+      "Polygons",
+      "Coordinate geometry"
+    ],
+    "Mensuration": [
+      "Area and perimeter",
+      "Volume and surface area",
+      "Solids"
+    ],
+    "Trigonometry": [
+      "Trigonometric ratios",
+      "Identities",
+      "Heights and distances"
+    ],
+    "Statistics and Probability": [
+      "Mean, median and mode",
+      "Probability",
+      "Data interpretation"
+    ],
+    "Number Series and Puzzles": [
+      "Number series",
+      "Missing numbers",
+      "Mathematical puzzles"
+    ]
+  },
+  "Reasoning": {
+    "Verbal Reasoning": [
+      "Analogy",
+      "Classification",
+      "Series",
+      "Coding and decoding",
+      "Blood relations",
+      "Direction sense",
+      "Syllogism",
+      "Statement and conclusion",
+      "Cause and effect",
+      "Word arrangement"
+    ],
+    "Non-verbal Reasoning": [
+      "Figure series",
+      "Figure analogy",
+      "Mirror image",
+      "Water image",
+      "Paper folding",
+      "Paper cutting",
+      "Embedded figures",
+      "Counting figures",
+      "Pattern completion",
+      "Figure formation",
+      "Rotation and reflection"
+    ],
+    "Logical Reasoning": [
+      "Puzzles",
+      "Seating arrangement",
+      "Ranking and order",
+      "Calendar",
+      "Clock",
+      "Venn diagrams",
+      "Mathematical operations",
+      "Data sufficiency"
+    ],
+    "Analytical Reasoning": [
+      "Critical reasoning",
+      "Assumptions",
+      "Inference",
+      "Argument strength"
+    ]
+  },
+  "GK": {
+    "Indian Polity": [
+      "Constitution",
+      "Fundamental rights",
+      "Directive principles",
+      "Parliament",
+      "Judiciary",
+      "Elections",
+      "Amendments"
+    ],
+    "Indian Geography": [
+      "Rivers",
+      "Mountains",
+      "States and capitals",
+      "National symbols",
+      "Climate",
+      "Soils",
+      "Agriculture"
+    ],
+    "Indian History": [
+      "Ancient India",
+      "Medieval India",
+      "Modern India",
+      "Freedom movement",
+      "Important personalities"
+    ],
+    "Science and Technology": [
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "Space",
+      "Computer",
+      "Everyday science"
+    ],
+    "Economy": [
+      "Banking",
+      "Budget",
+      "Taxation",
+      "Currency",
+      "National income",
+      "Schemes"
+    ],
+    "Sports and Culture": [
+      "Sports",
+      "Trophies and cups",
+      "Awards",
+      "Art and culture",
+      "Festivals",
+      "Dance and music"
+    ],
+    "Current Affairs": [
+      "National",
+      "International",
+      "Government schemes",
+      "Appointments"
+    ]
+  },
+  "Assam History": {
+    "Ancient Assam": [
+      "Kamarupa",
+      "Varman dynasty",
+      "Pala dynasty",
+      "Copper plate inscriptions"
+    ],
+    "Medieval Assam": [
+      "Ahom kingdom",
+      "Koch kingdom",
+      "Kachari kingdom",
+      "Chutia kingdom"
+    ],
+    "Modern Assam": [
+      "British rule",
+      "Assam movement",
+      "Post-independence",
+      "Tea industry"
+    ],
+    "Ahom Kingdom": [
+      "Founders",
+      "Administration",
+      "Battles",
+      "Culture",
+      "Buranjis"
+    ],
+    "Freedom Movement": [
+      "National movement",
+      "Assam leaders",
+      "Peasant movements"
+    ],
+    "Culture and Heritage": [
+      "Festivals",
+      "Important days",
+      "Literature",
+      "Music",
+      "Dance",
+      "Handicrafts"
+    ]
+  },
+  "English": {
+    "Grammar": [
+      "Tenses",
+      "Articles",
+      "Prepositions",
+      "Voice",
+      "Narration",
+      "Subject-verb agreement",
+      "Parts of speech",
+      "Sentence correction"
+    ],
+    "Vocabulary": [
+      "Synonyms",
+      "Antonyms",
+      "One-word substitution",
+      "Idioms and phrases",
+      "Spelling"
+    ],
+    "Comprehension": [
+      "Passage",
+      "Cloze test",
+      "Para jumbles"
+    ],
+    "Writing": [
+      "Essay",
+      "Letter",
+      "Precis",
+      "Report"
+    ]
+  }
+}

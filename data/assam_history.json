@@ -4503,5 +4503,735 @@
     },
     "source": "Hindi maths book page 45 (batch 20261207-092737-d0101c)",
     "verified": true
+  },
+  {
+    "id": "MATH-000029",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What fraction of the circle is shaded?",
+      "as": "বৃত্তটোৰ কিমান অংশত ছাঁ দিয়া হৈছে?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{1}{3}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{4}{3}$"
+      ],
+      "as": [
+        "$\\frac{1}{3}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{4}{3}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The circle is divided into four equal parts, and three of them are shaded. Each part is $\\frac{1}{4}$, so three parts are $\\frac{3}{4}$. Therefore, the shaded fraction is $\\frac{3}{4}$. This confirms the correct option and rules out the other three choices.",
+      "as": "বৃত্তটো চাৰিটা সমান ভাগত ভাগ কৰা হৈছে, আৰু তাৰে তিনিটা ছাঁ দিয়া হৈছে। প্ৰতিটো অংশ $\\frac{1}{4}$, গতিকে তিনিটা অংশ $\\frac{3}{4}$। গতিকে ছাঁ দিয়া ভগ্নাংশটো হ’ল $\\frac{3}{4}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true,
+    "diagram_svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"60\" cy=\"60\" r=\"50\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M60 60 L60 10 A50 50 0 0 1 110 60 Z\" fill=\"#f59e0b\"/><path d=\"M60 60 L110 60 A50 50 0 0 1 60 110 Z\" fill=\"#f59e0b\"/><path d=\"M60 60 L60 110 A50 50 0 0 1 10 60 Z\" fill=\"#f59e0b\"/><line x1=\"10\" y1=\"60\" x2=\"110\" y2=\"60\" stroke=\"#111\"/><line x1=\"60\" y1=\"10\" x2=\"60\" y2=\"110\" stroke=\"#111\"/></svg>",
+    "diagram_alt": "Circle divided into four equal parts with three parts shaded."
+  },
+  {
+    "id": "MATH-000030",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Which fraction is placed at the wrong position on the number line?",
+      "as": "সংখ্যাৰেখাত কোনটো ভগ্নাংশ ভুল স্থানত ৰখা হৈছে?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{8}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{3}{4}$"
+      ],
+      "as": [
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{8}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{3}{4}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The number line shows $0$, $\\frac{1}{4}$, $\\frac{1}{8}$, $\\frac{1}{2}$, $\\frac{3}{4}$ and $1$. Since $\\frac{1}{8}$ is smaller than $\\frac{1}{4}$, it should lie to the left of $\\frac{1}{4}$, but it is placed to the right. Hence $\\frac{1}{8}$ is at the wrong position.",
+      "as": "সংখ্যাৰেখাই $0$, $\\frac{1}{4}$, $\\frac{1}{8}$, $\\frac{1}{2}$, $\\frac{3}{4}$ আৰু $1$ দেখুৱাইছে। যিহেতু $\\frac{1}{8}$ $\\frac{1}{4}$ তকৈ সৰু, ই $\\frac{1}{4}$ ৰ বাওঁফালে পৰি থাকিব লাগে, কিন্তু ইয়াক সোঁফালে ৰখা হৈছে। সেয়েহে $\\frac{1}{8}$ ভুল স্থানত আছে। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true,
+    "diagram_svg": "<svg viewBox=\"0 0 320 80\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"40\" x2=\"300\" y2=\"40\" stroke=\"#111\" stroke-width=\"2\"/><g font-size=\"12\" text-anchor=\"middle\" fill=\"#111\"><text x=\"20\" y=\"65\">0</text><text x=\"90\" y=\"65\">1/4</text><text x=\"125\" y=\"65\">1/8</text><text x=\"160\" y=\"65\">1/2</text><text x=\"230\" y=\"65\">3/4</text><text x=\"300\" y=\"65\">1</text></g></svg>",
+    "diagram_alt": "Number line with 0, 1/4, 1/8, 1/2, 3/4 and 1 marked."
+  },
+  {
+    "id": "MATH-000031",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What fraction is represented by the shaded parts of the two triangles?",
+      "as": "ত্ৰিভুজ দুটাৰ ছাঁয়াযুক্ত অংশই কি ভগ্নাংশক প্ৰতিনিধিত্ব কৰে?"
+    },
+    "options": {
+      "en": [
+        "$2\\frac{1}{4}$",
+        "$1\\frac{1}{4}$",
+        "$1\\frac{3}{4}$",
+        "$2\\frac{3}{4}$"
+      ],
+      "as": [
+        "$2\\frac{1}{4}$",
+        "$1\\frac{1}{4}$",
+        "$১\\ফ্ৰেক{৩}{৪}$",
+        "$2\\frac{3}{4}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The first triangle has $\\frac{3}{4}$ shaded and the second has $\\frac{1}{2}$ shaded. Their total is $\\frac{3}{4} + \\frac{1}{2} = \\frac{3}{4} + \\frac{2}{4} = \\frac{5}{4} = 1\\frac{1}{4}$. Therefore, the shaded parts represent $1\\frac{1}{4}$. This confirms the correct option and rules out the other three choices.",
+      "as": "প্ৰথম ত্ৰিভুজটোত $\\frac{3}{4}$ ছাঁ দিয়া হৈছে আৰু দ্বিতীয়টোত $\\frac{1}{2}$ ছাঁ দিয়া হৈছে। তেওঁলোকৰ মুঠ হ’ল $\\frac{3}{4} + \\frac{1}{2} = \\frac{3}{4} + \\frac{2}{4} = \\frac{5}{4} = 1\\frac{1}{4}$। গতিকে ছাঁ দিয়া অংশবোৰে $1\\frac{1}{4}$ক প্ৰতিনিধিত্ব কৰে। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true,
+    "diagram_svg": "<svg viewBox=\"0 0 220 100\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"10,90 70,10 130,90\" fill=\"#fff\" stroke=\"#111\"/><polygon points=\"10,90 70,10 70,90\" fill=\"#f59e0b\"/><polygon points=\"140,90 180,30 220,90\" fill=\"#fff\" stroke=\"#111\"/><polygon points=\"140,90 180,30 180,90\" fill=\"#f59e0b\"/></svg>",
+    "diagram_alt": "Two triangles: first with three-fourths shaded, second with one-half shaded."
+  },
+  {
+    "id": "MATH-000032",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is the total value of the shaded parts?",
+      "as": "ছাঁ দিয়া অংশবোৰৰ মুঠ মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{1}{2}$",
+        "$\\frac{2}{8}$",
+        "$\\frac{3}{8}$",
+        "$\\frac{6}{8}$"
+      ],
+      "as": [
+        "$\\frac{1}{2}$",
+        "$\\frac{2}{8}$",
+        "$\\frac{3}{8}$",
+        "$\\frac{6}{8}$"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The circle contributes $\\frac{1}{4}$ and the triangle contributes $\\frac{1}{4}$. Adding them gives $\\frac{1}{4} + \\frac{1}{4} = \\frac{2}{4} = \\frac{1}{2}$. Therefore, the total shaded value is $\\frac{1}{2}$. This confirms the correct option and rules out the other three choices.",
+      "as": "বৃত্তটোৱে $\\frac{1}{4}$ আৰু ত্ৰিভুজে $\\frac{1}{4}$ অৰিহণা যোগায়। সিহঁতক যোগ কৰিলে $\\frac{1}{4} + \\frac{1}{4} = \\frac{2}{4} = \\frac{1}{2}$ পোৱা যায়। গতিকে, মুঠ শ্বেড কৰা মান $\\frac{1}{2}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true,
+    "diagram_svg": "<svg viewBox=\"0 0 240 100\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"#fff\" stroke=\"#111\"/><path d=\"M50 50 L50 10 A40 40 0 0 1 90 50 Z\" fill=\"#f59e0b\"/><polygon points=\"140,90 190,10 240,90\" fill=\"#fff\" stroke=\"#111\"/><polygon points=\"140,90 190,10 190,90\" fill=\"#f59e0b\"/></svg>",
+    "diagram_alt": "A circle and a triangle, each with one-fourth shaded."
+  },
+  {
+    "id": "MATH-000033",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $3\\frac{3}{4} - 2\\frac{1}{4}$?",
+      "as": "$3\\frac{3}{4} - 2\\frac{1}{4}$ কি?"
+    },
+    "options": {
+      "en": [
+        "$1\\frac{1}{2}$",
+        "$1\\frac{1}{4}$",
+        "$\\frac{1}{4}$",
+        "none of these"
+      ],
+      "as": [
+        "$1\\frac{1}{2}$",
+        "$1\\frac{1}{4}$",
+        "$\\frac{1}{4}$",
+        "এইবোৰৰ কোনোটোৱেই নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Subtract the whole numbers and the fractions separately: $3\\frac{3}{4} - 2\\frac{1}{4} = (3-2) + \\left(\\frac{3}{4}-\\frac{1}{4}\\right) = 1 + \\frac{2}{4} = 1\\frac{1}{2}$. Therefore, the value is $1\\frac{1}{2}$. This confirms the correct option and rules out the other three choices.",
+      "as": "পূৰ্ণসংখ্যা আৰু ভগ্নাংশবোৰ পৃথকে পৃথকে বিয়োগ কৰক: $3\\frac{3}{4} - 2\\frac{1}{4} = (3-2) + \\left(\\frac{3}{4}-\\frac{1}{4}\\right) = 1 + \\frac{2}{4} = 1\\frac{1}{2}$। গতিকে মানটো হ’ল $1\\frac{1}{2}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000034",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $\\frac{5}{6} + \\frac{2}{3} - \\frac{4}{9}$?",
+      "as": "$\\frac{5}{6} + \\frac{2}{3} - \\frac{4}{9}$ কি?"
+    },
+    "options": {
+      "en": [
+        "$1\\frac{1}{3}$",
+        "$1\\frac{1}{6}$",
+        "$1\\frac{1}{9}$",
+        "$1\\frac{1}{18}$"
+      ],
+      "as": [
+        "$1\\frac{1}{3}$",
+        "$১\\ফ্ৰেক{১}{৬}$",
+        "$১\\ফ্ৰেক{১}{৯}$",
+        "$১\\ফ্ৰেক{১}{১৮}$"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Use the LCM $18$: $\\frac{5}{6} = \\frac{15}{18}$, $\\frac{2}{3} = \\frac{12}{18}$, $\\frac{4}{9} = \\frac{8}{18}$. So $\\frac{15}{18} + \\frac{12}{18} - \\frac{8}{18} = \\frac{19}{18} = 1\\frac{1}{18}$. Therefore, the value is $1\\frac{1}{18}$. This confirms the correct option and rules out the other three choices.",
+      "as": "LCM $18$ ব্যৱহাৰ কৰক: $\\frac{5}{6} = \\frac{15}{18}$, $\\frac{2}{3} = \\frac{12}{18}$, $\\frac{4}{9} = \\frac{8}{18}$। গতিকে $\\frac{15}{18} + \\frac{12}{18} - \\frac{8}{18} = \\frac{19}{18} = 1\\frac{1}{18}$। গতিকে মানটো হ’ল $1\\frac{1}{18}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000035",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $\\frac{14}{25} \\times \\frac{35}{51} \\times \\frac{34}{49}$?",
+      "as": "$\\frac{14}{25} \\times \\frac{35}{51} \\times \\frac{34}{49}$ কি?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{2}{5}$",
+        "$\\frac{4}{15}$",
+        "$\\frac{8}{75}$",
+        "$\\frac{8}{15}$"
+      ],
+      "as": [
+        "$\\frac{2}{5}$",
+        "$\\frac{৪}{১৫}$",
+        "$\\frac{8}{75}$",
+        "$\\frac{8}{15}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Multiply and cancel common factors: $\\frac{14}{25} \\times \\frac{35}{51} \\times \\frac{34}{49} = \\frac{14 \\times 35 \\times 34}{25 \\times 51 \\times 49} = \\frac{4}{15}$. Therefore, the product is $\\frac{4}{15}$. This confirms the correct option and rules out the other three choices.",
+      "as": "সাধাৰণ কাৰকসমূহ গুণ আৰু বাতিল কৰক: $\\frac{14}{25} \\times \\frac{35}{51} \\times \\frac{34}{49} = \\frac{14 \\times 35 \\times 34}{25 \\times 51 \\times 49} = \\frac{4}{15}$। গতিকে উৎপাদকটো হ’ল $\\frac{4}{15}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000036",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $6\\frac{11}{14} \\times 3\\frac{1}{2}$?",
+      "as": "$6\\frac{11}{14} \\times 3\\frac{1}{2}$ কি?"
+    },
+    "options": {
+      "en": [
+        "$23\\frac{3}{4}$",
+        "$18\\frac{11}{28}$",
+        "$9\\frac{11}{28}$",
+        "$9\\frac{3}{4}$"
+      ],
+      "as": [
+        "$২৩\\ফ্ৰেক{৩}{৪}$",
+        "$১৮\\ফ্ৰেক{১১}{২৮}$",
+        "$9\\frac{11}{28}$",
+        "$9\\frac{3}{4}$"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Convert to improper fractions: $6\\frac{11}{14} = \\frac{95}{14}$ and $3\\frac{1}{2} = \\frac{7}{2}$. Their product is $\\frac{95 \\times 7}{14 \\times 2} = \\frac{665}{28} = 23\\frac{21}{28} = 23\\frac{3}{4}$. Therefore, the value is $23\\frac{3}{4}$. This confirms the correct option and rules out the other three choices.",
+      "as": "অনুচিত ভগ্নাংশলৈ ৰূপান্তৰ কৰক: $6\\frac{11}{14} = \\frac{95}{14}$ আৰু $3\\frac{1}{2} = \\frac{7}{2}$। তেওঁলোকৰ উৎপাদন হৈছে $\\frac{95 \\times 7}{14 \\times 2} = \\frac{665}{28} = 23\\frac{21}{28} = 23\\frac{3}{4}$। গতিকে মানটো হ’ল $23\\frac{3}{4}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000037",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $\\frac{5}{7} \\div 10$?",
+      "as": "$\\frac{5}{7} \\div 10$ কি?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{1}{14}$",
+        "$\\frac{50}{7}$",
+        "14",
+        "$\\frac{70}{5}$"
+      ],
+      "as": [
+        "$\\frac{1}{14}$",
+        "$\\frac{50}{7}$",
+        "১৪",
+        "$\\frac{70}{5}$"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Dividing by $10$ is the same as multiplying by $\\frac{1}{10}$: $\\frac{5}{7} \\times \\frac{1}{10} = \\frac{5}{70} = \\frac{1}{14}$. Therefore, the value is $\\frac{1}{14}$. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "$10$ ৰে ভাগ কৰাটো $\\frac{1}{10}$ ৰে গুণ কৰা একে: $\\frac{5}{7} \\times \\frac{1}{10} = \\frac{5}{70} = \\frac{1}{14}$। গতিকে মানটো হ’ল $\\frac{1}{14}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000038",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $\\frac{4}{9} \\div \\frac{5}{6}$?",
+      "as": "$\\frac{4}{9} \\div \\frac{5}{6}$ কি?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{10}{27}$",
+        "$\\frac{3}{5}$",
+        "$\\frac{8}{15}$",
+        "$\\frac{15}{8}$"
+      ],
+      "as": [
+        "$\\frac{১০}{২৭}$",
+        "$\\frac{3}{5}$",
+        "$\\frac{8}{15}$",
+        "$\\frac{15}{8}$"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "To divide by $\\frac{5}{6}$, multiply by its reciprocal $\\frac{6}{5}$: $\\frac{4}{9} \\times \\frac{6}{5} = \\frac{24}{45} = \\frac{8}{15}$. Therefore, the value is $\\frac{8}{15}$. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "$\\frac{5}{6}$ ৰে ভাগ কৰিবলৈ, ইয়াৰ পাৰস্পৰিক $\\frac{6}{5}$ ৰে গুণ কৰক: $\\frac{4}{9} \\times \\frac{6}{5} = \\frac{24}{45} = \\frac{8}{15}$। গতিকে মানটো হ’ল $\\frac{8}{15}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000039",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $\\frac{4}{5}$ of an hour?",
+      "as": "এঘণ্টাৰ $\\frac{4}{5}$ কি?"
+    },
+    "options": {
+      "en": [
+        "9 minutes",
+        "20 minutes",
+        "48 minutes",
+        "50 minutes"
+      ],
+      "as": [
+        "৯ মিনিট",
+        "২০ মিনিট",
+        "৪৮ মিনিট",
+        "৫০ মিনিট"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "One hour has $60$ minutes. Four-fifths of an hour is $\\frac{4}{5} \\times 60 = 48$ minutes. Therefore, $\\frac{4}{5}$ of an hour is $48$ minutes. This confirms the correct option and rules out the other three choices.",
+      "as": "এঘণ্টাৰ বাবে $60$ মিনিট। ঘণ্টাৰ চাৰি-পঞ্চমাংশ হ’ল $\\frac{4}{5} \\times 60 = 48$ মিনিট। গতিকে এঘণ্টাৰ $\\frac{4}{5}$ হ’ল $48$ মিনিট। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000040",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $32 \\div 1\\frac{3}{5}$?",
+      "as": "$32 \\div 1\\frac{3}{5}$ কি?"
+    },
+    "options": {
+      "en": [
+        "$33\\frac{3}{5}$",
+        "$\\frac{256}{5}$",
+        "20",
+        "$\\frac{32}{9}$"
+      ],
+      "as": [
+        "$৩৩\\ফ্ৰেক{৩}{৫}$",
+        "$\\frac{256}{5}$",
+        "২০",
+        "$\\frac{32}{9}$"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Convert $1\\frac{3}{5}$ to $\\frac{8}{5}$. Then $32 \\div \\frac{8}{5} = 32 \\times \\frac{5}{8} = 20$. Therefore, the value is $20$. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "$1\\frac{3}{5}$ ক $\\frac{8}{5}$ লৈ ৰূপান্তৰ কৰক। তাৰ পিছত $32 \\div \\frac{8}{5} = 32 \\গুণ \\frac{5}{8} = 20$। গতিকে মূল্য $20$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000041",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is $\\frac{2}{3}$ of a year?",
+      "as": "বছৰৰ $\\frac{2}{3}$ কি?"
+    },
+    "options": {
+      "en": [
+        "1 month",
+        "5 months",
+        "8 months",
+        "10 months"
+      ],
+      "as": [
+        "১ মাহ",
+        "৫ মাহ",
+        "৮ মাহ",
+        "১০ মাহ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "One year has $12$ months. Two-thirds of a year is $\\frac{2}{3} \\times 12 = 8$ months. Therefore, $\\frac{2}{3}$ of a year is $8$ months. This confirms the correct option and rules out the other three choices.",
+      "as": "এবছৰত $12$ মাহ থাকে। বছৰৰ দুই তৃতীয়াংশ $\\frac{2}{3} \\times 12 = 8$ মাহ। গতিকে বছৰৰ $\\frac{2}{3}$ হৈছে $8$ মাহ। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000042",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Gunjan bought a copy for ₹$8\\frac{3}{4}$ and another for ₹$10\\frac{2}{5}$. How much did she pay?",
+      "as": "গুঞ্জনে এটা কপি ₹$8\\frac{3}{4}$ আৰু আন এটা ₹$10\\frac{2}{5}$ ত কিনিলে। তাই কিমান টকা দিলে?"
+    },
+    "options": {
+      "en": [
+        "₹$18\\frac{5}{9}$",
+        "₹$20\\frac{3}{19}$",
+        "₹$19\\frac{3}{20}$",
+        "₹$\\frac{85}{20}$"
+      ],
+      "as": [
+        "₹$১৮\\ফ্ৰেক{৫}{৯}$",
+        "₹$২০\\ফ্ৰেক{৩}{১৯}$",
+        "₹$১৯\\ফ্ৰেক{৩}{২০}$",
+        "₹$\\frac{85}{20}$"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Add the two amounts: ₹$8\\frac{3}{4} + $₹$10\\frac{2}{5} = $₹$8.75 + $₹$10.40 = $₹$19.15 = $₹$19\\frac{3}{20}$. Therefore, Gunjan paid ₹$19\\frac{3}{20}$. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "দুটা পৰিমাণ যোগ কৰক: ₹$8\\frac{3}{4} + $₹$10\\frac{2}{5} = $₹$8.75 + $₹$10.40 = $₹$19.15 = $₹$19\\frac{3}{20}$। সেয়েহে গুঞ্জনে ₹$19\\frac{3}{20}$ দিছিল। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000043",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Sonu had $7\\frac{1}{2}$ litres of milk and used $5\\frac{3}{4}$ litres. How much milk is left?",
+      "as": "সোণুৰ হাতত আছিল $7\\frac{1}{2}$ লিটাৰ গাখীৰ আৰু $5\\frac{3}{4}$ লিটাৰ ব্যৱহাৰ কৰিছিল। কিমান গাখীৰ বাকী আছে?"
+    },
+    "options": {
+      "en": [
+        "$2\\frac{1}{4}$ L",
+        "$1\\frac{1}{4}$ L",
+        "$3\\frac{1}{4}$ L",
+        "$1\\frac{3}{4}$ L"
+      ],
+      "as": [
+        "$2\\frac{1}{4}$ এল",
+        "$1\\frac{1}{4}$ এল",
+        "$3\\frac{1}{4}$ এল",
+        "$1\\frac{3}{4}$ এল"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Subtract: $7\\frac{1}{2} - 5\\frac{3}{4} = 7.5 - 5.75 = 1.75 = 1\\frac{3}{4}$ litres. Therefore, $1\\frac{3}{4}$ litres of milk is left. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "বিয়োগ কৰক: $৭\\ফ্ৰেক{১}{২} - ৫\\ফ্ৰেক{৩}{৪} = ৭.৫ - ৫.৭৫ = ১.৭৫ = ১\\ফ্ৰেক{৩}{৪}$ লিটাৰ। গতিকে $1\\frac{3}{4}$ লিটাৰ গাখীৰ বাকী থাকে। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000044",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "Anupama walks $2\\frac{2}{5}$ km in one hour. How far does she walk in $3\\frac{1}{3}$ hours?",
+      "as": "অনুপমাই এঘণ্টাত $2\\frac{2}{5}$ কিলোমিটাৰ খোজ কাঢ়ে। $3\\frac{1}{3}$ ঘণ্টাত তাই কিমান দূৰ খোজ কাঢ়িব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "5 km",
+        "8 km",
+        "10 km",
+        "12 km"
+      ],
+      "as": [
+        "৫ কি.মি",
+        "৮ কিলোমিটাৰ",
+        "১০ কি.মি",
+        "১২ কি.মি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Multiply the speed by the time: $2\\frac{2}{5} \\times 3\\frac{1}{3} = \\frac{12}{5} \\times \\frac{10}{3} = \\frac{120}{15} = 8$ km. Therefore, Anupama walks $8$ km. This confirms the correct option and rules out the other three choices.",
+      "as": "গতিক সময়েৰে গুণ কৰক: $2\\frac{2}{5} \\times 3\\frac{1}{3} = \\frac{12}{5} \\times \\frac{10}{3} = \\frac{120}{15} = 8$ কিলোমিটাৰ। সেয়ে অনুপমাই খোজ কাঢ়ি ৮$ কি.মি. ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000045",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "If $5\\frac{1}{4}$ kg of mangoes cost ₹147, what is the price of 1 kg?",
+      "as": "যদি $5\\frac{1}{4}$ কেজি আমৰ দাম ₹147 হয়, তেন্তে ১ কেজিৰ দাম কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹14",
+        "₹21",
+        "₹28",
+        "₹42"
+      ],
+      "as": [
+        "₹১৪",
+        "₹২১",
+        "₹২৮ টকা",
+        "₹৪২"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Divide the total cost by the quantity: $147 \\div 5\\frac{1}{4} = 147 \\div \\frac{21}{4} = 147 \\times \\frac{4}{21} = 28$. Therefore, $1$ kg of mangoes costs ₹$28$. This confirms the correct option and rules out the other three choices.",
+      "as": "মুঠ খৰচক পৰিমাণেৰে ভাগ কৰক: $147 \\div 5\\frac{1}{4} = 147 \\div \\frac{21}{4} = 147 \\times \\frac{4}{21} = 28$। গতিকে ১$ কেজি আমৰ দাম ₹$২৮$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000046",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "The product of two numbers is $15\\frac{5}{6}$ and one number is $6\\frac{2}{3}$. What is the other number?",
+      "as": "দুটা সংখ্যাৰ গুণফল হ’ল $15\\frac{5}{6}$ আৰু এটা সংখ্যা হ’ল $6\\frac{2}{3}$। আনটো সংখ্যা কি?"
+    },
+    "options": {
+      "en": [
+        "$3\\frac{3}{8}$",
+        "$2\\frac{3}{8}$",
+        "$1\\frac{2}{8}$",
+        "$1\\frac{3}{8}$"
+      ],
+      "as": [
+        "$৩\\ফ্ৰেক{৩}{৮}$",
+        "$2\\frac{3}{8}$",
+        "$১\\ফ্ৰেক{২}{৮}$",
+        "$১\\ফ্ৰেক{৩}{৮}$"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Divide the product by the known number: $15\\frac{5}{6} \\div 6\\frac{2}{3} = \\frac{95}{6} \\div \\frac{20}{3} = \\frac{95}{6} \\times \\frac{3}{20} = \\frac{285}{120} = \\frac{19}{8} = 2\\frac{3}{8}$. Therefore, the other number is $2\\frac{3}{8}$. This confirms the correct option and rules out the other three choices.",
+      "as": "উৎপাদকটোক জনা সংখ্যাৰে ভাগ কৰক: $15\\frac{5}{6} \\div 6\\frac{2}{3} = \\frac{95}{6} \\div \\frac{20}{3} = \\frac{95}{6} \\times \\frac{3}{20} = \\frac{285}{120} = \\frac{19}{8} = 2\\frac{3}{8}$. গতিকে আনটো সংখ্যা হ’ল $2\\frac{3}{8}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000047",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "latex",
+    "question": {
+      "en": "What is the HCF of $\\frac{9}{10}$, $\\frac{12}{25}$, $\\frac{18}{35}$ and $\\frac{21}{40}$?",
+      "as": "$\\frac{9}{10}$, $\\frac{12}{25}$, $\\frac{18}{35}$ আৰু $\\frac{21}{40}$ ৰ HCF কিমান?"
+    },
+    "options": {
+      "en": [
+        "$\\frac{3}{1400}$",
+        "$\\frac{252}{5}$",
+        "$\\frac{3}{2800}$",
+        "$\\frac{63}{700}$"
+      ],
+      "as": [
+        "$\\frac{3}{1400}$",
+        "$\\frac{252}{5}$",
+        "$\\frac{3}{2800}$",
+        "$\\frac{63}{700}$"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For fractions, HCF $=$ HCF of numerators $/$ LCM of denominators. HCF$(9,12,18,21)=3$ and LCM$(10,25,35,40)=1400$. Therefore, the HCF is $\\frac{3}{1400}$. This confirms the correct option and rules out the other three choices. The calculation is complete and consistent with the given values.",
+      "as": "ভগ্নাংশৰ বাবে, HCF $=$ লৱৰ HCF $/$ হৰ LCM। HCF$(৯,১২,১৮,২১)=৩$ আৰু LCM$(১০,২৫,৩৫,৪০)=১৪০০$। গতিকে HCF হ’ল $\\frac{3}{1400}$। ইয়াৰ ফলত সঠিক বিকল্পটো নিশ্চিত হয় আৰু বাকী তিনিটা পছন্দ বাতিল কৰা হয়। গণনা সম্পূৰ্ণ আৰু প্ৰদত্ত মানসমূহৰ সৈতে সামঞ্জস্যপূৰ্ণ।"
+    },
+    "source": "Hindi maths book page 39 (batch 20261207-100134-a792d5)",
+    "verified": true
   }
 ]

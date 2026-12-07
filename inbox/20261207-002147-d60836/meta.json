@@ -52,17 +52,18 @@
     {
       "name": "006.jpg",
       "original": "FB_IMG_1772413371575.jpg",
-      "status": "extracted",
+      "status": "done",
       "size": 64224,
       "error": null,
-      "pages": 1
+      "pages": 1,
+      "done_at": 1796604052.4184794
     }
   ],
-  "records": 59,
+  "records": 68,
   "last_save": {
-    "added": 12,
+    "added": 9,
     "dropped": 0,
-    "total": 85,
+    "total": 94,
     "validate_ok": true
   }
 }

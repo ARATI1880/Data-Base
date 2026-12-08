@@ -16,10 +16,9 @@ python scripts/build.py --input data/assam_history.json --output data/assam_hist
 python scripts/index_build.py --input data/assam_history.json --outdir data --chunk 500    # chunks, search, manifest, config
 ```
 
-`build.py` drops duplicate ids and duplicate normalized English stems. When a
-batch is allowed to keep duplicates (see policy below), write records directly
-to `data/assam_history.json` and regenerate `stats.json` manually instead of
-running `build.py`.
+`build.py` drops duplicate ids and duplicate normalized English stems. The
+validator rejects duplicate stems in strict mode, so the final dataset must stay
+unique.
 
 ## Import workflow for an uploaded batch
 
@@ -32,8 +31,9 @@ running `build.py`.
      does not check out.
    - Record `verified: true` only after the check passes.
 3. Duplicate policy:
-   - **Mathematics and Reasoning: duplicates are allowed to pass.** Do not
-     filter a duplicate question stem out of these subjects.
+   - **Mathematics and Reasoning: pass over exact duplicate stems** (skip them
+     without extra review). Near-duplicates that differ in numbers or wording
+     are kept.
    - **GK: duplicates must be verified and filtered out.** Remove exact and
      near-duplicate (same fact, reworded) questions.
    - Assam History and English: skip exact duplicate stems.

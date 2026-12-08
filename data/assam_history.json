@@ -14847,5 +14847,1905 @@
     },
     "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
     "verified": true
+  },
+  {
+    "id": "MATH-000301",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 2.75̄ + 3.84̄ (where 75 and 84 are repeating)?",
+      "as": "2.75̄ + 3.84̄ ৰ মান কিমান (য'ত 75 আৰু 84 পুনৰাবৃত্তি হৈছে)?"
+    },
+    "options": {
+      "en": [
+        "6.60̄ (repeating 60)",
+        "6.59̄",
+        "5.59̄",
+        "5.159̄"
+      ],
+      "as": [
+        "6.60̄ (পুনৰাবৃত্ত 60)",
+        "6.59̄",
+        "5.59̄",
+        "5.159̄"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Write the repeating decimals in expanded form: 2.75̄ = 2.757575... and 3.84̄ = 3.848484.... Adding them column by column gives 6.606060..., which is written as 6.60̄ (with 60 repeating). Equivalently, 2 + 75/99 + 3 + 84/99 = 5 + 159/99 = 6 + 60/99 = 6.60̄.",
+      "as": "পুনৰাবৃত্ত দশমিক দুটা বিস্তাৰিত ৰূপত লিখিলে 2.757575... আৰু 3.848484... পোৱা যায়। দুয়োটা যোগ কৰিলে 6.606060... পোৱা যায়, যাক 6.60̄ হিচাপে লিখা হয়। ভগ্নাংশৰ সহায়ত কৰিলেও 5 + 159/99 = 6 + 60/99 = 6.60̄ পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000302",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 1.47̄ (with 47 repeating)?",
+      "as": "1.47̄ ৰ মান কিমান (47 পুনৰাবৃত্ত)?"
+    },
+    "options": {
+      "en": [
+        "147/99",
+        "146/99",
+        "146/90",
+        "147/100"
+      ],
+      "as": [
+        "147/99",
+        "146/99",
+        "146/90",
+        "147/100"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Separate the whole-number part and the repeating decimal part: 1.47̄ = 1 + 0.47̄. Since two digits repeat immediately after the decimal point, 0.47̄ = 47/99. Adding 1 + 47/99 gives (99 + 47)/99 = 146/99.",
+      "as": "সংখ্যাটোৰ পূৰ্ণ অংশ আৰু পুনৰাবৃত্ত অংশ পৃথক কৰিলে 1.47̄ = 1 + 0.47̄ পোৱা যায়। দশমিকৰ পিছত দুটা অংক পুনৰাবৃত্ত হোৱা বাবে 0.47̄ = 47/99 হ'ব। এতিয়া যোগ কৰিলে 1 + 47/99 = (99 + 47)/99 = 146/99 পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000303",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 0.67̄ + 0.584̄ + 0.354̄ (repeating 67, 84, and 4 respectively)?",
+      "as": "0.67̄ + 0.584̄ + 0.354̄ ৰ মান কিমান (ক্ৰমে 67, 84 আৰু 4 পুনৰাবৃত্ত)?"
+    },
+    "options": {
+      "en": [
+        "1.61̄",
+        "1.616",
+        "1.6160̄ (repeating 160)",
+        "1.6160̄ (repeating 60)"
+      ],
+      "as": [
+        "1.61̄",
+        "1.616",
+        "1.6160̄ (পুনৰাবৃত্ত 160)",
+        "1.6160̄ (পুনৰাবৃত্ত 60)"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Expand each decimal to eight decimal places: 0.67676767..., 0.58484848..., and 0.35444444.... Adding all three numbers together gives 1.61606060..., where the block '60' repeats indefinitely after 1.61. Therefore, the sum is 1.6160̄. Here the block 84 repeats in the second term, while only the digit 4 repeats in the third term, so each is converted with the matching number of nines.",
+      "as": "প্ৰতিটো দশমিক সংখ্যা বিস্তাৰিত কৰি লিখিলে 0.67676767..., 0.58484848... আৰু 0.35444444... পোৱা যায়। এই তিনিওটা সংখ্যা যোগ কৰিলে 1.61606060... পোৱা যায়, য'ত 1.61 ৰ পিছত '60' বাৰে বাৰে আহিছে। গতিকে শুদ্ধ উত্তৰ 1.6160̄। ইয়াত দ্বিতীয় পদত 84 ব্লক আৰু তৃতীয় পদত কেৱল 4 পুনৰাবৃত্তি হয়, সেয়ে প্ৰতিটোৰ বাবে উপযুক্ত সংখ্যক ৯ হৰত লোৱা হয়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000304",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 0.136̄ (with 36 repeating)?",
+      "as": "0.136̄ (36 পুনৰাবৃত্ত) ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "3/20",
+        "3/22",
+        "136/990",
+        "136/1000"
+      ],
+      "as": [
+        "3/20",
+        "3/22",
+        "136/990",
+        "136/1000"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For a mixed repeating decimal, subtract the non-repeating digit from the full digits after the decimal point and divide by 9s for repeating digits followed by 0s for non-repeating digits: (136 − 1)/990 = 135/990. Dividing numerator and denominator by 45 gives 3/22.",
+      "as": "মিশ্ৰ পুনৰাবৃত্ত দশমিকক ভগ্নাংশলৈ নিবলৈ দশমিকৰ পিছৰ মুঠ সংখ্যাৰ পৰা পুনৰাবৃত্ত নোহোৱা অংকটো বিয়োগ কৰি ৯ আৰু ০ ৰে হৰণ কৰিব লাগিব: (136 − 1)/990 = 135/990। এতিয়া ৪৫ ৰে সৰল কৰিলে 3/22 পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000305",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 0.09̄ × 7.3̄ (with 09 and 3 repeating)?",
+      "as": "0.09̄ × 7.3̄ ৰ মান কিমান (09 আৰু 3 পুনৰাবৃত্ত)?"
+    },
+    "options": {
+      "en": [
+        "0.6̄",
+        "0.67̄",
+        ".06̄",
+        "7.39̄"
+      ],
+      "as": [
+        "0.6̄",
+        "0.67̄",
+        ".06̄",
+        "7.39̄"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Convert both repeating decimals into fractions: 0.09̄ = 9/99 = 1/11, and 7.3̄ = 7 + 3/9 = 7 + 1/3 = 22/3. Multiplying these fractions gives (1/11) × (22/3) = 2/3, which equals 0.666... = 0.6̄.",
+      "as": "দুয়োটা পুনৰাবৃত্ত দশমিকক ভগ্নাংশলৈ পৰিৱৰ্তন কৰিলে 0.09̄ = 9/99 = 1/11 আৰু 7.3̄ = 7 + 3/9 = 22/3 পোৱা যায়। এতিয়া দুয়োটা পূৰণ কৰিলে (1/11) × (22/3) = 2/3 = 0.666... অৰ্থাৎ 0.6̄ পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000306",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 2.34̄ + 3.67̄ − 4.854̄ (repeating 34, 7, and 54 respectively)?",
+      "as": "2.34̄ + 3.67̄ − 4.854̄ ৰ মান কিমান (ক্ৰমে 34, 7 আৰু 54 পুনৰাবৃত্ত)?"
+    },
+    "options": {
+      "en": [
+        "1.16̄ (repeating 16)",
+        "1.6̄",
+        "1.16̄ (repeating 6)",
+        "1.66̄"
+      ],
+      "as": [
+        "1.16̄ (পুনৰাবৃত্ত 16)",
+        "1.6̄",
+        "1.16̄ (পুনৰাবৃত্ত 6)",
+        "1.66̄"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Write each number in expanded decimal form: 2.34343434... + 3.67777777... = 6.02121211.... Subtracting 4.85454545... from 6.02121212... yields 1.1666666..., in which the digit 6 repeats endlessly. Thus, the value is 1.16̄ (with bar over 6). Converting each term to a fraction before adding keeps the subtraction exact.",
+      "as": "প্ৰতিটো সংখ্যা বিস্তাৰিত কৰি লিখিলে 2.34343434... + 3.67777777... = 6.02121212... পোৱা যায়। ইয়াৰ পৰা 4.85454545... বিয়োগ কৰিলে 1.1666666... পোৱা যায়, য'ত ৬ অংকটো বাৰে বাৰে আহিছে। গতিকে শুদ্ধ উত্তৰ 1.16̄ (৬ ৰ ওপৰত বাৰ)। প্ৰতিটো পদ প্ৰথমে ভগ্নাংশলৈ ৰূপান্তৰ কৰিলে বিয়োগফল সঠিক থাকে।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000307",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 8.467̄ − 5.843̄ (with 467 and 843 repeating)?",
+      "as": "8.467̄ − 5.843̄ ৰ মান কি হ'ব (467 আৰু 843 পুনৰাবৃত্ত)?"
+    },
+    "options": {
+      "en": [
+        "2.624̄",
+        "2.623̄",
+        "2.62̄",
+        "2.6̄"
+      ],
+      "as": [
+        "2.624̄",
+        "2.623̄",
+        "2.62̄",
+        "2.6̄"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Expand both repeating decimals: 8.467̄ = 8.467467467... and 5.843̄ = 5.843843843.... Subtracting the second from the first gives 2.623623623..., where the three-digit block '623' repeats continuously. Hence, the answer is 2.623̄. Each repeating block has three digits, so both denominators are 999.",
+      "as": "দুয়োটা সংখ্যা বিস্তাৰিত কৰি লিখিলে 8.467467467... আৰু 5.843843843... পোৱা যায়। প্ৰথমটোৰ পৰা দ্বিতীয়টো বিয়োগ কৰিলে 2.623623623... পোৱা যায়, য'ত '623' গোটটো পুনৰাবৃত্তি হৈ আছে। গতিকে শুদ্ধ উত্তৰ 2.623̄। প্ৰতিটো পুনৰাবৃত্ত ব্লকত তিনিটা অংক আছে, সেয়ে দুয়োটাৰে হৰ ৯৯৯ হয়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000308",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 5.4̄ ÷ 3.8̄?",
+      "as": "5.4̄ ÷ 3.8̄ ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "1 2/3",
+        "1 8/19",
+        "1.16̄",
+        "1 2/5"
+      ],
+      "as": [
+        "1 2/3",
+        "1 8/19",
+        "1.16̄",
+        "1 2/5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Convert both repeating decimals to improper fractions: 5.4̄ = 5 + 4/9 = 49/9, and 3.8̄ = 3 + 8/9 = 35/9. Dividing the first fraction by the second gives (49/9) ÷ (35/9) = 49/35 = 7/5 = 1 2/5.",
+      "as": "দুয়োটা পুনৰাবৃত্ত দশমিকক ভগ্নাংশত লিখিলে 5.4̄ = 5 + 4/9 = 49/9 আৰু 3.8̄ = 3 + 8/9 = 35/9 পোৱা যায়। এতিয়া হৰণ কৰিলে (49/9) ÷ (35/9) = 49/35 = 7/5 = 1 2/5 পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000309",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 4̄.83 + 6̄.74 (with bar before decimal)?",
+      "as": "4̄.83 + 6̄.74 ৰ মান কি হ'ব (দশমিকৰ আগৰ অংকত বাৰ)?"
+    },
+    "options": {
+      "en": [
+        "10̄.157",
+        "9̄.57",
+        "1 1/9",
+        "11.57"
+      ],
+      "as": [
+        "10̄.157",
+        "9̄.57",
+        "1 1/9",
+        "11.57"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A bar over the digit before the decimal point indicates a negative integer part with a positive decimal part: 4̄.83 = −4 + 0.83 and 6̄.74 = −6 + 0.74. Adding gives (−4 − 6) + (0.83 + 0.74) = −10 + 1.57 = −9 + 0.57 = 9̄.57.",
+      "as": "দশমিকৰ আগৰ অংকত বাৰ থাকিলে পূৰ্ণ অংশ ঋণাত্মক আৰু দশমিক অংশ ধনাত্মক হয়। সেয়েহে (−4 + 0.83) + (−6 + 0.74) = −10 + 1.57 = −9 + 0.57, যাক 9̄.57 বুলি লিখা হয়। অৰ্থাৎ দশমিকৰ আগৰ বাৰে পূৰ্ণসংখ্যা ঋণাত্মক বুজায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000310",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 9̄.67 + 4̄.856 (with bar before decimal)?",
+      "as": "9̄.67 + 4̄.856 ৰ মান কি হ'ব (দশমিকৰ আগৰ অংকত বাৰ)?"
+    },
+    "options": {
+      "en": [
+        "12̄.526",
+        "13̄.1526",
+        "13̄.923",
+        "13̄.1523"
+      ],
+      "as": [
+        "12̄.526",
+        "13̄.1526",
+        "13̄.923",
+        "13̄.1523"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since the bar is on the integer part, 9̄.67 = −9 + 0.67 and 4̄.856 = −4 + 0.856. Adding the integer parts and decimal parts separately gives (−9 − 4) + (0.67 + 0.856) = −13 + 1.526 = −12 + 0.526 = 12̄.526.",
+      "as": "ইয়াত 9̄.67 = −9 + 0.67 আৰু 4̄.856 = −4 + 0.856। পূৰ্ণ অংশ আৰু দশমিক অংশ পৃথকে যোগ কৰিলে (−9 − 4) + (0.67 + 0.856) = −13 + 1.526 = −12 + 0.526 = 12̄.526 পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000311",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 2.17̄ × 1.62̄ (with 17 and 2 repeating)?",
+      "as": "2.17̄ × 1.62̄ ৰ মান কিমান (17 আৰু 2 পুনৰাবৃত্ত)?"
+    },
+    "options": {
+      "en": [
+        "2.6217",
+        "3.79̄",
+        "3.523",
+        "3.639̄"
+      ],
+      "as": [
+        "2.6217",
+        "3.79̄",
+        "3.523",
+        "3.639̄"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Convert both numbers to fractions: 2.17̄ = 2 + 17/99 = 215/99, and 1.62̄ = 1 + (62 − 6)/90 = 1 + 56/90 = 146/90. Multiplying them gives (215/99) × (146/90) = 31390/8910 = 3 466/891 ≈ 3.523.",
+      "as": "দুয়োটা সংখ্যাক ভগ্নাংশলৈ নিলে 2.17̄ = 2 + 17/99 = 215/99 আৰু 1.62̄ = 1 + (62 − 6)/90 = 146/90 পোৱা যায়। পূৰণ কৰিলে (215/99) × (146/90) = 31390/8910 ≈ 3.523 পোৱা যায়। সেয়ে শুদ্ধ উত্তৰ 3.523।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000312",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is the largest number?",
+      "as": "তলত দিয়া সংখ্যাবোৰৰ ভিতৰত আটাইতকৈ ডাঙৰ সংখ্যা কোনটো?"
+    },
+    "options": {
+      "en": [
+        "0.9",
+        "0.9̄",
+        "0.09̄ (with 9 repeating)",
+        "0.09̄ (with 09 repeating)"
+      ],
+      "as": [
+        "0.9",
+        "0.9̄",
+        "0.09̄ (9 পুনৰাবৃত্ত)",
+        "0.09̄ (09 পুনৰাবৃত্ত)"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Evaluate each option: 0.9 = 0.900..., 0.9̄ = 9/9 = 1, 0.09̄ (with 9 repeating) = 9/90 = 0.10, and 0.09̄ (with 09 repeating) = 9/99 = 1/11 ≈ 0.0909.... Clearly, 0.9̄ = 1 is the largest.",
+      "as": "বিকল্পসমূহৰ মান উলিয়ালে: 0.9 = 0.90, 0.9̄ = 9/9 = 1, 0.09̄ (9 পুনৰাবৃত্ত) = 9/90 = 0.10, আৰু 0.09̄ (09 পুনৰাবৃত্ত) = 9/99 = 0.0909...। স্পষ্টভাৱে 0.9̄ = 1 আটাইতকৈ ডাঙৰ সংখ্যা। গতিকে 0.9̄ আটাইতকৈ ডাঙৰ সংখ্যা।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000313",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is (0.11̄ + 0.22̄) × 3 equal to?",
+      "as": "(0.11̄ + 0.22̄) × 3 কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "1.9̄",
+        "1",
+        "0.3̄"
+      ],
+      "as": [
+        "3",
+        "1.9̄",
+        "1",
+        "0.3̄"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Add the two repeating decimals: 0.1111... + 0.2222... = 0.3333... = 0.3̄ = 3/9 = 1/3. Now multiply by 3: (1/3) × 3 = 1. Alternatively, (11/99 + 22/99) × 3 = (33/99) × 3 = 1.",
+      "as": "প্ৰথমে বন্ধনীৰ ভিতৰৰ সংখ্যা দুটা যোগ কৰিলে 0.1111... + 0.2222... = 0.3333... = 33/99 = 1/3 পোৱা যায়। এতিয়া ইয়াক ৩ ৰে পূৰণ কৰিলে (1/3) × 3 = 1 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 1।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000314",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 0.111..... = 1/9, then 0.444..... will be equal to what?",
+      "as": "যদি 0.111..... = 1/9 হয়, তেন্তে 0.444..... কাৰ সমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/90",
+        "2/45",
+        "1/99",
+        "4/9"
+      ],
+      "as": [
+        "1/90",
+        "2/45",
+        "1/99",
+        "4/9"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Notice that 0.444..... is simply 4 times 0.111....., because 4 × 0.111..... = 0.444...... Substituting 0.111..... = 1/9 into this gives 4 × (1/9) = 4/9. Therefore, 0.444..... equals 4/9. The repeating digit 4 is written over a single 9, which gives 4/9.",
+      "as": "ইয়াত 0.444..... সংখ্যাটো 0.111..... ৰ চাৰিগুণ, অৰ্থাৎ 0.444..... = 4 × (0.111.....)। যিহেতু 0.111..... = 1/9 দিয়া আছে, গতিকে 4 × (1/9) = 4/9 পোৱা যায়। সেয়েহে শুদ্ধ উত্তৰ 4/9। পুনৰাবৃত্ত অংক 4 ক এটা ৯ ৰ ওপৰত লিখিলে 4/9 পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000315",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 1.2̄ × 0.03̄ (with 2 and 03 repeating)?",
+      "as": "1.2̄ × 0.03̄ ৰ মান কিমান (2 আৰু 03 পুনৰাবৃত্ত)?"
+    },
+    "options": {
+      "en": [
+        "0.04̄",
+        "0.036",
+        "1.13̄",
+        "0.037̄"
+      ],
+      "as": [
+        "0.04̄",
+        "0.036",
+        "1.13̄",
+        "0.037̄"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Convert both repeating decimals to fractions: 1.2̄ = 1 + 2/9 = 11/9, and 0.03̄ = 3/99 = 1/33. Multiplying them gives (11/9) × (1/33) = 1/27. Dividing 1 by 27 gives 0.037037... = 0.037̄.",
+      "as": "দুয়োটা সংখ্যাক ভগ্নাংশত লিখিলে 1.2̄ = 1 + 2/9 = 11/9 আৰু 0.03̄ = 3/99 = 1/33 হয়। এতিয়া দুয়োটা পূৰণ কৰিলে (11/9) × (1/33) = 1/27 পোৱা যায়, যাৰ দশমিক মান 0.037037... = 0.037̄।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000316",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is [(5.88̄ − 4.58̄) − (0.64̄ + 0.36̄)] equal to?",
+      "as": "[(5.88̄ − 4.58̄) − (0.64̄ + 0.36̄)] কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "1.01̄",
+        "1.30̄",
+        "1.19̄",
+        "0.29̄"
+      ],
+      "as": [
+        "1.01̄",
+        "1.30̄",
+        "1.19̄",
+        "0.29̄"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Evaluate the two brackets: 5.8888... − 4.5858... = 1.3030..., and 0.6464... + 0.3636... = 1.0101.... Subtracting the second result from the first gives 1.303030... − 1.010101... = 0.292929... = 0.29̄. Evaluate both brackets separately before the final subtraction.",
+      "as": "প্ৰথম বন্ধনীত 5.8888... − 4.5858... = 1.3030... আৰু দ্বিতীয় বন্ধনীত 0.6464... + 0.3636... = 1.0101... পোৱা যায়। এতিয়া 1.303030... ৰ পৰা 1.010101... বিয়োগ কৰিলে 0.292929... = 0.29̄ পোৱা যায়। শেষৰ বিয়োগৰ আগতে দুয়োটা বন্ধনী পৃথকে গণনা কৰা হয়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000317",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the form p/q, what is the number 0.121212..... equal to?",
+      "as": "p/q আকাৰত 0.121212..... সংখ্যাটো কাৰ সমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4/11",
+        "2/11",
+        "4/33",
+        "2/33"
+      ],
+      "as": [
+        "4/11",
+        "2/11",
+        "4/33",
+        "2/33"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The decimal 0.121212... can be written as 0.12̄ because the two-digit block '12' repeats indefinitely. Converting to a fraction, place 12 over two 9s: 12/99. Dividing both numerator and denominator by 3 gives 4/33. The block 12 repeats, so the denominator is 99.",
+      "as": "0.121212... সংখ্যাটোক 0.12̄ বুলি লিখিব পাৰি কাৰণ ইয়াত দুটা অংক '12' পুনৰাবৃত্তি হৈ আছে। ইয়াক ভগ্নাংশলৈ নিলে 12/99 পোৱা যায়, যাক ৩ ৰে সৰল কৰিলে 4/33 পোৱা যায়। 12 ৰ পুনৰাবৃত্তি হৈছে, সেয়ে হৰ ৯৯ হয় আৰু ভগ্নাংশটো 4/33 লৈ সৰল হয়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000318",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 0.001̄ (with 001 repeating) equal to?",
+      "as": "0.001̄ (001 পুনৰাবৃত্ত) কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "1/1000",
+        "1/999",
+        "1/99",
+        "1/9"
+      ],
+      "as": [
+        "1/1000",
+        "1/999",
+        "1/99",
+        "1/9"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Here, all three digits '001' after the decimal point repeat indefinitely (0.001001001...). To convert a pure repeating decimal with three repeating digits into a fraction, place the repeating number 1 over three 9s, giving 1/999.",
+      "as": "ইয়াত দশমিকৰ পিছৰ তিনিওটা অংক '001' বাৰে বাৰে পুনৰাবৃত্তি হৈ আছে। তিনিটা অংক পুনৰাবৃত্তি হোৱা বাবে ভগ্নাংশত লবত ১ আৰু হৰত তিনিটা ৯ বহিব, অৰ্থাৎ ইয়াৰ মান হ'ব 1/999। 001 ৰ পুনৰাবৃত্তিৰ বাবে হৰত তিনিটা ৯, অৰ্থাৎ ৯৯৯ লিখা হয়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000319",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 0.3333......... when converted into a simple fraction?",
+      "as": "0.3333......... ক সাধাৰণ ভগ্নাংশলৈ পৰিৱৰ্তন কৰিলে মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "1/3",
+        "2/3",
+        "3/8"
+      ],
+      "as": [
+        "3",
+        "1/3",
+        "2/3",
+        "3/8"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let x = 0.3333.... Multiplying both sides by 10 gives 10x = 3.3333.... Subtracting the first equation from the second gives 9x = 3, so x = 3/9 = 1/3. Thus, 0.3333... equals 1/3. Dividing 3 by 9 gives 1/3.",
+      "as": "ধৰা হ'ল x = 0.3333....। দুয়োফালে ১০ ৰে পূৰণ কৰিলে 10x = 3.3333.... হয়। এতিয়া 10x − x = 3 অৰ্থাৎ 9x = 3, গতিকে x = 3/9 = 1/3। সেয়েহে শুদ্ধ উত্তৰ 1/3। 3 ক 9 ৰে হৰণ কৰিলে 1/3 পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000320",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 0.3251̄ (with 3251 repeating) as a simple fraction?",
+      "as": "0.3251̄ (3251 পুনৰাবৃত্ত) ৰ সাধাৰণ ভগ্নাংশত মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3251/999",
+        "3251/9900",
+        "3251/9999",
+        "3521/9999"
+      ],
+      "as": [
+        "3251/999",
+        "3251/9900",
+        "3251/9999",
+        "3521/9999"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since all four digits '3251' after the decimal point are under the repeating bar, convert it to a fraction by placing 3251 in the numerator and four 9s (9999) in the denominator, giving 3251/9999. The four-digit block 3251 is written over four nines.",
+      "as": "দশমিকৰ পিছৰ চাৰিওটা অংক 3251 পুনৰাবৃত্তি হোৱা বাবে সাধাৰণ ভগ্নাংশত লিখোঁতে লবত 3251 আৰু হৰত চাৰিটা ৯ (9999) বহিব। গতিকে ইয়াৰ মান হ'ব 3251/9999। চাৰিটা অংকৰ 3251 ব্লকটো চাৰিটা ৯ ৰ ওপৰত লিখা হয়, সেয়ে 3251/9999 পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000321",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 0.18̄ (with 8 repeating) as a simple fraction?",
+      "as": "0.18̄ (8 পুনৰাবৃত্ত) ৰ সাধাৰণ ভগ্নাংশত মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "18/99",
+        "18/90",
+        "17/99",
+        "17/90"
+      ],
+      "as": [
+        "18/99",
+        "18/90",
+        "17/99",
+        "17/90"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In 0.18̄, only the digit 8 repeats while 1 does not. Subtract the non-repeating digit 1 from 18 for the numerator (18 − 1 = 17), and place one 9 followed by one 0 in the denominator (90), giving 17/90.",
+      "as": "0.18̄ ত কেৱল ৮ অংকটোহে পুনৰাবৃত্তি হৈছে আৰু ১ হোৱা নাই। ভগ্নাংশলৈ নিবলৈ (18 − 1)/90 কৰিব লাগিব, য'ৰ পৰা 17/90 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 17/90। 0.18̄ ত কেৱল 8 পুনৰাবৃত্তি হয়, সেয়ে (18−1)/90 = 17/90 হয়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000322",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 0.576̄ (with 6 repeating) as a simple fraction?",
+      "as": "0.576̄ (6 পুনৰাবৃত্ত) ৰ সাধাৰণ ভগ্নাংশত মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "173/900",
+        "173/30",
+        "173/300",
+        "137/300"
+      ],
+      "as": [
+        "173/900",
+        "173/30",
+        "173/300",
+        "137/300"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Here, 6 repeats while 57 does not. Subtract the non-repeating part from the whole decimal digits: 576 − 57 = 519. Place this over one 9 and two 0s (900): 519/900. Dividing numerator and denominator by 3 gives 173/300.",
+      "as": "ইয়াত কেৱল ৬ পুনৰাবৃত্তি হৈছে আৰু ৫৭ হোৱা নাই। গতিকে ভগ্নাংশ হ'ব (576 − 57)/900 = 519/900। এতিয়া লব আৰু হৰক ৩ ৰে ভাগ কৰি সৰল কৰিলে 173/300 পোৱা যায়। ইয়াত কেৱল 6 পুনৰাবৃত্তি হয়, সেয়ে (576−57)/900 = 173/300 পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000323",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 3.0072̄ (with 72 repeating) as a simple fraction?",
+      "as": "3.0072̄ (72 পুনৰাবৃত্ত) ৰ সাধাৰণ ভগ্নাংশত মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3 2/25",
+        "3 2/275",
+        "2 3/275",
+        "3 4/275"
+      ],
+      "as": [
+        "3 2/25",
+        "3 2/275",
+        "2 3/275",
+        "3 4/275"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Separate the integer 3 from 0.0072̄. In 0.0072̄, two digits (72) repeat and two digits (00) do not, so 0.0072̄ = 72/9900. Dividing 72 and 9900 by 36 gives 2/275. Thus, 3.0072̄ = 3 2/275.",
+      "as": "ইয়াত ৩ পূৰ্ণ সংখ্যাটো পৃথক কৰিলে 0.0072̄ থাকে, য'ত দুটা অংক (72) পুনৰাবৃত্ত আৰু দুটা (00) অপুনৰাবৃত্ত। গতিকে 0.0072̄ = 72/9900 = 2/275। সেয়েহে মুঠ মান হ'ব 3 2/275। 72 ৰ পুনৰাবৃত্তিৰ বাবে হৰ 9900 হয়, আৰু 72/9900 = 2/275 লৈ সৰল হয়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000324",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 2.136̄ (with 36 repeating)?",
+      "as": "2.136̄ ৰ মান কিমান (36 পুনৰাবৃত্ত)?"
+    },
+    "options": {
+      "en": [
+        "47/220",
+        "68/495",
+        "2 11/27",
+        "2 3/22"
+      ],
+      "as": [
+        "47/220",
+        "68/495",
+        "2 11/27",
+        "2 3/22"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Keep the integer 2 separate and convert 0.136̄: subtract the non-repeating digit 1 from 136 to get 135, and divide by 990 (two 9s for '36' and one 0 for '1'). Simplifying 135/990 by dividing by 45 gives 3/22, so the answer is 2 3/22.",
+      "as": "পূৰ্ণ সংখ্যা ২ পৃথক কৰি 0.136̄ ক ভগ্নাংশলৈ নিলে (136 − 1)/990 = 135/990 পোৱা যায়। এতিয়া লব আৰু হৰক ৪৫ ৰে ভাগ কৰিলে 3/22 পোৱা যায়। গতিকে মুঠ মান হ'ব 2 3/22। গতিকে শুদ্ধ ফল 47/22।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000325",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "1.4̄ = ?",
+      "as": "1.4̄ = ?"
+    },
+    "options": {
+      "en": [
+        "14/10",
+        "14/9",
+        "14/90",
+        "13/9"
+      ],
+      "as": [
+        "14/10",
+        "14/9",
+        "14/90",
+        "13/9"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Break 1.4̄ into its integer and repeating decimal parts: 1.4̄ = 1 + 0.4̄. Since a single digit 4 repeats after the decimal point, 0.4̄ = 4/9. Adding 1 + 4/9 gives (9 + 4)/9 = 13/9.",
+      "as": "1.4̄ ক পূৰ্ণ সংখ্যা আৰু দশমিক অংশত ভাগ কৰিলে 1 + 0.4̄ পোৱা যায়। যিহেতু ৪ অংকটো বাৰে বাৰে পুনৰাবৃত্তি হৈছে, সেয়েহে 0.4̄ = 4/9 হ'ব। এতিয়া 1 + 4/9 = (9 + 4)/9 = 13/9।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000326",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is (0.63̄ + 0.37̄) (with 63 and 37 repeating)?",
+      "as": "(0.63̄ + 0.37̄) ৰ মান কিমান (63 আৰু 37 পুনৰাবৃত্ত)?"
+    },
+    "options": {
+      "en": [
+        "1.01",
+        "0.101̄",
+        "1.01̄",
+        "1.001̄"
+      ],
+      "as": [
+        "1.01",
+        "0.101̄",
+        "1.01̄",
+        "1.001̄"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Write both repeating decimals in expanded form: 0.636363... and 0.373737.... Adding them gives 1.010101..., where '01' repeats endlessly. Alternatively, 63/99 + 37/99 = 100/99 = 1 + 1/99 = 1.01̄. Each two-digit block is written over 99, and the sum simplifies to 1.01̄.",
+      "as": "দুয়োটা সংখ্যা বিস্তাৰিত কৰি লিখিলে 0.636363... + 0.373737... = 1.010101... পোৱা যায়, য'ত '01' পুনৰাবৃত্তি হৈ আছে। ভগ্নাংশৰে কৰিলেও 63/99 + 37/99 = 100/99 = 1 + 1/99 = 1.01̄ পোৱা যায়। প্ৰতিটো দুঅংকীয় ব্লক ৯৯ ৰ ওপৰত লিখি যোগ কৰিলে 1.01̄ পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000327",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "0.477777........ is equal to which simple fraction?",
+      "as": "0.477777........ কোনটো সাধাৰণ ভগ্নাংশৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "477/1000",
+        "477/100",
+        "437/100",
+        "43/90"
+      ],
+      "as": [
+        "477/1000",
+        "477/100",
+        "437/100",
+        "43/90"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The decimal 0.477777... can be written as 0.47̄, where 7 repeats and 4 does not. Subtract the non-repeating digit 4 from 47 for the numerator (47 − 4 = 43), and divide by 90, giving 43/90.",
+      "as": "0.477777... সংখ্যাটোক 0.47̄ বুলি লিখিব পাৰি, য'ত ৭ পুনৰাবৃত্ত আৰু ৪ অপুনৰাবৃত্ত। ইয়াক ভগ্নাংশলৈ নিলে (47 − 4)/90 = 43/90 পোৱা যায়। গতিকে এই প্ৰশ্নটোৰ শুদ্ধ উত্তৰ হৈছে 43/90। কেৱল 7 পুনৰাবৃত্তি হয়, সেয়ে (477−47)/900 = 43/90 পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000328",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 2.47̄ + 3.53̄ + 0.05̄ (with 47, 53, and 05 repeating)?",
+      "as": "2.47̄ + 3.53̄ + 0.05̄ ৰ মান কিমান (47, 53 আৰু 05 পুনৰাবৃত্ত)?"
+    },
+    "options": {
+      "en": [
+        "6.06",
+        "6.06̄",
+        "0.06̄",
+        "5.06̄"
+      ],
+      "as": [
+        "6.06",
+        "6.06̄",
+        "0.06̄",
+        "5.06̄"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Expand each repeating decimal: 2.474747... + 3.535353... + 0.050505... = 6.060606.... Alternatively, using fractions: 2 + 47/99 + 3 + 53/99 + 5/99 = 5 + 105/99 = 6 + 6/99 = 6.06̄. Each pair of digits repeats over 99, giving 6.06̄.",
+      "as": "বিস্তাৰিত কৰি যোগ কৰিলে 2.474747... + 3.535353... + 0.050505... = 6.060606... পোৱা যায়। ভগ্নাংশৰ সহায়ত কৰিলেও 5 + 105/99 = 6 + 6/99 = 6.06̄ পোৱা যায়। প্ৰতিটো দুঅংকীয় ব্লক ৯৯ ৰ ওপৰত লিখি যোগ কৰিলে 6.06̄ পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000329",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a terminating decimal number?",
+      "as": "তলৰ কোনটো সসীম দশমিক সংখ্যা?"
+    },
+    "options": {
+      "en": [
+        "639/250",
+        "80/70",
+        "105/77",
+        "−40/65"
+      ],
+      "as": [
+        "639/250",
+        "80/70",
+        "105/77",
+        "−40/65"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A fraction in lowest terms has a terminating decimal only if its denominator has no prime factors other than 2 and 5. In 639/250, 250 = 2 × 5³, so it terminates (639/250 = 2.556). The other denominators contain 7 or 13.",
+      "as": "কোনো ভগ্নাংশৰ হৰৰ মৌলিক উৎপাদক কেৱল ২ আৰু ৫ হ'লেহে ইয়াৰ দশমিক ৰূপ সসীম হয়। ইয়াত 639/250 ৰ হৰ 250 = 2 × 5³ (য'ত কেৱল ২ আৰু ৫ আছে), আৰু মান হ'ল 2.556। বাকীকেইটাৰ হৰত ৭ বা ১৩ আছে।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000330",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 17.83̄ + 0.007̄ + 310.0202̄ (with 83, 7, and 02 repeating)?",
+      "as": "17.83̄ + 0.007̄ + 310.0202̄ ৰ মান কিমান (পুনৰাবৃত্ত 83, 7 আৰু শেষৰ 2)?"
+    },
+    "options": {
+      "en": [
+        "327.86638̄ (repeating 638)",
+        "327.8663̄ (repeating 63)",
+        "326.86639",
+        "326.86638̄ (repeating 638)"
+      ],
+      "as": [
+        "327.86638̄ (পুনৰাবৃত্ত 638)",
+        "327.8663̄ (পুনৰাবৃত্ত 63)",
+        "326.86639",
+        "326.86638̄ (পুনৰাবৃত্ত 638)"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Write each number in expanded form: 17.83̄ = 17.838383..., 0.007̄ = 0.007777... and 310.0202̄ = 310.020202.... Adding them gives 327.86636363..., where the block 63 repeats after 327.86. Hence the sum is 327.8663̄, that is 327.86636363... with 63 repeating.",
+      "as": "প্ৰতিটো সংখ্যা বিস্তাৰিত ৰূপত লিখিলে 17.83̄ = 17.838383..., 0.007̄ = 0.007777... আৰু 310.0202̄ = 310.020202... পোৱা যায়। এইবোৰ যোগ কৰিলে 327.86636363... পোৱা যায়, য'ত 327.86 ৰ পিছত 63 পুনৰাবৃত্তি হয়। সেয়ে যোগফল 327.8663̄, অৰ্থাৎ 327.86636363... য'ত 63 পুনৰাবৃত্তি হয়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000331",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 3.3̄ + 3̄.3 + 3̄.3̄ + 3.3?",
+      "as": "3.3̄ + 3̄.3 + 3̄.3̄ + 3.3 ৰ মান কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1.26̄",
+        "1.26",
+        "1.26 (no bar)",
+        "1̄.26"
+      ],
+      "as": [
+        "1.26̄",
+        "1.26",
+        "1.26 (বাৰ অবিহনে)",
+        "1̄.26"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Interpret each term: 3.3̄ = 3 + 3/9, 3̄.3 = −3 + 3/10, 3̄.3̄ = −3 + 3/9, and 3.3 = 3 + 3/10. Summing them cancels the 3s and −3s, leaving 1/3 + 3/10 + 1/3 + 3/10 = 38/30 = 1.2666... = 1.26̄.",
+      "as": "প্ৰতিটো পদ ভাঙি লিখিলে (3 + 3/9) + (−3 + 3/10) + (−3 + 3/9) + (3 + 3/10) পোৱা যায়। ধনাত্মক ৩ আৰু ঋণাত্মক ৩ কটা গৈ 1/3 + 3/10 + 1/3 + 3/10 = 38/30 = 1.2666... = 1.26̄ থাকে।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000332",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 2.4̄ + 2̄.4?",
+      "as": "2.4̄ + 2̄.4 ৰ মান কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        ".84̄ (repeating 84)",
+        ".84̄ (repeating 4)",
+        ".8",
+        ".8̄"
+      ],
+      "as": [
+        ".84̄ (পুনৰাবৃত্ত 84)",
+        ".84̄ (পুনৰাবৃত্ত 4)",
+        ".8",
+        ".8̄"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rewrite each term: 2.4̄ = 2 + 4/9, and 2̄.4 = −2 + 4/10. Adding them cancels 2 and −2, leaving 4/9 + 4/10 = (40 + 36)/90 = 76/90 = 0.8444... = 0.84̄ (with 4 repeating).",
+      "as": "ইয়াত 2.4̄ = 2 + 4/9 আৰু 2̄.4 = −2 + 4/10। দুয়োটা যোগ কৰিলে ২ আৰু −২ কটা যায় আৰু 4/9 + 4/10 = (40 + 36)/90 = 76/90 = 0.8444... = .84̄ (৪ ৰ ওপৰত বাৰ) থাকে।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000333",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 2̄.58 + 3̄.72?",
+      "as": "2̄.58 + 3̄.72 ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "5̄.130",
+        "4.3",
+        "4̄.30",
+        "6.30"
+      ],
+      "as": [
+        "5̄.130",
+        "4.3",
+        "4̄.30",
+        "6.30"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Here the bar is over the integer digits before the decimal point, so 2̄.58 = −2 + 0.58 and 3̄.72 = −3 + 0.72. Adding gives (−2 − 3) + (0.58 + 0.72) = −5 + 1.30 = −4 + 0.30 = 4̄.30.",
+      "as": "দশমিকৰ আগত বাৰ থকা বাবে 2̄.58 = −2 + 0.58 আৰু 3̄.72 = −3 + 0.72 হ'ব। দুয়োটা যোগ কৰিলে (−2 − 3) + (0.58 + 0.72) = −5 + 1.30 = −4 + 0.30 = 4̄.30 পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000334",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 1̄.67 + 2̄.83?",
+      "as": "1̄.67 + 2̄.83 ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "2̄.50",
+        "3̄.15",
+        "4̄.50",
+        ".3350"
+      ],
+      "as": [
+        "2̄.50",
+        "3̄.15",
+        "4̄.50",
+        ".3350"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Because the bar is on the integer part, 1̄.67 = −1 + 0.67 and 2̄.83 = −2 + 0.83. Adding the integer parts and decimal parts separately gives (−1 − 2) + (0.67 + 0.83) = −3 + 1.50 = −2 + 0.50 = 2̄.50.",
+      "as": "ইয়াত 1̄.67 = −1 + 0.67 আৰু 2̄.83 = −2 + 0.83। পূৰ্ণ অংশ আৰু দশমিক অংশ পৃথকে যোগ কৰিলে (−1 − 2) + (0.67 + 0.83) = −3 + 1.50 = −2 + 0.50 = 2̄.50 পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000335",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 4.8̄ ÷ 1.6̄?",
+      "as": "4.8̄ ÷ 1.6̄ ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "3",
+        ".3̄",
+        "2.9̄",
+        "2.93̄"
+      ],
+      "as": [
+        "3",
+        ".3̄",
+        "2.9̄",
+        "2.93̄"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Convert both repeating decimals to improper fractions: 4.8̄ = 4 + 8/9 = 44/9, and 1.6̄ = 1 + 6/9 = 15/9. Dividing the two fractions gives (44/9) ÷ (15/9) = 44/15 = 2.9333... = 2.93̄.",
+      "as": "দুয়োটা সংখ্যাক ভগ্নাংশত লিখিলে 4.8̄ = 4 + 8/9 = 44/9 আৰু 1.6̄ = 1 + 6/9 = 15/9 পোৱা যায়। এতিয়া হৰণ কৰিলে (44/9) ÷ (15/9) = 44/15 = 2.9333... = 2.93̄ পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000336",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 3̄.5 + 3.5̄ + 3̄.5̄ + 3.5?",
+      "as": "3̄.5 + 3.5̄ + 3̄.5̄ + 3.5 ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "2.1̄",
+        "14.0",
+        "2.0",
+        "2.10̄"
+      ],
+      "as": [
+        "2.1̄",
+        "14.0",
+        "2.0",
+        "2.10̄"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rewrite each term: (−3 + 0.5) + (3 + 5/9) + (−3 + 5/9) + (3 + 0.5). The integer parts (−3 + 3 − 3 + 3) cancel to 0, leaving 0.5 + 5/9 + 5/9 + 0.5 = 1 + 10/9 = 2 + 1/9 = 2.111... = 2.1̄.",
+      "as": "প্ৰতিটো পদ ভাঙি লিখিলে (−3 + 0.5) + (3 + 5/9) + (−3 + 5/9) + (3 + 0.5) পোৱা যায়। পূৰ্ণ অংশবোৰ কটা গৈ 5/10 + 5/9 + 5/9 + 5/10 = 1 + 10/9 = 2.111... = 2.1̄ থাকে।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000337",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 2.3̄ + 2̄.3?",
+      "as": "2.3̄ + 2̄.3 ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "5.6̄",
+        ".63̄",
+        "4.33̄",
+        "4.33̄ (repeating 33)"
+      ],
+      "as": [
+        "5.6̄",
+        ".63̄",
+        "4.33̄",
+        "4.33̄ (পুনৰাবৃত্ত 33)"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert both terms: 2.3̄ = 2 + 3/9 = 2 + 1/3, and 2̄.3 = −2 + 3/10. Adding them cancels 2 and −2, leaving 3/9 + 3/10 = (30 + 27)/90 = 57/90 = 19/30 = 0.6333... = .63̄.",
+      "as": "ইয়াত 2.3̄ = 2 + 3/9 আৰু 2̄.3 = −2 + 3/10। দুয়োটা যোগ কৰিলে ২ আৰু −২ কটা গৈ 3/9 + 3/10 = 57/90 = 0.6333... = .63̄ পোৱা যায়। গতিকে শুদ্ধ উত্তৰ .63̄।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000338",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 4.2̄ − 2.6̄?",
+      "as": "4.2̄ − 2.6̄ ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "2.6̄",
+        "2.8̄",
+        "1.5̄",
+        "1.6̄"
+      ],
+      "as": [
+        "2.6̄",
+        "2.8̄",
+        "1.5̄",
+        "1.6̄"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Write both repeating decimals in expanded form: 4.2̄ = 4.222222... and 2.6̄ = 2.666666.... Subtracting gives 1.555555... = 1.5̄. Equivalently, using fractions: (4 + 2/9) − (2 + 6/9) = 38/9 − 24/9 = 14/9 = 1 + 5/9 = 1.5̄.",
+      "as": "বিস্তাৰিত কৰি লিখিলে 4.222222... − 2.666666... = 1.555555... = 1.5̄ পোৱা যায়। ভগ্নাংশৰে কৰিলেও (38/9) − (24/9) = 14/9 = 1 + 5/9 = 1.5̄ পোৱা যায়। 4.2̄ = 4.222... আৰু 2.6̄ = 2.666...; বিয়োগ কৰিলে 1.555... = 1.5̄ পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000339",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 2.3̄ × 3.3̄?",
+      "as": "2.3̄ × 3.3̄ ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "6.6̄",
+        "80/9",
+        "759/100",
+        "70/9"
+      ],
+      "as": [
+        "6.6̄",
+        "80/9",
+        "759/100",
+        "70/9"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Convert both repeating decimals into improper fractions: 2.3̄ = 2 + 3/9 = 2 + 1/3 = 7/3, and 3.3̄ = 3 + 3/9 = 3 + 1/3 = 10/3. Multiplying these two fractions gives (7/3) × (10/3) = 70/9.",
+      "as": "দুয়োটা পুনৰাবৃত্ত দশমিকক ভগ্নাংশলৈ নিলে 2.3̄ = 2 + 3/9 = 2 1/3 = 7/3 আৰু 3.3̄ = 3 + 3/9 = 3 1/3 = 10/3 পোৱা যায়। এতিয়া দুয়োটা পূৰণ কৰিলে (7/3) × (10/3) = 70/9 পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000340",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 5.2̄ ÷ 3.4̄?",
+      "as": "5.2̄ ÷ 3.4̄ ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "47/31",
+        "3/2",
+        "52/34",
+        "26/17"
+      ],
+      "as": [
+        "47/31",
+        "3/2",
+        "52/34",
+        "26/17"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Convert both repeating decimals to improper fractions: 5.2̄ = 5 + 2/9 = 47/9, and 3.4̄ = 3 + 4/9 = 31/9. Dividing the first fraction by the second gives (47/9) ÷ (31/9) = (47/9) × (9/31) = 47/31.",
+      "as": "দুয়োটা পুনৰাবৃত্ত দশমিকক অশুদ্ধ ভগ্নাংশলৈ নিলে 5.2̄ = 5 + 2/9 = 47/9 আৰু 3.4̄ = 3 + 4/9 = 31/9 পোৱা যায়। এতিয়া হৰণ কৰিলে (47/9) ÷ (31/9) = 47/31 পোৱা যায়। গতিকে শুদ্ধ ফল 47/31।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000341",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the decimal representation of the rational number 1/7?",
+      "as": "পৰিমেয় সংখ্যা 1/7 ৰ দশমিক ৰূপ কি?"
+    },
+    "options": {
+      "en": [
+        "0.7",
+        "0.142857̄",
+        "0.142857",
+        "0.1428"
+      ],
+      "as": [
+        "0.7",
+        "0.142857̄",
+        "0.142857",
+        "0.1428"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Dividing 1 by 7 via long division produces 0.142857142857..., where the six-digit block '142857' repeats endlessly without terminating. Therefore, the exact decimal form of 1/7 is written with a bar over all six digits: 0.142857̄.",
+      "as": "১ ক ৭ ৰে হৰণ কৰিলে 0.142857142857... পোৱা যায়, য'ত '142857' এই ছয়টা অংক অনন্তকাললৈ পুনৰাবৃত্তি হৈ থাকে। সেয়েহে 1/7 ৰ সঠিক দশমিক ৰূপটো বাৰ চিহ্ন দি 0.142857̄ হিচাপে লিখা হয়। সেয়ে 1/7 = 0.142857̄ হয়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000342",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 15.26̄ ÷ 2 equal to (with 6 repeating)?",
+      "as": "15.26̄ ÷ 2 ৰ মান কিমান (6 পুনৰাবৃত্ত)?"
+    },
+    "options": {
+      "en": [
+        "7.63̄ (repeating 3)",
+        "7.63̄ (repeating 63)",
+        "7.063̄ (repeating 3)",
+        "7.063̄ (repeating 63)"
+      ],
+      "as": [
+        "7.63̄ (পুনৰাবৃত্ত 3)",
+        "7.63̄ (পুনৰাবৃত্ত 63)",
+        "7.063̄ (পুনৰাবৃত্ত 3)",
+        "7.063̄ (পুনৰাবৃত্ত 63)"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Write 15.26̄ in expanded form as 15.266666.... Dividing 15.266666... by 2 gives 7.633333..., where only the digit 3 repeats indefinitely after 7.6. Therefore, the result is 7.63̄ (with the bar over 3). Halving 15.2666... gives 7.6333..., so the digit 3 repeats.",
+      "as": "15.26̄ ক বিস্তাৰিত ৰূপত লিখিলে 15.266666... পোৱা যায়। ইয়াক ২ ৰে হৰণ কৰিলে 7.633333... পোৱা যায়, য'ত 7.6 ৰ পিছত কেৱল ৩ অংকটো পুনৰাবৃত্তি হৈছে। গতিকে শুদ্ধ উত্তৰ 7.63̄ (৩ ৰ ওপৰত বাৰ)। 15.2666... ক আধা কৰিলে 7.6333... পোৱা যায়, সেয়ে 3 পুনৰাবৃত্তি হয়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000343",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 2̄.3 + 2.3̄ + 2.3 + 2̄.3̄ equal to?",
+      "as": "2̄.3 + 2.3̄ + 2.3 + 2̄.3̄ কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "9.2",
+        "1.26̄",
+        "1.26"
+      ],
+      "as": [
+        "0",
+        "9.2",
+        "1.26̄",
+        "1.26"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Expand each term: 2̄.3 = −2 + 0.3, 2.3̄ = 2 + 3/9, 2.3 = 2 + 0.3, and 2̄.3̄ = −2 + 3/9. The integer parts (−2 + 2 + 2 − 2) sum to 0, leaving 0.6 + 6/9 = 3/5 + 2/3 = 19/15 = 1.2666... = 1.26̄.",
+      "as": "প্ৰতিটো পদ ভাঙি লিখিলে (−2 + 0.3) + (2 + 3/9) + (2 + 0.3) + (−2 + 3/9) পোৱা যায়। পূৰ্ণ অংশ কটা গৈ 0.6 + 6/9 = 6/10 + 6/9 = 19/15 = 1.2666... = 1.26̄ থাকে।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000344",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the fractional representation of 0.18̄ (with 8 repeating)?",
+      "as": "0.18̄ (8 পুনৰাবৃত্ত) ৰ ভগ্নাংশ ৰূপ কি?"
+    },
+    "options": {
+      "en": [
+        "18/99",
+        "18/100",
+        "17/99",
+        "17/90"
+      ],
+      "as": [
+        "18/99",
+        "18/100",
+        "17/99",
+        "17/90"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let x = 0.1888.... Multiplying by 10 gives 10x = 1.888..., and multiplying by 100 gives 100x = 18.888.... Subtracting 10x from 100x gives 90x = 17, so x = 17/90. Alternatively, (18 − 1)/90 = 17/90.",
+      "as": "ধৰা হ'ল x = 0.1888....। ইয়াত 100x = 18.888... আৰু 10x = 1.888...। বিয়োগ কৰিলে 90x = 17 অৰ্থাৎ x = 17/90 পোৱা যায়। চমু নিয়ম মতেও (18 − 1)/90 = 17/90। সেয়ে শুদ্ধ উত্তৰ 17/90।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000345",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 3.6̄ + 2.09̄ − 5.2̄ + 2.61̄ equal to?",
+      "as": "3.6̄ + 2.09̄ − 5.2̄ + 2.61̄ কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "3.15̄",
+        "3.12̄",
+        "2.9",
+        "4.10̄"
+      ],
+      "as": [
+        "3.15̄",
+        "3.12̄",
+        "2.9",
+        "4.10̄"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Write all four numbers in expanded decimal form: 3.666666... + 2.090909... + 2.616161... − 5.222222.... Computing this sum and difference gives 3.151515..., where '15' repeats indefinitely. Thus, the result is 3.15̄. Grouping the positive and negative terms first makes the result easier to check.",
+      "as": "চাৰিওটা সংখ্যা বিস্তাৰিত কৰি লিখিলে 3.666666... + 2.090909... + 2.616161... − 5.222222... পোৱা যায়। ইয়াৰ মান উলিয়ালে 3.151515... পোৱা যায়, য'ত '15' পুনৰাবৃত্তি হৈ আছে। গতিকে শুদ্ধ উত্তৰ 3.15̄। ধনাত্মক আৰু ঋণাত্মক পদবোৰ প্ৰথমে গোট কৰিলে ফল পৰীক্ষা কৰিবলৈ সহজ হয়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000346",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 0.002̄ (with 002 repeating) equal to?",
+      "as": "0.002̄ (002 পুনৰাবৃত্ত) কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "2/1000",
+        "2/900",
+        "2/999",
+        "2/9"
+      ],
+      "as": [
+        "2/1000",
+        "2/900",
+        "2/999",
+        "2/9"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In 0.002̄, all three digits '002' after the decimal point repeat endlessly (0.002002002...). To convert a pure repeating decimal with three repeating digits to a fraction, write 2 over three 9s, giving 2/999. The three-digit block 002 is written over 999.",
+      "as": "0.002̄ সংখ্যাটোত দশমিকৰ পিছৰ তিনিওটা অংক '002' পুনৰাবৃত্তি হৈছে। তিনিটা অংক পুনৰাবৃত্তি হোৱা বাবে ভগ্নাংশত লবত ২ আৰু হৰত তিনিটা ৯ বহিব, অৰ্থাৎ ইয়াৰ মান হ'ব 2/999। তিনিটা অংকৰ 002 ব্লকটো ৯৯৯ ৰ ওপৰত লিখিলে 2/999 পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000347",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 5.76̄ − 2.3̄ (with 6 and 3 repeating)?",
+      "as": "5.76̄ − 2.3̄ ৰ মান কি (6 আৰু 3 পুনৰাবৃত্ত)?"
+    },
+    "options": {
+      "en": [
+        "2.54",
+        "3.46",
+        "3.73̄",
+        "3.43̄"
+      ],
+      "as": [
+        "2.54",
+        "3.46",
+        "3.73̄",
+        "3.43̄"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Write both repeating decimals in expanded form: 5.76̄ = 5.766666... and 2.3̄ = 2.333333.... Subtracting the second from the first gives 3.433333..., where 3 repeats endlessly after 3.4. Hence, the answer is 3.43̄. Converting both terms to fractions gives 173/30 − 7/3 = 103/30.",
+      "as": "দুয়োটা পুনৰাবৃত্ত দশমিকক বিস্তাৰিত ৰূপত লিখিলে 5.766666... আৰু 2.333333... পোৱা যায়। প্ৰথমটোৰ পৰা দ্বিতীয়টো বিয়োগ কৰিলে 3.433333... পোৱা যায়, য'ত 3.4 ৰ পিছত ৩ পুনৰাবৃত্তি হৈ আছে। গতিকে শুদ্ধ উত্তৰ 3.43̄। দুয়োটা পদ ভগ্নাংশলৈ ৰূপান্তৰ কৰিলে 173/30 − 7/3 = 103/30 পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000348",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 0.17̄ (with 7 repeating) equal to?",
+      "as": "0.17̄ (7 পুনৰাবৃত্ত) কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "16/99",
+        "8/45",
+        "17/90",
+        "17/100"
+      ],
+      "as": [
+        "16/99",
+        "8/45",
+        "17/90",
+        "17/100"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let x = 0.1777.... Then 10x = 1.777... and 100x = 17.777.... Subtracting 10x from 100x gives 90x = 16, so x = 16/90. Dividing both numerator and denominator by 2 reduces this fraction to 8/45.",
+      "as": "ধৰা হ'ল x = 0.1777....। তেন্তে 100x = 17.777... আৰু 10x = 1.777... হ'ব। বিয়োগ কৰিলে 90x = 16 অৰ্থাৎ x = 16/90 পোৱা যায়। লব আৰু হৰক ২ ৰে সৰল কৰিলে 8/45 পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000349",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 2.47̄ + 3.53̄ + 0.05̄ (with 47, 53, and 05 repeating)?",
+      "as": "2.47̄ + 3.53̄ + 0.05̄ ৰ মান কি (47, 53 আৰু 05 পুনৰাবৃত্ত)?"
+    },
+    "options": {
+      "en": [
+        "0.06",
+        "0.06̄",
+        "6.06̄",
+        "None of these"
+      ],
+      "as": [
+        "0.06",
+        "0.06̄",
+        "6.06̄",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Convert each term into mixed fraction form: 2 + 47/99 + 3 + 53/99 + 5/99 = 5 + (47 + 53 + 5)/99 = 5 + 105/99. Since 105/99 = 1 + 6/99, the sum becomes 6 + 6/99 = 6.0606... = 6.06̄.",
+      "as": "ভগ্নাংশত লিখিলে 2 + 47/99 + 3 + 53/99 + 5/99 = 5 + 105/99 পোৱা যায়। যিহেতু 105/99 = 1 + 6/99, গতিকে মুঠ মান হ'ব 5 + 1 + 6/99 = 6 + 6/99 = 6.06̄।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000350",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is The repeating decimal representation 1.272727... equal to?",
+      "as": "আৱৰ্তী দশমিক নিৰূপণ 1.272727... কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "13/11",
+        "14/11",
+        "127/99",
+        "137/99"
+      ],
+      "as": [
+        "13/11",
+        "14/11",
+        "127/99",
+        "137/99"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Write 1.272727... as 1.27̄ = 1 + 0.27̄. Converting the repeating part gives 27/99, so 1 + 27/99 = 126/99. Dividing both numerator and denominator by 9 simplifies the fraction to 14/11. Here 27 repeats, so the fraction is (127−1)/99 = 14/11.",
+      "as": "1.272727... ক 1.27̄ = 1 + 27/99 হিচাপে লিখিব পাৰি। ইয়াক যোগ কৰিলে 126/99 পোৱা যায়। এতিয়া লব আৰু হৰক ৯ ৰে হৰণ কৰি সৰল কৰিলে 14/11 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 14/11। ইয়াত 27 পুনৰাবৃত্তি হয়, সেয়ে (127−1)/99 = 14/11 পোৱা যায়।"
+    },
+    "source": "Bar and repeating decimal practice set (bar_bilingual_3.json)",
+    "verified": true
   }
 ]

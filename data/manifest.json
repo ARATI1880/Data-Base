@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-08T07:56:19.295656+00:00",
-  "total": 393,
-  "verified": 393,
+  "updated": "2026-12-08T08:23:19.193303+00:00",
+  "total": 443,
+  "verified": 443,
   "chunk_size": 500,
   "total_pages": 1,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 308,
+      "medium": 358,
       "hard": 2
     },
     "language": {
-      "as": 393,
-      "en": 393
+      "as": 443,
+      "en": 443
     },
     "period": {
       "Medieval": 6,
-      "General": 387
+      "General": 437
     }
   },
   "health": {
@@ -31,7 +31,7 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 42.4,
+  "avg_words": 42.2,
   "subjects_count": 3,
   "topics": 8,
   "subtopics": 12,
@@ -183,22 +183,22 @@
     },
     {
       "name": "Mathematics",
-      "count": 300,
-      "verified": 300,
+      "count": 350,
+      "verified": 350,
       "first_page": 0,
       "first_index": 93,
       "topics": [
         {
           "name": "Arithmetic",
-          "count": 300,
-          "verified": 300,
+          "count": 350,
+          "verified": 350,
           "first_page": 0,
           "first_index": 93,
           "subtopics": [
             {
               "name": "Fractions and decimals",
-              "count": 93,
-              "verified": 93,
+              "count": 143,
+              "verified": 143,
               "first_page": 0,
               "first_index": 93,
               "subsubtopics": []
@@ -208,7 +208,7 @@
               "count": 203,
               "verified": 203,
               "first_page": 0,
-              "first_index": 186,
+              "first_index": 236,
               "subsubtopics": []
             },
             {
@@ -216,7 +216,7 @@
               "count": 2,
               "verified": 2,
               "first_page": 0,
-              "first_index": 389,
+              "first_index": 439,
               "subsubtopics": []
             },
             {
@@ -224,7 +224,7 @@
               "count": 2,
               "verified": 2,
               "first_page": 0,
-              "first_index": 391,
+              "first_index": 441,
               "subsubtopics": []
             }
           ]

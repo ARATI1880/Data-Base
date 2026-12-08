@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-08T11:20:23.270660+00:00",
-  "total": 1111,
-  "verified": 1111,
+  "updated": "2026-12-08T11:29:41.041002+00:00",
+  "total": 1120,
+  "verified": 1120,
   "chunk_size": 500,
   "total_pages": 3,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 1026,
+      "medium": 1035,
       "hard": 2
     },
     "language": {
-      "as": 1111,
-      "en": 1111
+      "as": 1120,
+      "en": 1120
     },
     "period": {
       "Medieval": 6,
-      "General": 1105
+      "General": 1114
     }
   },
   "health": {
@@ -241,22 +241,22 @@
     },
     {
       "name": "Reasoning",
-      "count": 331,
-      "verified": 331,
+      "count": 340,
+      "verified": 340,
       "first_page": 1,
       "first_index": 780,
       "topics": [
         {
           "name": "Verbal Reasoning",
-          "count": 331,
-          "verified": 331,
+          "count": 340,
+          "verified": 340,
           "first_page": 1,
           "first_index": 780,
           "subtopics": [
             {
               "name": "Alphabet test",
-              "count": 331,
-              "verified": 331,
+              "count": 340,
+              "verified": 340,
               "first_page": 1,
               "first_index": 780,
               "subsubtopics": []

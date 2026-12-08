@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-08T12:07:27.884305+00:00",
-  "total": 1778,
-  "verified": 1778,
+  "updated": "2026-12-08T12:13:38.513380+00:00",
+  "total": 1862,
+  "verified": 1862,
   "chunk_size": 500,
   "total_pages": 4,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 1693,
+      "medium": 1777,
       "hard": 2
     },
     "language": {
-      "as": 1778,
-      "en": 1778
+      "as": 1862,
+      "en": 1862
     },
     "period": {
       "Medieval": 6,
-      "General": 1772
+      "General": 1856
     }
   },
   "health": {
@@ -31,7 +31,7 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 43.1,
+  "avg_words": 43.2,
   "subjects_count": 4,
   "topics": 9,
   "subtopics": 15,
@@ -183,15 +183,15 @@
     },
     {
       "name": "Mathematics",
-      "count": 804,
-      "verified": 804,
+      "count": 888,
+      "verified": 888,
       "first_page": 0,
       "first_index": 93,
       "topics": [
         {
           "name": "Arithmetic",
-          "count": 804,
-          "verified": 804,
+          "count": 888,
+          "verified": 888,
           "first_page": 0,
           "first_index": 93,
           "subtopics": [
@@ -213,8 +213,8 @@
             },
             {
               "name": "Number system",
-              "count": 430,
-              "verified": 430,
+              "count": 514,
+              "verified": 514,
               "first_page": 0,
               "first_index": 455,
               "subsubtopics": []
@@ -224,7 +224,7 @@
               "count": 8,
               "verified": 8,
               "first_page": 1,
-              "first_index": 885,
+              "first_index": 969,
               "subsubtopics": []
             },
             {
@@ -232,7 +232,7 @@
               "count": 4,
               "verified": 4,
               "first_page": 1,
-              "first_index": 893,
+              "first_index": 977,
               "subsubtopics": []
             }
           ]
@@ -244,21 +244,21 @@
       "count": 881,
       "verified": 881,
       "first_page": 1,
-      "first_index": 897,
+      "first_index": 981,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
           "first_page": 1,
-          "first_index": 897,
+          "first_index": 981,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
               "first_page": 1,
-              "first_index": 897,
+              "first_index": 981,
               "subsubtopics": []
             },
             {
@@ -266,7 +266,7 @@
               "count": 541,
               "verified": 541,
               "first_page": 2,
-              "first_index": 1237,
+              "first_index": 1321,
               "subsubtopics": []
             }
           ]

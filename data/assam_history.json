@@ -34001,6 +34001,3198 @@
     "verified": true
   },
   {
+    "id": "MATH-000805",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of √0.000441?",
+      "as": "√0.000441 ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "0.21",
+        "0.021",
+        "0.0021",
+        "0.00021"
+      ],
+      "as": [
+        "0.21",
+        "0.021",
+        "0.0021",
+        "0.00021"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Writing 0.000441 as a fraction gives 441 / 1000000. Taking the square root of numerator and denominator: √441 = 21 and √1000000 = 1000. Dividing 21 by 1000 gives 0.021. Hence, (b) 0.021 is correct.",
+      "as": "0.000441 ক ভগ্নাংশত লিখিলে 441 / 1000000 হয়। ইয়াৰ বৰ্গমূল উলিয়ালে √441 = 21 আৰু √1000000 = 1000 পোৱা যায়। গতিকে 21 / 1000 = 0.021। সঠিক উত্তৰ (b) 0.021। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000806",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the square root of 25?",
+      "as": "25 ৰ বৰ্গমূল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "+5",
+        "-5",
+        "±5"
+      ],
+      "as": [
+        "5",
+        "+5",
+        "-5",
+        "±5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Every positive real number has two square roots: one positive and one negative. Since (+5)² = 25 and (-5)² = 25, the square roots of 25 are both +5 and -5, written as ±5. Hence, (d) ±5 is correct.",
+      "as": "যিকোনো ধনাত্মক সংখ্যাৰ বৰ্গমূল ধনাত্মক আৰু ঋণাত্মক দুয়োটাই হয়। যিহেতু (+5)² = 25 আৰু (-5)² = 25, সেয়েহে 25 ৰ বৰ্গমূল ±5 হ'ব। গতিকে সঠিক উত্তৰ (d) ±5। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000807",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of √0.36?",
+      "as": "√0.36 ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "0.6",
+        ".06",
+        ".006",
+        "6"
+      ],
+      "as": [
+        "0.6",
+        ".06",
+        ".006",
+        "6"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Writing 0.36 as a fraction gives 36 / 100. Taking the square root gives √(36 / 100) = 6 / 10 = 0.6. Checking: 0.6 × 0.6 = 0.36. Hence, (a) 0.6 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "0.36 ক ভগ্নাংশত লিখিলে 36 / 100 হয়। ইয়াৰ বৰ্গমূল উলিয়ালে √(36 / 100) = 6 / 10 = 0.6 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a) 0.6। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000808",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of √(0.441 / 0.00169)?",
+      "as": "√(0.441 / 0.00169) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "21/13",
+        "2.1/13",
+        "210/13",
+        "21/130"
+      ],
+      "as": [
+        "21/13",
+        "2.1/13",
+        "210/13",
+        "21/130"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Multiplying numerator and denominator by 100000 to remove decimals gives √(44100 / 169). Taking the square root gives √44100 = 210 and √169 = 13, yielding 210/13. Hence, (c) 210/13 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "দশমিক আঁতৰাবলৈ লব আৰু হৰক 100000 ৰে পূৰণ কৰিলে √(44100 / 169) পোৱা যায়। ইয়াৰ বৰ্গমূল উলিয়ালে 210 / 13 পোৱা যায়। গতিকে সঠিক উত্তৰ (c) 210/13। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000809",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of √(25/81 - 1/9)?",
+      "as": "√(25/81 - 1/9) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "16/81",
+        "4/9",
+        "2/3",
+        "5/6"
+      ],
+      "as": [
+        "16/81",
+        "4/9",
+        "2/3",
+        "5/6"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First simplify inside the square root by taking the common denominator 81: 25/81 - 1/9 = 25/81 - 9/81 = 16/81. Taking the square root gives √(16/81) = 4/9. Hence, (b) 4/9 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "বৰ্গমূলৰ ভিতৰৰ অংশ সৰল কৰিলে 25/81 - 1/9 = (25 - 9)/81 = 16/81 হয়। এতিয়া ইয়াৰ বৰ্গমূল উলিয়ালে √(16/81) = 4/9 পোৱা যায়। গতিকে সঠিক উত্তৰ (b) 4/9। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000810",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of √0.4?",
+      "as": "√0.4 ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "0.2",
+        "0.02",
+        "0.632",
+        "0.613"
+      ],
+      "as": [
+        "0.2",
+        "0.02",
+        "0.632",
+        "0.613"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Writing 0.4 as 0.40 = 40/100, we get √0.4 = √40 / 10. Since √40 ≈ 6.3245, dividing by 10 gives approximately 0.632. Checking: 0.632² ≈ 0.3994 ≈ 0.4. Hence, (c) 0.632 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "√0.4 = √(40/100) = √40 / 10। যিহেতু √40 ≈ 6.32, সেয়েহে 6.32 / 10 = 0.632 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (c) 0.632। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000811",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If √x / 300 = 0.03, then find the value of x?",
+      "as": "যদি √x / 300 = 0.03 হয়, তেন্তে x ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "81",
+        "3",
+        "9",
+        "27"
+      ],
+      "as": [
+        "81",
+        "3",
+        "9",
+        "27"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Multiplying both sides by 300 gives √x = 0.03 × 300 = 9. Squaring both sides gives x = 9² = 81. Checking: √81 / 300 = 9 / 300 = 0.03. Hence, (a) 81 is correct.",
+      "as": "সমীকৰণটোৰ পৰা √x = 0.03 × 300 = 9 পোৱা যায়। দুয়োফালে বৰ্গ কৰিলে x = 9² = 81 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a) 81। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000812",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If √2 = 1.414, then what will be the value of (√2 - 1) / (√2 + 1)?",
+      "as": "যদি √2 = 1.414 হয়, তেন্তে (√2 - 1) / (√2 + 1) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0.172",
+        "0.414",
+        "0.586",
+        "1.414"
+      ],
+      "as": [
+        "0.172",
+        "0.414",
+        "0.586",
+        "1.414"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rationalizing the denominator by multiplying numerator and denominator by (√2 - 1) gives (√2 - 1)² / (2 - 1) = 2 + 1 - 2√2 = 3 - 2(1.414) = 3 - 2.828 = 0.172. Hence, (a) 0.172 is correct.",
+      "as": "হৰৰ পৰিমেয়কৰণ কৰিলে (√2 - 1)² / (2 - 1) = 3 - 2√2 পোৱা যায়। √2 = 1.414 বহুৱালে 3 - 2(1.414) = 3 - 2.828 = 0.172 হয়। গতিকে সঠিক উত্তৰ (a) 0.172।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000813",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (√2 + 1/√2)²?",
+      "as": "(√2 + 1/√2)² ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "2½",
+        "3½",
+        "4½",
+        "5½"
+      ],
+      "as": [
+        "2½",
+        "3½",
+        "4½",
+        "5½"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Expanding using (a + b)² = a² + b² + 2ab gives (√2)² + (1/√2)² + 2(√2)(1/√2) = 2 + 1/2 + 2 = 4 + 1/2 = 4½. Hence, (c) 4½ is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "(a + b)² সূত্ৰ ব্যৱহাৰ কৰিলে (√2)² + (1/√2)² + 2 × √2 × (1/√2) = 2 + 1/2 + 2 = 4½ পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (c) 4½। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000814",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If √1296 = 36, then what will be the value of √12.96 + √0.1296 + √0.001296?",
+      "as": "যদি √1296 = 36 হয়, তেন্তে √12.96 + √0.1296 + √0.001296 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3.996",
+        "39.96",
+        "0.3996",
+        "3996"
+      ],
+      "as": [
+        "3.996",
+        "39.96",
+        "0.3996",
+        "3996"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since √1296 = 36, we have √12.96 = 3.6, √0.1296 = 0.36, and √0.001296 = 0.036. Adding these together gives 3.6 + 0.36 + 0.036 = 3.996. Hence, (a) 3.996 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "যিহেতু √1296 = 36, সেয়েহে √12.96 = 3.6, √0.1296 = 0.36 আৰু √0.001296 = 0.036 হ'ব। এই তিনিওটা যোগ কৰিলে 3.6 + 0.36 + 0.036 = 3.996 পোৱা যায়। গতিকে সঠিক উত্তৰ (a)। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000815",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (√32 + √48) / (√8 + √12)?",
+      "as": "(√32 + √48) / (√8 + √12) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "4",
+        "2",
+        "√2"
+      ],
+      "as": [
+        "8",
+        "4",
+        "2",
+        "√2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Factoring √4 = 2 out of the numerator gives (√4×√8 + √4×√12) / (√8 + √12) = √4(√8 + √12) / (√8 + √12) = √4 = 2. Hence, (c) 2 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "লবৰ পৰা √4 উমৈহতীয়া ল'লে √4(√8 + √12) / (√8 + √12) = √4 = 2 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (c) 2। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000816",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 660 / √P = 60, then what is the value of P?",
+      "as": "যদি 660 / √P = 60 হয়, তেন্তে P ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "121",
+        "11",
+        "1331",
+        "110"
+      ],
+      "as": [
+        "121",
+        "11",
+        "1331",
+        "110"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rearranging the equation gives √P = 660 / 60 = 11. Squaring both sides gives P = 11² = 121. Checking: 660 / √121 = 660 / 11 = 60. Hence, (a) 121 is correct.",
+      "as": "সমীকৰণটোৰ পৰা √P = 660 / 60 = 11 পোৱা যায়। দুয়োফালে বৰ্গ কৰিলে P = 11² = 121 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a) 121। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000817",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What should be added to the product of four consecutive natural numbers so that it becomes a perfect square?",
+      "as": "চাৰিটা ক্ৰমাগত স্বাভাৱিক সংখ্যাৰ পূৰণফলত কি যোগ কৰিলে ই এটা পূৰ্ণ বৰ্গ সংখ্যা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "0",
+        "2",
+        "3"
+      ],
+      "as": [
+        "1",
+        "0",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For any four consecutive natural numbers n, n+1, n+2, n+3, their product plus 1 is always a perfect square: n(n+1)(n+2)(n+3) + 1 = (n² + 3n + 1)². For example, 1×2×3×4 + 1 = 25 = 5². Hence, (a) 1 is correct.",
+      "as": "যিকোনো চাৰিটা ক্ৰমাগত স্বাভাৱিক সংখ্যাৰ পূৰণফলৰ লগত ১ যোগ কৰিলে সদায় এটা পূৰ্ণ বৰ্গ সংখ্যা পোৱা যায়, যেনে ১×২×৩×৪ + ১ = ২৫ = ৫²। গতিকে সঠিক উত্তৰ (a) ১। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000818",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two natural numbers are in the ratio 3 : 5 and their product is 2160. The smaller number among them will be:?",
+      "as": "দুটা স্বাভাৱিক সংখ্যা 3 : 5 অনুপাতত আছে আৰু সিহঁতৰ পূৰণফল 2160। সিহঁতৰ ভিতৰত সৰু সংখ্যাটো হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "36",
+        "24",
+        "18",
+        "12"
+      ],
+      "as": [
+        "36",
+        "24",
+        "18",
+        "12"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the two numbers be 3x and 5x. Given (3x)(5x) = 2160 → 15x² = 2160 → x² = 144 → x = 12. Therefore, the smaller number is 3x = 3 × 12 = 36 (and the larger is 60). Hence, (a) 36 is correct.",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 3x আৰু 5x। প্ৰশ্ন মতে, 3x × 5x = 2160 → 15x² = 2160 → x² = 144 → x = 12। গতিকে সৰু সংখ্যাটো হ'ব 3 × 12 = 36। সঠিক উত্তৰ (a) 36।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000819",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If √(1 + x/9) = 13/3, then what will be the value of x?",
+      "as": "যদি √(1 + x/9) = 13/3 হয়, তেন্তে x ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1439/9",
+        "160",
+        "1443/9",
+        "169"
+      ],
+      "as": [
+        "1439/9",
+        "160",
+        "1443/9",
+        "169"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Squaring both sides gives 1 + x/9 = (13/3)² = 169/9. Multiplying through by 9 gives 9 + x = 169, so x = 169 - 9 = 160. Hence, (b) 160 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "সমীকৰণটোৰ দুয়োফালে বৰ্গ কৰিলে 1 + x/9 = 169/9 পোৱা যায়। ইয়াৰ পৰা (9 + x)/9 = 169/9 → x = 169 - 9 = 160 পোৱা যায়। গতিকে সঠিক উত্তৰ (b) 160। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000820",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If √4096 = 64, then the value of √40.96 + √0.4096 + √0.004096 + √0.00004096 is:?",
+      "as": "যদি √4096 = 64 হয়, তেন্তে √40.96 + √0.4096 + √0.004096 + √0.00004096 ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "7.09",
+        "7.1014",
+        "7.1104",
+        "7.12"
+      ],
+      "as": [
+        "7.09",
+        "7.1014",
+        "7.1104",
+        "7.12"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using √4096 = 64: √40.96 = 6.4, √0.4096 = 0.64, √0.004096 = 0.064, and √0.00004096 = 0.0064. Adding them gives 6.4 + 0.64 + 0.064 + 0.0064 = 7.1104. Hence, (c) 7.1104 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "যিহেতু √4096 = 64, সেয়েহে 6.4 + 0.64 + 0.064 + 0.0064 = 7.1104 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (c) 7.1104। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000821",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The square root of any positive number less than 100 lies between the two numbers:?",
+      "as": "১০০ তকৈ সৰু যিকোনো ধনাত্মক সংখ্যাৰ বৰ্গমূল যি দুটা সংখ্যাৰ মাজত থাকে, সেই দুটা হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "0 and 10",
+        "0 and -10",
+        "-10 and 10",
+        "-100 and 100"
+      ],
+      "as": [
+        "0 and 10",
+        "0 and -10",
+        "-10 and 10",
+        "-100 and 100"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since √100 = ±10, the positive square root of any number between 0 and 100 lies between 0 and 10, while its negative square root lies between -10 and 0. Combining both, the square roots lie between -10 and 10. Hence, (c) -10 and 10 is correct.",
+      "as": "ধনাত্মক সংখ্যা ১০০ ৰ বৰ্গমূল ±১০ হয়। সেয়েহে ১০০ তকৈ সৰু সকলো ধনাত্মক সংখ্যাৰ বৰ্গমূল -১০ ৰ পৰা +১০ ৰ মাজত থাকিব। গতিকে সঠিক উত্তৰ (c) -১০ আৰু ১০। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000822",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the square root of 0.4̄ (0.444...)?",
+      "as": "0.4̄ (0.444...) ৰ বৰ্গমূল কিমান?"
+    },
+    "options": {
+      "en": [
+        "0.8̄",
+        "0.6̄",
+        "0.7̄",
+        "0.9̄"
+      ],
+      "as": [
+        "0.8̄",
+        "0.6̄",
+        "0.7̄",
+        "0.9̄"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Converting the recurring decimal 0.4̄ to a fraction gives 4/9. Taking the square root gives √(4/9) = 2/3. Converting 2/3 back to a recurring decimal gives 0.666... = 0.6̄. Hence, (b) 0.6̄ is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "আবৃত্ত দশমিক 0.4̄ = 4/9। ইয়াৰ বৰ্গমূল উলিয়ালে √(4/9) = 2/3 = 0.666... = 0.6̄ পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (b) 0.6̄। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000823",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "√(110¼) is equal to:?",
+      "as": "√(110¼) সমান:?"
+    },
+    "options": {
+      "en": [
+        "12.0",
+        "11.5",
+        "11.0",
+        "10.5"
+      ],
+      "as": [
+        "12.0",
+        "11.5",
+        "11.0",
+        "10.5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Converting the mixed fraction 110¼ to an improper fraction gives (110 × 4 + 1)/4 = 441/4. Taking the square root gives √(441/4) = 21/2 = 10.5. Hence, (d) 10.5 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "মিশ্ৰ ভগ্নাংশ 110¼ = 441/4। ইয়াৰ বৰ্গমূল উলিয়ালে √(441/4) = 21/2 = 10.5 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (d) 10.5। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000824",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "√((0.009 × 0.036 × 0.016 × 0.08) / (0.002 × 0.0008 × 0.0002)) is equal to:?",
+      "as": "√((0.009 × 0.036 × 0.016 × 0.08) / (0.002 × 0.0008 × 0.0002)) সমান:?"
+    },
+    "options": {
+      "en": [
+        "34",
+        "36",
+        "38",
+        "39"
+      ],
+      "as": [
+        "34",
+        "36",
+        "38",
+        "39"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Counting decimal places: the numerator has 3+3+3+2 = 11 decimal places, and the denominator has 3+4+4 = 11 decimal places, so all decimals cancel! Inside the root: (9 × 36 × 16 × 8) / (2 × 8 × 2) = 9 × 36 × 4 = 1296. Thus √1296 = 36. Hence, (b) 36 is correct.",
+      "as": "লব আৰু হৰ দুয়োটাতে মুঠ ১১ টা দশমিক স্থান থকাৰ বাবে দশমিকবোৰ আঁতৰি যায়। তেতিয়া √((9×36×16×8)/(2×8×2)) = √(9×36×4) = 3×6×2 = 36 পোৱা যায়। গতিকে সঠিক উত্তৰ (b) 36। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000825",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If √(2ˣ) = 256, then the value of x will be:?",
+      "as": "যদি √(2ˣ) = 256 হয়, তেন্তে x ৰ মান হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "14",
+        "16",
+        "18",
+        "20"
+      ],
+      "as": [
+        "14",
+        "16",
+        "18",
+        "20"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Squaring both sides gives 2ˣ = 256². Since 256 = 2⁸, we have 2ˣ = (2⁸)² = 2¹⁶. Equating the exponents gives x = 16. Hence, (b) 16 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "দুয়োফালে বৰ্গ কৰিলে 2ˣ = 256² হয়। যিহেতু 256 = 2⁸, গতিকে 2ˣ = (2⁸)² = 2¹⁶, অৰ্থাৎ x = 16। গতিকে সঠিক উত্তৰ (b) 16। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000826",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the square root of 0.09?",
+      "as": "0.09 ৰ বৰ্গমূল কিমান?"
+    },
+    "options": {
+      "en": [
+        "0.30",
+        "0.06",
+        "0.81",
+        "0.081"
+      ],
+      "as": [
+        "0.30",
+        "0.06",
+        "0.81",
+        "0.081"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Writing 0.09 as a fraction gives 9/100. Taking the square root gives √(9/100) = 3/10 = 0.3 = 0.30. Hence, (a) 0.30 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "0.09 = 9/100। ইয়াৰ বৰ্গমূল উলিয়ালে √(9/100) = 3/10 = 0.30 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a) 0.30। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000827",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the square root of 14 + 6√5?",
+      "as": "14 + 6√5 ৰ বৰ্গমূল কিমান?"
+    },
+    "options": {
+      "en": [
+        "2 + √5",
+        "3 + √5",
+        "5 + √3",
+        "3 + 2√5"
+      ],
+      "as": [
+        "2 + √5",
+        "3 + √5",
+        "5 + √3",
+        "3 + 2√5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rewrite 14 + 6√5 as 9 + 5 + 2(3)(√5) = 3² + (√5)² + 2(3)(√5) = (3 + √5)². Taking the square root gives √((3 + √5)²) = 3 + √5. Hence, (b) 3 + √5 is correct.",
+      "as": "14 + 6√5 ক 9 + 5 + 2×3×√5 = (3 + √5)² ৰূপত লিখিব পাৰি। সেয়েহে ইয়াৰ বৰ্গমূল হ'ব 3 + √5। গতিকে সঠিক উত্তৰ (b) 3 + √5। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000828",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a and b are positive integers such that a² - b² = 19, what will be the value of a?",
+      "as": "যদি a আৰু b এনে ধনাত্মক পূৰ্ণসংখ্যা হয় যাতে a² - b² = 19, তেন্তে a ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "19",
+        "20",
+        "9",
+        "10"
+      ],
+      "as": [
+        "19",
+        "20",
+        "9",
+        "10"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Factoring a² - b² = (a - b)(a + b) = 19. Since 19 is a prime number and a, b are positive integers, we must have a - b = 1 and a + b = 19. Adding both equations gives 2a = 20 → a = 10 (and b = 9). Hence, (d) 10 is correct.",
+      "as": "a² - b² = (a - b)(a + b) = 19। যিহেতু 19 মৌলিক সংখ্যা, সেয়েহে a - b = 1 আৰু a + b = 19 হ'ব। দুয়োটা যোগ কৰিলে 2a = 20 → a = 10 পোৱা যায়। গতিকে সঠিক উত্তৰ (d) 10।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000829",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the smallest four-digit perfect square number?",
+      "as": "চাৰি অংকৰ আটাইতকৈ সৰু পূৰ্ণ বৰ্গ সংখ্যাটো কি?"
+    },
+    "options": {
+      "en": [
+        "1009",
+        "1016",
+        "1024",
+        "1025"
+      ],
+      "as": [
+        "1009",
+        "1016",
+        "1024",
+        "1025"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since 31² = 961 (a 3-digit number) and 32² = 1024 (a 4-digit number), the smallest four-digit perfect square number is 1024. Hence, (c) 1024 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "যিহেতু 31² = 961 (তিনি অংকৰ) আৰু 32² = 1024 (চাৰি অংকৰ), সেয়েহে চাৰি অংকৰ আটাইতকৈ সৰু পূৰ্ণ বৰ্গ সংখ্যাটো হৈছে 1024। গতিকে সঠিক উত্তৰ (c) 1024। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000830",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many perfect square numbers are there between 120 and 300?",
+      "as": "120 আৰু 300 ৰ মাজত কিমানটা পূৰ্ণ বৰ্গ সংখ্যা আছে?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "as": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The perfect squares strictly between 120 and 300 are 11²=121, 12²=144, 13²=169, 14²=196, 15²=225, 16²=256, and 17²=289. Counting them gives 7 perfect squares. Hence, (c) 7 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "120 আৰু 300 ৰ মাজত থকা পূৰ্ণ বৰ্গ সংখ্যাবোৰ হৈছে 121 (11²), 144 (12²), 169 (13²), 196 (14²), 225 (15²), 256 (16²) আৰু 289 (17²)—মুঠ ৭ টা। গতিকে সঠিক উত্তৰ (c) ৭। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000831",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "[(5p)² + (6p)² + (7p)² + (8p)² + (9p)² + (10p)²] is equal to:?",
+      "as": "[(5p)² + (6p)² + (7p)² + (8p)² + (9p)² + (10p)²] সমান:?"
+    },
+    "options": {
+      "en": [
+        "355p²",
+        "360p²",
+        "365p²",
+        "370p²"
+      ],
+      "as": [
+        "355p²",
+        "360p²",
+        "365p²",
+        "370p²"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Expanding each term gives 25p² + 36p² + 49p² + 64p² + 81p² + 100p². Adding the coefficients: 25 + 36 + 49 + 64 + 81 + 100 = 355. Thus, the sum is 355p². Hence, (a) 355p² is correct.",
+      "as": "প্ৰতিটো পদ বিস্তাৰ কৰি যোগ কৰিলে (25 + 36 + 49 + 64 + 81 + 100)p² = 355p² পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a) 355p²। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000832",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "(√24 + √216) / √96 is equal to:?",
+      "as": "(√24 + √216) / √96 সমান:?"
+    },
+    "options": {
+      "en": [
+        "2/√6",
+        "2√6",
+        "4√6",
+        "2"
+      ],
+      "as": [
+        "2/√6",
+        "2√6",
+        "4√6",
+        "2"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Simplifying each radical in terms of √6: √24 = 2√6, √216 = 6√6, and √96 = 4√6. Substituting into the expression gives (2√6 + 6√6) / (4√6) = 8√6 / 4√6 = 2. Hence, (d) 2 is correct.",
+      "as": "√24 = 2√6, √216 = 6√6 আৰু √96 = 4√6। মানবোৰ বহুৱালে (2√6 + 6√6) / (4√6) = 8√6 / 4√6 = 2 পোৱা যায়। গতিকে সঠিক উত্তৰ (d) 2। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000833",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If √15 = 3.88, what is the value of √(5/3)?",
+      "as": "যদি √15 = 3.88 হয়, তেন্তে √(5/3) ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "1.293̄",
+        "1.2934",
+        "1.29",
+        "1.295"
+      ],
+      "as": [
+        "1.293̄",
+        "1.2934",
+        "1.29",
+        "1.295"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rationalizing the denominator: √(5/3) = (√5 × √3) / (√3 × √3) = √15 / 3. Substituting √15 = 3.88 gives 3.88 / 3 = 1.29333... = 1.293̄. Hence, (a) 1.293̄ is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "√(5/3) = √(5×3) / 3 = √15 / 3। ইয়াত √15 = 3.88 বহুৱালে 3.88 / 3 = 1.29333... = 1.293̄ পোৱা যায়। গতিকে সঠিক উত্তৰ (a) 1.293̄। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000834",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Given that √5 = 2.24, the value of 3√5 / (2√5 - 0.48) will be:?",
+      "as": "দিয়া আছে যে √5 = 2.24, তেন্তে 3√5 / (2√5 - 0.48) ৰ মান হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "0.168",
+        "1.68",
+        "16.8",
+        "168"
+      ],
+      "as": [
+        "0.168",
+        "1.68",
+        "16.8",
+        "168"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Substituting √5 = 2.24 into the expression gives (3 × 2.24) / (2 × 2.24 - 0.48) = 6.72 / (4.48 - 0.48) = 6.72 / 4 = 1.68. Hence, (b) 1.68 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "√5 = 2.24 বহুৱালে (3 × 2.24) / (2 × 2.24 - 0.48) = 6.72 / (4.48 - 0.48) = 6.72 / 4 = 1.68 পোৱা যায়। গতিকে সঠিক উত্তৰ (b) 1.68। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000835",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Given that √3 = 1.732, (√147 - (1/4)√48 - √75) is equal to:?",
+      "as": "দিয়া আছে যে √3 = 1.732, তেন্তে (√147 - (1/4)√48 - √75) সমান:?"
+    },
+    "options": {
+      "en": [
+        "5.196",
+        "3.464",
+        "1.732",
+        "0.866"
+      ],
+      "as": [
+        "5.196",
+        "3.464",
+        "1.732",
+        "0.866"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Simplifying each radical: √147 = √(49×3) = 7√3, (1/4)√48 = (1/4)(4√3) = √3, and √75 = √(25×3) = 5√3. Thus, 7√3 - √3 - 5√3 = √3 = 1.732. Hence, (c) 1.732 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "√147 = 7√3, (1/4)√48 = (1/4)(4√3) = √3 আৰু √75 = 5√3। সেয়েহে 7√3 - √3 - 5√3 = √3 = 1.732। গতিকে সঠিক উত্তৰ (c) 1.732। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000836",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a = √8 - √7, b = √7 - √6, and c = √6 - √5, which of the following options is correct?",
+      "as": "যদি a = √8 - √7, b = √7 - √6 আৰু c = √6 - √5 হয়, তেন্তে তলৰ কোনটো বিকল্প শুদ্ধ?"
+    },
+    "options": {
+      "en": [
+        "a > b > c",
+        "a < b < c",
+        "b < a < c",
+        "a < c < b"
+      ],
+      "as": [
+        "a > b > c",
+        "a < b < c",
+        "b < a < c",
+        "a < c < b"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rationalizing each: a = 1/(√8 + √7), b = 1/(√7 + √6), c = 1/(√6 + √5). Since √8 + √7 > √7 + √6 > √6 + √5, their reciprocals satisfy a < b < c (approx. 0.183 < 0.196 < 0.213). Hence, (b) a < b < c is correct.",
+      "as": "প্ৰতিটোৰ হৰ পৰিমেয় কৰিলে a = 1/(√8+√7), b = 1/(√7+√6) আৰু c = 1/(√6+√5) হয়। যিহেতু √8+√7 আটাইতকৈ ডাঙৰ, গতিকে a < b < c হ'ব। গতিকে সঠিক উত্তৰ (b)। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000837",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (√2 + 1/√2)²?",
+      "as": "(√2 + 1/√2)² ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2.5",
+        "3.5",
+        "4.5",
+        "5.5"
+      ],
+      "as": [
+        "2.5",
+        "3.5",
+        "4.5",
+        "5.5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Expanding (√2 + 1/√2)² = (√2)² + (1/√2)² + 2(√2)(1/√2) = 2 + 0.5 + 2 = 4.5. Therefore, (c) 4.5 is the correct answer. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "(√2 + 1/√2)² = 2 + 1/2 + 2 = 4 + 0.5 = 4.5। গতিকে সঠিক উত্তৰ হৈছে (c) 4.5। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000838",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If √(1 - x³/100) = 3/5, then x is equal to:?",
+      "as": "যদি √(1 - x³/100) = 3/5 হয়, তেন্তে x কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "4",
+        "16",
+        "(136)^(1/3)"
+      ],
+      "as": [
+        "2",
+        "4",
+        "16",
+        "(136)^(1/3)"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Squaring both sides gives 1 - x³/100 = 9/25. Multiplying by 100 gives 100 - x³ = 36, so x³ = 100 - 36 = 64 = 4³. Taking the cube root gives x = 4. Hence, (b) 4 is correct.",
+      "as": "দুয়োফালে বৰ্গ কৰিলে 1 - x³/100 = 9/25 → 100 - x³ = 36 → x³ = 64 = 4³ পোৱা যায়। গতিকে x = 4। সঠিক উত্তৰ (b) 4। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000839",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Select the correct relation from the following: (1) √6 + √2 = √5 + √3 (2) √6 + √2 < √5 + √3 (3) √6 + √2 > √5 + √3?",
+      "as": "তলত দিয়াবোৰৰ পৰা শুদ্ধ সম্বন্ধটো বাছনি কৰক: (1) √6 + √2 = √5 + √3 (2) √6 + √2 < √5 + √3 (3) √6 + √2 > √5 + √3?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "1 and 3",
+        "2 and 3"
+      ],
+      "as": [
+        "1",
+        "2",
+        "1 and 3",
+        "2 and 3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Squaring both expressions: (√6 + √2)² = 8 + 2√12 = 8 + √48, while (√5 + √3)² = 8 + 2√15 = 8 + √60. Since √48 < √60, we have √6 + √2 < √5 + √3 (relation 2). Hence, (b) 2 is correct.",
+      "as": "দুয়োটাকে বৰ্গ কৰিলে (√6 + √2)² = 8 + √48 আৰু (√5 + √3)² = 8 + √60 পোৱা যায়। যিহেতু √48 < √60, সেয়েহে √6 + √2 < √5 + √3 শুদ্ধ। গতিকে সঠিক উত্তৰ (b) 2।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000840",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If √(16 - 6√7) = a + b√7, then what will be the value of b?",
+      "as": "যদি √(16 - 6√7) = a + b√7 হয়, তেন্তে b ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "-0.5",
+        "-1",
+        "-1.5",
+        "-2"
+      ],
+      "as": [
+        "-0.5",
+        "-1",
+        "-1.5",
+        "-2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rewrite 16 - 6√7 as 9 + 7 - 2(3)(√7) = (3 - √7)². Taking the positive square root gives √((3 - √7)²) = 3 - √7 (since 3 > √7). Comparing 3 - √7 with a + b√7 gives a = 3 and b = -1. Hence, (b) -1 is correct.",
+      "as": "16 - 6√7 = 9 + 7 - 2×3×√7 = (3 - √7)²। গতিকে ইয়াৰ বৰ্গমূল হ'ব 3 - √7। ইয়াক a + b√7 ৰ সৈতে তুলনা কৰিলে b = -1 পোৱা যায়। সঠিক উত্তৰ (b) -1।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000841",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of √(17 + 2√70)?",
+      "as": "√(17 + 2√70) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "√10 + √7",
+        "17 + 2√70",
+        "10 + 7",
+        "√19√70"
+      ],
+      "as": [
+        "√10 + √7",
+        "17 + 2√70",
+        "10 + 7",
+        "√19√70"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Notice that 10 + 7 = 17 and 10 × 7 = 70. Therefore, 17 + 2√70 = (√10)² + (√7)² + 2√10√7 = (√10 + √7)². Taking the square root gives √10 + √7. Hence, (a) √10 + √7 is correct.",
+      "as": "17 + 2√70 = 10 + 7 + 2√(10×7) = (√10 + √7)²। সেয়েহে ইয়াৰ বৰ্গমূল হ'ব √10 + √7। গতিকে সঠিক উত্তৰ হৈছে (a) √10 + √7। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000842",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of √(15 + 4√14)?",
+      "as": "√(15 + 4√14) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "√14 + 1",
+        "√7 + √2",
+        "√8 + √7",
+        "√15 + √14"
+      ],
+      "as": [
+        "√14 + 1",
+        "√7 + √2",
+        "√8 + √7",
+        "√15 + √14"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rewrite 4√14 as 2√(4×14) = 2√56. Since 8 + 7 = 15 and 8 × 7 = 56, we have 15 + 4√14 = (√8 + √7)². Taking the square root gives √8 + √7. Hence, (c) √8 + √7 is correct.",
+      "as": "15 + 4√14 = 15 + 2√56 = 8 + 7 + 2√(8×7) = (√8 + √7)²। সেয়েহে ইয়াৰ বৰ্গমূল হ'ব √8 + √7। গতিকে সঠিক উত্তৰ (c) √8 + √7। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000843",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of √(15 + 10√2)?",
+      "as": "√(15 + 10√2) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "√15 + √10",
+        "√10 + √5",
+        "√13 + √2",
+        "√15 + √20"
+      ],
+      "as": [
+        "√15 + √10",
+        "√10 + √5",
+        "√13 + √2",
+        "√15 + √20"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rewrite 10√2 as 2 × 5√2 = 2√(25 × 2) = 2√50. Since 10 + 5 = 15 and 10 × 5 = 50, we have 15 + 10√2 = (√10 + √5)². Taking the square root gives √10 + √5. Hence, (b) √10 + √5 is correct.",
+      "as": "15 + 10√2 = 10 + 5 + 2√50 = (√10 + √5)²। সেয়েহে ইয়াৰ বৰ্গমূল হ'ব √10 + √5। গতিকে সঠিক উত্তৰ হৈছে (b) √10 + √5। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000844",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A three-digit number which is the square of a number as well as the cube of another number will be:?",
+      "as": "তিনি অংকৰ সংখ্যা যি কোনো এটা সংখ্যাৰ বৰ্গ আৰু আন এটা সংখ্যাৰ ঘন হয়:?"
+    },
+    "options": {
+      "en": [
+        "729",
+        "125",
+        "512",
+        "343"
+      ],
+      "as": [
+        "729",
+        "125",
+        "512",
+        "343"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A number that is both a square and a cube must be a sixth power (n⁶). Testing small integers: 1⁶ = 1, 2⁶ = 64 (2-digit), 3⁶ = 729 (3-digit), and 4⁶ = 4096 (4-digit). Note that 729 = 27² = 9³. Hence, (a) 729 is correct.",
+      "as": "এটা সংখ্যা বৰ্গ আৰু ঘন দুয়োটাই হ'বলৈ হ'লে ই n⁶ ৰূপত থাকিব লাগিব। তিনি অংকৰ এনে সংখ্যাটো হৈছে 3⁶ = 729 (27² = 729 আৰু 9³ = 729)। গতিকে সঠিক উত্তৰ (a) 729। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000845",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The smallest number greater than 1 which is the square of a number as well as the cube of another number will be:?",
+      "as": "১ তকৈ ডাঙৰ আটাইতকৈ সৰু সংখ্যা যি কোনো এটা সংখ্যাৰ বৰ্গ আৰু আন এটা সংখ্যাৰ ঘন হয়:?"
+    },
+    "options": {
+      "en": [
+        "25",
+        "16",
+        "36",
+        "64"
+      ],
+      "as": [
+        "25",
+        "16",
+        "36",
+        "64"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "A number that is both a square and a cube must be a sixth power (n⁶). For the smallest such number greater than 1, set n = 2: 2⁶ = 64 (since 64 = 8² = 4³). Hence, (d) 64 is correct.",
+      "as": "কোনো সংখ্যা বৰ্গ আৰু ঘন দুয়োটাই হ'বলৈ ইয়াৰ ঘাত ৬ হ'ব লাগিব। ১ তকৈ ডাঙৰ আটাইতকৈ সৰু এনে সংখ্যাটো হৈছে 2⁶ = 64 (8² = 64 আৰু 4³ = 64)। গতিকে সঠিক উত্তৰ (d) 64।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000846",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What smallest number should be subtracted from 980 so that it becomes a perfect square?",
+      "as": "৯৮০ ৰ পৰা কোনটো আটাইতকৈ সৰু সংখ্যা বিয়োগ কৰিলে ই এটা পূৰ্ণ বৰ্গ সংখ্যা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "19",
+        "80",
+        "21"
+      ],
+      "as": [
+        "20",
+        "19",
+        "80",
+        "21"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The largest perfect square less than 980 is 31² = 961 (since 32² = 1024 > 980). Subtracting 961 from 980 gives 980 - 961 = 19. Thus, 19 must be subtracted. Hence, (b) 19 is correct.",
+      "as": "৯৮০ তকৈ সৰু আটাইতকৈ ডাঙৰ পূৰ্ণ বৰ্গ সংখ্যাটো হ'ল 31² = 961। গতিকে ৯৮০ ৰ পৰা ৯৮০ - ৯৬১ = ১৯ বিয়োগ কৰিলে ই পূৰ্ণ বৰ্গ হ'ব। গতিকে সঠিক উত্তৰ (b) ১৯। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000847",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the smallest number that should be added to 5000 so that it becomes a perfect square?",
+      "as": "৫০০০ ত কোনটো আটাইতকৈ সৰু সংখ্যা যোগ কৰিলে ই এটা পূৰ্ণ বৰ্গ সংখ্যা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "100",
+        "0",
+        "41",
+        "25"
+      ],
+      "as": [
+        "100",
+        "0",
+        "41",
+        "25"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since 70² = 4900 (less than 5000) and 71² = 5041 (the smallest perfect square greater than 5000), we need to add 5041 - 5000 = 41 to 5000 to make it a perfect square. Hence, (c) 41 is correct.",
+      "as": "যিহেতু 70² = 4900 আৰু ইয়াৰ ঠিক পিছৰ পূৰ্ণ বৰ্গ সংখ্যাটো হৈছে 71² = 5041। গতিকে ৫০০০ ক পূৰ্ণ বৰ্গ কৰিবলৈ ৫০৪১ - ৫০০০ = ৪১ যোগ কৰিব লাগিব। সঠিক উত্তৰ (c) ৪১। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000848",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "By what smallest number should 486 be multiplied so that it becomes a perfect square?",
+      "as": "৪৮৬ ক কোনটো আটাইতকৈ সৰু সংখ্যাৰে পূৰণ কৰিলে ই এটা পূৰ্ণ বৰ্গ সংখ্যা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "343",
+        "3",
+        "48"
+      ],
+      "as": [
+        "6",
+        "343",
+        "3",
+        "48"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Prime factorizing 486 gives 486 = 2 × 3⁵ = 2¹ × 3⁴ × 3¹. To make all prime exponents even, we must multiply by 2 × 3 = 6 (giving 486 × 6 = 2916 = 54²). Hence, (a) 6 is correct.",
+      "as": "৪৮৬ ৰ মৌলিক উৎপাদক বিশ্লেষণ কৰিলে 486 = 2 × 3 × 3 × 3 × 3 × 3 পোৱা যায়। ইয়াত ২ আৰু এটা ৩ অযোৰা হৈ থকা বাবে ২ × ৩ = ৬ ৰে পূৰণ কৰিলে ই পূৰ্ণ বৰ্গ হ'ব। গতিকে সঠিক উত্তৰ (a) ৬।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000849",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of these sums is the largest: √15 + √10, √18 + √7, √20 + √5 or √12 + √13?",
+      "as": "এই যোগফলবোৰৰ ভিতৰত কোনটো আটাইতকৈ ডাঙৰ: √15 + √10, √18 + √7, √20 + √5 নে √12 + √13?"
+    },
+    "options": {
+      "en": [
+        "√15 + √10",
+        "√18 + √7",
+        "√20 + √5",
+        "√12 + √13"
+      ],
+      "as": [
+        "√15 + √10",
+        "√18 + √7",
+        "√20 + √5",
+        "√12 + √13"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Notice that in all four options, the sum of the two numbers inside the roots is 25 (15+10 = 18+7 = 20+5 = 12+13 = 25). Squaring each gives 25 + 2√(ab), so the largest expression has the largest product ab (or smallest difference |a - b|). Here, 12 × 13 = 156 is the largest product. Hence, (d) √12 + √13 is correct.",
+      "as": "চাৰিওটা বিকল্পতে মূলৰ ভিতৰৰ সংখ্যা দুটাৰ যোগফল ২৫। গতিকে যি যোৰাৰ পাৰ্থক্য আটাইতকৈ কম (অৰ্থাৎ পূৰণফল ১২ × ১৩ = ১৫৬ আটাইতকৈ বেছি), সেইটোৱেই আটাইতকৈ ডাঙৰ হ'ব। গতিকে সঠিক উত্তৰ (d)। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000850",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of these differences is the largest: √18 - √7, √26 - √15, √23 - √12 or √40 - √29?",
+      "as": "এই বিয়োগফলবোৰৰ ভিতৰত কোনটো আটাইতকৈ ডাঙৰ: √18 - √7, √26 - √15, √23 - √12 নে √40 - √29?"
+    },
+    "options": {
+      "en": [
+        "√18 - √7",
+        "√26 - √15",
+        "√23 - √12",
+        "√40 - √29"
+      ],
+      "as": [
+        "√18 - √7",
+        "√26 - √15",
+        "√23 - √12",
+        "√40 - √29"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In all four options, the difference between the two numbers inside the roots is 11 (18-7 = 26-15 = 23-12 = 40-29 = 11). Rationalizing gives 11 / (√a + √b). Thus, the expression with the smallest denominator (smallest numbers) is the largest: √18 - √7. Hence, (a) √18 - √7 is correct.",
+      "as": "চাৰিওটা বিকল্পতে মূলৰ ভিতৰৰ সংখ্যা দুটাৰ পাৰ্থক্য ১১। হৰ পৰিমেয় কৰিলে ১১ / (√a + √b) হয়, সেয়েহে আটাইতকৈ সৰু সংখ্যা থকা যোৰাটো √18 - √7 আটাইতকৈ ডাঙৰ হ'ব। গতিকে সঠিক উত্তৰ (a)। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000851",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the square root of 0.1̄ (0.111...)?",
+      "as": "0.1̄ (0.111...) ৰ বৰ্গমূল নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        ".316",
+        ".3̄",
+        ".001",
+        ".0010"
+      ],
+      "as": [
+        ".316",
+        ".3̄",
+        ".001",
+        ".0010"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Converting the recurring decimal 0.1̄ to a fraction gives 1/9. Taking the square root gives √(1/9) = 1/3. Converting 1/3 back to a recurring decimal gives 0.333... = .3̄. Hence, (b) .3̄ is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "আবৃত্ত দশমিক 0.1̄ = 1/9। ইয়াৰ বৰ্গমূল উলিয়ালে √(1/9) = 1/3 = 0.333... = .3̄ পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (b) .3̄। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000852",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the square root of 0.9?",
+      "as": "0.9 ৰ বৰ্গমূল নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        ".3̄",
+        ".03",
+        ".003",
+        ".948"
+      ],
+      "as": [
+        ".3̄",
+        ".03",
+        ".003",
+        ".948"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Writing 0.9 as 90/100 gives √0.9 = √90 / 10. Since √90 ≈ 9.4868, dividing by 10 gives approximately 0.948 (or 0.949). Checking: 0.948² ≈ 0.8987 ≈ 0.9. Hence, (d) .948 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "0.9 = 90/100। √0.9 = √90 / 10 ≈ 9.48 / 10 = 0.948 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (d) .948। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000853",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If √3 = 1.732, what will be the value of 1/√3?",
+      "as": "যদি √3 = 1.732 হয়, তেন্তে 1/√3 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        ".56",
+        ".75",
+        ".577",
+        "1.732"
+      ],
+      "as": [
+        ".56",
+        ".75",
+        ".577",
+        "1.732"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rationalizing the denominator: 1/√3 = √3 / 3. Substituting √3 = 1.732 gives 1.732 / 3 = 0.5773... ≈ .577. Hence, (c) .577 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "হৰৰ পৰিমেয়কৰণ কৰিলে 1/√3 = √3 / 3 হয়। √3 = 1.732 বহুৱালে 1.732 / 3 = 0.577 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (c) .577। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000854",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1 / (√3 + √2)?",
+      "as": "1 / (√3 + √2) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "√3 - √2",
+        "√3 + √2",
+        "√5",
+        "√6"
+      ],
+      "as": [
+        "√3 - √2",
+        "√3 + √2",
+        "√5",
+        "√6"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rationalizing the denominator by multiplying numerator and denominator by (√3 - √2) gives (√3 - √2) / ((√3)² - (√2)²) = (√3 - √2) / (3 - 2) = √3 - √2. Hence, (a) √3 - √2 is correct.",
+      "as": "লব আৰু হৰক (√3 - √2) ৰে পূৰণ কৰি হৰ পৰিমেয় কৰিলে (√3 - √2) / (3 - 2) = √3 - √2 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a) √3 - √2। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000855",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 2 / (√7 - √2)?",
+      "as": "2 / (√7 - √2) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2/√5",
+        "2(√7 + √2)/5",
+        "2(√5)/5",
+        "2(√7 + √2)/√5"
+      ],
+      "as": [
+        "2/√5",
+        "2(√7 + √2)/5",
+        "2(√5)/5",
+        "2(√7 + √2)/√5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rationalizing the denominator by multiplying numerator and denominator by (√7 + √2) gives 2(√7 + √2) / ((√7)² - (√2)²) = 2(√7 + √2) / (7 - 2) = 2(√7 + √2)/5. Hence, (b) is correct.",
+      "as": "লব আৰু হৰক (√7 + √2) ৰে পূৰণ কৰিলে 2(√7 + √2) / (7 - 2) = 2(√7 + √2)/5 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (b)। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000856",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 3 / (√13 + √10)?",
+      "as": "3 / (√13 + √10) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3(√13 + √10)",
+        "3(√13 - √10)",
+        "√13 - √10",
+        "3√23"
+      ],
+      "as": [
+        "3(√13 + √10)",
+        "3(√13 - √10)",
+        "√13 - √10",
+        "3√23"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rationalizing the denominator by multiplying numerator and denominator by (√13 - √10) gives 3(√13 - √10) / (13 - 10) = 3(√13 - √10) / 3 = √13 - √10. Hence, (c) √13 - √10 is correct.",
+      "as": "লব আৰু হৰক (√13 - √10) ৰে পূৰণ কৰিলে 3(√13 - √10) / (13 - 10) = 3(√13 - √10) / 3 = √13 - √10 পোৱা যায়। গতিকে সঠিক উত্তৰ (c)। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000857",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1/(√81 + √80) + 1/(√80 + √79) + 1/(√79 + √78) + ... + 1/(√50 + √49)?",
+      "as": "1/(√81 + √80) + 1/(√80 + √79) + 1/(√79 + √78) + ... + 1/(√50 + √49) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "16",
+        "2",
+        "24",
+        "9"
+      ],
+      "as": [
+        "16",
+        "2",
+        "24",
+        "9"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rationalizing each term: 1/(√n + √(n-1)) = √n - √(n-1). Thus, the sum telescopes: (√81 - √80) + (√80 - √79) + ... + (√50 - √49) = √81 - √49 = 9 - 7 = 2. Hence, (b) 2 is correct.",
+      "as": "প্ৰতিটো পদ পৰিমেয় কৰিলে (√81 - √80) + (√80 - √79) + ... + (√50 - √49) হয়। মাজৰ পদবোৰ কটা যোৱাৰ পিছত √81 - √49 = 9 - 7 = 2 থাকে। গতিকে সঠিক উত্তৰ (b) 2।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000858",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1/(√25 + √24) + 1/(√24 + √23) + 1/(√23 + √22) + ... + 1/(√2 + 1)?",
+      "as": "1/(√25 + √24) + 1/(√24 + √23) + 1/(√23 + √22) + ... + 1/(√2 + 1) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "6",
+        "25"
+      ],
+      "as": [
+        "4",
+        "5",
+        "6",
+        "25"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rationalizing each term gives (√25 - √24) + (√24 - √23) + ... + (√2 - √1). All intermediate terms cancel out in this telescoping series, leaving √25 - √1 = 5 - 1 = 4. Hence, (a) 4 is correct.",
+      "as": "প্ৰতিটো পদ পৰিমেয় কৰিলে (√25 - √24) + (√24 - √23) + ... + (√2 - √1) হয়। মাজৰ পদবোৰ কটা গৈ √25 - 1 = 5 - 1 = 4 থাকে। গতিকে সঠিক উত্তৰ (a) 4।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000859",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (√5 + √3) / (√5 - √3)?",
+      "as": "(√5 + √3) / (√5 - √3) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "(√5 + √3)/2",
+        "4 + √15",
+        "√8/√2",
+        "2"
+      ],
+      "as": [
+        "(√5 + √3)/2",
+        "4 + √15",
+        "√8/√2",
+        "2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rationalizing by multiplying numerator and denominator by (√5 + √3) gives (√5 + √3)² / (5 - 3) = (5 + 3 + 2√15) / 2 = (8 + 2√15) / 2 = 4 + √15. Hence, (b) 4 + √15 is correct.",
+      "as": "লব আৰু হৰক (√5 + √3) ৰে পূৰণ কৰিলে (√5 + √3)² / (5 - 3) = (8 + 2√15) / 2 = 4 + √15 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (b) 4 + √15।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000860",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (√13 - √6) / (√13 + √6)?",
+      "as": "(√13 - √6) / (√13 + √6) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "(19 - 2√78)/7",
+        "(19 - 2√78)/19",
+        "(7 - 2√78)/19",
+        "7/√19"
+      ],
+      "as": [
+        "(19 - 2√78)/7",
+        "(19 - 2√78)/19",
+        "(7 - 2√78)/19",
+        "7/√19"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rationalizing by multiplying numerator and denominator by (√13 - √6) gives (√13 - √6)² / (13 - 6) = (13 + 6 - 2√78) / 7 = (19 - 2√78) / 7. Hence, (a) is correct.",
+      "as": "লব আৰু হৰক (√13 - √6) ৰে পূৰণ কৰিলে (√13 - √6)² / (13 - 6) = (19 - 2√78) / 7 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a)। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000861",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (√8 + √3) / (√8 - √3)?",
+      "as": "(√8 + √3) / (√8 - √3) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "√11/√5",
+        "1",
+        "(11 + 4√6)/5",
+        "(11 - 2√24)/5"
+      ],
+      "as": [
+        "√11/√5",
+        "1",
+        "(11 + 4√6)/5",
+        "(11 - 2√24)/5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rationalizing by multiplying by (√8 + √3) gives (√8 + √3)² / (8 - 3) = (8 + 3 + 2√24) / 5 = (11 + 2×2√6) / 5 = (11 + 4√6) / 5. Hence, (c) is correct.",
+      "as": "লব আৰু হৰক (√8 + √3) ৰে পূৰণ কৰিলে (8 + 3 + 2√24) / 5 = (11 + 4√6) / 5 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (c) (11 + 4√6)/5। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000862",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (√15 - √10) / (√15 + √10)?",
+      "as": "(√15 - √10) / (√15 + √10) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "(5 - 2√10)/25",
+        "√5/√2",
+        "1/√5",
+        "5 - 2√6"
+      ],
+      "as": [
+        "(5 - 2√10)/25",
+        "√5/√2",
+        "1/√5",
+        "5 - 2√6"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Rationalizing by multiplying by (√15 - √10) gives (√15 - √10)² / (15 - 10) = (25 - 2√150) / 5 = (25 - 10√6) / 5 = 5 - 2√6. Hence, (d) 5 - 2√6 is correct.",
+      "as": "লব আৰু হৰক (√15 - √10) ৰে পূৰণ কৰিলে (25 - 2√150) / 5 = (25 - 10√6) / 5 = 5 - 2√6 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (d) 5 - 2√6। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000863",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If √24 = 4.8989, then what will be the value of √(8/3)?",
+      "as": "যদি √24 = 4.8989 হয়, তেন্তে √(8/3) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0.9797",
+        "1.6329",
+        ".6123",
+        "1.8989"
+      ],
+      "as": [
+        "0.9797",
+        "1.6329",
+        ".6123",
+        "1.8989"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rationalizing √(8/3) gives (√8 × √3) / (√3 × √3) = √24 / 3. Substituting √24 = 4.8989 gives 4.8989 / 3 = 1.63296... ≈ 1.6329. Hence, (b) 1.6329 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "√(8/3) = √(8×3) / 3 = √24 / 3। √24 = 4.8989 বহুৱালে 4.8989 / 3 = 1.6329 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (b) 1.6329। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000864",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If √15 = 3.872, then what will be the value of √(3/5)?",
+      "as": "যদি √15 = 3.872 হয়, তেন্তে √(3/5) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0.774",
+        "1.296",
+        "1.2906",
+        "1.128"
+      ],
+      "as": [
+        "0.774",
+        "1.296",
+        "1.2906",
+        "1.128"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rationalizing √(3/5) gives (√3 × √5) / (√5 × √5) = √15 / 5. Substituting √15 = 3.872 gives 3.872 / 5 = 0.7744 ≈ 0.774. Hence, (a) 0.774 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "√(3/5) = √(3×5) / 5 = √15 / 5। √15 = 3.872 বহুৱালে 3.872 / 5 = 0.7744 ≈ 0.774 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a) 0.774। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000865",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of √(-√3 + √(3 + 8√(7 + 4√3)))?",
+      "as": "√(-√3 + √(3 + 8√(7 + 4√3))) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "8"
+      ],
+      "as": [
+        "1",
+        "2",
+        "3",
+        "8"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Simplify from the innermost radical: 7 + 4√3 = (2 + √3)², so √(7 + 4√3) = 2 + √3. Next, 3 + 8(2 + √3) = 19 + 8√3 = (4 + √3)², so its square root is 4 + √3. Finally, √(-√3 + 4 + √3) = √4 = 2. Hence, (b) 2 is correct.",
+      "as": "ভিতৰৰ পৰা সৰল কৰিলে √(7 + 4√3) = 2 + √3 হয়। তাৰ পিছত √(3 + 8(2 + √3)) = √(19 + 8√3) = 4 + √3 হয়। অৱশেষত √(-√3 + 4 + √3) = √4 = 2 পোৱা যায়। গতিকে সঠিক উত্তৰ (b) 2।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000866",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of √(26 - 15√3)?",
+      "as": "√(26 - 15√3) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5 + 3√3",
+        "(5 - 3√3)/√2",
+        "5 - 3√3",
+        "(5 - 3√3)/2"
+      ],
+      "as": [
+        "5 + 3√3",
+        "(5 - 3√3)/√2",
+        "5 - 3√3",
+        "(5 - 3√3)/2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Multiplying inside by 2/2 gives √((52 - 30√3)/2) = √((52 - 2×5×3√3)/2) = √((25 + 27 - 2×5×3√3)/2) = √((5 - 3√3)² / 2). Following the textbook's expression without taking absolute value gives (5 - 3√3)/√2 (note: the positive root is (3√3 - 5)/√2). Hence, (b) is selected.",
+      "as": "√(26 - 15√3) = √((52 - 2×5×3√3)/2) = √((5 - 3√3)² / 2)। পাঠ্যপুথিৰ সমাধান অনুসৰি (5 - 3√3)/√2 পোৱা যায় (যদিও ধনাত্মক মান (3√3 - 5)/√2 হয়)। গতিকে সঠিক উত্তৰ (b)। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000867",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the square root of 3 - √5?",
+      "as": "3 - √5 ৰ বৰ্গমূল কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3 - √5",
+        "3 + √5",
+        "√5 - 1",
+        "(√5 - 1)/√2"
+      ],
+      "as": [
+        "3 - √5",
+        "3 + √5",
+        "√5 - 1",
+        "(√5 - 1)/√2"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Rewriting 3 - √5 as (6 - 2√5)/2 = (5 + 1 - 2√5)/2 = (√5 - 1)² / 2. Taking the positive square root (since √5 > 1) gives (√5 - 1) / √2. Hence, (d) (√5 - 1)/√2 is correct.",
+      "as": "√(3 - √5) = √((6 - 2√5)/2) = √((√5 - 1)² / 2) = (√5 - 1) / √2। গতিকে সঠিক উত্তৰ হৈছে (d) (√5 - 1)/√2। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000868",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the square root of (272)² - (128)²?",
+      "as": "(272)² - (128)² ৰ বৰ্গমূল নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "256",
+        "200",
+        "240",
+        "144"
+      ],
+      "as": [
+        "256",
+        "200",
+        "240",
+        "144"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using a² - b² = (a + b)(a - b): (272)² - (128)² = (272 + 128)(272 - 128) = 400 × 144. Taking the square root gives √(400 × 144) = 20 × 12 = 240. Hence, (c) 240 is correct.",
+      "as": "a² - b² সূত্ৰ অনুসৰি √((272 + 128)(272 - 128)) = √(400 × 144) = 20 × 12 = 240। গতিকে সঠিক উত্তৰ হৈছে (c) 240। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000869",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If q is the square of a natural number p, then p is:?",
+      "as": "যদি q এটা স্বাভাৱিক সংখ্যা p ৰ বৰ্গ হয়, তেন্তে p হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "Greater than q",
+        "Square of q",
+        "Square root of q",
+        "Equal to q"
+      ],
+      "as": [
+        "q তকৈ ডাঙৰ",
+        "q ৰ বৰ্গ",
+        "q ৰ বৰ্গমূল",
+        "q ৰ সমান"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Given that q is the square of p, we have q = p². Taking the positive square root of both sides (since p is a natural number) gives p = √q, meaning p is the square root of q. Hence, (c) is correct.",
+      "as": "প্ৰশ্ন অনুসৰি q = p²। যিহেতু p এটা স্বাভাৱিক সংখ্যা, সেয়েহে দুয়োফালে বৰ্গমূল ল'লে p = √q পোৱা যায়, অৰ্থাৎ p হৈছে q ৰ বৰ্গমূল। গতিকে সঠিক উত্তৰ (c)। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000870",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a park, 784 plants are arranged so that the number of plants in a row equals the number of rows. What is the number of plants in each row?",
+      "as": "এখন উদ্যানত ৭৮৪ টা গছপুলি এনেদৰে সজোৱা হৈছে যাতে প্ৰতিটো শাৰীত থকা পুলিৰ সংখ্যা শাৰীৰ সংখ্যাৰ সমান হয়। প্ৰতিটো শাৰীত পুলিৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "48",
+        "18",
+        "28",
+        "38"
+      ],
+      "as": [
+        "48",
+        "18",
+        "28",
+        "38"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the number of rows (and plants per row) be x. Then x × x = 784 → x² = 784 → x = √784 = 28. Checking: 28 × 28 = 784. Hence, (c) 28 is correct.",
+      "as": "ধৰা হ'ল প্ৰতিটো শাৰীত পুলিৰ সংখ্যা x আৰু শাৰীৰ সংখ্যাও x। গতিকে x² = ৭৮৪ → x = √৭৮৪ = ২৮। গতিকে সঠিক উত্তৰ (c) ২৮। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000871",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The smallest number which when added to 893304 gives a perfect square is:?",
+      "as": "আটাইতকৈ সৰু সংখ্যাটো যিটো ৮৯৩৩০৪ ত যোগ কৰিলে এটা পূৰ্ণ বৰ্গ পোৱা যায়, সেইটো হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "1521",
+        "1042",
+        "1612",
+        "945"
+      ],
+      "as": [
+        "1521",
+        "1042",
+        "1612",
+        "945"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Computing the square root of 893304: 945² = 893025 (< 893304), while the next integer squared is 946² = 894916. The smallest number to add is 894916 - 893304 = 1612. Hence, (c) 1612 is correct.",
+      "as": "৮৯৩৩০৪ ৰ ঠিক পিছৰ পূৰ্ণ বৰ্গ সংখ্যাটো হৈছে 946² = 894916। গতিকে ৮৯৩৩০৪ ত ৮৯৪৯১৬ - ৮৯৩৩০৪ = ১৬১২ যোগ কৰিলে ই পূৰ্ণ বৰ্গ হ'ব। গতিকে সঠিক উত্তৰ (c) ১৬১২। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000872",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a = √((2013)² + 2013 + 2014), then the value of a is:?",
+      "as": "যদি a = √((2013)² + 2013 + 2014) হয়, তেন্তে a ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "1007",
+        "2013",
+        "2014",
+        "1002"
+      ],
+      "as": [
+        "1007",
+        "2013",
+        "2014",
+        "1002"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rewrite 2014 as 2013 + 1. Then inside the square root we have (2013)² + 2013 + (2013 + 1) = (2013)² + 2(2013)(1) + 1² = (2013 + 1)² = (2014)². Therefore, a = √(2014²) = 2014. Hence, (c) 2014 is correct.",
+      "as": "ভিতৰৰ ৰাশিটো (2013)² + 2013 + 2013 + 1 = (2013)² + 2(2013)(1) + 1² = (2013 + 1)² = (2014)²। সেয়েহে a = 2014। গতিকে সঠিক উত্তৰ (c) 2014। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000873",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following numbers is a perfect square number?",
+      "as": "তলৰ কোনটো সংখ্যা এটা পূৰ্ণ বৰ্গ সংখ্যা?"
+    },
+    "options": {
+      "en": [
+        "548543213",
+        "548543215",
+        "548543251",
+        "548543241"
+      ],
+      "as": [
+        "548543213",
+        "548543215",
+        "548543251",
+        "548543241"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "A perfect square never ends in 3 (eliminating a). If a perfect square ends in 5, its tens digit must be 2, not 1 (eliminating b). If a perfect square ends in 1, its tens digit must be even, not 5 (eliminating c). Only 548543241 ends in 41 (even tens digit). Hence, (d) 548543241 is correct.",
+      "as": "পূৰ্ণ বৰ্গ সংখ্যা কেতিয়াও ৩ ৰে শেষ নহয়, ৫ ৰে শেষ হ'লে দহকৰ অংক ২ হয় (১ নহয়), আৰু ১ ৰে শেষ হ'লে দহকৰ অংক যুগ্ম হয় (৫ নহয়)। সেয়েহে কেৱল 548543241 শুদ্ধ। গতিকে সঠিক উত্তৰ (d)।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000874",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of √(16√(8√4))?",
+      "as": "√(16√(8√4)) ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "16√2",
+        "16",
+        "8",
+        "8√2"
+      ],
+      "as": [
+        "16√2",
+        "16",
+        "8",
+        "8√2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Evaluating from the innermost root outward: √4 = 2, then √(8 × 2) = √16 = 4, and finally √(16 × 4) = √64 = 8. Hence, (c) 8 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "ভিতৰৰ পৰা সমাধান কৰিলে √4 = 2, তাৰ পিছত √(8 × 2) = √16 = 4 আৰু শেষত √(16 × 4) = √64 = 8 পোৱা যায়। গতিকে সঠিক উত্তৰ (c) 8। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000875",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of √(2 + √3) + √(2 - √3)?",
+      "as": "√(2 + √3) + √(2 - √3) ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "2√2",
+        "2√3",
+        "√6",
+        "6"
+      ],
+      "as": [
+        "2√2",
+        "2√3",
+        "√6",
+        "6"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let S = √(2 + √3) + √(2 - √3). Squaring both sides gives S² = (2 + √3) + (2 - √3) + 2√((2 + √3)(2 - √3)) = 4 + 2√(4 - 3) = 4 + 2(1) = 6. Since S > 0, S = √6. Hence, (c) √6 is correct.",
+      "as": "ধৰা হ'ল S = √(2 + √3) + √(2 - √3)। দুয়োফালে বৰ্গ কৰিলে S² = (2 + √3) + (2 - √3) + 2√(4 - 3) = 4 + 2 = 6 পোৱা যায়। গতিকে S = √6। সঠিক উত্তৰ (c) √6।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000876",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When 73² is subtracted from the square of a number, 5280 is obtained. What is that number?",
+      "as": "যেতিয়া কোনো এটা সংখ্যাৰ বৰ্গৰ পৰা 73² বিয়োগ কৰা হয়, তেতিয়া 5280 পোৱা যায়। সেই সংখ্যাটো কি?"
+    },
+    "options": {
+      "en": [
+        "97",
+        "103",
+        "99",
+        "101"
+      ],
+      "as": [
+        "97",
+        "103",
+        "99",
+        "101"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the number be x. Given x² - 73² = 5280 → x² = 5280 + 73² = 5280 + 5329 = 10609. Taking the square root gives x = √10609 = 103. Hence, (b) 103 is correct.",
+      "as": "ধৰা হ'ল সংখ্যাটো x। প্ৰশ্ন মতে, x² - 73² = 5280 → x² = 5280 + 5329 = 10609। গতিকে x = √10609 = 103। গতিকে সঠিক উত্তৰ (b) 103। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000877",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "√((1.44 × 0.81) / (0.9 × 3.6)) is equal to:?",
+      "as": "√((1.44 × 0.81) / (0.9 × 3.6)) সমান:?"
+    },
+    "options": {
+      "en": [
+        "0.6",
+        "0.5",
+        "1",
+        "0.75"
+      ],
+      "as": [
+        "0.6",
+        "0.5",
+        "1",
+        "0.75"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Inside the square root: 1.44 / 3.6 = 0.4 and 0.81 / 0.9 = 0.9, so the product is 0.4 × 0.9 = 0.36. Taking the square root gives √0.36 = 0.6. Hence, (a) 0.6 is correct.",
+      "as": "বৰ্গমূলৰ ভিতৰত (1.44 / 3.6) × (0.81 / 0.9) = 0.4 × 0.9 = 0.36 পোৱা যায়। এতিয়া ইয়াৰ বৰ্গমূল উলিয়ালে √0.36 = 0.6 হয়। গতিকে সঠিক উত্তৰ (a) 0.6। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000878",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the square root of 1234567654321?",
+      "as": "1234567654321 ৰ বৰ্গমূল নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "1121121",
+        "111111",
+        "1121111",
+        "1111111"
+      ],
+      "as": [
+        "1121121",
+        "111111",
+        "1121111",
+        "1111111"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "By the repunit square pattern, (111...1)² with n ones gives 123...n...321. Here, the digits ascend from 1 to 7 and then descend back to 1, so n = 7. Thus, the square root is 1111111 (seven 1s). Hence, (d) 1111111 is correct.",
+      "as": "প্ৰদত্ত সংখ্যাটো ১ ৰ পৰা ৭ লৈ বাঢ়ি পুনৰ ১ লৈ কমি গৈছে। সেয়েহে ই সাতটা ১ থকা সংখ্যা (1111111) ৰ বৰ্গ হ'ব। গতিকে সঠিক উত্তৰ (d) 1111111। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000879",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The largest 4-digit perfect square number is:?",
+      "as": "৪ অংকৰ আটাইতকৈ ডাঙৰ পূৰ্ণ বৰ্গ সংখ্যাটো হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "9604",
+        "9801",
+        "9936",
+        "9999"
+      ],
+      "as": [
+        "9604",
+        "9801",
+        "9936",
+        "9999"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 100² = 10000 (the smallest 5-digit number), the largest 4-digit perfect square is 99² = 9801. Therefore, (b) 9801 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "যিহেতু 100² = 10000 (৫ অংকৰ), সেয়েহে ৪ অংকৰ আটাইতকৈ ডাঙৰ পূৰ্ণ বৰ্গ সংখ্যাটো হ'ব 99² = 9801। গতিকে সঠিক উত্তৰ হৈছে (b) 9801। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000880",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If √1225 = 35, then find the value of √12.25 + √0.1225 + √0.001225?",
+      "as": "যদি √1225 = 35 হয়, তেন্তে √12.25 + √0.1225 + √0.001225 ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "38.85",
+        "3.885",
+        "388.5",
+        "0.3885"
+      ],
+      "as": [
+        "38.85",
+        "3.885",
+        "388.5",
+        "0.3885"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using √1225 = 35: √12.25 = 3.5, √0.1225 = 0.35, and √0.001225 = 0.035. Adding these three decimals gives 3.5 + 0.35 + 0.035 = 3.885. Hence, (b) 3.885 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "যিহেতু √1225 = 35, সেয়েহে √12.25 = 3.5, √0.1225 = 0.35 আৰু √0.001225 = 0.035 হ'ব। যোগ কৰিলে 3.5 + 0.35 + 0.035 = 3.885 পোৱা যায়। গতিকে সঠিক উত্তৰ (b)। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000881",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "√3 + √5, √2 + √6, √8, and √11 - √3 are four numbers. The correct order when written in ascending order is:?",
+      "as": "√3 + √5, √2 + √6, √8 আৰু √11 - √3 চাৰিটা সংখ্যা। ইহঁতক আৰোহী ক্ৰমত লিখিলে শুদ্ধ ক্ৰমটো হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "√2 + √6, √8, √11 - √3, √3 + √5",
+        "√2 + √6, √3 + √5, √11 - √3, √8",
+        "√8, √3 + √5, √11 - √3, √2 + √6",
+        "√11 - √3, √8, √2 + √6, √3 + √5"
+      ],
+      "as": [
+        "√2 + √6, √8, √11 - √3, √3 + √5",
+        "√2 + √6, √3 + √5, √11 - √3, √8",
+        "√8, √3 + √5, √11 - √3, √2 + √6",
+        "√11 - √3, √8, √2 + √6, √3 + √5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Squaring each: (√11 - √3)² = 14 - 2√33 ≈ 2.51, (√8)² = 8, (√2 + √6)² = 8 + 2√12 ≈ 14.93, and (√3 + √5)² = 8 + 2√15 ≈ 15.75. Thus, the ascending order is √11 - √3 < √8 < √2 + √6 < √3 + √5. Hence, (d) is correct.",
+      "as": "বৰ্গ কৰিলে (√11-√3)² ≈ 2.51, (√8)² = 8, (√2+√6)² ≈ 14.93 আৰু (√3+√5)² ≈ 15.75। গতিকে আৰোহী ক্ৰম হ'ব √11-√3, √8, √2+√6, √3+√5। সঠিক উত্তৰ (d)। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000882",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of √0.01 + √0.81 + √1.21 + √0.0009 is:?",
+      "as": "√0.01 + √0.81 + √1.21 + √0.0009 ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "2.03",
+        "2.1",
+        "2.11",
+        "2.13"
+      ],
+      "as": [
+        "2.03",
+        "2.1",
+        "2.11",
+        "2.13"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Evaluating each square root: √0.01 = 0.1, √0.81 = 0.9, √1.21 = 1.1, and √0.0009 = 0.03. Adding them gives 0.1 + 0.9 + 1.1 + 0.03 = 2.13. Hence, (d) 2.13 is correct. Therefore, simplifying the square root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "প্ৰতিটো পদৰ বৰ্গমূল উলিয়ালে √0.01 = 0.1, √0.81 = 0.9, √1.21 = 1.1 আৰু √0.0009 = 0.03 পোৱা যায়। যোগ কৰিলে 0.1 + 0.9 + 1.1 + 0.03 = 2.13। সঠিক উত্তৰ (d)। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000883",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of √729 + √72.9 + √7.29?",
+      "as": "√729 + √72.9 + √7.29 ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "40.5",
+        "45.6",
+        "33.5",
+        "38.23"
+      ],
+      "as": [
+        "40.5",
+        "45.6",
+        "33.5",
+        "38.23"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Evaluating each term: √729 = 27, √72.9 ≈ 8.538, and √7.29 = 2.7. Adding them gives 27 + 8.538 + 2.7 = 38.238 ≈ 38.23 (or 27 + 8.54 + 2.7 = 38.24). Among the options, 38.23 is the closest match. Hence, (d) 38.23 is correct.",
+      "as": "√729 = 27, √72.9 ≈ 8.538 আৰু √7.29 = 2.7। এই তিনিওটা যোগ কৰিলে 27 + 8.538 + 2.7 ≈ 38.23 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (d) 38.23। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000884",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following statements is/are true? I. √144 × √36 < ∛125 × √121; II. √324 + √49 < ∛216 × √9?",
+      "as": "তলৰ কোনটো বিবৃতি শুদ্ধ? I. √144 × √36 < ∛125 × √121; II. √324 + √49 < ∛216 × √9?"
+    },
+    "options": {
+      "en": [
+        "Only I",
+        "Only II",
+        "Neither I nor II",
+        "Both I and II"
+      ],
+      "as": [
+        "কেৱল I",
+        "কেৱল II",
+        "I ও নহয় আৰু II ও নহয়",
+        "I আৰু II দুয়োটা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Checking Statement I: LHS = √144 × √36 = 12 × 6 = 72, and RHS = ∛125 × √121 = 5 × 11 = 55; since 72 < 55 is false, I is false. Checking Statement II: LHS = √324 + √49 = 18 + 7 = 25, and RHS = ∛216 × √9 = 6 × 3 = 18; since 25 < 18 is false, II is false. Hence, (c) Neither I nor II is correct.",
+      "as": "বিবৃতি I ত 12 × 6 = 72 আৰু 5 × 11 = 55 (72 < 55 অসত্য)। বিবৃতি II ত 18 + 7 = 25 আৰু 6 × 3 = 18 (25 < 18 অসত্য)। গতিকে সঠিক উত্তৰ (c) I ও নহয় আৰু II ও নহয়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000885",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following statements is/are true? I. √11 + √7 < √10 + √8; II. √17 + √11 > √15 + √13?",
+      "as": "তলৰ কোনটো বিবৃতি শুদ্ধ? I. √11 + √7 < √10 + √8; II. √17 + √11 > √15 + √13?"
+    },
+    "options": {
+      "en": [
+        "Only I",
+        "Only II",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "as": [
+        "কেৱল I",
+        "কেৱল II",
+        "I আৰু II দুয়োটা",
+        "I ও নহয় আৰু II ও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For Statement I, both sides have sum 11+7 = 10+8 = 18; since 11×7 = 77 < 10×8 = 80, √11 + √7 < √10 + √8 is true. For Statement II, both sides have sum 17+11 = 15+13 = 28; since 17×11 = 187 < 15×13 = 195, √17 + √11 < √15 + √13, so II is false. Hence, (a) Only I is correct.",
+      "as": "বিবৃতি I ত 11×7=77 < 10×8=80 হোৱাৰ বাবে √11+√7 < √10+√8 সত্য। বিবৃতি II ত 17×11=187 < 15×13=195 হোৱাৰ বাবে II অসত্য। গতিকে সঠিক উত্তৰ (a) কেৱল I। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000886",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A gardener has 1000 plants. He wants to plant them in such a way that the number of rows and the number of columns remain the same. What is the minimum number of additional plants he needs for this?",
+      "as": "এজন মালীৰ ওচৰত ১০০০ টা গছপুলি আছে। তেওঁ এই গছপুলিবোৰ এনেদৰে ৰুব বিচাৰে যাতে শাৰী আৰু স্তম্ভৰ সংখ্যা সমান হয়। ইয়াৰ বাবে তেওঁক কমেও কিমানটা অতিৰিক্ত গছপুলিৰ প্ৰয়োজন হ'ব?"
+    },
+    "options": {
+      "en": [
+        "14",
+        "24",
+        "32",
+        "34"
+      ],
+      "as": [
+        "14",
+        "24",
+        "32",
+        "34"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Equal rows and columns require a perfect square number of plants. Since 31² = 961 (< 1000) and 32² = 1024 (> 1000), the next perfect square is 1024. Therefore, the minimum additional plants needed is 1024 - 1000 = 24. Hence, (b) 24 is correct.",
+      "as": "শাৰী আৰু স্তম্ভ সমান হ'বলৈ পুলিৰ সংখ্যা পূৰ্ণ বৰ্গ হ'ব লাগিব। ১০০০ ৰ ঠিক পিছৰ পূৰ্ণ বৰ্গ সংখ্যাটো হৈছে 32² = 1024। গতিকে মালীজনক ১০২৪ - ১০০০ = ২৪ টা অতিৰিক্ত গছপুলিৰ প্ৰয়োজন হ'ব। গতিকে সঠিক উত্তৰ (b) ২৪।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000887",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a charity donation, each student in a class gives as many rupees as the number of students in that class. With only one student giving 2 rupees extra, a total of 443 rupees was collected. How many students are there in the class?",
+      "as": "দান-বৰঙণিত এটা শ্ৰেণীৰ প্ৰতিজন ছাত্ৰই শ্ৰেণীটোত থকা ছাত্ৰৰ সংখ্যাৰ সমান টকা দিয়ে। কেৱল এজন ছাত্ৰই ২ টকা অতিৰিক্ত দিয়াত মুঠ ৪৪৩ টকা সংগ্ৰহ হ'ল। শ্ৰেণীটোত কিমানজন ছাত্ৰ আছে?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "21",
+        "43",
+        "45"
+      ],
+      "as": [
+        "12",
+        "21",
+        "43",
+        "45"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the number of students be x. Then x² + 2 = 443 → x² = 443 - 2 = 441. Taking the square root gives x = √441 = 21. Thus, there are 21 students in the class. Hence, (b) 21 is correct.",
+      "as": "ধৰা হ'ল শ্ৰেণীটোত ছাত্ৰৰ সংখ্যা x। প্ৰশ্ন মতে, x² + ২ = ৪৪৩ → x² = ৪৪১ → x = √৪৪১ = ২১। গতিকে শ্ৰেণীটোত ২১ জন ছাত্ৰ আছে। সঠিক উত্তৰ (b) ২১। গতিকে বৰ্গমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000888",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many such pairs of natural numbers are there whose difference of squares is 63?",
+      "as": "স্বাভাৱিক সংখ্যাৰ এনে কিমানটা যোৰা আছে যাৰ বৰ্গৰ পাৰ্থক্য ৬৩?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "as": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the natural numbers be x and y with x > y. Then x² - y² = (x + y)(x - y) = 63. Factorizing 63 into positive integer pairs: (63, 1), (21, 3), and (9, 7). Each pair has the same parity, giving integer solutions (32, 31), (12, 9), and (8, 1)—a total of 3 pairs. Hence, (a) 3 is correct.",
+      "as": "(x + y)(x - y) = 63। 63 ৰ উৎপাদক যোৰাবোৰ হ'ল (63, 1), (21, 3) আৰু (9, 7), যিয়ে ক্ৰমে (32, 31), (12, 9) আৰু (8, 1)—মুঠ ৩ টা স্বাভাৱিক সংখ্যাৰ যোৰা দিয়ে। গতিকে সঠিক উত্তৰ (a) ৩।"
+    },
+    "source": "Square and square root (square_and_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

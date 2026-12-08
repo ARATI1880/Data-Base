@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-08T12:13:38.513380+00:00",
-  "total": 1862,
-  "verified": 1862,
+  "updated": "2026-12-08T12:20:03.021108+00:00",
+  "total": 1907,
+  "verified": 1907,
   "chunk_size": 500,
   "total_pages": 4,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 1777,
+      "medium": 1822,
       "hard": 2
     },
     "language": {
-      "as": 1862,
-      "en": 1862
+      "as": 1907,
+      "en": 1907
     },
     "period": {
       "Medieval": 6,
-      "General": 1856
+      "General": 1901
     }
   },
   "health": {
@@ -183,15 +183,15 @@
     },
     {
       "name": "Mathematics",
-      "count": 888,
-      "verified": 888,
+      "count": 933,
+      "verified": 933,
       "first_page": 0,
       "first_index": 93,
       "topics": [
         {
           "name": "Arithmetic",
-          "count": 888,
-          "verified": 888,
+          "count": 933,
+          "verified": 933,
           "first_page": 0,
           "first_index": 93,
           "subtopics": [
@@ -213,8 +213,8 @@
             },
             {
               "name": "Number system",
-              "count": 514,
-              "verified": 514,
+              "count": 559,
+              "verified": 559,
               "first_page": 0,
               "first_index": 455,
               "subsubtopics": []
@@ -223,16 +223,16 @@
               "name": "Percentage",
               "count": 8,
               "verified": 8,
-              "first_page": 1,
-              "first_index": 969,
+              "first_page": 2,
+              "first_index": 1014,
               "subsubtopics": []
             },
             {
               "name": "Ratio and proportion",
               "count": 4,
               "verified": 4,
-              "first_page": 1,
-              "first_index": 977,
+              "first_page": 2,
+              "first_index": 1022,
               "subsubtopics": []
             }
           ]
@@ -243,22 +243,22 @@
       "name": "Reasoning",
       "count": 881,
       "verified": 881,
-      "first_page": 1,
-      "first_index": 981,
+      "first_page": 2,
+      "first_index": 1026,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
-          "first_page": 1,
-          "first_index": 981,
+          "first_page": 2,
+          "first_index": 1026,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
-              "first_page": 1,
-              "first_index": 981,
+              "first_page": 2,
+              "first_index": 1026,
               "subsubtopics": []
             },
             {
@@ -266,7 +266,7 @@
               "count": 541,
               "verified": 541,
               "first_page": 2,
-              "first_index": 1321,
+              "first_index": 1366,
               "subsubtopics": []
             }
           ]

@@ -37193,6 +37193,1716 @@
     "verified": true
   },
   {
+    "id": "MATH-000889",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of ∛(4 + 12/125)?",
+      "as": "∛(4 + 12/125) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "1⅖",
+        "1⅗",
+        "1⅘",
+        "2⅖"
+      ],
+      "as": [
+        "1⅖",
+        "1⅗",
+        "1⅘",
+        "2⅖"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Converting the mixed fraction 4(12/125) to an improper fraction gives (4 × 125 + 12)/125 = 512/125. Taking the cube root gives ∛(512/125) = ∛(8³ / 5³) = 8/5 = 1⅗. Hence, (b) 1⅗ is correct.",
+      "as": "মিশ্ৰ ভগ্নাংশ 4(12/125) ক অপ্রকৃত ভগ্নাংশলৈ নিলে 512/125 হয়। এতিয়া ইয়াৰ ঘনমূল উলিয়ালে ∛(512/125) = 8/5 = 1⅗ পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (b) 1⅗। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000890",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of ∛0.000512?",
+      "as": "∛0.000512 ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "0.8",
+        "0.008",
+        "0.08",
+        "0.0008"
+      ],
+      "as": [
+        "0.8",
+        "0.008",
+        "0.08",
+        "0.0008"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Writing 0.000512 as a fraction gives 512 / 1000000. Since 512 = 8³ and 1000000 = 100³, taking the cube root gives 8 / 100 = 0.08. Checking: 0.08³ = 0.000512. Hence, (c) 0.08 is correct.",
+      "as": "0.000512 ক ভগ্নাংশত লিখিলে 512 / 1000000 হয়। যিহেতু 512 = 8³ আৰু 1000000 = 100³, সেয়েহে ঘনমূল হ'ব 8 / 100 = 0.08। গতিকে সঠিক উত্তৰ (c) 0.08। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000891",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of ∛0.002197?",
+      "as": "∛0.002197 ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "0.015",
+        "0.013",
+        "0.13",
+        "0.17"
+      ],
+      "as": [
+        "0.015",
+        "0.013",
+        "0.13",
+        "0.17"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Writing 0.002197 as a fraction gives 2197 / 1000000. Since 2197 = 13³ and 1000000 = 100³, taking the cube root gives 13 / 100 = 0.13. Checking: 0.13³ = 0.002197. Hence, (c) 0.13 is correct.",
+      "as": "0.002197 ক ভগ্নাংশত লিখিলে 2197 / 1000000 হয়। যিহেতু 2197 = 13³ আৰু 1000000 = 100³, সেয়েহে ঘনমূল হ'ব 13 / 100 = 0.13। গতিকে সঠিক উত্তৰ (c) 0.13। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000892",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of ∛9261000?",
+      "as": "∛9261000 ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "210",
+        "2100",
+        "21000",
+        "120"
+      ],
+      "as": [
+        "210",
+        "2100",
+        "21000",
+        "120"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Factoring 9261000 gives 9261 × 1000. Since 9261 = 21³ and 1000 = 10³, taking the cube root gives 21 × 10 = 210. Checking: 210³ = 9261000. Hence, (a) 210 is correct. Therefore, simplifying the cube root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "9261000 = 9261 × 1000 = 21³ × 10³। সেয়েহে ইয়াৰ ঘনমূল হ'ব 21 × 10 = 210। গতিকে সঠিক উত্তৰ হৈছে (a) 210। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000893",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "By what smallest number should 500 be divided so that the quotient becomes a perfect cube?",
+      "as": "৫০০ ক কোনটো আটাইতকৈ সৰু সংখ্যাৰে হৰণ কৰিলে ভাগফল এটা পূৰ্ণ ঘন সংখ্যা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "4",
+        "10",
+        "1"
+      ],
+      "as": [
+        "5",
+        "4",
+        "10",
+        "1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Prime factorizing 500 gives 500 = 2 × 2 × 5 × 5 × 5 = 2² × 5³. Here 5³ is already a cube, while 2² is extra. Dividing 500 by 2² = 4 leaves 125 = 5³, a perfect cube. Hence, (b) 4 is correct.",
+      "as": "৫০০ ৰ মৌলিক উৎপাদক বিশ্লেষণ কৰিলে 2² × 5³ পোৱা যায়। ইয়াত 5³ পূৰ্ণ ঘন, কিন্তু 2² = ৪ অতিৰিক্ত হৈ আছে। গতিকে ৫০০ ক ৪ ৰে হৰণ কৰিলে ভাগফল ১২৫ (৫³) পূৰ্ণ ঘন হ'ব। সঠিক উত্তৰ (b) ৪।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000894",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "By what smallest number should 3600 be divided so that the quotient becomes a perfect cube?",
+      "as": "৩৬০০ ক কোনটো আটাইতকৈ সৰু সংখ্যাৰে হৰণ কৰিলে ভাগফল এটা পূৰ্ণ ঘন সংখ্যা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "36",
+        "100",
+        "450"
+      ],
+      "as": [
+        "9",
+        "36",
+        "100",
+        "450"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Prime factorizing 3600 gives 3600 = 2⁴ × 3² × 5² = 2³ × (2 × 3² × 5²). To leave only 2³ = 8 as a perfect cube, we must divide by 2 × 9 × 25 = 450. Hence, (d) 450 is correct.",
+      "as": "৩৬০০ ৰ মৌলিক উৎপাদক বিশ্লেষণ কৰিলে 2³ × 2 × 3² × 5² পোৱা যায়। ইয়াত 2³ ৰ বাহিৰে বাকী 2 × 9 × 25 = 450 ৰে হৰণ কৰিলে ভাগফল ৮ (২³) এটা পূৰ্ণ ঘন সংখ্যা হ'ব। গতিকে সঠিক উত্তৰ (d) ৪৫০।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000895",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "By what smallest number should 500 be multiplied so that the resulting number becomes a perfect cube?",
+      "as": "৫০০ ক কোনটো আটাইতকৈ সৰু সংখ্যাৰে পূৰণ কৰিলে পোৱা সংখ্যাটো এটা পূৰ্ণ ঘন সংখ্যা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "1",
+        "2",
+        "5"
+      ],
+      "as": [
+        "3",
+        "1",
+        "2",
+        "5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Prime factorizing 500 gives 500 = 2² × 5³. While 5³ already has exponent 3, 2² needs one more factor of 2 to become 2³. Multiplying 500 by 2 gives 1000 = 10³. Hence, (c) 2 is correct.",
+      "as": "৫০০ = 2² × 5³। ইয়াত ২ ৰ ঘাত ৩ কৰিবলৈ আৰু এটা ২ ৰ প্ৰয়োজন। গতিকে ৫০০ ক ২ ৰে পূৰণ কৰিলে ১০০০ (১০³) এটা পূৰ্ণ ঘন সংখ্যা হ'ব। গতিকে সঠিক উত্তৰ (c) ২।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000896",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the largest 4-digit number that is a perfect cube?",
+      "as": "৪ অংকৰ আটাইতকৈ ডাঙৰ সংখ্যাটো কি যি এটা পূৰ্ণ ঘন সংখ্যা?"
+    },
+    "options": {
+      "en": [
+        "9999",
+        "9261",
+        "9000",
+        "9800"
+      ],
+      "as": [
+        "9999",
+        "9261",
+        "9000",
+        "9800"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Checking cubes around 10000: 21³ = 9261 (a 4-digit number), whereas 22³ = 10648 (a 5-digit number). Therefore, the largest 4-digit perfect cube is 9261. Hence, (b) 9261 is correct. Therefore, simplifying the cube root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "যিহেতু 21³ = 9261 (৪ অংকৰ) আৰু 22³ = 10648 (৫ অংকৰ), সেয়েহে ৪ অংকৰ আটাইতকৈ ডাঙৰ পূৰ্ণ ঘন সংখ্যাটো হৈছে 9261। গতিকে সঠিক উত্তৰ (b) 9261। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000897",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the smallest 5-digit number that is a perfect cube?",
+      "as": "৫ অংকৰ আটাইতকৈ সৰু সংখ্যাটো কি যি এটা পূৰ্ণ ঘন সংখ্যা?"
+    },
+    "options": {
+      "en": [
+        "10000",
+        "10468",
+        "10001",
+        "10648"
+      ],
+      "as": [
+        "10000",
+        "10468",
+        "10001",
+        "10648"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 21³ = 9261 (the largest 4-digit cube) and 22³ = 10648 (the first 5-digit cube), the smallest 5-digit perfect cube is 10648. Hence, (d) 10648 is correct. Therefore, simplifying the cube root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "যিহেতু 21³ = 9261 (৪ অংকৰ) আৰু তাৰ ঠিক পিছৰ ঘন সংখ্যা 22³ = 10648 (৫ অংকৰ), সেয়েহে ৫ অংকৰ আটাইতকৈ সৰু পূৰ্ণ ঘন সংখ্যাটো হৈছে 10648। গতিকে সঠিক উত্তৰ (d)। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000898",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What smallest number should be added to 725 so that the sum becomes a perfect cube?",
+      "as": "৭২৫ ত কোনটো আটাইতকৈ সৰু সংখ্যা যোগ কৰিলে যোগফল এটা পূৰ্ণ ঘন সংখ্যা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "6",
+        "2"
+      ],
+      "as": [
+        "4",
+        "5",
+        "6",
+        "2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since 8³ = 512 (< 725) and the next cube is 9³ = 729 (> 725), we need to add 729 - 725 = 4 to 725 to obtain the perfect cube 729. Hence, (a) 4 is correct.",
+      "as": "৭২৫ ৰ ঠিক পিছৰ পূৰ্ণ ঘন সংখ্যাটো হৈছে 9³ = 729। গতিকে ৭২৫ ত ৭২৯ - ৭২৫ = ৪ যোগ কৰিলে যোগফলটো পূৰ্ণ ঘন হ'ব। গতিকে সঠিক উত্তৰ হৈছে (a) ৪। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000899",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What smallest number should be subtracted from 1350 so that the resulting number becomes a perfect cube?",
+      "as": "১৩৫০ ৰ পৰা কোনটো আটাইতকৈ সৰু সংখ্যা বিয়োগ কৰিলে পোৱা সংখ্যাটো এটা পূৰ্ণ ঘন সংখ্যা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "19",
+        "50",
+        "21"
+      ],
+      "as": [
+        "20",
+        "19",
+        "50",
+        "21"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 11³ = 1331 (< 1350) and 12³ = 1728 (> 1350), the largest perfect cube less than 1350 is 1331. Subtracting 1350 - 1331 = 19 gives 1331. Hence, (b) 19 is correct. Therefore, simplifying the cube root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "১৩৫০ তকৈ সৰু আটাইতকৈ ডাঙৰ পূৰ্ণ ঘন সংখ্যাটো হৈছে 11³ = 1331। গতিকে ১৩৫০ ৰ পৰা ১৩৫০ - ১৩৩১ = ১৯ বিয়োগ কৰিলে পূৰ্ণ ঘন সংখ্যা পোৱা যাব। গতিকে সঠিক উত্তৰ (b) ১৯। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000900",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "By what smallest number should 1323 be multiplied so that it becomes a perfect cube?",
+      "as": "১৩২৩ ক কোনটো আটাইতকৈ সৰু সংখ্যাৰে পূৰণ কৰিলে ই এটা পূৰ্ণ ঘন সংখ্যা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "5",
+        "7"
+      ],
+      "as": [
+        "2",
+        "3",
+        "5",
+        "7"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Prime factorizing 1323 gives 1323 = 3 × 3 × 3 × 7 × 7 = 3³ × 7². To make the exponent of 7 equal to 3, we must multiply 1323 by 7 (giving 9261 = 21³). Hence, (d) 7 is correct.",
+      "as": "১৩২৩ = 3 × 3 × 3 × 7 × 7 = 3³ × 7²। ইয়াত ৭ ৰ ঘাত ৩ কৰিবলৈ আৰু এটা ৭ ৰে পূৰণ কৰিব লাগিব (১৩২৩ × ৭ = ৯২৬১ = ২১³)। গতিকে সঠিক উত্তৰ (d) ৭।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000901",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The cube root of 175616 is 56, then the value of ∛175.616 + ∛0.175616 + ∛0.000175616 is equal to:?",
+      "as": "১৭৫৬১৬ ৰ ঘনমূল ৫৬, তেন্তে ∛175.616 + ∛0.175616 + ∛0.000175616 ৰ মান সমান:?"
+    },
+    "options": {
+      "en": [
+        "0.168",
+        "62.16",
+        "6.216",
+        "6.116"
+      ],
+      "as": [
+        "0.168",
+        "62.16",
+        "6.216",
+        "6.116"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since ∛175616 = 56, shifting the decimal by 3 places inside a cube root shifts it by 1 place outside: ∛175.616 = 5.6, ∛0.175616 = 0.56, and ∛0.000175616 = 0.056. Adding them gives 5.6 + 0.56 + 0.056 = 6.216. Hence, (c) 6.216 is correct.",
+      "as": "যিহেতু ∛175616 = 56, সেয়েহে ∛175.616 = 5.6, ∛0.175616 = 0.56 আৰু ∛0.000175616 = 0.056 হ'ব। যোগ কৰিলে 5.6 + 0.56 + 0.056 = 6.216 পোৱা যায়। গতিকে সঠিক উত্তৰ (c) 6.216। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000902",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What smallest number should be added to 710 so that the sum becomes a perfect cube?",
+      "as": "৭১০ ত কোনটো আটাইতকৈ সৰু সংখ্যা যোগ কৰিব লাগে যাতে যোগফল এটা পূৰ্ণ ঘন সংখ্যা হয়?"
+    },
+    "options": {
+      "en": [
+        "29",
+        "19",
+        "11",
+        "21"
+      ],
+      "as": [
+        "29",
+        "19",
+        "11",
+        "21"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The smallest perfect cube greater than 710 is 9³ = 729 (since 8³ = 512 < 710). Therefore, we must add 729 - 710 = 19 to 710 to obtain a perfect cube. Hence, (b) 19 is correct.",
+      "as": "৭১০ ৰ ঠিক পিছৰ পূৰ্ণ ঘন সংখ্যাটো হৈছে 9³ = 729। গতিকে ৭১০ ত ৭২৯ - ৭১০ = ১৯ যোগ কৰিলে যোগফল পূৰ্ণ ঘন হ'ব। গতিকে সঠিক উত্তৰ হৈছে (b) ১৯। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000903",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "∛(333 + ∛(987 + ∛2197)) is equal to:?",
+      "as": "∛(333 + ∛(987 + ∛2197)) সমান:?"
+    },
+    "options": {
+      "en": [
+        "21",
+        "18",
+        "7",
+        "3"
+      ],
+      "as": [
+        "21",
+        "18",
+        "7",
+        "3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Evaluating from the innermost cube root outward: ∛2197 = 13. Next, ∛(987 + 13) = ∛1000 = 10. Finally, ∛(333 + 10) = ∛343 = 7. Hence, (c) 7 is correct. Therefore, simplifying the cube root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "ভিতৰৰ পৰা সমাধান কৰিলে ∛2197 = 13, তাৰ পিছত ∛(987 + 13) = ∛1000 = 10 আৰু শেষত ∛(333 + 10) = ∛343 = 7 পোৱা যায়। গতিকে সঠিক উত্তৰ (c) 7। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000904",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the square root of x is the cube root of y, then the relation between x and y is:?",
+      "as": "যদি x ৰ বৰ্গমূল y ৰ ঘনমূলৰ সমান হয়, তেন্তে x আৰু y ৰ মাজৰ সম্বন্ধ হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "x³ = y²",
+        "x² = y³",
+        "x = y",
+        "x⁶ = y⁵"
+      ],
+      "as": [
+        "x³ = y²",
+        "x² = y³",
+        "x = y",
+        "x⁶ = y⁵"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Given √x = ∛y, which can be written as x^(1/2) = y^(1/3). Raising both sides to the 6th power (LCM of 2 and 3) gives (x^(1/2))⁶ = (y^(1/3))⁶ → x³ = y². Hence, (a) x³ = y² is correct.",
+      "as": "প্ৰশ্ন মতে, √x = ∛y অৰ্থাৎ x^(1/2) = y^(1/3)। দুয়োফালে ঘাত ৬ কৰিলে (x^(1/2))⁶ = (y^(1/3))⁶ → x³ = y² পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a) x³ = y²। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000905",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "((7.5)³ + 1) / ((7.5)² - 6.5) is equal to:?",
+      "as": "((7.5)³ + 1) / ((7.5)² - 6.5) সমান:?"
+    },
+    "options": {
+      "en": [
+        "2.75",
+        "9/5",
+        "4.75",
+        "8.5"
+      ],
+      "as": [
+        "2.75",
+        "9/5",
+        "4.75",
+        "8.5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Notice that 6.5 = 7.5 - 1, so the denominator is (7.5)² - 7.5 + 1 = a² - ab + b² with a = 7.5 and b = 1. Since (a³ + b³)/(a² - ab + b²) = a + b, the value is 7.5 + 1 = 8.5. Hence, (d) 8.5 is correct.",
+      "as": "ইয়াত 6.5 = 7.5 - 1, গতিকে ৰাশিটো (a³ + b³) / (a² - ab + b²) = a + b ৰূপত আছে (য'ত a = 7.5, b = 1)। গতিকে মান হ'ব 7.5 + 1 = 8.5। সঠিক উত্তৰ (d) 8.5।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000906",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a * b = aᵇ, then what will be the value of 5 * 3?",
+      "as": "যদি a * b = aᵇ হয়, তেন্তে 5 * 3 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "125",
+        "243",
+        "53",
+        "15"
+      ],
+      "as": [
+        "125",
+        "243",
+        "53",
+        "15"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using the defined operation a * b = aᵇ with a = 5 and b = 3 gives 5 * 3 = 5³ = 5 × 5 × 5 = 125. Therefore, (a) 125 is correct.",
+      "as": "প্ৰদত্ত নিয়ম a * b = aᵇ অনুসৰি a = 5 আৰু b = 3 বহুৱালে 5 * 3 = 5³ = 5 × 5 × 5 = 125 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a) 125।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000907",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the cube root of 79507 is 43, then the value of ∛79.507 + ∛0.079507 + ∛0.000079507 is:?",
+      "as": "যদি ৭৯৫০৭ ৰ ঘনমূল ৪৩ হয়, তেন্তে ∛79.507 + ∛0.079507 + ∛0.000079507 ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "0.4773",
+        "477.3",
+        "4.773",
+        "47.73"
+      ],
+      "as": [
+        "0.4773",
+        "477.3",
+        "4.773",
+        "47.73"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since ∛79507 = 43, we have ∛79.507 = 4.3, ∛0.079507 = 0.43, and ∛0.000079507 = 0.043. Adding these three values gives 4.3 + 0.43 + 0.043 = 4.773. Hence, (c) 4.773 is correct. Therefore, simplifying the cube root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "যিহেতু ∛79507 = 43, সেয়েহে ∛79.507 = 4.3, ∛0.079507 = 0.43 আৰু ∛0.000079507 = 0.043 হ'ব। যোগ কৰিলে 4.3 + 0.43 + 0.043 = 4.773 পোৱা যায়। গতিকে সঠিক উত্তৰ (c)। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000908",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of ∛(√0.000064)?",
+      "as": "∛(√0.000064) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        ".02",
+        ".2",
+        "2",
+        ".005"
+      ],
+      "as": [
+        ".02",
+        ".2",
+        "2",
+        ".005"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First evaluate the inner square root: √0.000064 = √(64 / 1000000) = 8 / 1000 = 0.008. Now take the cube root: ∛0.008 = ∛(8 / 1000) = 2 / 10 = 0.2. Hence, (b) .2 is correct.",
+      "as": "প্ৰথমে ভিতৰৰ বৰ্গমূল উলিয়ালে √0.000064 = 0.008 পোৱা যায়। এতিয়া ইয়াৰ ঘনমূল উলিয়ালে ∛0.008 = 0.2 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (b) .2। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000909",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of ∛(1 - 218/343)?",
+      "as": "∛(1 - 218/343) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "4/7",
+        "5/7",
+        "6/7",
+        "1"
+      ],
+      "as": [
+        "4/7",
+        "5/7",
+        "6/7",
+        "1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First simplify inside the cube root: 1 - 218/343 = (343 - 218)/343 = 125/343. Taking the cube root gives ∛(125/343) = ∛(5³ / 7³) = 5/7. Hence, (b) 5/7 is correct. Therefore, simplifying the cube root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "ঘনমূলৰ ভিতৰৰ অংশ সৰল কৰিলে (343 - 218)/343 = 125/343 পোৱা যায়। ইয়াৰ ঘনমূল উলিয়ালে ∛(125/343) = 5/7 হয়। গতিকে সঠিক উত্তৰ হৈছে (b) 5/7। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000910",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of ∛10648 × ∛5832?",
+      "as": "∛10648 × ∛5832 ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "396",
+        "216",
+        "432",
+        "576"
+      ],
+      "as": [
+        "396",
+        "216",
+        "432",
+        "576"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Evaluating each cube root: 10648 = 22³, so ∛10648 = 22; and 5832 = 18³, so ∛5832 = 18. Multiplying the two results gives 22 × 18 = 396. Hence, (a) 396 is correct. Therefore, simplifying the cube root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "যিহেতু ∛10648 = 22 (22³ = 10648) আৰু ∛5832 = 18 (18³ = 5832), গতিকে পূৰণফল হ'ব 22 × 18 = 396। গতিকে সঠিক উত্তৰ হৈছে (a) 396। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000911",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of ∛15625?",
+      "as": "∛15625 ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "225",
+        "25",
+        "215",
+        "15"
+      ],
+      "as": [
+        "225",
+        "25",
+        "215",
+        "15"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Prime factorizing 15625 gives 15625 = 5 × 5 × 5 × 5 × 5 × 5 = 5⁶ = (5²)³ = 25³. Taking the cube root gives ∛(25³) = 25. Hence, (b) 25 is correct.",
+      "as": "১৫৬২৫ ক মৌলিক উৎপাদকত ভাঙিলে 5⁶ = (5²)³ = 25³ পোৱা যায়। গতিকে ∛15625 = 25 হ'ব। গতিকে সঠিক উত্তৰ হৈছে (b) 25। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000912",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of ∛(√0.000729) + ∛0.008?",
+      "as": "∛(√0.000729) + ∛0.008 ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "0.1",
+        "0.5",
+        "0.6",
+        "0.8"
+      ],
+      "as": [
+        "0.1",
+        "0.5",
+        "0.6",
+        "0.8"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First evaluate √0.000729 = 0.027, and then ∛0.027 = 0.3. Next, evaluate ∛0.008 = 0.2. Adding the two results gives 0.3 + 0.2 = 0.5. Hence, (b) 0.5 is correct. Therefore, simplifying the cube root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "প্ৰথমে √0.000729 = 0.027 আৰু ∛0.027 = 0.3। আনহাতে ∛0.008 = 0.2। দুয়োটা যোগ কৰিলে 0.3 + 0.2 = 0.5 পোৱা যায়। গতিকে সঠিক উত্তৰ (b) 0.5। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000913",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Subtracting (33)³ from the square of a number gives 5272. What is that number?",
+      "as": "এটা সংখ্যাৰ বৰ্গৰ পৰা (33)³ বিয়োগ কৰিলে ৫২৭২ পোৱা যায়। সেই সংখ্যাটো কি?"
+    },
+    "options": {
+      "en": [
+        "223",
+        "193",
+        "213",
+        "203"
+      ],
+      "as": [
+        "223",
+        "193",
+        "213",
+        "203"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the number be x. Given x² - 33³ = 5272. Since 33³ = 35937, we get x² = 5272 + 35937 = 41209. Taking the square root gives x = √41209 = 203. Hence, (d) 203 is correct.",
+      "as": "ধৰা হ'ল সংখ্যাটো x। প্ৰশ্ন মতে, x² - 33³ = 5272 → x² = 5272 + 35937 = 41209। গতিকে x = √41209 = 203। সঠিক উত্তৰ (d) 203। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000914",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "By what smallest number should 675 be multiplied so that the product becomes a perfect cube?",
+      "as": "৬৭৫ ক কোনটো আটাইতকৈ সৰু সংখ্যাৰে পূৰণ কৰিলে পূৰণফল এটা পূৰ্ণ ঘন সংখ্যা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "as": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Prime factorizing 675 gives 675 = 3 × 3 × 3 × 5 × 5 = 3³ × 5². To make the power of 5 equal to 3, we must multiply 675 by 5 (giving 3375 = 15³). Hence, (a) 5 is correct.",
+      "as": "৬৭৫ = 3 × 3 × 3 × 5 × 5 = 3³ × 5²। ইয়াত ৫ ৰ ঘাত ৩ কৰিবলৈ আৰু এটা ৫ ৰে পূৰণ কৰিব লাগিব (৬৭৫ × ৫ = ৩৩৭৫ = ১৫³)। গতিকে সঠিক উত্তৰ (a) ৫।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000915",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "By what smallest number should 1029 be multiplied so that the resulting number becomes a perfect cube?",
+      "as": "১০২৯ ক কোনটো আটাইতকৈ সৰু সংখ্যাৰে পূৰণ কৰিলে পোৱা সংখ্যাটো এটা পূৰ্ণ ঘন সংখ্যা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "9",
+        "7",
+        "25"
+      ],
+      "as": [
+        "4",
+        "9",
+        "7",
+        "25"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Prime factorizing 1029 gives 1029 = 3 × 7 × 7 × 7 = 3¹ × 7³. To make the exponent of 3 equal to 3, we must multiply by 3 × 3 = 9 (giving 9261 = 21³). Hence, (b) 9 is correct.",
+      "as": "১০২৯ = 3 × 7 × 7 × 7 = 3¹ × 7³। ইয়াত ৩ ৰ ঘাত ৩ কৰিবলৈ ৩ × ৩ = ৯ ৰে পূৰণ কৰিব লাগিব (১০২৯ × ৯ = ৯২৬১ = ২১³)। গতিকে সঠিক উত্তৰ (b) ৯।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000916",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Subtracting (20)³ from the square of a number gives the answer 4321. What is that number?",
+      "as": "এটা সংখ্যাৰ বৰ্গৰ পৰা (20)³ বিয়োগ কৰিলে উত্তৰ ৪৩২১ পোৱা যায়, সেই সংখ্যাটো কি?"
+    },
+    "options": {
+      "en": [
+        "110",
+        "111",
+        "112",
+        "113"
+      ],
+      "as": [
+        "110",
+        "111",
+        "112",
+        "113"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the number be x. Given x² - 20³ = 4321. Since 20³ = 8000, we have x² = 4321 + 8000 = 12321. Taking the square root gives x = √12321 = 111. Hence, (b) 111 is correct.",
+      "as": "ধৰা হ'ল সংখ্যাটো x। প্ৰশ্ন মতে, x² - 20³ = 4321 → x² = 4321 + 8000 = 12321। গতিকে x = √12321 = 111। সঠিক উত্তৰ (b) 111। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000917",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of ∛0.064 + √1.21?",
+      "as": "∛0.064 + √1.21 ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "1.18",
+        "1.41",
+        "1.5",
+        "1.14"
+      ],
+      "as": [
+        "1.18",
+        "1.41",
+        "1.5",
+        "1.14"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Evaluating each term: ∛0.064 = ∛(64/1000) = 4/10 = 0.4, and √1.21 = √(121/100) = 11/10 = 1.1. Adding the two gives 0.4 + 1.1 = 1.5. Hence, (c) 1.5 is correct. Therefore, simplifying the cube root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "∛0.064 = 0.4 আৰু √1.21 = 1.1। দুয়োটা যোগ কৰিলে 0.4 + 1.1 = 1.5 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (c) 1.5। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000918",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If ∛19683 = ? × 3, find the value of '?'?",
+      "as": "যদি ∛19683 = ? × 3 হয়, তেন্তে '?' ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "8",
+        "27",
+        "9"
+      ],
+      "as": [
+        "3",
+        "8",
+        "27",
+        "9"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 27³ = 19683, we have ∛19683 = 27. Setting 27 = ? × 3 gives ? = 27 ÷ 3 = 9. Checking: 9 × 3 = 27, and 27³ = 19683. Hence, (d) 9 is correct.",
+      "as": "যিহেতু ∛19683 = 27, গতিকে 27 = ? × 3 → ? = 27 ÷ 3 = 9। গতিকে সঠিক উত্তৰ হৈছে (d) 9। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000919",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of 0.09 × ∛0.000064?",
+      "as": "0.09 × ∛0.000064 ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        ".0036",
+        "0.00036",
+        "0.36",
+        "36"
+      ],
+      "as": [
+        ".0036",
+        "0.00036",
+        "0.36",
+        "36"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "First evaluate ∛0.000064 = ∛(64 / 1000000) = 4 / 100 = 0.04. Now multiply by 0.09: 0.09 × 0.04 = 0.0036. Hence, (a) .0036 is correct. Therefore, simplifying the cube root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "প্ৰথমে ∛0.000064 = 0.04। এতিয়া 0.09 × 0.04 পূৰণ কৰিলে 0.0036 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a) .0036। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000920",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of ∛0.000001?",
+      "as": "∛0.000001 ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "0.1",
+        "0.01",
+        "0.001",
+        "0.0001"
+      ],
+      "as": [
+        "0.1",
+        "0.01",
+        "0.001",
+        "0.0001"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Writing 0.000001 as a fraction gives 1 / 1000000 = 1 / 100³. Taking the cube root gives ∛(1 / 100³) = 1 / 100 = 0.01. Checking: 0.01³ = 0.000001. Hence, (b) 0.01 is correct.",
+      "as": "0.000001 = 1 / 1000000 = 1 / 100³। ইয়াৰ ঘনমূল উলিয়ালে 1 / 100 = 0.01 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (b) 0.01। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000921",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of ∛0.000216?",
+      "as": "∛0.000216 ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        ".6",
+        ".06",
+        ".006",
+        ".0006"
+      ],
+      "as": [
+        ".6",
+        ".06",
+        ".006",
+        ".0006"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Writing 0.000216 as a fraction gives 216 / 1000000 = 6³ / 100³. Taking the cube root gives 6 / 100 = 0.06. Checking: 0.06³ = 0.000216. Hence, (b) .06 is correct. Therefore, simplifying the cube root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "0.000216 = 216 / 1000000 = 6³ / 100³। ইয়াৰ ঘনমূল উলিয়ালে 6 / 100 = 0.06 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (b) .06। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000922",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (13³ + 7³) / (13² + 7² - 91)?",
+      "as": "(13³ + 7³) / (13² + 7² - 91) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8000",
+        "20",
+        "400",
+        "6"
+      ],
+      "as": [
+        "8000",
+        "20",
+        "400",
+        "6"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Notice that 91 = 13 × 7. Using the algebraic identity (a³ + b³) / (a² + b² - ab) = a + b with a = 13 and b = 7 gives 13 + 7 = 20. Hence, (b) 20 is correct.",
+      "as": "ইয়াত 91 = 13 × 7। বীজগণিতীয় সূত্ৰ (a³ + b³) / (a² + b² - ab) = a + b অনুসৰি 13 + 7 = 20 পোৱা যায়। গতিকে সঠিক উত্তৰ (b) 20। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000923",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (24³ - 11³) / (24² + 11² + 24 × 11)?",
+      "as": "(24³ - 11³) / (24² + 11² + 24 × 11) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "13",
+        "169",
+        "35",
+        "455"
+      ],
+      "as": [
+        "13",
+        "169",
+        "35",
+        "455"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using the algebraic identity (a³ - b³) / (a² + b² + ab) = a - b with a = 24 and b = 11 gives 24 - 11 = 13. Hence, (a) 13 is correct.",
+      "as": "বীজগণিতীয় সূত্ৰ (a³ - b³) / (a² + b² + ab) = a - b অনুসৰি a = 24 আৰু b = 11 বহুৱালে 24 - 11 = 13 পোৱা যায়। গতিকে সঠিক উত্তৰ (a) 13।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000924",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (7² + 3² - 21) / (7³ + 3³)?",
+      "as": "(7² + 3² - 21) / (7³ + 3³) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "-21",
+        "10",
+        "1/10",
+        "21/4"
+      ],
+      "as": [
+        "-21",
+        "10",
+        "1/10",
+        "21/4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Notice that 21 = 7 × 3. Using the identity (a² + b² - ab) / (a³ + b³) = 1 / (a + b) with a = 7 and b = 3 gives 1 / (7 + 3) = 1/10. Hence, (c) 1/10 is correct.",
+      "as": "ইয়াত 21 = 7 × 3। সূত্ৰ (a² + b² - ab) / (a³ + b³) = 1 / (a + b) অনুসৰি 1 / (7 + 3) = 1/10 পোৱা যায়। গতিকে সঠিক উত্তৰ (c) 1/10।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000925",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If p = 124, what will be the value of ∛(p(p² + 3p + 3) + 1)?",
+      "as": "যদি p = 124 হয়, তেন্তে ∛(p(p² + 3p + 3) + 1) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "7",
+        "123",
+        "125"
+      ],
+      "as": [
+        "5",
+        "7",
+        "123",
+        "125"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Expanding inside the cube root gives p³ + 3p² + 3p + 1 = (p + 1)³. Taking the cube root gives ∛((p + 1)³) = p + 1. Substituting p = 124 gives 124 + 1 = 125. Hence, (d) 125 is correct.",
+      "as": "ঘনমূলৰ ভিতৰৰ ৰাশিটো বিস্তাৰ কৰিলে p³ + 3p² + 3p + 1 = (p + 1)³ হয়। গতিকে ইয়াৰ ঘনমূল হ'ব p + 1 = 124 + 1 = 125। সঠিক উত্তৰ (d) 125। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000926",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The smallest number by which multiplying 33275 gives a product that is a perfect cube is:?",
+      "as": "আটাইতকৈ সৰু সংখ্যা যিটোৰে ৩৩২৭৫ ক পূৰণ কৰিলে পোৱা পূৰণফল এটা পূৰ্ণ ঘন হয়, সেইটো হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "5",
+        "6"
+      ],
+      "as": [
+        "2",
+        "3",
+        "5",
+        "6"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Prime factorizing 33275 gives 33275 = 5 × 5 × 11 × 11 × 11 = 5² × 11³. To make the exponent of 5 equal to 3, we must multiply 33275 by 5 (giving 166375 = 55³). Hence, (c) 5 is correct.",
+      "as": "৩৩২৭৫ = ৫ × ৫ × ১১ × ১১ × ১১ = 5² × 11³। ইয়াত ৫ ৰ ঘাত ৩ কৰিবলৈ আৰু এটা ৫ ৰে পূৰণ কৰিব লাগিব। গতিকে সঠিক উত্তৰ (c) ৫। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000927",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of ∛(-2300) × ∛5290 is:?",
+      "as": "∛(-2300) × ∛5290 ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "-529",
+        "-270",
+        "230",
+        "-230"
+      ],
+      "as": [
+        "-529",
+        "-270",
+        "230",
+        "-230"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Combining under a single cube root: ∛(-2300 × 5290) = ∛(-23 × 100 × 529 × 10). Since 529 = 23², this equals ∛(-23 × 23² × 1000) = ∛((-23)³ × 10³) = -23 × 10 = -230. Hence, (d) -230 is correct.",
+      "as": "∛(-2300 × 5290) = ∛(-23 × 100 × 23² × 10) = ∛((-23)³ × 10³) = -23 × 10 = -230। গতিকে সঠিক উত্তৰ হৈছে (d) -230। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000928",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of ∛(-91125) - ∛512 is:?",
+      "as": "∛(-91125) - ∛512 ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "-53",
+        "42",
+        "73",
+        "37"
+      ],
+      "as": [
+        "-53",
+        "42",
+        "73",
+        "37"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since 45³ = 91125, we have ∛(-91125) = -45. Also, since 8³ = 512, we have ∛512 = 8. Subtracting gives -45 - 8 = -53. Hence, (a) -53 is correct. Therefore, simplifying the cube root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "যিহেতু 45³ = 91125 আৰু 8³ = 512, সেয়েহে ∛(-91125) = -45 আৰু ∛512 = 8। গতিকে -45 - 8 = -53। সঠিক উত্তৰ (a) -53। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000929",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of ∛500 × ∛16 is:?",
+      "as": "∛500 × ∛16 ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "25",
+        "18",
+        "16"
+      ],
+      "as": [
+        "20",
+        "25",
+        "18",
+        "16"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Combining under a single cube root gives ∛(500 × 16) = ∛8000. Since 8000 = 20³, taking the cube root gives ∛8000 = 20. Hence, (a) 20 is correct. Therefore, simplifying the cube root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "∛500 × ∛16 = ∛(500 × 16) = ∛8000। যিহেতু 20³ = 8000, গতিকে ∛8000 = 20 হ'ব। গতিকে সঠিক উত্তৰ হৈছে (a) 20। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000930",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the remainder when the square of 9 is divided by the cube root of 125?",
+      "as": "৯ ৰ বৰ্গক ১২৫ ৰ ঘনমূলেৰে হৰণ কৰিলে ভাগশেষ কিমান?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "4",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The square of 9 is 9² = 81, and the cube root of 125 is ∛125 = 5. Dividing 81 by 5 gives 81 = 5 × 16 + 1, leaving a remainder of 1. Hence, (b) 1 is correct.",
+      "as": "৯ ৰ বৰ্গ = 9² = ৮১ আৰু ১২৫ ৰ ঘনমূল = ∛১২৫ = ৫। এতিয়া ৮১ ক ৫ ৰে হৰণ কৰিলে ভাগফল ১৬ আৰু ভাগশেষ ১ পোৱা যায়। গতিকে সঠিক উত্তৰ (b) ১। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000931",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "By what smallest number should 68600 be multiplied to obtain a perfect cube number?",
+      "as": "এটা পূৰ্ণ ঘন সংখ্যা পাবলৈ ৬৮৬০০ ক কোনটো আটাইতকৈ সৰু সংখ্যাৰে পূৰণ কৰিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "12",
+        "5",
+        "10"
+      ],
+      "as": [
+        "8",
+        "12",
+        "5",
+        "10"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Prime factorizing 68600 gives 68600 = 2³ × 5² × 7³. Here 2³ and 7³ already have exponents of 3, whereas 5² needs one more factor of 5 to become 5³. Thus, multiply by 5. Hence, (c) 5 is correct.",
+      "as": "৬৮৬০০ = 2³ × 5² × 7³। ইয়াত ৫ ৰ ঘাত ৩ কৰিবলৈ আৰু এটা ৫ ৰে পূৰণ কৰিব লাগিব (৬৮৬০০ × ৫ = ৩৪৩০০০ = ৭০³)। গতিকে সঠিক উত্তৰ (c) ৫। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000932",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The cube root of 0.000216 is:?",
+      "as": "0.000216 ৰ ঘনমূল হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "0.6",
+        "0.06",
+        "0.006",
+        "None of these"
+      ],
+      "as": [
+        "0.6",
+        "0.06",
+        "0.006",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Writing 0.000216 as a fraction gives 216 / 1000000 = 6³ / 100³. Taking the cube root gives 6 / 100 = 0.06. Checking: 0.06³ = 0.000216. Hence, (b) 0.06 is correct. Therefore, simplifying the cube root and arithmetic expressions step by step confirms this is the only correct answer.",
+      "as": "0.000216 = 216 / 1000000 = 6³ / 100³। ইয়াৰ ঘনমূল উলিয়ালে 6 / 100 = 0.06 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (b) 0.06। গতিকে ঘনমূল আৰু গাণিতিক নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000933",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One year ago, Mr. X's age was the square of a number, and next year it will be the cube of a number. What is the minimum number of years he must wait for his age to become the cube of a number again?",
+      "as": "শ্ৰী X ৰ বয়স এবছৰ পূৰ্বে কোনো এটা সংখ্যাৰ বৰ্গ আছিল আৰু অহাবছৰ কোনো এটা সংখ্যাৰ ঘন হ'ব। তেওঁৰ বয়স পুনৰ কোনো এটা সংখ্যাৰ ঘন হ'বলৈ কমেও কিমান বছৰ অপেক্ষা কৰিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "42",
+        "38",
+        "25",
+        "16"
+      ],
+      "as": [
+        "42",
+        "38",
+        "25",
+        "16"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Mr. X's current age must lie between a perfect square (1 year ago) and a perfect cube (1 year later), so cube - square = 2. Checking small cubes and squares: 27 - 25 = 2 (3³ - 5² = 2), so his current age is 26. The next cube after 27 is 4³ = 64, so he must wait 64 - 26 = 38 years. Hence, (b) 38 is correct.",
+      "as": "শ্ৰী X ৰ বৰ্তমান বয়স ২৬ বছৰ, কাৰণ এবছৰ আগতে ২৫ (৫²) আৰু এবছৰ পিছত ২৭ (৩³) আছিল। ২৭ ৰ পিছৰ ঘন সংখ্যাটো ৬৪ (৪³), গতিকে তেওঁ ৬৪ - ২৬ = ৩৮ বছৰ অপেক্ষা কৰিব লাগিব। সঠিক উত্তৰ (b) ৩৮।"
+    },
+    "source": "Cube and cube root (cube_and_cube_root_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

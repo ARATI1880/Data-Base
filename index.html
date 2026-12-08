@@ -752,7 +752,7 @@ function openModal(id){
         ${r.period?`<span class="badge">${esc(r.period)}</span>`:''}
       </div></div>
       <button class="icon-btn modal-close" id="modalClose">✕</button></div>
-    ${block('en','English')}${block('as','অসমীয়া')}
+    ${S.viewLang==='both'?block('en','English')+block('as','অসমীয়া'):S.viewLang==='as'?block('as','অসমীয়া'):block('en','English')}
     <div class="kv"><span class="badge">Answer index: ${r.answer_index}</span>${r.source?`<span class="badge">Source: ${esc(r.source)}</span>`:''}</div>
     <div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap">
       <button class="btn" id="modalFlag">${S.local.flagged.has(r.id)?'Unflag':'⚑ Flag'}</button>

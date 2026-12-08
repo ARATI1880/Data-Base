@@ -2,9 +2,10 @@
 <html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4f46e5">
 <meta name="color-scheme" content="light dark">
-<title>Assam History DB · Manager</title>
+<title>AXOMEXAM DATABASE · Manager</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600&display=swap" rel="stylesheet">
@@ -29,7 +30,8 @@
   h1,h2,h3{margin:0}
   .muted{color:var(--muted)}
   .hidden{display:none !important}
-  .app{min-height:100vh;display:flex;flex-direction:column}
+  .app{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+  body{overflow-x:hidden}
 
   .topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:14px;padding:12px 18px;
     background:color-mix(in srgb,var(--panel) 88%,transparent);backdrop-filter:blur(12px);
@@ -167,7 +169,7 @@
   .pagination button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
   .pagination button:disabled{opacity:.45;cursor:not-allowed}
 
-  .overlay{position:fixed;inset:0;background:rgba(2,6,23,.55);backdrop-filter:blur(2px);display:none;z-index:50}
+  .overlay{position:fixed;inset:0;background:rgba(2,6,23,.55);backdrop-filter:blur(2px);display:none;z-index:40}
   .overlay.show{display:block}
   .modal{position:fixed;inset:0;display:none;place-items:center;padding:16px;z-index:60}
   .modal.show{display:grid}
@@ -190,6 +192,7 @@
   .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
   .mobile-only{display:none}
+  .sidebar-close{display:none}
   @media (max-width:1100px){
     .kpis{grid-template-columns:repeat(3,1fr)}
     .charts{grid-template-columns:1fr 1fr}
@@ -197,22 +200,56 @@
   }
   @media (max-width:860px){
     .layout{grid-template-columns:1fr;padding:12px}
-    .sidebar{position:fixed;left:0;top:0;bottom:0;width:300px;max-width:86vw;z-index:45;background:var(--bg);
-      padding:14px;overflow:auto;transform:translateX(-105%);transition:.25s;max-height:none}
+    .sidebar{position:fixed;left:0;top:0;bottom:0;width:min(320px,88vw);z-index:45;background:var(--bg);
+      padding:14px 14px 28px;overflow:auto;-webkit-overflow-scrolling:touch;transform:translateX(-105%);
+      transition:.25s;max-height:none;height:100vh;height:100dvh;box-shadow:var(--shadow)}
     .sidebar.open{transform:none}
+    .sidebar-close{display:grid;position:sticky;top:0;margin-left:auto;z-index:1;background:var(--panel)}
     .mobile-only{display:grid}
     .clock{display:none}
     .kpis{grid-template-columns:repeat(2,1fr)}
     .charts{grid-template-columns:1fr}
     .charts .chart:first-child{grid-column:auto}
     .bar-row{grid-template-columns:96px 1fr 30px}
+    .topbar{gap:10px;padding:10px 12px}
+    .top-actions{gap:6px}
+    .input,select{font-size:16px}
+    .btn,.icon-btn,.seg button{min-height:38px}
+    .icon-btn{width:38px;height:38px}
+    .modal-card{max-height:94vh;max-height:94dvh}
   }
   @media (max-width:520px){
-    .brand h1{font-size:14px}.brand p{display:none}
-    .topbar{padding:10px 12px;gap:8px}.top-actions{gap:6px}
-    .btn{padding:6px 9px;font-size:12px}
-    .kpis{grid-template-columns:1fr 1fr}.kpi .v{font-size:20px}
-    .qcard{grid-template-columns:1fr}.qcard-actions{justify-content:flex-end}
+    .brand{flex:1 1 auto;min-width:0}
+    .brand h1{font-size:13px;letter-spacing:0;white-space:normal;line-height:1.2;overflow-wrap:anywhere}
+    .brand p{display:none}
+    .top-actions{flex:1 0 100%;justify-content:flex-end;margin-left:0}
+    .live-pill{display:none !important}
+    .topbar{padding:9px 10px;gap:8px}
+    .seg{flex:1 1 100%;order:-1;min-width:0}
+    .seg button{flex:1 1 0;min-width:0;padding:8px 6px}
+    .btn{padding:8px 10px;font-size:12px}
+    .kpis{grid-template-columns:1fr 1fr;gap:8px}
+    .kpi{padding:10px}
+    .kpi .v{font-size:20px}
+    .panel{padding:12px}
+    .qcard{grid-template-columns:1fr;padding:12px}
+    .qcard-actions{justify-content:flex-end}
+    .list-head{padding:10px 12px}
+    .list-tools{margin-left:0;width:100%;justify-content:space-between}
+    .list-tools select{flex:1}
+    .bar-row{grid-template-columns:78px 1fr 32px;font-size:11.5px}
+    .donut{width:96px;height:96px}
+    .pagination button{min-width:36px;height:36px}
+    .modal{padding:0;place-items:end center}
+    .modal-card{width:100%;max-height:92vh;max-height:92dvh;border-radius:18px 18px 0 0;padding:14px}
+    .modal-head h2{font-size:14px}
+    .opt{padding:8px 9px;font-size:13px}
+    .explain{font-size:12.5px}
+  }
+  @media (max-width:380px){
+    .kpis{grid-template-columns:1fr}
+    .brand h1{font-size:12px}
+    .top-actions label.btn{display:none}
   }
 </style>
 </head>
@@ -222,7 +259,7 @@
     <button class="icon-btn mobile-only" id="menuBtn" aria-label="Filters">☰</button>
     <div class="brand">
       <div class="logo">অ</div>
-      <div><h1>Assam History DB</h1><p id="subtitle">Loading…</p></div>
+      <div><h1>AXOMEXAM DATABASE</h1><p id="subtitle">Loading…</p></div>
     </div>
     <div class="top-actions">
       <span class="live-pill" id="livePill"><span class="dot"></span> Live</span>
@@ -232,7 +269,7 @@
         <button data-lang="as">অসমীয়া</button>
         <button data-lang="both">Both</button>
       </div>
-      <button class="icon-btn" id="themeBtn" aria-label="Theme">🌙</button>
+      <button class="icon-btn" id="themeBtn" aria-label="Theme">☾</button>
       <label class="btn" for="fileInput">Open data</label>
       <input id="fileInput" type="file" accept=".json,.jsonl,.txt" hidden>
       <div class="menu-wrap">
@@ -250,6 +287,7 @@
 
   <div class="layout">
     <aside class="sidebar" id="sidebar">
+      <button class="icon-btn sidebar-close" id="sidebarClose" aria-label="Close filters">✕</button>
       <div class="panel">
         <h2>Search &amp; filters</h2>
         <input id="search" class="input" placeholder="Search all questions…" autocomplete="off">
@@ -766,6 +804,7 @@ function openModal(id){
   $('#modalCopy').onclick=async()=>{try{await navigator.clipboard.writeText(JSON.stringify(r,null,2));toast('Copied JSON');}catch{toast('Copy failed');}};
 }
 function closeModal(){$('#modal').classList.remove('show');}
+function closeSidebar(){$('#sidebar').classList.remove('open');$('#overlay').classList.remove('show');}
 function toggleSet(set,id){set.has(id)?set.delete(id):set.add(id);}
 function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');
   clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('show'),2200);}
@@ -811,7 +850,7 @@ function init(){
   const savedTheme=localStorage.getItem('assam-db-theme');
   if(savedTheme){document.documentElement.dataset.theme=savedTheme;}
   else if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches){document.documentElement.dataset.theme='dark';}
-  $('#themeBtn').textContent=document.documentElement.dataset.theme==='dark'?'☀️':'🌙';
+  $('#themeBtn').textContent=document.documentElement.dataset.theme==='dark'?'☀':'☾';
 
   let qTimer;
   $('#search').addEventListener('input',e=>{clearTimeout(qTimer);const v=e.target.value.trim();qTimer=setTimeout(()=>{S.filters.q=v;refresh();},300);});
@@ -825,6 +864,7 @@ function init(){
     $('#search').value='';$('#diffSel').value='';$('#langSel').value='';
     $('#verifiedOnly').checked=false;$('#flaggedOnly').checked=false;$('#bookmarkedOnly').checked=false;
     refresh();
+    if(window.innerWidth<=860)closeSidebar();
   });
   $('#pageSizeSel').addEventListener('change',e=>{S.pageSize=+e.target.value;S.page=1;
     if(isBrowseMode())renderBrowse(S.reqId);else renderResults();});
@@ -834,7 +874,7 @@ function init(){
   $('#themeBtn').addEventListener('click',()=>{
     const dark=document.documentElement.dataset.theme==='dark';
     document.documentElement.dataset.theme=dark?'light':'dark';
-    $('#themeBtn').textContent=dark?'🌙':'☀️';
+    $('#themeBtn').textContent=dark?'☾':'☀';
     localStorage.setItem('assam-db-theme',dark?'light':'dark');
   });
 
@@ -855,6 +895,7 @@ function init(){
     if(S.scope.topic)S.expanded.add('t:'+S.scope.subject+'|'+S.scope.topic);
     if(S.scope.subtopic)S.expanded.add('st:'+S.scope.subject+'|'+S.scope.topic+'|'+S.scope.subtopic);
     renderTree();renderScopeBar();refresh();
+    if(window.innerWidth<=860)closeSidebar();
   });
   $('#scopeBar').addEventListener('click',e=>{
     const b=e.target.closest('.crumb');if(!b)return;const c=b.dataset.crumb;
@@ -884,7 +925,8 @@ function init(){
   document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
 
   $('#menuBtn').addEventListener('click',()=>{$('#sidebar').classList.toggle('open');$('#overlay').classList.toggle('show');});
-  $('#overlay').addEventListener('click',()=>{$('#sidebar').classList.remove('open');$('#overlay').classList.remove('show');});
+  $('#sidebarClose').addEventListener('click',closeSidebar);
+  $('#overlay').addEventListener('click',closeSidebar);
 
   setInterval(()=>{$('#clock').textContent=new Date().toLocaleTimeString();},1000);
   $('#clock').textContent=new Date().toLocaleTimeString();

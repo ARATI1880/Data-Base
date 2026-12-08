@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-07T10:37:04.467889+00:00",
-  "total": 190,
-  "verified": 190,
+  "updated": "2026-12-08T06:35:42.419914+00:00",
+  "total": 360,
+  "verified": 360,
   "chunk_size": 500,
   "total_pages": 1,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 105,
+      "medium": 275,
       "hard": 2
     },
     "language": {
-      "as": 190,
-      "en": 190
+      "as": 360,
+      "en": 360
     },
     "period": {
       "Medieval": 6,
-      "General": 184
+      "General": 354
     }
   },
   "health": {
@@ -31,10 +31,10 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 41.7,
+  "avg_words": 42.0,
   "subjects_count": 3,
   "topics": 8,
-  "subtopics": 11,
+  "subtopics": 12,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,15 +183,15 @@
     },
     {
       "name": "Mathematics",
-      "count": 97,
-      "verified": 97,
+      "count": 267,
+      "verified": 267,
       "first_page": 0,
       "first_index": 93,
       "topics": [
         {
           "name": "Arithmetic",
-          "count": 97,
-          "verified": 97,
+          "count": 267,
+          "verified": 267,
           "first_page": 0,
           "first_index": 93,
           "subtopics": [
@@ -204,11 +204,19 @@
               "subsubtopics": []
             },
             {
+              "name": "Number system",
+              "count": 170,
+              "verified": 170,
+              "first_page": 0,
+              "first_index": 186,
+              "subsubtopics": []
+            },
+            {
               "name": "Percentage",
               "count": 2,
               "verified": 2,
               "first_page": 0,
-              "first_index": 186,
+              "first_index": 356,
               "subsubtopics": []
             },
             {
@@ -216,7 +224,7 @@
               "count": 2,
               "verified": 2,
               "first_page": 0,
-              "first_index": 188,
+              "first_index": 358,
               "subsubtopics": []
             }
           ]

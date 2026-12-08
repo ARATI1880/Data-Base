@@ -13593,5 +13593,1259 @@
     },
     "source": "number_and_digit_bilingual_qa.json Q184",
     "verified": true
+  },
+  {
+    "id": "MATH-000268",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 14 × 18 × 25 × 17?",
+      "as": "14 × 18 × 25 × 17 ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "4",
+        "8",
+        "Zero"
+      ],
+      "as": [
+        "2",
+        "4",
+        "8",
+        "শূন্য"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "To find the units digit of a product, multiply only the units digits of each number: 4 × 8 × 5 × 7. Multiplying 4 × 8 gives 32 (units digit 2), and 2 × 5 gives 10 (units digit 0). Multiplying any number by 0 gives 0.",
+      "as": "পূৰণফলৰ এককৰ অংক উলিয়াবলৈ প্ৰতিটো সংখ্যাৰ কেৱল এককৰ অংকবোৰ পূৰণ কৰিব লাগিব: 4 × 8 × 5 × 7। ইয়াত 4 × 8 = 32 (এককৰ অংক 2), আৰু 2 × 5 = 10 (এককৰ অংক 0)। যিকোনো সংখ্যাক ০ ৰে পূৰণ কৰিলে এককৰ অংক শূন্য হয়।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000269",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 17 × 28 × 96 × 91?",
+      "as": "17 × 28 × 96 × 91 ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "6",
+        "8",
+        "1"
+      ],
+      "as": [
+        "7",
+        "6",
+        "8",
+        "1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Multiply only the units digits of the given numbers: 7 × 8 × 6 × 1. First, 7 × 8 = 56, whose units digit is 6. Next, multiply 6 × 6 = 36, whose units digit is 6, and finally 6 × 1 = 6. Thus, the units digit is 6.",
+      "as": "প্ৰদত্ত সংখ্যাবোৰৰ এককৰ অংককেইটা পূৰণ কৰিলে 7 × 8 × 6 × 1 পোৱা যায়। প্ৰথমে 7 × 8 = 56 (এককৰ অংক 6), তাৰ পিছত 6 × 6 = 36 (এককৰ অংক 6) আৰু শেষত 6 × 1 = 6 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 6।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000270",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit of 39⁴⁵?",
+      "as": "39⁴⁵ ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "5",
+        "1",
+        "3"
+      ],
+      "as": [
+        "9",
+        "5",
+        "1",
+        "3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The units digit of 39⁴⁵ depends only on the units digit of the base, which is 9. Powers of 9 alternate in units digits: 9¹ = 9, 9² = 81 (ends in 1), 9³ = 729 (ends in 9). Since the exponent 45 is odd, the units digit is 9.",
+      "as": "39⁴⁵ ৰ এককৰ অংক ভূমিৰ একক অংক ৯ ৰ ওপৰত নিৰ্ভৰ কৰে। ৯ ৰ ঘাত অযুগ্ম হ'লে এককৰ অংক ৯ হয় (যেনে 9¹=9, 9³=729) আৰু যুগ্ম হ'লে ১ হয়। যিহেতু ঘাত ৪৫ এটা অযুগ্ম সংখ্যা, গতিকে এককৰ অংক ৯ হ'ব।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000271",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 14²³ × 18¹⁶?",
+      "as": "14²³ × 18¹⁶ ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "6",
+        "4",
+        "1"
+      ],
+      "as": [
+        "8",
+        "6",
+        "4",
+        "1"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For 14²³, since the base ends in 4 and the exponent 23 is odd, its units digit is 4. For 18¹⁶, divide 16 by 4; the remainder is 0, so take power 4: 8⁴ ends in 6. Multiplying the units digits gives 4 × 6 = 24, so the units digit is 4.",
+      "as": "14²³ ত ৪ ৰ ঘাত অযুগ্ম হোৱা বাবে এককৰ অংক ৪ হ'ব। আনহাতে 18¹⁶ ত ঘাত ১৬ ক ৪ ৰে হৰণ কৰিলে ভাগশেষ ০ হয়, গতিকে 8⁴ ৰ একক অংক ৬ হ'ব। দুয়োটা পূৰণ কৰিলে ৪ × ৬ = ২৪ অৰ্থাৎ এককৰ অংক ৪ পোৱা যায়।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000272",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 37¹³ × 15¹¹ × 19²³?",
+      "as": "37¹³ × 15¹¹ × 19²³ ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "5",
+        "9",
+        "3"
+      ],
+      "as": [
+        "7",
+        "5",
+        "9",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In 37¹³, dividing 13 by 4 leaves remainder 1, so 7¹ gives units digit 7. Any power of 15 ends in 5, and 19²³ has an odd exponent on 9, giving units digit 9. Multiplying 7 × 5 × 9 = 315 gives 5 as the units digit.",
+      "as": "37¹³ ত ১৩ ক ৪ ৰে হৰণ কৰিলে ভাগশেষ ১ হয়, গতিকে 7¹ = 7। 15¹¹ ৰ এককৰ অংক সদায় ৫, আৰু 19²³ ত ৯ ৰ ঘাত অযুগ্ম বাবে একক অংক ৯। এতিয়া ৭ × ৫ × ৯ = ৩১৫, গতিকে এককৰ অংক ৫ হ'ব।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000273",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 64³² + 37³¹ + 15¹³?",
+      "as": "64³² + 37³¹ + 15¹³ ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "7",
+        "5",
+        "6"
+      ],
+      "as": [
+        "4",
+        "7",
+        "5",
+        "6"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For 64³², since 32 is even, 4³² ends in 6. For 37³¹, dividing 31 by 4 gives remainder 3, so 7³ = 343 ends in 3. For 15¹³, any power of 5 ends in 5. Adding their units digits gives 6 + 3 + 5 = 14, so the units digit is 4.",
+      "as": "64³² ত ৪ ৰ ঘাত যুগ্ম বাবে এককৰ অংক ৬। 37³¹ ত ৩১ ক ৪ ৰে হৰণ কৰিলে ভাগশেষ ৩, গতিকে 7³ = 343 ৰ একক অংক ৩। 15¹³ ৰ একক অংক ৫। যোগ কৰিলে ৬ + ৩ + ৫ = ১৪ অৰ্থাৎ এককৰ অংক ৪ পোৱা যায়।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000274",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 32²³ + 38¹⁸ + 16¹⁴?",
+      "as": "32²³ + 38¹⁸ + 16¹⁴ ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "2",
+        "8",
+        "6"
+      ],
+      "as": [
+        "3",
+        "2",
+        "8",
+        "6"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For 32²³, 23 ÷ 4 leaves remainder 3, so 2³ gives units digit 8. For 38¹⁸, 18 ÷ 4 leaves remainder 2, so 8² = 64 gives units digit 4. Any power of 16 ends in 6. Adding them gives 8 + 4 + 6 = 18, so the units digit is 8.",
+      "as": "32²³ ত ২৩ ÷ ৪ কৰিলে ভাগশেষ ৩ হয়, গতিকে 2³ = 8। 38¹⁸ ত ১৮ ÷ ৪ কৰিলে ভাগশেষ ২ হয়, গতিকে 8² = 64 ৰ একক অংক ৪। 16¹⁴ ৰ একক অংক সদায় ৬। যোগ কৰিলে ৮ + ৪ + ৬ = ১৮, গতিকে এককৰ অংক ৮।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000275",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 55¹⁶ − 21¹⁵?",
+      "as": "55¹⁶ − 21¹⁵ ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "5",
+        "1",
+        "4"
+      ],
+      "as": [
+        "6",
+        "5",
+        "1",
+        "4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Any positive integer power of a number ending in 5 always ends in 5, so 55¹⁶ has units digit 5. Similarly, any positive integer power of a number ending in 1 always ends in 1, so 21¹⁵ has units digit 1. Subtracting gives 5 − 1 = 4.",
+      "as": "যিকোনো সংখ্যাৰ শেষত ৫ থাকিলে তাৰ যিকোনো ঘাতৰ একক অংক সদায় ৫ হয়, গতিকে 55¹⁶ ৰ একক অংক ৫। একেদৰে ১ থকা সংখ্যাৰ ঘাতৰ একক অংক সদায় ১ হয়, গতিকে 21¹⁵ ৰ একক অংক ১। বিয়োগ কৰিলে ৫ − ১ = ৪ পোৱা যায়।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000276",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 68¹⁴ − 29³¹?",
+      "as": "68¹⁴ − 29³¹ ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "5",
+        "9",
+        "1"
+      ],
+      "as": [
+        "8",
+        "5",
+        "9",
+        "1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For 68¹⁴, dividing 14 by 4 gives remainder 2, so 8² = 64 gives units digit 4. For 29³¹, since 31 is odd, 9³¹ has units digit 9. Because 68¹⁴ is much larger than 29³¹, borrow 10 to subtract: 14 − 9 = 5.",
+      "as": "68¹⁴ ত ১৪ ÷ ৪ কৰিলে ভাগশেষ ২ থাকে, গতিকে 8² = 64 ৰ একক অংক ৪। 29³¹ ত ৯ ৰ ঘাত অযুগ্ম হোৱা বাবে একক অংক ৯। যিহেতু ৪ ৰ পৰা ৯ বিয়োগ কৰিবলৈ ১০ ধাৰ ল'ব লাগিব, গতিকে ১৪ − ৯ = ৫ পোৱা যায়।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000277",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 14¹³ + 18²¹ − 9¹²?",
+      "as": "14¹³ + 18²¹ − 9¹² ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "4",
+        "8",
+        "3"
+      ],
+      "as": [
+        "1",
+        "4",
+        "8",
+        "3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In 14¹³, the odd exponent on 4 gives units digit 4. In 18²¹, dividing 21 by 4 leaves remainder 1, so 8¹ gives units digit 8. In 9¹², the even exponent on 9 gives units digit 1. Computing 4 + 8 − 1 = 11 yields units digit 1.",
+      "as": "14¹³ ত ৪ ৰ ঘাত অযুগ্ম বাবে একক অংক ৪। 18²¹ ত ২১ ÷ ৪ কৰিলে ভাগশেষ ১, গতিকে 8¹ = 8। 9¹² ত ৯ ৰ ঘাত যুগ্ম বাবে একক অংক ১। এতিয়া ৪ + ৮ − ১ = ১১ পোৱা যায়, যাৰ এককৰ অংক হৈছে ১।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000278",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in the product 7⁷¹ × 6⁶³ × 3⁶⁵?",
+      "as": "7⁷¹ × 6⁶³ × 3⁶⁵ ৰ গুণফলত এককৰ অংক কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "as": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For 7⁷¹, 71 ÷ 4 gives remainder 3, so 7³ = 343 gives units digit 3. Any positive power of 6 always ends in 6. For 3⁶⁵, 65 ÷ 4 gives remainder 1, so 3¹ gives units digit 3. Multiplying 3 × 6 × 3 = 54 gives units digit 4.",
+      "as": "7⁷¹ ত ৭১ ÷ ৪ কৰিলে ভাগশেষ ৩ হয়, গতিকে 7³ = 343 ৰ একক অংক ৩। ৬ ৰ যিকোনো ঘাতৰ একক অংক সদায় ৬ হয়। 3⁶⁵ ত ৬৫ ÷ ৪ কৰিলে ভাগশেষ ১ হয়, গতিকে 3¹ = 3। এতিয়া ৩ × ৬ × ৩ = ৫৪, গতিকে এককৰ অংক ৪।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000279",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in the product 3²⁸ × 11⁴² × 7³⁵?",
+      "as": "3²⁸ × 11⁴² × 7³⁵ ৰ গুণফলত এককৰ অংক কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "3",
+        "5",
+        "7"
+      ],
+      "as": [
+        "1",
+        "3",
+        "5",
+        "7"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For 3²⁸, 28 is completely divisible by 4, so use power 4: 3⁴ = 81 gives units digit 1. Any power of 11 ends in 1. For 7³⁵, 35 ÷ 4 leaves remainder 3, so 7³ = 343 gives units digit 3. Multiplying 1 × 1 × 3 gives 3.",
+      "as": "3²⁸ ত ২৮ সংখ্যাটো ৪ ৰে সম্পূৰ্ণৰূপে বিভাজ্য, গতিকে 3⁴ = 81 ৰ একক অংক ১ হ'ব। 11⁴² ৰ একক অংক সদায় ১। 7³⁵ ত ৩৫ ÷ ৪ কৰিলে ভাগশেষ ৩ হয়, গতিকে 7³ = 343 ৰ একক অংক ৩। এতিয়া ১ × ১ × ৩ = ৩।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000280",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the units digit in (122)¹⁷³?",
+      "as": "(122)¹⁷³ ত এককৰ অংক কি?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "as": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The units digit of (122)¹⁷³ depends only on the units digit of the base, which is 2, raised to the exponent 173. Dividing 173 by 4 leaves a remainder of 1. Therefore, the units digit is the same as 2¹, which is 2.",
+      "as": "(122)¹⁷³ ৰ এককৰ অংক উলিয়াবলৈ ভূমিৰ একক অংক ২ আৰু ঘাত ১৭৩ ল'ব লাগিব। ১৭৩ ক ৪ ৰে হৰণ কৰিলে ভাগশেষ ১ থাকে। গতিকে ইয়াৰ এককৰ অংক 2¹ ৰ সমান হ'ব, অৰ্থাৎ এককৰ অংক ২।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000281",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit of the number (22)²³?",
+      "as": "(22)²³ সংখ্যাটোৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "6",
+        "8",
+        "2"
+      ],
+      "as": [
+        "4",
+        "6",
+        "8",
+        "2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "To find the units digit of (22)²³, focus on the units digit 2 and the exponent 23. Since powers of 2 repeat in cycles of 4 (2, 4, 8, 6), divide 23 by 4 to get a remainder of 3. Thus, the units digit equals 2³ = 8.",
+      "as": "(22)²³ ৰ এককৰ অংক উলিয়াবলৈ ভূমিৰ একক অংক ২ আৰু ঘাত ২৩ ল'ব লাগিব। ২৩ ক ৪ ৰে হৰণ কৰিলে ভাগশেষ ৩ পোৱা যায়। গতিকে সংখ্যাটোৰ এককৰ অংক 2³ = 8 ৰ সমান হ'ব। সেয়েহে শুদ্ধ উত্তৰ 8।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000282",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the units digit in the sum (124)³⁷² + (124)³⁷³?",
+      "as": "(124)³⁷² + (124)³⁷³ ৰ যোগফলত এককৰ অংক কোনটো?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "4",
+        "2",
+        "0"
+      ],
+      "as": [
+        "5",
+        "4",
+        "2",
+        "0"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For bases ending in 4, an even exponent produces a units digit of 6, while an odd exponent produces a units digit of 4. Here, (124)³⁷² has an even exponent (units digit 6) and (124)³⁷³ has an odd exponent (units digit 4). Adding 6 + 4 = 10 gives 0.",
+      "as": "কোনো সংখ্যাৰ শেষত ৪ থাকিলে তাৰ ঘাত যুগ্ম হ'লে এককৰ অংক ৬ আৰু অযুগ্ম হ'লে ৪ হয়। ইয়াত (124)³⁷² ত ঘাত যুগ্ম বাবে একক অংক ৬ আৰু (124)³⁷³ ত ঘাত অযুগ্ম বাবে একক অংক ৪। গতিকে ৬ + ৪ = ১০ অৰ্থাৎ এককৰ অংক ০।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000283",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 27 × 125 × 863 × 921 × 759?",
+      "as": "27 × 125 × 863 × 921 × 759 ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "3",
+        "5",
+        "7"
+      ],
+      "as": [
+        "1",
+        "3",
+        "5",
+        "7"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Multiply the units digits of all five numbers: 7 × 5 × 3 × 1 × 9. Notice that every factor in this product is an odd number, and one of them ends in 5. Whenever 5 is multiplied solely by odd numbers, the resulting units digit is always 5.",
+      "as": "প্ৰতিটো সংখ্যাৰ এককৰ অংক পূৰণ কৰিলে 7 × 5 × 3 × 1 × 9 পোৱা যায়। মন কৰিব যে ইয়াত থকা সকলো অংকই অযুগ্ম সংখ্যা আৰু তাৰ ভিতৰত ৫ আছে। ৫ ক যিকোনো অযুগ্ম সংখ্যাৰে পূৰণ কৰিলে এককৰ অংক সদায় ৫ হয়।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000284",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 275 × 869 × 217 × 548?",
+      "as": "275 × 869 × 217 × 548 ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "0",
+        "7",
+        "8"
+      ],
+      "as": [
+        "5",
+        "0",
+        "7",
+        "8"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Take the units digits of the four numbers: 5 × 9 × 7 × 8. Notice that 5 is multiplied by an even units digit, 8. Since 5 × 8 = 40, which ends in 0, multiplying by the remaining digits keeps the units digit equal to 0.",
+      "as": "সংখ্যাকেইটাৰ এককৰ অংকবোৰ হৈছে 5, 9, 7 আৰু 8। ইয়াত এককৰ অংক ৫ ৰ লগত এটা যুগ্ম সংখ্যা ৮ পূৰণ হৈছে। যিহেতু ৫ × ৮ = ৪০ যাৰ এককৰ অংক ০, গতিকে বাকী সংখ্যাবোৰ পূৰণ কৰিলেও এককৰ অংক ০ হ'ব।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000285",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in (754)⁸⁶²?",
+      "as": "(754)⁸⁶² ত এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "2",
+        "6",
+        "8"
+      ],
+      "as": [
+        "4",
+        "2",
+        "6",
+        "8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Divide the exponent 862 by 4, which leaves a remainder of 2. Raising the units digit 4 to the power 2 gives 4² = 16, whose units digit is 6. Alternatively, since 4 raised to any even power ends in 6, the units digit is 6.",
+      "as": "ইয়াত ঘাত 862 ক ৪ ৰে হৰণ কৰিলে ভাগশেষ ২ থাকে, গতিকে 4² = 16 ৰ একক অংক ৬ পোৱা যায়। তদুপৰি ৪ ৰ যিকোনো যুগ্ম ঘাতৰ একক অংক সদায় ৬ হয়। সেয়েহে (754)⁸⁶² ৰ এককৰ অংক ৬ হ'ব।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000286",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 18¹² × 19¹³ × 20¹⁴ × 21¹⁵?",
+      "as": "18¹² × 19¹³ × 20¹⁴ × 21¹⁵ ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "8",
+        "9"
+      ],
+      "as": [
+        "0",
+        "1",
+        "8",
+        "9"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Examining the third factor, 20¹⁴ has a base ending in 0. Any positive integer power of a number ending in 0 always ends in 0. Because 0 multiplied by the units digits of all the other factors still yields 0, the final units digit is 0.",
+      "as": "এই গুণফলটোত থকা 20¹⁴ সংখ্যাটোৰ এককৰ অংক ০। যিকোনো শূন্যৰে শেষ হোৱা সংখ্যাৰ ঘাত উলিয়ালে তাৰ এককৰ অংক সদায় ০ হয়। যিহেতু ০ ৰ লগত বাকী সংখ্যাবোৰৰ এককৰ অংক পূৰণ কৰিলেও ফলাফল ০ হয়, গতিকে এককৰ অংক ০ হ'ব।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000287",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 42⁷ × 43⁸ × 44⁹?",
+      "as": "42⁷ × 43⁸ × 44⁹ ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "4",
+        "8"
+      ],
+      "as": [
+        "2",
+        "3",
+        "4",
+        "8"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For 42⁷, 7 ÷ 4 leaves remainder 3, so 2³ gives units digit 8. For 43⁸, 8 is divisible by 4, so 3⁴ = 81 gives units digit 1. For 44⁹, 9 is odd, so 4⁹ gives units digit 4. Multiplying 8 × 1 × 4 = 32 gives units digit 2.",
+      "as": "42⁷ ত ৭ ÷ ৪ কৰিলে ভাগশেষ ৩, গতিকে 2³ = 8। 43⁸ ত ৮ সংখ্যাটো ৪ ৰে বিভাজ্য বাবে 3⁴ = 81 ৰ একক অংক ১। 44⁹ ত ৪ ৰ ঘাত অযুগ্ম বাবে একক অংক ৪। পূৰণ কৰিলে ৮ × ১ × ৪ = ৩২, গতিকে এককৰ অংক ২।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000288",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 2789¹³ + 5231⁸?",
+      "as": "2789¹³ + 5231⁸ ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "9",
+        "8"
+      ],
+      "as": [
+        "0",
+        "1",
+        "9",
+        "8"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In 2789¹³, the base ends in 9 and the exponent 13 is odd, so its units digit is 9. In 5231⁸, the base ends in 1, and any power of 1 ends in 1. Adding the two units digits gives 9 + 1 = 10, so the units digit is 0.",
+      "as": "2789¹³ ত ভূমিৰ একক অংক ৯ আৰু ঘাত ১৩ অযুগ্ম হোৱা বাবে ইয়াৰ একক অংক ৯ হ'ব। আনহাতে 5231⁸ ত একক অংক ১ থকা বাবে তাৰ যিকোনো ঘাতৰ একক অংক ১ হয়। যোগ কৰিলে ৯ + ১ = ১০ অৰ্থাৎ এককৰ অংক ০।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000289",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 532¹⁷ × 843¹² × 217¹³?",
+      "as": "532¹⁷ × 843¹² × 217¹³ ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "7",
+        "4"
+      ],
+      "as": [
+        "2",
+        "3",
+        "7",
+        "4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For 532¹⁷, 17 ÷ 4 gives remainder 1, so 2¹ gives units digit 2. For 843¹², 12 is divisible by 4, so 3⁴ = 81 gives units digit 1. For 217¹³, 13 ÷ 4 gives remainder 1, so 7¹ gives units digit 7. Multiplying 2 × 1 × 7 = 14 gives units digit 4.",
+      "as": "532¹⁷ ত ১৭ ÷ ৪ কৰিলে ভাগশেষ ১ বাবে 2¹ = 2। 843¹² ত ১২ সংখ্যাটো ৪ ৰে বিভাজ্য বাবে 3⁴ = 81 ৰ একক অংক ১। 217¹³ ত ১৩ ÷ ৪ কৰিলে ভাগশেষ ১ বাবে 7¹ = 7। পূৰণ কৰিলে ২ × ১ × ৭ = ১৪, গতিকে এককৰ অংক ৪।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000290",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 761¹² − 58⁷?",
+      "as": "761¹² − 58⁷ ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "9",
+        "1",
+        "8"
+      ],
+      "as": [
+        "7",
+        "9",
+        "1",
+        "8"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For 761¹², since the base ends in 1, its units digit is always 1. For 58⁷, dividing 7 by 4 gives remainder 3, so 8³ = 512 gives units digit 2. Subtracting 2 from 1 by borrowing 10 from the tens place gives 11 − 2 = 9.",
+      "as": "761¹² ত একক অংক ১ থকা বাবে ইয়াৰ একক অংক ১ হ'ব। 58⁷ ত ৭ ÷ ৪ কৰিলে ভাগশেষ ৩ থাকে, গতিকে 8³ = 512 ৰ একক অংক ২। ১ ৰ পৰা ২ বিয়োগ কৰিবলৈ ১০ ধাৰ ল'লে ১১ − ২ = ৯ পোৱা যায়।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000291",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in 870¹⁵ − 217¹⁰?",
+      "as": "870¹⁵ − 217¹⁰ ৰ এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "7",
+        "1",
+        "3"
+      ],
+      "as": [
+        "0",
+        "7",
+        "1",
+        "3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For 870¹⁵, any positive power of a number ending in 0 has units digit 0. For 217¹⁰, dividing 10 by 4 leaves remainder 2, so 7² = 49 gives units digit 9. Since 870¹⁵ > 217¹⁰, borrowing 10 gives 10 − 9 = 1.",
+      "as": "870¹⁵ ৰ শেষত ০ থকা বাবে এককৰ অংক ০ হ'ব। 217¹⁰ ত ১০ ÷ ৪ কৰিলে ভাগশেষ ২ থাকে, গতিকে 7² = 49 ৰ একক অংক ৯। যিহেতু 870¹⁵ ডাঙৰ, সেয়েহে ০ ৰ লগত ১০ ধাৰ লৈ ১০ − ৯ = ১ পোৱা যায়।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000292",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in ((346)²)⁷?",
+      "as": "((346)²)⁷ ত এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "2",
+        "7",
+        "3"
+      ],
+      "as": [
+        "6",
+        "2",
+        "7",
+        "3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "By the laws of exponents, ((346)²)⁷ = 346²ˣ⁷ = 346¹⁴. Because the base 346 ends in 6, and any positive integer power of 6 always ends in 6 (6¹ = 6, 6² = 36, 6³ = 216), the units digit is 6.",
+      "as": "সূচকৰ নিয়ম অনুসৰি ((346)²)⁷ = 346²ˣ⁷ = 346¹⁴ হয়। যিহেতু ভূমি 346 ৰ একক অংক ৬, আৰু ৬ ৰ যিকোনো ধনাত্মক ঘাতৰ একক অংক সদায় ৬ ই হয় (যেনে 6¹=6, 6²=36), গতিকে ইয়াৰ এককৰ অংক ৬ হ'ব।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000293",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the units digit in the product (378 × 236 × 459 × 312)?",
+      "as": "(378 × 236 × 459 × 312) ৰ গুণফলত এককৰ অংক কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "8",
+        "2",
+        "4"
+      ],
+      "as": [
+        "6",
+        "8",
+        "2",
+        "4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Multiply only the units digits of each number in the product: 8 × 6 × 9 × 2. Grouping in pairs gives 8 × 6 = 48 (units digit 8) and 9 × 2 = 18 (units digit 8). Multiplying 8 × 8 = 64 gives 4 as the units digit.",
+      "as": "গুণফলটোৰ এককৰ অংক উলিয়াবলৈ প্ৰতিটো সংখ্যাৰ একক অংককেইটা পূৰণ কৰিব লাগিব: 8 × 6 × 9 × 2। ইয়াত 8 × 6 = 48 (একক অংক 8) আৰু 9 × 2 = 18 (একক অংক 8)। এতিয়া 8 × 8 = 64, গতিকে এককৰ অংক ৪।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000294",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the digit in the units place of the number 3⁹⁹ − 3⁵⁰?",
+      "as": "3⁹⁹ − 3⁵⁰ সংখ্যাটোৰ একক স্থানৰ অংকটো কি?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "4",
+        "6",
+        "8"
+      ],
+      "as": [
+        "0",
+        "4",
+        "6",
+        "8"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For 3⁹⁹, dividing 99 by 4 gives remainder 3, so 3³ = 27 gives units digit 7. For 3⁵⁰, dividing 50 by 4 gives remainder 2, so 3² = 9 gives units digit 9. Subtracting 9 from 7 by borrowing 10 gives 17 − 9 = 8.",
+      "as": "3⁹⁹ ত ৯৯ ÷ ৪ কৰিলে ভাগশেষ ৩, গতিকে 3³ = 27 ৰ একক অংক ৭। আকৌ 3⁵⁰ ত ৫০ ÷ ৪ কৰিলে ভাগশেষ ২, গতিকে 3² = 9 ৰ একক অংক ৯। এতিয়া ৭ ৰ পৰা ৯ বিয়োগ কৰিবলৈ ১০ ধাৰ ল'লে ১৭ − ৯ = ৮ পোৱা যায়।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000295",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the units digit of [(6374)¹⁷⁹³ × (625)³¹⁷ × (314)⁴⁹¹]?",
+      "as": "[(6374)¹⁷⁹³ × (625)³¹⁷ × (314)⁴⁹¹] ৰ এককৰ অংক কি?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "0",
+        "5",
+        "1"
+      ],
+      "as": [
+        "2",
+        "0",
+        "5",
+        "1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In (6374)¹⁷⁹³, the odd exponent on 4 gives units digit 4. In (625)³¹⁷, any power of 5 ends in 5. In (314)⁴⁹¹, the odd exponent on 4 gives units digit 4. Multiplying 4 × 5 × 4 = 80 gives 0 as the units digit.",
+      "as": "(6374)¹⁷⁹³ ত ৪ ৰ ঘাত অযুগ্ম হোৱা বাবে একক অংক ৪। (625)³¹⁷ ত একক অংক ৫ থকা বাবে ঘাত যিয়েই নহওক একক অংক ৫। (314)⁴⁹¹ ত একক অংক ৪। এতিয়া ৪ × ৫ × ৪ = ৮০, গতিকে এককৰ অংক ০।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000296",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the units digit of the sum 11¹ + 12² + 13³ + 14⁴ + 15⁵ + 16⁶?",
+      "as": "11¹ + 12² + 13³ + 14⁴ + 15⁵ + 16⁶ যোগফলটোৰ এককৰ অংক কি?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "7",
+        "9"
+      ],
+      "as": [
+        "0",
+        "1",
+        "7",
+        "9"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Find each term's units digit: 11¹ ends in 1, 12² ends in 4, 13³ ends in 7 (since 3³ = 27), 14⁴ ends in 6 (even power of 4), 15⁵ ends in 5, and 16⁶ ends in 6. Adding them gives 1 + 4 + 7 + 6 + 5 + 6 = 29, so the units digit is 9.",
+      "as": "প্ৰতিটো পদৰ এককৰ অংক উলিয়ালে: 11¹ ত ১, 12² ত ৪, 13³ ত ৭, 14⁴ ত ৬, 15⁵ ত ৫ আৰু 16⁶ ত ৬ পোৱা যায়। আটাইকেইটা যোগ কৰিলে ১ + ৪ + ৭ + ৬ + ৫ + ৬ = ২৯ হয়, যাৰ এককৰ অংক ৯।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000297",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the digit in the units place in the multiplication (5⁴¹ × 7⁶⁹ × 3⁵⁷)?",
+      "as": "(5⁴¹ × 7⁶⁹ × 3⁵⁷) ৰ পূৰণত এককৰ স্থানত থকা অংকটো কি?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "5",
+        "3",
+        "1"
+      ],
+      "as": [
+        "7",
+        "5",
+        "3",
+        "1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For 5⁴¹, any power of 5 ends in 5. For 7⁶⁹, 69 ÷ 4 gives remainder 1, so 7¹ ends in 7. For 3⁵⁷, 57 ÷ 4 gives remainder 1, so 3¹ ends in 3. Multiplying 5 × 7 × 3 = 105 gives 5 as the units digit.",
+      "as": "5⁴¹ ৰ এককৰ অংক সদায় ৫ হ'ব। 7⁶⁹ ত ৬৯ ÷ ৪ কৰিলে ভাগশেষ ১ হয়, গতিকে 7¹ = 7। আকৌ 3⁵⁷ ত ৫৭ ÷ ৪ কৰিলে ভাগশেষ ১ হয়, গতিকে 3¹ = 3। এতিয়া ৫ × ৭ × ৩ = ১০৫, গতিকে এককৰ অংক ৫।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000298",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the units digit in the product 3⁶⁵ × 6⁵⁹ × 7⁷¹?",
+      "as": "3⁶⁵ × 6⁵⁹ × 7⁷¹ ৰ গুণফলত এককৰ অংক কি?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "6",
+        "4",
+        "2"
+      ],
+      "as": [
+        "1",
+        "6",
+        "4",
+        "2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For 3⁶⁵, 65 ÷ 4 leaves remainder 1, so 3¹ gives units digit 3. Any positive power of 6 always ends in 6. For 7⁷¹, 71 ÷ 4 leaves remainder 3, so 7³ = 343 gives units digit 3. Multiplying 3 × 6 × 3 = 54 gives units digit 4.",
+      "as": "3⁶⁵ ত ৬৫ ÷ ৪ কৰিলে ভাগশেষ ১ হয়, গতিকে 3¹ = 3। ৬ ৰ যিকোনো ঘাতৰ একক অংক সদায় ৬ হয়। আকৌ 7⁷¹ ত ৭১ ÷ ৪ কৰিলে ভাগশেষ ৩ হয়, গতিকে 7³ = 343 ৰ একক অংক ৩। পূৰণ কৰিলে ৩ × ৬ × ৩ = ৫৪, গতিকে এককৰ অংক ৪।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000299",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will appear in the units place of the number 13²⁰⁰³?",
+      "as": "13²⁰⁰³ সংখ্যাটোৰ এককৰ স্থানত কি আহিব?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "9",
+        "1",
+        "3"
+      ],
+      "as": [
+        "7",
+        "9",
+        "1",
+        "3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The units digit of 13²⁰⁰³ is determined by the units digit 3 raised to the power 2003. Since powers of 3 repeat every 4 steps (3, 9, 7, 1), divide 2003 by 4, which gives a remainder of 3. Thus, 3³ = 27 gives units digit 7.",
+      "as": "13²⁰⁰³ সংখ্যাটোৰ এককৰ অংক উলিয়াবলৈ ভূমিৰ একক অংক ৩ আৰু ঘাত ২০০৩ ল'ব লাগিব। ২০০৩ ক ৪ ৰে হৰণ কৰিলে ভাগশেষ ৩ পোৱা যায়। গতিকে ইয়াৰ এককৰ অংক 3³ = 27 অৰ্থাৎ ৭ হ'ব। সেয়েহে শুদ্ধ উত্তৰ 7।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000300",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the units digit of 279 + 167 × 342?",
+      "as": "279 + 167 × 342 ৰ এককৰ অংক কি?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "3",
+        "5",
+        "8"
+      ],
+      "as": [
+        "1",
+        "3",
+        "5",
+        "8"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "According to the order of operations (BODMAS), perform multiplication before addition. First find the units digit of 167 × 342 by multiplying 7 × 2 = 14 (units digit 4). Then add the units digit of 279, which is 9: 9 + 4 = 13, giving units digit 3.",
+      "as": "BODMAS নিয়ম অনুসৰি যোগৰ আগতে পূৰণ কৰিব লাগিব। প্ৰথমে 167 × 342 ৰ এককৰ অংক হ'ব 7 × 2 = 14 অৰ্থাৎ ৪। তাৰ পিছত 279 ৰ এককৰ অংক ৯ যোগ কৰিলে ৯ + ৪ = ১৩ পোৱা যায়। গতিকে এককৰ অংক ৩ হ'ব।"
+    },
+    "source": "Unit digit practice set (unit_digit_bilingual_2.json)",
+    "verified": true
   }
 ]

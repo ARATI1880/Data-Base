@@ -23473,5 +23473,4223 @@
     },
     "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
     "verified": true
+  },
+  {
+    "id": "MATH-000528",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of the squares of natural numbers from 1 to 10?",
+      "as": "১ ৰ পৰা ১০ লৈকে স্বাভাৱিক সংখ্যাবোৰৰ বৰ্গৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "285",
+        "385",
+        "100",
+        "10"
+      ],
+      "as": [
+        "285",
+        "385",
+        "100",
+        "10"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The sum of the squares of the first n natural numbers is given by n(n + 1)(2n + 1) / 6. Substituting n = 10 gives (10 × 11 × 21) / 6 = 2310 / 6 = 385.",
+      "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ বৰ্গৰ যোগফলৰ সূত্ৰ হৈছে n(n + 1)(2n + 1) / 6। ইয়াত n = 10 বহুৱালে (10 × 11 × 21) / 6 = 2310 / 6 = 385 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 385।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000529",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of the cubes of natural numbers from 1 to 12?",
+      "as": "১ ৰ পৰা ১২ লৈকে স্বাভাৱিক সংখ্যাবোৰৰ ঘনৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "144",
+        "1728",
+        "6084",
+        "684"
+      ],
+      "as": [
+        "144",
+        "1728",
+        "6084",
+        "684"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The sum of the cubes of the first n natural numbers is [n(n + 1) / 2]². Substituting n = 12 gives [12 × 13 / 2]² = (6 × 13)² = 78² = 6,084. Therefore, option (c) is correct.",
+      "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ ঘনৰ যোগফলৰ সূত্ৰ হৈছে [n(n + 1) / 2]²। ইয়াত n = 12 বহুৱালে [12 × 13 / 2]² = 78² = 6,084 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 6084। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (c) 6084।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000530",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of natural numbers from 20 to 40?",
+      "as": "২০ ৰ পৰা ৪০ লৈকে স্বাভাৱিক সংখ্যাবোৰৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "630",
+        "600",
+        "820",
+        "800"
+      ],
+      "as": [
+        "630",
+        "600",
+        "820",
+        "800"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The number of terms from 20 to 40 inclusive is 40 − 20 + 1 = 21. Using the arithmetic series sum formula n × (first + last) / 2 gives 21 × (20 + 40) / 2 = 21 × 30 = 630.",
+      "as": "২০ ৰ পৰা ৪০ লৈকে মুঠ সংখ্যাৰ সংখ্যা হ'ল 40 − 20 + 1 = 21। সমান্তৰ শ্ৰেণীৰ যোগফলৰ সূত্ৰ n × (প্ৰথম পদ + শেষ পদ) / 2 ব্যৱহাৰ কৰিলে 21 × (20 + 40) / 2 = 21 × 30 = 630 পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000531",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the formula for the sum of the first n even numbers?",
+      "as": "প্ৰথম n টা যুগ্ম সংখ্যাৰ যোগফলৰ সূত্ৰ কি?"
+    },
+    "options": {
+      "en": [
+        "(n/2)(n + 1)",
+        "(n + 1)²",
+        "(n/2)((n + 1)/2)",
+        "n(n + 1)"
+      ],
+      "as": [
+        "(n/2)(n + 1)",
+        "(n + 1)²",
+        "(n/2)((n + 1)/2)",
+        "n(n + 1)"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The first n even natural numbers are 2, 4, 6, ..., 2n. Factoring out 2 gives 2(1 + 2 + 3 + ... + n) = 2 × [n(n + 1) / 2] = n(n + 1). Hence, the formula is n(n + 1).",
+      "as": "প্ৰথম n টা যুগ্ম সংখ্যা হ'ল 2, 4, 6, ..., 2n। ইয়াৰ পৰা ২ কমন ল'লে 2(1 + 2 + ... + n) = 2 × [n(n + 1) / 2] = n(n + 1) পোৱা যায়। গতিকে শুদ্ধ সূত্ৰ n(n + 1)।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000532",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1 + 3 + 5 + 7 + ........ + 101?",
+      "as": "1 + 3 + 5 + 7 + ........ + 101 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2601",
+        "2599",
+        "1010",
+        "1011"
+      ],
+      "as": [
+        "2601",
+        "2599",
+        "1010",
+        "1011"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The sum of consecutive odd numbers from 1 to L is [(L + 1) / 2]². Here, the last odd number is L = 101, so the count of odd numbers is (101 + 1) / 2 = 51. Thus, the sum is 51² = 2,601.",
+      "as": "১ ৰ পৰা L লৈকে ক্ৰমাগত অযুগ্ম সংখ্যাৰ যোগফল হৈছে [(L + 1) / 2]²। ইয়াত শেষৰ অযুগ্ম সংখ্যাটো L = 101 হোৱা বাবে পদৰ সংখ্যা (101 + 1)/2 = 51। গতিকে যোগফল হ'ব 51² = 2,601।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000533",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 6 + 16 + 26 + 36 + ......... (up to 12 terms)?",
+      "as": "6 + 16 + 26 + 36 + ......... (১২টা পদলৈ) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "700",
+        "116",
+        "732",
+        "736"
+      ],
+      "as": [
+        "700",
+        "116",
+        "732",
+        "736"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "This is an arithmetic progression with first term a = 6, common difference d = 10, and n = 12 terms. The 12th term is 6 + (12 − 1) × 10 = 116. Thus, the sum is 12 × (6 + 116) / 2 = 6 × 122 = 732.",
+      "as": "এইটো এটা সমান্তৰ শ্ৰেণী য'ত প্ৰথম পদ a = 6, সাধাৰণ অন্তৰ d = 10 আৰু পদৰ সংখ্যা n = 12। ১২তম পদটো হ'ব 6 + (12 − 1) × 10 = 116। গতিকে যোগফল = 12 × (6 + 116)/2 = 6 × 122 = 732।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000534",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1 + 4 + 16 + 64 + 256?",
+      "as": "1 + 4 + 16 + 64 + 256 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "341",
+        "351",
+        "331",
+        "300"
+      ],
+      "as": [
+        "341",
+        "351",
+        "331",
+        "300"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "This is a geometric progression with first term a = 1, common ratio r = 4, and n = 5 terms. Using Sₙ = a(rⁿ − 1)/(r − 1) gives (4⁵ − 1)/(4 − 1) = (1024 − 1)/3 = 1023/3 = 341.",
+      "as": "এইটো এটা গুণোত্তৰ শ্ৰেণী য'ত প্ৰথম পদ a = 1, সাধাৰণ অনুপাত r = 4 আৰু n = 5। সূত্ৰ মতে Sₙ = a(rⁿ − 1)/(r − 1) = (4⁵ − 1)/(4 − 1) = (1024 − 1)/3 = 1023/3 = 341।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000535",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 1² + 2² + 3² + .......... + 10² = 385, what will be the value of 2² + 4² + 6² + ......... + 20²?",
+      "as": "যদি 1² + 2² + 3² + .......... + 10² = 385 হয়, তেন্তে 2² + 4² + 6² + ......... + 20² ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "770",
+        "1540",
+        "790",
+        "400"
+      ],
+      "as": [
+        "770",
+        "1540",
+        "790",
+        "400"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Factor out 2² (= 4) from every term in the second series: 2²(1² + 2² + 3² + ... + 10²). Since 1² + 2² + ... + 10² = 385, multiplying by 4 gives 4 × 385 = 1,540.",
+      "as": "দ্বিতীয় শ্ৰেণীটোৰ প্ৰতিটো পদৰ পৰা 2² (= 4) কমন ল'লে 2²(1² + 2² + 3² + ... + 10²) পোৱা যায়। যিহেতু 1² + 2² + ... + 10² = 385 দিয়া আছে, গতিকে 4 × 385 = 1,540 হ'ব।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000536",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the first prime number?",
+      "as": "প্ৰথম মৌলিক সংখ্যাটো কি?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "as": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A prime number is a natural number greater than 1 that has exactly two positive divisors: 1 and itself. Since 1 has only one divisor, it is not prime. Thus, 2 is the first and smallest prime number.",
+      "as": "মৌলিক সংখ্যা হৈছে ১ তকৈ ডাঙৰ এনে এক স্বাভাৱিক সংখ্যা যাৰ কেৱল দুটাই উৎপাদক থাকে— ১ আৰু সংখ্যাটো নিজে। যিহেতু ১ মৌলিক সংখ্যা নহয়, সেয়েহে ২ হৈছে প্ৰথম তথা আটাইতকৈ সৰু মৌলিক সংখ্যা। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (b) 2।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000537",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many composite numbers are there from 1 to 100?",
+      "as": "১ ৰ পৰা ১০০ লৈকে মুঠ কিমানটা যৌগিক সংখ্যা আছে?"
+    },
+    "options": {
+      "en": [
+        "50",
+        "25",
+        "10",
+        "74"
+      ],
+      "as": [
+        "50",
+        "25",
+        "10",
+        "74"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Between 1 and 100 inclusive, there are 100 natural numbers. Out of these, 25 are prime numbers and the number 1 is neither prime nor composite. Subtracting these gives 100 − 25 − 1 = 74 composite numbers.",
+      "as": "১ ৰ পৰা ১০০ লৈকে মুঠ ১০০টা সংখ্যা আছে। ইয়াৰ ভিতৰত ২৫টা মৌলিক সংখ্যা আৰু ১ সংখ্যাটো মৌলিকো নহয়, যৌগিকো নহয়। গতিকে যৌগিক সংখ্যাৰ সংখ্যা হ'ব 100 − 25 − 1 = 74 টা। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (d) 74।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000538",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 1³ + 2³ + 3³ + .......... + 10³ = 3025, what will be the value of 2³ + 4³ + 6³ + ......... + 20³?",
+      "as": "যদি 1³ + 2³ + 3³ + .......... + 10³ = 3025 হয়, তেন্তে 2³ + 4³ + 6³ + ......... + 20³ ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "24200",
+        "6050",
+        "60500",
+        "12100"
+      ],
+      "as": [
+        "24200",
+        "6050",
+        "60500",
+        "12100"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Factor out 2³ (= 8) from every term in 2³ + 4³ + ... + 20³ to get 8(1³ + 2³ + 3³ + ... + 10³). Substituting the given sum 3025 yields 8 × 3025 = 24,200.",
+      "as": "2³ + 4³ + ... + 20³ ৰ পৰা 2³ (= 8) কমন ল'লে 8(1³ + 2³ + 3³ + ... + 10³) পোৱা যায়। যিহেতু 1³ + ... + 10³ = 3025 দিয়া আছে, গতিকে 8 × 3025 = 24,200 পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000539",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of natural numbers from 1 to 60?",
+      "as": "১ ৰ পৰা ৬০ লৈকে স্বাভাৱিক সংখ্যাবোৰৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "61",
+        "1830",
+        "3660",
+        "None of these"
+      ],
+      "as": [
+        "61",
+        "1830",
+        "3660",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The sum of the first n natural numbers is given by n(n + 1) / 2. Substituting n = 60 gives (60 × 61) / 2 = 30 × 61 = 1,830. Therefore, option (b) is correct.",
+      "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ যোগফলৰ সূত্ৰ হৈছে n(n + 1) / 2। ইয়াত n = 60 বহুৱালে (60 × 61) / 2 = 30 × 61 = 1,830 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 1830।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000540",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of numbers from 20 to 50?",
+      "as": "২০ ৰ পৰা ৫০ লৈকে সংখ্যাবোৰৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1065",
+        "1075",
+        "1085",
+        "1275"
+      ],
+      "as": [
+        "1065",
+        "1075",
+        "1085",
+        "1275"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Count the number of terms from 20 to 50: 50 − 20 + 1 = 31 terms. Using the arithmetic series sum formula n × (first + last) / 2 gives 31 × (20 + 50) / 2 = 31 × 35 = 1,085.",
+      "as": "২০ ৰ পৰা ৫০ লৈকে মুঠ সংখ্যাৰ সংখ্যা হ'ল 50 − 20 + 1 = 31। এতিয়া যোগফল = 31 × (20 + 50) / 2 = 31 × 35 = 1,085 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 1085।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000541",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1 + 2 + 3 + ............ + 100 + 99 + 98 + ...... + 2 + 1?",
+      "as": "1 + 2 + 3 + ............ + 100 + 99 + 98 + ...... + 2 + 1 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5050",
+        "10,000",
+        "10,100",
+        "11,000"
+      ],
+      "as": [
+        "5050",
+        "10,000",
+        "10,100",
+        "11,000"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For any symmetric series 1 + 2 + ... + n + ... + 2 + 1 that rises to a peak n and returns to 1, the total sum is always equal to n². Here n = 100, so the sum is 100² = 10,000.",
+      "as": "১ ৰ পৰা আৰম্ভ হৈ n লৈ বাঢ়ি পুনৰ ১ লৈ ঘূৰি অহা এনে শ্ৰেণীৰ যোগফল সদায় সৰ্বোচ্চ সংখ্যাটোৰ বৰ্গ অৰ্থাৎ n² হয়। ইয়াত সৰ্বোচ্চ সংখ্যা ১০০ হোৱা বাবে যোগফল 100² = 10,000 হ'ব। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (b) 10,000।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000542",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of numbers from 31 to 100?",
+      "as": "৩১ ৰ পৰা ১০০ লৈকে সংখ্যাবোৰৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4585",
+        "4554",
+        "5050",
+        "None of these"
+      ],
+      "as": [
+        "4585",
+        "4554",
+        "5050",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The count of numbers from 31 to 100 inclusive is 100 − 31 + 1 = 70. Using the sum formula n × (first + last) / 2 gives 70 × (31 + 100) / 2 = 35 × 131 = 4,585.",
+      "as": "৩১ ৰ পৰা ১০০ লৈকে মুঠ সংখ্যা হ'ল 100 − 31 + 1 = 70 টা। গতিকে যোগফল হ'ব 70 × (31 + 100) / 2 = 35 × 131 = 4,585। সেয়েহে শুদ্ধ উত্তৰ 4585।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000543",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1 + 4 + 9 + ....... + 400?",
+      "as": "1 + 4 + 9 + ....... + 400 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8270",
+        "2870",
+        "80200",
+        "None of these"
+      ],
+      "as": [
+        "8270",
+        "2870",
+        "80200",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rewrite the series as squares: 1² + 2² + 3² + ... + 20². Using the sum of squares formula n(n + 1)(2n + 1) / 6 with n = 20 gives (20 × 21 × 41) / 6 = 2,870.",
+      "as": "শ্ৰেণীটোক বৰ্গৰ ৰূপত লিখিলে 1² + 2² + 3² + ... + 20² পোৱা যায়। বৰ্গৰ যোগফলৰ সূত্ৰ n(n + 1)(2n + 1)/6 ত n = 20 বহুৱালে (20 × 21 × 41)/6 = 2,870 পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000544",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1² + 2² + 3² + .......... + 12²?",
+      "as": "1² + 2² + 3² + .......... + 12² ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "78",
+        "560",
+        "650",
+        "6084"
+      ],
+      "as": [
+        "78",
+        "560",
+        "650",
+        "6084"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Apply the formula for the sum of squares of the first n natural numbers, n(n + 1)(2n + 1) / 6, with n = 12. This yields (12 × 13 × 25) / 6 = 2 × 13 × 25 = 650.",
+      "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ বৰ্গৰ যোগফলৰ সূত্ৰ n(n + 1)(2n + 1)/6 ত n = 12 বহুৱালে (12 × 13 × 25)/6 = 2 × 13 × 25 = 650 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 650।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000545",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 11² + 12² + 13² + ............ + 20²?",
+      "as": "11² + 12² + 13² + ............ + 20² ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "55",
+        "385",
+        "3025",
+        "None of these"
+      ],
+      "as": [
+        "55",
+        "385",
+        "3025",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Subtract the sum of squares from 1 to 10 from the sum of squares from 1 to 20: (20 × 21 × 41)/6 − (10 × 11 × 21)/6 = 2,870 − 385 = 2,485. Since 2,485 is not listed, 'None of these' is correct.",
+      "as": "১ ৰ পৰা ২০ লৈ বৰ্গৰ যোগফল (2870) ৰ পৰা ১ ৰ পৰা ১০ লৈ বৰ্গৰ যোগফল (385) বিয়োগ কৰিলে 2870 − 385 = 2485 পোৱা যায়। যিহেতু বিকল্পত 2485 নাই, গতিকে 'ইয়াৰ এটাও নহয়' শুদ্ধ।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000546",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1³ + 2³ + 3³ + ............ + 10³?",
+      "as": "1³ + 2³ + 3³ + ............ + 10³ ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "55",
+        "385",
+        "3025",
+        "None of these"
+      ],
+      "as": [
+        "55",
+        "385",
+        "3025",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Use the formula for the sum of cubes of the first n natural numbers: [n(n + 1) / 2]². Substituting n = 10 gives [10 × 11 / 2]² = 55² = 3,025. Therefore, option (c) is correct.",
+      "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ ঘনৰ যোগফলৰ সূত্ৰ [n(n + 1)/2]² ত n = 10 বহুৱালে [10 × 11 / 2]² = 55² = 3,025 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 3025। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (c) 3025।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000547",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1 + 8 + 27 + .............. + 512?",
+      "as": "1 + 8 + 27 + .............. + 512 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1100",
+        "1204",
+        "1124",
+        "1296"
+      ],
+      "as": [
+        "1100",
+        "1204",
+        "1124",
+        "1296"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Recognize each term as a cube: 1³ + 2³ + 3³ + ... + 8³ (since 8³ = 512). Applying the sum of cubes formula [n(n + 1)/2]² with n = 8 gives [8 × 9 / 2]² = 36² = 1,296.",
+      "as": "শ্ৰেণীটোক ঘনৰ ৰূপত লিখিলে 1³ + 2³ + 3³ + ... + 8³ পোৱা যায় (যিহেতু 8³ = 512)। সূত্ৰ মতে [8 × 9 / 2]² = 36² = 1,296 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 1296।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000548",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 2 + 4 + 6 + 8 + ............ + 50?",
+      "as": "2 + 4 + 6 + 8 + ............ + 50 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1275",
+        "650",
+        "325",
+        "None of these"
+      ],
+      "as": [
+        "1275",
+        "650",
+        "325",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The even numbers from 2 to 50 contain n = 50 / 2 = 25 terms. Using the formula for the sum of the first n even numbers, n(n + 1), gives 25 × 26 = 650.",
+      "as": "২ ৰ পৰা ৫০ লৈকে মুঠ যুগ্ম সংখ্যাৰ সংখ্যা হ'ল 50 ÷ 2 = 25 টা। প্ৰথম n টা যুগ্ম সংখ্যাৰ যোগফলৰ সূত্ৰ n(n + 1) ব্যৱহাৰ কৰিলে 25 × 26 = 650 পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000549",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1 + 3 + 5 + 7 + ...... + 81?",
+      "as": "1 + 3 + 5 + 7 + ...... + 81 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3321",
+        "1681",
+        "1722",
+        "None of these"
+      ],
+      "as": [
+        "3321",
+        "1681",
+        "1722",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The count of odd numbers from 1 to 81 is n = (81 + 1) / 2 = 41. Since the sum of the first n odd numbers equals n², the required sum is 41² = 1,681.",
+      "as": "১ ৰ পৰা ৮১ লৈকে মুঠ অযুগ্ম সংখ্যাৰ সংখ্যা হ'ল n = (81 + 1)/2 = 41 টা। প্ৰথম n টা অযুগ্ম সংখ্যাৰ যোগফল n² হোৱা বাবে নিৰ্ণেয় যোগফল হ'ব 41² = 1,681। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (b) 1681।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000550",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 10 + 12 + 14 + 16 + ............ + 50?",
+      "as": "10 + 12 + 14 + 16 + ............ + 50 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2500",
+        "1275",
+        "630",
+        "325"
+      ],
+      "as": [
+        "2500",
+        "1275",
+        "630",
+        "325"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Subtract the sum of even numbers from 2 to 8 (4 terms) from the sum of even numbers from 2 to 50 (25 terms): 25 × 26 − 4 × 5 = 650 − 20 = 630.",
+      "as": "২ ৰ পৰা ৫০ লৈ যুগ্ম সংখ্যাৰ যোগফল (25 × 26 = 650) ৰ পৰা ২ ৰ পৰা ৮ লৈ যুগ্ম সংখ্যাৰ যোগফল (4 × 5 = 20) বিয়োগ কৰিলে 650 − 20 = 630 পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000551",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of odd numbers from 51 to 79?",
+      "as": "৫১ ৰ পৰা ৭৯ লৈকে অযুগ্ম সংখ্যাবোৰৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5160",
+        "1600",
+        "975",
+        "None of these"
+      ],
+      "as": [
+        "5160",
+        "1600",
+        "975",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Subtract the sum of odd numbers from 1 to 49 (25 terms) from the sum of odd numbers from 1 to 79 (40 terms): 40² − 25² = 1,600 − 625 = 975. Therefore, the correct option among the given choices is (c) 975.",
+      "as": "১ ৰ পৰা ৭৯ লৈ অযুগ্ম সংখ্যাৰ যোগফল (40² = 1600) ৰ পৰা ১ ৰ পৰা ৪৯ লৈ অযুগ্ম সংখ্যাৰ যোগফল (25² = 625) বিয়োগ কৰিলে 1600 − 625 = 975 পোৱা যায়। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (c) 975।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000552",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of even numbers from 18 to 40?",
+      "as": "১৮ ৰ পৰা ৪০ লৈকে যুগ্ম সংখ্যাবোৰৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "348",
+        "720",
+        "820",
+        "1640"
+      ],
+      "as": [
+        "348",
+        "720",
+        "820",
+        "1640"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Subtract the sum of even numbers from 2 to 16 (8 terms) from the sum of even numbers from 2 to 40 (20 terms): (20 × 21) − (8 × 9) = 420 − 72 = 348.",
+      "as": "২ ৰ পৰা ৪০ লৈ যুগ্ম সংখ্যাৰ যোগফল (20 × 21 = 420) ৰ পৰা ২ ৰ পৰা ১৬ লৈ যুগ্ম সংখ্যাৰ যোগফল (8 × 9 = 72) বিয়োগ কৰিলে 420 − 72 = 348 পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000553",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of the first 20 odd numbers?",
+      "as": "প্ৰথম ২০টা অযুগ্ম সংখ্যাৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "210",
+        "300",
+        "400",
+        "420"
+      ],
+      "as": [
+        "210",
+        "300",
+        "400",
+        "420"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The sum of the first n odd natural numbers is always equal to n². Here n = 20, so the sum of the first 20 odd numbers (1 + 3 + ... + 39) is 20² = 400.",
+      "as": "প্ৰথম n টা অযুগ্ম সংখ্যাৰ যোগফল সদায় n² হয়। ইয়াত n = 20 হোৱা বাবে প্ৰথম ২০টা অযুগ্ম সংখ্যাৰ (১ ৰ পৰা ৩৯ লৈ) যোগফল হ'ব 20² = 400। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (c) 400।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000554",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 101 + 102 + ............. + 200?",
+      "as": "101 + 102 + ............. + 200 ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "15000",
+        "15,025",
+        "15050",
+        "15100"
+      ],
+      "as": [
+        "15000",
+        "15,025",
+        "15050",
+        "15100"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "There are 200 − 101 + 1 = 100 terms in this arithmetic progression. Using the sum formula n × (first + last) / 2 gives 100 × (101 + 200) / 2 = 50 × 301 = 15,050.",
+      "as": "101 ৰ পৰা 200 লৈকে মুঠ পদৰ সংখ্যা 100। সমান্তৰ শ্ৰেণীৰ যোগফলৰ সূত্ৰ অনুসৰি 100 × (101 + 200) / 2 = 50 × 301 = 15,050 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 15050। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (c) 15050।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000555",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If n + (2/3)n + (1/2)n + (1/7)n = 97, what will be the value of n?",
+      "as": "যদি n + (2/3)n + (1/2)n + (1/7)n = 97 হয়, তেন্তে n ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "as": [
+        "40",
+        "42",
+        "44",
+        "46"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Take the LCM of the denominators 3, 2, and 7, which is 42. Combining the terms gives (42n + 28n + 21n + 6n)/42 = 97, so 97n/42 = 97. Dividing by 97 gives n = 42.",
+      "as": "হৰ ৩, ২ আৰু ৭ ৰ লঃসাঃগুঃ হৈছে ৪২। এতিয়া যোগ কৰিলে (42n + 28n + 21n + 6n)/42 = 97 অৰ্থাৎ 97n/42 = 97 পোৱা যায়। গতিকে n = 42 হ'ব। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (b) 42।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000556",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of all natural numbers between 100 and 200 that are multiples of 3?",
+      "as": "100 আৰু 200 ৰ মাজত থকা ৩ ৰে গুণ কৰি পোৱা সকলো স্বাভাৱিক সংখ্যাৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5000",
+        "4950",
+        "4980",
+        "4900"
+      ],
+      "as": [
+        "5000",
+        "4950",
+        "4980",
+        "4900"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The multiples of 3 between 100 and 200 start at 102 and end at 198. The number of terms is (198 − 102)/3 + 1 = 33. Their sum is 33 × (102 + 198)/2 = 33 × 150 = 4,950.",
+      "as": "100 আৰু 200 ৰ মাজত ৩ ৰে বিভাজ্য আটাইতকৈ সৰু সংখ্যা 102 আৰু আটাইতকৈ ডাঙৰ 198। মুঠ পদৰ সংখ্যা = (198 − 102)/3 + 1 = 33। গতিকে যোগফল = 33 × (102 + 198)/2 = 33 × 150 = 4,950।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000557",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which term of the sequence 1/2, −1/4, 1/8, −1/16, ..... will be −1/256?",
+      "as": "1/2, −1/4, 1/8, −1/16, ..... অনুক্ৰমটোৰ কোনটো পদ −1/256 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "9th",
+        "8th",
+        "7th",
+        "5th"
+      ],
+      "as": [
+        "নৱম",
+        "অষ্টম",
+        "সপ্তম",
+        "পঞ্চম"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "This is a geometric progression with first term a = 1/2 and common ratio r = −1/2. The nth term is (−1)ⁿ⁺¹ / 2ⁿ. Since 256 = 2⁸ and the sign is negative, n = 8 (8th term).",
+      "as": "অনুক্ৰমটোৰ পদবোৰ হ'ল 1/2¹, −1/2², 1/2³, −1/2⁴...। যিহেতু 256 = 2⁸ আৰু চিহ্নটো ঋণাত্মক (যুগ্ম ঘাতত ঋণাত্মক), গতিকে −1/2⁸ অৰ্থাৎ অষ্টম পদটো −1/256 হ'ব। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (b) অষ্টম।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000558",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 1 + 2 + 3 + .... + 49 + 50 + 49 + 48 + .... + 3 + 2 + 1 equal to?",
+      "as": "1 + 2 + 3 + .... + 49 + 50 + 49 + 48 + .... + 3 + 2 + 1 কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "1250",
+        "2500",
+        "2525",
+        "5000"
+      ],
+      "as": [
+        "1250",
+        "2500",
+        "2525",
+        "5000"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For a symmetric series increasing from 1 up to a middle peak n and then decreasing symmetrically back to 1, the sum equals n². Here the peak is 50, so the sum is 50² = 2,500.",
+      "as": "১ ৰ পৰা ৫০ লৈ বাঢ়ি পুনৰ ১ লৈ কমি অহা এনে প্ৰতিসম শ্ৰেণীৰ যোগফল সদায় মাজৰ সৰ্বোচ্চ সংখ্যাটোৰ বৰ্গ অৰ্থাৎ n² হয়। ইয়াত সৰ্বোচ্চ সংখ্যা ৫০ হোৱা বাবে যোগফল 50² = 2,500। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (b) 2500।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000559",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of the first 20 terms of the series 1/(5×6) + 1/(6×7) + 1/(7×8) + ...?",
+      "as": "1/(5×6) + 1/(6×7) + 1/(7×8) + ... শ্ৰেণীটোৰ প্ৰথম ২০টা পদৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "0.16",
+        "1.6",
+        "16",
+        "0.016"
+      ],
+      "as": [
+        "0.16",
+        "1.6",
+        "16",
+        "0.016"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Split each term using partial fractions: 1/(k(k+1)) = 1/k − 1/(k+1). The 20th term is 1/(24 × 25) = 1/24 − 1/25. All middle terms telescope and cancel out, leaving 1/5 − 1/25 = 4/25 = 0.16.",
+      "as": "প্ৰতিটো পদ ভাঙি লিখিলে (1/5 − 1/6) + (1/6 − 1/7) + ... + (1/24 − 1/25) পোৱা যায়। মাজৰ সকলো পদ কটা গৈ 1/5 − 1/25 = 4/25 = 0.16 থাকে। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 0.16।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000560",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Given that 1 + 3 + 5 + .... + x = ((x + 1)/2)², what is 1 + 3 + 5 + ...... + 99 equal to?",
+      "as": "দিয়া আছে যে 1 + 3 + 5 + .... + x = ((x + 1)/2)², তেন্তে 1 + 3 + 5 + ...... + 99 কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "2250",
+        "2500",
+        "2525",
+        "3775"
+      ],
+      "as": [
+        "2250",
+        "2500",
+        "2525",
+        "3775"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Substitute x = 99 directly into the given formula ((x + 1)/2)². This gives ((99 + 1)/2)² = (100/2)² = 50² = 2,500. Therefore, option (b) is correct. Therefore, the correct option among the given choices is (b) 2500.",
+      "as": "প্ৰদত্ত সূত্ৰ ((x + 1)/2)² ত শেষৰ পদ x = 99 বহুৱালে আমি পাওঁ ((99 + 1)/2)² = (100/2)² = 50² = 2,500। গতিকে শুদ্ধ উত্তৰ 2500। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (b) 2500।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000561",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of the infinite series (1 + 0.6 + 0.06 + 0.006 + 0.0006 + ...)?",
+      "as": "(1 + 0.6 + 0.06 + 0.006 + 0.0006 + ...) শ্ৰেণীটোৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1 2/3",
+        "1 1/3",
+        "2 1/3",
+        "2 2/3"
+      ],
+      "as": [
+        "1 2/3",
+        "1 1/3",
+        "2 1/3",
+        "2 2/3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Adding the decimal terms gives 1 + 0.6666... = 1.6666... = 1.6̄. Converting the repeating decimal 0.6̄ into a fraction gives 6/9 = 2/3, so the sum is 1 + 2/3 = 1 2/3. Therefore, the correct option among the given choices is (a) 1 2/3.",
+      "as": "দশমিক পদবোৰ যোগ কৰিলে 1 + 0.6666... = 1.6̄ পোৱা যায়। যিহেতু 0.6̄ = 6/9 = 2/3 হয়, গতিকে মুঠ যোগফল হ'ব 1 + 2/3 = 1 2/3। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 1 2/3।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000562",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of (5² + 6² + .... + 10²) + 20²?",
+      "as": "(5² + 6² + .... + 10²) + 20² ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "755",
+        "760",
+        "765",
+        "770"
+      ],
+      "as": [
+        "755",
+        "760",
+        "765",
+        "770"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "First find 5² + 6² + ... + 10² by subtracting (1² + 2² + 3² + 4²) from (1² + ... + 10²): 385 − (1 + 4 + 9 + 16) = 385 − 30 = 355. Adding 20² (= 400) gives 355 + 400 = 755.",
+      "as": "প্ৰথমে 1² ৰ পৰা 10² ৰ যোগফল 385 ৰ পৰা 1² + 2² + 3² + 4² = 30 বিয়োগ কৰিলে 355 পোৱা যায়। তাৰ লগত 20² = 400 যোগ কৰিলে 355 + 400 = 755 পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000563",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 1³ + 2³ + .... + 9³ = 2025, then the value of (0.11³ + 0.22³ + .... + 0.99³) is closest to what?",
+      "as": "যদি 1³ + 2³ + .... + 9³ = 2025 হয়, তেন্তে (0.11³ + 0.22³ + .... + 0.99³) ৰ মান তলৰ কোনটোৰ ওচৰা-উচৰি?"
+    },
+    "options": {
+      "en": [
+        "0.2695",
+        "2.695",
+        "3.69",
+        "0.3695"
+      ],
+      "as": [
+        "0.2695",
+        "2.695",
+        "3.69",
+        "0.3695"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Factor out (0.11)³ from every term: (0.11)³ × (1³ + 2³ + ... + 9³). Since (0.11)³ = 0.001331 and the sum of cubes is 2025, multiplying gives 0.001331 × 2025 = 2.695275, which is closest to 2.695.",
+      "as": "প্ৰতিটো পদৰ পৰা (0.11)³ কমন ল'লে (0.11)³ × (1³ + 2³ + ... + 9³) পোৱা যায়। যিহেতু (0.11)³ = 0.001331, গতিকে 0.001331 × 2025 = 2.695275 ≈ 2.695। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (b) 2.695।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000564",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Given 1³ + 2³ + 3³ + .... + 10³ = 3025, what is 4 + 32 + 108 + .... + 4000 equal to?",
+      "as": "দিয়া আছে 1³ + 2³ + 3³ + .... + 10³ = 3025, তেন্তে 4 + 32 + 108 + .... + 4000 কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "12000",
+        "12100",
+        "122000",
+        "12400"
+      ],
+      "as": [
+        "12000",
+        "12100",
+        "122000",
+        "12400"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Notice that every term is 4 times the corresponding cube: 4 = 4×1³, 32 = 4×2³, 108 = 4×3³, ..., 4000 = 4×10³. Factoring out 4 gives 4(1³ + 2³ + ... + 10³) = 4 × 3025 = 12,100.",
+      "as": "শ্ৰেণীটোৰ প্ৰতিটো পদ 4(1³ + 2³ + 3³ + ... + 10³) আকাৰত আছে। যিহেতু 1³ + 2³ + ... + 10³ = 3025 দিয়া আছে, গতিকে 4 × 3025 = 12,100 পোৱা যায়। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (b) 12100।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000565",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Given 1 + 2 + 3 + 4 + .... + 10 = 55, what is the sum 6 + 12 + 18 + 24 + .... + 60 equal to?",
+      "as": "দিয়া আছে 1 + 2 + 3 + 4 + .... + 10 = 55, তেন্তে 6 + 12 + 18 + 24 + .... + 60 ৰ যোগফল কাৰ সমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "300",
+        "655",
+        "330",
+        "455"
+      ],
+      "as": [
+        "300",
+        "655",
+        "330",
+        "455"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Factor out 6 from each term in the series 6 + 12 + 18 + ... + 60 to get 6(1 + 2 + 3 + ... + 10). Substituting the given sum 55 gives 6 × 55 = 330.",
+      "as": "6 + 12 + 18 + ... + 60 ৰ পৰা ৬ কমন ল'লে 6(1 + 2 + 3 + ... + 10) পোৱা যায়। যিহেতু 1 + ... + 10 = 55 দিয়া আছে, গতিকে 6 × 55 = 330 হ'ব।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000566",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is [1³ + 2³ + 3³ + .... + 10³] equal to?",
+      "as": "[1³ + 2³ + 3³ + .... + 10³] কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "3575",
+        "2525",
+        "5075",
+        "3025"
+      ],
+      "as": [
+        "3575",
+        "2525",
+        "5075",
+        "3025"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the formula for the sum of cubes of the first n natural numbers, [n(n + 1) / 2]², with n = 10 gives [10 × 11 / 2]² = 55² = 3,025. Thus, option (d) is correct.",
+      "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ ঘনৰ যোগফলৰ সূত্ৰ [n(n + 1)/2]² ত n = 10 বহুৱালে [10 × 11 / 2]² = 55² = 3,025 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 3025। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (d) 3025।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000567",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Given 1² + 2² + 3² + .... + n² = (n/6)(n + 1)(2n + 1), what is 10² + 11² + 12² + .... + 20² equal to?",
+      "as": "দিয়া আছে 1² + 2² + 3² + .... + n² = (n/6)(n + 1)(2n + 1), তেন্তে 10² + 11² + 12² + .... + 20² কাৰ সমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2616",
+        "2585",
+        "3747",
+        "2525"
+      ],
+      "as": [
+        "2616",
+        "2585",
+        "3747",
+        "2525"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Compute the sum of squares from 1 to 20 minus the sum of squares from 1 to 9: (20 × 21 × 41)/6 − (9 × 10 × 19)/6 = 2,870 − 285 = 2,585. Therefore, option (b) is correct.",
+      "as": "১ ৰ পৰা ২০ লৈ বৰ্গৰ যোগফল (2870) ৰ পৰা ১ ৰ পৰা ৯ লৈ বৰ্গৰ যোগফল (9 × 10 × 19 / 6 = 285) বিয়োগ কৰিলে 2870 − 285 = 2,585 পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000568",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is (1 − 1/3)(1 − 1/4)(1 − 1/5)...(1 − 1/25) equal to?",
+      "as": "(1 − 1/3)(1 − 1/4)(1 − 1/5)...(1 − 1/25) কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "2/25",
+        "1/25",
+        "1 19/25",
+        "19/325"
+      ],
+      "as": [
+        "2/25",
+        "1/25",
+        "1 19/25",
+        "19/325"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Simplify each bracket in the product: (2/3) × (3/4) × (4/5) × ... × (24/25). Every denominator cancels with the numerator of the next fraction (3 with 3, 4 with 4, ..., 24 with 24), leaving 2/25.",
+      "as": "প্ৰতিটো বন্ধনী সৰল কৰিলে (2/3) × (3/4) × (4/5) × ... × (24/25) পোৱা যায়। ইয়াত এটা ভগ্নাংশৰ হৰ পিছৰ ভগ্নাংশটোৰ লবৰ সৈতে কটা গৈ শেষত কেৱল 2/25 বাকী থাকে। গতিকে শুদ্ধ উত্তৰ 2/25। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 2/25।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000569",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the simplest form of 999 1/7 + 999 2/7 + 999 3/7 + 999 4/7 + 999 5/7 + 999 6/7?",
+      "as": "999 1/7 + 999 2/7 + 999 3/7 + 999 4/7 + 999 5/7 + 999 6/7 ৰ সৰলতম ৰূপ কি?"
+    },
+    "options": {
+      "en": [
+        "5997",
+        "5979",
+        "5994",
+        "2997"
+      ],
+      "as": [
+        "5997",
+        "5979",
+        "5994",
+        "2997"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Separate the six whole-number parts (each 999) and the six fractional parts: (999 × 6) + (1/7 + 2/7 + 3/7 + 4/7 + 5/7 + 6/7) = 5,994 + 21/7 = 5,994 + 3 = 5,997.",
+      "as": "ইয়াত ছয়টা 999 পূৰ্ণ সংখ্যা আৰু ভগ্নাংশবোৰ পৃথকে যোগ কৰিলে (999 × 6) + (1/7 + 2/7 + 3/7 + 4/7 + 5/7 + 6/7) = 5,994 + 21/7 = 5,994 + 3 = 5,997 পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000570",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 2/15 + 2/35 + 2/63 + 2/99 + 2/143?",
+      "as": "2/15 + 2/35 + 2/63 + 2/99 + 2/143 ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "10/39",
+        "4/39",
+        "2/39",
+        "7/39"
+      ],
+      "as": [
+        "10/39",
+        "4/39",
+        "2/39",
+        "7/39"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Factor each denominator as two consecutive odd numbers: 2/(3×5) + 2/(5×7) + 2/(7×9) + 2/(9×11) + 2/(11×13). Each term splits as (1/3 − 1/5) + (1/5 − 1/7) + ... + (1/11 − 1/13). Canceling middle terms leaves 1/3 − 1/13 = 10/39.",
+      "as": "প্ৰতিটো পদক (1/3 − 1/5) + (1/5 − 1/7) + (1/7 − 1/9) + (1/9 − 1/11) + (1/11 − 1/13) হিচাপে ভাঙি লিখিব পাৰি। মাজৰ পদবোৰ কটা গৈ 1/3 − 1/13 = (13 − 3)/39 = 10/39 থাকে।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000571",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is (1 1/2 + 11 1/2 + 111 1/2 + 1111 1/2) equal to?",
+      "as": "(1 1/2 + 11 1/2 + 111 1/2 + 1111 1/2) কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "1236",
+        "1234 1/2",
+        "618",
+        "617"
+      ],
+      "as": [
+        "1236",
+        "1234 1/2",
+        "618",
+        "617"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Add the whole-number parts and the fractional parts separately: (1 + 11 + 111 + 1111) + (1/2 + 1/2 + 1/2 + 1/2). The whole numbers sum to 1,234 and the four halves sum to 2, giving 1,234 + 2 = 1,236.",
+      "as": "পূৰ্ণ সংখ্যা আৰু ভগ্নাংশ অংশবোৰ পৃথকে যোগ কৰিলে (1 + 11 + 111 + 1111) + (1/2 + 1/2 + 1/2 + 1/2) = 1,234 + 2 = 1,236 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 1236।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000572",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 3 + 1/(√4 + √5) + 1/(√5 + √6) + 1/(√6 + √7) + 1/(√7 + √8) + 1/(√8 + √9) equal to?",
+      "as": "3 + 1/(√4 + √5) + 1/(√5 + √6) + 1/(√6 + √7) + 1/(√7 + √8) + 1/(√8 + √9) কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "3",
+        "2",
+        "3 − √8"
+      ],
+      "as": [
+        "4",
+        "3",
+        "2",
+        "3 − √8"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rationalize each fraction using 1/(√n + √(n+1)) = √(n+1) − √n. This transforms the sum into 3 + (√5 − √4) + (√6 − √5) + (√7 − √6) + (√8 − √7) + (√9 − √8) = 3 − √4 + √9 = 3 − 2 + 3 = 4.",
+      "as": "প্ৰতিটো ভগ্নাংশৰ হৰ পৰিমেয়কৰণ কৰিলে 3 + (√5 − √4) + (√6 − √5) + (√7 − √6) + (√8 − √7) + (√9 − √8) পোৱা যায়। মাজৰ পদবোৰ কটা গৈ 3 − √4 + √9 = 3 − 2 + 3 = 4 থাকে।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000573",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 1/(√2 + 1) + 1/(√3 + √2) + 1/(√4 + √3) + .... + 1/(√100 + √99)?",
+      "as": "1/(√2 + 1) + 1/(√3 + √2) + 1/(√4 + √3) + .... + 1/(√100 + √99) ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "9",
+        "√99",
+        "√99 − 1"
+      ],
+      "as": [
+        "1",
+        "9",
+        "√99",
+        "√99 − 1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rationalize each denominator by multiplying top and bottom by its conjugate: (√2 − 1) + (√3 − √2) + (√4 − √3) + ... + (√100 − √99). All intermediate radicals cancel, leaving √100 − 1 = 10 − 1 = 9.",
+      "as": "প্ৰতিটো ভগ্নাংশৰ হৰ পৰিমেয়কৰণ কৰিলে (√2 − 1) + (√3 − √2) + (√4 − √3) + ... + (√100 − √99) পোৱা যায়। মাজৰ সকলো পদ কটা গৈ √100 − 1 = 10 − 1 = 9 থাকে।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000574",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the arithmetic mean of the first 20 odd natural numbers?",
+      "as": "প্ৰথম ২০টা অযুগ্ম স্বাভাৱিক সংখ্যাৰ সমান্তৰ মাধ্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "22",
+        "17",
+        "19"
+      ],
+      "as": [
+        "20",
+        "22",
+        "17",
+        "19"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The sum of the first n odd natural numbers is n². To find their arithmetic mean, divide the sum by n: mean = n² / n = n. Therefore, the arithmetic mean of the first 20 odd natural numbers is 20.",
+      "as": "প্ৰথম n টা অযুগ্ম স্বাভাৱিক সংখ্যাৰ যোগফল n²। গতিকে সিহঁতৰ সমান্তৰ মাধ্য হ'ব n² / n = n। যিহেতু ইয়াত n = 20, গতিকে প্ৰথম ২০টা অযুগ্ম সংখ্যাৰ সমান্তৰ মাধ্য হ'ব 20। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 20।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000575",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the arithmetic mean of the first 'n' natural numbers?",
+      "as": "প্ৰথম 'n' টা স্বাভাৱিক সংখ্যাৰ সমান্তৰ মাধ্য কি?"
+    },
+    "options": {
+      "en": [
+        "(n + 1)/2",
+        "n²",
+        "2(n + 1)",
+        "n(n + 1)/2"
+      ],
+      "as": [
+        "(n + 1)/2",
+        "n²",
+        "2(n + 1)",
+        "n(n + 1)/2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The sum of the first n natural numbers is n(n + 1)/2. To calculate the arithmetic mean, divide this total sum by the count of numbers n: [n(n + 1)/2] ÷ n = (n + 1)/2.",
+      "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ যোগফল হৈছে n(n + 1)/2। সমান্তৰ মাধ্য উলিয়াবলৈ মুঠ যোগফলক n ৰে হৰণ কৰিব লাগিব: [n(n + 1)/2] ÷ n = (n + 1)/2। গতিকে শুদ্ধ উত্তৰ (n + 1)/2।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000576",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On simplifying, what is the product (2 − 1/3)(2 − 3/5)(2 − 5/7)...(2 − 997/999) equal to?",
+      "as": "সৰল কৰিলে (2 − 1/3)(2 − 3/5)(2 − 5/7)...(2 − 997/999) ৰ গুণফল কাৰ সমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5/999",
+        "1001/999",
+        "5/3",
+        "1001/3"
+      ],
+      "as": [
+        "5/999",
+        "1001/999",
+        "5/3",
+        "1001/3"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Simplify each bracket: (5/3) × (7/5) × (9/7) × ... × (1001/999). Each numerator cancels with the denominator of the next fraction (5 with 5, 7 with 7, ..., 999 with 999), leaving 1001/3. Therefore, the correct option among the given choices is (d) 1001/3.",
+      "as": "প্ৰতিটো বন্ধনী সৰল কৰিলে (5/3) × (7/5) × (9/7) × ... × (1001/999) পোৱা যায়। ইয়াত প্ৰতিটো লব পৰৱৰ্তী ভগ্নাংশৰ হৰৰ লগত কটা গৈ শেষত কেৱল 1001/3 বাকী থাকে। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (d) 1001/3।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000577",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (1 − 1/5²)(1 − 1/6²)(1 − 1/7²).........(1 − 1/20²)?",
+      "as": "(1 − 1/5²)(1 − 1/6²)(1 − 1/7²).........(1 − 1/20²) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "21/25",
+        "19/20",
+        "399/400",
+        "19/24"
+      ],
+      "as": [
+        "21/25",
+        "19/20",
+        "399/400",
+        "19/24"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Use 1 − 1/k² = [(k − 1)/k] × [(k + 1)/k]. Grouping the decreasing and increasing factors separately gives [(4/5)(5/6)...(19/20)] × [(6/5)(7/6)...(21/20)] = (4/20) × (21/5) = 21/25. Therefore, the correct option among the given choices is (a) 21/25.",
+      "as": "1 − 1/k² = (k−1)/k × (k+1)/k সূত্ৰেৰে ভাঙিলে প্ৰথম শ্ৰেণীটো (4/5 × 5/6 × ... × 19/20) = 4/20 আৰু দ্বিতীয়টো (6/5 × 7/6 × ... × 21/20) = 21/5 হয়। দুয়োটা পূৰণ কৰিলে (4/20) × (21/5) = 21/25।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000578",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (1 − 1/7²)(1 − 1/8²)(1 − 1/9²).........(1 − 1/25²)?",
+      "as": "(1 − 1/7²)(1 − 1/8²)(1 − 1/9²).........(1 − 1/25²) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "24/25",
+        "156/175",
+        "144/175",
+        "624/625"
+      ],
+      "as": [
+        "24/25",
+        "156/175",
+        "144/175",
+        "624/625"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using (1 − 1/k²) = [(k − 1)/k][(k + 1)/k] from k = 7 to k = 25, the product telescopes cleanly to [(7 − 1)/7] × [(25 + 1)/25] = (6/7) × (26/25) = 156/175.",
+      "as": "a² − b² সূত্ৰেৰে ভাঙি কটাকটি কৰিলে শেষত প্ৰথমটোৰ ঋণাত্মক অংশ (6/7) আৰু শেষৰটোৰ ধনাত্মক অংশ (26/25) বাকী থাকে। দুয়োটা পূৰণ কৰিলে (6/7) × (26/25) = 156/175 পোৱা যায়। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (b) 156/175।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000579",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (1 − 1/2²)(1 − 1/3²)(1 − 1/4²).........(1 − 1/30²)?",
+      "as": "(1 − 1/2²)(1 − 1/3²)(1 − 1/4²).........(1 − 1/30²) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "29/30",
+        "29/60",
+        "31/60",
+        "899/900"
+      ],
+      "as": [
+        "29/30",
+        "29/60",
+        "31/60",
+        "899/900"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Applying the telescoping product formula for (1 − 1/k²) from k = 2 to k = n gives (n + 1)/(2n). Here n = 30, so the value is (1/2) × (31/30) = 31/60. Therefore, the correct option among the given choices is (c) 31/60.",
+      "as": "k = 2 ৰ পৰা n লৈ (1 − 1/k²) শ্ৰেণীৰ গুণফলৰ চমু সূত্ৰ হৈছে (n + 1)/(2n)। ইয়াত n = 30 বহুৱালে (1/2) × (31/30) = 31/60 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 31/60। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (c) 31/60।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000580",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1/12 + 1/20 + 1/30 + .......... + 1/420?",
+      "as": "1/12 + 1/20 + 1/30 + .......... + 1/420 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/420",
+        "1/21",
+        "71/420",
+        "2/7"
+      ],
+      "as": [
+        "1/420",
+        "1/21",
+        "71/420",
+        "2/7"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Factor each denominator: 1/(3×4) + 1/(4×5) + 1/(5×6) + ... + 1/(20×21). Splitting as (1/3 − 1/4) + (1/4 − 1/5) + ... + (1/20 − 1/21), all middle terms cancel, leaving 1/3 − 1/21 = 6/21 = 2/7.",
+      "as": "প্ৰতিটো পদ 1/(3×4) + 1/(4×5) + ... + 1/(20×21) আকাৰত আছে। (1/3 − 1/4) + (1/4 − 1/5) + ... + (1/20 − 1/21) ৰূপত ভাঙিলে মাজৰ পদবোৰ কটা গৈ 1/3 − 1/21 = 6/21 = 2/7 থাকে।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000581",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 3/20 + 3/30 + 3/42 + .......... + 3/380?",
+      "as": "3/20 + 3/30 + 3/42 + .......... + 3/380 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3/5",
+        "12/472",
+        "3/20",
+        "3/380"
+      ],
+      "as": [
+        "3/5",
+        "12/472",
+        "3/20",
+        "3/380"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Factor out 3: 3 × [1/(4×5) + 1/(5×6) + 1/(6×7) + ... + 1/(19×20)]. Telescoping gives 3 × (1/4 − 1/20) = 3 × (4/20) = 3 × (1/5) = 3/5. Therefore, the correct option among the given choices is (a) 3/5.",
+      "as": "৩ কমন ল'লে 3 × [1/(4×5) + 1/(5×6) + ... + 1/(19×20)] পোৱা যায়। টেলিস্কপিং পদ্ধতিৰে সৰল কৰিলে 3 × (1/4 − 1/20) = 3 × (4/20) = 3/5 পোৱা যায়। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 3/5।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000582",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1/15 + 1/35 + 1/63 + 1/99?",
+      "as": "1/15 + 1/35 + 1/63 + 1/99 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/99",
+        "4/33",
+        "4/99",
+        "7/99"
+      ],
+      "as": [
+        "1/99",
+        "4/33",
+        "4/99",
+        "7/99"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Multiply and divide by 2: (1/2) × [2/(3×5) + 2/(5×7) + 2/(7×9) + 2/(9×11)]. Splitting each term gives (1/2) × [(1/3 − 1/5) + (1/5 − 1/7) + (1/7 − 1/9) + (1/9 − 1/11)] = (1/2) × (1/3 − 1/11) = (1/2) × (8/33) = 4/33.",
+      "as": "২ ৰে পূৰণ আৰু হৰণ কৰিলে (1/2) × [2/(3×5) + 2/(5×7) + 2/(7×9) + 2/(9×11)] পোৱা যায়। সৰল কৰিলে (1/2) × (1/3 − 1/11) = (1/2) × (8/33) = 4/33 পোৱা যায়। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (b) 4/33।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000583",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 4/35 + 4/63 + 4/99 + ............ + 4/255?",
+      "as": "4/35 + 4/63 + 4/99 + ............ + 4/255 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "16/2295",
+        "16/255",
+        "24/85",
+        "4/255"
+      ],
+      "as": [
+        "16/2295",
+        "16/255",
+        "24/85",
+        "4/255"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Factor out 2: 2 × [2/(5×7) + 2/(7×9) + 2/(9×11) + ... + 2/(15×17)]. Since each term is 1/k − 1/(k+2), the sum telescopes to 2 × (1/5 − 1/17) = 2 × (12/85) = 24/85.",
+      "as": "২ কমন ল'লে 2 × [2/(5×7) + 2/(7×9) + ... + 2/(15×17)] পোৱা যায়। মাজৰ পদবোৰ কটা গৈ 2 × (1/5 − 1/17) = 2 × (12/85) = 24/85 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 24/85।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000584",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 2/28 + 2/70 + 2/130 + 2/208?",
+      "as": "2/28 + 2/70 + 2/130 + 2/208 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8/816",
+        "1/16",
+        "1/104",
+        "1/8"
+      ],
+      "as": [
+        "8/816",
+        "1/16",
+        "1/104",
+        "1/8"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Rewrite the denominators: 2/(4×7) + 2/(7×10) + 2/(10×13) + 2/(13×16). Factor out 2/3 and multiply inside by 3: (2/3) × [3/(4×7) + 3/(7×10) + 3/(10×13) + 3/(13×16)] = (2/3) × (1/4 − 1/16) = (2/3) × (3/16) = 1/8.",
+      "as": "পদকেইটা 2/(4×7) + 2/(7×10) + 2/(10×13) + 2/(13×16) হিচাপে লিখি 2/3 কমন ল'লে (2/3) × (1/4 − 1/16) = (2/3) × (3/16) = 1/8 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 1/8। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (d) 1/8।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000585",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of all three-digit numbers that are multiples of 7?",
+      "as": "৭ ৰ গুণিতক তিনি অংকৰ সকলো সংখ্যাৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "70336",
+        "494580",
+        "6993",
+        "1099"
+      ],
+      "as": [
+        "70336",
+        "494580",
+        "6993",
+        "1099"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The smallest 3-digit multiple of 7 is 105, and the largest is 994. The number of terms is (994 − 105)/7 + 1 = 128. Their sum is 128 × (105 + 994) / 2 = 64 × 1,099 = 70,336.",
+      "as": "৭ ৰে বিভাজ্য তিনি অংকৰ আটাইতকৈ সৰু সংখ্যা 105 আৰু আটাইতকৈ ডাঙৰ 994। মুঠ পদৰ সংখ্যা = (994 − 105)/7 + 1 = 128। গতিকে যোগফল = 128 × (105 + 994)/2 = 64 × 1099 = 70,336।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000586",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of all multiples of 15 up to 1000?",
+      "as": "১০০০ লৈকে থকা ১৫ ৰ সকলো গুণিতকৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "65340",
+        "33165",
+        "990",
+        "15000"
+      ],
+      "as": [
+        "65340",
+        "33165",
+        "990",
+        "15000"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The multiples of 15 up to 1000 start at 15 and end at 990 (since 1000 ÷ 15 = 66 with remainder 10). Thus there are 66 terms, and their sum is 66 × (15 + 990) / 2 = 33 × 1,005 = 33,165.",
+      "as": "১০০০ লৈকে ১৫ ৰে বিভাজ্য মুঠ সংখ্যা আছে 1000 ÷ 15 = 66 টা, আৰু শেষৰ সংখ্যাটো হ'ল 990। গতিকে যোগফল = 66 × (15 + 990)/2 = 33 × 1005 = 33,165। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (b) 33165।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000587",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which will be the largest 4-digit number that is a multiple of 17?",
+      "as": "১৭ ৰ গুণিতক ৪ অংকৰ আটাইতকৈ ডাঙৰ সংখ্যা কোনটো হ'ব?"
+    },
+    "options": {
+      "en": [
+        "9999",
+        "1000",
+        "9996",
+        "9982"
+      ],
+      "as": [
+        "9999",
+        "1000",
+        "9996",
+        "9982"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Divide the largest 4-digit number 9,999 by 17: 9,999 = 17 × 588 + 3, leaving a remainder of 3. Subtracting this remainder from 9,999 gives 9,999 − 3 = 9,996, which is exactly divisible by 17.",
+      "as": "৪ অংকৰ আটাইতকৈ ডাঙৰ সংখ্যা 9999 ক ১৭ ৰে হৰণ কৰিলে ভাগশেষ ৩ থাকে। গতিকে ১৭ ৰে নিঃশেষে বিভাজ্য ৪ অংকৰ আটাইতকৈ ডাঙৰ সংখ্যাটো হ'ব 9999 − 3 = 9,996। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (c) 9996।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000588",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the 25th term of the arithmetic progression 2, 5, 8, 11, .........?",
+      "as": "2, 5, 8, 11, ......... সমান্তৰ প্ৰগতিটোৰ ২৫তম পদটো কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "74",
+        "77",
+        "75",
+        "73"
+      ],
+      "as": [
+        "74",
+        "77",
+        "75",
+        "73"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Here the first term is a = 2 and the common difference is d = 5 − 2 = 3. Using the nth term formula tₙ = a + (n − 1)d for n = 25 gives t₂₅ = 2 + (25 − 1) × 3 = 2 + 72 = 74.",
+      "as": "ইয়াত প্ৰথম পদ a = 2 আৰু সাধাৰণ অন্তৰ d = 5 − 2 = 3। সমান্তৰ প্ৰগতিৰ সূত্ৰ tₙ = a + (n − 1)d অনুসৰি ২৫তম পদটো হ'ব 2 + (25 − 1) × 3 = 2 + 72 = 74।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000589",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the nth term of the arithmetic progression 7, 10, 13, .........?",
+      "as": "7, 10, 13, ......... সমান্তৰ প্ৰগতিটোৰ n তম পদটো কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "x + 7",
+        "3n + 4",
+        "3n + 7",
+        "3n + 3"
+      ],
+      "as": [
+        "x + 7",
+        "3n + 4",
+        "3n + 7",
+        "3n + 3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In this arithmetic progression, the first term is a = 7 and the common difference is d = 10 − 7 = 3. Substituting into tₙ = a + (n − 1)d gives tₙ = 7 + (n − 1) × 3 = 7 + 3n − 3 = 3n + 4.",
+      "as": "এই সমান্তৰ প্ৰগতিটোত প্ৰথম পদ a = 7 আৰু সাধাৰণ অন্তৰ d = 10 − 7 = 3। সূত্ৰ tₙ = a + (n − 1)d ত মান বহুৱালে tₙ = 7 + (n − 1) × 3 = 7 + 3n − 3 = 3n + 4 পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000590",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the 20th term of the arithmetic progression 2, −1, −4, .........?",
+      "as": "2, −1, −4, ......... সমান্তৰ প্ৰগতিটোৰ ২০তম পদটো কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "−58",
+        "−62",
+        "−55",
+        "−60"
+      ],
+      "as": [
+        "−58",
+        "−62",
+        "−55",
+        "−60"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Here the first term is a = 2 and the common difference is d = −1 − 2 = −3. Using tₙ = a + (n − 1)d with n = 20 gives t₂₀ = 2 + (20 − 1) × (−3) = 2 − 57 = −55.",
+      "as": "ইয়াত প্ৰথম পদ a = 2 আৰু সাধাৰণ অন্তৰ d = −1 − 2 = −3। সমান্তৰ প্ৰগতিৰ সূত্ৰ tₙ = a + (n − 1)d মতে ২০তম পদটো হ'ব 2 + (20 − 1) × (−3) = 2 − 57 = −55।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000591",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the nth term of the arithmetic progression 5, 2, −1, −4, .........?",
+      "as": "5, 2, −1, −4, ......... সমান্তৰ প্ৰগতিটোৰ n তম পদটো কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3n − 5",
+        "2 − 3n",
+        "3n − 8",
+        "8 − 3n"
+      ],
+      "as": [
+        "3n − 5",
+        "2 − 3n",
+        "3n − 8",
+        "8 − 3n"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In this progression, the first term is a = 5 and the common difference is d = 2 − 5 = −3. Substituting into tₙ = a + (n − 1)d gives tₙ = 5 + (n − 1) × (−3) = 5 − 3n + 3 = 8 − 3n.",
+      "as": "ইয়াত প্ৰথম পদ a = 5 আৰু সাধাৰণ অন্তৰ d = 2 − 5 = −3। গতিকে n তম পদটো হ'ব tₙ = 5 + (n − 1) × (−3) = 5 − 3n + 3 = 8 − 3n। সেয়েহে শুদ্ধ উত্তৰ 8 − 3n।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000592",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which term of the arithmetic progression 3, 8, 13, ......... will be 118?",
+      "as": "3, 8, 13, ......... সমান্তৰ প্ৰগতিটোৰ কোনটো পদ 118 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "24",
+        "23",
+        "21",
+        "25"
+      ],
+      "as": [
+        "24",
+        "23",
+        "21",
+        "25"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Here a = 3, d = 8 − 3 = 5, and tₙ = 118. Using tₙ = a + (n − 1)d gives 3 + (n − 1) × 5 = 118, so (n − 1) × 5 = 115, giving n − 1 = 23 and n = 24.",
+      "as": "ইয়াত a = 3, d = 8 − 3 = 5 আৰু tₙ = 118। সূত্ৰ মতে 3 + (n − 1) × 5 = 118 অৰ্থাৎ 5(n − 1) = 115, গতিকে n − 1 = 23 বা n = 24। সেয়েহে ২৪তম পদ 118 হ'ব।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000593",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many total terms will be in the arithmetic progression 5, 8, 11, .........., 320?",
+      "as": "5, 8, 11, .........., 320 সমান্তৰ প্ৰগতিটোত মুঠ কিমানটা পদ থাকিব?"
+    },
+    "options": {
+      "en": [
+        "108",
+        "106",
+        "105",
+        "64"
+      ],
+      "as": [
+        "108",
+        "106",
+        "105",
+        "64"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Here the first term is 5, the last term is 320, and the common difference is d = 3. The total number of terms is (Last − First)/d + 1 = (320 − 5)/3 + 1 = 315/3 + 1 = 105 + 1 = 106.",
+      "as": "ইয়াত প্ৰথম পদ 5, শেষ পদ 320 আৰু সাধাৰণ অন্তৰ d = 3। মুঠ পদৰ সংখ্যা উলিয়াবলৈ (শেষ পদ − প্ৰথম পদ)/d + 1 = (320 − 5)/3 + 1 = 105 + 1 = 106 টা পদ পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000594",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of 20 terms of the arithmetic progression 10, 18, 26, .........?",
+      "as": "10, 18, 26, ......... সমান্তৰ প্ৰগতিটোৰ ২০টা পদৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "170",
+        "2000",
+        "1720",
+        "1610"
+      ],
+      "as": [
+        "170",
+        "2000",
+        "1720",
+        "1610"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Here a = 10, d = 18 − 10 = 8, and n = 20. Using Sₙ = (n/2)[2a + (n − 1)d] gives S₂₀ = (20/2)[2(10) + 19 × 8] = 10 × (20 + 152) = 10 × 172 = 1,720.",
+      "as": "ইয়াত a = 10, d = 8 আৰু n = 20। যোগফলৰ সূত্ৰ Sₙ = (n/2)[2a + (n − 1)d] মতে S₂₀ = (20/2)[20 + 19 × 8] = 10 × (20 + 152) = 10 × 172 = 1,720 পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000595",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of all three-digit numbers divisible by 8?",
+      "as": "৮ ৰে বিভাজ্য তিনি অংকৰ সকলো সংখ্যাৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "992",
+        "1099",
+        "61276",
+        "61376"
+      ],
+      "as": [
+        "992",
+        "1099",
+        "61276",
+        "61376"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The smallest 3-digit multiple of 8 is 104, and the largest is 992. The number of terms is (992 − 104)/8 + 1 = 111 + 1 = 112. Their sum is 112 × (104 + 992)/2 = 56 × 1,096 = 61,376.",
+      "as": "৮ ৰে বিভাজ্য তিনি অংকৰ আটাইতকৈ সৰু সংখ্যা 104 আৰু আটাইতকৈ ডাঙৰ 992। মুঠ সংখ্যা = (992 − 104)/8 + 1 = 112। গতিকে যোগফল = 112 × (104 + 992)/2 = 56 × 1096 = 61,376।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000596",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 1 + 6 + 11 + 16 + .......... + x = 148, what will be the value of x?",
+      "as": "যদি 1 + 6 + 11 + 16 + .......... + x = 148 হয়, তেন্তে x ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "30",
+        "24",
+        "42",
+        "36"
+      ],
+      "as": [
+        "30",
+        "24",
+        "42",
+        "36"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Here a = 1, d = 5, and Sₙ = 148. Using (n/2)[2(1) + (n − 1)5] = 148 gives 5n² − 3n − 296 = 0, which factors as (n − 8)(5n + 37) = 0, so n = 8. Thus x = 1 + (8 − 1) × 5 = 36.",
+      "as": "ইয়াত a = 1, d = 5 আৰু Sₙ = 148। সূত্ৰ মতে (n/2)[2 + (n − 1)5] = 148 অৰ্থাৎ 5n² − 3n − 296 = 0 সমাধান কৰিলে n = 8 পোৱা যায়। সেয়েহে x = 1 + (8 − 1) × 5 = 36।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000597",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The 2nd term of an arithmetic progression is 6 and the 5th term is 36. What will be the sum of 20 terms of this progression?",
+      "as": "এটা সমান্তৰ প্ৰগতিৰ দ্বিতীয় পদ = 6 আৰু পঞ্চম পদ = 36 হ'লে প্ৰগতিটোৰ ২০টা পদৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1800",
+        "2000",
+        "1820",
+        "1994"
+      ],
+      "as": [
+        "1800",
+        "2000",
+        "1820",
+        "1994"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From a + d = 6 and a + 4d = 36, subtracting gives 3d = 30, so d = 10 and a = 6 − 10 = −4. Using S₂₀ = (20/2)[2(−4) + 19 × 10] gives 10 × (−8 + 190) = 10 × 182 = 1,820.",
+      "as": "a + d = 6 আৰু a + 4d = 36 ৰ পৰা বিয়োগ কৰিলে 3d = 30 অৰ্থাৎ d = 10 আৰু a = −4 পোৱা যায়। এতিয়া ২০টা পদৰ যোগফল S₂₀ = 10 × [2(−4) + 19 × 10] = 10 × 182 = 1,820।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000598",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the 10th term of the geometric progression 3, 6, 12, ...?",
+      "as": "3, 6, 12, ... গুণোত্তৰ প্ৰগতিটোৰ ১০তম পদটো কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "150",
+        "1536",
+        "1096",
+        "1024"
+      ],
+      "as": [
+        "150",
+        "1536",
+        "1096",
+        "1024"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In this geometric progression, the first term is a = 3 and the common ratio is r = 6 / 3 = 2. Using the nth term formula tₙ = a × rⁿ⁻¹ for n = 10 gives t₁₀ = 3 × 2⁹ = 3 × 512 = 1,536.",
+      "as": "এই গুণোত্তৰ প্ৰগতিটোত প্ৰথম পদ a = 3 আৰু সাধাৰণ অনুপাত r = 6/3 = 2। সূত্ৰ tₙ = a × rⁿ⁻¹ মতে ১০তম পদটো হ'ব 3 × 2⁹ = 3 × 512 = 1,536। গতিকে শুদ্ধ উত্তৰ 1536।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000599",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the 7th term of the progression √3, √6, 2√3, .........?",
+      "as": "√3, √6, 2√3, ......... শ্ৰেণীটোৰ সপ্তম পদটো কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8√3",
+        "24",
+        "21",
+        "7√3"
+      ],
+      "as": [
+        "8√3",
+        "24",
+        "21",
+        "7√3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "This is a geometric progression with first term a = √3 and common ratio r = √6 / √3 = √2. Using tₙ = a × rⁿ⁻¹ for n = 7 gives t₇ = √3 × (√2)⁶ = √3 × 2³ = 8√3.",
+      "as": "ইয়াত প্ৰথম পদ a = √3 আৰু সাধাৰণ অনুপাত r = √6/√3 = √2। গুণোত্তৰ প্ৰগতিৰ সূত্ৰ মতে ৭ম পদটো হ'ব t₇ = √3 × (√2)⁶ = √3 × 2³ = 8√3। গতিকে শুদ্ধ উত্তৰ 8√3।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000600",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of the infinite series 2/5 + 3/5² + 2/5³ + 3/5⁴ + 2/5⁵ + 3/5⁶ + ..........∞?",
+      "as": "2/5 + 3/5² + 2/5³ + 3/5⁴ + 2/5⁵ + 3/5⁶ + ..........∞ শ্ৰেণীটোৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "13/24",
+        "9/25",
+        "1",
+        "∞"
+      ],
+      "as": [
+        "13/24",
+        "9/25",
+        "1",
+        "∞"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Split into two infinite geometric series: (2/5 + 2/5³ + 2/5⁵ + ...) + (3/5² + 3/5⁴ + 3/5⁶ + ...), both with common ratio r = 1/25. Using a/(1 − r) gives (2/5)/(24/25) + (3/25)/(24/25) = 5/12 + 1/8 = 13/24.",
+      "as": "শ্ৰেণীটোক দুটা অসীম গুণোত্তৰ শ্ৰেণীত ভাগ কৰিলে (2/5)/(1 − 1/25) + (3/25)/(1 − 1/25) = (2/5 × 25/24) + (3/25 × 25/24) = 5/12 + 1/8 = 13/24 পোৱা যায়। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 13/24।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000601",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of the geometric series 1 − 1/3 + 1/3² − 1/3³ + 1/3⁴ − 1/3⁵ + ..........∞?",
+      "as": "1 − 1/3 + 1/3² − 1/3³ + 1/3⁴ − 1/3⁵ + ..........∞ গুণোত্তৰ শ্ৰেণীটোৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3/2",
+        "3/4",
+        "0",
+        "8/9"
+      ],
+      "as": [
+        "3/2",
+        "3/4",
+        "0",
+        "8/9"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "This is an infinite geometric series with first term a = 1 and common ratio r = −1/3 (where |r| < 1). Using the sum to infinity formula S∞ = a / (1 − r) gives 1 / (1 − (−1/3)) = 1 / (4/3) = 3/4.",
+      "as": "এই অসীম গুণোত্তৰ শ্ৰেণীটোত প্ৰথম পদ a = 1 আৰু সাধাৰণ অনুপাত r = −1/3। সূত্ৰ S∞ = a / (1 − r) ব্যৱহাৰ কৰিলে 1 / (1 + 1/3) = 1 / (4/3) = 3/4 পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000602",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the geometric mean of a⁵b³ and a³b⁵?",
+      "as": "a⁵b³ আৰু a³b⁵ ৰ গুণোত্তৰ মাধ্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "a²b²",
+        "a²b⁻²",
+        "(ab)⁴",
+        "a⁸b⁸"
+      ],
+      "as": [
+        "a²b²",
+        "a²b⁻²",
+        "(ab)⁴",
+        "a⁸b⁸"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The geometric mean of two numbers x and y is √(xy). Multiplying a⁵b³ and a³b⁵ gives a⁸b⁸. Taking the square root gives √(a⁸b⁸) = a⁴b⁴ = (ab)⁴. Therefore, the correct option among the given choices is (c) (ab)⁴.",
+      "as": "দুটা সংখ্যা x আৰু y ৰ গুণোত্তৰ মাধ্য হৈছে √(xy)। ইয়াত √(a⁵b³ × a³b⁵) = √(a⁸b⁸) = a⁴b⁴ = (ab)⁴ পোৱা যায়। গতিকে শুদ্ধ উত্তৰ (ab)⁴। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (c) (ab)⁴।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000603",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the 9th term of the harmonic progression 2/5, 4/15, 1/5, ...?",
+      "as": "2/5, 4/15, 1/5, ... হৰাত্মক শ্ৰেণীটোৰ ৯ম পদটো কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4/55",
+        "13/15",
+        "15/39",
+        "2/25"
+      ],
+      "as": [
+        "4/55",
+        "13/15",
+        "15/39",
+        "2/25"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Take the reciprocals to form the corresponding arithmetic progression: 5/2, 15/4, 5, ..., where a = 5/2 and d = 15/4 − 5/2 = 5/4. Its 9th term is 5/2 + 8 × (5/4) = 5/2 + 10 = 25/2. Taking the reciprocal gives 2/25.",
+      "as": "পদবোৰ ওলোটা কৰিলে সমান্তৰ প্ৰগতি 5/2, 15/4, 5, ... পোৱা যায়, য'ত a = 5/2 আৰু d = 5/4। ইয়াৰ ৯ম পদ = 5/2 + 8 × (5/4) = 25/2। পুনৰ ওলোটা কৰিলে হৰাত্মক শ্ৰেণীৰ ৯ম পদ 2/25।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000604",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the 20th term of the harmonic progression 3/2, 6/5, 1, .......?",
+      "as": "3/2, 6/5, 1, ....... হৰাত্মক শ্ৰেণীটোৰ ২০তম পদটো কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "23/6",
+        "60/59",
+        "57/56",
+        "6/23"
+      ],
+      "as": [
+        "23/6",
+        "60/59",
+        "57/56",
+        "6/23"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Taking reciprocals gives the arithmetic progression 2/3, 5/6, 1, ..., with a = 2/3 and d = 5/6 − 2/3 = 1/6. Its 20th term is 2/3 + 19 × (1/6) = 4/6 + 19/6 = 23/6. Taking the reciprocal gives 6/23.",
+      "as": "পদবোৰ ওলোটা কৰিলে সমান্তৰ প্ৰগতি 2/3, 5/6, 1, ... পোৱা যায়, য'ত a = 2/3 আৰু d = 1/6। ইয়াৰ ২০তম পদ = 2/3 + 19/6 = 23/6। গতিকে হৰাত্মক শ্ৰেণীটোৰ ২০তম পদ হ'ব 6/23।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000605",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If b is the geometric mean of a and c, what will be the value of (a² − b² + c²) / (a⁻² − b⁻² + c⁻²)?",
+      "as": "যদি a আৰু c ৰ গুণোত্তৰ মাধ্য b হয়, তেন্তে (a² − b² + c²) / (a⁻² − b⁻² + c⁻²) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "b²",
+        "b³",
+        "b⁴",
+        "b⁸"
+      ],
+      "as": [
+        "b²",
+        "b³",
+        "b⁴",
+        "b⁸"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since b is the geometric mean of a and c, b² = ac. Substitute ac for b²: numerator = a² − ac + c², and denominator = 1/a² − 1/(ac) + 1/c² = (c² − ac + a²)/(a²c²). Dividing gives a²c² = (ac)² = (b²)² = b⁴.",
+      "as": "a আৰু c ৰ গুণোত্তৰ মাধ্য b হোৱা বাবে b² = ac হ'ব। ৰাশিটোত b² = ac বহুৱালে (a² − ac + c²) / [(c² − ac + a²)/(a²c²)] = a²c² = (ac)² = (b²)² = b⁴ পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000606",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of the largest and smallest 4-digit numbers?",
+      "as": "চাৰি অংকৰ আটাইতকৈ ডাঙৰ আৰু আটাইতকৈ সৰু সংখ্যাৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "9999",
+        "10000",
+        "10999",
+        "11999"
+      ],
+      "as": [
+        "9999",
+        "10000",
+        "10999",
+        "11999"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The largest 4-digit number is 9,999, and the smallest 4-digit number is 1,000. Adding these two numbers together gives 9,999 + 1,000 = 10,999. Therefore, option (c) is correct. Therefore, the correct option among the given choices is (c) 10999.",
+      "as": "চাৰি অংকৰ আটাইতকৈ ডাঙৰ সংখ্যাটো হৈছে 9,999 আৰু আটাইতকৈ সৰু সংখ্যাটো হৈছে 1,000। এতিয়া দুয়োটা সংখ্যা যোগ কৰিলে 9,999 + 1,000 = 10,999 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 10999। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (c) 10999।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000607",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A whole number is added to 50 and the same number is subtracted from 50. What is the sum of the two resulting numbers?",
+      "as": "50 ৰ লগত এটা পূৰ্ণ সংখ্যা যোগ কৰা হ'ল আৰু আকৌ সেই একেটা সংখ্যা 50 ৰ পৰা বিয়োগ কৰা হ'ল। পোৱা সংখ্যা দুটাৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "100",
+        "25",
+        "50",
+        "0"
+      ],
+      "as": [
+        "100",
+        "25",
+        "50",
+        "0"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the whole number be x. Adding it to 50 gives 50 + x, and subtracting it from 50 gives 50 − x. Adding the two resulting numbers gives (50 + x) + (50 − x) = 100.",
+      "as": "ধৰা হ'ল পূৰ্ণ সংখ্যাটো x। তেন্তে 50 ৰ লগত যোগ কৰিলে পোৱা সংখ্যাটো 50 + x আৰু বিয়োগ কৰিলে 50 − x। এতিয়া সংখ্যা দুটা যোগ কৰিলে (50 + x) + (50 − x) = 100।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000608",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of 1 − 1 + 1 − 1 + 1 − 1 ........ up to an even number of terms?",
+      "as": "1 − 1 + 1 − 1 + 1 − 1 ........ ৰ যুগ্ম সংখ্যক পদলৈকে যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "Zero",
+        "−1",
+        "+1"
+      ],
+      "as": [
+        "2",
+        "শূন্য",
+        "−1",
+        "+1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Pair consecutive terms together: (1 − 1) + (1 − 1) + (1 − 1) + .... Since there is an even number of terms, every +1 pairs completely with a −1, leaving 0 + 0 + 0 + ... = 0.",
+      "as": "প্ৰতি দুটা ক্ৰমাগত পদ যোৰ পাতিলে (1 − 1) + (1 − 1) + (1 − 1) + ... পোৱা যায়। যিহেতু পদৰ সংখ্যা যুগ্ম, গতিকে প্ৰতিটো যোৰৰ মান ০ হ'ব। গতিকে মুঠ যোগফল শূন্য।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000609",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 1² + 2² + .... + 9² = 285, what is the value of (0.11)² + (0.22)² + .... + (0.99)²?",
+      "as": "যদি 1² + 2² + .... + 9² = 285 হয়, তেন্তে (0.11)² + (0.22)² + .... + (0.99)² ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "3.4485",
+        "2.4485",
+        "0.24485",
+        "0.34485"
+      ],
+      "as": [
+        "3.4485",
+        "2.4485",
+        "0.24485",
+        "0.34485"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Factor out (0.11)² from each term: (0.11)² × (1² + 2² + ... + 9²). Since (0.11)² = 0.0121 and 1² + ... + 9² = 285, multiplying them gives 0.0121 × 285 = 3.4485.",
+      "as": "প্ৰতিটো পদৰ পৰা (0.11)² কমন ল'লে (0.11)² × (1² + 2² + ... + 9²) পোৱা যায়। যিহেতু (0.11)² = 0.0121, গতিকে 0.0121 × 285 = 3.4485 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 3.4485। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 3.4485।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000610",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of −1 + 2 − 3 + 4 − 5 + 6 − 7 + ...... + 1000?",
+      "as": "−1 + 2 − 3 + 4 − 5 + 6 − 7 + ...... + 1000 ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "500",
+        "2000",
+        "0",
+        "1"
+      ],
+      "as": [
+        "500",
+        "2000",
+        "0",
+        "1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Group consecutive pairs of terms: (−1 + 2) + (−3 + 4) + (−5 + 6) + ... + (−999 + 1000). Each pair equals +1, and since there are 1000 terms, there are 500 pairs. Thus, 500 × 1 = 500.",
+      "as": "প্ৰতি দুটা ক্ৰমাগত পদ যোৰ পাতিলে (−1 + 2) + (−3 + 4) + ... + (−999 + 1000) পোৱা যায়। প্ৰতিটো যোৰৰ মান +1 হয়, আৰু ১০০০টা পদত মুঠ ৫০০টা যোৰ থাকে। গতিকে যোগফল ৫০০ × ১ = ৫০০।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000611",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of the largest 4-digit number and the smallest 3-digit number?",
+      "as": "৪-অংকৰ আটাইতকৈ ডাঙৰ সংখ্যা আৰু ৩-অংকৰ আটাইতকৈ সৰু সংখ্যাৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "7000",
+        "9899",
+        "10099",
+        "10999"
+      ],
+      "as": [
+        "7000",
+        "9899",
+        "10099",
+        "10999"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The largest 4-digit number is 9,999, and the smallest 3-digit number is 100. Adding these two numbers together gives 9,999 + 100 = 10,099. Therefore, option (c) is correct. Therefore, the correct option among the given choices is (c) 10099.",
+      "as": "৪-অংকৰ আটাইতকৈ ডাঙৰ সংখ্যাটো হৈছে 9,999 আৰু ৩-অংকৰ আটাইতকৈ সৰু সংখ্যাটো হৈছে 100। এতিয়া দুয়োটা সংখ্যা যোগ কৰিলে 9,999 + 100 = 10,099 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 10099। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (c) 10099।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000612",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 2 1/4 + 3/4?",
+      "as": "2 1/4 + 3/4 ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "5/4",
+        "10/4",
+        "1/3",
+        "3"
+      ],
+      "as": [
+        "5/4",
+        "10/4",
+        "1/3",
+        "3"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Convert the mixed fraction 2 1/4 into an improper fraction: (2×4 + 1)/4 = 9/4. Now add 3/4 to 9/4: (9 + 3)/4 = 12/4 = 3. Therefore, the correct option among the given choices is (d) 3.",
+      "as": "প্ৰথমে মিশ্ৰ ভগ্নাংশ 2 1/4 ক অশুদ্ধ ভগ্নাংশলৈ নিলে 9/4 পোৱা যায়। এতিয়া 9/4 ৰ লগত 3/4 যোগ কৰিলে (9 + 3)/4 = 12/4 = 3 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 3। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (d) 3।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000613",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 2/3 + 4/5?",
+      "as": "2/3 + 4/5 ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "8/15",
+        "6/8",
+        "1 6/15",
+        "1 7/15"
+      ],
+      "as": [
+        "8/15",
+        "6/8",
+        "1 6/15",
+        "1 7/15"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Take the LCM of denominators 3 and 5, which is 15. Convert both fractions to denominator 15: 2/3 = 10/15 and 4/5 = 12/15. Adding them gives (10 + 12)/15 = 22/15 = 1 7/15.",
+      "as": "হৰ ৩ আৰু ৫ ৰ লঃসাঃগুঃ হৈছে ১৫। এতিয়া যোগ কৰিলে 2/3 + 4/5 = (10 + 12)/15 = 22/15 পোৱা যায়। ইয়াক মিশ্ৰ ভগ্নাংশত লিখিলে 1 7/15 হয়। গতিকে শুদ্ধ উত্তৰ 1 7/15। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (d) 1 7/15।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000614",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The sum and product of two numbers are 11 and 18 respectively. Then what is the sum of the reciprocals of these numbers?",
+      "as": "দুটা সংখ্যাৰ যোগফল আৰু গুণফল ক্ৰমে 11 আৰু 18 হ'লে সংখ্যা দুটাৰ প্ৰতিলোমবোৰৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "2/11",
+        "11/2",
+        "18/11",
+        "11/18"
+      ],
+      "as": [
+        "2/11",
+        "11/2",
+        "18/11",
+        "11/18"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the two numbers be x and y, so x + y = 11 and xy = 18. The sum of their reciprocals is 1/x + 1/y = (y + x)/(xy). Substituting the given sum and product gives 11/18.",
+      "as": "ধৰা হ'ল সংখ্যা দুটা x আৰু y, য'ত x + y = 11 আৰু x × y = 18। সিহঁতৰ প্ৰতিলোমবোৰৰ যোগফল হ'ব 1/x + 1/y = (x + y)/xy = 11/18। গতিকে শুদ্ধ উত্তৰ 11/18।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000615",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (√3 − 1) / (√3 + 1) = a + b√3, what are the values of a and b?",
+      "as": "যদি (√3 − 1) / (√3 + 1) = a + b√3 হয়, তেন্তে a আৰু b ৰ মান কি?"
+    },
+    "options": {
+      "en": [
+        "3, 5",
+        "4, −3",
+        "2, −1",
+        "7, 3"
+      ],
+      "as": [
+        "3, 5",
+        "4, −3",
+        "2, −1",
+        "7, 3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rationalize the denominator by multiplying numerator and denominator by (√3 − 1): (√3 − 1)² / (3 − 1) = (3 + 1 − 2√3) / 2 = (4 − 2√3) / 2 = 2 − √3. Comparing with a + b√3 gives a = 2 and b = −1.",
+      "as": "হৰ পৰিমেয়কৰণ কৰিবলৈ লব আৰু হৰক (√3 − 1) ৰে পূৰণ কৰিলে (√3 − 1)² / (3 − 1) = (4 − 2√3)/2 = 2 − √3 পোৱা যায়। ইয়াক a + b√3 ৰ সৈতে তুলনা কৰিলে a = 2 আৰু b = −1 পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000616",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 1/(√2 + √3) + 1/(√3 + √4) + 1/(√4 + √5) + 1/(√5 + √6)?",
+      "as": "1/(√2 + √3) + 1/(√3 + √4) + 1/(√4 + √5) + 1/(√5 + √6) ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "√3(1 + √2)",
+        "√2(√3 + 1)",
+        "√3(√2 − 1)",
+        "√2(√3 − 1)"
+      ],
+      "as": [
+        "√3(1 + √2)",
+        "√2(√3 + 1)",
+        "√3(√2 − 1)",
+        "√2(√3 − 1)"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Rationalize each denominator using 1/(√n + √(n+1)) = √(n+1) − √n. This gives (√3 − √2) + (√4 − √3) + (√5 − √4) + (√6 − √5). Canceling middle terms leaves √6 − √2 = √2(√3 − 1).",
+      "as": "প্ৰতিটো ভগ্নাংশৰ হৰ পৰিমেয়কৰণ কৰিলে (√3 − √2) + (√4 − √3) + (√5 − √4) + (√6 − √5) পোৱা যায়। মাজৰ পদবোৰ কটা গৈ √6 − √2 = √2(√3 − 1) থাকে। গতিকে শুদ্ধ উত্তৰ √2(√3 − 1)।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000617",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of the first five positive prime numbers?",
+      "as": "প্ৰথম পাঁচটা ধনাত্মক মৌলিক সংখ্যাৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "39",
+        "28",
+        "18"
+      ],
+      "as": [
+        "20",
+        "39",
+        "28",
+        "18"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The first five prime numbers are 2, 3, 5, 7, and 11 (note that 1 is not a prime number). Adding these five prime numbers together gives 2 + 3 + 5 + 7 + 11 = 28.",
+      "as": "প্ৰথম পাঁচটা ধনাত্মক মৌলিক সংখ্যা হৈছে ২, ৩, ৫, ৭ আৰু ১১ (১ মৌলিক সংখ্যা নহয়)। এই পাঁচোটা মৌলিক সংখ্যা যোগ কৰিলে 2 + 3 + 5 + 7 + 11 = 28 পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000618",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the correct answer for 4 + 4.44 + 4.04 + 44.4 + 444?",
+      "as": "4 + 4.44 + 4.04 + 44.4 + 444 ৰ শুদ্ধ উত্তৰ কি?"
+    },
+    "options": {
+      "en": [
+        "472.88",
+        "495.22",
+        "577.2",
+        "None of these"
+      ],
+      "as": [
+        "472.88",
+        "495.22",
+        "577.2",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Align all numbers at their decimal points: 4.00 + 4.44 + 4.04 + 44.40 + 444.00. Adding them column by column gives 500.88. Since 500.88 is not among options (a), (b), or (c), 'None of these' is correct.",
+      "as": "দশমিক বিন্দুবোৰ মিলাই যোগ কৰিলে 4.00 + 4.44 + 4.04 + 44.40 + 444.00 = 500.88 পোৱা যায়। যিহেতু বিকল্পসমূহত 500.88 দিয়া নাই, গতিকে 'ইয়াৰ এটাও নহয়' শুদ্ধ উত্তৰ। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (d) ইয়াৰ এটাও নহয়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000619",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of the odd numbers from 1 to 40?",
+      "as": "১ ৰ পৰা ৪০ লৈকে অযুগ্ম সংখ্যাবোৰৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "340",
+        "360",
+        "380",
+        "400"
+      ],
+      "as": [
+        "340",
+        "360",
+        "380",
+        "400"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The odd numbers from 1 to 40 start at 1 and end at 39. The number of odd terms is n = (39 + 1) / 2 = 20. Since the sum of the first n odd numbers is n², the sum is 20² = 400.",
+      "as": "১ ৰ পৰা ৪০ লৈকে অযুগ্ম সংখ্যাবোৰ ১ ৰ পৰা আৰম্ভ হৈ ৩৯ ত শেষ হয়, অৰ্থাৎ মুঠ পদৰ সংখ্যা (39 + 1)/2 = 20 টা। গতিকে যোগফল হ'ব 20² = 400। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (d) 400।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000620",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of 509 and 3028?",
+      "as": "509 আৰু 3028 ৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "387",
+        "3537",
+        "3087",
+        "837"
+      ],
+      "as": [
+        "387",
+        "3537",
+        "3087",
+        "837"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Add 3,028 and 509 by aligning their place values: ones place 8 + 9 = 17 (write 7, carry 1), tens place 2 + 0 + 1 = 3, hundreds place 0 + 5 = 5, thousands place 3. Thus, 3,028 + 509 = 3,537.",
+      "as": "509 আৰু 3028 ৰ স্থানীয় মানবোৰ মিলাই যোগ কৰিলে এককৰ ঘৰত 8 + 9 = 17, দহকৰ ঘৰত 2 + 0 + 1 = 3, শতকৰ ঘৰত 5 আৰু হাজাৰৰ ঘৰত 3 পোৱা যায়। গতিকে যোগফল 3,537।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000621",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 1 + 2 + 3 + ...... + 10 − 50?",
+      "as": "1 + 2 + 3 + ...... + 10 − 50 ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "10",
+        "55"
+      ],
+      "as": [
+        "4",
+        "5",
+        "10",
+        "55"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First find the sum of natural numbers from 1 to 10 using n(n + 1)/2: 10 × 11 / 2 = 55. Next, subtract 50 from 55: 55 − 50 = 5. Therefore, the correct option among the given choices is (b) 5.",
+      "as": "প্ৰথমে ১ ৰ পৰা ১০ লৈ স্বাভাৱিক সংখ্যাবোৰৰ যোগফল হ'ব 10 × (10 + 1)/2 = 55। এতিয়া 55 ৰ পৰা 50 বিয়োগ কৰিলে 55 − 50 = 5 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 5।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000622",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 19 thousands + 19 hundreds + 19 ones equal to?",
+      "as": "19 হাজাৰ + 19 শতক + 19 একক কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "21090",
+        "20919",
+        "19919",
+        "191919"
+      ],
+      "as": [
+        "21090",
+        "20919",
+        "19919",
+        "191919"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert each place-value phrase to its numerical value: 19 thousands = 19 × 1000 = 19,000, 19 hundreds = 19 × 100 = 1,900, and 19 ones = 19 × 1 = 19. Adding them gives 19,000 + 1,900 + 19 = 20,919.",
+      "as": "প্ৰতিটো মান উলিয়ালে 19 হাজাৰ = 19,000, 19 শতক = 1,900 আৰু 19 একক = 19। এতিয়া তিনিওটা যোগ কৰিলে 19,000 + 1,900 + 19 = 20,919 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 20919। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (b) 20919।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000623",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The product of three consecutive positive integers is divided by each of the integers one by one, and the sum of the three quotients is 74. What will be the sum of the three numbers?",
+      "as": "তিনিটা ক্ৰমাগত ধনাত্মক সংখ্যাৰ গুণফলক প্ৰতিটো সংখ্যাৰে একাদিক্ৰমে হৰণ কৰিলে পোৱা তিনিওটা ভাগফলৰ যোগফল 74 হয়। সংখ্যা তিনিটাৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "19",
+        "12",
+        "17",
+        "15"
+      ],
+      "as": [
+        "19",
+        "12",
+        "17",
+        "15"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the numbers be x, x + 1, x + 2. The three quotients are (x+1)(x+2), x(x+2), and x(x+1). Their sum is 3x² + 6x + 2 = 74, so 3x² + 6x = 72, giving x² + 2x − 24 = 0, so x = 4. The numbers are 4, 5, 6, summing to 15.",
+      "as": "সংখ্যাকেইটা x, x+1, x+2 হ'লে ভাগফলবোৰৰ যোগফল হ'ব (x+1)(x+2) + x(x+2) + x(x+1) = 74। সৰল কৰিলে 3x² + 6x = 72 অৰ্থাৎ x² + 2x − 24 = 0, গতিকে x = 4। সংখ্যাকেইটা 4, 5, 6 আৰু যোগফল 15।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000624",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The sum and product of two natural numbers are 12 and 35 respectively. What is the reciprocal of the sum of their reciprocals?",
+      "as": "দুটা স্বাভাৱিক সংখ্যাৰ যোগফল আৰু গুণফল ক্ৰমে 12 আৰু 35। সিহঁতৰ প্ৰতিলোমৰ যোগফলৰ প্ৰতিলোম কিমান?"
+    },
+    "options": {
+      "en": [
+        "12/35",
+        "17/35",
+        "35/12",
+        "35/17"
+      ],
+      "as": [
+        "12/35",
+        "17/35",
+        "35/12",
+        "35/17"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the numbers be a and b, with a + b = 12 and ab = 35. The sum of their reciprocals is 1/a + 1/b = (a + b)/(ab) = 12/35. Taking the reciprocal of this sum gives 35/12.",
+      "as": "ধৰা হ'ল সংখ্যা দুটা a আৰু b, য'ত a + b = 12 আৰু ab = 35। সিহঁতৰ প্ৰতিলোমৰ যোগফল হ'ব 1/a + 1/b = (a + b)/ab = 12/35। ইয়াৰ প্ৰতিলোম হ'ব 35/12। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (c) 35/12।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000625",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the sum of three consecutive multiples of 13 is 390, what is the second multiple of 13?",
+      "as": "যদি ১৩ ৰ তিনিটা ক্ৰমাগত গুণিতকৰ যোগফল 390 হয়, তেন্তে ১৩ ৰ দ্বিতীয় গুণিতকটো কি?"
+    },
+    "options": {
+      "en": [
+        "143",
+        "156",
+        "117",
+        "130"
+      ],
+      "as": [
+        "143",
+        "156",
+        "117",
+        "130"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the three consecutive multiples of 13 be 13x, 13(x + 1), and 13(x + 2). Their sum is 39x + 39 = 390, so 39x = 351 and x = 9. Alternatively, the middle (second) multiple equals the average: 390 ÷ 3 = 130.",
+      "as": "১৩ ৰ তিনিটা ক্ৰমাগত গুণিতকৰ যোগফল 390 হ'লে মাজৰ অৰ্থাৎ দ্বিতীয় গুণিতকটো সিহঁতৰ গড় হ'ব: 390 ÷ 3 = 130 (সংখ্যাকেইটা 117, 130, 143)। গতিকে শুদ্ধ উত্তৰ 130। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (d) 130।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000626",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "S = 1 − 2 + 3 − 4 + 5 − 6 + 7 + .... + 49 − 50. What is the additive inverse of S?",
+      "as": "S = 1 − 2 + 3 − 4 + 5 − 6 + 7 + .... + 49 − 50 হ'লে S ৰ যোগাত্মক বিপৰীত কি?"
+    },
+    "options": {
+      "en": [
+        "25",
+        "−25",
+        "1",
+        "0"
+      ],
+      "as": [
+        "25",
+        "−25",
+        "1",
+        "0"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Group consecutive pairs: (1 − 2) + (3 − 4) + ... + (49 − 50). Each of the 25 pairs equals −1, so S = 25 × (−1) = −25. The additive inverse of −25 is +25.",
+      "as": "প্ৰতি দুটা পদ যোৰ পাতিলে (1 − 2) + (3 − 4) + ... + (49 − 50) পোৱা যায়। ২৫টা যোৰৰ প্ৰতিটোৰ মান −1, গতিকে S = −25। সেয়েহে S ৰ যোগাত্মক বিপৰীত হ'ব +25।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000627",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a³ = 1 + 7, 3³ = 1 + 7 + b, and 4³ = 1 + 7 + c, where a, b, and c are distinct positive integers, what is the value of a + b + c?",
+      "as": "যদি a³ = 1 + 7, 3³ = 1 + 7 + b আৰু 4³ = 1 + 7 + c হয়, য'ত a, b আৰু c পৃথক ধনাত্মক পূৰ্ণাংক, তেন্তে a + b + c ৰ মান কি?"
+    },
+    "options": {
+      "en": [
+        "58",
+        "68",
+        "77",
+        "79"
+      ],
+      "as": [
+        "58",
+        "68",
+        "77",
+        "79"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From a³ = 1 + 7 = 8 = 2³, we get a = 2. From 3³ = 27 = 8 + b, we get b = 19. From 4³ = 64 = 8 + c, we get c = 56. Adding them gives a + b + c = 2 + 19 + 56 = 77.",
+      "as": "a³ = 8 = 2³ ৰ পৰা a = 2, 3³ = 27 = 8 + b ৰ পৰা b = 19, আৰু 4³ = 64 = 8 + c ৰ পৰা c = 56 পোৱা যায়। গতিকে a + b + c = 2 + 19 + 56 = 77।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000628",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of the first 20 terms of the arithmetic progression 11, 7, 3, ........?",
+      "as": "11, 7, 3, ........ সমান্তৰ প্ৰগতিটোৰ প্ৰথম ২০টা পদৰ যোগফল কি?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "−540",
+        "980",
+        "−65"
+      ],
+      "as": [
+        "20",
+        "−540",
+        "980",
+        "−65"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Here the first term is a = 11, the common difference is d = 7 − 11 = −4, and n = 20. Using Sₙ = (n/2)[2a + (n − 1)d] gives 10 × [22 + 19 × (−4)] = 10 × (22 − 76) = 10 × (−54) = −540.",
+      "as": "ইয়াত a = 11, d = 7 − 11 = −4 আৰু n = 20। সূত্ৰ মতে S₂₀ = (20/2)[2 × 11 + 19 × (−4)] = 10 × (22 − 76) = 10 × (−54) = −540।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000629",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of the first 35 odd natural numbers?",
+      "as": "প্ৰথম ৩৫টা অযুগ্ম স্বাভাৱিক সংখ্যাৰ যোগফল কি?"
+    },
+    "options": {
+      "en": [
+        "1225",
+        "962",
+        "1489",
+        "630"
+      ],
+      "as": [
+        "1225",
+        "962",
+        "1489",
+        "630"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The sum of the first n odd natural numbers is always equal to n². Here n = 35, so the sum is 35² = 35 × 35 = 1,225. Therefore, option (a) is correct. Therefore, the correct option among the given choices is (a) 1225.",
+      "as": "প্ৰথম n টা অযুগ্ম স্বাভাৱিক সংখ্যাৰ যোগফল সদায় n² হয়। ইয়াত n = 35 হোৱা বাবে নিৰ্ণেয় যোগফল হ'ব 35² = 35 × 35 = 1,225। গতিকে শুদ্ধ উত্তৰ 1225। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 1225।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000630",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The sum of two numbers is 32. If one of them is −36, what is the other number?",
+      "as": "দুটা সংখ্যাৰ যোগফল 32। তাৰে এটা সংখ্যা −36 হ'লে আনটো সংখ্যা কি?"
+    },
+    "options": {
+      "en": [
+        "−68",
+        "68",
+        "−4",
+        "4"
+      ],
+      "as": [
+        "−68",
+        "68",
+        "−4",
+        "4"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the other number be x. According to the problem, x + (−36) = 32, which means x − 36 = 32. Adding 36 to both sides gives x = 32 + 36 = 68.",
+      "as": "ধৰা হ'ল আনটো সংখ্যা x। প্ৰশ্ন মতে x + (−36) = 32 অৰ্থাৎ x − 36 = 32। গতিকে x = 32 + 36 = 68 পোৱা যায়। সেয়েহে শুদ্ধ উত্তৰ 68। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (b) 68।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000631",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of (51 + 52 + 53 + .... + 100)?",
+      "as": "(51 + 52 + 53 + .... + 100) ৰ মান কি?"
+    },
+    "options": {
+      "en": [
+        "1325",
+        "5050",
+        "3775",
+        "3325"
+      ],
+      "as": [
+        "1325",
+        "5050",
+        "3775",
+        "3325"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Subtract the sum of numbers 1 to 50 from the sum of numbers 1 to 100: (100 × 101)/2 − (50 × 51)/2 = 5,050 − 1,275 = 3,775. Therefore, option (c) is correct. Therefore, the correct option among the given choices is (c) 3775.",
+      "as": "১ ৰ পৰা ১০০ লৈ সংখ্যাৰ যোগফল (100 × 101 / 2 = 5,050) ৰ পৰা ১ ৰ পৰা ৫০ লৈ সংখ্যাৰ যোগফল (50 × 51 / 2 = 1,275) বিয়োগ কৰিলে 5,050 − 1,275 = 3,775 পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000632",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of all natural numbers between 1 and 100 that are multiples of 7?",
+      "as": "১ ৰ পৰা ১০০ ৰ মাজত থকা ৭ ৰ গুণিতক সকলো স্বাভাৱিক সংখ্যাৰ যোগফল কি?"
+    },
+    "options": {
+      "en": [
+        "735",
+        "675",
+        "745",
+        "705"
+      ],
+      "as": [
+        "735",
+        "675",
+        "745",
+        "705"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The multiples of 7 between 1 and 100 are 7, 14, 21, ..., 98. Factoring out 7 gives 7(1 + 2 + 3 + ... + 14) = 7 × (14 × 15)/2 = 7 × 105 = 735.",
+      "as": "১ ৰ পৰা ১০০ ৰ ভিতৰত ৭ ৰ গুণিতকবোৰ হ'ল 7, 14, 21, ..., 98। ৭ কমন ল'লে 7(1 + 2 + ... + 14) = 7 × (14 × 15)/2 = 7 × 105 = 735 পোৱা যায়।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000633",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number series",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of the first 15 odd natural numbers?",
+      "as": "প্ৰথম ১৫টা অযুগ্ম স্বাভাৱিক সংখ্যাৰ যোগফল কি?"
+    },
+    "options": {
+      "en": [
+        "255",
+        "225",
+        "235",
+        "215"
+      ],
+      "as": [
+        "255",
+        "225",
+        "235",
+        "215"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The sum of the first n odd natural numbers equals n². Substituting n = 15 gives 15² = 15 × 15 = 225. Therefore, the sum of the first 15 odd natural numbers is 225.",
+      "as": "প্ৰথম n টা অযুগ্ম স্বাভাৱিক সংখ্যাৰ যোগফল সদায় n² হয়। ইয়াত n = 15 হোৱা বাবে নিৰ্ণেয় যোগফল হ'ব 15² = 15 × 15 = 225। গতিকে শুদ্ধ উত্তৰ 225। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (b) 225।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000634",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The sum of a non-zero number and three times its reciprocal is 52/7. What is the number?",
+      "as": "এটা অশূন্য সংখ্যা আৰু তাৰ প্ৰতিলোমৰ তিনিগুণৰ যোগফল 52/7। সংখ্যাটো কিমান?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "9",
+        "7",
+        "6"
+      ],
+      "as": [
+        "8",
+        "9",
+        "7",
+        "6"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the number be x. Then x + 3/x = 52/7. Notice that 52/7 = 7 + 3/7, which matches x + 3/x directly for x = 7. Checking: 7 + 3/7 = (49 + 3)/7 = 52/7.",
+      "as": "ধৰা হ'ল সংখ্যাটো x। প্ৰশ্ন মতে x + 3/x = 52/7। ইয়াত 52/7 ক 7 + 3/7 হিচাপে লিখিব পাৰি, যি x = 7 ৰ বাবে x + 3/x ৰ সৈতে সম্পূৰ্ণ মিলে। গতিকে সংখ্যাটো 7।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000635",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the reciprocal of the sum of the reciprocals of 2/9 and 7/10?",
+      "as": "2/9 আৰু 7/10 দুয়োটাৰে প্ৰতিলোমৰ যোগফলৰ প্ৰতিলোম কি?"
+    },
+    "options": {
+      "en": [
+        "14/83",
+        "83/14",
+        "90/83",
+        "83/90"
+      ],
+      "as": [
+        "14/83",
+        "83/14",
+        "90/83",
+        "83/90"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The reciprocals of 2/9 and 7/10 are 9/2 and 10/7 respectively. Adding them gives 9/2 + 10/7 = (63 + 20)/14 = 83/14. Taking the reciprocal of this sum gives 14/83. Therefore, the correct option among the given choices is (a) 14/83.",
+      "as": "2/9 আৰু 7/10 ৰ প্ৰতিলোম হ'ল ক্ৰমে 9/2 আৰু 10/7। দুয়োটা যোগ কৰিলে 9/2 + 10/7 = (63 + 20)/14 = 83/14 পোৱা যায়। গতিকে ইয়াৰ প্ৰতিলোম হ'ব 14/83। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 14/83।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000636",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The sum of twice a number and three times its reciprocal is 25/2. What is that number?",
+      "as": "এটা সংখ্যাৰ দুগুণ আৰু তাৰ প্ৰতিলোমৰ তিনিগুণৰ যোগফল 25/2। সংখ্যাটো কি?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "6",
+        "5",
+        "4"
+      ],
+      "as": [
+        "7",
+        "6",
+        "5",
+        "4"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the number be x. Then 2x + 3/x = 25/2, which simplifies to 4x² − 25x + 6 = 0. Factoring gives (4x − 1)(x − 6) = 0, so x = 6 or x = 1/4. From the options, x = 6.",
+      "as": "ধৰা হ'ল সংখ্যাটো x। প্ৰশ্ন মতে 2x + 3/x = 25/2 অৰ্থাৎ 4x² − 25x + 6 = 0। উৎপাদক বিশ্লেষণ কৰিলে (4x − 1)(x − 6) = 0, গতিকে বিকল্পৰ ভিতৰত x = 6 শুদ্ধ।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000637",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A number exceeds three times its reciprocal by 26/3. What is that number?",
+      "as": "এটা সংখ্যা তাৰ প্ৰতিলোমৰ তিনিগুণতকৈ 26/3 বেছি। সংখ্যাটো কি?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "11",
+        "9",
+        "8"
+      ],
+      "as": [
+        "10",
+        "11",
+        "9",
+        "8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the number be x. Then x − 3/x = 26/3, which gives 3x² − 26x − 9 = 0. Factoring gives (3x + 1)(x − 9) = 0, so x = 9 or x = −1/3. From the options, x = 9.",
+      "as": "ধৰা হ'ল সংখ্যাটো x। প্ৰশ্ন মতে x − 3/x = 26/3 অৰ্থাৎ 3x² − 26x − 9 = 0। উৎপাদক বিশ্লেষণ কৰিলে (3x + 1)(x − 9) = 0, গতিকে বিকল্পসমূহৰ ভিতৰত সংখ্যাটো x = 9।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000638",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Consider the sum given below: • + 1• + 2• + •3 + •1 = 21•. What digit does • stand for in the above sum?",
+      "as": "তলত দিয়া যোগফলটো চোৱা: • + 1• + 2• + •3 + •1 = 21•। ওপৰৰ যোগফলটোত • এ কি অংক বুজাইছে?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "as": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the digit • be d. Expanding the place values gives d + (10 + d) + (20 + d) + (10d + 3) + (10d + 1) = 210 + d, which simplifies to 23d + 34 = 210 + d, so 22d = 176 and d = 8.",
+      "as": "ধৰা হ'ল • = d। স্থানীয় মান অনুসৰি লিখিলে d + (10 + d) + (20 + d) + (10d + 3) + (10d + 1) = 210 + d অৰ্থাৎ 23d + 34 = 210 + d, গতিকে 22d = 176 বা d = 8।"
+    },
+    "source": "Addition and series practice set (addition_bilingual_qa.json)",
+    "verified": true
   }
 ]

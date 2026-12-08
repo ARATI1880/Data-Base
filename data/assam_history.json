@@ -48479,6 +48479,2856 @@
     "verified": true
   },
   {
+    "id": "MATH-001186",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the cost of 15 pens is ₹148.50, what will be the cost of 1 pen?",
+      "as": "যদি 15 টা কলমৰ মূল্য ₹148.50 হয়, তেন্তে 1 টা কলমৰ মূল্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹12.80",
+        "₹8.90",
+        "₹10.90",
+        "₹9.90"
+      ],
+      "as": [
+        "₹12.80",
+        "₹8.90",
+        "₹10.90",
+        "₹9.90"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "To find the cost of 1 pen, divide the total cost of 15 pens by 15. Thus, 148.50 ÷ 15 = ₹9.90. Therefore, option (d) ₹9.90 is the correct answer (note that the book's answer key misprints the letter as (a) despite calculating ₹9.90).",
+      "as": "1 টা কলমৰ মূল্য উলিয়াবলৈ 15 টা কলমৰ মুঠ মূল্যক 15 ৰে হৰণ কৰিব লাগিব। গতিকে 148.50 ÷ 15 = ₹9.90। সেয়েহে সঠিক উত্তৰ হৈছে (d) ₹9.90 (কিতাপৰ উত্তৰ তালিকাত ₹9.90 গণনা কৰিও ভুলতে (a) বুলি ছপা হৈছে)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001187",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the cost of 1 litre of milk is ₹17.50, what will be the cost of 20 litres of milk?",
+      "as": "যদি 1 লিটাৰ গাখীৰৰ মূল্য ₹17.50 হয়, তেন্তে 20 লিটাৰ গাখীৰৰ মূল্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹35",
+        "₹350",
+        "₹37.50",
+        "₹375"
+      ],
+      "as": [
+        "₹35",
+        "₹350",
+        "₹37.50",
+        "₹375"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The cost of 1 litre of milk is ₹17.50. To find the cost of 20 litres of milk, multiply the unit price by 20: 17.50 × 20 = ₹350. Hence, option (b) ₹350 is the correct answer.",
+      "as": "1 লিটাৰ গাখীৰৰ মূল্য ₹17.50 দিয়া আছে। 20 লিটাৰ গাখীৰৰ মূল্য উলিয়াবলৈ 17.50 ক 20 ৰে পূৰণ কৰিব লাগিব: 17.50 × 20 = ₹350। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (b) ₹350। এইদৰে ঐকিক পদ্ধতিৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ পোৱা যায়।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001188",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the price of sugarcane is ₹72.75 per quintal, what is the price of 7 quintals of sugarcane?",
+      "as": "যদি কুঁহিয়াৰৰ মূল্য প্ৰতি কুইণ্টল ₹72.75 হয়, তেন্তে 7 কুইণ্টল কুঁহিয়াৰৰ মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹508",
+        "₹509.25",
+        "₹509.75",
+        "₹510.50"
+      ],
+      "as": [
+        "₹508",
+        "₹509.25",
+        "₹509.75",
+        "₹510.50"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Given that 1 quintal of sugarcane costs ₹72.75, the cost of 7 quintals is obtained by multiplying 72.75 by 7: 72.75 × 7 = 504 + 5.25 = ₹509.25. Therefore, option (b) ₹509.25 is the correct answer.",
+      "as": "1 কুইণ্টল কুঁহিয়াৰৰ মূল্য ₹72.75 দিয়া আছে। 7 কুইণ্টল কুঁহিয়াৰৰ মূল্য নিৰ্ণয় কৰিবলৈ 72.75 ক 7 ৰে পূৰণ কৰিলে 72.75 × 7 = ₹509.25 পোৱা যায়। সেয়েহে সঠিক উত্তৰ হৈছে (b) ₹509.25। এইদৰে ঐকিক পদ্ধতিৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ পোৱা যায়।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001189",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A tin contains 15 litres 500 ml of oil. If the oil from two such tins is filled into 100 ml pouches, how many pouches will be filled?",
+      "as": "এটা টেমাত 15 লিটাৰ 500 মি.লি. তেল আছে। যদি এনে দুটা টেমাৰ তেল 100 মি.লি. ৰ পাউচত ভৰোৱা হয়, তেন্তে কিমানটা পাউচ ভৰিব?"
+    },
+    "options": {
+      "en": [
+        "300",
+        "305",
+        "310",
+        "320"
+      ],
+      "as": [
+        "300",
+        "305",
+        "310",
+        "320"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "One tin contains 15 litres 500 ml = 15,500 ml of oil. Two such tins contain 2 × 15,500 = 31,000 ml of oil. Dividing 31,000 ml by 100 ml per pouch gives 31,000 ÷ 100 = 310 pouches. Thus, option (c) 310 is correct.",
+      "as": "এটা টেমাত 15 লিটাৰ 500 মি.লি. = 15,500 মি.লি. তেল থাকে। দুটা টেমাত মুঠ 2 × 15,500 = 31,000 মি.লি. তেল থাকিব। প্ৰতিটো 100 মি.লি. পাউচত ভৰালে পাউচৰ সংখ্যা হ'ব 31,000 ÷ 100 = 310 টা। সঠিক উত্তৰ (c)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001190",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A female runner runs 1 km 200 m in one round of a field. What total distance will she run in 5 rounds of the field?",
+      "as": "এগৰাকী দৌৰবিদে পথাৰৰ এটা পাকত 1 কি.মি. 200 মিটাৰ দৌৰে। পথাৰখনৰ 5 টা পাকত তেওঁ মুঠ কিমান দূৰত্ব দৌৰিব?"
+    },
+    "options": {
+      "en": [
+        "5 km",
+        "6 km",
+        "7 km",
+        "8 km"
+      ],
+      "as": [
+        "5 কি.মি.",
+        "6 কি.মি.",
+        "7 কি.মি.",
+        "8 কি.মি."
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The distance covered in one round is 1 km 200 m = 1.2 km. In 5 rounds of the same field, the total distance covered is 5 × 1.2 km = 6.0 km = 6 km. Therefore, option (b) 6 km is the correct answer.",
+      "as": "এটা পাকত অতিক্ৰম কৰা দূৰত্ব = 1 কি.মি. 200 মিটাৰ = 1.2 কি.মি.। গতিকে 5 টা পাকত তেওঁ মুঠ 5 × 1.2 = 6 কি.মি. দূৰত্ব দৌৰিব। সেয়েহে সঠিক উত্তৰ হৈছে বিকল্প (b) 6 কি.মি.।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001191",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many injections of 20 ml each can be filled from 3 litres 600 ml of medicine solution?",
+      "as": "3 লিটাৰ 600 মি.লি. দৰৱৰ দ্ৰৱৰ পৰা 20 মি.লি. ৰ কিমানটা ইনজেকচন ভৰাব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "18",
+        "180",
+        "1800",
+        "1.8"
+      ],
+      "as": [
+        "18",
+        "180",
+        "1800",
+        "1.8"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First convert the total volume of medicine solution into millilitres: 3 litres 600 ml = 3,600 ml. Since each injection holds 20 ml, the number of injections that can be filled is 3,600 ÷ 20 = 180. Hence, option (b) 180 is correct.",
+      "as": "প্ৰথমে মুঠ দৰৱৰ পৰিমাণ মিলিলিটাৰলৈ নিলে 3 লিটাৰ 600 মি.লি. = 3,600 মি.লি. পোৱা যায়। প্ৰতিটো ইনজেকচনত 20 মি.লি. দৰৱ ধৰে, গতিকে ইনজেকচনৰ সংখ্যা হ'ব 3,600 ÷ 20 = 180 টা। সঠিক উত্তৰ (b) 180।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001192",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "38 kg 875 g of wheat was distributed equally among 7 poor families. Tell how much wheat each family will get?",
+      "as": "38 কি.গ্ৰা. 875 গ্ৰাম ঘেঁহু 7 টা দৰিদ্ৰ পৰিয়ালৰ মাজত সমানে বিতৰণ কৰা হ'ল। প্ৰতিটো পৰিয়ালে কিমান ঘেঁহু পাব?"
+    },
+    "options": {
+      "en": [
+        "5.553 kg",
+        "5.250 kg",
+        "5.500 kg",
+        "0.5 kg"
+      ],
+      "as": [
+        "5.553 কি.গ্ৰা.",
+        "5.250 কি.গ্ৰা.",
+        "5.500 কি.গ্ৰা.",
+        "0.5 kg"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total wheat = 38 kg 875 g = 38.875 kg. Dividing equally among 7 families gives 38.875 ÷ 7 = 5.55357... kg, which rounds/truncates to 5.553 kg as listed in the options. Therefore, option (a) 5.553 kg is correct.",
+      "as": "মুঠ ঘেঁহুৰ পৰিমাণ = 38 কি.গ্ৰা. 875 গ্ৰাম = 38.875 কি.গ্ৰা.। 7 টা পৰিয়ালৰ মাজত সমানে ভাগ কৰিলে প্ৰতিটো পৰিয়ালে পাব 38.875 ÷ 7 = 5.553 কি.গ্ৰা.। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (a) 5.553 কি.গ্ৰা.।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001193",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A drum holds 220 litres 500 ml of oil. How much total oil will come in 8 drums?",
+      "as": "এটা ড্ৰামত 220 লিটাৰ 500 মি.লি. তেল ধৰে। 8 টা ড্ৰামত মুঠ কিমান তেল ধৰিব?"
+    },
+    "options": {
+      "en": [
+        "1760 litres",
+        "1764 litres",
+        "1768 litres",
+        "1784 litres"
+      ],
+      "as": [
+        "1760 লিটাৰ",
+        "1764 লিটাৰ",
+        "1768 লিটাৰ",
+        "1784 লিটাৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Capacity of 1 drum = 220 litres 500 ml = 220.5 litres. To find the total oil in 8 drums, multiply 220.5 by 8: 220.5 × 8 = 1,760 + 4 = 1,764 litres. Hence, option (b) 1764 litres is the correct answer.",
+      "as": "1 টা ড্ৰামত তেল ধৰে = 220 লিটাৰ 500 মি.লি. = 220.5 লিটাৰ। গতিকে 8 টা ড্ৰামত মুঠ তেল ধৰিব = 220.5 × 8 = 1,764 লিটাৰ। সেয়েহে সঠিক উত্তৰ হৈছে বিকল্প (b) 1764 লিটাৰ।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001194",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train is running at a uniform speed of 75 km/hr. How much distance will it cover in 20 minutes?",
+      "as": "এখন ৰে'লগাড়ী ঘণ্টাত 75 কি.মি. এক সমান বেগত চলি আছে। 20 মিনিটত ই কিমান দূৰত্ব অতিক্ৰম কৰিব?"
+    },
+    "options": {
+      "en": [
+        "20 km",
+        "22 km",
+        "25 km",
+        "28 km"
+      ],
+      "as": [
+        "20 কি.মি.",
+        "22 কি.মি.",
+        "25 কি.মি.",
+        "28 কি.মি."
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The train covers 75 km in 1 hour (60 minutes). In 20 minutes, which is 20/60 = 1/3 of an hour, the distance covered will be 75 × (1/3) = 25 km. Therefore, option (c) 25 km is correct.",
+      "as": "ৰে'লগাড়ীখনে 60 মিনিটত (1 ঘণ্টাত) 75 কি.মি. যায়। 20 মিনিট অৰ্থাৎ 20/60 = 1/3 ঘণ্টাত ই অতিক্ৰম কৰিব 75 × (1/3) = 25 কি.মি.। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (c) 25 কি.মি.। এইদৰে ঐকিক পদ্ধতিৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ পোৱা যায়।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001195",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 10 registers cost ₹350, how much will 14 such registers cost?",
+      "as": "যদি 10 টা ৰেজিষ্টাৰৰ দাম ₹350 হয়, তেন্তে এনে 14 টা ৰেজিষ্টাৰ কিমান টকাত আহিব?"
+    },
+    "options": {
+      "en": [
+        "₹140",
+        "₹360",
+        "₹490",
+        "₹580"
+      ],
+      "as": [
+        "₹140",
+        "₹360",
+        "₹490",
+        "₹580"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Cost of 10 registers = ₹350, so the cost of 1 register = 350 ÷ 10 = ₹35. Multiplying the cost of 1 register by 14 gives the cost of 14 registers: 35 × 14 = ₹490. Thus, option (c) ₹490 is correct.",
+      "as": "10 টা ৰেজিষ্টাৰৰ দাম ₹350 হ'লে, 1 টা ৰেজিষ্টাৰৰ দাম হ'ব 350 ÷ 10 = ₹35। সেয়েহে 14 টা ৰেজিষ্টাৰৰ দাম হ'ব 35 × 14 = ₹490। গতিকে সঠিক উত্তৰ (c) ₹490। এইদৰে ঐকিক পদ্ধতিৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ পোৱা যায়।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001196",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 2480 litres of water comes out when a tap runs for 40 minutes, how many litres of water will come out if the tap runs for 18 minutes?",
+      "as": "40 মিনিট নল চলিলে যদি 2480 লিটাৰ পানী ওলায়, তেন্তে 18 মিনিট নল চলিলে কিমান লিটাৰ পানী ওলাব?"
+    },
+    "options": {
+      "en": [
+        "6200 litres",
+        "1248 litres",
+        "1140 litres",
+        "1116 litres"
+      ],
+      "as": [
+        "6200 লিটাৰ",
+        "1248 লিটাৰ",
+        "1140 লিটাৰ",
+        "1116 লিটাৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Water flowing in 40 minutes = 2480 litres. Therefore, water flowing in 1 minute = 2480 ÷ 40 = 62 litres. In 18 minutes, the total water that flows out is 62 × 18 = 1116 litres. Hence, option (d) 1116 litres is correct.",
+      "as": "40 মিনিটত পানী ওলায় 2480 লিটাৰ। গতিকে 1 মিনিটত পানী ওলায় = 2480 ÷ 40 = 62 লিটাৰ। সেয়েহে 18 মিনিটত মুঠ পানী ওলাব = 62 × 18 = 1116 লিটাৰ। সঠিক উত্তৰ (d) 1116 লিটাৰ।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001197",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the cost of 12 pens is ₹69, what will be the cost of 14 such pens?",
+      "as": "যদি 12 টা কলমৰ মূল্য ₹69 হয়, তেন্তে এনে 14 টা কলমৰ মূল্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹82",
+        "₹80.50",
+        "₹86.20",
+        "None of these"
+      ],
+      "as": [
+        "₹82",
+        "₹80.50",
+        "₹86.20",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Cost of 12 pens = ₹69, so the cost of 1 pen = 69 ÷ 12 = ₹5.75. Multiplying by 14 gives the cost of 14 pens: 5.75 × 14 = ₹80.50. Therefore, option (b) ₹80.50 is the correct answer.",
+      "as": "12 টা কলমৰ মূল্য ₹69 হ'লে 1 টা কলমৰ মূল্য = 69 ÷ 12 = ₹5.75। গতিকে 14 টা কলমৰ মূল্য হ'ব 5.75 × 14 = ₹80.50। সেয়েহে সঠিক উত্তৰ হৈছে বিকল্প (b) ₹80.50। এইদৰে ঐকিক পদ্ধতিৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ পোৱা যায়।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001198",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the cost of 25 packets of one dozen pencils each is ₹750, what will be the cost of 30 packets of 8 pencils each?",
+      "as": "এক ডৰ্জন পেঞ্চিল থকা 25 টা পেকেটৰ মূল্য ₹750 হ'লে, 8 টা পেঞ্চিল থকা 30 টা পেকেটৰ মূল্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹360",
+        "₹600",
+        "₹640",
+        "₹720"
+      ],
+      "as": [
+        "₹360",
+        "₹600",
+        "₹640",
+        "₹720"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total pencils in 25 packets of 12 pencils = 25 × 12 = 300 pencils, costing ₹750. Cost per pencil = 750 ÷ 300 = ₹2.50. Total pencils in 30 packets of 8 pencils = 30 × 8 = 240 pencils. Their cost is 240 × 2.50 = ₹600, option (b).",
+      "as": "12 টা কৈ 25 টা পেকেটত মুঠ পেঞ্চিল = 12 × 25 = 300 টা, মূল্য ₹750। গতিকে 1 টা পেঞ্চিলৰ মূল্য = 750 ÷ 300 = ₹2.50। আকৌ 8 টা কৈ 30 টা পেকেটত পেঞ্চিল = 240 টা, যাৰ মূল্য 240 × 2.50 = ₹600। সঠিক উত্তৰ (b)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001199",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a car travels 222 km on 12 litres of petrol, how far will it travel on 10 litres of petrol?",
+      "as": "যদি এখন গাড়ী 12 লিটাৰ পেট্ৰ'লত 222 কি.মি. যায়, তেন্তে 10 লিটাৰ পেট্ৰ'লত কিমান দূৰ যাব?"
+    },
+    "options": {
+      "en": [
+        "172 km",
+        "185 km",
+        "205 km",
+        "266.4 km"
+      ],
+      "as": [
+        "172 কি.মি.",
+        "185 কি.মি.",
+        "205 কি.মি.",
+        "266.4 কি.মি."
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Distance travelled on 12 litres = 222 km. Therefore, distance travelled on 1 litre = 222 ÷ 12 = 18.5 km. On 10 litres of petrol, the car will travel 18.5 × 10 = 185 km. Hence, option (b) 185 km is correct.",
+      "as": "12 লিটাৰ পেট্ৰ'লত গাড়ীখন 222 কি.মি. যায়। গতিকে 1 লিটাৰ পেট্ৰ'লত যাব = 222 ÷ 12 = 18.5 কি.মি.। সেয়েহে 10 লিটাৰ পেট্ৰ'লত গাড়ীখন যাব 18.5 × 10 = 185 কি.মি.। সঠিক উত্তৰ (b) 185 কি.মি.।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001200",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A truck loaded with goods travels 14 km in 25 minutes. If the speed remains the same, how far will it travel in 5 hours?",
+      "as": "মাল বোজাই এখন ট্ৰাকে 25 মিনিটত 14 কি.মি. যায়। যদি বেগ একে থাকে, তেন্তে 5 ঘণ্টাত ই কিমান দূৰত্ব অতিক্ৰম কৰিব?"
+    },
+    "options": {
+      "en": [
+        "158 km",
+        "160 km",
+        "162 km",
+        "168 km"
+      ],
+      "as": [
+        "158 কি.মি.",
+        "160 কি.মি.",
+        "162 কি.মি.",
+        "168 কি.মি."
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Convert 5 hours into minutes: 5 × 60 = 300 minutes. The truck covers 14 km in 25 minutes, so in 300 minutes it covers (14 / 25) × 300 = 14 × 12 = 168 km. Therefore, option (d) 168 km is correct.",
+      "as": "5 ঘণ্টা = 5 × 60 = 300 মিনিট। ট্ৰাকখনে 25 মিনিটত 14 কি.মি. যায়, গতিকে 300 মিনিটত অতিক্ৰম কৰিব = (14 ÷ 25) × 300 = 14 × 12 = 168 কি.মি.। সেয়েহে সঠিক উত্তৰ হৈছে বিকল্প (d) 168 কি.মি.।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001201",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There are 100 students in a hostel and food provisions for them last for 20 days. If 25 more students join, for how many days will the provisions last?",
+      "as": "এটা ছাত্ৰাৱাসত 100 জন শিক্ষাৰ্থী আছে আৰু তেওঁলোকৰ বাবে খাদ্য সামগ্ৰী 20 দিন চলে। যদি 25 জন শিক্ষাৰ্থী নতুনকৈ আহে, তেন্তে সেই সামগ্ৰী কিমান দিন চলিব?"
+    },
+    "options": {
+      "en": [
+        "12 days",
+        "20 days",
+        "25 days",
+        "16 days"
+      ],
+      "as": [
+        "12 দিন",
+        "20 দিন",
+        "25 দিন",
+        "16 দিন"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Total student-days of food available = 100 × 20 = 2000. When 25 more students join, the total number of students becomes 100 + 25 = 125. The provisions will now last for 2000 ÷ 125 = 16 days. Hence, option (d) 16 days is correct.",
+      "as": "মুঠ খাদ্যৰ পৰিমাণ = 100 × 20 = 2000 জন-দিন। নতুনকৈ 25 জন আহিলে মুঠ শিক্ষাৰ্থী হ'ব 100 + 25 = 125 জন। গতিকে খাদ্য সামগ্ৰী চলিব = 2000 ÷ 125 = 16 দিন। সঠিক উত্তৰ (d) 16 দিন।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001202",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 15 workers can build a wall in 48 hours, how many workers will be required to complete the same work in 30 hours?",
+      "as": "যদি 15 জন শ্ৰমিকে এখন দেৱাল 48 ঘণ্টাত নিৰ্মাণ কৰিব পাৰে, তেন্তে এই একেটা কাম 30 ঘণ্টাত সম্পূৰ্ণ কৰিবলৈ কিমানজন শ্ৰমিক লাগিব?"
+    },
+    "options": {
+      "en": [
+        "18",
+        "20",
+        "22",
+        "24"
+      ],
+      "as": [
+        "18",
+        "20",
+        "22",
+        "24"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The total work required is 15 × 48 = 720 worker-hours. Since the number of workers is inversely proportional to the time taken, to finish the work in 30 hours we need 720 ÷ 30 = 24 workers. Thus, option (d) 24 is correct.",
+      "as": "মুঠ কাম = 15 × 48 = 720 শ্ৰমিক-ঘণ্টা। কামটো 30 ঘণ্টাত শেষ কৰিবলৈ প্ৰয়োজনীয় শ্ৰমিকৰ সংখ্যা হ'ব = (15 × 48) ÷ 30 = 720 ÷ 30 = 24 জন। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (d) 24।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001203",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A car takes 2 hours to reach a place at a speed of 60 km/hr. How much time will that car take at a speed of 80 km/hr?",
+      "as": "এখন গাড়ীয়ে ঘণ্টাত 60 কি.মি. বেগত এটা ঠাইলৈ যাবলৈ 2 ঘণ্টা সময় লয়। ঘণ্টাত 80 কি.মি. বেগত সেই গাড়ীখনৰ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "1 hour",
+        "1 hour 15 min",
+        "1 hour 20 min",
+        "1 1/2 hours"
+      ],
+      "as": [
+        "1 ঘণ্টা",
+        "1 ঘণ্টা 15 মিনিট",
+        "1 ঘণ্টা 20 মিনিট",
+        "1 1/2 ঘণ্টা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Total distance to the destination = Speed × Time = 60 × 2 = 120 km. At a speed of 80 km/hr, the time required to cover 120 km is 120 ÷ 80 = 1.5 hours, or 1 1/2 hours. Therefore, option (d) is correct.",
+      "as": "মুঠ দূৰত্ব = বেগ × সময় = 60 × 2 = 120 কি.মি.। ঘণ্টাত 80 কি.মি. বেগত 120 কি.মি. যাবলৈ সময় লাগিব = 120 ÷ 80 = 1.5 ঘণ্টা বা 1 1/2 ঘণ্টা। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (d)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001204",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Food provisions are available for 500 soldiers for 60 days. If 100 more soldiers arrive, for how many days will the food provisions last?",
+      "as": "500 জন সৈনিকৰ বাবে 60 দিনৰ খাদ্য সামগ্ৰী আছে। যদি 100 জন সৈনিক নতুনকৈ আহে, তেন্তে খাদ্য সামগ্ৰী কিমান দিন চলিব?"
+    },
+    "options": {
+      "en": [
+        "50 days",
+        "40 days",
+        "12 days",
+        "30 days"
+      ],
+      "as": [
+        "50 দিন",
+        "40 দিন",
+        "12 দিন",
+        "30 দিন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total food available = 500 × 60 = 30,000 soldier-days. After 100 more soldiers arrive, the total number of soldiers becomes 500 + 100 = 600. Thus, the provisions will last for 30,000 ÷ 600 = 50 days, option (a).",
+      "as": "মুঠ খাদ্যৰ পৰিমাণ = 500 × 60 = 30,000 সৈনিক-দিন। 100 জন নতুন সৈনিক আহিলে মুঠ সৈনিক হ'ব 500 + 100 = 600 জন। গতিকে খাদ্য চলিব = 30,000 ÷ 600 = 50 দিন। সঠিক উত্তৰ (a) 50 দিন।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001205",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Food provisions are available for 500 soldiers for 80 days. If 100 soldiers go on leave, for how many days will the food provisions last?",
+      "as": "500 জন সৈনিকৰ বাবে 80 দিনৰ খাদ্য সামগ্ৰী আছে। যদি 100 জন সৈনিক ছুটীত গুচি যায়, তেন্তে খাদ্য সামগ্ৰী কিমান দিন চলিব?"
+    },
+    "options": {
+      "en": [
+        "75 days",
+        "100 days",
+        "400 days",
+        "16 days"
+      ],
+      "as": [
+        "75 দিন",
+        "100 দিন",
+        "400 দিন",
+        "16 দিন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total food available = 500 × 80 = 40,000 soldier-days. When 100 soldiers go on leave, the remaining soldiers are 500 - 100 = 400. Dividing total provisions by 400 gives 40,000 ÷ 400 = 100 days. Hence, option (b) 100 days is correct.",
+      "as": "মুঠ খাদ্য = 500 × 80 = 40,000 সৈনিক-দিন। 100 জন সৈনিক ছুটীত গ'লে বাকী থকা সৈনিক = 500 - 100 = 400 জন। গতিকে খাদ্য সামগ্ৰী চলিব = 40,000 ÷ 400 = 100 দিন। সঠিক উত্তৰ (b) 100 দিন।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001206",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 5 cows eat 5 bags of grass in 5 days, in how many days will 10 cows eat 10 bags of grass?",
+      "as": "5 টা গৰুৱে 5 বস্তা ঘাঁহ 5 দিনত খালে, 10 টা গৰুৱে 10 বস্তা ঘাঁহ কিমান দিনত খাব?"
+    },
+    "options": {
+      "en": [
+        "10 days",
+        "1 day",
+        "2 days",
+        "5 days"
+      ],
+      "as": [
+        "10 দিন",
+        "1 দিন",
+        "2 দিন",
+        "5 দিন"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the work-rate formula (Cows × Days) / Bags = constant: (5 × 5) / 5 = (10 × D) / 10. Simplifying both sides gives 5 = D, meaning 10 cows will eat 10 bags in 5 days. Thus, option (d) 5 days is correct.",
+      "as": "সূত্ৰ অনুসৰি (গৰু × দিন) / বস্তা = (5 × 5) / 5 = (10 × দিন) / 10। সৰল কৰিলে দিন = 5 পোৱা যায়, অৰ্থাৎ 10 টা গৰুৱে 10 বস্তা ঘাঁহ 5 দিনতে খাব। সঠিক উত্তৰ (d) 5 দিন।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001207",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If three cats eat 3 mice in 3 minutes, in how many minutes will 1 cat eat 1 mouse?",
+      "as": "তিনিজনী মেকুৰীয়ে 3 টা নিগনি 3 মিনিটত খালে, 1 জনী মেকুৰীয়ে 1 টা নিগনি কিমান মিনিটত খাব?"
+    },
+    "options": {
+      "en": [
+        "1 minute",
+        "3 minutes",
+        "1/3 minute",
+        "9 minutes"
+      ],
+      "as": [
+        "1 মিনিট",
+        "3 মিনিট",
+        "1/3 মিনিট",
+        "9 মিনিট"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 3 cats eat 3 mice in 3 minutes simultaneously, each cat eats 1 mouse in 3 minutes. Using the formula (3 × 3)/3 = (1 × T)/1 gives T = 3 minutes. Hence, option (b) 3 minutes is the correct answer.",
+      "as": "তিনিজনী মেকুৰীয়ে একেলগে 3 মিনিটত 3 টা নিগনি খায়, অৰ্থাৎ প্ৰতিজনী মেকুৰীয়ে 1 টা নিগনি খাবলৈ 3 মিনিট সময় লয়। সূত্ৰ অনুসৰি (3 × 3)/3 = (1 × T)/1 ⇒ T = 3 মিনিট। সঠিক উত্তৰ (b)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001208",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a car covers a distance of 240 km in 3 hours, how much distance will it cover in 5 hours?",
+      "as": "এখন গাড়ীয়ে 240 কি.মি. দূৰত্ব 3 ঘণ্টাত অতিক্ৰম কৰিলে, 5 ঘণ্টাত কিমান দূৰত্ব অতিক্ৰম কৰিব?"
+    },
+    "options": {
+      "en": [
+        "400 km",
+        "144 km",
+        "300 km",
+        "500 km"
+      ],
+      "as": [
+        "400 কি.মি.",
+        "144 কি.মি.",
+        "300 কি.মি.",
+        "500 কি.মি."
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Distance covered in 3 hours = 240 km. So the speed (distance in 1 hour) = 240 ÷ 3 = 80 km/hr. In 5 hours at the same speed, the car will cover 80 × 5 = 400 km. Therefore, option (a) 400 km is correct.",
+      "as": "3 ঘণ্টাত গাড়ীখন 240 কি.মি. যায়, গতিকে 1 ঘণ্টাত যায় = 240 ÷ 3 = 80 কি.মি.। সেয়েহে 5 ঘণ্টাত গাড়ীখনে অতিক্ৰম কৰিব = 80 × 5 = 400 কি.মি.। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (a) 400 কি.মি.।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001209",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a car covers a distance of 240 km in 3 hours, in how much time will it cover a distance of 600 km?",
+      "as": "এখন গাড়ীয়ে 3 ঘণ্টাত 240 কি.মি. দূৰত্ব অতিক্ৰম কৰিলে, 600 কি.মি. দূৰত্ব কিমান সময়ত অতিক্ৰম কৰিব?"
+    },
+    "options": {
+      "en": [
+        "1.2 hours",
+        "6 hours",
+        "7 1/2 hours",
+        "8 hours"
+      ],
+      "as": [
+        "1.2 ঘণ্টা",
+        "6 ঘণ্টা",
+        "7 1/2 ঘণ্টা",
+        "8 ঘণ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Speed of the car = 240 ÷ 3 = 80 km/hr. To cover a distance of 600 km at 80 km/hr, the time required is 600 ÷ 80 = 7.5 hours, which equals 7 1/2 hours. Hence, option (c) is correct.",
+      "as": "গাড়ীখনৰ বেগ = 240 ÷ 3 = 80 কি.মি./ঘণ্টা। এই বেগত 600 কি.মি. দূৰত্ব অতিক্ৰম কৰিবলৈ সময় লাগিব = 600 ÷ 80 = 7.5 ঘণ্টা অৰ্থাৎ 7 1/2 ঘণ্টা। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (c)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001210",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A certain distance was covered in 4 hours at a speed of 70 km/hr. If the speed is 80 km/hr, how much time will it take?",
+      "as": "ঘণ্টাত 70 কি.মি. বেগত 4 ঘণ্টাত এটা নিৰ্দিষ্ট দূৰত্ব অতিক্ৰম কৰা হ'ল। যদি বেগ ঘণ্টাত 80 কি.মি. হয়, তেন্তে কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "3 1/2 hours",
+        "4 1/2 hours",
+        "4 4/7 hours",
+        "3 4/7 hours"
+      ],
+      "as": [
+        "3 1/2 ঘণ্টা",
+        "4 1/2 ঘণ্টা",
+        "4 4/7 ঘণ্টা",
+        "3 4/7 ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total distance covered = 70 × 4 = 280 km. When the speed is increased to 80 km/hr, the time taken to cover 280 km is 280 ÷ 80 = 7/2 = 3.5 hours, or 3 1/2 hours. Therefore, option (a) is correct.",
+      "as": "মুঠ দূৰত্ব = 70 × 4 = 280 কি.মি.। যদি বেগ ঘণ্টাত 80 কি.মি. হয়, তেন্তে সময় লাগিব = 280 ÷ 80 = 3.5 ঘণ্টা বা 3 1/2 ঘণ্টা। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (a) 3 1/2 ঘণ্টা।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001211",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the cost of 35 articles is ₹12250, what will be the cost of 125 such articles?",
+      "as": "35 টা বস্তুৰ মূল্য ₹12250 হ'লে, এনে 125 টা বস্তুৰ মূল্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "43750",
+        "2.8",
+        "3430",
+        "61250"
+      ],
+      "as": [
+        "43750",
+        "2.8",
+        "3430",
+        "61250"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Cost of 35 articles = ₹12250, so the cost of 1 article = 12250 ÷ 35 = ₹350. Multiplying by 125 gives the cost of 125 articles: 350 × 125 = ₹43750. Hence, option (a) 43750 is correct.",
+      "as": "35 টা বস্তুৰ মূল্য ₹12250 হ'লে 1 টা বস্তুৰ মূল্য = 12250 ÷ 35 = ₹350। সেয়েহে 125 টা বস্তুৰ মূল্য হ'ব = 350 × 125 = ₹43750। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (a) 43750।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001212",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 400 workers build a bridge in 1760 days, in how many days will 880 workers build the same bridge?",
+      "as": "400 জন শ্ৰমিকে এখন দলং 1760 দিনত নিৰ্মাণ কৰিলে, 880 জন শ্ৰমিকে সেই একেখন দলং কিমান দিনত নিৰ্মাণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "800",
+        "3872",
+        "200",
+        "400"
+      ],
+      "as": [
+        "800",
+        "3872",
+        "200",
+        "400"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total work required = 400 × 1760 worker-days. Dividing this total work by 880 workers gives (400 × 1760) ÷ 880 = 400 × 2 = 800 days. Therefore, option (a) 800 is the correct answer.",
+      "as": "মুঠ কাম = 400 × 1760 শ্ৰমিক-দিন। 880 জন শ্ৰমিকে সেই কামটো কৰিবলৈ লগা দিন = (400 × 1760) ÷ 880 = 400 × 2 = 800 দিন। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (a) 800।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001213",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Food provisions are available for 300 soldiers for 425 days. If 275 soldiers do not turn up, for how many days will this provision last?",
+      "as": "300 জন সৈনিকৰ বাবে 425 দিনৰ খাদ্য সামগ্ৰী আছে। যদি 275 জন সৈনিক নাহে, তেন্তে এই সামগ্ৰী কিমান দিন চলিব?"
+    },
+    "options": {
+      "en": [
+        "390",
+        "194",
+        "460",
+        "5100"
+      ],
+      "as": [
+        "390",
+        "194",
+        "460",
+        "5100"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Total food available = 300 × 425 = 127,500 soldier-days. If 275 soldiers do not arrive, only 300 - 275 = 25 soldiers are present. Thus, the provisions will last for 127,500 ÷ 25 = 5100 days, option (d).",
+      "as": "মুঠ খাদ্য = 300 × 425 = 127,500 সৈনিক-দিন। 275 জন সৈনিক নাহিলে উপস্থিত সৈনিক = 300 - 275 = 25 জন। গতিকে খাদ্য চলিব = 127,500 ÷ 25 = 5100 দিন। সঠিক উত্তৰ (d) 5100।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001214",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There is food provision for 800 soldiers for 754 days. After 454 days, 600 soldiers leave. For how many days will the remaining food last?",
+      "as": "800 জন সৈনিকৰ বাবে 754 দিনৰ খাদ্য সামগ্ৰী আছে। 454 দিনৰ পিছত 600 জন সৈনিক গুচি গ'লে, বাকী থকা খাদ্য সামগ্ৰী কিমান দিন চলিব?"
+    },
+    "options": {
+      "en": [
+        "300",
+        "1200",
+        "400",
+        "225"
+      ],
+      "as": [
+        "300",
+        "1200",
+        "400",
+        "225"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "After 454 days, food remains for 800 soldiers for 754 - 454 = 300 days, i.e., 800 × 300 = 240,000 soldier-days. Since 600 soldiers leave, 800 - 600 = 200 soldiers remain. Thus, the remaining food lasts 240,000 ÷ 200 = 1200 days, option (b).",
+      "as": "454 দিনৰ পিছত 800 জন সৈনিকৰ বাবে 754 - 454 = 300 দিনৰ খাদ্য বাকী থাকে। 600 জন গুচি গ'লে বাকী সৈনিক = 800 - 600 = 200 জন। গতিকে বাকী খাদ্য চলিব = (800 × 300) ÷ 200 = 1200 দিন। সঠিক উত্তৰ (b)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001215",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The cost of 37 pens is ₹222, then find the cost of 423 such pens?",
+      "as": "37 টা কলমৰ মূল্য ₹222 হ'লে, এনে 423 টা কলমৰ মূল্য নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "2538",
+        "19.4",
+        "705",
+        "538"
+      ],
+      "as": [
+        "2538",
+        "19.4",
+        "705",
+        "538"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Cost of 37 pens = ₹222, so the cost of 1 pen = 222 ÷ 37 = ₹6. Therefore, the cost of 423 pens is 6 × 423 = ₹2538. Hence, option (a) 2538 is the correct answer.",
+      "as": "37 টা কলমৰ মূল্য ₹222 হ'লে, 1 টা কলমৰ মূল্য = 222 ÷ 37 = ₹6। গতিকে 423 টা কলমৰ মূল্য হ'ব = 6 × 423 = ₹2538। সেয়েহে সঠিক উত্তৰ হৈছে বিকল্প (a) 2538।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001216",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the cost of 568 watches is ₹568568568, find the cost of 687 such watches?",
+      "as": "568 টা ঘড়ীৰ মূল্য ₹568568568 হ'লে, এনে 687 টা ঘড়ীৰ মূল্য নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "76257",
+        "687687",
+        "687687687",
+        "6939387"
+      ],
+      "as": [
+        "76257",
+        "687687",
+        "687687687",
+        "6939387"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Dividing the total cost of 568 watches by 568 gives the cost of 1 watch: 568568568 ÷ 568 = 1001001. Multiplying by 687 gives the cost of 687 watches: 1001001 × 687 = ₹687687687. Thus, option (c) is correct.",
+      "as": "568 টা ঘড়ীৰ মূল্য ₹568568568 হ'লে 1 টা ঘড়ীৰ মূল্য = 568568568 ÷ 568 = 1001001 টকা। গতিকে 687 টা ঘড়ীৰ মূল্য হ'ব = 1001001 × 687 = ₹687687687। সঠিক উত্তৰ (c)। এইদৰে ঐকিক পদ্ধতিৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ পোৱা যায়।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001217",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the total cost of 7 chairs is ₹4234230, find the total cost of 43 such chairs?",
+      "as": "7 খন চকীৰ মুঠ মূল্য ₹4234230 হ'লে, এনে 43 খন চকীৰ মুঠ মূল্য নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "689293",
+        "26010270",
+        "14067",
+        "98470"
+      ],
+      "as": [
+        "689293",
+        "26010270",
+        "14067",
+        "98470"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Cost of 7 chairs = ₹4234230, so the cost of 1 chair = 4234230 ÷ 7 = ₹604890. Multiplying by 43 gives the cost of 43 chairs: 604890 × 43 = ₹26010270. Hence, option (b) 26010270 is correct.",
+      "as": "7 খন চকীৰ মূল্য ₹4234230 হ'লে 1 খন চকীৰ মূল্য = 4234230 ÷ 7 = ₹604890। গতিকে 43 খন চকীৰ মুঠ মূল্য হ'ব = 604890 × 43 = ₹26010270। সেয়েহে সঠিক উত্তৰ (b)। এইদৰে ঐকিক পদ্ধতিৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ পোৱা যায়।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001218",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 25 farmers can plough a field in 44 days, how many farmers can plough the same field in 20 days?",
+      "as": "25 জন কৃষকে এখন পথাৰ 44 দিনত হাল বাব পাৰিলে, কিমানজন কৃষকে সেই পথাৰখন 20 দিনত হাল বাব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "11.36",
+        "66",
+        "35",
+        "55"
+      ],
+      "as": [
+        "11.36",
+        "66",
+        "35",
+        "55"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Total work required = 25 × 44 = 1100 farmer-days. To complete the same ploughing work in 20 days, the number of farmers needed is 1100 ÷ 20 = 55. Therefore, option (d) 55 is the correct answer.",
+      "as": "মুঠ কাম = 25 × 44 = 1100 কৃষক-দিন। একেটা কাম 20 দিনত শেষ কৰিবলৈ প্ৰয়োজনীয় কৃষকৰ সংখ্যা হ'ব = 1100 ÷ 20 = 55 জন। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (d) 55। এইদৰে ঐকিক পদ্ধতিৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ পোৱা যায়।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001219",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the total cost of 22 books is ₹22154.22, find the total cost of 58 such books?",
+      "as": "22 খন কিতাপৰ মুঠ মূল্য ₹22154.22 হ'লে, এনে 58 খন কিতাপৰ মুঠ মূল্য নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "17.36",
+        "58406.58",
+        "8403.321",
+        "381.96"
+      ],
+      "as": [
+        "17.36",
+        "58406.58",
+        "8403.321",
+        "381.96"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Cost of 22 books = ₹22154.22, so the cost of 1 book = 22154.22 ÷ 22 = ₹1007.01. Multiplying by 58 gives the cost of 58 books: 1007.01 × 58 = ₹58406.58. Hence, option (b) 58406.58 is correct.",
+      "as": "22 খন কিতাপৰ মূল্য ₹22154.22 হ'লে 1 খন কিতাপৰ মূল্য = 22154.22 ÷ 22 = ₹1007.01। গতিকে 58 খন কিতাপৰ মুঠ মূল্য হ'ব = 1007.01 × 58 = ₹58406.58। সঠিক উত্তৰ (b)। এইদৰে ঐকিক পদ্ধতিৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ পোৱা যায়।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001220",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person covers a distance of 120 km at a speed of 40 km/hr. If he has to cover the same distance in 4 hours, what will be his speed?",
+      "as": "এজন ব্যক্তিয়ে ঘণ্টাত 40 কি.মি. বেগত 120 কি.মি. দূৰত্ব অতিক্ৰম কৰে। যদি তেওঁ সেই একেটা দূৰত্ব 4 ঘণ্টাত অতিক্ৰম কৰিব লাগে, তেন্তে তেওঁৰ বেগ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "30 km/hr",
+        "12 km/hr",
+        "60 km/hr",
+        "40 km/hr"
+      ],
+      "as": [
+        "30 km/hr",
+        "12 km/hr",
+        "60 km/hr",
+        "40 km/hr"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The total distance is 120 km. To cover this 120 km distance in 4 hours, the required speed is Distance ÷ Time = 120 ÷ 4 = 30 km/hr. Therefore, option (a) 30 km/hr is correct.",
+      "as": "মুঠ দূৰত্ব = 120 কি.মি.। এই 120 কি.মি. দূৰত্ব 4 ঘণ্টাত অতিক্ৰম কৰিবলৈ প্ৰয়োজনীয় বেগ হ'ব = দূৰত্ব ÷ সময় = 120 ÷ 4 = 30 km/hr। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (a)। এইদৰে ঐকিক পদ্ধতিৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ পোৱা যায়।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001221",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The distance from one place to another is covered in 3 hours at a speed of 60 km/hr. If the same distance has to be covered in 2 1/2 hours, what will be the speed?",
+      "as": "এখন ঠাইৰ পৰা আন এখন ঠাইলৈ 60 km/hr বেগত 3 ঘণ্টাত যোৱা হয়। যদি সেই একেটা দূৰত্ব 2 1/2 ঘণ্টাত অতিক্ৰম কৰিব লাগে, তেন্তে বেগ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "50 km/h",
+        "72 km/h",
+        "78 km/h",
+        "80 km/h"
+      ],
+      "as": [
+        "50 km/h",
+        "72 km/h",
+        "78 km/h",
+        "80 km/h"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total distance = 60 × 3 = 180 km. To cover 180 km in 2 1/2 hours (2.5 hours), the required speed is 180 ÷ 2.5 = 72 km/h. Hence, option (b) 72 km/h is the correct answer.",
+      "as": "মুঠ দূৰত্ব = 60 × 3 = 180 কি.মি.। এই দূৰত্ব 2 1/2 ঘণ্টা (2.5 ঘণ্টা) ত অতিক্ৰম কৰিবলৈ প্ৰয়োজনীয় বেগ হ'ব = 180 ÷ 2.5 = 72 km/h। গতিকে সঠিক উত্তৰ (b) 72 km/h।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001222",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the total cost of 4 cups is ₹892.68, find the total cost of 30 cups?",
+      "as": "যদি 4 টা কাপৰ মুঠ মূল্য ₹892.68 হয়, তেন্তে 30 টা কাপৰ মুঠ মূল্য নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "6695.1",
+        "119.02",
+        "7.43",
+        "26780.4"
+      ],
+      "as": [
+        "6695.1",
+        "119.02",
+        "7.43",
+        "26780.4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Cost of 4 cups = ₹892.68, so the cost of 1 cup = 892.68 ÷ 4 = ₹223.17. Multiplying by 30 gives the total cost of 30 cups: 223.17 × 30 = ₹6695.1. Thus, option (a) 6695.1 is correct.",
+      "as": "4 টা কাপৰ মূল্য ₹892.68 হ'লে 1 টা কাপৰ মূল্য = 892.68 ÷ 4 = ₹223.17। গতিকে 30 টা কাপৰ মুঠ মূল্য হ'ব = 223.17 × 30 = ₹6695.1। সেয়েহে সঠিক উত্তৰ (a) 6695.1। এইদৰে ঐকিক পদ্ধতিৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ পোৱা যায়।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001223",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "18 workers prepare a canal in 80 days. How many additional workers will be required to prepare the canal in 45 days?",
+      "as": "18 জন শ্ৰমিকে এটা নলা 80 দিনত তৈয়াৰ কৰে। 45 দিনত নলাটো তৈয়াৰ কৰিবলৈ কিমানজন অতিৰিক্ত শ্ৰমিকৰ প্ৰয়োজন হ'ব?"
+    },
+    "options": {
+      "en": [
+        "32",
+        "200",
+        "50",
+        "14"
+      ],
+      "as": [
+        "32",
+        "200",
+        "50",
+        "14"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Total work = 18 × 80 = 1440 worker-days. To finish the canal in 45 days, the total workers needed = 1440 ÷ 45 = 32 workers. Since 18 workers are already there, additional workers needed = 32 - 18 = 14, option (d).",
+      "as": "মুঠ কাম = 18 × 80 = 1440 শ্ৰমিক-দিন। 45 দিনত কাম শেষ কৰিবলৈ মুঠ শ্ৰমিক লাগিব = 1440 ÷ 45 = 32 জন। যিহেতু আগৰে পৰা 18 জন শ্ৰমিক আছে, অতিৰিক্ত শ্ৰমিক লাগিব = 32 - 18 = 14 জন। সঠিক উত্তৰ (d)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001224",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the cost of 15 kg of wheat is ₹300, what will be the cost of 2 quintals of wheat?",
+      "as": "15 kg ঘেঁহুৰ মূল্য ₹300 হ'লে, 2 কুইণ্টল ঘেঁহুৰ মূল্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹40",
+        "₹2250",
+        "₹4000",
+        "₹400"
+      ],
+      "as": [
+        "₹40",
+        "₹2250",
+        "₹4000",
+        "₹400"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Cost of 15 kg of wheat = ₹300, so 1 kg costs 300 ÷ 15 = ₹20. Since 1 quintal = 100 kg, 2 quintals = 200 kg. Therefore, the cost of 200 kg of wheat is 200 × 20 = ₹4000, option (c).",
+      "as": "15 কি.গ্ৰা. ঘেঁহুৰ মূল্য ₹300 হ'লে 1 কি.গ্ৰা. ৰ মূল্য = 300 ÷ 15 = ₹20। যিহেতু 1 কুইণ্টল = 100 কি.গ্ৰা., সেয়েহে 2 কুইণ্টল = 200 কি.গ্ৰা.। গতিকে 200 কি.গ্ৰা. ঘেঁহুৰ মূল্য = 200 × 20 = ₹4000। সঠিক উত্তৰ (c)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001225",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the cost of 1 quintal of wheat is ₹1100, what will be the cost of 12 kg?",
+      "as": "1 কুইণ্টল ঘেঁহুৰ মূল্য ₹1100 হ'লে, 12 কি.গ্ৰা. ঘেঁহুৰ মূল্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "132",
+        "13200",
+        "91.60",
+        "1320"
+      ],
+      "as": [
+        "132",
+        "13200",
+        "91.60",
+        "1320"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "1 quintal = 100 kg, which costs ₹1100. Therefore, the cost of 1 kg of wheat = 1100 ÷ 100 = ₹11. Multiplying by 12 gives the cost of 12 kg: 11 × 12 = ₹132. Hence, option (a) 132 is correct.",
+      "as": "1 কুইণ্টল = 100 কি.গ্ৰা. ঘেঁহুৰ মূল্য ₹1100। গতিকে 1 কি.গ্ৰা. ঘেঁহুৰ মূল্য = 1100 ÷ 100 = ₹11। সেয়েহে 12 কি.গ্ৰা. ঘেঁহুৰ মূল্য হ'ব = 11 × 12 = ₹132। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (a) 132।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001226",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A man buys 3 1/2 kg of milk daily at the rate of ₹15 per kg. What will be his total expenditure on milk in the entire month of February 2020?",
+      "as": "এজন ব্যক্তিয়ে প্ৰতিদিনে ₹15 প্ৰতি কি.গ্ৰা. দৰত 3 1/2 kg গাখীৰ কিনে। ফেব্ৰুৱাৰী 2020 ত গোটেই মাহটো গাখীৰ ল'লে তেওঁৰ কিমান খৰচ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1522.50",
+        "1470",
+        "1627.5",
+        "1575"
+      ],
+      "as": [
+        "1522.50",
+        "1470",
+        "1627.5",
+        "1575"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Daily expenditure = 15 × 3.5 = ₹52.50. Since 2020 was a leap year, February 2020 had 29 days. Multiplying daily expenditure by 29 days gives 52.50 × 29 = ₹1522.50. Therefore, option (a) 1522.50 is correct.",
+      "as": "প্ৰতিদিনৰ খৰচ = 15 × 3.5 = ₹52.50। যিহেতু 2020 এটা অধিবৰ্ষ (leap year), ফেব্ৰুৱাৰী মাহত 29 দিন আছিল। গতিকে 29 দিনৰ মুঠ খৰচ = 52.50 × 29 = ₹1522.50। সঠিক উত্তৰ (a) 1522.50। এইদৰে ঐকিক পদ্ধতিৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ পোৱা যায়।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001227",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A fort has rations for 250 soldiers for 55 days. After 10 days, 25 soldiers leave. For how many days will the remaining ration last?",
+      "as": "এটা দুৰ্গত 250 জন সৈনিকৰ বাবে 55 দিনৰ ৰেচন আছে। 10 দিনৰ পিছত 25 জন সৈনিক গুচি গ'লে বাকী ৰেচন কিমান দিন চলিব?"
+    },
+    "options": {
+      "en": [
+        "50",
+        "40.5",
+        "550",
+        "450"
+      ],
+      "as": [
+        "50",
+        "40.5",
+        "550",
+        "450"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "After 10 days, ration remains for 250 soldiers for 55 - 10 = 45 days, totaling 250 × 45 = 11,250 soldier-days. Since 25 soldiers leave, 250 - 25 = 225 soldiers remain. Thus, the remaining ration lasts 11,250 ÷ 225 = 50 days, option (a).",
+      "as": "10 দিনৰ পিছত 250 জন সৈনিকৰ বাবে 55 - 10 = 45 দিনৰ ৰেচন বাকী থাকে। 25 জন গুচি গ'লে বাকী সৈনিক = 250 - 25 = 225 জন। গতিকে বাকী ৰেচন চলিব = (250 × 45) ÷ 225 = 50 দিন। সঠিক উত্তৰ (a) 50।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001228",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Sita types 240 letters in 1/3 hour. How many letters will she type in 6 minutes?",
+      "as": "সীতাই 1/3 ঘণ্টাত 240 টা আখৰ টাইপ কৰে। তেওঁ 6 মিনিটত কিমানটা আখৰ টাইপ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "72",
+        "480",
+        "120",
+        "96"
+      ],
+      "as": [
+        "72",
+        "480",
+        "120",
+        "96"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "1/3 hour equals 60 ÷ 3 = 20 minutes. Sita types 240 letters in 20 minutes, which means her typing speed is 240 ÷ 20 = 12 letters per minute. In 6 minutes, she will type 12 × 6 = 72 letters, option (a).",
+      "as": "1/3 ঘণ্টা = 60 ÷ 3 = 20 মিনিট। সীতাই 20 মিনিটত 240 টা আখৰ টাইপ কৰে, অৰ্থাৎ 1 মিনিটত টাইপ কৰে 240 ÷ 20 = 12 টা আখৰ। গতিকে 6 মিনিটত টাইপ কৰিব = 12 × 6 = 72 টা আখৰ। সঠিক উত্তৰ (a)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001229",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "2640 balls are made in 24 hours in a factory. How many balls will be made in 6 hours at the same rate in the factory?",
+      "as": "এটা কাৰখানাত 24 ঘণ্টাত 2640 টা বল তৈয়াৰ হয়। একে হাৰত কাৰখানাটোত 6 ঘণ্টাত কিমানটা বল তৈয়াৰ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "10560",
+        "880",
+        "660",
+        "440"
+      ],
+      "as": [
+        "10560",
+        "880",
+        "660",
+        "440"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Number of balls made in 24 hours = 2640. So, the number of balls made in 1 hour = 2640 ÷ 24 = 110. At the same rate, in 6 hours the factory will make 110 × 6 = 660 balls. Hence, option (c) 660 is correct.",
+      "as": "24 ঘণ্টাত 2640 টা বল তৈয়াৰ হয়, গতিকে 1 ঘণ্টাত তৈয়াৰ হয় = 2640 ÷ 24 = 110 টা বল। সেয়েহে একে হাৰত 6 ঘণ্টাত তৈয়াৰ হ'ব = 110 × 6 = 660 টা বল। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (c) 660।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001230",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of 4/11 part of a property is ₹18000. What will be the value of the entire property?",
+      "as": "কোনো ভূ-সম্পত্তিৰ 4/11 অংশৰ মূল্য ₹18000। সম্পূৰ্ণ সম্পত্তিটোৰ মূল্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6545.45",
+        "72000",
+        "4500",
+        "49500"
+      ],
+      "as": [
+        "6545.45",
+        "72000",
+        "4500",
+        "49500"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Given that 4/11 of the total property value is ₹18000, the total value is found by multiplying 18000 by 11/4: 18000 × (11/4) = 4500 × 11 = ₹49500. Therefore, option (d) 49500 is the correct answer.",
+      "as": "দিয়া আছে সম্পত্তিটোৰ 4/11 অংশৰ মূল্য = ₹18000। গতিকে সম্পূৰ্ণ সম্পত্তি (1 অংশ) ৰ মূল্য হ'ব = 18000 × (11/4) = 4500 × 11 = ₹49500। সেয়েহে সঠিক উত্তৰ হৈছে বিকল্প (d) 49500। এইদৰে ঐকিক পদ্ধতিৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ পোৱা যায়।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001231",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The weight of some mangoes is 2 kg 600 g and the weight of some apples is 1 kg 450 g. By how much is the weight of mangoes greater than that of apples?",
+      "as": "কিছুমান আমৰ ওজন 2 কি.গ্ৰা. 600 গ্ৰাম আৰু কিছুমান আপেলৰ ওজন 1 কি.গ্ৰা. 450 গ্ৰাম। আমৰ ওজন আপেলৰ ওজনতকৈ কিমান বেছি?"
+    },
+    "options": {
+      "en": [
+        "1 kg 200 g",
+        "150 g",
+        "4 kg 50 g",
+        "1 kg 150 g"
+      ],
+      "as": [
+        "1 কি.গ্ৰা. 200 গ্ৰাম",
+        "150 গ্ৰাম",
+        "4 কি.গ্ৰা. 50 গ্ৰাম",
+        "1 কি.গ্ৰা. 150 গ্ৰাম"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Convert both weights into grams: mangoes = 2600 g and apples = 1450 g. Subtracting the weight of apples from mangoes gives 2600 - 1450 = 1150 g, which equals 1 kg 150 g. Hence, option (d) is correct.",
+      "as": "আমৰ ওজন = 2600 গ্ৰাম আৰু আপেলৰ ওজন = 1450 গ্ৰাম। পাৰ্থক্য = 2600 - 1450 = 1150 গ্ৰাম, অৰ্থাৎ 1 কি.গ্ৰা. 150 গ্ৰাম। গতিকে আমৰ ওজন 1 কি.গ্ৰা. 150 গ্ৰাম বেছি, সঠিক উত্তৰ (d)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001232",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There are 239 toys in a shop. 70 more toys were brought in. Out of them, 152 were sold. The number of remaining toys was:?",
+      "as": "এখন দোকানত 239 টা পুতলা আছে। আন 70 টা পুতলা অনা হ'ল। তাৰে 152 টা বিক্ৰী হ'ল। বাকী থকা পুতলাৰ সংখ্যা আছিল:?"
+    },
+    "options": {
+      "en": [
+        "29 + 70 + 152",
+        "239 - 70 + 152",
+        "239 + 70 - 152",
+        "239 - 70 - 152"
+      ],
+      "as": [
+        "29 + 70 + 152",
+        "239 - 70 + 152",
+        "239 + 70 - 152",
+        "239 - 70 - 152"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Initially there were 239 toys. Bringing in 70 more toys adds 70, making the total 239 + 70. Selling 152 toys subtracts 152 from this total, leaving 239 + 70 - 152 toys. Thus, option (c) is correct.",
+      "as": "আৰম্ভণিতে 239 টা পুতলা আছিল। আন 70 টা অনাৰ ফলত মুঠ পুতলা হ'ল 239 + 70। তাৰে 152 টা বিক্ৰী হোৱাৰ পিছত বাকী থকা পুতলাৰ সংখ্যা হ'ব 239 + 70 - 152। গতিকে সঠিক উত্তৰ (c)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001233",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The cost of one pencil is ₹2 1/2. Amit buys one and a half dozen pencils and gives a ₹100 note to the shopkeeper. How much money will he get back?",
+      "as": "এটা পেঞ্চিলৰ মূল্য ₹2 1/2। অমিতাই ডেৰ ডৰ্জন পেঞ্চিল কিনে আৰু দোকানীজনক ₹100 ৰ এখন নোট দিয়ে। তেওঁ কিমান টকা ঘূৰাই পাব?"
+    },
+    "options": {
+      "en": [
+        "₹45",
+        "₹65",
+        "₹30",
+        "₹55"
+      ],
+      "as": [
+        "₹45",
+        "₹65",
+        "₹30",
+        "₹55"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "One and a half dozen pencils = 12 + 6 = 18 pencils. Cost of 1 pencil = ₹2.50, so total cost of 18 pencils = 18 × 2.50 = ₹45. Out of a ₹100 note, Amit will get back 100 - 45 = ₹55, option (d).",
+      "as": "ডেৰ ডৰ্জন পেঞ্চিল = 12 + 6 = 18 টা। এটা পেঞ্চিলৰ মূল্য ₹2.50 হ'লে 18 টা পেঞ্চিলৰ মূল্য = 18 × 2.50 = ₹45। গতিকে ₹100 ৰ নোটৰ পৰা ঘূৰাই পাবলগীয়া ধন = 100 - 45 = ₹55। সঠিক উত্তৰ (d)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001234",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The cost of one orange is two and a half rupees. What will be the cost of three and a half dozen oranges?",
+      "as": "এটা কমলাৰ মূল্য আঢ়ৈ টকা। চাৰে তিনি ডৰ্জন কমলাৰ মূল্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹112",
+        "₹120",
+        "₹90",
+        "₹105"
+      ],
+      "as": [
+        "₹112",
+        "₹120",
+        "₹90",
+        "₹105"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 1 dozen = 12 items, three and a half dozen oranges = 3.5 × 12 = 42 oranges. The cost of 1 orange is ₹2.50, so the total cost of 42 oranges is 42 × 2.50 = ₹105. Hence, option (d) ₹105 is correct.",
+      "as": "1 ডৰ্জন = 12 টা, গতিকে চাৰে তিনি ডৰ্জন (3.5 ডৰ্জন) কমলা = 3.5 × 12 = 42 টা। এটা কমলাৰ মূল্য ₹2.50 হ'লে 42 টা কমলাৰ মূল্য = 42 × 2.50 = ₹105। গতিকে সঠিক উত্তৰ (d) ₹105।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001235",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A chocolate has 12 equal pieces. Manju gave one-fourth of it to Anju, one-third of it to Sujata, and one-sixth of it to Fiza. The number of pieces of chocolate left with Manju is:?",
+      "as": "এটা চকলেটৰ 12 টা সমান টুকুৰা আছে। মঞ্জুৱে ইয়াৰ এক-চতুৰ্থাংশ অঞ্জুক, এক-তৃতীয়াংশ সুজাতাক আৰু এক-ষষ্ঠাংশ ফিজাক দিলে। মঞ্জুৰ ওচৰত বাকী থকা চকলেটৰ টুকুৰাৰ সংখ্যা হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "as": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total pieces = 12. Pieces given to Anju = 12 × 1/4 = 3; to Sujata = 12 × 1/3 = 4; to Fiza = 12 × 1/6 = 2. Total pieces given away = 3 + 4 + 2 = 9. Pieces left with Manju = 12 - 9 = 3, option (a).",
+      "as": "অঞ্জুক দিয়া অংশ = 12 × 1/4 = 3, সুজাতাক দিয়া = 12 × 1/3 = 4, আৰু ফিজাক দিয়া = 12 × 1/6 = 2। মুঠ দিয়া হ'ল 3 + 4 + 2 = 9 টা। গতিকে মঞ্জুৰ ওচৰত বাকী থাকিল 12 - 9 = 3 টা। সঠিক উত্তৰ (a)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001236",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Kajol reads 1/3 part of a book in one hour. She reads the book for 2 1/5 hours. How much part of this book is left to be read?",
+      "as": "কাজলে এঘণ্টাত এখন কিতাপৰ 1/3 অংশ পঢ়ে। তেওঁ কিতাপখন 2 1/5 ঘণ্টা পঢ়ে। এই কিতাপখনৰ কিমান অংশ পঢ়িবলৈ বাকী থাকে?"
+    },
+    "options": {
+      "en": [
+        "1/3",
+        "1/5",
+        "4/15",
+        "7/15"
+      ],
+      "as": [
+        "1/3",
+        "1/5",
+        "4/15",
+        "7/15"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In 1 hour, Kajol reads 1/3 of the book. In 2 1/5 = 11/5 hours, she reads (11/5) × (1/3) = 11/15 part of the book. Subtracting this from the whole book (1) gives 1 - 11/15 = 4/15 left to be read, option (c).",
+      "as": "কাজলে 1 ঘণ্টাত পঢ়ে 1/3 অংশ। গতিকে 2 1/5 = 11/5 ঘণ্টাত পঢ়িব (11/5) × (1/3) = 11/15 অংশ। সেয়েহে পঢ়িবলৈ বাকী থকা অংশ = 1 - 11/15 = 4/15। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (c) 4/15।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001237",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person travelled two-fifths of his journey by train, one-third by bus, one-fourth by car, and the remaining 3 km on foot. What is the total distance of his journey?",
+      "as": "এজন ব্যক্তিয়ে তেওঁৰ যাত্ৰাৰ দুই-পঞ্চমাংশ ৰে'লেৰে, এক-তৃতীয়াংশ বাছেৰে, এক-চতুৰ্থাংশ গাড়ীৰে আৰু বাকী 3 কি.মি. খোজকাঢ়ি অতিক্ৰম কৰিলে। তেওঁৰ যাত্ৰাৰ মুঠ দূৰত্ব কিমান?"
+    },
+    "options": {
+      "en": [
+        "118 km",
+        "108 km",
+        "180 km",
+        "80 km"
+      ],
+      "as": [
+        "118 কি.মি.",
+        "108 কি.মি.",
+        "180 কি.মি.",
+        "80 কি.মি."
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Fraction travelled by train, bus, and car = 2/5 + 1/3 + 1/4 = (24 + 20 + 15)/60 = 59/60. Remaining fraction travelled on foot = 1 - 59/60 = 1/60 of the total distance x. Since x/60 = 3 km, total distance x = 3 × 60 = 180 km, option (c).",
+      "as": "ৰে'ল, বাছ আৰু গাড়ীৰে যোৱা মুঠ অংশ = 2/5 + 1/3 + 1/4 = 59/60। বাকী খোজকাঢ়ি যোৱা অংশ = 1 - 59/60 = 1/60। যদি মুঠ দূৰত্ব x হয়, তেন্তে x/60 = 3 ⇒ x = 180 কি.মি.। সঠিক উত্তৰ (c)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001238",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "750 ml of juice is filled in a bottle and 6 such bottles are packed in one carton. The number of cartons required for 450 litres of juice is:?",
+      "as": "এটা বটলত 750 মি.লি. ৰস ভৰোৱা হয় আৰু এনে 6 টা বটল এটা কাৰ্টনত পেক কৰা হয়। 450 লিটাৰ ৰসৰ বাবে প্ৰয়োজনীয় কাৰ্টনৰ সংখ্যা হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "100",
+        "75",
+        "80",
+        "90"
+      ],
+      "as": [
+        "100",
+        "75",
+        "80",
+        "90"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "One carton holds 6 × 750 ml = 4,500 ml = 4.5 litres of juice. To pack 450 litres of juice, the number of cartons required is 450 ÷ 4.5 = 100 cartons. Therefore, option (a) 100 is correct.",
+      "as": "এটা কাৰ্টনত থকা ৰসৰ পৰিমাণ = 6 × 750 মি.লি. = 4500 মি.লি. = 4.5 লিটাৰ। গতিকে 450 লিটাৰ ৰসৰ বাবে প্ৰয়োজনীয় কাৰ্টনৰ সংখ্যা = 450 ÷ 4.5 = 100 টা। সঠিক উত্তৰ (a) 100।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001239",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On drying a fresh fish, its weight becomes 1/3. Sunita buys 1500 kg of fresh fish at ₹25 per kg, dries them, and sells them at ₹80 per kg. In this way she earns:?",
+      "as": "সতেজ মাছ শুকুৱালে তাৰ ওজন 1/3 অংশ হয়। সুনীতাই প্ৰতি কি.গ্ৰা. ₹25 দৰত 1500 কি.গ্ৰা. সতেজ মাছ কিনি শুকুৱাই প্ৰতি কি.গ্ৰা. ₹80 দৰত বিক্ৰী কৰে। এইদৰে তেওঁ উপাৰ্জন কৰে:?"
+    },
+    "options": {
+      "en": [
+        "₹3500",
+        "₹2500",
+        "₹2700",
+        "₹3000"
+      ],
+      "as": [
+        "₹3500",
+        "₹2500",
+        "₹2700",
+        "₹3000"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Cost price of 1500 kg fresh fish = 1500 × 25 = ₹37,500. After drying, the weight becomes 1500 × (1/3) = 500 kg. Selling price at ₹80/kg = 500 × 80 = ₹40,000. Profit earned = 40,000 - 37,500 = ₹2,500, option (b).",
+      "as": "1500 কি.গ্ৰা. মাছৰ ক্ৰয় মূল্য = 1500 × 25 = ₹37,500। শুকুৱাৰ পিছত মাছৰ ওজন হ'ব 1500 ÷ 3 = 500 কি.গ্ৰা.। বিক্ৰী মূল্য = 500 × 80 = ₹40,000। গতিকে লাভ = 40,000 - 37,500 = ₹2,500। সঠিক উত্তৰ (b)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001240",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Renu ate one-fourth part of a pizza. The remaining pizza was distributed equally among 12 children. What part of the pizza did each child get?",
+      "as": "এটা পিজ্জাৰ এক-চতুৰ্থাংশ ৰেনুৱে খালে। বাকী থকা পিজ্জাখিনি 12 টা শিশুৰ মাজত সমানে ভগাই দিয়া হ'ল। ইয়াৰে প্ৰতিটো শিশুৱে পিজ্জাৰ কিমান অংশ পালে?"
+    },
+    "options": {
+      "en": [
+        "1/16",
+        "1/32",
+        "3/16",
+        "1/8"
+      ],
+      "as": [
+        "1/16",
+        "1/32",
+        "3/16",
+        "1/8"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "After Renu ate 1/4 of the pizza, the remaining portion is 1 - 1/4 = 3/4. Distributing this 3/4 equally among 12 children gives each child (3/4) ÷ 12 = 3 / (4 × 12) = 3/48 = 1/16 of the pizza, option (a).",
+      "as": "ৰেনুৱে 1/4 অংশ খোৱাৰ পিছত বাকী থকা পিজ্জা = 1 - 1/4 = 3/4 অংশ। এই 3/4 অংশ 12 টা শিশুৰ মাজত সমানে ভাগ কৰিলে প্ৰত্যেকে পাব = (3/4) ÷ 12 = 3/48 = 1/16 অংশ। সঠিক উত্তৰ (a)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001241",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The cost of one orange is ₹5.50 and the cost of one kilogram of apples is ₹80. What is the total cost of one and a half dozen oranges and one and three-fourths kilogram of apples?",
+      "as": "এটা কমলাৰ মূল্য ₹5.50 আৰু এক কি.গ্ৰা. আপেলৰ মূল্য ₹80। ডেৰ ডৰ্জন কমলা আৰু এক আৰু তিনি-চতুৰ্থাংশ কি.গ্ৰা. আপেলৰ মুঠ মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹219",
+        "₹229",
+        "₹239",
+        "₹209"
+      ],
+      "as": [
+        "₹219",
+        "₹229",
+        "₹239",
+        "₹209"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "One and a half dozen oranges = 18 oranges, costing 18 × 5.50 = ₹99. One and three-fourths kg of apples = 7/4 kg = 1.75 kg, costing 1.75 × 80 = ₹140. Total cost = 99 + 140 = ₹239, option (c).",
+      "as": "ডেৰ ডৰ্জন কমলা = 18 টা, যাৰ মূল্য = 18 × 5.50 = ₹99। আকৌ 1 3/4 কি.গ্ৰা. = 7/4 কি.গ্ৰা. আপেলৰ মূল্য = (7/4) × 80 = ₹140। গতিকে মুঠ মূল্য = 99 + 140 = ₹239। সঠিক উত্তৰ (c)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001242",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The weight of some bananas is 2 kg 365 g and the weight of some apples is 3 kg 10 g. By how much is the weight of bananas less than that of apples?",
+      "as": "কিছুমান কলৰ ওজন 2 কি.গ্ৰা. 365 গ্ৰাম আৰু কিছুমান আপেলৰ ওজন 3 কি.গ্ৰা. 10 গ্ৰাম। কলৰ ওজন আপেলৰ ওজনতকৈ কিমান কম?"
+    },
+    "options": {
+      "en": [
+        "1 kg 645 g",
+        "645 g",
+        "1 kg 735 g",
+        "735 g"
+      ],
+      "as": [
+        "1 কি.গ্ৰা. 645 গ্ৰাম",
+        "645 গ্ৰাম",
+        "1 কি.গ্ৰা. 735 গ্ৰাম",
+        "735 গ্ৰাম"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert both weights to grams: bananas = 2 kg 365 g = 2365 g, and apples = 3 kg 10 g = 3010 g. The difference is 3010 - 2365 = 645 g. Hence, option (b) 645 g is correct.",
+      "as": "কলৰ মুঠ ওজন = 2000 + 365 = 2365 গ্ৰাম। আপেলৰ মুঠ ওজন = 3000 + 10 = 3010 গ্ৰাম। পাৰ্থক্য = 3010 - 2365 = 645 গ্ৰাম। গতিকে কলৰ ওজন 645 গ্ৰাম কম, সঠিক উত্তৰ (b)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001243",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Rajeev read 3/8 part of a book on one day and 4/5 part of the remaining book on the second day. Now 30 pages of the book are left. How many total pages were there in the book?",
+      "as": "ৰাজীৱে এদিন কিতাপ এখনৰ 3/8 অংশ পঢ়িলে, বাকী থকা কিতাপখনৰ 4/5 অংশ দ্বিতীয় দিনা পঢ়িলে। এতিয়া কিতাপখনৰ 30 টা পৃষ্ঠা বাকী থাকিল। কিতাপখনত মুঠ কিমান পৃষ্ঠা আছিল?"
+    },
+    "options": {
+      "en": [
+        "360",
+        "120",
+        "240",
+        "380"
+      ],
+      "as": [
+        "360",
+        "120",
+        "240",
+        "380"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let total pages be x. After reading 3/8 on day 1, remaining pages = 5/8 x. On day 2, he reads 4/5 of the remaining, leaving 1/5 of (5/8 x) = x/8 pages unread. Given x/8 = 30, we get x = 240 pages, option (c).",
+      "as": "ধৰা হ'ল মুঠ পৃষ্ঠা = x। প্ৰথম দিনা 3/8 অংশ পঢ়াৰ পিছত বাকী = 5/8 x। দ্বিতীয় দিনা ইয়াৰ 4/5 অংশ পঢ়িলে বাকী থাকিব (5/8 x) × (1/5) = x/8 পৃষ্ঠা। প্ৰশ্ন অনুসৰি x/8 = 30 ⇒ x = 240 পৃষ্ঠা। সঠিক উত্তৰ (c)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001244",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A water tank is 11 m long, 10 m wide, and 9 m high. Water is filled in it up to a height of 6 m. What part of the tank is empty?",
+      "as": "এটা পানীৰ টেংকি 11 মিটাৰ দীঘল, 10 মিটাৰ বহল আৰু 9 মিটাৰ ওখ। ইয়াত 6 মিটাৰ উচ্চতালৈকে পানী ভৰোৱা হৈছে। টেংকিটোৰ কিমান অংশ খালী?"
+    },
+    "options": {
+      "en": [
+        "1/4",
+        "1/3",
+        "1/6",
+        "2/3"
+      ],
+      "as": [
+        "1/4",
+        "1/3",
+        "1/6",
+        "2/3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total volume of the tank = 11 × 10 × 9 = 990 m³. Volume filled with water = 11 × 10 × 6 = 660 m³. Empty volume = 990 - 660 = 330 m³. Thus, the empty fraction of the tank is 330 / 990 = 1/3, option (b).",
+      "as": "টেংকিটোৰ মুঠ আয়তন = 11 × 10 × 9 = 990 ঘন মিটাৰ। পানী থকা অংশ = 11 × 10 × 6 = 660 ঘন মিটাৰ। খালী অংশ = 990 - 660 = 330 ঘন মিটাৰ। গতিকে খালী ভাগ = 330/990 = 1/3। সঠিক উত্তৰ (b)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001245",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ravi has three dozen chocolates. He gave one-third of them to his neighbour, one-sixth to Rehana, and one-fourth to his sister. How many chocolates are left with him now?",
+      "as": "ৰবিৰ ওচৰত তিনি ডৰ্জন চকলেট আছে। তেওঁ ইয়াৰ এক-তৃতীয়াংশ ওচৰ-চুবুৰীয়াক, এক-ষষ্ঠাংশ ৰেহানাক আৰু এক-চতুৰ্থাংশ নিজৰ ভনীয়েকক দিলে। এতিয়া তেওঁৰ ওচৰত কিমানটা চকলেট বাকী আছে?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "10",
+        "6",
+        "8"
+      ],
+      "as": [
+        "9",
+        "10",
+        "6",
+        "8"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Three dozen chocolates = 3 × 12 = 36 chocolates. Chocolates given to neighbour = 36/3 = 12; to Rehana = 36/6 = 6; to sister = 36/4 = 9. Total given = 12 + 6 + 9 = 27. Chocolates left = 36 - 27 = 9, option (a).",
+      "as": "তিনি ডৰ্জন চকলেট = 3 × 12 = 36 টা। ওচৰ-চুবুৰীয়াক দিয়া = 36/3 = 12 টা, ৰেহানাক দিয়া = 36/6 = 6 টা, ভনীয়েকক দিয়া = 36/4 = 9 টা। মুঠ দিয়া হ'ল 12 + 6 + 9 = 27 টা। বাকী থাকিল 36 - 27 = 9 টা। সঠিক উত্তৰ (a)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001246",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Sonu has five dozen toffees. He gave 1/3 of these to Amita, 2/5 to Anil, and 1/12 to Hamida. What is the number of toffees left with Sonu?",
+      "as": "চনুৰ ওচৰত পাঁচ ডৰ্জন টফি আছে। তেওঁ ইয়াৰ 1/3 অংশ অমিতাক, 2/5 অংশ অনিলক আৰু 1/12 অংশ হামিদাক দিলে। চনুৰ ওচৰত বাকী থকা টফিৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "11",
+        "5",
+        "7"
+      ],
+      "as": [
+        "9",
+        "11",
+        "5",
+        "7"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Five dozen toffees = 5 × 12 = 60 toffees. Toffees given to Amita = 60 × 1/3 = 20; to Anil = 60 × 2/5 = 24; to Hamida = 60 × 1/12 = 5. Total given = 20 + 24 + 5 = 49. Remaining toffees = 60 - 49 = 11, option (b).",
+      "as": "পাঁচ ডৰ্জন টফি = 5 × 12 = 60 টা। অমিতাক দিয়া = 60 × 1/3 = 20 টা, অনিলক দিয়া = 60 × 2/5 = 24 টা, হামিদাক দিয়া = 60 × 1/12 = 5 টা। মুঠ দিয়া হ'ল 20 + 24 + 5 = 49 টা। বাকী টফি = 60 - 49 = 11 টা। সঠিক উত্তৰ (b)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001247",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Seema reads 1/5 part of a book in one hour. If she goes to sleep after reading the book for 2 1/3 hours, what part of the book is left to be read?",
+      "as": "সীমাই এঘণ্টাত এখন কিতাপৰ 1/5 অংশ পঢ়ে। যদি তেওঁ কিতাপখন 2 1/3 ঘণ্টা পঢ়ি শুই পৰে, তেন্তে কিতাপখনৰ কিমান অংশ পঢ়িবলৈ বাকী থাকে?"
+    },
+    "options": {
+      "en": [
+        "8/15",
+        "7/15",
+        "3/7",
+        "1/5"
+      ],
+      "as": [
+        "8/15",
+        "7/15",
+        "3/7",
+        "1/5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In 1 hour, Seema reads 1/5 of the book. In 2 1/3 = 7/3 hours, she reads (7/3) × (1/5) = 7/15 part of the book. Therefore, the remaining unread part of the book is 1 - 7/15 = 8/15, option (a).",
+      "as": "সীমাই 1 ঘণ্টাত পঢ়ে 1/5 অংশ। গতিকে 2 1/3 = 7/3 ঘণ্টাত পঢ়িব (7/3) × (1/5) = 7/15 অংশ। সেয়েহে পঢ়িবলৈ বাকী থকা অংশ = 1 - 7/15 = 8/15। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (a) 8/15।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001248",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "4/7 part of a pole is stuck in mud. When 1/3 part of the stuck portion is pulled out, it is found that an 8 m length of the pole is still in the mud. What will be the total length of the pole?",
+      "as": "এটা খুঁটাৰ 4/7 অংশ বোকাৰ ভিতৰত পোত খাই আছে। যেতিয়া পোত খাই থকা অংশৰ 1/3 অংশ বাহিৰলৈ টানি উলিওৱা হয়, তেতিয়া পোৱা যায় যে খুঁটাটোৰ 8 মিটাৰ এতিয়াও বোকাত আছে। খুঁটাটোৰ মুঠ দৈৰ্ঘ্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "21 m",
+        "25 m",
+        "30 m",
+        "12 m"
+      ],
+      "as": [
+        "21 মি.",
+        "25 মি.",
+        "30 মি.",
+        "12 মি."
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the total length of the pole be x m. Stuck part = (4/7)x. After pulling out 1/3 of this stuck part, 2/3 of it remains in the mud: (4/7)x × (2/3) = (8/21)x. Given (8/21)x = 8, we get x = 21 m, option (a).",
+      "as": "ধৰা হ'ল খুঁটাৰ মুঠ দৈৰ্ঘ্য = x মি.। বোকাত থকা অংশ = 4x/7। ইয়াৰ 1/3 অংশ উলিয়ালে বোকাত বাকী থাকিব (4x/7) × (2/3) = 8x/21। প্ৰশ্ন অনুসৰি 8x/21 = 8 ⇒ x = 21 মি.। গতিকে সঠিক উত্তৰ (a)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001249",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B can do a piece of work in 12 days. B and C can do the same work in 15 days, and C and A can do the same work in 20 days. In how many days will A alone complete the same work?",
+      "as": "A আৰু B এ এটা কাম 12 দিনত কৰিব পাৰে। B আৰু C এ সেই কামটো 15 দিনত আৰু C আৰু A এ সেই কামটো 20 দিনত কৰিব পাৰে। A ই অকলে সেই কামটো কিমান দিনত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "10 days",
+        "20 days",
+        "30 days",
+        "40 days"
+      ],
+      "as": [
+        "10 দিন",
+        "20 দিন",
+        "30 দিন",
+        "40 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "One-day work: A + B = 1/12, B + C = 1/15, C + A = 1/20. Adding all three gives 2(A + B + C) = 1/12 + 1/15 + 1/20 = 12/60 = 1/5, so A + B + C = 1/10. Subtracting (B + C) gives A = 1/10 - 1/15 = 1/30. Thus, A alone takes 30 days, option (c).",
+      "as": "এদিনৰ কাম: A+B = 1/12, B+C = 1/15, C+A = 1/20। তিনিওটা যোগ কৰিলে 2(A+B+C) = 1/12 + 1/15 + 1/20 = 1/5, অৰ্থাৎ A+B+C = 1/10। এতিয়া A = (A+B+C) - (B+C) = 1/10 - 1/15 = 1/30। গতিকে A ই অকলে 30 দিনত কামটো কৰিব। সঠিক উত্তৰ (c)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001250",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "40 persons eat 200 kg of rice in 30 days. In how many days will 30 persons eat 500 kg of rice?",
+      "as": "40 জন ব্যক্তিয়ে 30 দিনত 200 কি.গ্ৰা. চাউল খায়। কিমান দিনত 30 জন ব্যক্তিয়ে 500 কি.গ্ৰা. চাউল খাব?"
+    },
+    "options": {
+      "en": [
+        "90",
+        "120",
+        "80",
+        "100"
+      ],
+      "as": [
+        "90",
+        "120",
+        "80",
+        "100"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the chain-rule formula (M₁ × D₁) / W₁ = (M₂ × D₂) / W₂: (40 × 30) / 200 = (30 × D₂) / 500. Simplifying the left side gives 6 = (30 × D₂) / 500, so D₂ = (6 × 500) / 30 = 100 days. Hence, option (d) 100 is correct.",
+      "as": "সূত্ৰ অনুসৰি (M₁ × D₁)/W₁ = (M₂ × D₂)/W₂ ⇒ (40 × 30)/200 = (30 × D₂)/500। সৰল কৰিলে 6 = 30 × D₂ / 500, অৰ্থাৎ D₂ = (6 × 500)/30 = 100 দিন। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (d) 100।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001251",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the cost of 3 pens, 2 pencils, and 4 erasers is ₹92, and the cost of 8 pencils and 16 erasers is ₹68, then what is the cost of 24 pens?",
+      "as": "যদি 3 টা কলম, 2 টা পেঞ্চিল আৰু 4 ডাল ৰবৰৰ মূল্য ₹92 হয় আৰু 8 টা পেঞ্চিল আৰু 16 ডাল ৰবৰৰ মূল্য ₹68 হয়, তেন্তে 24 টা কলমৰ মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹675",
+        "₹625",
+        "₹500",
+        "₹600"
+      ],
+      "as": [
+        "₹675",
+        "₹625",
+        "₹500",
+        "₹600"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Given: 3 Pens + 2 Pencils + 4 Erasers = 92, and 8 Pencils + 16 Erasers = 68. Multiply the first equation by 4: 12 Pens + 8 Pencils + 16 Erasers = 368. Subtract the second equation to get 12 Pens = 368 - 68 = 300. Therefore, 24 Pens = 2 × 300 = ₹600, option (d).",
+      "as": "দিয়া আছে: 3 কলম + 2 পেঞ্চিল + 4 ৰবৰ = 92, আৰু 8 পেঞ্চিল + 16 ৰবৰ = 68। প্ৰথম সমীকৰণটোক 4 ৰে পূৰণ কৰি দ্বিতীয়টো বিয়োগ কৰিলে 12 কলম = 368 - 68 = 300 হয়। গতিকে 24 টা কলমৰ মূল্য = 300 × 2 = ₹600। সঠিক উত্তৰ (d)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001252",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many packets of 1/16 kg sugar can be made from 3 1/4 kg of sugar?",
+      "as": "3 1/4 কি.গ্ৰা. চেনিৰ পৰা 1/16 কি.গ্ৰা. চেনিৰ কিমানটা পেকেট বনাব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "64",
+        "52",
+        "48",
+        "12"
+      ],
+      "as": [
+        "64",
+        "52",
+        "48",
+        "12"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total quantity of sugar = 3 1/4 kg = 13/4 kg. Weight of 1 packet = 1/16 kg. Dividing total sugar by the weight of one packet gives (13/4) ÷ (1/16) = (13/4) × 16 = 13 × 4 = 52 packets. Hence, option (b) 52 is correct.",
+      "as": "মুঠ চেনিৰ পৰিমাণ = 3 1/4 কি.গ্ৰা. = 13/4 কি.গ্ৰা.। 1 টা পেকেটৰ ওজন = 1/16 কি.গ্ৰা.। গতিকে পেকেটৰ সংখ্যা হ'ব = (13/4) ÷ (1/16) = (13/4) × 16 = 52 টা। সঠিক উত্তৰ (b) 52।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001253",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following has a higher cost?\nI. 200 packets at ₹250 per packet\nII. 20 dozens of an item at ₹250 each item?",
+      "as": "তলৰ কোনটোৰ খৰচ বেছি?\nI. প্ৰতি পেকেট ₹250 দৰত 200 পেকেট\nII. প্ৰতিটো বস্তু ₹250 দৰত 20 ডৰ্জন বস্তু?"
+    },
+    "options": {
+      "en": [
+        "Cannot be calculated.",
+        "Only I",
+        "Only II",
+        "Both I and II are equal"
+      ],
+      "as": [
+        "গণনা কৰিব নোৱাৰি।",
+        "কেৱল I",
+        "কেৱল II",
+        "I আৰু II দুয়োটা সমান"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Cost of I = 200 × 250 = ₹50,000. For II, 20 dozens = 20 × 12 = 240 items, so Cost of II = 240 × 250 = ₹60,000. Clearly, ₹60,000 > ₹50,000, so II has a higher cost. Therefore, option (c) Only II is correct.",
+      "as": "I ৰ মুঠ খৰচ = 200 × 250 = ₹50,000। আকৌ II ত 20 ডৰ্জন = 20 × 12 = 240 টা বস্তু, গতিকে মুঠ খৰচ = 240 × 250 = ₹60,000। স্পষ্টভাৱে II ৰ খৰচ বেছি। সেয়েহে সঠিক উত্তৰ (c) কেৱল II।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001254",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B complete a work in 10 days. B and C complete the same work in 15 days. C and A complete the same work in 20 days. In how many days will C alone complete the same work?",
+      "as": "A আৰু B এ এটা কাম 10 দিনত সম্পূৰ্ণ কৰে। B আৰু C এ সেই কামটো 15 দিনত সম্পূৰ্ণ কৰে। C আৰু A এ সেই কামটো 20 দিনত সম্পূৰ্ণ কৰে। C এ অকলে সেই কামটো কিমান দিনত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "120 days",
+        "118 days",
+        "115 days",
+        "110 days"
+      ],
+      "as": [
+        "120 দিন",
+        "118 দিন",
+        "115 দিন",
+        "110 দিন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "One-day work: A + B = 1/10, B + C = 1/15, C + A = 1/20. Adding all three gives 2(A + B + C) = 1/10 + 1/15 + 1/20 = 13/60, so A + B + C = 13/120. Subtracting (A + B) gives C = 13/120 - 1/10 = 1/120. Thus, C alone takes 120 days, option (a).",
+      "as": "এদিনৰ কাম: A+B = 1/10, B+C = 1/15, C+A = 1/20। যোগ কৰিলে 2(A+B+C) = 13/60 ⇒ A+B+C = 13/120। এতিয়া C = (A+B+C) - (A+B) = 13/120 - 1/10 = 1/120। গতিকে C এ অকলে 120 দিনত কামটো কৰিব। সঠিক উত্তৰ (a)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001255",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "36 men build a 140 m long wall in 21 days. In how many days will 15 men build a similar 50 m long wall?",
+      "as": "36 জন মানুহে 140 মিটাৰ দীঘল দেৱাল এখন 21 দিনত নিৰ্মাণ কৰে। একেধৰণৰ 50 মিটাৰ দীঘল দেৱাল 15 জন মানুহে কিমান দিনত নিৰ্মাণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "20 days",
+        "22 days",
+        "22.5 days",
+        "18 days"
+      ],
+      "as": [
+        "20 দিন",
+        "22 দিন",
+        "22.5 দিন",
+        "18 দিন"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the work-rate formula (Men × Days) / Length = (36 × 21) / 140 = (15 × D) / 50. Simplifying gives 756 / 140 = 15D / 50, which means 5.4 = 0.3D, so D = 18 days. Hence, option (d) 18 days is correct.",
+      "as": "সূত্ৰ অনুসৰি (মানুহ × দিন)/দৈৰ্ঘ্য = (36 × 21)/140 = (15 × D)/50। সমাধান কৰিলে D = (36 × 21 × 50) / (140 × 15) = 37800 / 2100 = 18 দিন পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (d) 18 দিন।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001256",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "1/3 part of a pole is in mud, 2/5 part is in water, and 10 m is above water. The length of the pole is:?",
+      "as": "এটা খুঁটাৰ 1/3 অংশ বোকাত, 2/5 অংশ পানীত আৰু 10 মিটাৰ পানীৰ ওপৰত আছে। খুঁটাটোৰ দৈৰ্ঘ্য হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "40 m",
+        "35 m",
+        "32.5 m",
+        "37.5 m"
+      ],
+      "as": [
+        "40 মি.",
+        "35 মি.",
+        "32.5 মি.",
+        "37.5 মি."
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Total fraction in mud and water = 1/3 + 2/5 = (5 + 6)/15 = 11/15. Remaining fraction above water = 1 - 11/15 = 4/15 of total length x. Given (4/15)x = 10 m, we get x = 150/4 = 37.5 m. Thus, option (d) 37.5 m is correct.",
+      "as": "বোকাত আৰু পানীত থকা মুঠ অংশ = 1/3 + 2/5 = 11/15। পানীৰ ওপৰত থকা বাকী অংশ = 1 - 11/15 = 4/15। যদি মুঠ দৈৰ্ঘ্য x হয়, তেন্তে 4x/15 = 10 ⇒ x = 150/4 = 37.5 মি.। সঠিক উত্তৰ (d)।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001257",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Martin has some marbles. Out of them, he lost 14, and still 6 are left with him. How many marbles did he have in the beginning?",
+      "as": "মাৰ্টিনৰ ওচৰত কিছুমান মাৰ্বল আছে। তাৰে তেওঁ 14 টা হেৰুৱালে, তথাপিও তেওঁৰ ওচৰত 6 টা বাকী থাকিল। আৰম্ভণিতে তেওঁৰ ওচৰত কিমানটা মাৰ্বল আছিল?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "20",
+        "84",
+        "None"
+      ],
+      "as": [
+        "8",
+        "20",
+        "84",
+        "কোনো নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the number of marbles Martin had in the beginning be x. After losing 14 marbles, he is left with x - 14 = 6 marbles. Solving for x gives x = 6 + 14 = 20 marbles. Therefore, option (b) 20 is correct.",
+      "as": "ধৰা হ'ল আৰম্ভণিতে মাৰ্টিনৰ ওচৰত x টা মাৰ্বল আছিল। 14 টা হেৰুওৱাৰ পিছত 6 টা বাকী থাকিল, অৰ্থাৎ x - 14 = 6। গতিকে x = 6 + 14 = 20 টা মাৰ্বল। সেয়েহে সঠিক উত্তৰ হৈছে বিকল্প (b) 20।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001258",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "From a 10 1/2 m long rope, 4 5/8 m was cut off. The length of the remaining rope is:?",
+      "as": "10 1/2 মিটাৰ দীঘল ৰছী এডালৰ পৰা 4 5/8 মিটাৰ কাটি লোৱা হ'ল। বাকী থকা ৰছীডালৰ দৈৰ্ঘ্য হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "5 3/8 m",
+        "5 1/8 m",
+        "5 7/8 m",
+        "5 1/4 m"
+      ],
+      "as": [
+        "5 3/8 মি.",
+        "5 1/8 মি.",
+        "5 7/8 মি.",
+        "5 1/4 মি."
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Total length = 10 1/2 = 21/2 m. Cut length = 4 5/8 = 37/8 m. Remaining length = 21/2 - 37/8 = 84/8 - 37/8 = 47/8 = 5 7/8 m. Hence, option (c) 5 7/8 m is the correct answer.",
+      "as": "ৰছীৰ মুঠ দৈৰ্ঘ্য = 10 1/2 = 21/2 মি.। কাটি লোৱা অংশ = 4 5/8 = 37/8 মি.। বাকী থকা দৈৰ্ঘ্য = 21/2 - 37/8 = (84 - 37)/8 = 47/8 = 5 7/8 মি.। গতিকে সঠিক উত্তৰ (c) 5 7/8 মি.।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001259",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A full tank of petrol in Arun's motorcycle lasts for 10 days. If he starts using 25% more petrol every day, for how many days will the full tank of petrol last?",
+      "as": "অৰুণৰ মটৰ চাইকেলত পূৰ্ণ টেংকি পেট্ৰ'ল 10 দিন চলে। যদি তেওঁ প্ৰতিদিনে 25% বেছি পেট্ৰ'ল ব্যৱহাৰ কৰিবলৈ আৰম্ভ কৰে, তেন্তে পূৰ্ণ টেংকি পেট্ৰ'ল কিমান দিন চলিব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "as": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let initial daily consumption be x litres, so total tank capacity = 10x litres. With a 25% increase, new daily consumption = 1.25x litres. Number of days the tank will last = 10x ÷ 1.25x = 10 ÷ 1.25 = 8 days, option (d).",
+      "as": "ধৰা হ'ল প্ৰাৰম্ভিক দৈনিক খৰচ = x লিটাৰ, গতিকে টেংকিৰ মুঠ পেট্ৰ'ল = 10x লিটাৰ। 25% বৃদ্ধি পালে দৈনিক খৰচ হ'ব 1.25x লিটাৰ। এতিয়া পেট্ৰ'ল চলিব = 10x ÷ 1.25x = 8 দিন। সঠিক উত্তৰ (d) 8।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001260",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Unitary method",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "According to an agreement made with a bank, a businessman had to repay a loan in some equal instalments without interest. After paying 18 instalments, he found that 60 percent of his loan had been repaid. According to the agreement, how many instalments were there?",
+      "as": "বেংকৰ সৈতে কৰা এক চুক্তি অনুসৰি, এজন ব্যৱসায়ীয়ে কোনো ঋণ সূদ অবিহনে কিছুমান সমান কিস্তিত পৰিশোধ কৰিব লাগিছিল। 18 টা কিস্তি দিয়াৰ পিছত তেওঁ দেখিলে যে তেওঁৰ 60 শতাংশ ঋণ পৰিশোধ হৈছে। চুক্তি অনুসৰি মুঠ কিমানটা কিস্তি আছিল?"
+    },
+    "options": {
+      "en": [
+        "22",
+        "24",
+        "30",
+        "33"
+      ],
+      "as": [
+        "22",
+        "24",
+        "30",
+        "33"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since all instalments are equal and interest-free, 60% of the loan corresponds to 18 instalments. Thus, 1% of the loan equals 18/60 instalment, and 100% of the loan equals (18/60) × 100 = 30 instalments. Hence, option (c) 30 is correct.",
+      "as": "যিহেতু কিস্তিবোৰ সমান আৰু সূদমুক্ত, 60% ঋণ = 18 টা কিস্তি। গতিকে 1% ঋণ = 18/60 কিস্তি, আৰু 100% ঋণ = (18/60) × 100 = 30 টা কিস্তি। সেয়েহে সঠিক উত্তৰ হৈছে বিকল্প (c) 30।"
+    },
+    "source": "Unitary method (unitary_method_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

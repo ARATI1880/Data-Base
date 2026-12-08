@@ -27691,5 +27691,195 @@
     },
     "source": "Addition and series practice set (addition_bilingual_qa.json)",
     "verified": true
+  },
+  {
+    "id": "MATH-000639",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which number should be subtracted from the product 1109 × 505 so that 505050 is obtained?",
+      "as": "1109 × 505 গুণফলৰ পৰা কোনটো সংখ্যা বিয়োগ কৰিলে 505050 পোৱা যাব?"
+    },
+    "options": {
+      "en": [
+        "49495",
+        "55005",
+        "54995",
+        "59495"
+      ],
+      "as": [
+        "49495",
+        "55005",
+        "54995",
+        "59495"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the number to be subtracted be x. First compute the product 1109 × 505 = 560,045. According to the problem, 560,045 − x = 505,050, which gives x = 560,045 − 505,050 = 54,995. Therefore, option (c) is correct.",
+      "as": "ধৰা হ'ল বিয়োগ কৰিবলগীয়া সংখ্যাটো x। প্ৰথমে 1109 × 505 ৰ গুণফল উলিয়ালে 560,045 পোৱা যায়। প্ৰশ্ন মতে 560,045 − x = 505,050, অৰ্থাৎ x = 560,045 − 505,050 = 54,995। গতিকে শুদ্ধ উত্তৰ 54995।"
+    },
+    "source": "Subtraction practice set (subtraction_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000640",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 4 − 1/7?",
+      "as": "4 − 1/7 ৰ মান কি?"
+    },
+    "options": {
+      "en": [
+        "3/7",
+        "4 1/7",
+        "3 6/7",
+        "5/7"
+      ],
+      "as": [
+        "3/7",
+        "4 1/7",
+        "3 6/7",
+        "5/7"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Write the whole number 4 as a fraction with denominator 7: 4 = 28/7. Subtracting 1/7 gives (28 − 1)/7 = 27/7. Dividing 27 by 7 gives quotient 3 and remainder 6, so 27/7 = 3 6/7.",
+      "as": "পূৰ্ণ সংখ্যা ৪ ক ৭ হৰ থকা ভগ্নাংশত লিখিলে 4 = 28/7 পোৱা যায়। এতিয়া 1/7 বিয়োগ কৰিলে (28 − 1)/7 = 27/7 পোৱা যায়। 27 ক ৭ ৰে হৰণ কৰিলে মিশ্ৰ ভগ্নাংশত 3 6/7 পোৱা যায়।"
+    },
+    "source": "Subtraction practice set (subtraction_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000641",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What was the time 4 hours 59 minutes before 2:58 PM?",
+      "as": "আবেলি ২:৫৮ বজাৰ ৪ ঘণ্টা ৫৯ মিনিট আগতে সময় কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "9:59 AM",
+        "10:01 AM",
+        "10:59 AM",
+        "9:57 AM"
+      ],
+      "as": [
+        "পুৱা ৯:৫৯ বজা",
+        "পুৱা ১০:০১ বজা",
+        "পুৱা ১০:৫৯ বজা",
+        "পুৱা ৯:৫৭ বজা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Convert 2:58 PM to 24-hour format, which is 14:58. To subtract 4 hours 59 minutes, borrow 1 hour (60 minutes) from 14 hours, rewriting 14:58 as 13:118. Subtracting 4:59 from 13:118 gives 9:59 AM. Therefore, the correct option among the given choices is (a) 9:59 AM.",
+      "as": "আবেলি ২:৫৮ বজাক ২৪-ঘণ্টীয়া পদ্ধতিত ১৪:৫৮ বুলি লিখা হয়। ইয়াৰ পৰা ৪ ঘণ্টা ৫৯ মিনিট বিয়োগ কৰিবলৈ ১ ঘণ্টা (৬০ মিনিট) ধাৰ লৈ ১৩:১১৮ হিচাপে লিখি বিয়োগ কৰিলে পুৱা ৯:৫৯ বজা পোৱা যায়। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) পুৱা ৯:৫৯ বজা।"
+    },
+    "source": "Subtraction practice set (subtraction_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000642",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the difference between the smallest 6-digit number and the largest 4-digit number?",
+      "as": "৬টা অংকৰ আটাইতকৈ সৰু সংখ্যা আৰু ৪টা অংকৰ আটাইতকৈ ডাঙৰ সংখ্যাৰ পাৰ্থক্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "99001",
+        "9901",
+        "99901",
+        "90001"
+      ],
+      "as": [
+        "99001",
+        "9901",
+        "99901",
+        "90001"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The smallest 6-digit number is 100,000 (1 followed by five zeros), and the largest 4-digit number is 9,999 (four 9s). Subtracting 9,999 from 100,000 gives 100,000 − 9,999 = 90,001. Therefore, option (d) is correct.",
+      "as": "৬টা অংকৰ আটাইতকৈ সৰু সংখ্যাটো হৈছে 100,000 আৰু ৪টা অংকৰ আটাইতকৈ ডাঙৰ সংখ্যাটো হৈছে 9,999। এতিয়া 100,000 ৰ পৰা 9,999 বিয়োগ কৰিলে 100,000 − 9,999 = 90,001 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 90001। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (d) 90001।"
+    },
+    "source": "Subtraction practice set (subtraction_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000643",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which statement about prime and composite numbers is correct?",
+      "as": "মৌলিক আৰু যৌগিক সংখ্যাৰ বিষয়ে কোনটো উক্তি শুদ্ধ?"
+    },
+    "options": {
+      "en": [
+        "The sum of two prime numbers is always a prime number.",
+        "The smallest prime number is '1'.",
+        "A composite number can be an odd number.",
+        "There is no even prime number."
+      ],
+      "as": [
+        "দুটা মৌলিক সংখ্যাৰ যোগফল সদায় মৌলিক সংখ্যা হয়।",
+        "আটাইতকৈ সৰু মৌলিক সংখ্যাটো হৈছে '১'।",
+        "এটা যৌগিক সংখ্যা অযুগ্ম সংখ্যা হ'ব পাৰে।",
+        "কোনো যুগ্ম মৌলিক সংখ্যা নাই।"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Statement (a) is false (e.g., 3 + 5 = 8 is composite), (b) is false (2 is the smallest prime), and (d) is false (2 is an even prime). Statement (c) is true because odd numbers like 9, 15, and 21 are composite.",
+      "as": "ইয়াত (a) অশুদ্ধ কাৰণ ৩+৫=৮ এটা যৌগিক সংখ্যা, (b) অশুদ্ধ কাৰণ আটাইতকৈ সৰু মৌলিক সংখ্যা ২, আৰু (d) অশুদ্ধ কাৰণ ২ এটা যুগ্ম মৌলিক সংখ্যা। কিন্তু ৯, ১৫, ২১ আদি অযুগ্ম যৌগিক সংখ্যা হোৱা বাবে (c) শুদ্ধ।"
+    },
+    "source": "Subtraction practice set (subtraction_bilingual_qa.json)",
+    "verified": true
   }
 ]

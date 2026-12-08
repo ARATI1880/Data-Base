@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-08T12:20:03.021108+00:00",
-  "total": 1907,
-  "verified": 1907,
+  "updated": "2026-12-08T12:26:55.502662+00:00",
+  "total": 1999,
+  "verified": 1999,
   "chunk_size": 500,
   "total_pages": 4,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 1822,
+      "medium": 1914,
       "hard": 2
     },
     "language": {
-      "as": 1907,
-      "en": 1907
+      "as": 1999,
+      "en": 1999
     },
     "period": {
       "Medieval": 6,
-      "General": 1901
+      "General": 1993
     }
   },
   "health": {
@@ -31,10 +31,10 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 43.2,
+  "avg_words": 43.3,
   "subjects_count": 4,
-  "topics": 9,
-  "subtopics": 15,
+  "topics": 10,
+  "subtopics": 16,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,24 +183,41 @@
     },
     {
       "name": "Mathematics",
-      "count": 933,
-      "verified": 933,
+      "count": 1025,
+      "verified": 1025,
       "first_page": 0,
       "first_index": 93,
       "topics": [
+        {
+          "name": "Algebra",
+          "count": 92,
+          "verified": 92,
+          "first_page": 0,
+          "first_index": 93,
+          "subtopics": [
+            {
+              "name": "Exponents and powers",
+              "count": 92,
+              "verified": 92,
+              "first_page": 0,
+              "first_index": 93,
+              "subsubtopics": []
+            }
+          ]
+        },
         {
           "name": "Arithmetic",
           "count": 933,
           "verified": 933,
           "first_page": 0,
-          "first_index": 93,
+          "first_index": 185,
           "subtopics": [
             {
               "name": "Fractions and decimals",
               "count": 285,
               "verified": 285,
               "first_page": 0,
-              "first_index": 93,
+              "first_index": 185,
               "subsubtopics": []
             },
             {
@@ -208,15 +225,15 @@
               "count": 77,
               "verified": 77,
               "first_page": 0,
-              "first_index": 378,
+              "first_index": 470,
               "subsubtopics": []
             },
             {
               "name": "Number system",
               "count": 559,
               "verified": 559,
-              "first_page": 0,
-              "first_index": 455,
+              "first_page": 1,
+              "first_index": 547,
               "subsubtopics": []
             },
             {
@@ -224,7 +241,7 @@
               "count": 8,
               "verified": 8,
               "first_page": 2,
-              "first_index": 1014,
+              "first_index": 1106,
               "subsubtopics": []
             },
             {
@@ -232,7 +249,7 @@
               "count": 4,
               "verified": 4,
               "first_page": 2,
-              "first_index": 1022,
+              "first_index": 1114,
               "subsubtopics": []
             }
           ]
@@ -244,21 +261,21 @@
       "count": 881,
       "verified": 881,
       "first_page": 2,
-      "first_index": 1026,
+      "first_index": 1118,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
           "first_page": 2,
-          "first_index": 1026,
+          "first_index": 1118,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
               "first_page": 2,
-              "first_index": 1026,
+              "first_index": 1118,
               "subsubtopics": []
             },
             {
@@ -266,7 +283,7 @@
               "count": 541,
               "verified": 541,
               "first_page": 2,
-              "first_index": 1366,
+              "first_index": 1458,
               "subsubtopics": []
             }
           ]

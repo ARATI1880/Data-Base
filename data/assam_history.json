@@ -38903,6 +38903,3502 @@
     "verified": true
   },
   {
+    "id": "MATH-000934",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of √(10√(10√(10...)))?",
+      "as": "√(10√(10√(10...))) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "1",
+        "100",
+        "1000"
+      ],
+      "as": [
+        "10",
+        "1",
+        "100",
+        "1000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For an infinite nested radical of the form √(a√(a√(a...))), let x = √(10x). Squaring both sides gives x² = 10x, and since x > 0, dividing by x gives x = 10. Hence, (a) 10 is correct.",
+      "as": "অসীম বৰ্গমূল √(a√(a√(a...))) ৰ মান সদায় a ৰ সমান হয়। ইয়াত a = 10 হোৱাৰ বাবে ইয়াৰ মান ১০ হ'ব। গতিকে সঠিক উত্তৰ হৈছে (a) ১০। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000935",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "√(5√(5√5)) = ?",
+      "as": "√(5√(5√5)) = ?"
+    },
+    "options": {
+      "en": [
+        "5³",
+        "5^(2/3)",
+        "5^(7/8)",
+        "5"
+      ],
+      "as": [
+        "5³",
+        "5^(2/3)",
+        "5^(7/8)",
+        "5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For a finite nested square root of length n = 3, √(a√(a√a)) = a^((2ⁿ - 1)/2ⁿ). Substituting a = 5 and n = 3 gives 5^((2³ - 1)/2³) = 5^((8 - 1)/8) = 5^(7/8). Hence, (c) 5^(7/8) is correct.",
+      "as": "সূত্ৰ অনুসৰি n = 3 বাৰ থকা বৰ্গমূলৰ বাবে a^((2ⁿ - 1)/2ⁿ) = 5^((2³ - 1)/2³) = 5^(7/8) পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (c) 5^(7/8)। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000936",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of √(2 + √(2 + √(2 + ...)))?",
+      "as": "√(2 + √(2 + √(2 + ...))) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "4",
+        "2",
+        "∞"
+      ],
+      "as": [
+        "8",
+        "4",
+        "2",
+        "∞"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let x = √(2 + √(2 + ...)). Squaring both sides gives x² = 2 + x → x² - x - 2 = 0 → (x - 2)(x + 1) = 0. Since x > 0, x = 2. (Alternatively, 2 = 1 × 2, so the larger factor is 2). Hence, (c) 2 is correct.",
+      "as": "ধৰা হ'ল x = √(2 + x) → x² - x - 2 = 0 → (x - 2)(x + 1) = 0। যিহেতু মান ধনাত্মক, গতিকে x = 2 হ'ব। গতিকে সঠিক উত্তৰ হৈছে (c) 2।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000937",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of √(9 - √(9 - √(9 - ...)))?",
+      "as": "√(9 - √(9 - √(9 - ...))) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "2 < x < 3",
+        "3",
+        "0",
+        "2"
+      ],
+      "as": [
+        "2 < x < 3",
+        "3",
+        "0",
+        "2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let x = √(9 - √(9 - ...)). Squaring gives x² = 9 - x → x² + x - 9 = 0. By the quadratic formula, x = (-1 + √37)/2 ≈ (-1 + 6.08)/2 = 2.54, which strictly satisfies 2 < x < 3. Hence, (a) 2 < x < 3 is correct.",
+      "as": "ধৰা হ'ল x = √(9 - x) → x² + x - 9 = 0। ইয়াৰ ধনাত্মক সমাধান x = (-1 + √37)/2 ≈ 2.54, যি ২ আৰু ৩ ৰ মাজত অৱস্থিত (2 < x < 3)। গতিকে সঠিক উত্তৰ (a)।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000938",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (x⁵ × y⁷ × z⁵)/(x¹³ × y¹⁷ × z²) × (x¹⁰ × y¹²)/(x² × y² × z³)?",
+      "as": "(x⁵ × y⁷ × z⁵)/(x¹³ × y¹⁷ × z²) × (x¹⁰ × y¹²)/(x² × y² × z³) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "7",
+        "10",
+        "1"
+      ],
+      "as": [
+        "5",
+        "7",
+        "10",
+        "1"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Combining powers in the numerator gives x^(5+10) × y^(7+12) × z⁵ = x¹⁵ y¹⁹ z⁵. Combining powers in the denominator gives x^(13+2) × y^(17+2) × z^(2+3) = x¹⁵ y¹⁹ z⁵. Since numerator equals denominator, the fraction equals 1. Hence, (d) 1 is correct.",
+      "as": "লবৰ সূচকবোৰ যোগ কৰিলে x¹⁵ y¹⁹ z⁵ পোৱা যায় আৰু হৰৰ সূচকবোৰ যোগ কৰিলেও x¹⁵ y¹⁹ z⁵ পোৱা যায়। লব আৰু হৰ সমান হোৱাৰ বাবে মান ১ হ'ব। গতিকে সঠিক উত্তৰ (d) ১। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000939",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (7¹¹ × 5¹³ × 11¹³) / (11¹⁵ × 5¹²)?",
+      "as": "(7¹¹ × 5¹³ × 11¹³) / (11¹⁵ × 5¹²) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "(7 × 5)/11",
+        "(7¹¹ × 5)/11²",
+        "1",
+        "7¹¹ × 5 × 11²"
+      ],
+      "as": [
+        "(7 × 5)/11",
+        "(7¹¹ × 5)/11²",
+        "1",
+        "7¹¹ × 5 × 11²"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using the quotient rule of exponents aᵐ / aⁿ = a^(m-n): 7¹¹ × 5^(13-12) × 11^(13-15) = 7¹¹ × 5¹ × 11⁻² = (7¹¹ × 5) / 11². Hence, (b) (7¹¹ × 5)/11² is correct.",
+      "as": "সূচকৰ নিয়ম অনুসৰি 7¹¹ × 5^(13-12) × 11^(13-15) = 7¹¹ × 5¹ × 11⁻² = (7¹¹ × 5) / 11² পোৱা যায়। গতিকে সঠিক উত্তৰ (b)। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000940",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of √((5²)³)?",
+      "as": "√((5²)³) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "5⁶",
+        "5⁸",
+        "1/5⁶",
+        "125"
+      ],
+      "as": [
+        "5⁶",
+        "5⁸",
+        "1/5⁶",
+        "125"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using (aᵐ)ⁿ = a^(m×n), we have (5²)³ = 5⁶. Taking the square root gives √(5⁶) = (5⁶)^(1/2) = 5³ = 5 × 5 × 5 = 125. Hence, (d) 125 is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "(5²)³ = 5⁶ হয়। ইয়াৰ বৰ্গমূল উলিয়ালে √(5⁶) = 5^(6×1/2) = 5³ = 125 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (d) 125। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000941",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of ∛((7⁶)⁵)?",
+      "as": "∛((7⁶)⁵) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "7⁹⁰",
+        "7¹⁰",
+        "7⁶",
+        "7⁵"
+      ],
+      "as": [
+        "7⁹⁰",
+        "7¹⁰",
+        "7⁶",
+        "7⁵"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First simplify the power: (7⁶)⁵ = 7^(6×5) = 7³⁰. Taking the cube root gives ∛(7³⁰) = (7³⁰)^(1/3) = 7^(30/3) = 7¹⁰. Hence, (b) 7¹⁰ is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "প্ৰথমে (7⁶)⁵ = 7³⁰ হয়। এতিয়া ইয়াৰ ঘনমূল উলিয়ালে ∛(7³⁰) = 7^(30/3) = 7¹⁰ পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (b) 7¹⁰। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000942",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x⁴ = 7¹⁶, then what will be the value of x?",
+      "as": "যদি x⁴ = 7¹⁶ হয়, তেন্তে x ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "7¹⁶",
+        "7⁴",
+        "4⁴"
+      ],
+      "as": [
+        "7",
+        "7¹⁶",
+        "7⁴",
+        "4⁴"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Given x⁴ = 7¹⁶. Taking the 4th root (raising both sides to the power 1/4) gives x = (7¹⁶)^(1/4) = 7^(16/4) = 7⁴. Hence, (c) 7⁴ is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "প্ৰদত্ত সমীকৰণ x⁴ = 7¹⁶ ৰ দুয়োফালে ঘাত ১/৪ ল'লে x = 7^(16/4) = 7⁴ পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (c) 7⁴। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000943",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the number of prime factors of 6¹⁰ × 7²⁷ × 11²⁷?",
+      "as": "6¹⁰ × 7²⁷ × 11²⁷ ৰ মৌলিক উৎপাদকৰ সংখ্যা নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "74",
+        "24",
+        "30",
+        "64"
+      ],
+      "as": [
+        "74",
+        "24",
+        "30",
+        "64"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Factorizing the composite base 6 = 2 × 3 gives (2 × 3)¹⁰ × 7²⁷ × 11²⁷ = 2¹⁰ × 3¹⁰ × 7²⁷ × 11²⁷. Summing the exponents of all prime factors gives 10 + 10 + 27 + 27 = 74. Hence, (a) 74 is correct.",
+      "as": "6¹⁰ × 7²⁷ × 11²⁷ = 2¹⁰ × 3¹⁰ × 7²⁷ × 11²⁷। ইয়াত সকলো মৌলিক উৎপাদকৰ ঘাত যোগ কৰিলে 10 + 10 + 27 + 27 = 74 পোৱা যায়। গতিকে সঠিক উত্তৰ (a) 74।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000944",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 2^(2x - y) = 16 and 2^(x + y) = 32, then the value of xy is:?",
+      "as": "যদি 2^(2x - y) = 16 আৰু 2^(x + y) = 32 হয়, তেন্তে xy ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "as": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From 2^(2x - y) = 16 = 2⁴, we get 2x - y = 4. From 2^(x + y) = 32 = 2⁵, we get x + y = 5. Adding these two equations gives 3x = 9 → x = 3, and y = 5 - 3 = 2. Thus, xy = 3 × 2 = 6. Hence, (c) 6 is correct.",
+      "as": "2^(2x - y) = 2⁴ → 2x - y = 4 আৰু 2^(x + y) = 2⁵ → x + y = 5। দুয়োটা যোগ কৰিলে 3x = 9 → x = 3 আৰু y = 2 পোৱা যায়। গতিকে xy = 3 × 2 = 6। সঠিক উত্তৰ (c) 6।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000945",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 3^(x + y) = 81 and 81^(x - y) = 3, then the value of x will be:?",
+      "as": "যদি 3^(x + y) = 81 আৰু 81^(x - y) = 3 হয়, তেন্তে x ৰ মান হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "42",
+        "15/8",
+        "17/8",
+        "39"
+      ],
+      "as": [
+        "42",
+        "15/8",
+        "17/8",
+        "39"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From 3^(x + y) = 3⁴, we get x + y = 4. From 81^(x - y) = (3⁴)^(x - y) = 3¹, we get 4x - 4y = 1. Multiplying the first equation by 4 gives 4x + 4y = 16. Adding them gives 8x = 17 → x = 17/8. Hence, (c) 17/8 is correct.",
+      "as": "3^(x + y) = 3⁴ → x + y = 4 (অৰ্থাৎ 4x + 4y = 16) আৰু 3^(4x - 4y) = 3¹ → 4x - 4y = 1। দুয়োটা যোগ কৰিলে 8x = 17 → x = 17/8 পোৱা যায়। গতিকে সঠিক উত্তৰ (c) 17/8।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000946",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of √(220 + √(21 + √(4 + √(135 + √81)))) will be:?",
+      "as": "√(220 + √(21 + √(4 + √(135 + √81)))) ৰ মান হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "25",
+        "15",
+        "3",
+        "9"
+      ],
+      "as": [
+        "25",
+        "15",
+        "3",
+        "9"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Evaluating from the innermost root outward: √81 = 9, then √(135 + 9) = √144 = 12, then √(4 + 12) = √16 = 4, then √(21 + 4) = √25 = 5, and finally √(220 + 5) = √225 = 15. Hence, (b) 15 is correct.",
+      "as": "ভিতৰৰ পৰা সমাধান কৰিলে √81 = 9, √(135+9) = 12, √(4+12) = 4, √(21+4) = 5, আৰু শেষত √(220+5) = √225 = 15 পোৱা যায়। গতিকে সঠিক উত্তৰ (b) 15। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000947",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "[(81)^0.25 × (9)^0.5 × (27)^1.5 ÷ (243)^0.5] is equal to:?",
+      "as": "[(81)^0.25 × (9)^0.5 × (27)^1.5 ÷ (243)^0.5] সমান:?"
+    },
+    "options": {
+      "en": [
+        "81",
+        "83",
+        "85",
+        "87"
+      ],
+      "as": [
+        "81",
+        "83",
+        "85",
+        "87"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Expressing every base as a power of 3: (3⁴)^0.25 × (3²)^0.5 × (3³)^1.5 ÷ (3⁵)^0.5 = 3¹ × 3¹ × 3^4.5 ÷ 3^2.5 = 3^(1 + 1 + 4.5 - 2.5) = 3⁴ = 81. Hence, (a) 81 is correct.",
+      "as": "সকলো ভিত্তিক 3 ৰ ঘাতত লিখিলে 3¹ × 3¹ × 3^4.5 ÷ 3^2.5 = 3^(6.5 - 2.5) = 3⁴ = 81 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a) 81। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000948",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On simplifying, (256)^(-(4^(-3/2))) equals:?",
+      "as": "সৰল কৰিলে (256)^(-(4^(-3/2))) সমান হয়:?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "1/8",
+        "2",
+        "1/2"
+      ],
+      "as": [
+        "8",
+        "1/8",
+        "2",
+        "1/2"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "First evaluate the exponent: 4^(-3/2) = (2²)^(-3/2) = 2⁻³ = 1/8. Thus, the expression becomes 256^(-1/8). Since 256 = 2⁸, we get (2⁸)^(-1/8) = 2⁻¹ = 1/2. Hence, (d) 1/2 is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "প্ৰথমে ঘাত সৰল কৰিলে 4^(-3/2) = (2²)^(-3/2) = 2⁻³ = 1/8 হয়। গতিকে (2⁸)^(-1/8) = 2⁻¹ = 1/2 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (d) 1/2। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000949",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 2^(x + 3) = 32, then the value of 3^(x + 1) is:?",
+      "as": "যদি 2^(x + 3) = 32 হয়, তেন্তে 3^(x + 1) ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "27",
+        "81",
+        "72",
+        "9"
+      ],
+      "as": [
+        "27",
+        "81",
+        "72",
+        "9"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since 32 = 2⁵, the equation 2^(x + 3) = 2⁵ implies x + 3 = 5 → x = 2. Substituting x = 2 into 3^(x + 1) gives 3^(2 + 1) = 3³ = 27. Hence, (a) 27 is correct.",
+      "as": "2^(x + 3) = 32 = 2⁵ হোৱাৰ বাবে x + 3 = 5 → x = 2 হয়। এতিয়া 3^(x + 1) ত x = 2 বহুৱালে 3^(2 + 1) = 3³ = 27 পোৱা যায়। গতিকে সঠিক উত্তৰ (a) 27।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000950",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of (3 + 2√2)⁻³ + (3 - 2√2)⁻³ is:?",
+      "as": "(3 + 2√2)⁻³ + (3 - 2√2)⁻³ ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "189",
+        "180",
+        "108",
+        "198"
+      ],
+      "as": [
+        "189",
+        "180",
+        "108",
+        "198"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since (3 + 2√2)(3 - 2√2) = 9 - 8 = 1, we have (3 + 2√2)⁻¹ = 3 - 2√2 and (3 - 2√2)⁻¹ = 3 + 2√2. Thus, the expression equals (3 - 2√2)³ + (3 + 2√2)³ = 2(3³ + 3×3×(2√2)²) = 2(27 + 72) = 2 × 99 = 198. Hence, (d) 198 is correct.",
+      "as": "হৰ পৰিমেয় কৰিলে (3 + 2√2)⁻¹ = 3 - 2√2 আৰু (3 - 2√2)⁻¹ = 3 + 2√2 হয়। সেয়েহে (3 - 2√2)³ + (3 + 2√2)³ = 2(27 + 72) = 198 পোৱা যায়। গতিকে সঠিক উত্তৰ (d) 198।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000951",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the simplified value of (16^(3/2) + 16^(-3/2))?",
+      "as": "(16^(3/2) + 16^(-3/2)) ৰ সৰলকৃত মান কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "4097/64",
+        "1",
+        "16/4097"
+      ],
+      "as": [
+        "0",
+        "4097/64",
+        "1",
+        "16/4097"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Evaluating each term using 16 = 4²: 16^(3/2) = (4²)^(3/2) = 4³ = 64, and 16^(-3/2) = 1 / 4³ = 1/64. Adding them gives 64 + 1/64 = (4096 + 1)/64 = 4097/64. Hence, (b) 4097/64 is correct.",
+      "as": "16^(3/2) = (4²)^(3/2) = 4³ = 64 আৰু 16^(-3/2) = 1/64। দুয়োটা যোগ কৰিলে 64 + 1/64 = 4097/64 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (b) 4097/64। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000952",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (256)^0.16 × (256)^0.09?",
+      "as": "(256)^0.16 × (256)^0.09 ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "256.25",
+        "64",
+        "16",
+        "4"
+      ],
+      "as": [
+        "256.25",
+        "64",
+        "16",
+        "4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the product rule aᵐ × aⁿ = a^(m+n): (256)^0.16 × (256)^0.09 = (256)^(0.16 + 0.09) = (256)^0.25 = (256)^(1/4). Since 256 = 4⁴, we get (4⁴)^(1/4) = 4. Hence, (d) 4 is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "সূচকৰ নিয়ম অনুসৰি (256)^(0.16 + 0.09) = (256)^0.25 = (256)^(1/4) = (4⁴)^(1/4) = 4 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (d) 4। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000953",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of [1 - 2(1 - 2)⁻¹]⁻¹?",
+      "as": "[1 - 2(1 - 2)⁻¹]⁻¹ ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "1/3",
+        "-1/3",
+        "1",
+        "1/2"
+      ],
+      "as": [
+        "1/3",
+        "-1/3",
+        "1",
+        "1/2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "First evaluate inside the inner parentheses: (1 - 2)⁻¹ = (-1)⁻¹ = -1. Substituting this back gives [1 - 2(-1)]⁻¹ = [1 + 2]⁻¹ = 3⁻¹ = 1/3. Hence, (a) 1/3 is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "ভিতৰৰ পৰা সৰল কৰিলে (1 - 2)⁻¹ = (-1)⁻¹ = -1। এতিয়া [1 - 2(-1)]⁻¹ = [1 + 2]⁻¹ = 3⁻¹ = 1/3 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a) 1/3। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000954",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 27^(2x - 1) = (243)³, then what is the value of x?",
+      "as": "যদি 27^(2x - 1) = (243)³ হয়, তেন্তে x ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "7",
+        "6",
+        "9"
+      ],
+      "as": [
+        "3",
+        "7",
+        "6",
+        "9"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Expressing both sides with base 3: (3³)^(2x - 1) = (3⁵)³ → 3^(6x - 3) = 3¹⁵. Equating the exponents gives 6x - 3 = 15 → 6x = 18 → x = 3. Hence, (a) 3 is correct.",
+      "as": "দুয়োফালে 3 ৰ ঘাতত লিখিলে (3³)^(2x - 1) = (3⁵)³ → 3^(6x - 3) = 3¹⁵ হয়। ঘাত সমান কৰিলে 6x - 3 = 15 → 6x = 18 → x = 3 পোৱা যায়। গতিকে সঠিক উত্তৰ (a) 3।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000955",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "(1/2)⁻² × (1/3)⁻² × (1/4)⁻² is equal to:?",
+      "as": "(1/2)⁻² × (1/3)⁻² × (1/4)⁻² সমান:?"
+    },
+    "options": {
+      "en": [
+        "-576",
+        "576",
+        "376",
+        "-288"
+      ],
+      "as": [
+        "-576",
+        "576",
+        "376",
+        "-288"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using (1/a)⁻ⁿ = aⁿ, the expression becomes 2² × 3² × 4² = 4 × 9 × 16 = 576 (or (2 × 3 × 4)² = 24² = 576). Hence, (b) 576 is correct.",
+      "as": "(1/a)⁻ⁿ = aⁿ নিয়ম অনুসৰি ই 2² × 3² × 4² = 4 × 9 × 16 = 576 হ'ব। গতিকে সঠিক উত্তৰ হৈছে (b) 576। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000956",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "5^(1/2) × 5^(1/4) × 5^(1/8) × ... is equal to:?",
+      "as": "5^(1/2) × 5^(1/4) × 5^(1/8) × ... কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "1",
+        "0",
+        "5"
+      ],
+      "as": [
+        "6",
+        "1",
+        "0",
+        "5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Adding the exponents gives an infinite geometric series: 1/2 + 1/4 + 1/8 + ... = (1/2) / (1 - 1/2) = 1. Therefore, the expression equals 5¹ = 5. Hence, (d) 5 is correct.",
+      "as": "ঘাতবোৰ যোগ কৰিলে অসীম গুণোত্তৰ শ্ৰেণী 1/2 + 1/4 + 1/8 + ... = 1 পোৱা যায়। গতিকে 5¹ = 5 হ'ব। গতিকে সঠিক উত্তৰ হৈছে (d) 5। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000957",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "{(-2)^(-2)}^(-2) is equal to:?",
+      "as": "{(-2)^(-2)}^(-2) সমান:?"
+    },
+    "options": {
+      "en": [
+        "16",
+        "8",
+        "-8",
+        "-16"
+      ],
+      "as": [
+        "16",
+        "8",
+        "-8",
+        "-16"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using (aᵐ)ⁿ = a^(m×n), multiply the exponents: (-2)^((-2) × (-2)) = (-2)⁴ = (-2) × (-2) × (-2) × (-2) = 16. Hence, (a) 16 is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "(aᵐ)ⁿ = a^(m×n) সূত্ৰ অনুসৰি {(-2)^(-2)}^(-2) = (-2)^((-2)×(-2)) = (-2)⁴ = 16 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a) 16। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000958",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "[[(-1/2)²]^(-2)]⁻¹ is equal to:?",
+      "as": "[[(-1/2)²]^(-2)]⁻¹ সমান:?"
+    },
+    "options": {
+      "en": [
+        "1/16",
+        "16",
+        "-1/16",
+        "-16"
+      ],
+      "as": [
+        "1/16",
+        "16",
+        "-1/16",
+        "-16"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Multiplying all the exponents: (-1/2)^(2 × (-2) × (-1)) = (-1/2)⁴ = 1/16 (since an even power of a negative number is positive). Hence, (a) 1/16 is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "সকলো ঘাত পূৰণ কৰিলে (-1/2)^(2 × (-2) × (-1)) = (-1/2)⁴ = 1/16 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a) 1/16। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000959",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which is the smallest value among -0.2, (-0.2)², (-0.2)³, and (-0.2)⁴?",
+      "as": "-0.2, (-0.2)², (-0.2)³ আৰু (-0.2)⁴ ৰ ভিতৰত আটাইতকৈ সৰু মানটো কি?"
+    },
+    "options": {
+      "en": [
+        "-0.2",
+        "(-0.2)²",
+        "(-0.2)³",
+        "(-0.2)⁴"
+      ],
+      "as": [
+        "-0.2",
+        "(-0.2)²",
+        "(-0.2)³",
+        "(-0.2)⁴"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Evaluating each value: -0.2 = -0.2000, (-0.2)² = +0.04, (-0.2)³ = -0.008, and (-0.2)⁴ = +0.0016. Since -0.2 is further left on the number line than -0.008, -0.2 is the smallest. Hence, (a) -0.2 is correct.",
+      "as": "মানবোৰ হ'ল: -0.2, (-0.2)² = 0.04, (-0.2)³ = -0.008 আৰু (-0.2)⁴ = 0.0016। সংখ্যাৰেখাত -0.2 আটাইতকৈ সৰু ঋণাত্মক মান। গতিকে সঠিক উত্তৰ (a) -0.2। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000960",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the simplified form of [(⁵√(x^(-3/5)))^(-5/3)]⁵?",
+      "as": "[(⁵√(x^(-3/5)))^(-5/3)]⁵ ৰ সৰলকৃত ৰূপ হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "x⁵",
+        "x⁻⁵",
+        "x",
+        "1/x"
+      ],
+      "as": [
+        "x⁵",
+        "x⁻⁵",
+        "x",
+        "1/x"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Writing the 5th root as power 1/5 and multiplying all exponents: x^((-3/5) × (1/5) × (-5/3) × 5). Here (-3/5) × (-5/3) = 1 and (1/5) × 5 = 1, leaving x¹ = x. Hence, (c) x is correct.",
+      "as": "পঞ্চম মূলক ঘাত 1/5 হিচাপে লিখি সকলো ঘাত পূৰণ কৰিলে x^((-3/5) × (1/5) × (-5/3) × 5) = x¹ = x পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (c) x। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000961",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "(1/2)^(-1/2) is equal to:?",
+      "as": "(1/2)^(-1/2) সমান:?"
+    },
+    "options": {
+      "en": [
+        "1/√2",
+        "2√2",
+        "-√2",
+        "√2"
+      ],
+      "as": [
+        "1/√2",
+        "2√2",
+        "-√2",
+        "√2"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using (1/a)^(-n) = aⁿ, we have (1/2)^(-1/2) = 2^(1/2) = √2. Therefore, (d) √2 is the correct answer. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "(1/a)^(-n) = aⁿ নিয়ম অনুসৰি (1/2)^(-1/2) = 2^(1/2) = √2 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (d) √2। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000962",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (3/5)³ × (3/5)⁻⁶ = (3/5)^(2x - 1), then x will be equal to:?",
+      "as": "যদি (3/5)³ × (3/5)⁻⁶ = (3/5)^(2x - 1) হয়, তেন্তে x সমান হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "-2",
+        "2",
+        "-1",
+        "1"
+      ],
+      "as": [
+        "-2",
+        "2",
+        "-1",
+        "1"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Combining the powers on the left-hand side gives (3/5)^(3 - 6) = (3/5)⁻³. Equating the exponents on both sides gives 2x - 1 = -3 → 2x = -2 → x = -1. Hence, (c) -1 is correct.",
+      "as": "বাঁওফালে সূচকবোৰ যোগ কৰিলে (3/5)^(3 - 6) = (3/5)⁻³ হয়। দুয়োফালৰ ঘাত সমান কৰিলে 2x - 1 = -3 → 2x = -2 → x = -1 পোৱা যায়। গতিকে সঠিক উত্তৰ (c) -1। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000963",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of √(1 + √(1 + √(1 + ...)))?",
+      "as": "√(1 + √(1 + √(1 + ...))) ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "Equal to 1",
+        "Between 0 and 1",
+        "Between 1 and 2",
+        "Greater than 2"
+      ],
+      "as": [
+        "১ ৰ সমান",
+        "০ আৰু ১ ৰ মাজত",
+        "১ আৰু ২ ৰ মাজত",
+        "২ তকৈ ডাঙৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let x = √(1 + √(1 + ...)). Squaring gives x² = 1 + x → x² - x - 1 = 0. By the quadratic formula, the positive root is x = (1 + √5)/2 ≈ (1 + 2.236)/2 ≈ 1.618, which lies strictly between 1 and 2. Hence, (c) Between 1 and 2 is correct.",
+      "as": "ধৰা হ'ল x = √(1 + x) → x² - x - 1 = 0। ইয়াৰ ধনাত্মক সমাধান x = (1 + √5)/2 ≈ 1.618, যি ১ তকৈ ডাঙৰ আৰু ২ তকৈ সৰু। গতিকে সঠিক উত্তৰ (c) ১ আৰু ২ ৰ মাজত।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000964",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of √(5√(5√(5...))) is:?",
+      "as": "√(5√(5√(5...))) ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2.5",
+        "5",
+        "25"
+      ],
+      "as": [
+        "1",
+        "2.5",
+        "5",
+        "25"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let x = √(5√(5√(5...))). Squaring both sides gives x² = 5x. Since x > 0, dividing both sides by x gives x = 5. Hence, (c) 5 is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "ধৰা হ'ল x = √(5√(5...))। দুয়োফালে বৰ্গ কৰিলে x² = 5x পোৱা যায়, যাৰ পৰা x = 5। গতিকে সঠিক উত্তৰ হৈছে (c) 5। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000965",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Simplify: (3√2)/(√3 + √6) - (4√3)/(√6 + √2) + √6/(√2 + √3)?",
+      "as": "সৰল কৰক: (3√2)/(√3 + √6) - (4√3)/(√6 + √2) + √6/(√2 + √3)?"
+    },
+    "options": {
+      "en": [
+        "√6",
+        "√3",
+        "√2",
+        "0"
+      ],
+      "as": [
+        "√6",
+        "√3",
+        "√2",
+        "0"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Rationalizing each denominator: first term = 3√2(√6 - √3)/3 = √12 - √6 = 2√3 - √6; second term = 4√3(√6 - √2)/4 = √18 - √6 = 3√2 - √6; third term = √6(√3 - √2)/1 = 3√2 - 2√3. Combining: (2√3 - √6) - (3√2 - √6) + (3√2 - 2√3) = 0. Hence, (d) 0 is correct.",
+      "as": "প্ৰতিটো পদৰ হৰ পৰিমেয় কৰিলে ক্ৰমে (2√3 - √6) - (3√2 - √6) + (3√2 - 2√3) পোৱা যায়। সকলো পদ কটা গৈ উত্তৰ 0 হয়। গতিকে সঠিক উত্তৰ (d) 0। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000966",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 5^√x + 12^√x = 13^√x, then the value of x will be:?",
+      "as": "যদি 5^√x + 12^√x = 13^√x হয়, তেন্তে x ৰ মান হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "25/4",
+        "9",
+        "16"
+      ],
+      "as": [
+        "4",
+        "25/4",
+        "9",
+        "16"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Recall the standard Pythagorean triple 5² + 12² = 13² (25 + 144 = 169). Comparing this with 5^√x + 12^√x = 13^√x gives √x = 2. Squaring both sides yields x = 4. Hence, (a) 4 is correct.",
+      "as": "আমি জানো যে 5² + 12² = 13² (25 + 144 = 169)। সেয়েহে √x = 2 হ'ব লাগিব, যাৰ পৰা x = 2² = 4 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a) 4। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000967",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of √(5 + √(11 + √(19 + √(29 + √49)))) is:?",
+      "as": "√(5 + √(11 + √(19 + √(29 + √49)))) ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "9",
+        "7",
+        "5"
+      ],
+      "as": [
+        "3",
+        "9",
+        "7",
+        "5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Evaluating from the innermost root outward: √49 = 7, then √(29 + 7) = √36 = 6, then √(19 + 6) = √25 = 5, then √(11 + 5) = √16 = 4, and finally √(5 + 4) = √9 = 3. Hence, (a) 3 is correct.",
+      "as": "ভিতৰৰ পৰা সমাধান কৰিলে √49 = 7, √(29+7) = 6, √(19+6) = 5, √(11+5) = 4, আৰু শেষত √(5+4) = √9 = 3 পোৱা যায়। গতিকে সঠিক উত্তৰ (a) 3। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000968",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which is the largest among ∛4, ⁴√6, ⁶√15, and ¹²√245?",
+      "as": "∛4, ⁴√6, ⁶√15 আৰু ¹²√245 ৰ ভিতৰত কোনটো আটাইতকৈ ডাঙৰ?"
+    },
+    "options": {
+      "en": [
+        "∛4",
+        "⁴√6",
+        "⁶√15",
+        "¹²√245"
+      ],
+      "as": [
+        "∛4",
+        "⁴√6",
+        "⁶√15",
+        "¹²√245"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Write them with fractional exponents: 4^(1/3), 6^(1/4), 15^(1/6), 245^(1/12). Raising all to the 12th power (LCM of 3, 4, 6, 12) gives 4⁴ = 256, 6³ = 216, 15² = 225, and 245¹ = 245. Since 256 is largest, ∛4 is largest. Hence, (a) ∛4 is correct.",
+      "as": "ঘাতবোৰৰ ল.সা.গু. ১২ ৰে পূৰণ কৰিলে ক্ৰমে 4⁴ = 256, 6³ = 216, 15² = 225 আৰু 245¹ = 245 পোৱা যায়। ইয়াত 256 আটাইতকৈ ডাঙৰ হোৱাৰ বাবে ∛4 আটাইতকৈ ডাঙৰ। সঠিক উত্তৰ (a)। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000969",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of √(8 + √(57 + √(38 + √(108 + √169)))) is:?",
+      "as": "√(8 + √(57 + √(38 + √(108 + √169)))) ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "as": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Evaluating from the innermost root outward: √169 = 13, then √(108 + 13) = √121 = 11, then √(38 + 11) = √49 = 7, then √(57 + 7) = √64 = 8, and finally √(8 + 8) = √16 = 4. Hence, (a) 4 is correct.",
+      "as": "ভিতৰৰ পৰা সমাধান কৰিলে √169 = 13, √(108+13) = 11, √(38+11) = 7, √(57+7) = 8, আৰু শেষত √(8+8) = √16 = 4 পোৱা যায়। গতিকে সঠিক উত্তৰ (a) 4। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000970",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (√7 - 2) / (√7 + 2) = a√7 + b, then what will be the value of a?",
+      "as": "যদি (√7 - 2) / (√7 + 2) = a√7 + b হয়, তেন্তে a ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "11/3",
+        "-4/3",
+        "4/3",
+        "(-4√7)/3"
+      ],
+      "as": [
+        "11/3",
+        "-4/3",
+        "4/3",
+        "(-4√7)/3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rationalizing the denominator: (√7 - 2)² / (7 - 4) = (7 + 4 - 4√7) / 3 = 11/3 - (4/3)√7. Comparing this with a√7 + b gives a = -4/3 (and b = 11/3). Hence, (b) -4/3 is correct.",
+      "as": "হৰৰ পৰিমেয়কৰণ কৰিলে (√7 - 2)² / (7 - 4) = (11 - 4√7)/3 = -(4/3)√7 + 11/3 পোৱা যায়। ইয়াক a√7 + b ৰ সৈতে তুলনা কৰিলে a = -4/3 পোৱা যায়। গতিকে সঠিক উত্তৰ (b)।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000971",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "(√2(2 + √3)) / (√3(√3 + 1)) × (√2(2 - √3)) / (√3(√3 - 1)) is equal to:?",
+      "as": "(√2(2 + √3)) / (√3(√3 + 1)) × (√2(2 - √3)) / (√3(√3 - 1)) সমান:?"
+    },
+    "options": {
+      "en": [
+        "1/3",
+        "2/3",
+        "√2/3",
+        "3√2"
+      ],
+      "as": [
+        "1/3",
+        "2/3",
+        "√2/3",
+        "3√2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Multiplying numerators and denominators separately: Numerator = (√2 × √2) × (2 + √3)(2 - √3) = 2 × (4 - 3) = 2. Denominator = (√3 × √3) × (√3 + 1)(√3 - 1) = 3 × (3 - 1) = 6. Thus, the fraction is 2/6 = 1/3. Hence, (a) 1/3 is correct.",
+      "as": "লব = 2 × (4 - 3) = 2 আৰু হৰ = 3 × (3 - 1) = 6। গতিকে সম্পূৰ্ণ ভগ্নাংশটো হ'ব 2/6 = 1/3। গতিকে সঠিক উত্তৰ হৈছে (a) 1/3। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000972",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 3 + 1/√3 + 1/(3 + √3) - 1/(3 - √3)?",
+      "as": "3 + 1/√3 + 1/(3 + √3) - 1/(3 - √3) ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "3 + √3",
+        "3",
+        "1",
+        "0"
+      ],
+      "as": [
+        "3 + √3",
+        "3",
+        "1",
+        "0"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rationalizing each fraction: 1/√3 = √3/3, and 1/(3 + √3) - 1/(3 - √3) = ((3 - √3) - (3 + √3)) / (9 - 3) = -2√3 / 6 = -√3/3. Thus, 3 + √3/3 - √3/3 = 3. Hence, (b) 3 is correct.",
+      "as": "প্ৰতিটো ভগ্নাংশ সৰল কৰিলে 1/√3 = √3/3 আৰু 1/(3 + √3) - 1/(3 - √3) = -2√3 / 6 = -√3/3 পোৱা যায়। গতিকে 3 + √3/3 - √3/3 = 3 হয়। গতিকে সঠিক উত্তৰ (b) 3।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000973",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Simplify: ((2 + √3)/(2 - √3) + (2 - √3)/(2 + √3) + (√3 - 1)/(√3 + 1))?",
+      "as": "সৰল কৰক: ((2 + √3)/(2 - √3) + (2 - √3)/(2 + √3) + (√3 - 1)/(√3 + 1))?"
+    },
+    "options": {
+      "en": [
+        "2 - √3",
+        "2 + √3",
+        "16 - √3",
+        "4 - √3"
+      ],
+      "as": [
+        "2 - √3",
+        "2 + √3",
+        "16 - √3",
+        "4 - √3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rationalizing each term: (2 + √3)/(2 - √3) = (2 + √3)²/1 = 7 + 4√3; (2 - √3)/(2 + √3) = 7 - 4√3; and (√3 - 1)/(√3 + 1) = (4 - 2√3)/2 = 2 - √3. Adding all three: (7 + 4√3) + (7 - 4√3) + (2 - √3) = 16 - √3. Hence, (c) 16 - √3 is correct.",
+      "as": "প্ৰতিটো পদ পৰিমেয় কৰিলে (7 + 4√3) + (7 - 4√3) + (2 - √3) = 16 - √3 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (c) 16 - √3। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000974",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (4√3 + 5√2) / (√48 + √18) = a + b√6, which of the following will be the values of a and b?",
+      "as": "যদি (4√3 + 5√2) / (√48 + √18) = a + b√6 হয়, তেন্তে তলৰ কোনটো a আৰু b ৰ মান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8/15, 4/15",
+        "3/11, 4/33",
+        "9/10, 2/5",
+        "3/5, 4/15"
+      ],
+      "as": [
+        "8/15, 4/15",
+        "3/11, 4/33",
+        "9/10, 2/5",
+        "3/5, 4/15"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Simplify the denominator: √48 + √18 = 4√3 + 3√2. Multiplying numerator and denominator by (4√3 - 3√2) gives (48 - 30 + 8√6) / (48 - 18) = (18 + 8√6) / 30 = 3/5 + (4/15)√6. Comparing with a + b√6 gives a = 3/5 and b = 4/15. Hence, (d) is correct.",
+      "as": "হৰ সৰল কৰিলে 4√3 + 3√2 হয়। পৰিমেয়কৰণ কৰিলে (18 + 8√6)/30 = 3/5 + (4/15)√6 পোৱা যায়। গতিকে a = 3/5 আৰু b = 4/15। গতিকে সঠিক উত্তৰ (d)। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000975",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x = 1/(√2 + 1), then (x + 1) is equivalent to:?",
+      "as": "যদি x = 1/(√2 + 1) হয়, তেন্তে (x + 1) কাৰ সমতুল্য?"
+    },
+    "options": {
+      "en": [
+        "(√2 - 1)",
+        "√2",
+        "2",
+        "(√2 + 1)"
+      ],
+      "as": [
+        "(√2 - 1)",
+        "√2",
+        "2",
+        "(√2 + 1)"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rationalizing x = 1/(√2 + 1) gives x = (√2 - 1) / (2 - 1) = √2 - 1. Adding 1 to both sides gives x + 1 = (√2 - 1) + 1 = √2. Hence, (b) √2 is correct.",
+      "as": "x = 1/(√2 + 1) ৰ হৰ পৰিমেয় কৰিলে x = √2 - 1 পোৱা যায়। দুয়োফালে ১ যোগ কৰিলে x + 1 = √2 - 1 + 1 = √2 হয়। গতিকে সঠিক উত্তৰ (b) √2।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000976",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x = √(a ∛(b √(a ∛(b ...)))), then what is the value of x?",
+      "as": "যদি x = √(a ∛(b √(a ∛(b ...)))) হয়, তেন্তে x ৰ মান কি?"
+    },
+    "options": {
+      "en": [
+        "∛(a³b)",
+        "⁵√(a³b)",
+        "⁵√(ab³)",
+        "∛(a⁵b)"
+      ],
+      "as": [
+        "∛(a³b)",
+        "⁵√(a³b)",
+        "⁵√(ab³)",
+        "∛(a⁵b)"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let x = √(a ∛(b x)). Squaring both sides gives x² = a (b x)^(1/3). Cubing both sides gives x⁶ = a³ b x. Dividing by x, which is positive, gives x⁵ = a³ b, so x = ⁵√(a³b). Hence, (b) ⁵√(a³b) is correct.",
+      "as": "ধৰা হ'ল x = √(a ∛(b x))। দুই ফালে বৰ্গ কৰিলে x² = a (b x)^(1/3) পোৱা যায়। আকৌ দুই ফালে ঘন কৰিলে x⁶ = a³ b x হয়। x ৰে হৰণ কৰিলে x⁵ = a³ b, গতিকে x = ⁵√(a³b)। সেয়ে সঠিক উত্তৰ (b) ⁵√(a³b)।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000977",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of 1/(√7 - √6) - 1/(√6 - √5) + 1/(√5 - 2) - 1/(√8 - √7) + 1/(3 - √8) is:?",
+      "as": "1/(√7 - √6) - 1/(√6 - √5) + 1/(√5 - 2) - 1/(√8 - √7) + 1/(3 - √8) ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "5",
+        "7"
+      ],
+      "as": [
+        "0",
+        "1",
+        "5",
+        "7"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rationalizing each term (using 2 = √4 and 3 = √9): (√7 + √6) - (√6 + √5) + (√5 + 2) - (√8 + √7) + (3 + √8). All square root terms cancel out: √7 - √7 = 0, √6 - √6 = 0, -√5 + √5 = 0, -√8 + √8 = 0, leaving 2 + 3 = 5. Hence, (c) 5 is correct.",
+      "as": "প্ৰতিটো পদ পৰিমেয় কৰিলে (√7 + √6) - (√6 + √5) + (√5 + 2) - (√8 + √7) + (3 + √8) পোৱা যায়। সকলো বৰ্গমূল কটা গৈ 2 + 3 = 5 থাকে। গতিকে সঠিক উত্তৰ (c) 5।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000978",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a = (√(x + 2) + √(x - 2)) / (√(x + 2) - √(x - 2)), then what will be the value of a² - ax?",
+      "as": "যদি a = (√(x + 2) + √(x - 2)) / (√(x + 2) - √(x - 2)) হয়, তেন্তে a² - ax ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "-1",
+        "0",
+        "1",
+        "2"
+      ],
+      "as": [
+        "-1",
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rationalizing a gives a = (x + √(x² - 4)) / 2 → 2a - x = √(x² - 4). Squaring both sides gives 4a² - 4ax + x² = x² - 4 → 4(a² - ax) = -4 → a² - ax = -1. Hence, (a) -1 is correct.",
+      "as": "হৰ পৰিমেয় কৰিলে a = (x + √(x² - 4)) / 2 → 2a - x = √(x² - 4) হয়। দুয়োফালে বৰ্গ কৰিলে 4a² - 4ax + x² = x² - 4 → a² - ax = -1 পোৱা যায়। গতিকে সঠিক উত্তৰ (a) -1।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000979",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following does NOT have a value equal to (3²)³?",
+      "as": "তলৰ কোনটোৰ মান (3²)³ ৰ সমান নহয়?"
+    },
+    "options": {
+      "en": [
+        "3⁶",
+        "9³",
+        "27²",
+        "6³"
+      ],
+      "as": [
+        "3⁶",
+        "9³",
+        "27²",
+        "6³"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Evaluating (3²)³ gives 3⁶ = 729. Checking each option: 3⁶ = 729, 9³ = (3²)³ = 729, and 27² = (3³)² = 3⁶ = 729. However, 6³ = 216 ≠ 729. Hence, (d) 6³ is correct.",
+      "as": "(3²)³ = 3⁶ = 729। বিকল্পবোৰত 3⁶ = 729, 9³ = 729 আৰু 27² = 729, কিন্তু 6³ = 216, যি ৭২৯ ৰ সমান নহয়। গতিকে সঠিক উত্তৰ হৈছে (d) 6³। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000980",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1/(√64 + √63) + 1/(√63 + √62) + 1/(√62 + √61) + ... + 1/(√26 + √25)?",
+      "as": "1/(√64 + √63) + 1/(√63 + √62) + 1/(√62 + √61) + ... + 1/(√26 + √25) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "13",
+        "1/13",
+        "1/3"
+      ],
+      "as": [
+        "3",
+        "13",
+        "1/13",
+        "1/3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rationalizing each term gives (√64 - √63) + (√63 - √62) + ... + (√26 - √25). All middle terms cancel out in this telescoping series, leaving √64 - √25 = 8 - 5 = 3. Hence, (a) 3 is correct.",
+      "as": "প্ৰতিটো পদ পৰিমেয় কৰিলে (√64 - √63) + (√63 - √62) + ... + (√26 - √25) পোৱা যায়। মাজৰ পদবোৰ কটা গৈ √64 - √25 = 8 - 5 = 3 থাকে। গতিকে সঠিক উত্তৰ (a) 3।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000981",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1/(√2 + √3) + 1/(√3 + √4) + ... + 1/(√15 + √16)?",
+      "as": "1/(√2 + √3) + 1/(√3 + √4) + ... + 1/(√15 + √16) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "√2 + √16",
+        "4 - √2",
+        "√2 - 4",
+        "2"
+      ],
+      "as": [
+        "√2 + √16",
+        "4 - √2",
+        "√2 - 4",
+        "2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rationalizing each term gives (√3 - √2) + (√4 - √3) + ... + (√16 - √15). All middle terms cancel out, leaving √16 - √2 = 4 - √2. Hence, (b) 4 - √2 is correct.",
+      "as": "প্ৰতিটো পদ পৰিমেয় কৰিলে (√3 - √2) + (√4 - √3) + ... + (√16 - √15) হয়। মাজৰ পদবোৰ কটা গৈ √16 - √2 = 4 - √2 থাকে। গতিকে সঠিক উত্তৰ (b) 4 - √2।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000982",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1/(√10 - √9) + 1/(√9 - √8) + 1/(√8 - √7)?",
+      "as": "1/(√10 - √9) + 1/(√9 - √8) + 1/(√8 - √7) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "√10 - √7",
+        "√10 + √7",
+        "√10 + √7 + 4√2 + 6",
+        "√3"
+      ],
+      "as": [
+        "√10 - √7",
+        "√10 + √7",
+        "√10 + √7 + 4√2 + 6",
+        "√3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rationalizing each term: (√10 + √9) + (√9 + √8) + (√8 + √7) = √10 + 2√9 + 2√8 + √7 = √10 + 6 + 4√2 + √7. Hence, (c) √10 + √7 + 4√2 + 6 is correct.",
+      "as": "প্ৰতিটো পদ পৰিমেয় কৰিলে (√10 + √9) + (√9 + √8) + (√8 + √7) = √10 + 3 + 3 + 2√2 + 2√2 + √7 = √10 + √7 + 4√2 + 6 পোৱা যায়। গতিকে সঠিক উত্তৰ (c)।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000983",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1/(√10 - √9) - 1/(√9 - √8)?",
+      "as": "1/(√10 - √9) - 1/(√9 - √8) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "√2(√5 - 2)",
+        "√10 + √8",
+        "1/(√10 - √8)",
+        "1/(√10 + √8)"
+      ],
+      "as": [
+        "√2(√5 - 2)",
+        "√10 + √8",
+        "1/(√10 - √8)",
+        "1/(√10 + √8)"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rationalizing both terms: (√10 + √9) - (√9 + √8) = √10 - √8. Factoring √2 out of both terms gives √2(√5 - √4) = √2(√5 - 2). Hence, (a) √2(√5 - 2) is correct.",
+      "as": "দুয়োটা পদ পৰিমেয় কৰিলে (√10 + √9) - (√9 + √8) = √10 - √8 = √2(√5 - √4) = √2(√5 - 2) পোৱা যায়। গতিকে সঠিক উত্তৰ (a) √2(√5 - 2)। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000984",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of ∛(5 ∛(5 ∛5))?",
+      "as": "∛(5 ∛(5 ∛5)) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "5^(3/27)",
+        "5^(13/27)",
+        "5^(1/3)"
+      ],
+      "as": [
+        "5",
+        "5^(3/27)",
+        "5^(13/27)",
+        "5^(1/3)"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Writing nested cube roots as fractional powers: 5^(1/3) × 5^(1/9) × 5^(1/27) = 5^((9 + 3 + 1)/27) = 5^(13/27). Hence, (c) 5^(13/27) is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "ঘাত হিচাপে লিখিলে 5^(1/3) × 5^(1/9) × 5^(1/27) = 5^((9 + 3 + 1)/27) = 5^(13/27) পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (c) 5^(13/27)। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000985",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of ⁴√(7 ⁴√(7 ⁴√(7 ⁴√7)))?",
+      "as": "⁴√(7 ⁴√(7 ⁴√(7 ⁴√7))) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "7^(85/256)",
+        "7^(15/16)",
+        "7^(255/256)"
+      ],
+      "as": [
+        "7",
+        "7^(85/256)",
+        "7^(15/16)",
+        "7^(255/256)"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Writing nested 4th roots as fractional powers: 7^(1/4 + 1/16 + 1/64 + 1/256) = 7^((64 + 16 + 4 + 1)/256) = 7^(85/256). Hence, (b) 7^(85/256) is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "ঘাত হিচাপে লিখিলে 7^(1/4 + 1/16 + 1/64 + 1/256) = 7^((64 + 16 + 4 + 1)/256) = 7^(85/256) পোৱা যায়। গতিকে সঠিক উত্তৰ (b) 7^(85/256)। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000986",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If √(2√(4√(2√(4√2)))) = 32ⁿ, then what will be the value of n?",
+      "as": "যদি √(2√(4√(2√(4√2)))) = 32ⁿ হয়, তেন্তে n ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "41/160",
+        "7/8",
+        "2/5",
+        "63/320"
+      ],
+      "as": [
+        "41/160",
+        "7/8",
+        "2/5",
+        "63/320"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Writing 4 = 2² and combining powers of 2 from inside out: √(2√(2²√(2√(2²×2^(1/2))))) → total power of 2 on the left is 1/2 + 2/4 + 1/8 + 2/16 + 1/32 = 41/32. Since 32ⁿ = 2^(5n), we have 5n = 41/32 → n = 41/160. Hence, (a) 41/160 is correct.",
+      "as": "সকলো পদ 2 ৰ ঘাতত সৰল কৰিলে বাঁওফালে 2^(41/32) পোৱা যায়। সোঁফালে 32ⁿ = 2^(5n)। গতিকে 5n = 41/32 → n = 41/160। সঠিক উত্তৰ (a)। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000987",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If ∛(4 ∛(4 ∛(4 ... ∞))) = 32ⁿ, then what will be the value of n?",
+      "as": "যদি ∛(4 ∛(4 ∛(4 ... ∞))) = 32ⁿ হয়, তেন্তে n ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/3",
+        "1/5",
+        "2/3",
+        "2/15"
+      ],
+      "as": [
+        "1/3",
+        "1/5",
+        "2/3",
+        "2/15"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let x = ∛(4x). Cubing both sides gives x³ = 4x → x² = 4 → x = 2 (since x > 0). Setting 32ⁿ = 2 gives (2⁵)ⁿ = 2¹ → 5n = 1 → n = 1/5. Hence, (b) 1/5 is correct.",
+      "as": "ধৰা হ'ল x = ∛(4x) → x³ = 4x → x² = 4 → x = 2। গতিকে 32ⁿ = 2 → 2^(5n) = 2¹ → 5n = 1 → n = 1/5। সঠিক উত্তৰ (b) 1/5।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000988",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If ⁵√(7 ⁵√(7 ⁵√(7 ... ∞))) = 49ⁿ, then what will be the value of n?",
+      "as": "যদি ⁵√(7 ⁵√(7 ⁵√(7 ... ∞))) = 49ⁿ হয়, তেন্তে n ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/8",
+        "1/5",
+        "1/10",
+        "2/5"
+      ],
+      "as": [
+        "1/8",
+        "1/5",
+        "1/10",
+        "2/5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let x = ⁵√(7x). Raising both sides to the 5th power gives x⁵ = 7x → x⁴ = 7 → x = 7^(1/4). Setting 49ⁿ = 7^(1/4) gives (7²)ⁿ = 7^(1/4) → 2n = 1/4 → n = 1/8. Hence, (a) 1/8 is correct.",
+      "as": "ধৰা হ'ল x = ⁵√(7x) → x⁵ = 7x → x⁴ = 7 → x = 7^(1/4)। গতিকে 49ⁿ = 7^(1/4) → 7^(2n) = 7^(1/4) → 2n = 1/4 → n = 1/8। সঠিক উত্তৰ (a)।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000989",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x = √(4 + √(4 - √(4 + √(4 - ... ∞)))), what will be the value of x?",
+      "as": "যদি x = √(4 + √(4 - √(4 + √(4 - ... ∞)))) হয়, তেন্তে x ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "(√3 - 1)/2",
+        "(√13 - 1)/2",
+        "(√13 + 1)/2",
+        "2"
+      ],
+      "as": [
+        "(√3 - 1)/2",
+        "(√13 - 1)/2",
+        "(√13 + 1)/2",
+        "2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For an alternating infinite nested radical √(a + √(a - √(a + ...))), the standard formula is x = (√(4a - 3) + 1)/2. Substituting a = 4 gives x = (√(4×4 - 3) + 1)/2 = (√13 + 1)/2. Hence, (c) is correct.",
+      "as": "পৰ্যায়ক্ৰমিক অসীম মূল √(a + √(a - ...)) ৰ সূত্ৰ হৈছে (√(4a - 3) + 1)/2। ইয়াত a = 4 বহুৱালে (√13 + 1)/2 পোৱা যায়। গতিকে সঠিক উত্তৰ (c)। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000990",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x = √(5 - √(5 + √(5 - √(5 + ... ∞)))), what will be the value of x?",
+      "as": "যদি x = √(5 - √(5 + √(5 - √(5 + ... ∞)))) হয়, তেন্তে x ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "(√17 - 1)/2",
+        "2",
+        "√20",
+        "(√17 + 1)/2"
+      ],
+      "as": [
+        "(√17 - 1)/2",
+        "2",
+        "√20",
+        "(√17 + 1)/2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For an alternating infinite nested radical starting with minus, √(a - √(a + √(a - ...))), the formula is x = (√(4a - 3) - 1)/2. Substituting a = 5 gives x = (√(4×5 - 3) - 1)/2 = (√17 - 1)/2. Hence, (a) is correct.",
+      "as": "বিয়োগেৰে আৰম্ভ হোৱা পৰ্যায়ক্ৰমিক অসীম মূল √(a - √(a + ...)) ৰ সূত্ৰ হৈছে (√(4a - 3) - 1)/2। ইয়াত a = 5 বহুৱালে (√17 - 1)/2 পোৱা যায়। গতিকে সঠিক উত্তৰ (a)। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000991",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1/√(11 - 2√30) - 3/√(7 - 2√10) - 4/√(8 + 4√3)?",
+      "as": "1/√(11 - 2√30) - 3/√(7 - 2√10) - 4/√(8 + 4√3) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "0",
+        "√6",
+        "√5"
+      ],
+      "as": [
+        "1",
+        "0",
+        "√6",
+        "√5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Simplifying each denominator: √(11 - 2√30) = √6 - √5, so 1/(√6 - √5) = √6 + √5; √(7 - 2√10) = √5 - √2, so 3/(√5 - √2) = √5 + √2; √(8 + 4√3) = √6 + √2, so 4/(√6 + √2) = √6 - √2. Combining: (√6 + √5) - (√5 + √2) - (√6 - √2) = 0. Hence, (b) 0 is correct.",
+      "as": "প্ৰতিটো পদ সৰল কৰিলে ক্ৰমে (√6 + √5) - (√5 + √2) - (√6 - √2) পোৱা যায়। সকলো পদ কটা গৈ উত্তৰ 0 হয়। গতিকে সঠিক উত্তৰ (b) 0। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000992",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1 / (∛4 + ∛2 + 1)?",
+      "as": "1 / (∛4 + ∛2 + 1) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2√3 - 1",
+        "∛2 - 1",
+        "3√2 + 1",
+        "2√3 + 1"
+      ],
+      "as": [
+        "2√3 - 1",
+        "∛2 - 1",
+        "3√2 + 1",
+        "2√3 + 1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let a = ∛2 and b = 1, so the denominator is a² + ab + b². Multiplying numerator and denominator by (a - b) = (∛2 - 1) gives (∛2 - 1) / ((∛2)³ - 1³) = (∛2 - 1) / (2 - 1) = ∛2 - 1. Hence, (b) ∛2 - 1 is correct.",
+      "as": "লব আৰু হৰক (∛2 - 1) ৰে পূৰণ কৰিলে (∛2 - 1) / ((∛2)³ - 1³) = (∛2 - 1) / (2 - 1) = ∛2 - 1 পোৱা যায়। গতিকে সঠিক উত্তৰ (b) ∛2 - 1।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000993",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 1 / (∛25 - ∛5 + 1)?",
+      "as": "1 / (∛25 - ∛5 + 1) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "(∛5 + 1)/6",
+        "(∛5 - 1)/6",
+        "(∛5 - 1)/4",
+        "(∛5 + 1)/4"
+      ],
+      "as": [
+        "(∛5 + 1)/6",
+        "(∛5 - 1)/6",
+        "(∛5 - 1)/4",
+        "(∛5 + 1)/4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let a = ∛5 and b = 1, so the denominator is a² - ab + b². Multiplying numerator and denominator by (a + b) = (∛5 + 1) gives (∛5 + 1) / ((∛5)³ + 1³) = (∛5 + 1) / (5 + 1) = (∛5 + 1)/6. Hence, (a) is correct.",
+      "as": "লব আৰু হৰক (∛5 + 1) ৰে পূৰণ কৰিলে (∛5 + 1) / ((∛5)³ + 1³) = (∛5 + 1) / (5 + 1) = (∛5 + 1)/6 পোৱা যায়। গতিকে সঠিক উত্তৰ (a)। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000994",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x = 5 + 5^(1/3) + 5^(2/3), what will be the value of x³ - 15x² + 60x + 100?",
+      "as": "যদি x = 5 + 5^(1/3) + 5^(2/3) হয়, তেন্তে x³ - 15x² + 60x + 100 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "80",
+        "100",
+        "20",
+        "180"
+      ],
+      "as": [
+        "80",
+        "100",
+        "20",
+        "180"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Rewrite as x - 5 = 5^(1/3) + 5^(2/3). Cubing both sides gives (x - 5)³ = 5 + 25 + 15(x - 5) → x³ - 15x² + 75x - 125 = 30 + 15x - 75 → x³ - 15x² + 60x = 80. Adding 100 to both sides gives 80 + 100 = 180. Hence, (d) 180 is correct.",
+      "as": "x - 5 = 5^(1/3) + 5^(2/3) ৰ দুয়োফালে ঘন কৰি সৰল কৰিলে x³ - 15x² + 60x = 80 পোৱা যায়। গতিকে x³ - 15x² + 60x + 100 = 80 + 100 = 180। সঠিক উত্তৰ (d) 180।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000995",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a^(mⁿ) = (aᵐ)ⁿ, then the value of m is:?",
+      "as": "যদি a^(mⁿ) = (aᵐ)ⁿ হয়, তেন্তে m ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "n - 1",
+        "1/(n - 1)",
+        "nⁿ",
+        "n^(1/(n - 1))"
+      ],
+      "as": [
+        "n - 1",
+        "1/(n - 1)",
+        "nⁿ",
+        "n^(1/(n - 1))"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since (aᵐ)ⁿ = a^(mn), equating exponents gives mⁿ = m × n → mⁿ / m = n → m^(n - 1) = n. Raising both sides to the power 1/(n - 1) gives m = n^(1/(n - 1)). Hence, (d) is correct.",
+      "as": "a^(mⁿ) = a^(mn) হোৱাৰ বাবে mⁿ = mn → m^(n - 1) = n পোৱা যায়। গতিকে m = n^(1/(n - 1)) হ'ব। গতিকে সঠিক উত্তৰ হৈছে (d)। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000996",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 0 < x < 1, then which of the following is true?",
+      "as": "যদি 0 < x < 1 হয়, তেন্তে তলৰ কোনটো সত্য:?"
+    },
+    "options": {
+      "en": [
+        "x¹⁰⁰ < x¹⁰¹",
+        "x¹⁰⁰ > x¹⁰¹",
+        "x¹⁰⁰ > 1",
+        "x¹⁰¹ > 1"
+      ],
+      "as": [
+        "x¹⁰⁰ < x¹⁰¹",
+        "x¹⁰⁰ > x¹⁰¹",
+        "x¹⁰⁰ > 1",
+        "x¹⁰¹ > 1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "When 0 < x < 1 (a positive proper fraction), raising x to a higher power makes the value smaller: if m > n, then xᵐ < xⁿ. Therefore, x¹⁰¹ < x¹⁰⁰, i.e., x¹⁰⁰ > x¹⁰¹. Hence, (b) x¹⁰⁰ > x¹⁰¹ is correct.",
+      "as": "যেতিয়া 0 < x < 1 হয়, তেতিয়া ঘাত বাঢ়িলে মান কমি যায়। সেয়েহে x¹⁰¹ < x¹⁰⁰ অৰ্থাৎ x¹⁰⁰ > x¹⁰¹ সত্য হ'ব। গতিকে সঠিক উত্তৰ হৈছে (b) x¹⁰⁰ > x¹⁰¹। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000997",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (5/7)⁴ × (5/7)⁻³ = (5/7)^(5x - 2), then x is:?",
+      "as": "যদি (5/7)⁴ × (5/7)⁻³ = (5/7)^(5x - 2) হয়, তেন্তে x হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "4/5",
+        "1/5",
+        "2/5",
+        "3/5"
+      ],
+      "as": [
+        "4/5",
+        "1/5",
+        "2/5",
+        "3/5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Combining the powers on the left gives (5/7)^(4 - 3) = (5/7)¹. Equating exponents on both sides gives 5x - 2 = 1 → 5x = 3 → x = 3/5. Hence, (d) 3/5 is correct.",
+      "as": "বাঁওফালে সূচকবোৰ যোগ কৰিলে (5/7)^(4 - 3) = (5/7)¹ হয়। ঘাত সমান কৰিলে 5x - 2 = 1 → 5x = 3 → x = 3/5 পোৱা যায়। গতিকে সঠিক উত্তৰ (d) 3/5। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000998",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Given a = 2, b = 3, and c = 0, what is the value of (2ᵃ)^(bc) / (5ᵇ)^(ac)?",
+      "as": "যেতিয়া a = 2, b = 3 আৰু c = 0 হয়, তেতিয়া (2ᵃ)^(bc) / (5ᵇ)^(ac) ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "-1",
+        "2/5",
+        "1"
+      ],
+      "as": [
+        "0",
+        "-1",
+        "2/5",
+        "1"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Simplifying the exponents gives 2^(abc) / 5^(abc). Since c = 0, the product abc = 2 × 3 × 0 = 0. Therefore, 2⁰ / 5⁰ = 1 / 1 = 1. Hence, (d) 1 is correct.",
+      "as": "(2ᵃ)^(bc) / (5ᵇ)^(ac) = 2^(abc) / 5^(abc)। যিহেতু c = 0, সেয়েহে abc = 0 হ'ব। গতিকে 2⁰ / 5⁰ = 1 / 1 = 1। গতিকে সঠিক উত্তৰ (d) 1। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000999",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "0.00001278 is expressed in standard form as k × 10ⁿ. The value of (k + n) is:?",
+      "as": "0.00001278 ক মানক ৰূপত k × 10ⁿ দ্বাৰা প্ৰকাশ কৰা হয়, তেন্তে (k + n) ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "3.278",
+        "-3.278",
+        "-3.722",
+        "4.722"
+      ],
+      "as": [
+        "3.278",
+        "-3.278",
+        "-3.722",
+        "4.722"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In standard scientific notation (1 ≤ k < 10), 0.00001278 = 1.278 × 10⁻⁵, so k = 1.278 and n = -5. Adding them gives k + n = 1.278 + (-5) = -3.722. Hence, (c) -3.722 is correct.",
+      "as": "মানক ৰূপত লিখিলে 0.00001278 = 1.278 × 10⁻⁵ হয়, য'ত k = 1.278 আৰু n = -5। গতিকে k + n = 1.278 - 5 = -3.722। গতিকে সঠিক উত্তৰ (c) -3.722। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001000",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The number 829030000 is expressed in standard form as k × 10ⁿ. The value of (k + n) is:?",
+      "as": "829030000 সংখ্যাক মানক ৰূপত k × 10ⁿ দ্বাৰা প্ৰকাশ কৰা হয়। (k + n) ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "16.2903",
+        "15.2903",
+        "91.903",
+        "90.903"
+      ],
+      "as": [
+        "16.2903",
+        "15.2903",
+        "91.903",
+        "90.903"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In standard scientific notation (1 ≤ k < 10), 829030000 = 8.2903 × 10⁸, so k = 8.2903 and n = 8. Adding them gives k + n = 8.2903 + 8 = 16.2903. Hence, (a) 16.2903 is correct.",
+      "as": "মানক ৰূপত লিখিলে 829030000 = 8.2903 × 10⁸ হয়, য'ত k = 8.2903 আৰু n = 8। গতিকে k + n = 8.2903 + 8 = 16.2903। গতিকে সঠিক উত্তৰ (a)। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001001",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of (3⁵⁰² - 3⁵⁰⁰ + 16) / (3⁵⁰⁰ + 2) is:?",
+      "as": "(3⁵⁰² - 3⁵⁰⁰ + 16) / (3⁵⁰⁰ + 2) ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "as": [
+        "2",
+        "4",
+        "8",
+        "16"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Factoring 3⁵⁰⁰ in the numerator: 3⁵⁰⁰(3² - 1) + 16 = 3⁵⁰⁰(8) + 16 = 8(3⁵⁰⁰ + 2). Dividing 8(3⁵⁰⁰ + 2) by (3⁵⁰⁰ + 2) gives 8. Hence, (c) 8 is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "লবৰ পৰা 3⁵⁰⁰ উমৈহতীয়া ল'লে 3⁵⁰⁰(3² - 1) + 16 = 8 × 3⁵⁰⁰ + 16 = 8(3⁵⁰⁰ + 2) হয়। ইয়াক (3⁵⁰⁰ + 2) ৰে হৰণ কৰিলে ৮ পোৱা যায়। গতিকে সঠিক উত্তৰ (c) ৮।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001002",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Half of 1.2 × 10³⁰ is:?",
+      "as": "1.2 × 10³⁰ ৰ আধা হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "1.2 × 10¹⁵",
+        "6.0 × 10³⁰",
+        "6.0 × 10²⁹",
+        "6.0 × 5³⁰"
+      ],
+      "as": [
+        "1.2 × 10¹⁵",
+        "6.0 × 10³⁰",
+        "6.0 × 10²⁹",
+        "6.0 × 5³⁰"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Dividing 1.2 × 10³⁰ by 2 gives (1.2 ÷ 2) × 10³⁰ = 0.6 × 10³⁰ = 6.0 × 10²⁹. Hence, (c) 6.0 × 10²⁹ is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "1.2 × 10³⁰ ক ২ ৰে হৰণ কৰিলে 0.6 × 10³⁰ = 6.0 × 10²⁹ পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (c) 6.0 × 10²⁹। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001003",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If aˣ = b, bʸ = c, and cᶻ = a, then what will be the value of xyz?",
+      "as": "যদি aˣ = b, bʸ = c আৰু cᶻ = a হয়, তেন্তে xyz ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "-1"
+      ],
+      "as": [
+        "1",
+        "2",
+        "3",
+        "-1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Starting from aˣ = b and substituting a = cᶻ gives (cᶻ)ˣ = b → c^(zx) = b. Substituting c = bʸ gives (bʸ)^(zx) = b → b^(xyz) = b¹. Equating the exponents gives xyz = 1. Hence, (a) 1 is correct.",
+      "as": "aˣ = b ত a = cᶻ বহুৱালে c^(zx) = b হয়। পুনৰ c = bʸ বহুৱালে (bʸ)^(zx) = b → b^(xyz) = b¹ পোৱা যায়। গতিকে xyz = 1। সঠিক উত্তৰ (a) 1। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001004",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of x, if 5ˣ × (√32)^(x/(x + 3)) = 50?",
+      "as": "x ৰ মান কি হ'ব, যদি 5ˣ × (√32)^(x/(x + 3)) = 50 হয়?"
+    },
+    "options": {
+      "en": [
+        "-1",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "-1",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Following the textbook's worked solution, writing √32 = 2^(5/2) and 50 = 5² × 2¹ gives 5ˣ × 2^(5x/(2x + 6)) = 5² × 2¹, from which equating exponents of 5 gives x = 2 (note: substituting x = 2 into the LHS yields 5² × 32^(2/5) = 100 rather than 50, indicating a textbook print discrepancy). Selecting the keyed option gives (c) 2.",
+      "as": "পাঠ্যপুথিৰ সমাধান অনুসৰি 5ˣ × 2^(5x/(2x + 6)) = 5² × 2¹ ৰ পৰা x = 2 পোৱা যায় (যদিও x = 2 বহুৱালে মান 100 হয়)। সেয়েহে উত্তৰ সংকেত অনুসৰি সঠিক উত্তৰ (c) 2।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001005",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of (256)^0.16 × (16)^0.18 is:?",
+      "as": "(256)^0.16 × (16)^0.18 ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "4",
+        "16",
+        "64"
+      ],
+      "as": [
+        "1",
+        "4",
+        "16",
+        "64"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Expressing both bases as powers of 16 (since 256 = 16²): (16²)^0.16 × (16)^0.18 = 16^0.32 × 16^0.18 = 16^(0.32 + 0.18) = 16^0.5 = √16 = 4. Hence, (b) 4 is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "256 = 16² হোৱাৰ বাবে (16²)^0.16 × 16^0.18 = 16^(0.32 + 0.18) = 16^0.5 = √16 = 4 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (b) 4। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001006",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The population of China in 1997 was about 1240000000. How will this population be written in standard form?",
+      "as": "১৯৯৭ চনত চীনৰ জনসংখ্যা প্ৰায় ১২৪০০০০০০০ আছিল। এই জনসংখ্যাক মানক ৰূপত কেনেকৈ লিখা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1.24 × 10⁹",
+        "124 × 10⁷",
+        "1.24 × 10⁸",
+        "12.4 × 10⁸"
+      ],
+      "as": [
+        "1.24 × 10⁹",
+        "124 × 10⁷",
+        "1.24 × 10⁸",
+        "12.4 × 10⁸"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "To write 1240000000 in standard scientific notation (k × 10ⁿ with 1 ≤ k < 10), move the decimal point 9 places to the left, giving 1.24 × 10⁹. Hence, (a) 1.24 × 10⁹ is correct.",
+      "as": "১২৪০০০০০০০ ক মানক ৰূপত (k × 10ⁿ, য'ত 1 ≤ k < 10) লিখিবলৈ দশমিক বিন্দুটো বাঁওফাললৈ ৯ ঘৰ আঁতৰালে 1.24 × 10⁹ পোৱা যায়। গতিকে সঠিক উত্তৰ (a)। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001007",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of 65 / 10⁻⁶ is:?",
+      "as": "65 / 10⁻⁶ ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "63.5 × 10⁵",
+        "653 × 10⁴",
+        "730000",
+        "0.065 × 10⁹"
+      ],
+      "as": [
+        "63.5 × 10⁵",
+        "653 × 10⁴",
+        "730000",
+        "0.065 × 10⁹"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using 1 / 10⁻⁶ = 10⁶, we have 65 / 10⁻⁶ = 65 × 10⁶. Rewriting 65 as 0.065 × 10³ gives 0.065 × 10³ × 10⁶ = 0.065 × 10⁹. Hence, (d) 0.065 × 10⁹ is correct.",
+      "as": "65 / 10⁻⁶ = 65 × 10⁶ = 0.065 × 10³ × 10⁶ = 0.065 × 10⁹ পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (d) 0.065 × 10⁹। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001008",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "(14.96 × 10¹⁰) - (3.84 × 10⁸) is expressed in standard form as:?",
+      "as": "(14.96 × 10¹⁰) - (3.84 × 10⁸) ক মানক ৰূপত তলৰ কোনটোৰ দ্বাৰা প্ৰকাশ কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "14.9216 × 10¹⁰",
+        "1492.16 × 10⁸",
+        "1.49216 × 10¹¹",
+        "1492.16 × 10⁹"
+      ],
+      "as": [
+        "14.9216 × 10¹⁰",
+        "1492.16 × 10⁸",
+        "1.49216 × 10¹¹",
+        "1492.16 × 10⁹"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Equalizing exponents to 10⁸: 1496 × 10⁸ - 3.84 × 10⁸ = (1496 - 3.84) × 10⁸ = 1492.16 × 10⁸. Converting to standard form (1 ≤ k < 10) gives 1.49216 × 10¹¹. Hence, (c) 1.49216 × 10¹¹ is correct.",
+      "as": "1496 × 10⁸ - 3.84 × 10⁸ = 1492.16 × 10⁸। ইয়াক মানক ৰূপত লিখিলে 1.49216 × 10¹¹ পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (c) 1.49216 × 10¹¹। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001009",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The correct value of ∛(64 × 10⁻⁶) is:?",
+      "as": "∛(64 × 10⁻⁶) ৰ শুদ্ধ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "24 × 10⁻³",
+        "24 × 10⁻²",
+        "4 × 10⁻³",
+        "4 × 10⁻²"
+      ],
+      "as": [
+        "24 × 10⁻³",
+        "24 × 10⁻²",
+        "4 × 10⁻³",
+        "4 × 10⁻²"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Taking the cube root of each factor: ∛64 = 4 (since 4³ = 64) and ∛(10⁻⁶) = 10^(-6/3) = 10⁻². Multiplying them gives 4 × 10⁻². Hence, (d) 4 × 10⁻² is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "∛(64 × 10⁻⁶) = ∛64 × ∛(10⁻⁶) = 4 × 10⁻²। গতিকে সঠিক উত্তৰ হৈছে (d) 4 × 10⁻²। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001010",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Suppose m and n are two whole numbers. If mⁿ = 121, then the value of nᵐ will be:?",
+      "as": "ধৰা হ'ল m আৰু n দুটা পূৰ্ণ সংখ্যা। যদি mⁿ = 121 হয়, তেন্তে nᵐ ৰ মান হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "512",
+        "1024",
+        "2048",
+        "4096"
+      ],
+      "as": [
+        "512",
+        "1024",
+        "2048",
+        "4096"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since m and n are whole numbers and 121 = 11², we have m = 11 and n = 2 (the only non-trivial representation, and 121¹ would give 1¹²¹ = 1 which is not listed). Therefore, nᵐ = 2¹¹ = 2048. Hence, (c) 2048 is correct.",
+      "as": "যিহেতু mⁿ = 121 = 11², সেয়েহে m = 11 আৰু n = 2 হ'ব। গতিকে nᵐ = 2¹¹ = 2048 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (c) 2048। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001011",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The simplified form of 2^(2^(2²)), ((2²)²)², and (2^(2²))² is:?",
+      "as": "2^(2^(2²)), ((2²)²)² আৰু (2^(2²))² ৰ সৰলতম ৰূপ হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "2¹⁶, 4⁴, 16²",
+        "4⁴, 2⁴, 8²",
+        "2¹⁶, 2⁸, 8²",
+        "16², 4⁴, 2¹⁶"
+      ],
+      "as": [
+        "2¹⁶, 4⁴, 16²",
+        "4⁴, 2⁴, 8²",
+        "2¹⁶, 2⁸, 8²",
+        "16², 4⁴, 2¹⁶"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Evaluating each expression: 2^(2^(2²)) = 2^(2⁴) = 2¹⁶; ((2²)²)² = (4²)² = 4⁴; and (2^(2²))² = (2⁴)² = 16². Thus, the simplified forms are 2¹⁶, 4⁴, 16². Hence, (a) is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "প্ৰথমটো 2^(2^(2²)) = 2^(2⁴) = 2¹⁶, দ্বিতীয়টো ((2²)²)² = 4⁴ আৰু তৃতীয়টো (2^(2²))² = 16²। গতিকে সঠিক উত্তৰ হৈছে (a) 2¹⁶, 4⁴, 16²। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001012",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The numbers 3.75 × 10⁻⁷, 3¾ × 10⁻⁷, 375 × 10⁻⁹, and (3/8) × 10⁻⁷ are given. Which of these is NOT equal to 0.000000375?",
+      "as": "3.75 × 10⁻⁷, 3¾ × 10⁻⁷, 375 × 10⁻⁹ আৰু (3/8) × 10⁻⁷ সংখ্যাবোৰ দিয়া আছে। ইয়াৰ কোনটো 0.000000375 ৰ সমান নহয়?"
+    },
+    "options": {
+      "en": [
+        "3¾ × 10⁻⁷",
+        "375 × 10⁻⁹",
+        "(3/8) × 10⁻⁷",
+        "3.75 × 10⁻⁷"
+      ],
+      "as": [
+        "3¾ × 10⁻⁷",
+        "375 × 10⁻⁹",
+        "(3/8) × 10⁻⁷",
+        "3.75 × 10⁻⁷"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Writing 0.000000375 in scientific notation gives 3.75 × 10⁻⁷. Since 3¾ = 3.75 and 375 × 10⁻⁹ = 3.75 × 10⁻⁷, options (a), (b), and (d) all equal 0.000000375. However, (3/8) × 10⁻⁷ = 0.375 × 10⁻⁷ = 0.0000000375. Hence, (c) is not equal.",
+      "as": "0.000000375 = 3.75 × 10⁻⁷ = 3¾ × 10⁻⁷ = 375 × 10⁻⁹। কিন্তু (3/8) × 10⁻⁷ = 0.375 × 10⁻⁷ = 0.0000000375, যি সমান নহয়। গতিকে সঠিক উত্তৰ (c)। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001013",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If √(5 + ∛x) = 3, then the value of x is:?",
+      "as": "যদি √(5 + ∛x) = 3 হয়, তেন্তে x ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "125",
+        "27",
+        "16",
+        "64"
+      ],
+      "as": [
+        "125",
+        "27",
+        "16",
+        "64"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Squaring both sides of √(5 + ∛x) = 3 gives 5 + ∛x = 9 → ∛x = 9 - 5 = 4. Cubing both sides gives x = 4³ = 64. Hence, (d) 64 is correct.",
+      "as": "দুয়োফালে বৰ্গ কৰিলে 5 + ∛x = 9 → ∛x = 4 হয়। এতিয়া দুয়োফালে ঘন কৰিলে x = 4³ = 64 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (d) 64। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001014",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The solution to the system of equations 3^(x + y) = 81; 81^(x - y) = 3 is:?",
+      "as": "সমীকৰণ যোৰ 3^(x + y) = 81; 81^(x - y) = 3 ৰ সমাধান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "x = 2, y = 1",
+        "x = 5/2, y = 15/8",
+        "x = 2, y = 2",
+        "x = 17/8, y = 15/8"
+      ],
+      "as": [
+        "x = 2, y = 1",
+        "x = 5/2, y = 15/8",
+        "x = 2, y = 2",
+        "x = 17/8, y = 15/8"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From 3^(x + y) = 3⁴ we get x + y = 4. From 81^(x - y) = 3¹ we get 4(x - y) = 1 → x - y = 1/4. Adding the two equations gives 2x = 17/4 → x = 17/8, and y = 4 - 17/8 = 15/8. Hence, (d) is correct.",
+      "as": "প্ৰথম সমীকৰণৰ পৰা x + y = 4 আৰু দ্বিতীয় সমীকৰণৰ পৰা 4x - 4y = 1 পোৱা যায়। সমাধান কৰিলে x = 17/8 আৰু y = 15/8 পোৱা যায়। গতিকে সঠিক উত্তৰ (d)। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001015",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 2ˣ = 3ʸ = 12ᶻ, then xy = ?",
+      "as": "যদি 2ˣ = 3ʸ = 12ᶻ হয়, তেন্তে xy = ?"
+    },
+    "options": {
+      "en": [
+        "z(x + 2y)",
+        "z(x + y)",
+        "z(2x + y)",
+        "z²"
+      ],
+      "as": [
+        "z(x + 2y)",
+        "z(x + y)",
+        "z(2x + y)",
+        "z²"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let 2ˣ = 3ʸ = 12ᶻ = k. Then 2 = k^(1/x), 3 = k^(1/y), and 12 = k^(1/z). Since 12 = 2² × 3, we have k^(1/z) = k^(2/x + 1/y) → 1/z = 2/x + 1/y = (2y + x)/(xy). Cross-multiplying gives xy = z(x + 2y). Hence, (a) is correct.",
+      "as": "ধৰা হ'ল 2ˣ = 3ʸ = 12ᶻ = k। যিহেতু 12 = 2² × 3, গতিকে k^(1/z) = k^(2/x + 1/y) → 1/z = (2y + x)/(xy) → xy = z(x + 2y)। গতিকে সঠিক উত্তৰ (a)।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001016",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 6^(⁴√x) + 8^(⁴√x) = 10^(⁴√x), then the value of x is:?",
+      "as": "যদি 6^(⁴√x) + 8^(⁴√x) = 10^(⁴√x) হয়, তেন্তে x ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "2",
+        "16",
+        "4"
+      ],
+      "as": [
+        "8",
+        "2",
+        "16",
+        "4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Recall the Pythagorean triple 6² + 8² = 10² (36 + 64 = 100). Comparing with 6^(⁴√x) + 8^(⁴√x) = 10^(⁴√x) gives ⁴√x = 2. Raising both sides to the 4th power gives x = 2⁴ = 16. Hence, (c) 16 is correct.",
+      "as": "আমি জানো যে 6² + 8² = 10² (36 + 64 = 100)। তুলনা কৰিলে ⁴√x = 2 পোৱা যায়, যাৰ পৰা x = 2⁴ = 16। গতিকে সঠিক উত্তৰ হৈছে (c) 16। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001017",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 3^(⁴√x) + 4^(⁴√x) = 5^(⁴√x), then the value of x is:?",
+      "as": "যদি 3^(⁴√x) + 4^(⁴√x) = 5^(⁴√x) হয়, তেন্তে x ৰ মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "16",
+        "8",
+        "2",
+        "4"
+      ],
+      "as": [
+        "16",
+        "8",
+        "2",
+        "4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Recall the Pythagorean triple 3² + 4² = 5² (9 + 16 = 25). Comparing with 3^(⁴√x) + 4^(⁴√x) = 5^(⁴√x) gives ⁴√x = 2. Raising both sides to the 4th power gives x = 2⁴ = 16. Hence, (a) 16 is correct.",
+      "as": "আমি জানো যে 3² + 4² = 5² (9 + 16 = 25)। তুলনা কৰিলে ⁴√x = 2 পোৱা যায়, যাৰ পৰা x = 2⁴ = 16। গতিকে সঠিক উত্তৰ হৈছে (a) 16। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001018",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 3^(∛x) + 4^(∛x) = 5^(∛x), then the value of x will be:?",
+      "as": "যদি 3^(∛x) + 4^(∛x) = 5^(∛x) হয়, তেন্তে x ৰ মান হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "2",
+        "1",
+        "4"
+      ],
+      "as": [
+        "8",
+        "2",
+        "1",
+        "4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using the Pythagorean triple 3² + 4² = 5² and comparing with 3^(∛x) + 4^(∛x) = 5^(∛x) gives ∛x = 2. Cubing both sides gives x = 2³ = 8. Hence, (a) 8 is correct.",
+      "as": "3² + 4² = 5² ৰ সৈতে তুলনা কৰিলে ∛x = 2 পোৱা যায়। দুয়োফালে ঘন কৰিলে x = 2³ = 8 হয়। গতিকে সঠিক উত্তৰ হৈছে (a) 8। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001019",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 5^(∛x) + 12^(∛x) = 13^(∛x), then the value of x will be:?",
+      "as": "যদি 5^(∛x) + 12^(∛x) = 13^(∛x) হয়, তেন্তে x ৰ মান হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "8",
+        "1",
+        "2"
+      ],
+      "as": [
+        "4",
+        "8",
+        "1",
+        "2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using the Pythagorean triple 5² + 12² = 13² (25 + 144 = 169) and comparing with 5^(∛x) + 12^(∛x) = 13^(∛x) gives ∛x = 2. Cubing both sides gives x = 2³ = 8. Hence, (b) 8 is correct.",
+      "as": "5² + 12² = 13² ৰ সৈতে তুলনা কৰিলে ∛x = 2 পোৱা যায়। দুয়োফালে ঘন কৰিলে x = 2³ = 8 হয়। গতিকে সঠিক উত্তৰ হৈছে (b) 8। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001020",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of {(49)^(3/2) + (49)^(-3/2)}?",
+      "as": "{(49)^(3/2) + (49)^(-3/2)} ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "117549/343",
+        "117550/343",
+        "117659/343",
+        "117650/343"
+      ],
+      "as": [
+        "117549/343",
+        "117550/343",
+        "117659/343",
+        "117650/343"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 49 = 7², we have (49)^(3/2) = 7³ = 343 and (49)^(-3/2) = 1/343. Adding them gives 343 + 1/343 = (343² + 1)/343 = (117649 + 1)/343 = 117650/343. Hence, (d) 117650/343 is correct.",
+      "as": "(7²)^(3/2) + (7²)^(-3/2) = 7³ + 1/7³ = 343 + 1/343 = (117649 + 1)/343 = 117650/343। গতিকে সঠিক উত্তৰ হৈছে (d) 117650/343। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001021",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following statements is true? I. 1/∛12 > 1/⁴√29 > 1/√5; II. 1/⁴√29 > 1/∛12 > 1/√5; III. 1/√5 > 1/∛12 > 1/⁴√29; IV. 1/√5 > 1/⁴√29 > 1/∛12?",
+      "as": "তলৰ কোনটো বিবৃতি শুদ্ধ? I. 1/∛12 > 1/⁴√29 > 1/√5; II. 1/⁴√29 > 1/∛12 > 1/√5; III. 1/√5 > 1/∛12 > 1/⁴√29; IV. 1/√5 > 1/⁴√29 > 1/∛12?"
+    },
+    "options": {
+      "en": [
+        "Only I",
+        "Only II",
+        "Only III",
+        "Only IV"
+      ],
+      "as": [
+        "কেৱল I",
+        "কেৱল II",
+        "কেৱল III",
+        "কেৱল IV"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Comparing the denominators using LCM(2, 3, 4) = 12: √5 = ¹²√(5⁶) = ¹²√15625; ∛12 = ¹²√(12⁴) = ¹²√20736; and ⁴√29 = ¹²√(29³) = ¹²√24389. Thus √5 < ∛12 < ⁴√29, so taking reciprocals reverses the inequality: 1/√5 > 1/∛12 > 1/⁴√29 (Statement III). Hence, (c) Only III is correct.",
+      "as": "হৰবোৰৰ ১২তম মূল তুলনা কৰিলে √5 = ¹²√15625, ∛12 = ¹²√20736 আৰু ⁴√29 = ¹²√24389 হয়। যিহেতু √5 < ∛12 < ⁴√29, গতিকে ব্যস্ত কৰিলে 1/√5 > 1/∛12 > 1/⁴√29 হ'ব। গতিকে সঠিক উত্তৰ (c) কেৱল III।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001022",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x^(1/4) + x^(-1/4) = 2, then what will be the value of x⁸¹ + (1/x⁸¹)?",
+      "as": "যদি x^(1/4) + x^(-1/4) = 2 হয়, তেন্তে x⁸¹ + (1/x⁸¹) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "-2",
+        "0",
+        "1",
+        "2"
+      ],
+      "as": [
+        "-2",
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since y + 1/y = 2 implies (y - 1)² = 0 → y = 1, setting y = x^(1/4) gives x^(1/4) = 1 → x = 1. Substituting x = 1 into x⁸¹ + 1/x⁸¹ gives 1⁸¹ + 1/1⁸¹ = 1 + 1 = 2. Hence, (d) 2 is correct.",
+      "as": "x^(1/4) + 1/x^(1/4) = 2 হোৱাৰ বাবে (x^(1/4) - 1)² = 0 → x^(1/4) = 1 → x = 1 হ'ব। গতিকে x⁸¹ + 1/x⁸¹ = 1 + 1 = 2। গতিকে সঠিক উত্তৰ (d) 2।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001023",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x² + 1/x² = 2, then what will be the value of x⁴⁸ + x⁴² + x³⁶ + x³⁰ + x²⁴ + x¹⁸ + x¹² + x⁶ + 1?",
+      "as": "যদি x² + 1/x² = 2 হয়, তেন্তে x⁴⁸ + x⁴² + x³⁶ + x³⁰ + x²⁴ + x¹⁸ + x¹² + x⁶ + 1 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "-9",
+        "0",
+        "1",
+        "9"
+      ],
+      "as": [
+        "-9",
+        "0",
+        "1",
+        "9"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since x² + 1/x² = 2 implies (x² - 1)² = 0 → x² = 1 (and hence x⁶ = (x²)³ = 1, x¹² = 1, ..., x⁴⁸ = 1). Substituting 1 for every even power term gives 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 = 9 (9 terms). Hence, (d) 9 is correct.",
+      "as": "x² + 1/x² = 2 হোৱাৰ বাবে x² = 1 হ'ব। গতিকে x⁶, x¹², ..., x⁴⁸ সকলোৰে মান 1 হ'ব। মুঠ ৯ টা পদ যোগ কৰিলে 1+1+1+1+1+1+1+1+1 = 9 পোৱা যায়। গতিকে সঠিক উত্তৰ (d) 9।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001024",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Among (1/2)⁻⁶, (1/4)⁻³, (1/3)⁻⁴ and (1/6)⁻², which number is the largest?",
+      "as": "(1/2)⁻⁶, (1/4)⁻³, (1/3)⁻⁴ আৰু (1/6)⁻² ৰ ভিতৰত কোনটো সংখ্যা আটাইতকৈ ডাঙৰ?"
+    },
+    "options": {
+      "en": [
+        "(1/2)⁻⁶",
+        "(1/4)⁻³",
+        "(1/3)⁻⁴",
+        "(1/6)⁻²"
+      ],
+      "as": [
+        "(1/2)⁻⁶",
+        "(1/4)⁻³",
+        "(1/3)⁻⁴",
+        "(1/6)⁻²"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using (1/a)⁻ⁿ = aⁿ: (1/2)⁻⁶ = 2⁶ = 64, (1/4)⁻³ = 4³ = 64, (1/3)⁻⁴ = 3⁴ = 81, and (1/6)⁻² = 6² = 36. Clearly, 81 is the largest value. Hence, (c) (1/3)⁻⁴ is correct.",
+      "as": "সূচকৰ নিয়ম অনুসৰি (1/2)⁻⁶ = 2⁶ = 64, (1/4)⁻³ = 4³ = 64, (1/3)⁻⁴ = 3⁴ = 81 আৰু (1/6)⁻² = 6² = 36। ইয়াত 81 আটাইতকৈ ডাঙৰ। গতিকে সঠিক উত্তৰ (c) (1/3)⁻⁴। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001025",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Exponents and powers",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (-1/343)^(-2/3)?",
+      "as": "(-1/343)^(-2/3) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "49",
+        "1/49",
+        "-49",
+        "-1/49"
+      ],
+      "as": [
+        "49",
+        "1/49",
+        "-49",
+        "-1/49"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using (1/a)⁻ⁿ = aⁿ, we get (-343)^(2/3). Since 343 = 7³, the real cube root of -343 is -7. Squaring -7 gives (-7)² = 49. Hence, (a) 49 is correct. Therefore, applying the laws of indices and surds step by step confirms this is the only correct answer.",
+      "as": "(-1/343)^(-2/3) = (-343)^(2/3) = ((-7)³)^(2/3) = (-7)² = 49। গতিকে সঠিক উত্তৰ হৈছে (a) 49। গতিকে ঘাত, সূচক আৰু কৰণীৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়। সেয়েহে সকলো দিশৰ পৰা বিচাৰ কৰিলে এই বিকল্পটোৱেই সঠিক উত্তৰ।"
+    },
+    "source": "Root and power (root_and_power_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

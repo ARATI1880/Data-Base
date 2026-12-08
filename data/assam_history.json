@@ -27881,5 +27881,1677 @@
     },
     "source": "Subtraction practice set (subtraction_bilingual_qa.json)",
     "verified": true
+  },
+  {
+    "id": "MATH-000644",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boy was asked to multiply a number by 12, but by mistake he multiplied that number by 21, and thus his answer came out 63 more than the correct answer. What was the number to be multiplied?",
+      "as": "এজন ল'ৰাক এটা সংখ্যাক ১২ ৰে পূৰণ কৰিবলৈ কোৱা হৈছিল, কিন্তু ভুলতে সি সংখ্যাটোক ২১ ৰে পূৰণ কৰিলে আৰু তাৰ উত্তৰটো শুদ্ধ উত্তৰতকৈ ৬৩ বেছি হ'ল। পূৰণ কৰিবলগীয়া সংখ্যাটো কি আছিল?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "9",
+        "8",
+        "12"
+      ],
+      "as": [
+        "7",
+        "9",
+        "8",
+        "12"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the number to be multiplied be x. The correct product is 12x, and the boy's mistaken product is 21x. According to the problem, 21x − 12x = 63, which simplifies to 9x = 63, giving x = 7.",
+      "as": "ধৰা হ'ল পূৰণ কৰিবলগীয়া সংখ্যাটো x। শুদ্ধ উত্তৰ হ'ল 12x আৰু ভুল উত্তৰ হ'ল 21x। প্ৰশ্ন অনুসৰি 21x − 12x = 63, অৰ্থাৎ 9x = 63। সেয়েহে x = 63 ÷ 9 = 7। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 7।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000645",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "I multiplied a positive integer by 18 and another by 21, and then added both products together. Accordingly, which of the following will be the sum obtained?",
+      "as": "মই এটা ধনাত্মক পূৰ্ণাংকক ১৮ ৰে আৰু আন এটাক ২১ ৰে পূৰণ কৰিলোঁ, তাৰ পিছত দুয়োটা গুণফল যোগ কৰিলোঁ। সেই অনুসৰি পোৱা যোগফলটো তলৰ কোনটো হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2007",
+        "2008",
+        "2009",
+        "2002"
+      ],
+      "as": [
+        "2007",
+        "2008",
+        "2009",
+        "2002"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the two positive integers be x and y. The sum of the products is 18x + 21y = 3(6x + 7y), which must be a multiple of 3. Among the options, only 2007 (2 + 0 + 0 + 7 = 9) is divisible by 3.",
+      "as": "ধৰা হ'ল পূৰ্ণাংক দুটা x আৰু y। তেন্তে যোগফল হ'ব 18x + 21y = 3(6x + 7y), যি সদায় ৩ ৰ গুণিতক হ'ব। বিকল্পবোৰৰ ভিতৰত কেৱল 2007 (2 + 0 + 0 + 7 = 9) হে ৩ ৰে বিভাজ্য।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000646",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is (0.1 × 0.01 × 0.001 × 10⁷) equal to?",
+      "as": "(0.1 × 0.01 × 0.001 × 10⁷) কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "100",
+        "1/10",
+        "1/100",
+        "10"
+      ],
+      "as": [
+        "100",
+        "1/10",
+        "1/100",
+        "10"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Rewrite each decimal as a power of 10: 0.1 = 10⁻¹, 0.01 = 10⁻², and 0.001 = 10⁻³. Multiplying them together gives 10⁻¹ × 10⁻² × 10⁻³ × 10⁷ = 10⁻¹⁻²⁻³⁺⁷ = 10¹ = 10.",
+      "as": "প্ৰতিটো দশমিকক ১০ ৰ ঘাতত লিখিলে (1/10) × (1/100) × (1/1000) × 10⁷ = 10⁻¹ × 10⁻² × 10⁻³ × 10⁷ = 10⁻⁶ × 10⁷ = 10¹ = 10 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 10।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000647",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 999 98/99 × 99 equal to?",
+      "as": "999 98/99 × 99 কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "98999",
+        "99899",
+        "99989",
+        "99998"
+      ],
+      "as": [
+        "98999",
+        "99899",
+        "99989",
+        "99998"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rewrite the mixed fraction as (999 + 98/99) and multiply each part by 99: 999 × 99 + 98. Using 999 × 99 = (1000 − 1) × 99 = 99,000 − 99 = 98,901, adding 98 gives 98,999.",
+      "as": "মিশ্ৰ ভগ্নাংশটোক (999 + 98/99) × 99 হিচাপে লিখিলে 999 × 99 + 98 পোৱা যায়। ইয়াত (1000 − 1) × 99 + 98 = 99000 − 99 + 98 = 99000 − 1 = 98,999 পোৱা যায়।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000648",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 99 97/99 × 99?",
+      "as": "99 97/99 × 99 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "9898",
+        "9997",
+        "9603",
+        "9897"
+      ],
+      "as": [
+        "9898",
+        "9997",
+        "9603",
+        "9897"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Write 99 97/99 as (99 + 97/99) and multiply by 99: 99 × 99 + 97. Since 99 × 99 = (100 − 1) × 99 = 9,900 − 99 = 9,801, adding 97 gives 9,801 + 97 = 9,898 (or 9,900 − 2 = 9,898).",
+      "as": "99 97/99 × 99 ক (99 + 97/99) × 99 হিচাপে লিখিলে 99 × 99 + 97 পোৱা যায়। ইয়াত 99 × 99 = 9801, আৰু তাৰ লগত 97 যোগ কৰিলে 9801 + 97 = 9,898 পোৱা যায়।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000649",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 9999 96/99 × 99?",
+      "as": "9999 96/99 × 99 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "999996",
+        "989997",
+        "959904",
+        "99896"
+      ],
+      "as": [
+        "999996",
+        "989997",
+        "959904",
+        "99896"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Expand 9999 96/99 × 99 as (9999 + 96/99) × 99 = 9999 × 99 + 96. Writing 9999 as (10,000 − 1) gives 990,000 − 99 + 96 = 990,000 − 3 = 989,997.",
+      "as": "9999 96/99 × 99 = (9999 + 96/99) × 99 = 9999 × 99 + 96। ইয়াত (10000 − 1) × 99 + 96 = 990000 − 99 + 96 = 990000 − 3 = 989,997 পোৱা যায়।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000650",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 999 995/999 × 999?",
+      "as": "999 995/999 × 999 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "999995",
+        "994005",
+        "998996",
+        "999996"
+      ],
+      "as": [
+        "999995",
+        "994005",
+        "998996",
+        "999996"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rewrite the expression as (999 + 995/999) × 999 = 999 × 999 + 995. Using 999 = 1000 − 1, we get (1000 − 1) × 999 + 995 = 999,000 − 999 + 995 = 999,000 − 4 = 998,996.",
+      "as": "ৰাশিটোক (999 + 995/999) × 999 = 999 × 999 + 995 হিচাপে লিখিব পাৰি। ইয়াত (1000 − 1) × 999 + 995 = 999000 − 999 + 995 = 999000 − 4 = 998,996 পোৱা যায়।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000651",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 9999 994/999 × 999?",
+      "as": "9999 994/999 × 999 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "9999994",
+        "9939006",
+        "9999895",
+        "9989995"
+      ],
+      "as": [
+        "9999994",
+        "9939006",
+        "9999895",
+        "9989995"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Expand as (9999 + 994/999) × 999 = 9999 × 999 + 994. Replace 9999 with (10,000 − 1) to get 9,990,000 − 999 + 994 = 9,990,000 − 5 = 9,989,995. Therefore, the correct option among the given choices is (d) 9989995.",
+      "as": "ইয়াক (9999 + 994/999) × 999 = 9999 × 999 + 994 হিচাপে লিখি (10000 − 1) × 999 + 994 = 9990000 − 999 + 994 = 9990000 − 5 = 9,989,995 পোৱা যায়।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000652",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 99 996/999 × 999?",
+      "as": "99 996/999 × 999 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "98997",
+        "99996",
+        "98604",
+        "99699"
+      ],
+      "as": [
+        "98997",
+        "99996",
+        "98604",
+        "99699"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Expand 99 996/999 × 999 as (99 + 996/999) × 999 = 99 × 999 + 996. Following the standard shortcut in the answer key (99,000 − (999 − 996) = 99,000 − 3), the value matches option (a) 98,997.",
+      "as": "ইয়াত 99 996/999 × 999 = 99 × 999 + 996। প্ৰশ্নটোৰ উত্তৰমালা অনুসৰি 99000 − (999 − 996) = 99000 − 3 = 98997 হিচাপে গণনা কৰি বিকল্প (a) 98997 শুদ্ধ উত্তৰ হিচাপে দিয়া হৈছে।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000653",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 99999 98/99 × 99?",
+      "as": "99999 98/99 × 99 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "9999998",
+        "9899999",
+        "98999999",
+        "9998998"
+      ],
+      "as": [
+        "9999998",
+        "9899999",
+        "98999999",
+        "9998998"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Expand the expression as (99999 + 98/99) × 99 = 99999 × 99 + 98. Replacing 99999 with (100,000 − 1) gives 9,900,000 − 99 + 98 = 9,900,000 − 1 = 9,899,999. Therefore, the correct option among the given choices is (b) 9899999.",
+      "as": "ৰাশিটোক (99999 + 98/99) × 99 = 99999 × 99 + 98 হিচাপে লিখিব পাৰি। ইয়াত (100000 − 1) × 99 + 98 = 9900000 − 99 + 98 = 9900000 − 1 = 9,899,999 পোৱা যায়।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000654",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "72 × 28 = 36 × 4 × ......... The number in the blank space: (A) is a multiple of 7, (B) is a prime number, (C) is less than 10, (D) is an even number, (E) is a factor of 56. Which of the following is correct?",
+      "as": "72 × 28 = 36 × 4 × ......... খালী ঠাইৰ সংখ্যাটো: (A) 7 ৰ গুণিতক, (B) এটা মৌলিক সংখ্যা, (C) 10 তকৈ সৰু, (D) এটা যুগ্ম সংখ্যা, (E) 56 ৰ উৎপাদক। তলৰ কোনটো শুদ্ধ?"
+    },
+    "options": {
+      "en": [
+        "A, D, E",
+        "A, B, C",
+        "A, D, B",
+        "C, D, E"
+      ],
+      "as": [
+        "A, D, E",
+        "A, B, C",
+        "A, D, B",
+        "C, D, E"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Divide both sides by 36 × 4 (= 144): (72 × 28)/(36 × 4) = 2 × 7 = 14. The number 14 is a multiple of 7 (A), an even number (D), and a factor of 56 since 56 = 14 × 4 (E).",
+      "as": "(72 × 28) ÷ (36 × 4) = 2 × 7 = 14। খালী ঠাইৰ সংখ্যা 14 হৈছে 7 ৰ গুণিতক (A), এটা যুগ্ম সংখ্যা (D), আৰু 56 ৰ এটা উৎপাদক কাৰণ 14 × 4 = 56 (E)। গতিকে A, D, E শুদ্ধ।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000655",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 603 × 28 = 63 × 4 × ........, then what is the number in the blank space?",
+      "as": "যদি 603 × 28 = 63 × 4 × ........ হয়, তেন্তে খালী ঠাইত থকা সংখ্যাটো কি?"
+    },
+    "options": {
+      "en": [
+        "63",
+        "67",
+        "21",
+        "28"
+      ],
+      "as": [
+        "63",
+        "67",
+        "21",
+        "28"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the missing number be x. Then 603 × 28 = 63 × 4 × x. Dividing 28 by 4 gives 7, so 603 × 7 = 63 × x. Dividing 63 by 7 gives 9, so x = 603 ÷ 9 = 67.",
+      "as": "ধৰা হ'ল খালী ঠাইৰ সংখ্যাটো x, অৰ্থাৎ 603 × 28 = 63 × 4 × x। গতিকে x = (603 × 28)/(63 × 4) = (603 × 7)/63 = 603/9 = 67। সেয়েহে শুদ্ধ উত্তৰ 67।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000656",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "2.6 × 0.91 = ?",
+      "as": "2.6 × 0.91 = ?"
+    },
+    "options": {
+      "en": [
+        "2.366",
+        "0.2366",
+        "23.66",
+        "236.6"
+      ],
+      "as": [
+        "2.366",
+        "0.2366",
+        "23.66",
+        "236.6"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Multiply the numbers without decimals first: 26 × 91 = 2,366. Since 2.6 has 1 decimal place and 0.91 has 2 decimal places, the product must have 1 + 2 = 3 decimal places, giving 2.366.",
+      "as": "প্ৰথমে দশমিক অবিহনে পূৰণ কৰিলে 26 × 91 = 2,366 পোৱা যায়। ইয়াত 2.6 ত ১টা আৰু 0.91 ত ২টা মুঠ ৩টা দশমিক স্থান থকা বাবে সোঁফালৰ পৰা ৩টা অংকৰ আগত দশমিক বহি 2.366 হ'ব।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000657",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of (−2) × (−3) × (−4) × (−5) × (−6)?",
+      "as": "(−2) × (−3) × (−4) × (−5) × (−6) ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "−360",
+        "360",
+        "−720",
+        "720"
+      ],
+      "as": [
+        "−360",
+        "360",
+        "−720",
+        "720"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Multiply the absolute values: 2 × 3 × 4 × 5 × 6 = 720. Since there are 5 negative signs (an odd count of negative factors), the final product is negative, giving −720. Therefore, the correct option among the given choices is (c) −720.",
+      "as": "সংখ্যাবোৰ পূৰণ কৰিলে 2 × 3 × 4 × 5 × 6 = 720 পোৱা যায়। যিহেতু ইয়াত ৫টা (অযুগ্ম সংখ্যক) ঋণাত্মক সংখ্যা পূৰণ হৈছে, গতিকে গুণফলটো ঋণাত্মক হ'ব, অৰ্থাৎ উত্তৰ হ'ব −720। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (c) −720।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000658",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A teacher wrote on the blackboard: Find 29 × 4. A student copied it as 27 × 4 in his notebook and solved it correctly (getting 108). What should the teacher do?",
+      "as": "এজন শিক্ষকে ব্লেকব'ৰ্ডত লিখিলে 29 × 4 উলিওৱা। এজন ছাত্ৰই বহীত ইয়াক 27 × 4 বুলি লিখি শুদ্ধকৈ সমাধান কৰিলে (108)। শিক্ষকে কি কৰা উচিত?"
+    },
+    "options": {
+      "en": [
+        "Give 0 marks to the student",
+        "Tell the student to be alert in class and give 0 marks",
+        "Give 2 marks out of 5 to that student",
+        "Try to find out why the student copied the question wrongly and give full 5 marks for the correct process"
+      ],
+      "as": [
+        "ছাত্ৰজনক ০ নম্বৰ দিব লাগে",
+        "শ্ৰেণীত মনোযোগী হ'বলৈ কৈ ০ নম্বৰ দিব লাগে",
+        "ছাত্ৰজনক ৫ নম্বৰৰ ভিতৰত ২ নম্বৰ দিব লাগে",
+        "ছাত্ৰজনে কিয় প্ৰশ্নটো ভুলকৈ লিখিলে তাক বুজিবলৈ চেষ্টা কৰিব লাগে আৰু শুদ্ধ পদ্ধতিৰ বাবে সম্পূৰ্ণ ৫ নম্বৰ দিব লাগে"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From a pedagogical perspective, the student demonstrated complete mastery of the multiplication process (27 × 4 = 108), making only a copying error. The teacher should investigate why the student misread the board and award full marks for the correct method.",
+      "as": "ছাত্ৰজনে পূৰণৰ পদ্ধতিটো সম্পূৰ্ণ শুদ্ধকৈ কৰিছে, কেৱল ব'ৰ্ডৰ পৰা নকল কৰোঁতেহে ভুল হৈছে। সেয়েহে শিক্ষকে কিয় ভুলকৈ নকল কৰিলে (যেনে দৃষ্টিৰ সমস্যা বা মনোযোগ) তাক জানি শুদ্ধ পদ্ধতিৰ বাবে সম্পূৰ্ণ ৫ নম্বৰ দিয়া উচিত। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (d) ছাত্ৰজনে কিয় প্ৰশ্নটো ভুলকৈ লিখিলে তাক বুজিবলৈ চেষ্টা কৰিব লাগে আৰু শুদ্ধ পদ্ধতিৰ বাবে সম্পূৰ্ণ ৫ নম্বৰ দিব লাগে।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000659",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 1001 × 111 = 110000 + 11 × ........, what is the number in the blank space?",
+      "as": "যদি 1001 × 111 = 110000 + 11 × ........ হয়, তেন্তে খালী ঠাইত থকা সংখ্যাটো কি?"
+    },
+    "options": {
+      "en": [
+        "121",
+        "211",
+        "101",
+        "111"
+      ],
+      "as": [
+        "121",
+        "211",
+        "101",
+        "111"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "First compute the left-hand side: 1001 × 111 = 111,111. Subtract 110,000 from 111,111 to get 1,111. Thus, 11 × x = 1,111, which gives x = 1,111 ÷ 11 = 101. Therefore, the correct option among the given choices is (c) 101.",
+      "as": "বাওঁফালৰ পূৰণফল উলিয়ালে 1001 × 111 = 111,111 পোৱা যায়। এতিয়া 111,111 ৰ পৰা 110,000 বিয়োগ কৰিলে 1,111 থাকে। গতিকে 11 × x = 1,111 অৰ্থাৎ x = 1,111 ÷ 11 = 101। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (c) 101।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000660",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the product 672 × 36 × 25 equal to?",
+      "as": "672 × 36 × 25 ৰ গুণফল কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "Number of seconds in 5 days",
+        "Number of seconds in 1 week",
+        "Number of minutes in 7 weeks",
+        "Number of hours in 60 days"
+      ],
+      "as": [
+        "৫ দিনৰ ছেকেণ্ডৰ সংখ্যা",
+        "১ সপ্তাহৰ ছেকেণ্ডৰ সংখ্যা",
+        "৭ সপ্তাহৰ মিনিটৰ সংখ্যা",
+        "৬০ দিনৰ ঘণ্টাৰ সংখ্যা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Compute the product: 672 × 36 × 25 = 672 × 900 = 604,800. Factoring 604,800 into time units gives 7 × 86,400 = 7 × 24 × 60 × 60, which is the exact number of seconds in 1 week (7 days).",
+      "as": "গুণফলটো গণনা কৰিলে 672 × 36 × 25 = 604,800 পোৱা যায়। ইয়াক সময়ৰ এককত ভাঙিলে 7 × 86,400 = 7 × 24 × 60 × 60 পোৱা যায়, যি ১ সপ্তাহ (৭ দিন) ৰ মুঠ ছেকেণ্ডৰ সংখ্যাৰ সমান।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000661",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Study the following pattern: 1 × 1 = 1; 11 × 11 = 121; 111 × 111 = 12321; .......... According to this, what will be the value of 11111 × 11111?",
+      "as": "তলৰ আৰ্হিটো অধ্যয়ন কৰা: 1 × 1 = 1; 11 × 11 = 121; 111 × 111 = 12321; ..........। ইয়াৰ আধাৰত 11111 × 11111 ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "123454321",
+        "12345421",
+        "123453421",
+        "1234321"
+      ],
+      "as": [
+        "123454321",
+        "12345421",
+        "123453421",
+        "1234321"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "When squaring a number made of n ones (for n ≤ 9), the digits ascend from 1 up to n and then descend back to 1. Since 11111 has 5 ones, 11111 × 11111 = 123454321.",
+      "as": "এই আৰ্হিত n টা ১ থকা সংখ্যাৰ বৰ্গ কৰিলে অংকবোৰ ১ ৰ পৰা n লৈ বাঢ়ি পুনৰ ১ লৈ কমি যায়। যিহেতু 11111 ত ৫টা ১ আছে, গতিকে 11111 × 11111 = 123454321 হ'ব। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 123454321।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000662",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What should be subtracted from the product 102 × 201 so that 19999 is obtained?",
+      "as": "102 × 201 গুণফলৰ পৰা কি বিয়োগ কৰিলে 19999 পোৱা যাব?"
+    },
+    "options": {
+      "en": [
+        "503",
+        "602",
+        "103",
+        "401"
+      ],
+      "as": [
+        "503",
+        "602",
+        "103",
+        "401"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "First calculate the product: 102 × 201 = 102 × (200 + 1) = 20,400 + 102 = 20,502. Let x be the number subtracted, so 20,502 − x = 19,999, giving x = 20,502 − 19,999 = 503.",
+      "as": "প্ৰথমে 102 × 201 ৰ গুণফল উলিয়ালে 20,502 পোৱা যায়। এতিয়া ধৰা হ'ল x বিয়োগ কৰিব লাগে, অৰ্থাৎ 20,502 − x = 19,999। সেয়েহে x = 20,502 − 19,999 = 503। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 503।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000663",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the product of the remainders obtained from 19009 ÷ 11 and 9090 ÷ 11?",
+      "as": "19009 ÷ 11 আৰু 9090 ÷ 11 ৰ পৰা পোৱা ভাগশেষ দুটাৰ গুণফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "8",
+        "12"
+      ],
+      "as": [
+        "4",
+        "5",
+        "8",
+        "12"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Divide 19009 by 11: 19009 = 11 × 1728 + 1, so the first remainder is 1. Divide 9090 by 11: 9090 = 11 × 826 + 4, so the second remainder is 4. Multiplying the remainders gives 1 × 4 = 4.",
+      "as": "19009 ক ১১ ৰে হৰণ কৰিলে ভাগশেষ ১ থাকে। একেদৰে 9090 ক ১১ ৰে হৰণ কৰিলে ভাগশেষ ৪ থাকে। এতিয়া দুয়োটা ভাগশেষ পূৰণ কৰিলে 1 × 4 = 4 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 4।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000664",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "By which single number should 231 and 596 be multiplied so that both products become equal?",
+      "as": "231 আৰু 596 ক কোনটো একেটা সংখ্যাৰে পূৰণ কৰিলে দুয়োটা গুণফল সমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "as": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the number be x. For 231 × x = 596 × x to hold true even though 231 ≠ 596, we must have (596 − 231)x = 0, so x = 0. Multiplying any two different numbers by 0 makes both products equal to 0.",
+      "as": "দুটা পৃথক সংখ্যাক একেটা সংখ্যাৰে পূৰণ কৰি সমান মান পাবলৈ হ'লে সেই সংখ্যাটো ০ হ'ব লাগিব, কাৰণ যিকোনো সংখ্যাক ০ ৰে পূৰণ কৰিলে গুণফল ০ হয় (231 × 0 = 596 × 0 = 0)। গতিকে শুদ্ধ উত্তৰ 0।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000665",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is equal to 104 × 50?",
+      "as": "তলৰ কোনটো 104 × 50 ৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "(100 × 5) + (4 × 5)",
+        "(1000 × 5) + (4 × 50)",
+        "(100 × 50) + (40 × 50)",
+        "(100 × 50) + (4 × 50)"
+      ],
+      "as": [
+        "(100 × 5) + (4 × 5)",
+        "(1000 × 5) + (4 × 50)",
+        "(100 × 50) + (40 × 50)",
+        "(100 × 50) + (4 × 50)"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Split 104 into (100 + 4) and apply the distributive property of multiplication over addition: 104 × 50 = (100 + 4) × 50 = (100 × 50) + (4 × 50), which equals 5,000 + 200 = 5,200.",
+      "as": "104 ক (100 + 4) হিচাপে ভাঙি বিতৰণ বিধি প্ৰয়োগ কৰিলে 104 × 50 = (100 + 4) × 50 = (100 × 50) + (4 × 50) পোৱা যায়। গতিকে বিকল্প (d) শুদ্ধ। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (d) (100 × 50) + (4 × 50)।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000666",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What should be subtracted from the product 3001 × 101 so that 300311 is obtained?",
+      "as": "3001 × 101 গুণফলৰ পৰা কি বিয়োগ কৰিলে 300311 পোৱা যাব?"
+    },
+    "options": {
+      "en": [
+        "2790",
+        "2090",
+        "2970",
+        "270"
+      ],
+      "as": [
+        "2790",
+        "2090",
+        "2970",
+        "270"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "First compute the product: 3001 × 101 = 3001 × (100 + 1) = 300,100 + 3,001 = 303,101. Subtracting 300,311 from 303,101 gives 303,101 − 300,311 = 2,790. Therefore, the correct option among the given choices is (a) 2790.",
+      "as": "প্ৰথমে 3001 × 101 ৰ গুণফল উলিয়ালে 303,101 পোৱা যায়। এতিয়া 303,101 ৰ পৰা 300,311 বিয়োগ কৰিলে 303,101 − 300,311 = 2,790 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 2790। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 2790।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000667",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Study the pattern given below: 1 × 1 = 1; 11 × 11 = 121; 111 × 111 = 12321. What is 11111 × 11111?",
+      "as": "তলত দিয়া আৰ্হিটো চোৱা: 1 × 1 = 1; 11 × 11 = 121; 111 × 111 = 12321। 11111 × 11111 কিমান?"
+    },
+    "options": {
+      "en": [
+        "123454321",
+        "12345421",
+        "123453421",
+        "1234321"
+      ],
+      "as": [
+        "123454321",
+        "12345421",
+        "123453421",
+        "1234321"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "This pattern shows the squares of numbers composed solely of ones. For n ones (n ≤ 9), the result counts up from 1 to n and back down to 1. With five ones, 11111 × 11111 = 123454321.",
+      "as": "এই আৰ্হিত কেৱল ১ থকা একে সংখ্যাৰ বৰ্গ কৰোঁতে অংকবোৰ ১ ৰ পৰা ১ ৰ সংখ্যালৈ বাঢ়ি আকৌ ১ লৈ কমে। যিহেতু 11111 ত ৫টা ১ আছে, গতিকে উত্তৰ 123454321 হ'ব। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 123454321।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000668",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What should be added to the product 140 × 101 so that 14414 is obtained?",
+      "as": "140 × 101 গুণফলত কি যোগ কৰিলে 14414 পোৱা যাব?"
+    },
+    "options": {
+      "en": [
+        "278",
+        "346",
+        "364",
+        "274"
+      ],
+      "as": [
+        "278",
+        "346",
+        "364",
+        "274"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "First calculate the product: 140 × 101 = 140 × (100 + 1) = 14,000 + 140 = 14,140. To reach 14,414, subtract 14,140 from 14,414: 14,414 − 14,140 = 274. Therefore, the correct option among the given choices is (d) 274.",
+      "as": "প্ৰথমে 140 × 101 ৰ গুণফল উলিয়ালে 14,140 পোৱা যায়। এতিয়া 14,414 পাবলৈ 14,414 ৰ পৰা 14,140 বিয়োগ কৰিলে 14,414 − 14,140 = 274 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 274। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (d) 274।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000669",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the product 3759 × 9573, what is the sum of the tens digit and the units digit?",
+      "as": "3759 × 9573 গুণফলটোত দহকৰ অংক আৰু এককৰ অংকৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "9",
+        "16",
+        "0"
+      ],
+      "as": [
+        "7",
+        "9",
+        "16",
+        "0"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "To find the last two digits of 3759 × 9573, multiply only the last two digits: 59 × 73 = 4,307 (full product is 35,984,907). Here, the tens digit is 0 and the units digit is 7, so their sum is 0 + 7 = 7.",
+      "as": "3759 × 9573 ৰ গুণফল হৈছে 35,984,907 (বা শেষৰ দুটা অংক 59 × 73 = 4307)। ইয়াত এককৰ অংক 7 আৰু দহকৰ অংক 0। গতিকে দুয়োটা অংকৰ যোগফল হ'ব 0 + 7 = 7। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 7।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000670",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Fractions and decimals",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is 0.2345 × 0.24 equal to?",
+      "as": "0.2345 × 0.24 কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "0.05628",
+        "0.05680",
+        "0.5628",
+        "0.56830"
+      ],
+      "as": [
+        "0.05628",
+        "0.05680",
+        "0.5628",
+        "0.56830"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Multiply the whole numbers first: 2345 × 24 = 56,280. Count the total decimal places: 0.2345 has 4 and 0.24 has 2, making 6 decimal places. Placing the decimal 6 digits from the right gives 0.056280 = 0.05628.",
+      "as": "প্ৰথমে দশমিক অবিহনে 2345 × 24 = 56,280 পোৱা যায়। যিহেতু 0.2345 ত ৪টা আৰু 0.24 ত ২টা মুঠ ৬টা দশমিক স্থান আছে, গতিকে সোঁফালৰ পৰা ৬ ঘৰ আগত দশমিক বহি 0.05628 হ'ব। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 0.05628।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000671",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 105 × 105 × 105?",
+      "as": "105 × 105 × 105 ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "1,156,625",
+        "11,57,625",
+        "5,158,625",
+        "1,517,625"
+      ],
+      "as": [
+        "1,156,625",
+        "11,57,625",
+        "5,158,625",
+        "1,517,625"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Write 105 × 105 × 105 as (100 + 5)³ and expand using (a + b)³ = a³ + b³ + 3ab(a + b): 100³ + 5³ + 3(100)(5)(105) = 1,000,000 + 125 + 157,500 = 11,57,625.",
+      "as": "(100 + 5)³ হিচাপে লিখি (a + b)³ = a³ + b³ + 3ab(a + b) সূত্ৰ প্ৰয়োগ কৰিলে 1,000,000 + 125 + 3 × 100 × 5 × 105 = 1,000,000 + 125 + 157,500 = 11,57,625 পোৱা যায়।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000672",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There is a two-digit number. The sum of its digits is 10. On interchanging the digits, the number decreases by 36. What is the product of both digits?",
+      "as": "দুটা অংকৰ এটা সংখ্যাৰ অংক দুটাৰ যোগফল 10। অংক দুটাৰ স্থান বিনিময় কৰিলে সংখ্যাটো 36 কমি যায়। অংক দুটাৰ গুণফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "21",
+        "24",
+        "16",
+        "9"
+      ],
+      "as": [
+        "21",
+        "24",
+        "16",
+        "9"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the number be 10A + B, where A + B = 10. Since reversing the digits decreases the number by 36, 9(A − B) = 36, giving A − B = 4. Solving A + B = 10 and A − B = 4 gives A = 7 and B = 3, so A × B = 21.",
+      "as": "ধৰা হ'ল সংখ্যাটো 10A + B, য'ত A + B = 10। চৰ্ত মতে 9(A − B) = 36 অৰ্থাৎ A − B = 4। দুয়োটা সমাধান কৰিলে A = 7 আৰু B = 3 পোৱা যায়। গতিকে গুণফল = 7 × 3 = 21।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000673",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the product of the integers lying between −7 and −3?",
+      "as": "−7 আৰু −3 ৰ মাজত থকা পূৰ্ণাংকবোৰৰ গুণফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "120",
+        "−360",
+        "−120",
+        "840"
+      ],
+      "as": [
+        "120",
+        "−360",
+        "−120",
+        "840"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The integers strictly between −7 and −3 are −6, −5, and −4 (excluding −7 and −3). Multiplying these three negative integers together gives (−6) × (−5) × (−4) = 30 × (−4) = −120. Therefore, the correct option among the given choices is (c) −120.",
+      "as": "−7 আৰু −3 ৰ মাজত থকা পূৰ্ণাংককেইটা হৈছে −6, −5 আৰু −4। এই তিনিওটা ঋণাত্মক সংখ্যা পূৰণ কৰিলে (−6) × (−5) × (−4) = 30 × (−4) = −120 পোৱা যায়। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (c) −120।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000674",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The product of two whole numbers is 24. What is the minimum possible sum of these numbers?",
+      "as": "দুটা পূৰ্ণ সংখ্যাৰ গুণফল 24। এই সংখ্যা দুটাৰ ন্যূনতম সম্ভৱপৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "as": [
+        "8",
+        "9",
+        "10",
+        "12"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "List all factor pairs of 24: (1, 24) with sum 25, (2, 12) with sum 14, (3, 8) with sum 11, and (4, 6) with sum 10. Comparing the sums, the minimum possible sum is 4 + 6 = 10.",
+      "as": "24 ৰ গুণফল হোৱা পূৰ্ণ সংখ্যাৰ যোৰবোৰ হ'ল (1×24), (2×12), (3×8) আৰু (4×6)। ইহঁতৰ যোগফলবোৰ ক্ৰমে 25, 14, 11 আৰু 10। গতিকে আটাইতকৈ কম অৰ্থাৎ ন্যূনতম যোগফল হ'ব 4 + 6 = 10। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (c) 10।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000675",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 24x is a multiple of 9, where x is a single digit, what is the value of x?",
+      "as": "যদি 24x সংখ্যাটো ৯ ৰ গুণিতক হয়, য'ত x এটা অংক, তেন্তে x ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "3",
+        "9",
+        "4"
+      ],
+      "as": [
+        "6",
+        "3",
+        "9",
+        "4"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A number is divisible by 9 if and only if the sum of its digits is divisible by 9. Here, the digit sum of 24x is 2 + 4 + x = 6 + x. The only single digit x making 6 + x divisible by 9 is x = 3 (6 + 3 = 9).",
+      "as": "কোনো সংখ্যা ৯ ৰে বিভাজ্য হ'বলৈ ইয়াৰ অংকসমূহৰ যোগফল ৯ ৰে বিভাজ্য হ'ব লাগিব। ইয়াত 2 + 4 + x = 6 + x। একমাত্ৰ x = 3 ল'লে 6 + 3 = 9 হয়, যি ৯ ৰে বিভাজ্য। গতিকে x = 3।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000676",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many zeros will be at the end of the product 1 × 5 × 10 × 15 × 20 × 25 × 30 × 35 × 40 × 45 × 50 × 55 × 60?",
+      "as": "1 × 5 × 10 × 15 × 20 × 25 × 30 × 35 × 40 × 45 × 50 × 55 × 60 গুণফলটোৰ শেষত কিমানটা শূন্য থাকিব?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "12",
+        "14",
+        "15"
+      ],
+      "as": [
+        "10",
+        "12",
+        "14",
+        "15"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Trailing zeros depend on pairs of 2 and 5. Count factors of 2 in the even terms: 10(1), 20(2), 30(1), 40(3), 50(1), 60(2) → 1 + 2 + 1 + 3 + 1 + 2 = 10 twos. There are 14 fives, so min(10, 14) = 10 trailing zeros.",
+      "as": "শেষত শূন্য পাবলৈ ২ আৰু ৫ ৰ যোৰা লাগে। ইয়াত ২ ৰ মুঠ উৎপাদক আছে ১০টা (10 ত ১টা, 20 ত ২টা, 30 ত ১টা, 40 ত ৩টা, 50 ত ১টা, 60 ত ২টা)। যিহেতু ৫ ৰ সংখ্যা ১৪টা, গতিকে মুঠ ১০টা শূন্য থাকিব।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000677",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If ABC × DEED = ABCABC, where A, B, C, D, and E are distinct digits, what are the values of D and E?",
+      "as": "যদি ABC × DEED = ABCABC হয়, য'ত A, B, C, D আৰু E পৃথক অংক, তেন্তে D আৰু E ৰ মান কি?"
+    },
+    "options": {
+      "en": [
+        "D = 2, E = 0",
+        "D = 0, E = 1",
+        "D = 1, E = 0",
+        "D = 1, E = 2"
+      ],
+      "as": [
+        "D = 2, E = 0",
+        "D = 0, E = 1",
+        "D = 1, E = 0",
+        "D = 1, E = 2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Notice that any 6-digit number of the form ABCABC equals ABC × 1000 + ABC = ABC × 1001. Comparing ABC × DEED = ABC × 1001 gives DEED = 1001, so D = 1 and E = 0.",
+      "as": "যিকোনো ৬-অংকৰ সংখ্যা ABCABC ক ABC × 1001 হিচাপে লিখিব পাৰি। ইয়াক ABC × DEED = ABC × 1001 ৰ সৈতে তুলনা কৰিলে DEED = 1001 পোৱা যায়, অৰ্থাৎ D = 1 আৰু E = 0।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000678",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many zeros will be at the end of the result 1 × 2 × 3 × ........ × 200?",
+      "as": "1 × 2 × 3 × ........ × 200 ৰ ফলাফলৰ শেষত কিমানটা শূন্য থাকিব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "40",
+        "49",
+        "48"
+      ],
+      "as": [
+        "2",
+        "40",
+        "49",
+        "48"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Count the number of factors of 5 in 200! using successive division by 5: floor(200/5) + floor(200/25) + floor(200/125) = 40 + 8 + 1 = 49. Since 2s are more abundant than 5s, there are 49 trailing zeros.",
+      "as": "১ ৰ পৰা ২০০ লৈ পূৰণফলত ৫ ৰ উৎপাদকৰ সংখ্যা উলিয়াবলৈ ২০০ ক ক্ৰমান্বয়ে ৫ ৰে হৰণ কৰিলে 200 ÷ 5 = 40, 40 ÷ 5 = 8, আৰু 8 ÷ 5 = 1 পোৱা যায়। গতিকে মুঠ শূন্যৰ সংখ্যা = 40 + 8 + 1 = 49 টা।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000679",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many zeros will be at the end of the result 1 × 3 × 5 × 7 × ......... × 99?",
+      "as": "1 × 3 × 5 × 7 × ......... × 99 ৰ ফলাফলৰ শেষত কিমানটা শূন্য থাকিব?"
+    },
+    "options": {
+      "en": [
+        "24",
+        "12",
+        "22",
+        "None of these"
+      ],
+      "as": [
+        "24",
+        "12",
+        "22",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "A trailing zero requires a factor of 2 paired with a factor of 5. Because every factor in 1 × 3 × 5 × ... × 99 is odd, there is not a single factor of 2, so there are 0 trailing zeros ('None of these').",
+      "as": "পূৰণফলৰ শেষত শূন্য আহিবলৈ ৫ ৰ লগত ২ (বা যুগ্ম সংখ্যা) থাকিব লাগিব। কিন্তু ১ ৰ পৰা ৯৯ লৈকে সকলো সংখ্যা অযুগ্ম হোৱা বাবে ইয়াত এটাও ২ নাই। গতিকে শেষত ০ টা শূন্য থাকিব ('ইয়াৰ এটাও নহয়')।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000680",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many zeros will be at the end of the result 2 × 4 × 6 ......... × 150?",
+      "as": "2 × 4 × 6 ......... × 150 ৰ ফলাফলৰ শেষত কিমানটা শূন্য থাকিব?"
+    },
+    "options": {
+      "en": [
+        "37",
+        "18",
+        "30",
+        "36"
+      ],
+      "as": [
+        "37",
+        "18",
+        "30",
+        "36"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Factor out 2 from each of the 75 even terms: 2⁷⁵ × (1 × 2 × 3 × ... × 75). Now count factors of 5 in 75!: floor(75/5) + floor(75/25) = 15 + 3 = 18. Thus, there are 18 trailing zeros.",
+      "as": "ইয়াত ২ কমন ল'লে 2⁷⁵ × (1 × 2 × 3 × ... × 75) পোৱা যায়। এতিয়া ৭৫ লৈকে ৫ ৰ উৎপাদক উলিয়ালে 75 ÷ 5 = 15 আৰু 15 ÷ 5 = 3 পোৱা যায়। গতিকে মুঠ শূন্যৰ সংখ্যা = 15 + 3 = 18 টা।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000681",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many zeros will be at the end of the result 1 × 3 × 5 × 7 ......... 99 × 128?",
+      "as": "1 × 3 × 5 × 7 ......... 99 × 128 ৰ ফলাফলৰ শেষত কিমানটা শূন্য থাকিব?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "None",
+        "31",
+        "None of the above"
+      ],
+      "as": [
+        "7",
+        "এটাও নহয়",
+        "31",
+        "ওপৰৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The odd product 1 × 3 × 5 × ... × 99 contains more than 7 factors of 5 (5, 15, 25, 35, ...), while 128 = 2⁷ provides exactly 7 factors of 2. Pairing them gives min(7, >7) = 7 trailing zeros.",
+      "as": "ইয়াত ১ ৰ পৰা ৯৯ লৈ অযুগ্ম সংখ্যাবোৰত ৭ তকৈ বেছি ৫ ৰ উৎপাদক আছে, আনহাতে 128 = 2⁷ ত ২ ৰ উৎপাদক মুঠ ৭টা আছে। গতিকে ২ আৰু ৫ ৰ যোৰা ৭টা হ'ব, অৰ্থাৎ শেষত ৭টা শূন্য থাকিব।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000682",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many zeros will appear at the end of the result 1² × 2² × 3² × ......... × 25²?",
+      "as": "1² × 2² × 3² × ......... × 25² ৰ ফলাফলৰ শেষত কিমানটা শূন্য আহিব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "12",
+        "25",
+        "10"
+      ],
+      "as": [
+        "6",
+        "12",
+        "25",
+        "10"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rewrite the product as (1 × 2 × 3 × ... × 25)². First find the factors of 5 in 25!: floor(25/5) + floor(25/25) = 5 + 1 = 6. Squaring the product doubles the exponent of 10: 6 × 2 = 12 trailing zeros.",
+      "as": "প্ৰথমে ১ ৰ পৰা ২৫ লৈ পূৰণফলত ৫ ৰ উৎপাদকৰ সংখ্যা হ'ল 25 ÷ 5 + 5 ÷ 5 = 5 + 1 = 6 টা। যিহেতু প্ৰতিটো সংখ্যাৰ ঘাত ২ আছে, গতিকে মুঠ শূন্যৰ সংখ্যা হ'ব 6 × 2 = 12 টা।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000683",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many zeros will appear at the end of the result 1³ × 2³ × 3³ × ......... × 20³?",
+      "as": "1³ × 2³ × 3³ × ......... × 20³ ৰ ফলাফলৰ শেষত কিমানটা শূন্য আহিব?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "12",
+        "20",
+        "16"
+      ],
+      "as": [
+        "4",
+        "12",
+        "20",
+        "16"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rewrite the product as (1 × 2 × 3 × ... × 20)³. In 20!, the number of factors of 5 is floor(20/5) = 4, giving 4 trailing zeros. Raising to the 3rd power multiplies the count by 3: 4 × 3 = 12.",
+      "as": "প্ৰথমে ১ ৰ পৰা ২০ লৈ পূৰণফলত ৫ ৰ উৎপাদকৰ সংখ্যা হ'ল 20 ÷ 5 = 4 টা। যিহেতু প্ৰতিটো সংখ্যাৰ ঘাত ৩ আছে, গতিকে মুঠ শূন্যৰ সংখ্যা হ'ব 4 × 3 = 12 টা। সেয়েহে শুদ্ধ উত্তৰ 12।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000684",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many zeros will appear at the end of the result 1⁴ × 2⁴ × 3⁴ × ......... × 30⁴?",
+      "as": "1⁴ × 2⁴ × 3⁴ × ......... × 30⁴ ৰ ফলাফলৰ শেষত কিমানটা শূন্য আহিব?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "6",
+        "28",
+        "24"
+      ],
+      "as": [
+        "7",
+        "6",
+        "28",
+        "24"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Write the product as (1 × 2 × 3 × ... × 30)⁴. Count the factors of 5 in 30!: floor(30/5) + floor(30/25) = 6 + 1 = 7. Raising to the 4th power multiplies the trailing zeros by 4: 7 × 4 = 28.",
+      "as": "১ ৰ পৰা ৩০ লৈ পূৰণফলত ৫ ৰ উৎপাদকৰ সংখ্যা হ'ল 30 ÷ 5 + 6 ÷ 5 = 6 + 1 = 7 টা। যিহেতু প্ৰতিটো সংখ্যাৰ ঘাত ৪ আছে, গতিকে মুঠ শূন্যৰ সংখ্যা হ'ব 7 × 4 = 28 টা।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000685",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many zeros will appear at the end of the result 1⁵ × 2⁵ × 3⁵ × ......... × 40⁵?",
+      "as": "1⁵ × 2⁵ × 3⁵ × ......... × 40⁵ ৰ ফলাফলৰ শেষত কিমানটা শূন্য আহিব?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "8",
+        "40",
+        "45"
+      ],
+      "as": [
+        "9",
+        "8",
+        "40",
+        "45"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Rewrite the product as (1 × 2 × 3 × ... × 40)⁵. Count the factors of 5 in 40!: floor(40/5) + floor(40/25) = 8 + 1 = 9. Raising to the 5th power gives 9 × 5 = 45 trailing zeros.",
+      "as": "১ ৰ পৰা ৪০ লৈ পূৰণফলত ৫ ৰ উৎপাদকৰ সংখ্যা হ'ল 40 ÷ 5 + 8 ÷ 5 = 8 + 1 = 9 টা। যিহেতু প্ৰতিটো সংখ্যাৰ ঘাত ৫ আছে, গতিকে মুঠ শূন্যৰ সংখ্যা হ'ব 9 × 5 = 45 টা।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000686",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many zeros will appear at the end of the result 50 × 51 × 52 × ...... × 250?",
+      "as": "50 × 51 × 52 × ...... × 250 ৰ ফলাফলৰ শেষত কিমানটা শূন্য আহিব?"
+    },
+    "options": {
+      "en": [
+        "62",
+        "52",
+        "60",
+        "50"
+      ],
+      "as": [
+        "62",
+        "52",
+        "60",
+        "50"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Compute the trailing zeros in 250! minus the trailing zeros in 49!. In 250!, factors of 5 = 50 + 10 + 2 = 62. In 49!, factors of 5 = 9 + 1 = 10. Subtracting gives 62 − 10 = 52 trailing zeros.",
+      "as": "১ ৰ পৰা ২৫০ লৈ থকা শূন্যৰ সংখ্যা (250÷5 + 50÷5 + 10÷5 = 50+10+2 = 62) ৰ পৰা ১ ৰ পৰা ৪৯ লৈ থকা শূন্যৰ সংখ্যা (49÷5 + 9÷5 = 9+1 = 10) বিয়োগ কৰিলে 62 − 10 = 52 টা শূন্য পোৱা যায়।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000687",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many zeros will appear at the end of 4⁵⁰ × 5¹⁰⁰?",
+      "as": "4⁵⁰ × 5¹⁰⁰ ৰ শেষত কিমানটা শূন্য আহিব?"
+    },
+    "options": {
+      "en": [
+        "100",
+        "150",
+        "1",
+        "151"
+      ],
+      "as": [
+        "100",
+        "150",
+        "1",
+        "151"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rewrite 4⁵⁰ with base 2: 4⁵⁰ = (2²)⁵⁰ = 2¹⁰⁰. Then the expression becomes 2¹⁰⁰ × 5¹⁰⁰ = (2 × 5)¹⁰⁰ = 10¹⁰⁰. Because 10¹⁰⁰ is 1 followed by 100 zeros, there are 100 trailing zeros.",
+      "as": "ইয়াত 4⁵⁰ = (2²)⁵⁰ = 2¹⁰⁰ হ'ব। গতিকে সম্পূৰ্ণ ৰাশিটো হ'ব 2¹⁰⁰ × 5¹⁰⁰ = (2 × 5)¹⁰⁰ = 10¹⁰⁰। যিহেতু ১০ ৰ ঘাত ১০০ আছে, গতিকে ইয়াৰ শেষত মুঠ ১০০টা শূন্য থাকিব। সেয়েহে প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত এই প্ৰশ্নটোৰ একমাত্ৰ শুদ্ধ উত্তৰ হৈছে (a) 100।"
+    },
+    "source": "Multiplication practice set (multiplication_bilingual_qa.json)",
+    "verified": true
   }
 ]

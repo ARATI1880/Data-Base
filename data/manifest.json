@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-08T08:36:14.820177+00:00",
-  "total": 583,
-  "verified": 583,
+  "updated": "2026-12-08T09:38:41.671422+00:00",
+  "total": 620,
+  "verified": 620,
   "chunk_size": 500,
   "total_pages": 2,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 498,
+      "medium": 535,
       "hard": 2
     },
     "language": {
-      "as": 583,
-      "en": 583
+      "as": 620,
+      "en": 620
     },
     "period": {
       "Medieval": 6,
-      "General": 577
+      "General": 614
     }
   },
   "health": {
@@ -31,7 +31,7 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 42.1,
+  "avg_words": 42.2,
   "subjects_count": 3,
   "topics": 8,
   "subtopics": 12,
@@ -183,15 +183,15 @@
     },
     {
       "name": "Mathematics",
-      "count": 490,
-      "verified": 490,
+      "count": 527,
+      "verified": 527,
       "first_page": 0,
       "first_index": 93,
       "topics": [
         {
           "name": "Arithmetic",
-          "count": 490,
-          "verified": 490,
+          "count": 527,
+          "verified": 527,
           "first_page": 0,
           "first_index": 93,
           "subtopics": [
@@ -205,8 +205,8 @@
             },
             {
               "name": "Number system",
-              "count": 213,
-              "verified": 213,
+              "count": 250,
+              "verified": 250,
               "first_page": 0,
               "first_index": 358,
               "subsubtopics": []
@@ -216,7 +216,7 @@
               "count": 8,
               "verified": 8,
               "first_page": 1,
-              "first_index": 571,
+              "first_index": 608,
               "subsubtopics": []
             },
             {
@@ -224,7 +224,7 @@
               "count": 4,
               "verified": 4,
               "first_page": 1,
-              "first_index": 579,
+              "first_index": 616,
               "subsubtopics": []
             }
           ]

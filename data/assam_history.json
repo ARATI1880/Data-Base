@@ -22067,5 +22067,1411 @@
     },
     "source": "Fraction and decimal practice set (fraction_and_decimal_bilingual_4.json)",
     "verified": true
+  },
+  {
+    "id": "MATH-000491",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many prime factors does 120 have?",
+      "as": "120 ৰ মুঠ কিমানটা মৌলিক উৎপাদক আছে?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "3",
+        "120",
+        "16"
+      ],
+      "as": [
+        "5",
+        "3",
+        "120",
+        "16"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Write 120 as a product of its prime factors: 120 = 2 × 2 × 2 × 3 × 5 = 2³ × 3¹ × 5¹. Counting the total number of prime factors with multiplicity, we add the exponents: 3 + 1 + 1 = 5 prime factors.",
+      "as": "120 ক মৌলিক উৎপাদকত ভাঙিলে আমি পাওঁ 120 = 2 × 2 × 2 × 3 × 5 = 2³ × 3¹ × 5¹। মুঠ মৌলিক উৎপাদকৰ সংখ্যা উলিয়াবলৈ ঘাতবোৰ যোগ কৰিব লাগিব: ৩ + ১ + ১ = ৫টা মৌলিক উৎপাদক।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000492",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many factors does 120 have?",
+      "as": "120 ৰ মুঠ কিমানটা উৎপাদক আছে?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "3",
+        "120",
+        "16"
+      ],
+      "as": [
+        "5",
+        "3",
+        "120",
+        "16"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The prime factorization of 120 is 2³ × 3¹ × 5¹. To find the total number of factors (divisors), add 1 to each exponent and multiply them together: (3 + 1) × (1 + 1) × (1 + 1) = 4 × 2 × 2 = 16 factors.",
+      "as": "120 ৰ মৌলিক উৎপাদকীকৰণ হৈছে 2³ × 3¹ × 5¹। মুঠ উৎপাদকৰ সংখ্যা উলিয়াবলৈ প্ৰতিটো ঘাতত ১ যোগ কৰি পূৰণ কৰিব লাগিব: (3 + 1) × (1 + 1) × (1 + 1) = 4 × 2 × 2 = 16 টা।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000493",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of all factors of 120?",
+      "as": "120 ৰ সকলো উৎপাদকৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "360",
+        "120",
+        "114",
+        "121"
+      ],
+      "as": [
+        "360",
+        "120",
+        "114",
+        "121"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since 120 = 2³ × 3¹ × 5¹, the sum of all its factors is (2⁰ + 2¹ + 2² + 2³)(3⁰ + 3¹)(5⁰ + 5¹) = (1 + 2 + 4 + 8)(1 + 3)(1 + 5) = 15 × 4 × 6 = 360.",
+      "as": "যিহেতু 120 = 2³ × 3¹ × 5¹, গতিকে ইয়াৰ সকলো উৎপাদকৰ যোগফল হ'ব (2⁰ + 2¹ + 2² + 2³)(3⁰ + 3¹)(5⁰ + 5¹) = (1 + 2 + 4 + 8)(1 + 3)(1 + 5) = 15 × 4 × 6 = 360।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000494",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many prime factors will 200 have?",
+      "as": "200 ৰ মুঠ কিমানটা মৌলিক উৎপাদক হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "10",
+        "2",
+        "20"
+      ],
+      "as": [
+        "5",
+        "10",
+        "2",
+        "20"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Factorize 200 into primes: 200 = 2 × 2 × 2 × 5 × 5 = 2³ × 5². Adding the exponents of the prime bases gives the total number of prime factors: 3 + 2 = 5 prime factors.",
+      "as": "200 ক মৌলিক উৎপাদকত ভাঙিলে পোৱা যায় 200 = 2 × 2 × 2 × 5 × 5 = 2³ × 5²। মুঠ মৌলিক উৎপাদকৰ সংখ্যা উলিয়াবলৈ ঘাতকেইটা যোগ কৰিলে ৩ + ২ = ৫টা মৌলিক উৎপাদক পোৱা যায়।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000495",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many factors will 200 have?",
+      "as": "200 ৰ মুঠ কিমানটা উৎপাদক হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "12",
+        "10",
+        "8"
+      ],
+      "as": [
+        "5",
+        "12",
+        "10",
+        "8"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The prime factorization of 200 is 2³ × 5². Adding 1 to each exponent and multiplying gives (3 + 1) × (2 + 1) = 4 × 3 = 12 factors (namely 1, 2, 4, 5, 8, 10, 20, 25, 40, 50, 100, and 200).",
+      "as": "200 ৰ মৌলিক উৎপাদকীকৰণ হৈছে 2³ × 5²। প্ৰতিটো ঘাতত ১ যোগ কৰি পূৰণ কৰিলে (3 + 1) × (2 + 1) = 4 × 3 = 12 টা উৎপাদক পোৱা যায় (1, 2, 4, 5, 8, 10, 20, 25, 40, 50, 100, 200)।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000496",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of all factors of 200?",
+      "as": "200 ৰ সকলো উৎপাদকৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "200",
+        "650",
+        "465",
+        "400"
+      ],
+      "as": [
+        "200",
+        "650",
+        "465",
+        "400"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the prime factorization 200 = 2³ × 5², the sum of all factors is given by (2⁰ + 2¹ + 2² + 2³)(5⁰ + 5¹ + 5²) = (1 + 2 + 4 + 8)(1 + 5 + 25) = 15 × 31 = 465.",
+      "as": "200 = 2³ × 5² ব্যৱহাৰ কৰি সকলো উৎপাদকৰ যোগফল উলিয়ালে (2⁰ + 2¹ + 2² + 2³)(5⁰ + 5¹ + 5²) = (1 + 2 + 4 + 8)(1 + 5 + 25) = 15 × 31 = 465 পোৱা যায়।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000497",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many prime factors will 3⁵ × 4⁶ × 6⁸ have?",
+      "as": "3⁵ × 4⁶ × 6⁸ ৰ মুঠ কিমানটা মৌলিক উৎপাদক হ'ব?"
+    },
+    "options": {
+      "en": [
+        "33",
+        "13",
+        "19",
+        "20"
+      ],
+      "as": [
+        "33",
+        "13",
+        "19",
+        "20"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Convert every composite base into prime bases: 4⁶ = (2²)⁶ = 2¹² and 6⁸ = (2 × 3)⁸ = 2⁸ × 3⁸. So the expression becomes 3⁵ × 2¹² × 2⁸ × 3⁸ = 2²⁰ × 3¹³. Adding the exponents gives 5 + 12 + 8 + 8 = 33.",
+      "as": "যৌগিক ভূমিবোৰক মৌলিক ভূমিলৈ নিলে 4⁶ = 2¹² আৰু 6⁸ = 2⁸ × 3⁸ পোৱা যায়। গতিকে সম্পূৰ্ণ ৰাশিটো হ'ব 3⁵ × 2¹² × 2⁸ × 3⁸। এতিয়া ঘাতবোৰ যোগ কৰিলে ৫ + ১২ + ৮ + ৮ = ৩৩টা মৌলিক উৎপাদক পোৱা যায়।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000498",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many total factors will 10⁵ × 11⁴ have?",
+      "as": "10⁵ × 11⁴ ৰ মুঠ কিমানটা উৎপাদক হ'ব?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "180",
+        "14",
+        "110"
+      ],
+      "as": [
+        "9",
+        "180",
+        "14",
+        "110"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First break 10⁵ into prime bases: 10⁵ = (2 × 5)⁵ = 2⁵ × 5⁵, so the expression becomes 2⁵ × 5⁵ × 11⁴. Adding 1 to each exponent and multiplying gives (5 + 1)(5 + 1)(4 + 1) = 6 × 6 × 5 = 180 factors.",
+      "as": "প্ৰথমে 10⁵ ক মৌলিক উৎপাদকত ভাঙিলে 2⁵ × 5⁵ পোৱা যায়, গতিকে ৰাশিটো হ'ব 2⁵ × 5⁵ × 11⁴। এতিয়া প্ৰতিটো ঘাতত ১ যোগ কৰি পূৰণ কৰিলে (5 + 1)(5 + 1)(4 + 1) = 6 × 6 × 5 = 180 টা উৎপাদক পোৱা যায়।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000499",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of all factors of 250?",
+      "as": "250 ৰ সকলো উৎপাদকৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "250",
+        "251",
+        "468",
+        "217"
+      ],
+      "as": [
+        "250",
+        "251",
+        "468",
+        "217"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The prime factorization of 250 is 2 × 5 × 5 × 5 = 2¹ × 5³. The sum of all factors is (2⁰ + 2¹)(5⁰ + 5¹ + 5² + 5³) = (1 + 2)(1 + 5 + 25 + 125) = 3 × 156 = 468.",
+      "as": "250 ৰ মৌলিক উৎপাদকীকৰণ হৈছে 2¹ × 5³। গতিকে সকলো উৎপাদকৰ যোগফল হ'ব (2⁰ + 2¹)(5⁰ + 5¹ + 5² + 5³) = (1 + 2)(1 + 5 + 25 + 125) = 3 × 156 = 468।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000500",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many prime factors does 60 have?",
+      "as": "60 ৰ মুঠ কিমানটা মৌলিক উৎপাদক আছে?"
+    },
+    "options": {
+      "en": [
+        "60",
+        "10",
+        "15",
+        "4"
+      ],
+      "as": [
+        "60",
+        "10",
+        "15",
+        "4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Factorize 60 into prime numbers: 60 = 2 × 2 × 3 × 5 = 2² × 3¹ × 5¹. Counting the total number of prime factors by summing the exponents gives 2 + 1 + 1 = 4 prime factors.",
+      "as": "60 ক মৌলিক উৎপাদকত ভাঙিলে আমি পাওঁ 60 = 2 × 2 × 3 × 5 = 2² × 3¹ × 5¹। ইয়াত ঘাতবোৰ যোগ কৰিলে ২ + ১ + ১ = ৪টা মৌলিক উৎপাদক পোৱা যায়।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000501",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many prime factors does 7³ × 5² have?",
+      "as": "7³ × 5² ৰ মুঠ কিমানটা মৌলিক উৎপাদক আছে?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "35",
+        "15",
+        "5"
+      ],
+      "as": [
+        "7",
+        "35",
+        "15",
+        "5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Both bases, 7 and 5, are already prime numbers. To find the total number of prime factors in 7³ × 5², simply add the exponents of the prime bases: 3 + 2 = 5 prime factors.",
+      "as": "ইয়াত ভূমি ৭ আৰু ৫ দুয়োটাই ইতিমধ্যে মৌলিক সংখ্যা, গতিকে ইয়াক পুনৰ ভাঙিব নালাগে। সেয়েহে 7³ × 5² ৰ মুঠ মৌলিক উৎপাদকৰ সংখ্যা উলিয়াবলৈ কেৱল ঘাত দুটা যোগ কৰিলেই হ'ব: ৩ + ২ = ৫টা মৌলিক উৎপাদক।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000502",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many prime factors does 18⁴ × 10² have?",
+      "as": "18⁴ × 10² ৰ মুঠ কিমানটা মৌলিক উৎপাদক আছে?"
+    },
+    "options": {
+      "en": [
+        "18",
+        "10",
+        "180",
+        "16"
+      ],
+      "as": [
+        "18",
+        "10",
+        "180",
+        "16"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Express both composite bases in prime factors: 18 = 2 × 3² so 18⁴ = 2⁴ × 3⁸, and 10 = 2 × 5 so 10² = 2² × 5². Thus 18⁴ × 10² = 2⁶ × 3⁸ × 5², giving 6 + 8 + 2 = 16 prime factors.",
+      "as": "ভূমিবোৰ মৌলিক উৎপাদকত ভাঙিলে 18⁴ = (2 × 3²)⁴ = 2⁴ × 3⁸ আৰু 10² = (2 × 5)² = 2² × 5² পোৱা যায়। গতিকে মুঠ মৌলিক উৎপাদক হ'ব ৪ + ৮ + ২ + ২ = ১৬টা।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000503",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many prime factors will 500 have?",
+      "as": "500 ৰ মুঠ কিমানটা মৌলিক উৎপাদক হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "100",
+        "50",
+        "12"
+      ],
+      "as": [
+        "5",
+        "100",
+        "50",
+        "12"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Factorize 500 into primes: 500 = 2 × 2 × 5 × 5 × 5 = 2² × 5³. Summing the exponents of the prime factors gives 2 + 3 = 5 prime factors in total.",
+      "as": "500 ক মৌলিক উৎপাদকত ভাঙিলে আমি পাওঁ 500 = 2 × 2 × 5 × 5 × 5 = 2² × 5³। এতিয়া মৌলিক সংখ্যাকেইটাৰ ঘাত যোগ কৰিলে ২ + ৩ = ৫টা মৌলিক উৎপাদক পোৱা যায়।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000504",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many factors will 500 have?",
+      "as": "500 ৰ মুঠ কিমানটা উৎপাদক হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "500",
+        "12",
+        "50"
+      ],
+      "as": [
+        "5",
+        "500",
+        "12",
+        "50"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Write 500 in prime-factorized form: 500 = 2² × 5³. To count all positive factors, add 1 to each exponent and multiply the results together: (2 + 1) × (3 + 1) = 3 × 4 = 12 factors.",
+      "as": "500 ৰ মৌলিক উৎপাদকীকৰণ হৈছে 2² × 5³। মুঠ উৎপাদকৰ সংখ্যা উলিয়াবলৈ প্ৰতিটো ঘাতত ১ যোগ কৰি পূৰণ কৰিব লাগিব: (2 + 1) × (3 + 1) = 3 × 4 = 12 টা উৎপাদক।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000505",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of all factors of 500?",
+      "as": "500 ৰ সকলো উৎপাদকৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1000",
+        "1092",
+        "500",
+        "19"
+      ],
+      "as": [
+        "1000",
+        "1092",
+        "500",
+        "19"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 500 = 2² × 5³, the sum of all its positive factors is (2⁰ + 2¹ + 2²)(5⁰ + 5¹ + 5² + 5³) = (1 + 2 + 4)(1 + 5 + 25 + 125) = 7 × 156 = 1,092.",
+      "as": "যিহেতু 500 = 2² × 5³, গতিকে ইয়াৰ সকলো উৎপাদকৰ যোগফল হ'ব (2⁰ + 2¹ + 2²)(5⁰ + 5¹ + 5² + 5³) = (1 + 2 + 4)(1 + 5 + 25 + 125) = 7 × 156 = 1,092।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000506",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many odd factors will 500 have?",
+      "as": "500 ৰ অযুগ্ম উৎপাদক কিমানটা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "8",
+        "12",
+        "5"
+      ],
+      "as": [
+        "4",
+        "8",
+        "12",
+        "5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The prime factorization of 500 is 2² × 5³. To count only odd factors, ignore the power of 2 and use only the odd prime factor 5³. Adding 1 to its exponent gives 3 + 1 = 4 odd factors (1, 5, 25, 125).",
+      "as": "500 ৰ মৌলিক উৎপাদকীকৰণ হৈছে 2² × 5³। কেৱল অযুগ্ম উৎপাদক উলিয়াবলৈ ২ ৰ ঘাতটো বাদ দি অযুগ্ম মৌলিক উৎপাদক 5³ ৰ ঘাতত ১ যোগ কৰিব লাগিব: 3 + 1 = 4 টা (1, 5, 25, 125)।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000507",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many even factors will 500 have?",
+      "as": "500 ৰ যুগ্ম উৎপাদক কিমানটা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "8",
+        "5",
+        "4"
+      ],
+      "as": [
+        "12",
+        "8",
+        "5",
+        "4"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "From 500 = 2² × 5³, the total number of factors is (2 + 1)(3 + 1) = 12, and the number of odd factors is (3 + 1) = 4. Subtracting odd factors from total factors gives 12 − 4 = 8 even factors.",
+      "as": "500 = 2² × 5³ ৰ মুঠ উৎপাদকৰ সংখ্যা হৈছে (2 + 1)(3 + 1) = 12 টা, আৰু অযুগ্ম উৎপাদকৰ সংখ্যা হৈছে (3 + 1) = 4 টা। গতিকে যুগ্ম উৎপাদকৰ সংখ্যা হ'ব মুঠ উৎপাদক − অযুগ্ম উৎপাদক = 12 − 4 = 8 টা।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000508",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "(Smallest common multiple of 12 and 16) × (Smallest common multiple of 10 and 15) is equal to what?",
+      "as": "(12 আৰু 16 ৰ লঘিষ্ঠ সাধাৰণ গুণিতক) × (10 আৰু 15 ৰ লঘিষ্ঠ সাধাৰণ গুণিতক) কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "1440",
+        "480",
+        "960",
+        "720"
+      ],
+      "as": [
+        "1440",
+        "480",
+        "960",
+        "720"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The smallest common multiple (LCM) of 12 and 16 is 48, and the LCM of 10 and 15 is 30. Multiplying these two values together gives 48 × 30 = 1,440. Therefore, option (a) is correct.",
+      "as": "12 আৰু 16 ৰ লঘিষ্ঠ সাধাৰণ গুণিতক (লঃসাঃগুঃ) হৈছে 48, আৰু 10 ও 15 ৰ লঘিষ্ঠ সাধাৰণ গুণিতক হৈছে 30। এতিয়া প্ৰশ্ন অনুসৰি দুয়োটা মান পূৰণ কৰিলে 48 × 30 = 1,440 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 1440।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000509",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the number of even divisors of 100?",
+      "as": "100 ৰ যুগ্ম ভাজকৰ সংখ্যা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "6",
+        "5",
+        "8"
+      ],
+      "as": [
+        "7",
+        "6",
+        "5",
+        "8"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Write 100 = 2² × 5². Every even divisor must include at least one factor of 2 (either 2¹ or 2², giving 2 choices) combined with any power of 5 (5⁰, 5¹, 5², giving 3 choices). Thus there are 2 × 3 = 6 even divisors (2, 4, 10, 20, 50, 100).",
+      "as": "100 = 2² × 5²। ইয়াৰ যুগ্ম ভাজকবোৰ হ'ল 2, 4, 10, 20, 50 আৰু 100। সূত্ৰ অনুসৰি ২ ৰ ঘাত 2 আৰু ৫ ৰ ঘাত (2 + 1) = 3 পূৰণ কৰিলে 2 × 3 = 6 টা যুগ্ম ভাজক পোৱা যায়।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000510",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a common factor of (47⁴³ + 43⁴³) and (47⁴⁷ + 43⁴⁷)?",
+      "as": "(47⁴³ + 43⁴³) আৰু (47⁴⁷ + 43⁴⁷) ৰ তলৰ কোনটো উমৈহতীয়া উৎপাদক?"
+    },
+    "options": {
+      "en": [
+        "(47⁴³ + 43⁴³)",
+        "(47 − 43)",
+        "(47⁴ + 43⁴)",
+        "(47 + 43)"
+      ],
+      "as": [
+        "(47⁴³ + 43⁴³)",
+        "(47 − 43)",
+        "(47⁴ + 43⁴)",
+        "(47 + 43)"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "By the algebraic identity, (aⁿ + bⁿ) is always divisible by (a + b) whenever n is a positive odd integer. Here, both exponents 43 and 47 are odd, so both (47⁴³ + 43⁴³) and (47⁴⁷ + 43⁴⁷) are divisible by (47 + 43).",
+      "as": "বীজগণিতীয় সূত্ৰ অনুসৰি যিকোনো অযুগ্ম ধনাত্মক ঘাত n ৰ বাবে (aⁿ + bⁿ) সদায় (a + b) ৰে বিভাজ্য হয়। যিহেতু ইয়াত ৪৩ আৰু ৪৭ দুয়োটাই অযুগ্ম সংখ্যা, গতিকে দুয়োটা ৰাশিয়েই (47 + 43) ৰে বিভাজ্য।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000511",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the number of prime factors in 6³ × 3¹⁴ × 11⁷ × 65⁴?",
+      "as": "6³ × 3¹⁴ × 11⁷ × 65⁴ ত মৌলিক উৎপাদকৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "35",
+        "31",
+        "28",
+        "None of these"
+      ],
+      "as": [
+        "35",
+        "31",
+        "28",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Factorize the composite bases into primes: 6³ = (2 × 3)³ = 2³ × 3³ and 65⁴ = (5 × 13)⁴ = 5⁴ × 13⁴. The full expression becomes 2³ × 3¹⁷ × 11⁷ × 5⁴ × 13⁴. Summing the exponents gives 3 + 17 + 7 + 4 + 4 = 35.",
+      "as": "যৌগিক ভূমিবোৰ মৌলিক উৎপাদকত ভাঙিলে 6³ = 2³ × 3³ আৰু 65⁴ = 5⁴ × 13⁴ পোৱা যায়। গতিকে ৰাশিটো হ'ব 2³ × 3¹⁷ × 11⁷ × 5⁴ × 13⁴। ঘাতবোৰ যোগ কৰিলে ৩ + ১৭ + ৭ + ৪ + ৪ = ৩৫টা মৌলিক উৎপাদক পোৱা যায়।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000512",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What are the prime factors of 5005?",
+      "as": "5005 ৰ মৌলিক উৎপাদকবোৰ কি কি?"
+    },
+    "options": {
+      "en": [
+        "5, 7, 11, 13",
+        "5, 7, 13, 17",
+        "5, 11, 13, 17",
+        "3, 5, 7, 11"
+      ],
+      "as": [
+        "5, 7, 11, 13",
+        "5, 7, 13, 17",
+        "5, 11, 13, 17",
+        "3, 5, 7, 11"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Divide 5005 step by step by primes: 5005 ÷ 5 = 1001, then 1001 ÷ 7 = 143, and 143 ÷ 11 = 13 (which is prime). Thus, 5005 = 5 × 7 × 11 × 13, so the prime factors are 5, 7, 11, and 13.",
+      "as": "5005 ক ক্ৰমান্বয়ে মৌলিক সংখ্যাৰে হৰণ কৰিলে 5005 = 5 × 1001 = 5 × 7 × 143 = 5 × 7 × 11 × 13 পোৱা যায়। গতিকে 5005 ৰ মৌলিক উৎপাদকসমূহ হৈছে 5, 7, 11 আৰু 13।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000513",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What are the prime factors of 7429?",
+      "as": "7429 ৰ মৌলিক উৎপাদকবোৰ কি কি?"
+    },
+    "options": {
+      "en": [
+        "13, 17, 19",
+        "7, 13, 19",
+        "9, 13, 17",
+        "17, 19, 23"
+      ],
+      "as": [
+        "13, 17, 19",
+        "7, 13, 19",
+        "9, 13, 17",
+        "17, 19, 23"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Testing prime divisors on 7429: it is not divisible by 2, 3, 5, 7, 11, or 13. Dividing by 17 gives 7429 ÷ 17 = 437. Dividing 437 by 19 gives 23, which is prime. Therefore, 7429 = 17 × 19 × 23.",
+      "as": "7429 ক মৌলিক সংখ্যাৰে হৰণ কৰিলে প্ৰথমে 17 ৰে বিভাজ্য হয় (7429 ÷ 17 = 437)। তাৰ পিছত 437 ক 19 ৰে হৰণ কৰিলে 23 পোৱা যায়। যিহেতু 17, 19 আৰু 23 আটাইকেইটা মৌলিক সংখ্যা, গতিকে শুদ্ধ উত্তৰ 17, 19, 23।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000514",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of all positive factors of 84 that are multiples of 7?",
+      "as": "84 ৰ ৭ ৰ গুণিতক হোৱা সকলো ধনাত্মক উৎপাদকৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "113",
+        "189",
+        "196",
+        "112"
+      ],
+      "as": [
+        "113",
+        "189",
+        "196",
+        "112"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "List all positive factors of 84: 1, 2, 3, 4, 6, 7, 12, 14, 21, 28, 42, 84. Among these, the factors that are multiples of 7 are 7, 14, 21, 28, 42, and 84. Adding them together gives 7 + 14 + 21 + 28 + 42 + 84 = 196.",
+      "as": "84 ৰ সকলো ধনাত্মক উৎপাদকৰ ভিতৰত যিবোৰ ৭ ৰ গুণিতক, সেইবোৰ হৈছে 7, 14, 21, 28, 42 আৰু 84। এতিয়া এই ছয়টা সংখ্যা যোগ কৰিলে 7 + 14 + 21 + 28 + 42 + 84 = 196 পোৱা যায়।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000515",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of all positive factors of 96?",
+      "as": "96 ৰ সকলো ধনাত্মক উৎপাদকৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "251",
+        "252",
+        "155",
+        "156"
+      ],
+      "as": [
+        "251",
+        "252",
+        "155",
+        "156"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The prime factorization of 96 is 2⁵ × 3¹. Using the sum-of-divisors formula, we get (2⁰ + 2¹ + 2² + 2³ + 2⁴ + 2⁵)(3⁰ + 3¹) = (1 + 2 + 4 + 8 + 16 + 32)(1 + 3) = 63 × 4 = 252.",
+      "as": "96 ৰ ধনাত্মক উৎপাদকবোৰ হ'ল 1, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48 আৰু 96। আনহাতে 96 = 2⁵ × 3¹ হোৱা বাবে সূত্ৰ মতে যোগফল হ'ব (1+2+4+8+16+32)(1+3) = 63 × 4 = 252।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000516",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "(Sum of multiples of 7 between 21 and 49) ÷ (Greatest common factor of 25 and 30) is equal to what?",
+      "as": "(21 আৰু 49 ৰ মাজত থকা 7 ৰ গুণিতকবোৰৰ যোগফল) ÷ (25 আৰু 30 ৰ গৰিষ্ঠ সাধাৰণ উৎপাদক) কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "35",
+        "37",
+        "14",
+        "21"
+      ],
+      "as": [
+        "35",
+        "37",
+        "14",
+        "21"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The multiples of 7 strictly between 21 and 49 are 28, 35, and 42, whose sum is 28 + 35 + 42 = 105. The greatest common factor (HCF) of 25 and 30 is 5. Dividing gives 105 ÷ 5 = 21.",
+      "as": "21 আৰু 49 ৰ মাজত থকা 7 ৰ গুণিতকবোৰ হ'ল 28, 35 আৰু 42, যাৰ যোগফল 28 + 35 + 42 = 105। আনহাতে 25 আৰু 30 ৰ গঃসাঃউঃ হৈছে 5। গতিকে হৰণ কৰিলে 105 ÷ 5 = 21 পোৱা যায়।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000517",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the difference between (smallest common multiple of 4, 5, and 6) and (smallest common multiple of 3, 6, and 9)?",
+      "as": "(4, 5 আৰু 6 ৰ লঘিষ্ঠ সাধাৰণ গুণিতক) আৰু (3, 6 আৰু 9 ৰ লঘিষ্ঠ সাধাৰণ গুণিতক) ৰ পাৰ্থক্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "42",
+        "45",
+        "48",
+        "60"
+      ],
+      "as": [
+        "42",
+        "45",
+        "48",
+        "60"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The smallest common multiple (LCM) of 4, 5, and 6 is 60. The LCM of 3, 6, and 9 is 18. Subtracting the second LCM from the first gives the required difference: 60 − 18 = 42.",
+      "as": "4, 5 আৰু 6 ৰ লঘিষ্ঠ সাধাৰণ গুণিতক (লঃসাঃগুঃ) হৈছে 60। আনহাতে 3, 6 আৰু 9 ৰ লঃসাঃগুঃ হৈছে 18। এতিয়া দুয়োটা লঃসাঃগুঃ ৰ পাৰ্থক্য উলিয়ালে 60 − 18 = 42 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 42।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000518",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of the positive factors of 210?",
+      "as": "210 ৰ ধনাত্মক উৎপাদকসমূহৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "576",
+        "575",
+        "573",
+        "366"
+      ],
+      "as": [
+        "576",
+        "575",
+        "573",
+        "366"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Factorize 210 into primes: 210 = 2¹ × 3¹ × 5¹ × 7¹. Using the sum-of-divisors formula, compute (2⁰ + 2¹)(3⁰ + 3¹)(5⁰ + 5¹)(7⁰ + 7¹) = (1 + 2)(1 + 3)(1 + 5)(1 + 7) = 3 × 4 × 6 × 8 = 576.",
+      "as": "210 ৰ মৌলিক উৎপাদকীকৰণ হৈছে 2¹ × 3¹ × 5¹ × 7¹। সকলো ধনাত্মক উৎপাদকৰ যোগফল উলিয়াবলৈ (1 + 2)(1 + 3)(1 + 5)(1 + 7) = 3 × 4 × 6 × 8 = 576 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 576।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000519",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "(Smallest common multiple of 36 and 60) ÷ (Greatest common factor of 18 and 45) is equal to what?",
+      "as": "(36 আৰু 60 ৰ লঘিষ্ঠ সাধাৰণ গুণিতক) ÷ (18 আৰু 45 ৰ গৰিষ্ঠ সাধাৰণ উৎপাদক) কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "30",
+        "40",
+        "10"
+      ],
+      "as": [
+        "20",
+        "30",
+        "40",
+        "10"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "First find the LCM of 36 and 60, which is 180. Next, find the greatest common factor (HCF) of 18 and 45, which is 9. Dividing the LCM by the HCF gives 180 ÷ 9 = 20.",
+      "as": "36 আৰু 60 ৰ লঘিষ্ঠ সাধাৰণ গুণিতক (LCM) হৈছে 180, আৰু 18 ও 45 ৰ গৰিষ্ঠ সাধাৰণ উৎপাদক (HCF) হৈছে 9। প্ৰশ্ন অনুসৰি 180 ক 9 ৰে হৰণ কৰিলে 180 ÷ 9 = 20 পোৱা যায়।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000520",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the number of factors of 42?",
+      "as": "42 ৰ উৎপাদকৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "8",
+        "9",
+        "6"
+      ],
+      "as": [
+        "7",
+        "8",
+        "9",
+        "6"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The prime factorization of 42 is 2¹ × 3¹ × 7¹. Adding 1 to each exponent and multiplying gives (1 + 1)(1 + 1)(1 + 1) = 8 factors. Explicitly, the 8 factors of 42 are 1, 2, 3, 6, 7, 14, 21, and 42.",
+      "as": "42 ৰ উৎপাদকবোৰ হ'ল 1, 2, 3, 6, 7, 14, 21 আৰু 42। আনহাতে মৌলিক উৎপাদকীকৰণ 2¹ × 3¹ × 7¹ ৰ পৰা সূত্ৰ মতে (1+1)(1+1)(1+1) = 8 টা উৎপাদক পোৱা যায়। গতিকে শুদ্ধ উত্তৰ 8।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000521",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the number of prime factors of the number 105?",
+      "as": "105 সংখ্যাটোৰ মৌলিক উৎপাদকৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "3",
+        "4",
+        "6"
+      ],
+      "as": [
+        "8",
+        "3",
+        "4",
+        "6"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Factorize 105 into prime numbers: 105 = 3 × 35 = 3 × 5 × 7 = 3¹ × 5¹ × 7¹. Since 3, 5, and 7 are all prime numbers, 105 has 1 + 1 + 1 = 3 prime factors.",
+      "as": "105 ক মৌলিক উৎপাদকত ভাঙিলে 105 = 3 × 5 × 7 = 3¹ × 5¹ × 7¹ পোৱা যায়। ইয়াত ৩, ৫ আৰু ৭ তিনিওটাই মৌলিক সংখ্যা, গতিকে 105 ৰ মুঠ মৌলিক উৎপাদকৰ সংখ্যা হৈছে ৩।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000522",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the difference between the smallest common multiple and the greatest common factor of 5, 10, and 35?",
+      "as": "5, 10 আৰু 35 ৰ লঘিষ্ঠ সাধাৰণ গুণিতক আৰু গৰিষ্ঠ সাধাৰণ উৎপাদকৰ পাৰ্থক্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "75",
+        "30",
+        "35",
+        "65"
+      ],
+      "as": [
+        "75",
+        "30",
+        "35",
+        "65"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Find the LCM and HCF of 5, 10, and 35. The smallest common multiple (LCM) is 5 × 2 × 7 = 70, and the greatest common factor (HCF) is 5. Subtracting them gives 70 − 5 = 65.",
+      "as": "5, 10 আৰু 35 ৰ লঘিষ্ঠ সাধাৰণ গুণিতক (LCM) হৈছে 5 × 2 × 7 = 70, আৰু গৰিষ্ঠ সাধাৰণ উৎপাদক (HCF) হৈছে 5। এতিয়া দুয়োটাৰ পাৰ্থক্য উলিয়ালে 70 − 5 = 65 পোৱা যায়।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000523",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of all factors of the number 100?",
+      "as": "100 সংখ্যাটোৰ সকলো উৎপাদকৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "217",
+        "223",
+        "115",
+        "216"
+      ],
+      "as": [
+        "217",
+        "223",
+        "115",
+        "216"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The prime factorization of 100 is 2² × 5². Applying the sum-of-divisors formula gives (2⁰ + 2¹ + 2²)(5⁰ + 5¹ + 5²) = (1 + 2 + 4)(1 + 5 + 25) = 7 × 31 = 217.",
+      "as": "100 ৰ মৌলিক উৎপাদকীকৰণ হৈছে 2² × 5²। সকলো উৎপাদকৰ যোগফল উলিয়াবলৈ (2⁰ + 2¹ + 2²)(5⁰ + 5¹ + 5²) = (1 + 2 + 4)(1 + 5 + 25) = 7 × 31 = 217 পোৱা যায়।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000524",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the number of distinct prime divisors of the number 27720?",
+      "as": "27720 সংখ্যাটোৰ বিভিন্ন মৌলিক ভাজকৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "5",
+        "4",
+        "7"
+      ],
+      "as": [
+        "6",
+        "5",
+        "4",
+        "7"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Factorize 27720 into prime factors: 27720 = 2 × 2 × 2 × 3 × 3 × 5 × 7 × 11 = 2³ × 3² × 5¹ × 7¹ × 11¹. Counting the distinct prime bases gives 2, 3, 5, 7, and 11, which is 5 distinct prime divisors.",
+      "as": "27720 ক মৌলিক উৎপাদকত ভাঙিলে আমি পাওঁ 27720 = 2³ × 3² × 5 × 7 × 11। ইয়াত থকা পৃথক মৌলিক ভাজকবোৰ হৈছে 2, 3, 5, 7 আৰু 11, অৰ্থাৎ মুঠ ৫টা বিভিন্ন মৌলিক ভাজক আছে।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000525",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many positive factors does 160 have?",
+      "as": "160 ৰ মুঠ কিমানটা ধনাত্মক উৎপাদক আছে?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "8",
+        "5",
+        "12"
+      ],
+      "as": [
+        "6",
+        "8",
+        "5",
+        "12"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Write 160 in prime-factorized form: 160 = 2 × 2 × 2 × 2 × 2 × 5 = 2⁵ × 5¹. To find the number of positive factors, add 1 to each exponent and multiply: (5 + 1) × (1 + 1) = 6 × 2 = 12.",
+      "as": "160 ক মৌলিক উৎপাদকত ভাঙিলে 160 = 2 × 2 × 2 × 2 × 2 × 5 = 2⁵ × 5¹ পোৱা যায়। ধনাত্মক উৎপাদকৰ সংখ্যা উলিয়াবলৈ ঘাতত ১ যোগ কৰি পূৰণ কৰিলে (5 + 1) × (1 + 1) = 6 × 2 = 12 টা পোৱা যায়।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000526",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the total number of prime factors in (4)¹¹ × (5)⁵ × (3)² × (13)²?",
+      "as": "(4)¹¹ × (5)⁵ × (3)² × (13)² ত মুঠ মৌলিক উৎপাদকৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "30",
+        "31",
+        "33",
+        "32"
+      ],
+      "as": [
+        "30",
+        "31",
+        "33",
+        "32"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert the composite base 4 into prime base 2: (4)¹¹ = (2²)¹¹ = 2²². Now the expression is 2²² × 5⁵ × 3² × 13², where all bases are prime. Adding the exponents gives 22 + 5 + 2 + 2 = 31 prime factors.",
+      "as": "ইয়াত যৌগিক ভূমি ৪ ক মৌলিক ভূমিলৈ নিলে (4)¹¹ = (2²)¹¹ = 2²² হয়। তেতিয়া সম্পূৰ্ণ ৰাশিটো হ'ব 2²² × 5⁵ × 3² × 13²। এতিয়া ঘাতবোৰ যোগ কৰিলে ২২ + ৫ + ২ + ২ = ৩১টা মৌলিক উৎপাদক পোৱা যায়।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000527",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many prime factors does 10¹⁰ × 1.5⁵ × 2.5⁵ have?",
+      "as": "10¹⁰ × 1.5⁵ × 2.5⁵ ৰ মুঠ কিমানটা মৌলিক উৎপাদক আছে?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "10",
+        "40",
+        "18"
+      ],
+      "as": [
+        "20",
+        "10",
+        "40",
+        "18"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Write the decimals as fractions: 10¹⁰ × (15/10)⁵ × (25/10)⁵ = 10¹⁰ × (15⁵ / 10⁵) × (25⁵ / 10⁵) = 15⁵ × 25⁵. Factorizing into primes gives (3 × 5)⁵ × (5²)⁵ = 3⁵ × 5⁵ × 5¹⁰ = 3⁵ × 5¹⁵, so total prime factors = 5 + 15 = 20.",
+      "as": "দশমিকবোৰ ভগ্নাংশত লিখিলে 10¹⁰ × (15/10)⁵ × (25/10)⁵ = 15⁵ × 25⁵ পোৱা যায়। ইয়াক মৌলিক উৎপাদকত ভাঙিলে (3 × 5)⁵ × (5²)⁵ = 3⁵ × 5¹⁵ হয়। গতিকে মুঠ মৌলিক উৎপাদকৰ সংখ্যা হ'ব ৫ + ১৫ = ২০।"
+    },
+    "source": "Prime factor practice set (prime_factor_bilingual_5.json)",
+    "verified": true
   }
 ]

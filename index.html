@@ -168,9 +168,10 @@
   .recent-opt{font-size:12px;border:1px solid var(--border);border-radius:7px;padding:4px 7px;background:var(--panel-2)}
   .recent-opt b{color:var(--muted);margin-right:3px}
   .recent-opt.correct{border-color:var(--good);background:color-mix(in srgb,var(--good) 10%,var(--panel))}
-  .recent-exp{font-size:11.5px;color:var(--muted)}
-  .recent-exp summary{cursor:pointer;color:var(--accent);font-weight:600}
-  .recent-exp p{margin:5px 0 0;color:var(--text)}
+  .recent-exp{margin-top:7px;padding-top:7px;border-top:1px solid var(--border);font-size:12px;color:var(--text)}
+  .recent-exp-label{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);font-weight:700;margin-bottom:3px}
+  .recent-exp p{margin:4px 0 0;color:var(--text)}
+  .recent-exp .recent-opts{margin-top:5px;margin-bottom:0}
   .recent-more{text-align:center;margin-top:8px}
   .recent-loading,.recent-error{padding:18px;text-align:center;color:var(--muted);font-size:12.5px}
   .recent-error a{color:var(--accent)}
@@ -449,7 +450,7 @@
       <div>
         <h2 id="recentModalTitle">Recently added <span class="badge ok">Latest batch</span></h2>
         <p class="recent-sub" id="recentSub">Checking the latest data commit…</p>
-        <div class="seg recent-lang" id="recentLang" aria-label="Preview language">
+        <div class="seg recent-lang" id="recentLang" aria-label="Preview language, saved automatically" title="Language preference is saved automatically">
           <button data-lang="en" class="active">EN</button>
           <button data-lang="as">অসমীয়া</button>
           <button data-lang="both">Both</button>
@@ -472,6 +473,8 @@ const CHUNK = 500;
 const RESULT_CAP = 5000;
 const SCAN_STEP = 60;
 const LS_KEY = 'assam-db-local-v1';
+const LANG_KEY = 'axomexam-lang-v1';
+function savedLang(){try{const v=localStorage.getItem(LANG_KEY);return v==='as'||v==='both'||v==='en'?v:'en';}catch{return 'en';}}
 const MIN_WORDS = 35;
 const STOP = new Set(['the','and','of','in','to','a','an','is','was','were','by','for','on','at','as','with','from','that','this','which','who','what','when','where','it','its','his','her','their','are','be','been','has','had','have','not','or','but','if','then','than','into','during','after','before','between','under','over','also','all','any','can','could','did','do','does','how','more','most','no','only','other','some','such','these','those','up','out','about','against','because','while','through','both','each','few','own','same','so','too','very','will','would','should','may','might','must','one','two','আৰু','এই','সেই','এটা','হৈছে','আছিল','কৰা']);
 
@@ -485,7 +488,7 @@ const S = {
   dupIds:new Set(),
   scope:{subject:'',topic:'',subtopic:'',subsubtopic:''}, expanded:new Set(), treeQuery:'',
   filters:{q:'',difficulty:'',lang:'',verified:false,flagged:false,bookmarked:false,issue:''},
-  viewLang:'en', page:1, pageSize:20,
+  viewLang:savedLang(), page:1, pageSize:20,
   results:[], resultTotal:0, paged:'server',
   scanCap:SCAN_STEP, scanInfo:null,
   local:{flagged:new Set(),bookmarked:new Set()},
@@ -524,6 +527,7 @@ function loadLocal(){
     S.local.flagged=new Set(s.flagged||[]);S.local.bookmarked=new Set(s.bookmarked||[]);}catch{}
 }
 function saveLocal(){localStorage.setItem(LS_KEY,JSON.stringify({flagged:[...S.local.flagged],bookmarked:[...S.local.bookmarked]}));}
+function saveLang(){try{localStorage.setItem(LANG_KEY,S.viewLang);}catch{}}
 
 function normalize(r){
   const nested=r.question && typeof r.question==='object';
@@ -895,24 +899,26 @@ function groupRecent(added){
 }
 function recentCard(r){
   const lang=S.viewLang==='as'?'as':'en';
+  const expLabel=lang==='as'?'ব্যাখ্যা':'Explanation';
+  const answerLabel=lang==='as'?'উত্তৰ':'Answer';
   const q=(r.question&&(r.question[lang]||r.question.en))||'';
   const opts=(r.options&&(r.options[lang]||r.options.en))||[];
   const exp=(r.explanation&&(r.explanation[lang]||r.explanation.en))||'';
   const path=[r.subject,r.topic,r.subtopic].filter(Boolean).map(esc).join(' › ');
   const answer='ABCD'[r.answer_index]||'?';
   const optHTML=(list)=>list.map((o,i)=>`<div class="recent-opt ${i===r.answer_index?'correct':''}"><b>${'ABCD'[i]}</b> ${esc(o)}</div>`).join('');
-  const both=S.viewLang==='both'&&r.question&&r.question.as?`<details class="recent-exp"><summary>অসমীয়া</summary><p>${esc(r.question.as)}</p><div class="recent-opts">${optHTML((r.options&&r.options.as)||[])}</div>${r.explanation&&r.explanation.as?`<p>${esc(r.explanation.as)}</p>`:''}</details>`:'';
+  const both=S.viewLang==='both'&&r.question&&r.question.as?`<div class="recent-exp"><div class="recent-exp-label">অসমীয়া</div><p>${esc(r.question.as)}</p><div class="recent-opts">${optHTML((r.options&&r.options.as)||[])}</div>${r.explanation&&r.explanation.as?`<p>${esc(r.explanation.as)}</p>`:''}</div>`:'';
   return `<article class="recent-q">
     <div class="recent-q-meta">
       <span class="badge id">${esc(r.id)}</span>
       ${path?`<span class="badge">${path}</span>`:''}
       ${r.difficulty?`<span class="badge ${esc(r.difficulty)}">${esc(r.difficulty)}</span>`:''}
-      <span class="badge ok">Answer ${answer}</span>
+      <span class="badge ok">${answerLabel} ${answer}</span>
       <button class="link-btn recent-view" data-id="${esc(r.id)}">View</button>
     </div>
     <p class="recent-q-text">${esc(q)}</p>
     <div class="recent-opts">${optHTML(opts)}</div>
-    ${exp?`<details class="recent-exp"><summary>Explanation</summary><p>${esc(exp)}</p></details>`:''}
+    ${exp?`<div class="recent-exp"><div class="recent-exp-label">${expLabel}</div><p>${esc(exp)}</p></div>`:''}
     ${both}
   </article>`;
 }
@@ -1136,6 +1142,8 @@ function init(){
   if(savedTheme){document.documentElement.dataset.theme=savedTheme;}
   else if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches){document.documentElement.dataset.theme='dark';}
   $('#themeBtn').textContent=document.documentElement.dataset.theme==='dark'?'☀':'☾';
+  $$('#langSeg button').forEach(x=>x.classList.toggle('active',x.dataset.lang===S.viewLang));
+  syncRecentLang();
 
   let qTimer;
   $('#search').addEventListener('input',e=>{clearTimeout(qTimer);const v=e.target.value.trim();qTimer=setTimeout(()=>{S.filters.q=v;refresh();},300);});
@@ -1155,7 +1163,7 @@ function init(){
     if(isBrowseMode())renderBrowse(S.reqId);else renderResults();});
 
   $('#langSeg').addEventListener('click',e=>{const b=e.target.closest('button[data-lang]');if(!b)return;
-    S.viewLang=b.dataset.lang;$$('#langSeg button').forEach(x=>x.classList.toggle('active',x===b));$$('#recentLang button').forEach(x=>x.classList.toggle('active',x.dataset.lang===S.viewLang));renderResults();if(recentData)renderRecent(recentData);});
+    S.viewLang=b.dataset.lang;saveLang();$$('#langSeg button').forEach(x=>x.classList.toggle('active',x===b));$$('#recentLang button').forEach(x=>x.classList.toggle('active',x.dataset.lang===S.viewLang));renderResults();if(recentData)renderRecent(recentData);});
   $('#themeBtn').addEventListener('click',()=>{
     const dark=document.documentElement.dataset.theme==='dark';
     document.documentElement.dataset.theme=dark?'light':'dark';
@@ -1230,6 +1238,7 @@ function init(){
   $('#recentLang').addEventListener('click',e=>{
     const b=e.target.closest('button[data-lang]');if(!b)return;
     S.viewLang=b.dataset.lang;
+    saveLang();
     $$('#langSeg button').forEach(x=>x.classList.toggle('active',x.dataset.lang===S.viewLang));
     $$('#recentLang button').forEach(x=>x.classList.toggle('active',x===b));
     renderResults();

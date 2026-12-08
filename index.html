@@ -167,7 +167,6 @@
   .recent-opts{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:0 0 6px}
   .recent-opt{font-size:12px;border:1px solid var(--border);border-radius:7px;padding:4px 7px;background:var(--panel-2)}
   .recent-opt b{color:var(--muted);margin-right:3px}
-  .recent-opt.correct{border-color:var(--good);background:color-mix(in srgb,var(--good) 10%,var(--panel))}
   .recent-exp{margin-top:7px;padding-top:7px;border-top:1px solid var(--border);font-size:12px;color:var(--text)}
   .recent-exp-label{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);font-weight:700;margin-bottom:3px}
   .recent-exp p{margin:4px 0 0;color:var(--text)}
@@ -254,9 +253,12 @@
   .lang-block{border:1px solid var(--border);border-radius:12px;padding:12px;margin-top:10px;background:var(--panel-2)}
   .lang-block h4{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
   .opt{display:flex;gap:8px;padding:7px 9px;border-radius:9px;border:1px solid var(--border);margin-top:6px;background:var(--panel)}
-  .opt.correct{border-color:var(--good);background:color-mix(in srgb,var(--good) 12%,var(--panel))}
   .opt .letter{width:20px;height:20px;border-radius:6px;display:grid;place-items:center;background:var(--panel-2);font-size:11px;font-weight:700;flex:none}
-  .opt.correct .letter{background:var(--good);color:#fff}
+  .answer-block{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0 0;padding:8px 10px;
+    border:1px solid var(--good);border-radius:9px;background:color-mix(in srgb,var(--good) 10%,var(--panel))}
+  .answer-label{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--good);font-weight:700}
+  .answer-value{font-size:13px;font-weight:600;color:var(--text)}
+  .answer-block:has(.katex){line-height:2.2}
   .explain{margin-top:10px;font-size:13px;color:var(--text)}
   .kv{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 
@@ -905,19 +907,25 @@ function recentCard(r){
   const opts=(r.options&&(r.options[lang]||r.options.en))||[];
   const exp=(r.explanation&&(r.explanation[lang]||r.explanation.en))||'';
   const path=[r.subject,r.topic,r.subtopic].filter(Boolean).map(esc).join(' › ');
-  const answer='ABCD'[r.answer_index]||'?';
-  const optHTML=(list)=>list.map((o,i)=>`<div class="recent-opt ${i===r.answer_index?'correct':''}"><b>${'ABCD'[i]}</b> ${esc(o)}</div>`).join('');
-  const both=S.viewLang==='both'&&r.question&&r.question.as?`<div class="recent-exp"><div class="recent-exp-label">অসমীয়া</div><p>${esc(r.question.as)}</p><div class="recent-opts">${optHTML((r.options&&r.options.as)||[])}</div>${r.explanation&&r.explanation.as?`<p>${esc(r.explanation.as)}</p>`:''}</div>`:'';
+  const asOpts=(r.options&&r.options.as)||[];
+  const optHTML=(list)=>(list||[]).map((o,i)=>`<div class="recent-opt"><b>${'ABCD'[i]}</b> ${esc(o)}</div>`).join('');
+  const answerHTML=(label,list)=>{
+    const idx=Number(r.answer_index);
+    const letter='ABCD'[idx]||'?';
+    const text=list&&list[idx]!=null?list[idx]:'';
+    return `<div class="answer-block"><span class="answer-label">${label}</span><span class="answer-value">${letter}${text!==''?' · '+esc(text):''}</span></div>`;
+  };
+  const both=S.viewLang==='both'&&r.question&&r.question.as?`<div class="recent-exp"><div class="recent-exp-label">অসমীয়া</div><p>${esc(r.question.as)}</p><div class="recent-opts">${optHTML(asOpts)}</div>${answerHTML('উত্তৰ',asOpts)}${r.explanation&&r.explanation.as?`<div class="recent-exp"><div class="recent-exp-label">ব্যাখ্যা</div><p>${esc(r.explanation.as)}</p></div>`:''}</div>`:'';
   return `<article class="recent-q">
     <div class="recent-q-meta">
       <span class="badge id">${esc(r.id)}</span>
       ${path?`<span class="badge">${path}</span>`:''}
       ${r.difficulty?`<span class="badge ${esc(r.difficulty)}">${esc(r.difficulty)}</span>`:''}
-      <span class="badge ok">${answerLabel} ${answer}</span>
       <button class="link-btn recent-view" data-id="${esc(r.id)}">View</button>
     </div>
     <p class="recent-q-text">${esc(q)}</p>
     <div class="recent-opts">${optHTML(opts)}</div>
+    ${answerHTML(answerLabel,opts)}
     ${exp?`<div class="recent-exp"><div class="recent-exp-label">${expLabel}</div><p>${esc(exp)}</p></div>`:''}
     ${both}
   </article>`;
@@ -1065,10 +1073,15 @@ function openModal(id,rec){
   const block=(lang,label)=>{
     if(!r.question[lang])return'';
     const opts=r.options[lang]||[];
+    const answer='ABCD'[r.answer_index]||'?';
+    const answerText=opts[r.answer_index]!=null?opts[r.answer_index]:'';
+    const answerLabel=lang==='as'?'উত্তৰ':'Answer';
+    const expLabel=lang==='as'?'ব্যাখ্যা':'Explanation';
     return `<div class="lang-block"><h4>${label}</h4>
       <p style="margin:0 0 8px;font-weight:600">${esc(r.question[lang])}</p>
-      ${opts.map((o,i)=>`<div class="opt ${i===r.answer_index?'correct':''}"><span class="letter">${'ABCD'[i]}</span><span>${esc(o)}</span></div>`).join('')}
-      <div class="explain"><b>Explanation:</b> ${esc(r.explanation[lang]||'—')}</div></div>`;
+      ${opts.map((o,i)=>`<div class="opt"><span class="letter">${'ABCD'[i]}</span><span>${esc(o)}</span></div>`).join('')}
+      <div class="answer-block"><span class="answer-label">${answerLabel}</span><span class="answer-value">${answer}${answerText!==''?' · '+esc(answerText):''}</span></div>
+      <div class="explain"><b>${expLabel}:</b> ${esc(r.explanation[lang]||'—')}</div></div>`;
   };
   $('#modalCard').innerHTML=`
     <div class="modal-head"><div><h2>${esc(r.id)}</h2>

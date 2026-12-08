@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-08T12:39:08.243393+00:00",
-  "total": 2234,
-  "verified": 2234,
+  "updated": "2026-12-08T12:44:48.776007+00:00",
+  "total": 2347,
+  "verified": 2347,
   "chunk_size": 500,
   "total_pages": 5,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 2149,
+      "medium": 2262,
       "hard": 2
     },
     "language": {
-      "as": 2234,
-      "en": 2234
+      "as": 2347,
+      "en": 2347
     },
     "period": {
       "Medieval": 6,
-      "General": 2228
+      "General": 2341
     }
   },
   "health": {
@@ -31,10 +31,10 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 43.6,
+  "avg_words": 43.8,
   "subjects_count": 4,
   "topics": 10,
-  "subtopics": 18,
+  "subtopics": 19,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,8 +183,8 @@
     },
     {
       "name": "Mathematics",
-      "count": 1260,
-      "verified": 1260,
+      "count": 1373,
+      "verified": 1373,
       "first_page": 0,
       "first_index": 93,
       "topics": [
@@ -207,8 +207,8 @@
         },
         {
           "name": "Arithmetic",
-          "count": 1168,
-          "verified": 1168,
+          "count": 1281,
+          "verified": 1281,
           "first_page": 0,
           "first_index": 185,
           "subtopics": [
@@ -221,11 +221,19 @@
               "subsubtopics": []
             },
             {
+              "name": "LCM and HCF",
+              "count": 113,
+              "verified": 113,
+              "first_page": 0,
+              "first_index": 470,
+              "subsubtopics": []
+            },
+            {
               "name": "Number series",
               "count": 77,
               "verified": 77,
-              "first_page": 0,
-              "first_index": 470,
+              "first_page": 1,
+              "first_index": 583,
               "subsubtopics": []
             },
             {
@@ -233,7 +241,7 @@
               "count": 559,
               "verified": 559,
               "first_page": 1,
-              "first_index": 547,
+              "first_index": 660,
               "subsubtopics": []
             },
             {
@@ -241,7 +249,7 @@
               "count": 8,
               "verified": 8,
               "first_page": 2,
-              "first_index": 1106,
+              "first_index": 1219,
               "subsubtopics": []
             },
             {
@@ -249,7 +257,7 @@
               "count": 4,
               "verified": 4,
               "first_page": 2,
-              "first_index": 1114,
+              "first_index": 1227,
               "subsubtopics": []
             },
             {
@@ -257,7 +265,7 @@
               "count": 160,
               "verified": 160,
               "first_page": 2,
-              "first_index": 1118,
+              "first_index": 1231,
               "subsubtopics": []
             },
             {
@@ -265,7 +273,7 @@
               "count": 75,
               "verified": 75,
               "first_page": 2,
-              "first_index": 1278,
+              "first_index": 1391,
               "subsubtopics": []
             }
           ]
@@ -277,21 +285,21 @@
       "count": 881,
       "verified": 881,
       "first_page": 2,
-      "first_index": 1353,
+      "first_index": 1466,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
           "first_page": 2,
-          "first_index": 1353,
+          "first_index": 1466,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
               "first_page": 2,
-              "first_index": 1353,
+              "first_index": 1466,
               "subsubtopics": []
             },
             {
@@ -299,7 +307,7 @@
               "count": 541,
               "verified": 541,
               "first_page": 3,
-              "first_index": 1693,
+              "first_index": 1806,
               "subsubtopics": []
             }
           ]

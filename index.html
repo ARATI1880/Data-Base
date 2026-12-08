@@ -303,9 +303,11 @@
     .seg{flex:1 1 100%;order:-1;min-width:0}
     .seg button{flex:1 1 0;min-width:0;padding:8px 6px}
     .btn{padding:8px 10px;font-size:12px}
-    .kpis{grid-template-columns:1fr 1fr;gap:8px}
-    .kpi{padding:10px}
-    .kpi .v{font-size:20px}
+    .kpis{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+    .kpi{padding:8px;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;min-width:0;overflow:hidden}
+    .kpi .k{font-size:9px;letter-spacing:.03em;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .kpi .v{font-size:20px;margin-top:1px}
+    .kpi .s{font-size:9px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .panel{padding:12px}
     .qcard{grid-template-columns:1fr;padding:12px}
     .qcard-actions{justify-content:flex-end}
@@ -322,7 +324,7 @@
     .explain{font-size:12.5px}
   }
   @media (max-width:380px){
-    .kpis{grid-template-columns:1fr}
+    .kpi .k,.kpi .s{font-size:8.5px}
     .brand h1{font-size:12px}
     .top-actions label.btn{display:none}
   }

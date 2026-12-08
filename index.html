@@ -131,13 +131,15 @@
   .kpi .v{font-size:24px;font-weight:750;letter-spacing:-.5px;margin-top:2px}
   .kpi .s{font-size:11px;color:var(--muted)}
   .kpi.accent .v{background:linear-gradient(135deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .recent-nav{padding:0;overflow:hidden}
+  .recent-nav{padding:0;overflow:hidden;position:sticky;bottom:0;z-index:2;flex:none;background:var(--panel);
+    border-top:2px solid var(--accent);box-shadow:0 -8px 20px color-mix(in srgb,var(--text) 8%,transparent)}
   .recent-nav-btn{display:flex;flex-direction:column;align-items:stretch;gap:3px;width:100%;border:0;background:transparent;
     padding:12px 14px;cursor:pointer;text-align:left}
   .recent-nav-btn:hover{background:var(--panel-2)}
   .recent-nav-row{display:flex;align-items:center;gap:8px;font-weight:600}
   .recent-nav-row .badge{margin-left:auto}
   .recent-nav-sub{margin:0;font-size:11.5px;color:var(--muted)}
+  .recent-lang{margin-top:8px;width:max-content}
   .recent-modal{position:fixed;inset:0;z-index:55;display:none;background:var(--bg);overflow:auto}
   .recent-modal.show{display:block}
   .recent-modal-card{max-width:1100px;margin:0 auto;min-height:100vh;min-height:100dvh;background:var(--panel);
@@ -174,7 +176,7 @@
   .recent-error a{color:var(--accent)}
   .recent-q-text:has(.katex),.recent-opt:has(.katex),.recent-exp p:has(.katex){line-height:2.1}
   @media(max-width:860px){.recent-stats{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:520px){.recent-opts{grid-template-columns:1fr}.recent-list{max-height:none}.recent-modal-card{padding:0 12px 12px;border:0}.recent-modal-head{padding:12px 0 10px}}
+  @media(max-width:520px){.recent-opts{grid-template-columns:1fr}.recent-list{max-height:none}.recent-modal-card{padding:0 12px 12px;border:0}.recent-modal-head{padding:12px 0 10px}.recent-lang{width:100%}}
 
   .charts{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px}
   .bars{display:flex;flex-direction:column;gap:8px;max-height:220px;overflow:auto}
@@ -447,6 +449,11 @@
       <div>
         <h2 id="recentModalTitle">Recently added <span class="badge ok">Latest batch</span></h2>
         <p class="recent-sub" id="recentSub">Checking the latest data commit…</p>
+        <div class="seg recent-lang" id="recentLang" aria-label="Preview language">
+          <button data-lang="en" class="active">EN</button>
+          <button data-lang="as">অসমীয়া</button>
+          <button data-lang="both">Both</button>
+        </div>
       </div>
       <div class="recent-modal-actions">
         <a class="btn hidden" id="recentCommit" target="_blank" rel="noopener">View commit</a>
@@ -981,11 +988,15 @@ async function loadRecent(){
     if(!recentData)renderRecentError(err);
   }
 }
+function syncRecentLang(){
+  $$('#recentLang button').forEach(x=>x.classList.toggle('active',x.dataset.lang===S.viewLang));
+}
 function openRecentModal(){
   const m=$('#recentModal');if(!m)return;
   m.classList.add('show');m.setAttribute('aria-hidden','false');
   document.body.classList.add('recent-open');
   if(window.innerWidth<=860)closeSidebar();
+  syncRecentLang();
   if(recentData)renderRecent(recentData);
   setTimeout(()=>$('#recentClose').focus(),30);
 }
@@ -1144,7 +1155,7 @@ function init(){
     if(isBrowseMode())renderBrowse(S.reqId);else renderResults();});
 
   $('#langSeg').addEventListener('click',e=>{const b=e.target.closest('button[data-lang]');if(!b)return;
-    S.viewLang=b.dataset.lang;$$('#langSeg button').forEach(x=>x.classList.toggle('active',x===b));renderResults();if(recentData)renderRecent(recentData);});
+    S.viewLang=b.dataset.lang;$$('#langSeg button').forEach(x=>x.classList.toggle('active',x===b));$$('#recentLang button').forEach(x=>x.classList.toggle('active',x.dataset.lang===S.viewLang));renderResults();if(recentData)renderRecent(recentData);});
   $('#themeBtn').addEventListener('click',()=>{
     const dark=document.documentElement.dataset.theme==='dark';
     document.documentElement.dataset.theme=dark?'light':'dark';
@@ -1216,6 +1227,14 @@ function init(){
   $('#overlay').addEventListener('click',closeSidebar);
   $('#openRecent').addEventListener('click',openRecentModal);
   $('#recentClose').addEventListener('click',closeRecentModal);
+  $('#recentLang').addEventListener('click',e=>{
+    const b=e.target.closest('button[data-lang]');if(!b)return;
+    S.viewLang=b.dataset.lang;
+    $$('#langSeg button').forEach(x=>x.classList.toggle('active',x.dataset.lang===S.viewLang));
+    $$('#recentLang button').forEach(x=>x.classList.toggle('active',x===b));
+    renderResults();
+    if(recentData)renderRecent(recentData);
+  });
   $('#recentBody').addEventListener('click',e=>{
     const more=e.target.closest('#recentMore');
     if(more){recentShowAll=!recentShowAll;renderRecent(recentData);return;}

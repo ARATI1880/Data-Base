@@ -11,15 +11,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#f4f6fb; --panel:#fff; --panel-2:#f8fafc; --text:#0f172a; --muted:#64748b;
-    --border:#e2e8f0; --accent:#4f46e5; --accent-2:#0891b2; --good:#16a34a;
-    --warn:#d97706; --bad:#dc2626; --shadow:0 1px 2px rgba(15,23,42,.06),0 10px 30px rgba(15,23,42,.07);
+    --bg:#f6f7f9; --panel:#fff; --panel-2:#f4f5f7; --text:#101828; --muted:#5f6b7a;
+    --border:#e3e7ec; --accent:#4f46e5; --accent-2:#0e7490; --good:#15803d;
+    --warn:#b45309; --bad:#b91c1c; --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+    --accent-soft:#eef2ff;
     --radius:16px;
   }
   [data-theme="dark"]{
     --bg:#0b1020; --panel:#111a2e; --panel-2:#0e1626; --text:#e6ebf7; --muted:#93a1b8;
     --border:#1e2a44; --accent:#818cf8; --accent-2:#22d3ee; --good:#4ade80;
     --warn:#fbbf24; --bad:#f87171; --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 34px rgba(0,0,0,.35);
+    --accent-soft:rgba(129,140,248,.18);
   }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0}
@@ -34,8 +36,8 @@
   body{overflow-x:hidden}
 
   .topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:14px;padding:12px 18px;
-    background:color-mix(in srgb,var(--panel) 88%,transparent);backdrop-filter:blur(12px);
-    border-bottom:1px solid var(--border);flex-wrap:wrap}
+    background:color-mix(in srgb,var(--panel) 96%,transparent);backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--border);box-shadow:0 1px 0 color-mix(in srgb,var(--border) 55%,transparent);flex-wrap:wrap}
   .brand{display:flex;align-items:center;gap:10px;min-width:0}
   .logo{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
     background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;font-weight:700;font-size:18px;
@@ -74,6 +76,11 @@
   .content{display:flex;flex-direction:column;gap:16px;min-width:0}
   .panel{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px}
   .panel h2{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:10px}
+  .panel-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+  .panel-head h2{margin-bottom:0}
+  .tree-tools{display:flex;gap:2px}
+  .link-btn{border:0;background:transparent;color:var(--accent);font-size:11px;cursor:pointer;padding:3px 5px;border-radius:6px}
+  .link-btn:hover{background:var(--accent-soft)}
 
   .input,select{width:100%;border:1px solid var(--border);background:var(--panel-2);border-radius:10px;padding:8px 10px;outline:none}
   .input:focus,select:focus{border-color:var(--accent)}
@@ -83,13 +90,21 @@
   .check{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:13px;cursor:pointer}
   .check input{accent-color:var(--accent);width:15px;height:15px}
 
-  .tree{display:flex;flex-direction:column;gap:1px;max-height:320px;overflow:auto}
+  .tree{display:flex;flex-direction:column;gap:1px;max-height:340px;overflow:auto}
+  .tree-search-wrap{position:relative;margin-bottom:8px}
+  .tree-search{padding-right:30px;font-size:12.5px}
+  .tree-clear{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:transparent;
+    color:var(--muted);cursor:pointer;font-size:12px;padding:4px;border-radius:6px}
+  .tree-clear:hover{color:var(--text);background:var(--panel-2)}
   .tree-row{display:flex;align-items:center;gap:2px}
   .tree-toggle{border:0;background:transparent;cursor:pointer;width:20px;color:var(--muted);font-size:11px;flex:none}
   .tree-name{flex:1;text-align:left;border:0;background:transparent;padding:5px 6px;border-radius:8px;cursor:pointer;
     font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .tree-name:hover{background:var(--panel-2)}
-  .tree-name.active{background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);font-weight:600}
+  .tree-name.active{background:var(--accent-soft);color:var(--accent);font-weight:600}
+  .tree-name:focus-visible,.tree-toggle:focus-visible,.link-btn:focus-visible,.tree-clear:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .tree-empty{padding:12px 6px;font-size:12px;color:var(--muted);text-align:center}
+  mark{background:color-mix(in srgb,var(--warn) 28%,transparent);color:inherit;border-radius:3px;padding:0 1px}
   .tree-row .cnt{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;flex:none}
   .lvl1{padding-left:14px}.lvl2{padding-left:28px}.lvl3{padding-left:42px}
 
@@ -306,8 +321,19 @@
       </div>
 
       <div class="panel">
-        <h2>Categories</h2>
-        <div id="tree" class="tree"></div>
+        <div class="panel-head">
+          <h2>Categories</h2>
+          <div class="tree-tools">
+            <button class="link-btn" id="treeExpand" title="Expand all categories">Expand</button>
+            <button class="link-btn" id="treeCollapse" title="Collapse all categories">Collapse</button>
+          </div>
+        </div>
+        <div class="tree-search-wrap">
+          <input id="treeSearch" class="input tree-search" placeholder="Search categories…" autocomplete="off" aria-label="Search categories">
+          <button class="tree-clear hidden" id="treeClear" aria-label="Clear category search">✕</button>
+        </div>
+        <div id="tree" class="tree" role="tree" aria-label="Categories"></div>
+        <div id="treeEmpty" class="tree-empty hidden">No categories found</div>
       </div>
 
       <div class="panel">
@@ -368,7 +394,7 @@ const S = {
   mode:'empty', manifest:null, chunks:null, searchIndex:null, chunkCache:new Map(),
   bucketCache:new Map(),
   dupIds:new Set(),
-  scope:{subject:'',topic:'',subtopic:'',subsubtopic:''}, expanded:new Set(),
+  scope:{subject:'',topic:'',subtopic:'',subsubtopic:''}, expanded:new Set(), treeQuery:'',
   filters:{q:'',difficulty:'',lang:'',verified:false,flagged:false,bookmarked:false,issue:''},
   viewLang:'en', page:1, pageSize:20,
   results:[], resultTotal:0, paged:'server',
@@ -675,33 +701,61 @@ function renderCharts(){
   $('#diffChart').innerHTML=`<svg viewBox="0 0 100 100" class="donut">${segs}<text x="50" y="50" text-anchor="middle" dy=".35em" class="donut-total">${total}</text></svg><div class="legend">${legend}</div>`;
   $('#langChart').innerHTML=bars(m.counts?.language||{});
 }
+function markText(name){
+  const q=(S.treeQuery||'').trim();
+  if(!q)return esc(name);
+  const i=name.toLowerCase().indexOf(q.toLowerCase());
+  if(i<0)return esc(name);
+  return esc(name.slice(0,i))+'<mark>'+esc(name.slice(i,i+q.length))+'</mark>'+esc(name.slice(i+q.length));
+}
 function treeRow(level,name,count,scope,key,active,hasChildren,expanded){
   const attrs=Object.entries(scope).map(([k,v])=>`data-${k}="${esc(v)}"`).join(' ');
-  const toggle=hasChildren?`<button class="tree-toggle" data-key="${esc(key)}">${expanded?'▾':'▸'}</button>`:'<span class="tree-toggle"></span>';
-  return `<div class="tree-row lvl${level}">${toggle}<button class="tree-name ${active?'active':''}" ${attrs}>${esc(name)}</button><span class="cnt">${count.toLocaleString()}</span></div>`;
+  const toggle=hasChildren?`<button class="tree-toggle" data-key="${esc(key)}" aria-expanded="${expanded}" aria-label="${expanded?'Collapse':'Expand'} ${esc(name)}">${expanded?'▾':'▸'}</button>`:'<span class="tree-toggle"></span>';
+  return `<div class="tree-row lvl${level}">${toggle}<button class="tree-name ${active?'active':''}" ${attrs} title="${esc(name)}" ${active?'aria-current="true"':''}>${markText(name)}</button><span class="cnt">${count.toLocaleString()}</span></div>`;
+}
+function expandAllTree(){
+  (S.manifest?.subjects||[]).forEach(sub=>{
+    S.expanded.add('su:'+sub.name);
+    (sub.topics||[]).forEach(t=>{
+      S.expanded.add('t:'+sub.name+'|'+t.name);
+      (t.subtopics||[]).forEach(st=>S.expanded.add('st:'+sub.name+'|'+t.name+'|'+st.name));
+    });
+  });
 }
 function renderTree(){
-  const m=S.manifest;if(!m){$('#tree').innerHTML='';return;}
-  let html=treeRow(0,'All questions',m.total,{},null,!S.scope.subject,false,false);
+  const m=S.manifest;if(!m){$('#tree').innerHTML='';$('#treeEmpty').classList.add('hidden');return;}
+  const q=(S.treeQuery||'').trim().toLowerCase();
+  const hit=x=>!q||String(x).toLowerCase().includes(q);
+  let html='',any=false;
+  if(hit('All questions')){html+=treeRow(0,'All questions',m.total,{},null,!S.scope.subject,false,false);any=true;}
   (m.subjects||[]).forEach(sub=>{
-    const sk='su:'+sub.name,so=S.expanded.has(sk);
-    html+=treeRow(0,sub.name,sub.count,{subject:sub.name},sk,S.scope.subject===sub.name&&!S.scope.topic,(sub.topics||[]).length>0,so);
+    const subHit=hit(sub.name);
+    const topics=(sub.topics||[]).filter(t=>subHit||hit(t.name)||(t.subtopics||[]).some(st=>hit(st.name)||(st.subsubtopics||[]).some(ss=>hit(ss.name))));
+    if(!subHit&&!topics.length)return;
+    any=true;
+    const sk='su:'+sub.name,so=!!q||S.expanded.has(sk);
+    html+=treeRow(0,sub.name,sub.count,{subject:sub.name},sk,S.scope.subject===sub.name&&!S.scope.topic,topics.length>0,so);
     if(!so)return;
-    (sub.topics||[]).forEach(t=>{
-      const tk='t:'+sub.name+'|'+t.name,to=S.expanded.has(tk);
-      html+=treeRow(1,t.name,t.count,{subject:sub.name,topic:t.name},tk,S.scope.subject===sub.name&&S.scope.topic===t.name&&!S.scope.subtopic,(t.subtopics||[]).length>0,to);
+    topics.forEach(t=>{
+      const tHit=subHit||hit(t.name);
+      const sts=(t.subtopics||[]).filter(st=>tHit||hit(st.name)||(st.subsubtopics||[]).some(ss=>hit(ss.name)));
+      const tk='t:'+sub.name+'|'+t.name,to=!!q||S.expanded.has(tk);
+      html+=treeRow(1,t.name,t.count,{subject:sub.name,topic:t.name},tk,S.scope.subject===sub.name&&S.scope.topic===t.name&&!S.scope.subtopic,sts.length>0,to);
       if(!to)return;
-      (t.subtopics||[]).forEach(st=>{
-        const stk='st:'+sub.name+'|'+t.name+'|'+st.name,sto=S.expanded.has(stk);
-        html+=treeRow(2,st.name,st.count,{subject:sub.name,topic:t.name,subtopic:st.name},stk,S.scope.subject===sub.name&&S.scope.topic===t.name&&S.scope.subtopic===st.name&&!S.scope.subsubtopic,(st.subsubtopics||[]).length>0,sto);
+      sts.forEach(st=>{
+        const stHit=tHit||hit(st.name);
+        const sss=(st.subsubtopics||[]).filter(ss=>stHit||hit(ss.name));
+        const stk='st:'+sub.name+'|'+t.name+'|'+st.name,sto=!!q||S.expanded.has(stk);
+        html+=treeRow(2,st.name,st.count,{subject:sub.name,topic:t.name,subtopic:st.name},stk,S.scope.subject===sub.name&&S.scope.topic===t.name&&S.scope.subtopic===st.name&&!S.scope.subsubtopic,sss.length>0,sto);
         if(!sto)return;
-        (st.subsubtopics||[]).forEach(ss=>{
+        sss.forEach(ss=>{
           html+=treeRow(3,ss.name,ss.count,{subject:sub.name,topic:t.name,subtopic:st.name,subsubtopic:ss.name},null,S.scope.subject===sub.name&&S.scope.topic===t.name&&S.scope.subtopic===st.name&&S.scope.subsubtopic===ss.name,false,false);
         });
       });
     });
   });
   $('#tree').innerHTML=html;
+  $('#treeEmpty').classList.toggle('hidden',any);
 }
 function renderHealth(){
   const h=S.manifest?.health||{};
@@ -897,6 +951,19 @@ function init(){
     renderTree();renderScopeBar();refresh();
     if(window.innerWidth<=860)closeSidebar();
   });
+  $('#treeSearch').addEventListener('input',e=>{
+    S.treeQuery=e.target.value;
+    $('#treeClear').classList.toggle('hidden',!e.target.value);
+    renderTree();
+  });
+  $('#treeSearch').addEventListener('keydown',e=>{
+    if(e.key==='Escape'){S.treeQuery='';e.target.value='';$('#treeClear').classList.add('hidden');renderTree();}
+  });
+  $('#treeClear').addEventListener('click',()=>{
+    S.treeQuery='';$('#treeSearch').value='';$('#treeClear').classList.add('hidden');renderTree();$('#treeSearch').focus();
+  });
+  $('#treeExpand').addEventListener('click',()=>{expandAllTree();renderTree();});
+  $('#treeCollapse').addEventListener('click',()=>{S.expanded.clear();renderTree();});
   $('#scopeBar').addEventListener('click',e=>{
     const b=e.target.closest('.crumb');if(!b)return;const c=b.dataset.crumb;
     if(c==='all')S.scope={subject:'',topic:'',subtopic:'',subsubtopic:''};

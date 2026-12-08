@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "updated": "2026-12-08T08:23:19.193303+00:00",
-  "total": 443,
-  "verified": 443,
+  "updated": "2026-12-08T08:36:14.820177+00:00",
+  "total": 583,
+  "verified": 583,
   "chunk_size": 500,
-  "total_pages": 1,
+  "total_pages": 2,
   "languages": [
     "as",
     "en"
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 358,
+      "medium": 498,
       "hard": 2
     },
     "language": {
-      "as": 443,
-      "en": 443
+      "as": 583,
+      "en": 583
     },
     "period": {
       "Medieval": 6,
-      "General": 437
+      "General": 577
     }
   },
   "health": {
@@ -31,7 +31,7 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 42.2,
+  "avg_words": 42.1,
   "subjects_count": 3,
   "topics": 8,
   "subtopics": 12,
@@ -183,48 +183,48 @@
     },
     {
       "name": "Mathematics",
-      "count": 350,
-      "verified": 350,
+      "count": 490,
+      "verified": 490,
       "first_page": 0,
       "first_index": 93,
       "topics": [
         {
           "name": "Arithmetic",
-          "count": 350,
-          "verified": 350,
+          "count": 490,
+          "verified": 490,
           "first_page": 0,
           "first_index": 93,
           "subtopics": [
             {
               "name": "Fractions and decimals",
-              "count": 143,
-              "verified": 143,
+              "count": 265,
+              "verified": 265,
               "first_page": 0,
               "first_index": 93,
               "subsubtopics": []
             },
             {
               "name": "Number system",
-              "count": 203,
-              "verified": 203,
+              "count": 213,
+              "verified": 213,
               "first_page": 0,
-              "first_index": 236,
+              "first_index": 358,
               "subsubtopics": []
             },
             {
               "name": "Percentage",
-              "count": 2,
-              "verified": 2,
-              "first_page": 0,
-              "first_index": 439,
+              "count": 8,
+              "verified": 8,
+              "first_page": 1,
+              "first_index": 571,
               "subsubtopics": []
             },
             {
               "name": "Ratio and proportion",
-              "count": 2,
-              "verified": 2,
-              "first_page": 0,
-              "first_index": 441,
+              "count": 4,
+              "verified": 4,
+              "first_page": 1,
+              "first_index": 579,
               "subsubtopics": []
             }
           ]

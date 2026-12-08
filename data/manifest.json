@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-08T12:35:05.335508+00:00",
-  "total": 2159,
-  "verified": 2159,
+  "updated": "2026-12-08T12:39:08.243393+00:00",
+  "total": 2234,
+  "verified": 2234,
   "chunk_size": 500,
   "total_pages": 5,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 2074,
+      "medium": 2149,
       "hard": 2
     },
     "language": {
-      "as": 2159,
-      "en": 2159
+      "as": 2234,
+      "en": 2234
     },
     "period": {
       "Medieval": 6,
-      "General": 2153
+      "General": 2228
     }
   },
   "health": {
@@ -31,10 +31,10 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 43.7,
+  "avg_words": 43.6,
   "subjects_count": 4,
   "topics": 10,
-  "subtopics": 17,
+  "subtopics": 18,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,8 +183,8 @@
     },
     {
       "name": "Mathematics",
-      "count": 1185,
-      "verified": 1185,
+      "count": 1260,
+      "verified": 1260,
       "first_page": 0,
       "first_index": 93,
       "topics": [
@@ -207,8 +207,8 @@
         },
         {
           "name": "Arithmetic",
-          "count": 1093,
-          "verified": 1093,
+          "count": 1168,
+          "verified": 1168,
           "first_page": 0,
           "first_index": 185,
           "subtopics": [
@@ -259,6 +259,14 @@
               "first_page": 2,
               "first_index": 1118,
               "subsubtopics": []
+            },
+            {
+              "name": "Unitary method",
+              "count": 75,
+              "verified": 75,
+              "first_page": 2,
+              "first_index": 1278,
+              "subsubtopics": []
             }
           ]
         }
@@ -269,21 +277,21 @@
       "count": 881,
       "verified": 881,
       "first_page": 2,
-      "first_index": 1278,
+      "first_index": 1353,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
           "first_page": 2,
-          "first_index": 1278,
+          "first_index": 1353,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
               "first_page": 2,
-              "first_index": 1278,
+              "first_index": 1353,
               "subsubtopics": []
             },
             {
@@ -291,7 +299,7 @@
               "count": 541,
               "verified": 541,
               "first_page": 3,
-              "first_index": 1618,
+              "first_index": 1693,
               "subsubtopics": []
             }
           ]

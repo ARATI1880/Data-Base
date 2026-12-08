@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-08T09:38:41.671422+00:00",
-  "total": 620,
-  "verified": 620,
+  "updated": "2026-12-08T10:49:45.236037+00:00",
+  "total": 731,
+  "verified": 731,
   "chunk_size": 500,
   "total_pages": 2,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 535,
+      "medium": 646,
       "hard": 2
     },
     "language": {
-      "as": 620,
-      "en": 620
+      "as": 731,
+      "en": 731
     },
     "period": {
       "Medieval": 6,
-      "General": 614
+      "General": 725
     }
   },
   "health": {
@@ -31,10 +31,10 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 42.2,
+  "avg_words": 42.1,
   "subjects_count": 3,
   "topics": 8,
-  "subtopics": 12,
+  "subtopics": 13,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,32 +183,40 @@
     },
     {
       "name": "Mathematics",
-      "count": 527,
-      "verified": 527,
+      "count": 638,
+      "verified": 638,
       "first_page": 0,
       "first_index": 93,
       "topics": [
         {
           "name": "Arithmetic",
-          "count": 527,
-          "verified": 527,
+          "count": 638,
+          "verified": 638,
           "first_page": 0,
           "first_index": 93,
           "subtopics": [
             {
               "name": "Fractions and decimals",
-              "count": 265,
-              "verified": 265,
+              "count": 274,
+              "verified": 274,
               "first_page": 0,
               "first_index": 93,
               "subsubtopics": []
             },
             {
-              "name": "Number system",
-              "count": 250,
-              "verified": 250,
+              "name": "Number series",
+              "count": 77,
+              "verified": 77,
               "first_page": 0,
-              "first_index": 358,
+              "first_index": 367,
+              "subsubtopics": []
+            },
+            {
+              "name": "Number system",
+              "count": 275,
+              "verified": 275,
+              "first_page": 0,
+              "first_index": 444,
               "subsubtopics": []
             },
             {
@@ -216,7 +224,7 @@
               "count": 8,
               "verified": 8,
               "first_page": 1,
-              "first_index": 608,
+              "first_index": 719,
               "subsubtopics": []
             },
             {
@@ -224,7 +232,7 @@
               "count": 4,
               "verified": 4,
               "first_page": 1,
-              "first_index": 616,
+              "first_index": 727,
               "subsubtopics": []
             }
           ]

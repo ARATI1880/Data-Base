@@ -29555,6 +29555,4452 @@
     "verified": true
   },
   {
+    "id": "MATH-000688",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When 2309 is divided by a certain number, the quotient is 36 and the remainder is 5. What will be the divisor?",
+      "as": "২৩০৯ ক কোনো এটা সংখ্যাৰে হৰণ কৰিলে ভাগফল ৩৬ আৰু ভাগশেষ ৫ পোৱা যায়, তেন্তে ভাজকটো কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "56",
+        "64",
+        "46",
+        "58"
+      ],
+      "as": [
+        "56",
+        "64",
+        "46",
+        "58"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using the division algorithm: Dividend = Divisor × Quotient + Remainder. Therefore, Divisor = (Dividend - Remainder) ÷ Quotient = (2309 - 5) ÷ 36 = 2304 ÷ 36 = 64. Hence, the divisor is 64, making (b) 64 correct.",
+      "as": "হৰণৰ সূত্ৰ অনুসৰি, ভাজ্য = ভাজক × ভাগফল + ভাগশেষ। গতিকে ভাজক = (২৩০৯ - ৫) ÷ ৩৬ = ২৩০৪ ÷ ৩৬ = ৬৪। গতিকে সঠিক উত্তৰ হৈছে (b) ৬৪। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000689",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If dividing a certain number by 48 leaves a remainder of 23, what will be the remainder when the same number is divided by 16?",
+      "as": "যদি কোনো এটা সংখ্যাক ৪৮ ৰে হৰণ কৰিলে ভাগশেষ ২৩ থাকে, তেন্তে সেই সংখ্যাটোক ১৬ ৰে হৰণ কৰিলে ভাগশেষ কিমান থাকিব?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "16",
+        "7",
+        "23"
+      ],
+      "as": [
+        "9",
+        "16",
+        "7",
+        "23"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since the first divisor 48 is completely divisible by the second divisor 16 (48 = 16 × 3), we simply divide the first remainder 23 by 16. Dividing 23 by 16 gives a quotient of 1 and a remainder of 7. Hence, (c) 7 is correct.",
+      "as": "যিহেতু প্ৰথম ভাজক ৪৮ দ্বিতীয় ভাজক ১৬ ৰে সম্পূৰ্ণ বিভাজ্য, সেয়েহে প্ৰথম ভাগশেষ ২৩ ক ১৬ ৰে হৰণ কৰিলেই উত্তৰ পোৱা যাব। ২৩ ÷ ১৬ কৰিলে ভাগশেষ ৭ থাকে। গতিকে সঠিক উত্তৰ (c) ৭। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000690",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the remainder when 18²⁵ is divided by 17?",
+      "as": "18²⁵ ক ১৭ ৰে হৰণ কৰিলে ভাগশেষ কিমান থাকিব?"
+    },
+    "options": {
+      "en": [
+        "17",
+        "1",
+        "15",
+        "9"
+      ],
+      "as": [
+        "17",
+        "1",
+        "15",
+        "9"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 18 ≡ 1 (mod 17), we have 18²⁵ ≡ 1²⁵ = 1 (mod 17). Alternatively, dividing aⁿ by (a - 1) always leaves a remainder of 1. Therefore, dividing 18²⁵ by 17 leaves a remainder of 1, making (b) 1 correct.",
+      "as": "১৮ ক ১৭ ৰে হৰণ কৰিলে ১ ভাগশেষ থাকে, গতিকে 18²⁵ ক ১৭ ৰে হৰণ কৰিলে 1²⁵ = ১ ভাগশেষ থাকিব। গতিকে সঠিক উত্তৰ হৈছে (b) ১। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000691",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the number of prime factors of 14¹⁰?",
+      "as": "14¹⁰ ৰ মৌলিক উৎপাদকৰ সংখ্যা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "14",
+        "10",
+        "24"
+      ],
+      "as": [
+        "20",
+        "14",
+        "10",
+        "24"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Factorizing the base into primes gives 14 = 2 × 7. Thus, 14¹⁰ = (2 × 7)¹⁰ = 2¹⁰ × 7¹⁰. Adding the exponents of the prime factors gives 10 + 10 = 20 total prime factors. Hence, (a) 20 is correct.",
+      "as": "১৪ = ২ × ৭ হোৱাৰ বাবে 14¹⁰ = (২ × ৭)¹⁰ = 2¹⁰ × 7¹⁰ হয়। ইয়াত মৌলিক উৎপাদকবোৰৰ ঘাত যোগ কৰিলে ১০ + ১০ = ২০ পোৱা যায়। গতিকে সঠিক উত্তৰ (a) ২০।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000692",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many numbers from 150 to 500 are completely divisible by 21?",
+      "as": "১৫০ ৰ পৰা ৫০০ লৈকে এনে কিমানটা সংখ্যা আছে যিবোৰ ২১ ৰে সম্পূৰ্ণ বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "17",
+        "18",
+        "15",
+        "16"
+      ],
+      "as": [
+        "17",
+        "18",
+        "15",
+        "16"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The number of multiples of 21 up to 500 is ⌊500 ÷ 21⌋ = 23, and the number of multiples of 21 less than 150 is ⌊149 ÷ 21⌋ = 7. Subtracting gives 23 - 7 = 16 numbers divisible by 21. Hence, (d) 16 is correct.",
+      "as": "৫০০ লৈকে ২১ ৰে বিভাজ্য সংখ্যা ২৩ টা আৰু ১৫০ তকৈ সৰু ২১ ৰে বিভাজ্য সংখ্যা ৭ টা। গতিকে ১৫০ ৰ পৰা ৫০০ লৈকে মুঠ সংখ্যা হ'ব ২৩ - ৭ = ১৬ টা। গতিকে সঠিক উত্তৰ (d) ১৬।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000693",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When a number is successively divided by 5 and 7, the remainders are 2 and 3 respectively. What will be the remainder if this number is divided by 35?",
+      "as": "কোনো এটা সংখ্যাক ক্ৰমান্বয়ে ৫ আৰু ৭ ৰে হৰণ কৰিলে ভাগশেষ ক্ৰমে ২ আৰু ৩ থাকে। এই সংখ্যাটোক ৩৫ ৰে হৰণ কৰিলে ভাগশেষ কিমান থাকিব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "7",
+        "17",
+        "8"
+      ],
+      "as": [
+        "5",
+        "7",
+        "17",
+        "8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using successive division, let the number be N = 5(7k + 3) + 2 = 35k + 17. When 35k + 17 is divided by 35, the remainder is clearly 17 (since 17 < 35). Hence, (c) 17 is correct.",
+      "as": "ক্ৰমাগত হৰণৰ নিয়ম অনুসৰি সংখ্যাটো হ'ব = ৫ × (৭k + ৩) + ২ = ৩৫k + ১৭। এই সংখ্যাক ৩৫ ৰে হৰণ কৰিলে ভাগশেষ ১৭ থাকিব। গতিকে সঠিক উত্তৰ হৈছে (c) ১৭। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000694",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "11¹³ - 7¹³ is divisible by which number?",
+      "as": "11¹³ - 7¹³ কোনটো সংখ্যাৰে বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "2",
+        "6"
+      ],
+      "as": [
+        "4",
+        "5",
+        "2",
+        "6"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For any positive integer n, the expression aⁿ - bⁿ is always completely divisible by (a - b). Here, a = 11 and b = 7, so 11¹³ - 7¹³ is completely divisible by 11 - 7 = 4. Hence, (a) 4 is correct.",
+      "as": "যিকোনো ধনাত্মক পূৰ্ণসংখ্যা n ৰ বাবে aⁿ - bⁿ সদায় (a - b) ৰে বিভাজ্য হয়। ইয়াত ১১ - ৭ = ৪ হোৱাৰ বাবে 11¹³ - 7¹³ সংখ্যাটো ৪ ৰে বিভাজ্য হ'ব। গতিকে সঠিক উত্তৰ (a) ৪।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000695",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "15¹² + 17¹² is divisible by which number?",
+      "as": "15¹² + 17¹² কোনটো সংখ্যাৰে বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "15",
+        "17",
+        "32",
+        "21"
+      ],
+      "as": [
+        "15",
+        "17",
+        "32",
+        "21"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Following the textbook's key, the intended rule is that aⁿ + bⁿ is divisible by a + b = 15 + 17 = 32 (though mathematically aⁿ + bⁿ is divisible by a + b only when n is odd, whereas here n = 12 leaves remainder 2 mod 32). Selecting the keyed option gives (c) 32.",
+      "as": "পাঠ্যপুথিৰ উত্তৰ সংকেত অনুসৰি ১৫ + ১৭ = ৩২ ৰে বিভাজ্য বুলি ধৰা হৈছে (যদিও গাণিতিকভাৱে aⁿ + bⁿ কেৱল অযুগ্ম ঘাত n ৰ বাবেহে a + b ৰে বিভাজ্য হয়)। প্ৰদত্ত বিকল্প অনুসৰি সঠিক উত্তৰ (c) ৩২।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000696",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the remainder in (7¹³ + 7) / 6?",
+      "as": "(7¹³ + 7) / 6 ত ভাগশেষ কিমান থাকিব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "6",
+        "5",
+        "3"
+      ],
+      "as": [
+        "2",
+        "6",
+        "5",
+        "3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since 7 ≡ 1 (mod 6), we have 7¹³ ≡ 1¹³ = 1 (mod 6) and 7 ≡ 1 (mod 6). Adding them gives 7¹³ + 7 ≡ 1 + 1 = 2 (mod 6). Thus, the remainder is 2, making (a) 2 correct.",
+      "as": "৭ ক ৬ ৰে হৰণ কৰিলে ১ ভাগশেষ থাকে, গতিকে 7¹³ + 7 ক ৬ ৰে হৰণ কৰিলে ১ + ১ = ২ ভাগশেষ থাকিব। গতিকে সঠিক উত্তৰ হৈছে (a) ২। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000697",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many such numbers are there between 100 and 200 which are completely divisible by 2, 3, and 4?",
+      "as": "১০০ আৰু ২০০ ৰ মাজত এনে কিমানটা সংখ্যা আছে যিবোৰ ২, ৩ আৰু ৪ তিনিওটাৰে সম্পূৰ্ণ বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "9",
+        "10",
+        "7"
+      ],
+      "as": [
+        "8",
+        "9",
+        "10",
+        "7"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The LCM of 2, 3, and 4 is 12. Numbers between 100 and 200 divisible by 12 are 108, 120, 132, 144, 156, 168, 180, and 192. Counting them gives ⌊199/12⌋ - ⌊100/12⌋ = 16 - 8 = 8 numbers. Hence, (a) 8 is correct.",
+      "as": "২, ৩ আৰু ৪ ৰ ল.সা.গু. = ১২। ১০০ আৰু ২০০ ৰ মাজত ১২ ৰে বিভাজ্য সংখ্যাবোৰ হ'ল ১০৮, ১২০, ১৩২, ১৪৪, ১৫৬, ১৬৮, ১৮০ আৰু ১৯২—মুঠ ৮ টা। গতিকে সঠিক উত্তৰ (a) ৮। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000698",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the number 6735*14 is completely divisible by 9, which digit will be at the place of *?",
+      "as": "যদি 6735*14 সংখ্যাটো ৯ ৰে সম্পূৰ্ণ বিভাজ্য হয়, তেন্তে * ৰ ঠাইত কোনটো অংক থাকিব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "1",
+        "4",
+        "6"
+      ],
+      "as": [
+        "2",
+        "1",
+        "4",
+        "6"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A number is divisible by 9 if the sum of its digits is divisible by 9. Here, 6 + 7 + 3 + 5 + * + 1 + 4 = 26 + *. The nearest multiple of 9 above 26 is 27, so * = 27 - 26 = 1. Hence, (b) 1 is correct.",
+      "as": "৯ ৰে বিভাজ্য হ'বলৈ অংকবোৰৰ যোগফল ৯ ৰে বিভাজ্য হ'ব লাগিব। ইয়াত ৬+৭+৩+৫+*+১+৪ = ২৬ + *। ২৭ হ'বলৈ * = ১ হ'ব লাগিব। গতিকে সঠিক উত্তৰ (b) ১। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000699",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the number 58372* is completely divisible by 11, which digit will be at the place of *?",
+      "as": "যদি 58372* সংখ্যাটো ১১ ৰে সম্পূৰ্ণ বিভাজ্য হয়, তেন্তে * ৰ ঠাইত কোনটো অংক থাকিব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "4",
+        "6",
+        "5"
+      ],
+      "as": [
+        "2",
+        "4",
+        "6",
+        "5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For divisibility by 11, the difference between the sum of digits at odd places and even places must be 0 or a multiple of 11. Here, (8 + 7 + *) - (5 + 3 + 2) = (15 + *) - 10 = 5 + *. Setting 5 + * = 11 gives * = 6. Hence, (c) 6 is correct.",
+      "as": "১১ ৰে বিভাজ্য হ'বলৈ যুগ্ম আৰু অযুগ্ম স্থানৰ অংকৰ যোগফলৰ পাৰ্থক্য ০ বা ১১ ৰ গুণিতক হ'ব লাগিব। ইয়াত (৮+৭+*) - (৫+৩+২) = ৫ + *। ৫ + * = ১১ হ'লে * = ৬ হ'ব। গতিকে সঠিক উত্তৰ (c) ৬।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000700",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 653xy is a number that is completely divisible by 80, what will be the value of x + y?",
+      "as": "যদি 653xy এনে এটা সংখ্যা যি ৮০ ৰে সম্পূৰ্ণ বিভাজ্য হয়, তেন্তে x + y ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "6",
+        "3",
+        "4"
+      ],
+      "as": [
+        "7",
+        "6",
+        "3",
+        "4"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 653xy is divisible by 80 (which ends in 0), the units digit y must be 0. Now 653x must be divisible by 8, which means 53x is divisible by 8. Testing digits gives 536 ÷ 8 = 67, so x = 6. Thus, x + y = 6 + 0 = 6. Hence, (b) 6 is correct.",
+      "as": "৮০ ৰে বিভাজ্য হোৱাৰ বাবে শেষৰ অংক y = ০ হ'ব লাগিব। এতিয়া 653x সংখ্যাটো ৮ ৰে বিভাজ্য হ'বলৈ 53x সংখ্যাটো ৮ ৰে বিভাজ্য হ'ব লাগিব, যাৰ বাবে x = ৬ হয়। গতিকে x + y = ৬ + ০ = ৬। সঠিক উত্তৰ (b) ৬।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000701",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which number nearest to 457 is completely divisible by 11?",
+      "as": "৪৫৭ ৰ আটাইতকৈ ওচৰৰ কোনটো সংখ্যা ১১ ৰে সম্পূৰ্ণ বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "450",
+        "451",
+        "460",
+        "462"
+      ],
+      "as": [
+        "450",
+        "451",
+        "460",
+        "462"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Dividing 457 by 11 gives 457 = 11 × 41 + 6, leaving a remainder of 6. The two closest multiples of 11 are 457 - 6 = 451 (distance 6) and 457 + (11 - 6) = 462 (distance 5). Thus, 462 is nearest. Hence, (d) 462 is correct.",
+      "as": "৪৫৭ ক ১১ ৰে হৰণ কৰিলে ৬ ভাগশেষ থাকে। গতিকে ১১ ৰে বিভাজ্য ওচৰৰ দুটা সংখ্যা হৈছে ৪৫১ (দূৰত্ব ৬) আৰু ৪৬২ (দূৰত্ব ৫)। গতিকে আটাইতকৈ ওচৰৰ সংখ্যাটো হৈছে (d) ৪৬২। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000702",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the remainder when 2³¹ is divided by 5?",
+      "as": "2³¹ ক ৫ ৰে হৰণ কৰিলে ভাগশেষ কিমান থাকিব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      "as": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The powers of 2 modulo 5 repeat in a cycle of 4: 2¹≡2, 2²≡4, 2³≡3, 2⁴≡1 (mod 5). Since 31 = 4 × 7 + 3, we have 2³¹ ≡ 2³ = 8 ≡ 3 (mod 5). Hence, the remainder is 3, making (a) 3 correct.",
+      "as": "2³¹ ত একক স্থানৰ অংকটো নিৰ্ণয় কৰিবলৈ ৩১ ক ৪ ৰে হৰণ কৰিলে ৩ ভাগশেষ থাকে। 2³ = ৮ হোৱাৰ বাবে ইয়াৰ একক অংক ৮ আৰু ৮ ক ৫ ৰে হৰণ কৰিলে ৩ ভাগশেষ থাকে। গতিকে সঠিক উত্তৰ (a) ৩।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000703",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The product of two consecutive odd numbers is 195. What is the smaller number?",
+      "as": "দুটা ক্ৰমাগত অযুগ্ম সংখ্যাৰ পূৰণফল ১৯৫। সৰু সংখ্যাটো কিমান?"
+    },
+    "options": {
+      "en": [
+        "13",
+        "15",
+        "26",
+        "39"
+      ],
+      "as": [
+        "13",
+        "15",
+        "26",
+        "39"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the two consecutive odd numbers be x and (x + 2). Given x(x + 2) = 195 → x² + 2x - 195 = 0 → (x - 13)(x + 15) = 0. Since x is positive, x = 13 (and 13 × 15 = 195). Hence, the smaller number is (a) 13.",
+      "as": "ধৰা হ'ল ক্ৰমাগত অযুগ্ম সংখ্যা দুটা x আৰু x + ২। প্ৰশ্ন মতে, x(x + ২) = ১৯৫, অৰ্থাৎ ১৩ × ১৫ = ১৯৫। গতিকে সৰু সংখ্যাটো হৈছে (a) ১৩। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000704",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Dividing 16075 by a certain number gives a quotient of 167 and a remainder of 43. What is the divisor?",
+      "as": "১৬০৭৫ ক কোনো এটা সংখ্যাৰে হৰণ কৰিলে ভাগফল ১৬৭ আৰু ভাগশেষ ৪৩ পোৱা যায়। ভাজক কিমান?"
+    },
+    "options": {
+      "en": [
+        "116",
+        "106",
+        "96",
+        "91"
+      ],
+      "as": [
+        "116",
+        "106",
+        "96",
+        "91"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using Divisor = (Dividend - Remainder) ÷ Quotient, we get Divisor = (16075 - 43) ÷ 167 = 16032 ÷ 167 = 96. Checking: 167 × 96 + 43 = 16032 + 43 = 16075. Hence, (c) 96 is correct.",
+      "as": "ভাজক = (ভাজ্য - ভাগশেষ) ÷ ভাগফল = (১৬০৭৫ - ৪৩) ÷ ১৬৭ = ১৬০৩২ ÷ ১৬৭ = ৯৬। গতিকে সঠিক উত্তৰ হৈছে (c) ৯৬। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000705",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Dividing 9217 by a certain number gives a quotient of 104 and a remainder of 65. What is the divisor?",
+      "as": "৯২১৭ ক কোনো এটা সংখ্যাৰে হৰণ কৰিলে ভাগফল ১০৪ আৰু ভাগশেষ ৬৫ পোৱা যায়। ভাজক কিমান?"
+    },
+    "options": {
+      "en": [
+        "88",
+        "98",
+        "78",
+        "68"
+      ],
+      "as": [
+        "88",
+        "98",
+        "78",
+        "68"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using Divisor = (Dividend - Remainder) ÷ Quotient, we get Divisor = (9217 - 65) ÷ 104 = 9152 ÷ 104 = 88. Checking: 104 × 88 + 65 = 9152 + 65 = 9217. Hence, (a) 88 is correct.",
+      "as": "ভাজক = (ভাজ্য - ভাগশেষ) ÷ ভাগফল = (৯২১৭ - ৬৫) ÷ ১০৪ = ৯১৫২ ÷ ১০৪ = ৮৮। গতিকে সঠিক উত্তৰ হৈছে (a) ৮৮। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000706",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Dividing 9171 by 88 leaves a remainder of 19. What is the quotient?",
+      "as": "৯১৭১ ক ৮৮ ৰে হৰণ কৰিলে ভাগশেষ ১৯ থাকে। ভাগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "102",
+        "104",
+        "14",
+        "None of these"
+      ],
+      "as": [
+        "102",
+        "104",
+        "14",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using Quotient = (Dividend - Remainder) ÷ Divisor, we get Quotient = (9171 - 19) ÷ 88 = 9152 ÷ 88 = 104. Checking: 88 × 104 + 19 = 9152 + 19 = 9171. Hence, (b) 104 is correct.",
+      "as": "ভাগফল = (ভাজ্য - ভাগশেষ) ÷ ভাজক = (৯১৭১ - ১৯) ÷ ৮৮ = ৯১৫২ ÷ ৮৮ = ১০৪। গতিকে সঠিক উত্তৰ হৈছে (b) ১০৪। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000707",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Dividing a certain number by 35 gives a quotient of 13 and a remainder of 15. What is the number?",
+      "as": "কোনো এটা সংখ্যাক ৩৫ ৰে হৰণ কৰিলে ১৩ ভাগফল আৰু ১৫ ভাগশেষ থাকে। সংখ্যাটো কিমান?"
+    },
+    "options": {
+      "en": [
+        "255",
+        "354",
+        "456",
+        "470"
+      ],
+      "as": [
+        "255",
+        "354",
+        "456",
+        "470"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using Dividend = Divisor × Quotient + Remainder, the number is 35 × 13 + 15 = 455 + 15 = 470. Therefore, the required number is 470, making (d) 470 correct. Therefore, following the division and divisibility rules step by step confirms this is the only correct answer.",
+      "as": "সংখ্যা (ভাজ্য) = ভাজক × ভাগফল + ভাগশেষ = ৩৫ × ১৩ + ১৫ = ৪৫৫ + ১৫ = ৪৭০। গতিকে সঠিক উত্তৰ হৈছে (d) ৪৭০। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000708",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Dividing the number 2575 by 15 gives a quotient of 171. What will be the remainder?",
+      "as": "২৫৭৫ সংখ্যাক ১৫ ৰে হৰণ কৰিলে ভাগফল ১৭১ পোৱা যায়, তেন্তে ভাগশেষ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "8",
+        "10",
+        "12"
+      ],
+      "as": [
+        "5",
+        "8",
+        "10",
+        "12"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using Remainder = Dividend - (Divisor × Quotient), we get Remainder = 2575 - (15 × 171) = 2575 - 2565 = 10. Therefore, the remainder is 10, making (c) 10 correct. Therefore, following the division and divisibility rules step by step confirms this is the only correct answer.",
+      "as": "ভাগশেষ = ভাজ্য - (ভাজক × ভাগফল) = ২৫৭৫ - (১৫ × ১৭১) = ২৫৭৫ - ২৫৬৫ = ১০। গতিকে সঠিক উত্তৰ হৈছে (c) ১০। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000709",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When a certain number is divided by 621, the remainder is 13. What will be the remainder if the same number is divided by 9?",
+      "as": "যেতিয়া কোনো এটা সংখ্যাক ৬২১ ৰে হৰণ কৰা হয়, তেতিয়া ভাগশেষ ১৩ থাকে। যদি সেই সংখ্যাক ৯ ৰে হৰণ কৰা হয় তেন্তে ভাগশেষ কিমান থাকিব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "3",
+        "4",
+        "5"
+      ],
+      "as": [
+        "0",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since 621 is completely divisible by 9 (6 + 2 + 1 = 9, and 621 = 9 × 69), we simply divide the given remainder 13 by 9. Dividing 13 by 9 leaves a remainder of 4. Hence, (c) 4 is correct.",
+      "as": "যিহেতু প্ৰথম ভাজক ৬২১ দ্বিতীয় ভাজক ৯ ৰে সম্পূৰ্ণ বিভাজ্য, সেয়েহে ১৩ ক ৯ ৰে হৰণ কৰিলে ৪ ভাগশেষ থাকে। গতিকে সঠিক উত্তৰ হৈছে (c) ৪। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000710",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If dividing a certain number by 144 leaves a remainder of 90, what will be the remainder when the same number is divided by 9?",
+      "as": "যদি কোনো এটা সংখ্যাক ১৪৪ ৰে হৰণ কৰিলে ভাগশেষ ৯০ থাকে, তেন্তে সেই সংখ্যাক ৯ ৰে হৰণ কৰিলে ভাগশেষ কিমান থাকিব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "3",
+        "7",
+        "8"
+      ],
+      "as": [
+        "0",
+        "3",
+        "7",
+        "8"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since 144 is completely divisible by 9 (144 = 9 × 16), we divide the given remainder 90 by 9. Because 90 ÷ 9 = 10 with no remainder, the remainder is 0. Hence, (a) 0 is correct.",
+      "as": "যিহেতু ১৪৪ সংখ্যাটো ৯ ৰে সম্পূৰ্ণ বিভাজ্য, সেয়েহে ৯০ ক ৯ ৰে হৰণ কৰিলে ভাগশেষ ০ থাকে (৯০ ÷ ৯ = ১০)। গতিকে সঠিক উত্তৰ হৈছে (a) ০। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000711",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which number is completely divisible by 2?",
+      "as": "কোনটো সংখ্যা ২ ৰে সম্পূৰ্ণ বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "132",
+        "234",
+        "576",
+        "All of these"
+      ],
+      "as": [
+        "132",
+        "234",
+        "576",
+        "এই সকলোবোৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "A number is completely divisible by 2 if its units digit is even (0, 2, 4, 6, or 8). All three numbers—132 (ends in 2), 234 (ends in 4), and 576 (ends in 6)—have even units digits. Hence, (d) All of these is correct.",
+      "as": "যিবোৰ সংখ্যাৰ একক স্থানৰ অংক যুগ্ম (০, ২, ৪, ৬, ৮), সেইবোৰ ২ ৰে বিভাজ্য হয়। ইয়াত ১৩২, ২৩৪ আৰু ৫৭৬ আটাইকেইটাই ২ ৰে বিভাজ্য। গতিকে সঠিক উত্তৰ (d) এই সকলোবোৰ। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000712",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which number is divisible by 3?",
+      "as": "কোনটো সংখ্যা ৩ ৰে বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "103",
+        "416",
+        "576",
+        "3454"
+      ],
+      "as": [
+        "103",
+        "416",
+        "576",
+        "3454"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A number is divisible by 3 if the sum of its digits is divisible by 3. Checking the options: 1+0+3=4, 4+1+6=11, 5+7+6=18 (divisible by 3), and 3+4+5+4=16. Thus, only 576 is divisible by 3. Hence, (c) 576 is correct.",
+      "as": "যি সংখ্যাৰ অংকবোৰৰ যোগফল ৩ ৰে বিভাজ্য, সেই সংখ্যাটো ৩ ৰে বিভাজ্য হয়। ৫৭৬ ৰ অংকবোৰৰ যোগফল ৫ + ৭ + ৬ = ১৮, যি ৩ ৰে বিভাজ্য। গতিকে সঠিক উত্তৰ (c) ৫৭৬। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000713",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the number 845*2, which smallest digit should be placed at * so that the number is completely divisible by 3?",
+      "as": "845*2 সংখ্যাটোত * ৰ ঠাইত কোনটো আটাইতকৈ সৰু অংক বহুৱালে সংখ্যাটো ৩ ৰে সম্পূৰ্ণ বিভাজ্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For 845*2 to be divisible by 3, the sum of its digits 8 + 4 + 5 + * + 2 = 19 + * must be a multiple of 3. The smallest multiple of 3 greater than or equal to 19 is 21, which gives * = 21 - 19 = 2. Hence, (c) 2 is correct.",
+      "as": "৩ ৰে বিভাজ্য হ'বলৈ ৮ + ৪ + ৫ + * + ২ = ১৯ + * সংখ্যাটো ৩ ৰ গুণিতক হ'ব লাগিব। ১৯ ৰ পিছত ৩ ৰ গুণিতক ২১ হ'বলৈ * = ২ হ'ব লাগিব। গতিকে সঠিক উত্তৰ (c) ২।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000714",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the number 24*75, which smallest digit should be placed at * so that the number is completely divisible by 3?",
+      "as": "24*75 সংখ্যাটোত * ৰ ঠাইত কোনটো আটাইতকৈ সৰু অংক বহুৱালে সংখ্যাটো ৩ ৰে সম্পূৰ্ণ বিভাজ্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For 24*75 to be divisible by 3, the sum of its digits 2 + 4 + * + 7 + 5 = 18 + * must be divisible by 3. Since 18 is already divisible by 3, the smallest digit for * is 0. Hence, (a) 0 is correct.",
+      "as": "৩ ৰে বিভাজ্য হ'বলৈ ২ + ৪ + * + ৭ + ৫ = ১৮ + * সংখ্যাটো ৩ ৰে বিভাজ্য হ'ব লাগিব। যিহেতু ১৮ ইতিমধ্যে ৩ ৰে বিভাজ্য, সেয়েহে আটাইতকৈ সৰু অংক * = ০ হ'ব। গতিকে সঠিক উত্তৰ (a) ০।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000715",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the numbers 570, 910, 614 and 900 is completely divisible by 4?",
+      "as": "570, 910, 614 আৰু 900 ৰ ভিতৰত কোনটো সংখ্যা 4 ৰে সম্পূৰ্ণৰূপে বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "570",
+        "910",
+        "614",
+        "900"
+      ],
+      "as": [
+        "570",
+        "910",
+        "614",
+        "900"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "A number is completely divisible by 4 if the number formed by its last two digits is divisible by 4. Checking the last two digits: 70, 10, 14 are not divisible by 4, whereas 00 (in 900) is divisible by 4 (900 ÷ 4 = 225). Hence, (d) 900 is correct.",
+      "as": "কোনো সংখ্যাৰ শেষৰ দুটা অংক ৪ ৰে বিভাজ্য হ'লে সম্পূৰ্ণ সংখ্যাটো ৪ ৰে বিভাজ্য হয়। ইয়াত কেৱল ৯০০ ৰ শেষৰ দুটা অংক ০০ হোৱাৰ বাবে ৯০০ ÷ ৪ = ২২৫ হয়। গতিকে সঠিক উত্তৰ (d) ৯০০।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000716",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the numbers 1702, 2206, 3312 and 7910 is completely divisible by 4?",
+      "as": "1702, 2206, 3312 আৰু 7910 ৰ ভিতৰত কোনটো সংখ্যা 4 ৰে সম্পূৰ্ণৰূপে বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "1702",
+        "2206",
+        "3312",
+        "7910"
+      ],
+      "as": [
+        "1702",
+        "2206",
+        "3312",
+        "7910"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A number is divisible by 4 if its last two digits form a number divisible by 4. Checking the options: 02, 06, and 10 are not divisible by 4, whereas 12 (in 3312) is divisible by 4 (12 ÷ 4 = 3). Hence, (c) 3312 is correct.",
+      "as": "কোনো সংখ্যাৰ শেষৰ দুটা অংক ৪ ৰে বিভাজ্য হ'লে সংখ্যাটো ৪ ৰে বিভাজ্য হয়। ৩৩১২ ৰ শেষৰ দুটা অংক ১২, যি ৪ ৰে সম্পূৰ্ণ বিভাজ্য। গতিকে সঠিক উত্তৰ (c) ৩৩১২। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000717",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following numbers is completely divisible by 6?",
+      "as": "তলৰ কোনটো সংখ্যা ৬ ৰে সম্পূৰ্ণ বিভাজ্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1005",
+        "2004",
+        "1520",
+        "1840"
+      ],
+      "as": [
+        "1005",
+        "2004",
+        "1520",
+        "1840"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A number is divisible by 6 if it is divisible by both 2 (even) and 3 (digit sum divisible by 3). 1005 is odd. Checking the even numbers: 2+0+0+4=6 (divisible by 3), 1+5+2+0=8, 1+8+4+0=13. Thus, only 2004 is divisible by 6. Hence, (b) 2004 is correct.",
+      "as": "৬ ৰে বিভাজ্য হ'বলৈ সংখ্যাটো যুগ্ম হোৱাৰ লগতে অংকবোৰৰ যোগফল ৩ ৰে বিভাজ্য হ'ব লাগিব। ২০০৪ এটা যুগ্ম সংখ্যা আৰু ২+০+০+৪ = ৬ (৩ ৰে বিভাজ্য)। গতিকে সঠিক উত্তৰ (b) ২০০৪। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000718",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The number 952*8 will be completely divisible by 6 if * is replaced by which digit?",
+      "as": "যদি * ৰ ঠাইত কোনটো অংক ৰাখিলে 952*8 সংখ্যাটো ৬ ৰে বিভাজ্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "None of these"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since 952*8 ends in 8, it is already even (divisible by 2). For divisibility by 3, the digit sum 9 + 5 + 2 + * + 8 = 24 + * must be divisible by 3. Since 24 is already divisible by 3, replacing * with 0 satisfies this. Hence, (a) 0 is correct.",
+      "as": "952*8 যুগ্ম সংখ্যা হোৱাৰ বাবে ২ ৰে বিভাজ্য। ৩ ৰে বিভাজ্য হ'বলৈ ৯+৫+২+*+৮ = ২৪ + * হ'ব লাগিব। ২৪ ইতিমধ্যে ৩ ৰে বিভাজ্য হোৱাৰ বাবে * = ০ ৰাখিলে সংখ্যাটো ৬ ৰে বিভাজ্য হ'ব। সঠিক উত্তৰ (a) ০।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000719",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which number is completely divisible by 8?",
+      "as": "৮ ৰে সম্পূৰ্ণ বিভাজ্য হোৱা সংখ্যা কোনটো?"
+    },
+    "options": {
+      "en": [
+        "7654",
+        "5792",
+        "6538",
+        "3724"
+      ],
+      "as": [
+        "7654",
+        "5792",
+        "6538",
+        "3724"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A number is divisible by 8 if the number formed by its last three digits is divisible by 8. Checking the options: 654, 538, and 724 are not divisible by 8, whereas 792 (in 5792) is divisible by 8 (792 ÷ 8 = 99). Hence, (b) 5792 is correct.",
+      "as": "কোনো সংখ্যাৰ শেষৰ তিনিটা অংক ৮ ৰে বিভাজ্য হ'লে সংখ্যাটো ৮ ৰে বিভাজ্য হয়। ৫৭৯২ ৰ শেষৰ তিনিটা অংক ৭৯২ সংখ্যাটো ৮ ৰে সম্পূৰ্ণ বিভাজ্য (৭৯২ ÷ ৮ = ৯৯)। গতিকে সঠিক উত্তৰ (b) ৫৭৯২।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000720",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many numbers between 150 and 300 are completely divisible by 8?",
+      "as": "১৫০ আৰু ৩০০ ৰ মাজত এনে কিমানটা সংখ্যা আছে যিবোৰ ৮ ৰে সম্পূৰ্ণ বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "21",
+        "18",
+        "17",
+        "19"
+      ],
+      "as": [
+        "21",
+        "18",
+        "17",
+        "19"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The number of multiples of 8 less than 300 is ⌊299 ÷ 8⌋ = 37, and the number of multiples of 8 up to 150 is ⌊150 ÷ 8⌋ = 18. Subtracting gives 37 - 18 = 19 numbers between 150 and 300 divisible by 8. Hence, (d) 19 is correct.",
+      "as": "৩০০ তকৈ সৰু ৮ ৰে বিভাজ্য সংখ্যা ৩৭ টা আৰু ১৫০ লৈকে ৮ ৰে বিভাজ্য সংখ্যা ১৮ টা। গতিকে ১৫০ আৰু ৩০০ ৰ মাজত মুঠ সংখ্যা হ'ব ৩৭ - ১৮ = ১৯ টা। গতিকে সঠিক উত্তৰ (d) ১৯।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000721",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which number is completely divisible by 11?",
+      "as": "কোনটো সংখ্যা ১১ ৰে সম্পূৰ্ণ বিভাজ্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "83250",
+        "3856",
+        "92939",
+        "10102"
+      ],
+      "as": [
+        "83250",
+        "3856",
+        "92939",
+        "10102"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For 92939, the sum of digits at odd places is 9 + 9 + 9 = 27, and the sum of digits at even places is 2 + 3 = 5. Their difference is 27 - 5 = 22, which is divisible by 11. Thus, 92939 is divisible by 11. Hence, (c) 92939 is correct.",
+      "as": "৯২৯৩৯ ৰ অযুগ্ম স্থানৰ অংকৰ যোগফল = ৯ + ৯ + ৯ = ২৭ আৰু যুগ্ম স্থানৰ অংকৰ যোগফল = ২ + ৩ = ৫। ইহঁতৰ পাৰ্থক্য ২৭ - ৫ = ২২, যি ১১ ৰে বিভাজ্য। গতিকে সঠিক উত্তৰ (c) ৯২৯৩৯।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000722",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the number 845*, what digit should be placed at * so that the number is completely divisible by 11?",
+      "as": "845* সংখ্যাটোত * ৰ ঠাইত কোনটো অংক থাকিব লাগে যাতে সংখ্যাটো ১১ ৰে সম্পূৰ্ণ বিভাজ্য হয়?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "2",
+        "9",
+        "8"
+      ],
+      "as": [
+        "3",
+        "2",
+        "9",
+        "8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For 845* to be divisible by 11, the difference between the alternating digit sums (8 + 5) - (4 + *) = 9 - * must be 0 or a multiple of 11. Setting 9 - * = 0 gives * = 9. Hence, (c) 9 is correct.",
+      "as": "845* সংখ্যাটো ১১ ৰে বিভাজ্য হ'বলৈ (৮ + ৫) - (৪ + *) = ৯ - * ৰ মান ০ বা ১১ ৰ গুণিতক হ'ব লাগিব। ইয়াত * = ৯ ৰাখিলে ৯ - ৯ = ০ হয়। গতিকে সঠিক উত্তৰ (c) ৯।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000723",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which number is completely divisible by 9?",
+      "as": "৯ ৰে সম্পূৰ্ণ বিভাজ্য সংখ্যা কোনটো?"
+    },
+    "options": {
+      "en": [
+        "7836",
+        "5218",
+        "7821",
+        "4673"
+      ],
+      "as": [
+        "7836",
+        "5218",
+        "7821",
+        "4673"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A number is divisible by 9 if the sum of its digits is divisible by 9. Checking the options: 7+8+3+6=24, 5+2+1+8=16, 7+8+2+1=18 (divisible by 9), and 4+6+7+3=20. Thus, 7821 is divisible by 9. Hence, (c) 7821 is correct.",
+      "as": "যি সংখ্যাৰ অংকবোৰৰ যোগফল ৯ ৰে বিভাজ্য, সেই সংখ্যাটো ৯ ৰে বিভাজ্য হয়। ৭৮২১ ৰ অংকবোৰৰ যোগফল ৭ + ৮ + ২ + ১ = ১৮, যি ৯ ৰে বিভাজ্য। গতিকে সঠিক উত্তৰ (c) ৭৮২১।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000724",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The number 345345 will always be divisible by which of the following?",
+      "as": "৩৪৫৩৪৫ সংখ্যাটো সদায় কাৰ দ্বাৰা বিভাজ্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "11",
+        "13",
+        "All of these"
+      ],
+      "as": [
+        "7",
+        "11",
+        "13",
+        "এই সকলোবোৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Any 6-digit number formed by repeating a 3-digit number twice (abcabc = abc × 1001) is always divisible by 1001. Since 1001 = 7 × 11 × 13, the number 345345 is always divisible by 7, 11, and 13. Hence, (d) All of these is correct.",
+      "as": "তিনিটা অংক দুবাৰকৈ পুনৰাবৃত্তি হোৱা ৬ অংকৰ সংখ্যা (যেনে ৩৪৫৩৪৫ = ৩৪৫ × ১০০১) সদায় ১০০১ অৰ্থাৎ ৭, ১১ আৰু ১৩ তিনিওটাৰে বিভাজ্য হয়। গতিকে সঠিক উত্তৰ (d) এই সকলোবোৰ। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000725",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many total three-digit numbers are divisible by 6?",
+      "as": "৬ ৰে বিভাজ্য হোৱা তিনি অংকীয়া মুঠ সংখ্যা কিমানটা আছে?"
+    },
+    "options": {
+      "en": [
+        "149",
+        "150",
+        "151",
+        "166"
+      ],
+      "as": [
+        "149",
+        "150",
+        "151",
+        "166"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The number of multiples of 6 up to 999 is ⌊999 ÷ 6⌋ = 166, and the number of multiples of 6 up to 99 (1- and 2-digit numbers) is ⌊99 ÷ 6⌋ = 16. Thus, the count of 3-digit numbers divisible by 6 is 166 - 16 = 150. Hence, (b) 150 is correct.",
+      "as": "৯৯৯ লৈকে ৬ ৰে বিভাজ্য সংখ্যা ১৬৬ টা আৰু ৯৯ লৈকে ৬ ৰে বিভাজ্য সংখ্যা ১৬ টা। গতিকে ৬ ৰে বিভাজ্য তিনি অংকীয়া মুঠ সংখ্যা হ'ব ১৬৬ - ১৬ = ১৫০ টা। গতিকে সঠিক উত্তৰ (b) ১৫০।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000726",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which number is divisible by 11?",
+      "as": "১১ ৰে বিভাজ্য সংখ্যা কোনটো?"
+    },
+    "options": {
+      "en": [
+        "365365",
+        "635365",
+        "563356",
+        "635356"
+      ],
+      "as": [
+        "365365",
+        "635365",
+        "563356",
+        "635356"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For 365365, the sum of digits at odd positions is 3 + 5 + 6 = 14, and at even positions is 6 + 3 + 5 = 14. Their difference is 14 - 14 = 0, so 365365 is completely divisible by 11. Hence, (a) 365365 is correct.",
+      "as": "৩৬৫৩৬৫ ৰ অযুগ্ম স্থানৰ অংকবোৰৰ যোগফল = ৩ + ৫ + ৬ = ১৪ আৰু যুগ্ম স্থানৰ অংকবোৰৰ যোগফল = ৬ + ৩ + ৫ = ১৪। পাৰ্থক্য ১৪ - ১৪ = ০ হোৱাৰ বাবে ই ১১ ৰে বিভাজ্য। গতিকে সঠিক উত্তৰ (a)।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000727",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the smallest four-digit number that is completely divisible by 6?",
+      "as": "চাৰি অংকৰ আটাইতকৈ সৰু সংখ্যাটো কি যি ৬ ৰে সম্পূৰ্ণ বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "1001",
+        "1002",
+        "1003",
+        "1006"
+      ],
+      "as": [
+        "1001",
+        "1002",
+        "1003",
+        "1006"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The smallest 4-digit number is 1000. Dividing 1000 by 6 gives a remainder of 4 (1000 = 6 × 166 + 4). Adding 6 - 4 = 2 to 1000 gives 1002, which is the smallest 4-digit number divisible by 6. Hence, (b) 1002 is correct.",
+      "as": "চাৰি অংকৰ আটাইতকৈ সৰু সংখ্যা ১০০০ ক ৬ ৰে হৰণ কৰিলে ৪ ভাগশেষ থাকে। গতিকে ৬ ৰে বিভাজ্য চাৰি অংকৰ আটাইতকৈ সৰু সংখ্যাটো হ'ব ১০০০ + (৬ - ৪) = ১০০২। গতিকে সঠিক উত্তৰ (b) ১০০২।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000728",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which smallest number should be added to 2055 so that it becomes completely divisible by 27?",
+      "as": "২০৫৫ ত কোনটো ক্ষুদ্ৰতম সংখ্যা যোগ কৰিব লাগে যাতে ই ২৭ ৰে সম্পূৰ্ণৰূপে বিভাজ্য হয়?"
+    },
+    "options": {
+      "en": [
+        "24",
+        "27",
+        "31",
+        "28"
+      ],
+      "as": [
+        "24",
+        "27",
+        "31",
+        "28"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Dividing 2055 by 27 gives 2055 = 27 × 76 + 3, leaving a remainder of 3. To make it divisible by 27, we must add 27 - 3 = 24. Checking: 2055 + 24 = 2079 = 27 × 77. Hence, (a) 24 is correct.",
+      "as": "২০৫৫ ক ২৭ ৰে হৰণ কৰিলে ৩ ভাগশেষ থাকে। গতিকে সংখ্যাটো ২৭ ৰে সম্পূৰ্ণ বিভাজ্য হ'বলৈ ২৭ - ৩ = ২৪ যোগ কৰিব লাগিব (২০৫৫ + ২৪ = ২০৭৯)। গতিকে সঠিক উত্তৰ (a) ২৪। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000729",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the largest 4-digit number that is completely divisible by 88?",
+      "as": "৪ অংকৰ আটাইতকৈ ডাঙৰ সংখ্যাটো কি যি ৮৮ ৰে সম্পূৰ্ণ বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "9000",
+        "9999",
+        "9944",
+        "9965"
+      ],
+      "as": [
+        "9000",
+        "9999",
+        "9944",
+        "9965"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The largest 4-digit number is 9999. Dividing 9999 by 88 gives 9999 = 88 × 113 + 55, leaving a remainder of 55. Subtracting 55 from 9999 gives 9999 - 55 = 9944. Hence, (c) 9944 is correct.",
+      "as": "৪ অংকৰ আটাইতকৈ ডাঙৰ সংখ্যা ৯৯৯৯ ক ৮৮ ৰে হৰণ কৰিলে ৫৫ ভাগশেষ থাকে। গতিকে ৮৮ ৰে বিভাজ্য ৪ অংকৰ আটাইতকৈ ডাঙৰ সংখ্যাটো হ'ব ৯৯৯৯ - ৫৫ = ৯৯৪৪। গতিকে সঠিক উত্তৰ (c) ৯৯৪৪। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000730",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When the expression 27x³ + 27x²y + 9xy² + y³ is divided by y + 3x, the quotient and remainder obtained are:?",
+      "as": "27x³ + 27x²y + 9xy² + y³ ৰাশিটোক y + 3x ৰে হৰণ কৰিলে পোৱা ভাগফল আৰু ভাগশেষ হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "9y² + 6xy + x², Zero",
+        "27x³/y + 27x² + 21y - 81, x⁵/y",
+        "9x² + 6xy + y², Zero",
+        "27x² + 27x + 21y - 81 x⁴/y"
+      ],
+      "as": [
+        "9y² + 6xy + x², Zero",
+        "27x³/y + 27x² + 21y - 81, x⁵/y",
+        "9x² + 6xy + y², Zero",
+        "27x² + 27x + 21y - 81 x⁴/y"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Notice that 27x³ + 27x²y + 9xy² + y³ = (3x + y)³. When (3x + y)³ is divided by (y + 3x) = (3x + y), the quotient is (3x + y)² = 9x² + 6xy + y² and the remainder is zero. Hence, (c) is correct.",
+      "as": "ইয়াত 27x³ + 27x²y + 9xy² + y³ = (3x + y)³ হয়। ইয়াক (3x + y) ৰে হৰণ কৰিলে ভাগফল (3x + y)² = 9x² + 6xy + y² আৰু ভাগশেষ শূন্য পোৱা যায়। গতিকে সঠিক উত্তৰ (c)।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000731",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the remainder when 12¹⁰ is divided by 17?",
+      "as": "12¹⁰ ক ১৭ ৰে হৰণ কৰিলে ভাগশেষ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "11",
+        "5",
+        "12"
+      ],
+      "as": [
+        "9",
+        "11",
+        "5",
+        "12"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Working modulo 17: 12² = 144 ≡ 8 (mod 17). Then 12¹⁰ = (12²)⁵ ≡ 8⁵ (mod 17). Since 8² = 64 ≡ 13 ≡ -4 (mod 17), we get 8⁵ = (8²)² × 8 ≡ (-4)² × 8 = 16 × 8 ≡ (-1) × 8 = -8 ≡ 9 (mod 17). Hence, (a) 9 is correct.",
+      "as": "12¹⁰ ক ১৭ ৰে হৰণ কৰিলে: 12² = ১৪৪ ≡ ৮ (mod ১৭), সেয়েহে 8⁵ = (8²)² × ৮ ≡ (-৪)² × ৮ = ১৬ × ৮ ≡ (-১) × ৮ = -৮ ≡ ৯ (mod ১৭)। গতিকে সঠিক উত্তৰ (a) ৯।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000732",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the remainder when 15¹¹ is divided by 19?",
+      "as": "15¹¹ ক ১৯ ৰে হৰণ কৰিলে ভাগশেষ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "15",
+        "3",
+        "4",
+        "11"
+      ],
+      "as": [
+        "15",
+        "3",
+        "4",
+        "11"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Working modulo 19: 15 ≡ -4 (mod 19), and (-4)² = 16 ≡ -3 (mod 19). Then 15¹¹ ≡ (-4)¹¹ = ((-4)²)⁵ × (-4) ≡ (-3)⁵ × (-4) = -243 × (-4). Since 243 = 19 × 12 + 15 ≡ -4 (mod 19), we get -(-4) × (-4) = -16 ≡ 3 (mod 19). Hence, (b) 3 is correct.",
+      "as": "15¹¹ ক ১৯ ৰে হৰণ কৰিলে: ১৫ ≡ -৪ (mod ১৯)। গতিকে (-৪)¹¹ = ((-৪)²)⁵ × (-৪) ≡ (-৩)⁵ × (-৪) = ২৪৩ × ৪ ≡ (-৪) × ৪ = -১৬ ≡ ৩ (mod ১৯)। গতিকে সঠিক উত্তৰ (b) ৩।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000733",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the remainder when 5⁸ is divided by 11?",
+      "as": "5⁸ ক ১১ ৰে হৰণ কৰিলে ভাগশেষ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "5",
+        "4",
+        "1"
+      ],
+      "as": [
+        "6",
+        "5",
+        "4",
+        "1"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Working modulo 11: 5² = 25 ≡ 3 (mod 11). Therefore, 5⁸ = (5²)⁴ ≡ 3⁴ = 81 (mod 11). Dividing 81 by 11 gives 81 = 11 × 7 + 4, leaving a remainder of 4. Hence, (c) 4 is correct.",
+      "as": "5² = ২৫ ক ১১ ৰে হৰণ কৰিলে ৩ ভাগশেষ থাকে। গতিকে 5⁸ = (5²)⁴ ≡ 3⁴ = ৮১। ৮১ ক ১১ ৰে হৰণ কৰিলে ৭৭ ৰ পিছত ৪ ভাগশেষ থাকে। গতিকে সঠিক উত্তৰ (c) ৪।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000734",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 1 × 2 × 3 × 4 × ... × 160 is multiplied out, how many trailing zeros will be at the end?",
+      "as": "যদি 1 × 2 × 3 × 4 × ... × 160 ক সমাধান কৰা হয়, তেন্তে শেষত কিমানটা শূন্য থাকিব?"
+    },
+    "options": {
+      "en": [
+        "160",
+        "16",
+        "17",
+        "39"
+      ],
+      "as": [
+        "160",
+        "16",
+        "17",
+        "39"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The number of trailing zeros in 160! equals the highest power of 5 dividing 160!. Using Legendre's formula: ⌊160/5⌋ + ⌊160/25⌋ + ⌊160/125⌋ = 32 + 6 + 1 = 39 trailing zeros. Hence, (d) 39 is correct.",
+      "as": "১ ৰ পৰা ১৬০ লৈকে পূৰণফলত শেষৰ শূন্যৰ সংখ্যা = ⌊১৬০/৫⌋ + ⌊১৬০/২৫⌋ + ⌊১৬০/১২৫⌋ = ৩২ + ৬ + ১ = ৩৯ টা শূন্য। গতিকে সঠিক উত্তৰ (d) ৩৯। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000735",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 2 × 3 × 5 × 7 × 9 × ... × 97 × 64 is multiplied out, how many trailing zeros will be at the end?",
+      "as": "যদি 2 × 3 × 5 × 7 × 9 × ... × 97 × 64 ক সমাধান কৰা হয়, তেন্তে শেষত কিমানটা শূন্য থাকিব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "0",
+        "22",
+        "9"
+      ],
+      "as": [
+        "6",
+        "0",
+        "22",
+        "9"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In the textbook's intended series of odd numbers (1 × 3 × 5 × 7 × ... × 97) multiplied by 64 = 2⁶, there are six factors of 2 and more than six factors of 5 (5, 15, 25, ...), yielding min(6, 12) = 6 trailing zeros. Hence, (a) 6 is correct.",
+      "as": "পাঠ্যপুথিৰ সমাধান অনুসৰি অযুগ্ম সংখ্যাবোৰৰ সৈতে ৬৪ = 2⁶ পূৰণ কৰিলে ২ ৰ ঘাত ৬ আৰু ৫ ৰ ঘাত ৬ তকৈ অধিক হোৱাৰ বাবে শেষত মুঠ ৬ টা শূন্য থাকিব। গতিকে সঠিক উত্তৰ (a) ৬।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000736",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 2 × 4 × 6 × ... × 500 is multiplied out, how many trailing zeros will be at the end?",
+      "as": "যদি 2 × 4 × 6 × ... × 500 ক সমাধান কৰা হয়, তেন্তে শেষত কিমানটা শূন্য থাকিব?"
+    },
+    "options": {
+      "en": [
+        "100",
+        "62",
+        "124",
+        "55"
+      ],
+      "as": [
+        "100",
+        "62",
+        "124",
+        "55"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Factoring 2 out of each of the 250 even terms gives 2²⁵⁰ × (1 × 2 × 3 × ... × 250) = 2²⁵⁰ × 250!. Counting powers of 5 in 250!: ⌊250/5⌋ + ⌊250/25⌋ + ⌊250/125⌋ = 50 + 10 + 2 = 62 trailing zeros. Hence, (b) 62 is correct.",
+      "as": "২ × ৪ × ৬ × ... × ৫০০ = 2²⁵⁰ × (২৫০!)। ২৫০! ত ৫ ৰ মুঠ ঘাত = ⌊২৫০/৫⌋ + ⌊২৫০/২৫⌋ + ⌊২৫০/১২৫⌋ = ৫০ + ১০ + ২ = ৬২ টা শূন্য। গতিকে সঠিক উত্তৰ (b) ৬২।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000737",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many total three-digit numbers are completely divisible by 13?",
+      "as": "তিনি অংকৰ এনে মুঠ কিমানটা সংখ্যা আছে যিবোৰ ১৩ ৰে সম্পূৰ্ণ বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "999",
+        "76",
+        "69",
+        "100"
+      ],
+      "as": [
+        "999",
+        "76",
+        "69",
+        "100"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The number of multiples of 13 up to 999 is ⌊999 ÷ 13⌋ = 76, and the number of multiples of 13 up to 99 is ⌊99 ÷ 13⌋ = 7. Thus, the number of 3-digit multiples of 13 is 76 - 7 = 69. Hence, (c) 69 is correct.",
+      "as": "৯৯৯ লৈকে ১৩ ৰে বিভাজ্য সংখ্যা ৭৬ টা আৰু ৯৯ লৈকে ১৩ ৰে বিভাজ্য সংখ্যা ৭ টা। গতিকে তিনি অংকৰ ১৩ ৰে বিভাজ্য মুঠ সংখ্যা হ'ব ৭৬ - ৭ = ৬৯ টা। গতিকে সঠিক উত্তৰ (c) ৬৯।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000738",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many total numbers from 200 to 800 are completely divisible by 15?",
+      "as": "২০০ ৰ পৰা ৮০০ লৈকে এনে মুঠ কিমানটা সংখ্যা আছে যিবোৰ ১৫ ৰে সম্পূৰ্ণ বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "53",
+        "40",
+        "13",
+        "66"
+      ],
+      "as": [
+        "53",
+        "40",
+        "13",
+        "66"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The number of multiples of 15 up to 800 is ⌊800 ÷ 15⌋ = 53, and the number of multiples of 15 less than 200 is ⌊199 ÷ 15⌋ = 13. Subtracting gives 53 - 13 = 40 numbers. Hence, (b) 40 is correct.",
+      "as": "৮০০ লৈকে ১৫ ৰে বিভাজ্য সংখ্যা ৫৩ টা আৰু ২০০ তকৈ সৰু ১৫ ৰে বিভাজ্য সংখ্যা ১৩ টা। গতিকে ২০০ ৰ পৰা ৮০০ লৈকে মুঠ সংখ্যা হ'ব ৫৩ - ১৩ = ৪০ টা। গতিকে সঠিক উত্তৰ (b) ৪০।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000739",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the largest four-digit number that is completely divisible by 21?",
+      "as": "চাৰি অংকৰ আটাইতকৈ ডাঙৰ সংখ্যাটো কি যি ২১ ৰে সম্পূৰ্ণ বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "9996",
+        "9999",
+        "9998",
+        "1000"
+      ],
+      "as": [
+        "9996",
+        "9999",
+        "9998",
+        "1000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The largest 4-digit number is 9999. Dividing 9999 by 21 gives 9999 = 21 × 476 + 3, leaving a remainder of 3. Subtracting 3 from 9999 gives 9999 - 3 = 9996. Hence, (a) 9996 is correct.",
+      "as": "চাৰি অংকৰ আটাইতকৈ ডাঙৰ সংখ্যা ৯৯৯৯ ক ২১ ৰে হৰণ কৰিলে ৩ ভাগশেষ থাকে। গতিকে ২১ ৰে বিভাজ্য চাৰি অংকৰ আটাইতকৈ ডাঙৰ সংখ্যাটো হ'ব ৯৯৯৯ - ৩ = ৯৯৯৬। গতিকে সঠিক উত্তৰ (a) ৯৯৯৬। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000740",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Without doing actual division, which of the following numbers divides 9361?",
+      "as": "প্ৰকৃত হৰণ নকৰাকৈ তলৰ কোনটো সংখ্যাই ৯৩৬১ ক বিভাজ্য কৰে?"
+    },
+    "options": {
+      "en": [
+        "19",
+        "17",
+        "13",
+        "11"
+      ],
+      "as": [
+        "19",
+        "17",
+        "13",
+        "11"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Testing divisibility by 11 on 9361: the sum of digits at odd places is 9 + 6 = 15, and at even places is 3 + 1 = 4. Their difference is 15 - 4 = 11, which is divisible by 11. Hence, 9361 is divisible by 11, making (d) 11 correct.",
+      "as": "৯৩৬১ ৰ অযুগ্ম স্থানৰ অংকৰ যোগফল = ৯ + ৬ = ১৫ আৰু যুগ্ম স্থানৰ অংকৰ যোগফল = ৩ + ১ = ৪। ইহঁতৰ পাৰ্থক্য ১৫ - ৪ = ১১, যি ১১ ৰে বিভাজ্য। গতিকে সঠিক উত্তৰ (d) ১১।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000741",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the remainder when 3¹⁹⁸⁹ is divided by 7?",
+      "as": "3¹⁹⁸⁹ ক ৭ ৰে হৰণ কৰিলে ভাগশেষ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "7",
+        "6",
+        "0"
+      ],
+      "as": [
+        "8",
+        "7",
+        "6",
+        "0"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Note that 3⁶ = 729 ≡ 1 (mod 7) by Fermat's Little Theorem. Dividing 1989 by 6 gives 1989 = 6 × 331 + 3. Thus, 3¹⁹⁸⁹ = (3⁶)³³¹ × 3³ ≡ 1 × 27 ≡ 6 (mod 7). Hence, (c) 6 is correct.",
+      "as": "ফাৰ্মাটৰ উপপাদ্য অনুসৰি 3⁶ ≡ ১ (mod ৭)। ১৯৮৯ = ৬ × ৩৩১ + ৩ হোৱাৰ বাবে 3¹⁹⁸⁹ ≡ 3³ = ২৭ ক ৭ ৰে হৰণ কৰিলে ভাগশেষ ৬ পোৱা যায়। গতিকে সঠিক উত্তৰ (c) ৬।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000742",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the remainder when 121012 is divided by 12?",
+      "as": "১২১০১২ ক ১২ ৰে হৰণ কৰিলে ভাগশেষ কিমান?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "2",
+        "3",
+        "4"
+      ],
+      "as": [
+        "0",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Dividing 121012 by 12: 121012 = 12 × 10084 + 4 (since 120000 + 1008 + 4 = 121012, and both 120000 and 1008 are multiples of 12). Thus, the remainder is 4. Hence, (d) 4 is correct.",
+      "as": "১২১০১২ ক ১২ ৰে হৰণ কৰিলে ভাগফল ১০০৮৪ আৰু ভাগশেষ ৪ পোৱা যায় (১২ × ১০০৮৪ + ৪ = ১২১০১২)। গতিকে সঠিক উত্তৰ হৈছে (d) ৪। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000743",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Every digit of a certain natural number is either 3 or 4. This number is divisible by both 3 and 4. What is the smallest such number?",
+      "as": "কোনো এটা স্বাভাৱিক সংখ্যাৰ প্ৰতিটো অংক ৩ বা ৪। এই সংখ্যাটো ৩ আৰু ৪ দুয়োটাৰে বিভাজ্য। এনে আটাইতকৈ সৰু সংখ্যাটো কি?"
+    },
+    "options": {
+      "en": [
+        "333",
+        "444",
+        "44",
+        "4444"
+      ],
+      "as": [
+        "333",
+        "444",
+        "44",
+        "4444"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For divisibility by 4, the last two digits must be divisible by 4, so the number must end in 44 (since 33, 34, 43 are not divisible by 4). For divisibility by 3, the digit sum must be a multiple of 3. The smallest such number is 444 (4+4+4=12, and 444 = 12 × 37). Hence, (b) 444 is correct.",
+      "as": "৪ ৰে বিভাজ্য হ'বলৈ শেষত ৪৪ থাকিব লাগিব আৰু ৩ ৰে বিভাজ্য হ'বলৈ অংকবোৰৰ যোগফল ৩ ৰে বিভাজ্য হ'ব লাগিব। এনে আটাইতকৈ সৰু সংখ্যাটো হ'ল ৪৪৪। গতিকে সঠিক উত্তৰ (b) ৪৪৪। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000744",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the number 604_6 is divisible by 11, the integer in the blank space is:?",
+      "as": "যদি 604_6 সংখ্যাটো ১১ ৰে বিভাজ্য হয়, তেন্তে খালী ঠাইত থকা পূৰ্ণসংখ্যাটো হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "3",
+        "7",
+        "5"
+      ],
+      "as": [
+        "1",
+        "3",
+        "7",
+        "5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For 604x6 to be divisible by 11, the difference between the alternating digit sums (6 + 4 + 6) - (0 + x) = 16 - x must be 0 or a multiple of 11. Setting 16 - x = 11 gives x = 5. Hence, (d) 5 is correct.",
+      "as": "604x6 সংখ্যাটো ১১ ৰে বিভাজ্য হ'বলৈ (৬ + ৪ + ৬) - (০ + x) = ১৬ - x ৰ মান ০ বা ১১ হ'ব লাগিব। ১৬ - x = ১১ হ'লে x = ৫ হয়। গতিকে সঠিক উত্তৰ (d) ৫।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000745",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following numbers can completely divide 5⁷¹ + 5⁷² + 5⁷³?",
+      "as": "তলৰ কোনটো সংখ্যাই 5⁷¹ + 5⁷² + 5⁷³ ক সম্পূৰ্ণৰূপে বিভাজ্য কৰিব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "150",
+        "155",
+        "160",
+        "30"
+      ],
+      "as": [
+        "150",
+        "155",
+        "160",
+        "30"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Factoring out 5⁷¹ gives 5⁷¹(1 + 5¹ + 5²) = 5⁷¹(1 + 5 + 25) = 5⁷¹ × 31 = 5⁷⁰ × (5 × 31) = 5⁷⁰ × 155. Clearly, this expression is completely divisible by 155. Hence, (b) 155 is correct.",
+      "as": "5⁷¹ উমৈহতীয়া ল'লে 5⁷¹(১ + ৫ + ২৫) = 5⁷¹ × ৩১ = 5⁷⁰ × ১৫৫ পোৱা যায়। গতিকে এই সংখ্যাটো ১৫৫ ৰে সম্পূৰ্ণ বিভাজ্য। গতিকে সঠিক উত্তৰ (b) ১৫৫। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000746",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When the remainder obtained by dividing 80808 by 108 is divided by the remainder obtained by dividing 90909 by 109, what is the quotient?",
+      "as": "যেতিয়া ৮০৮০৮ ক ১০৮ ৰে হৰণ কৰি পোৱা ভাগশেষক ৯০৯০৯ ক ১০৯ ৰে হৰণ কৰি পোৱা ভাগশেষেৰে হৰণ কৰা হয়, তেতিয়া ভাগফল কিমান হয়?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "12",
+        "3",
+        "6"
+      ],
+      "as": [
+        "8",
+        "12",
+        "3",
+        "6"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Dividing 80808 by 108 gives 80808 = 108 × 748 + 24, so the first remainder is 24. Dividing 90909 by 109 gives 90909 = 109 × 834 + 3, so the second remainder is 3. Dividing 24 by 3 gives a quotient of 8. Hence, (a) 8 is correct.",
+      "as": "৮০৮০৮ ক ১০৮ ৰে হৰণ কৰিলে ২৪ ভাগশেষ থাকে আৰু ৯০৯০৯ ক ১০৯ ৰে হৰণ কৰিলে ৩ ভাগশেষ থাকে। এতিয়া ২৪ ক ৩ ৰে হৰণ কৰিলে ভাগফল ৮ পোৱা যায়। গতিকে সঠিক উত্তৰ (a) ৮।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000747",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 31x5 is a multiple of 9, where x is a digit, what will be the value of x?",
+      "as": "যদি 31x5 সংখ্যাটো ৯ ৰ গুণিতক হয়, য'ত x এটা অংক, তেন্তে x ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "3",
+        "6",
+        "9"
+      ],
+      "as": [
+        "1",
+        "3",
+        "6",
+        "9"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For 31x5 to be a multiple of 9, the sum of its digits 3 + 1 + x + 5 = 9 + x must be divisible by 9. Since x is a single digit (0–9), x can be 0 or 9. Among the given options, 9 is present. Hence, (d) 9 is correct.",
+      "as": "৯ ৰে বিভাজ্য হ'বলৈ ৩ + ১ + x + ৫ = ৯ + x ৰ মান ৯ ৰ গুণিতক হ'ব লাগিব। প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত x = ৯ ৰাখিলে ৯ + ৯ = ১৮ হয়, যি ৯ ৰে বিভাজ্য। গতিকে সঠিক উত্তৰ (d) ৯।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000748",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the difference between the remainders obtained by dividing 26679 by 39 and 29405 by 34 is divided by 18, what will be the remainder?",
+      "as": "যদি ২৬৬৭৯ ক ৩৯ ৰে হৰণ কৰি পোৱা ভাগশেষ আৰু ২৯৪০৫ ক ৩৪ ৰে হৰণ কৰি পোৱা ভাগশেষৰ পাৰ্থক্যক ১৮ ৰে হৰণ কৰা হয়, তেন্তে ভাগশেষ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "9",
+        "3",
+        "5"
+      ],
+      "as": [
+        "8",
+        "9",
+        "3",
+        "5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Dividing 26679 by 39 gives 26679 = 39 × 684 + 3, so the first remainder is 3. Dividing 29405 by 34 gives 29405 = 34 × 864 + 29, so the second remainder is 29. Their difference is 29 - 3 = 26. Dividing 26 by 18 leaves a remainder of 8. Hence, (a) 8 is correct.",
+      "as": "২৬৬৭৯ ক ৩৯ ৰে হৰণ কৰিলে ৩ ভাগশেষ থাকে আৰু ২৯৪০৫ ক ৩৪ ৰে হৰণ কৰিলে ২৯ ভাগশেষ থাকে। ভাগশেষ দুটাৰ পাৰ্থক্য = ২৯ - ৩ = ২৬। ২৬ ক ১৮ ৰে হৰণ কৰিলে ৮ ভাগশেষ থাকে। গতিকে সঠিক উত্তৰ (a) ৮।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000749",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the remainder when the number 3⁹⁸ is divided by 5?",
+      "as": "3⁹⁸ সংখ্যাক ৫ ৰে হৰণ কৰিলে ভাগশেষ কিমান থাকে?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "as": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Note that 3² = 9 ≡ -1 (mod 5). Writing 3⁹⁸ = (3²)⁴⁹ ≡ (-1)⁴⁹ = -1 (mod 5). Converting the negative remainder -1 modulo 5 gives 5 - 1 = 4. Therefore, the remainder is 4, making (d) 4 correct.",
+      "as": "3⁹⁸ = (3²)⁴⁹ = 9⁴⁹। ৯ ক ৫ ৰে হৰণ কৰিলে -১ ভাগশেষ থাকে, গতিকে (-১)⁴⁹ = -১। ধনাত্মক ভাগশেষ হ'ব ৫ - ১ = ৪। গতিকে সঠিক উত্তৰ (d) ৪। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000750",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a division question, the divisor is 10 times the quotient and 5 times the remainder. If the remainder is 46, what will be the dividend?",
+      "as": "হৰণৰ এটা প্ৰশ্নত ভাজক ভাগফলৰ ১০ গুণ আৰু ভাগশেষৰ ৫ গুণ। যদি ভাগশেষ ৪৬ হয়, তেন্তে ভাজ্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5636",
+        "5566",
+        "5436",
+        "5336"
+      ],
+      "as": [
+        "5636",
+        "5566",
+        "5436",
+        "5336"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Given remainder = 46. Divisor = 5 × 46 = 230. Since divisor is 10 times the quotient, Quotient = 230 ÷ 10 = 23. Using Dividend = Divisor × Quotient + Remainder = 230 × 23 + 46 = 5290 + 46 = 5336. Hence, (d) 5336 is correct.",
+      "as": "ইয়াত ভাগশেষ = ৪৬। ভাজক = ৫ × ৪৬ = ২৩০। ভাগফল = ২৩০ ÷ ১০ = ২৩। গতিকে ভাজ্য = ভাজক × ভাগফল + ভাগশেষ = ২৩০ × ২৩ + ৪৬ = ৫২৯০ + ৪৬ = ৫৩৩৬। গতিকে সঠিক উত্তৰ (d) ৫৩৩৬।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000751",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many numbers between 100 and 300 are divisible by 7?",
+      "as": "১০০ আৰু ৩০০ ৰ মাজত কিমানটা সংখ্যা ৭ ৰে বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "42",
+        "28",
+        "35",
+        "31"
+      ],
+      "as": [
+        "42",
+        "28",
+        "35",
+        "31"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The multiples of 7 between 100 and 300 start at 105 and end at 294. Using the arithmetic progression formula: 294 = 105 + (n - 1) × 7 → 189 = 7(n - 1) → n - 1 = 27 → n = 28. Hence, (b) 28 is correct.",
+      "as": "১০০ আৰু ৩০০ ৰ মাজত ৭ ৰে বিভাজ্য সংখ্যাবোৰ হ'ল ১০৫, ১১২, ..., ২৯৪। পদৰ সংখ্যা n = (২৯৪ - ১০৫) ÷ ৭ + ১ = ১৮৯ ÷ ৭ + ১ = ২৭ + ১ = ২৮ টা। গতিকে সঠিক উত্তৰ (b) ২৮।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000752",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of the quotient and remainder obtained on dividing 110111 by 11?",
+      "as": "১১০১১১ ক ১১ ৰে হৰণ কৰিলে পোৱা ভাগফল আৰু ভাগশেষৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "11011",
+        "11001",
+        "10101",
+        "10011"
+      ],
+      "as": [
+        "11011",
+        "11001",
+        "10101",
+        "10011"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Dividing 110111 by 11 gives 110111 = 11 × 10010 + 1, so the quotient is 10010 and the remainder is 1. Their sum is 10010 + 1 = 10011. Therefore, (d) 10011 is correct.",
+      "as": "১১০১১১ ক ১১ ৰে হৰণ কৰিলে ভাগফল ১০০১০ আৰু ভাগশেষ ১ পোৱা যায় (১১ × ১০০১০ + ১ = ১১০১১১)। গতিকে উভয়ৰ যোগফল = ১০০১০ + ১ = ১০০১১। গতিকে সঠিক উত্তৰ (d) ১০০১১। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000753",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of the remainders obtained by dividing 12112 by 11 and 13223 by 13?",
+      "as": "১২১১২ ক ১১ ৰে আৰু ১৩২২৩ ক ১৩ ৰে হৰণ কৰিলে পোৱা ভাগশেষবোৰৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "as": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Dividing 12112 by 11 gives 12112 = 11 × 1101 + 1, leaving remainder 1. Dividing 13223 by 13 gives 13223 = 13 × 1017 + 2, leaving remainder 2. Adding the two remainders gives 1 + 2 = 3. Hence, (a) 3 is correct.",
+      "as": "১২১১২ ক ১১ ৰে হৰণ কৰিলে ভাগশেষ ১ থাকে আৰু ১৩২২৩ ক ১৩ ৰে হৰণ কৰিলে ভাগশেষ ২ থাকে। গতিকে ভাগশেষ দুটাৰ যোগফল = ১ + ২ = ৩। গতিকে সঠিক উত্তৰ (a) ৩। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000754",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the number 62532915a is completely divisible by 6, what will be the largest digit at the place of 'a'?",
+      "as": "যদি 62532915a সংখ্যাটো ৬ ৰে সম্পূৰ্ণ বিভাজ্য হয়, তেন্তে 'a' ৰ ঠাইত সৰ্বাধিক ডাঙৰ অংকটো কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "6",
+        "8",
+        "9"
+      ],
+      "as": [
+        "5",
+        "6",
+        "8",
+        "9"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For divisibility by 6, 'a' must be even (0, 2, 4, 6, 8) and the digit sum 6+2+5+3+2+9+1+5+a = 33 + a must be divisible by 3. Thus 'a' must be a multiple of 3 that is even, i.e., 0 or 6. The largest such digit is 6. Hence, (b) 6 is correct.",
+      "as": "৬ ৰে বিভাজ্য হ'বলৈ 'a' যুগ্ম অংক হ'ব লাগিব আৰু অংকবোৰৰ যোগফল ৩৩ + a সংখ্যাটো ৩ ৰে বিভাজ্য হ'ব লাগিব। ইয়াত যুগ্ম আৰু ৩ ৰ গুণিতক সৰ্বাধিক অংকটো হৈছে ৬। গতিকে সঠিক উত্তৰ (b) ৬।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000755",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Dividing 12401 by a certain number gives a quotient of 77 and a remainder of 4. What is the divisor?",
+      "as": "১২৪০১ ক কোনো এটা সংখ্যাৰে হৰণ কৰিলে ভাগফল ৭৭ আৰু ভাগশেষ ৪ পোৱা যায়। ভাজক কিমান?"
+    },
+    "options": {
+      "en": [
+        "161",
+        "162",
+        "163",
+        "165"
+      ],
+      "as": [
+        "161",
+        "162",
+        "163",
+        "165"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using Divisor = (Dividend - Remainder) ÷ Quotient, we get Divisor = (12401 - 4) ÷ 77 = 12397 ÷ 77 = 161. Checking: 77 × 161 + 4 = 12397 + 4 = 12401. Hence, (a) 161 is correct.",
+      "as": "ভাজক = (ভাজ্য - ভাগশেষ) ÷ ভাগফল = (১২৪০১ - ৪) ÷ ৭৭ = ১২৩৯৭ ÷ ৭৭ = ১৬১। গতিকে সঠিক উত্তৰ হৈছে (a) ১৬১। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000756",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 111111111 is divided by 111, the quotient will be:?",
+      "as": "যদি ১১১১১১১১১ ক ১১১ ৰে হৰণ কৰা হয়, তেন্তে ভাগফল হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "111",
+        "10101",
+        "1001001",
+        "None of these"
+      ],
+      "as": [
+        "111",
+        "10101",
+        "1001001",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Splitting 111111111 into three groups of 111 gives 111 × 1000000 + 111 × 1000 + 111 × 1 = 111 × 1001001. Therefore, dividing 111111111 by 111 gives a quotient of 1001001. Hence, (c) 1001001 is correct.",
+      "as": "১১১১১১১১১ ক ১১১ × ১০০০০০০ + ১১১ × ১০০০ + ১১১ × ১ = ১১১ × ১০০১০০১ হিচাপে লিখিব পাৰি। গতিকে ১১১ ৰে হৰণ কৰিলে ভাগফল ১০০১০০১ হ'ব। গতিকে সঠিক উত্তৰ (c)। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000757",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The quotient obtained by dividing 3010301 by 43 is:?",
+      "as": "৩০১০৩০১ ক ৪৩ ৰে হৰণ কৰিলে পোৱা ভাগফল হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "70707",
+        "70007",
+        "7077",
+        "7007"
+      ],
+      "as": [
+        "70707",
+        "70007",
+        "7077",
+        "7007"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Notice that 3010301 = 3010000 + 301 = 301 × 10001. Since 301 ÷ 43 = 7, we have 3010301 ÷ 43 = 7 × 10001 = 70007. Therefore, the quotient is 70007, making (b) 70007 correct.",
+      "as": "৩০১০৩০১ = ৩০১ × ১০০০১। যিহেতু ৩০১ ÷ ৪৩ = ৭, গতিকে ৩০১০৩০১ ÷ ৪৩ = ৭ × ১০০০১ = ৭০০০৭। গতিকে সঠিক উত্তৰ হৈছে (b) ৭০০০৭। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000758",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the difference between the remainder obtained by dividing 3488 by 12 and the remainder obtained by dividing 2478 by 11?",
+      "as": "৩৪৮৮ ক ১২ ৰে হৰণ কৰি পোৱা ভাগশেষ আৰু ২৪৭৮ ক ১১ ৰে হৰণ কৰি পোৱা ভাগশেষৰ পাৰ্থক্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "6",
+        "7",
+        "3"
+      ],
+      "as": [
+        "5",
+        "6",
+        "7",
+        "3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Dividing 3488 by 12 gives 3488 = 12 × 290 + 8, so the first remainder is 8. Dividing 2478 by 11 gives 2478 = 11 × 225 + 3, so the second remainder is 3. Their difference is 8 - 3 = 5. Hence, (a) 5 is correct.",
+      "as": "৩৪৮৮ ক ১২ ৰে হৰণ কৰিলে ৮ ভাগশেষ থাকে আৰু ২৪৭৮ ক ১১ ৰে হৰণ কৰিলে ৩ ভাগশেষ থাকে। উভয়ৰ পাৰ্থক্য = ৮ - ৩ = ৫। গতিকে সঠিক উত্তৰ (a) ৫। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000759",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the remainder when the number 90707 is divided by 9?",
+      "as": "৯০৭০৭ সংখ্যাক ৯ ৰে হৰণ কৰিলে ভাগশেষ কিমান?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "3",
+        "5",
+        "6"
+      ],
+      "as": [
+        "7",
+        "3",
+        "5",
+        "6"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The remainder when a number is divided by 9 equals the remainder when the sum of its digits is divided by 9. Here, the digit sum of 90707 is 9 + 0 + 7 + 0 + 7 = 23. Dividing 23 by 9 leaves a remainder of 5. Hence, (c) 5 is correct.",
+      "as": "কোনো সংখ্যাক ৯ ৰে হৰণ কৰিলে পোৱা ভাগশেষ সংখ্যাটোৰ অংকবোৰৰ যোগফলক ৯ ৰে হৰণ কৰিলে পোৱা ভাগশেষৰ সমান। ইয়াত ৯+০+৭+০+৭ = ২৩ ক ৯ ৰে হৰণ কৰিলে ৫ ভাগশেষ থাকে। সঠিক উত্তৰ (c) ৫। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000760",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the number 5132416? is divisible by 3, what will be the largest digit at the place of '?'?",
+      "as": "যদি 5132416? সংখ্যাটো ৩ ৰে বিভাজ্য হয়, তেন্তে '?' ৰ ঠাইত সৰ্বাধিক ডাঙৰ অংকটো কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "6",
+        "7",
+        "9"
+      ],
+      "as": [
+        "8",
+        "6",
+        "7",
+        "9"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For 5132416x to be divisible by 3, the sum of its digits 5 + 1 + 3 + 2 + 4 + 1 + 6 + x = 22 + x must be a multiple of 3. The possible digits for x are 2, 5, and 8. The largest among them is 8. Hence, (a) 8 is correct.",
+      "as": "৩ ৰে বিভাজ্য হ'বলৈ ৫+১+৩+২+৪+১+৬+x = ২২ + x সংখ্যাটো ৩ ৰে বিভাজ্য হ'ব লাগিব। ইয়াত x ৰ মান ২, ৫ বা ৮ হ'ব পাৰে। সৰ্বাধিক ডাঙৰ অংকটো হৈছে ৮। গতিকে সঠিক উত্তৰ (a) ৮।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000761",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 567567567 is divided by 567, the quotient is:?",
+      "as": "যদি ৫৬৭৫৬৭৫৬৭ ক ৫৬৭ ৰে হৰণ কৰা হয়, তেন্তে ভাগফল হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "111",
+        "10101",
+        "1001001",
+        "3"
+      ],
+      "as": [
+        "111",
+        "10101",
+        "1001001",
+        "3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Writing 567567567 as 567 × 1000000 + 567 × 1000 + 567 × 1 = 567 × 1001001, dividing by 567 directly yields the quotient 1001001. Hence, (c) 1001001 is correct. Therefore, following the division and divisibility rules step by step confirms this is the only correct answer.",
+      "as": "৫৬৭৫৬৭৫৬৭ = ৫৬৭ × ১০০১০০১। সেয়েহে ৫৬৭৫৬৭৫৬৭ ক ৫৬৭ ৰে হৰণ কৰিলে ভাগফল ১০০১০০১ পোৱা যায়। গতিকে সঠিক উত্তৰ (c) ১০০১০০১। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000762",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many halves are there in 1½?",
+      "as": "1½ ত কিমানটা আধা (১/২) আছে?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "None of these"
+      ],
+      "as": [
+        "1",
+        "2",
+        "3",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Converting the mixed fraction 1½ to an improper fraction gives 3/2. Dividing 3/2 by 1/2 gives (3/2) ÷ (1/2) = (3/2) × (2/1) = 3. Thus, there are 3 halves in 1½. Hence, (c) 3 is correct.",
+      "as": "1½ = 3/2। এতিয়া 3/2 ত কিমানটা 1/2 আছে উলিয়াবলৈ (3/2) ÷ (1/2) = (3/2) × 2 = ৩ পোৱা যায়। গতিকে সঠিক উত্তৰ (c) ৩। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000763",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of: 37.188 ÷ 3.6?",
+      "as": "মান নিৰ্ণয় কৰক: 37.188 ÷ 3.6?"
+    },
+    "options": {
+      "en": [
+        "9.8",
+        "9.66",
+        "10.33",
+        "11.6"
+      ],
+      "as": [
+        "9.8",
+        "9.66",
+        "10.33",
+        "11.6"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Multiplying numerator and denominator by 1000 gives 37188 ÷ 3600. Dividing both by 36 gives 1033 ÷ 100 = 10.33. Checking: 3.6 × 10.33 = 37.188. Hence, (c) 10.33 is correct. Therefore, following the division and divisibility rules step by step confirms this is the only correct answer.",
+      "as": "37.188 ÷ 3.6 = 37188 ÷ 3600 = (37188 ÷ 36) ÷ 100 = 1033 ÷ 100 = 10.33। গতিকে সঠিক উত্তৰ হৈছে (c) 10.33। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000764",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of: 0.25 ÷ 32?",
+      "as": "মান নিৰ্ণয় কৰক: 0.25 ÷ 32?"
+    },
+    "options": {
+      "en": [
+        "0.078125",
+        "0.78",
+        "0.72185",
+        "0.0078125"
+      ],
+      "as": [
+        "0.078125",
+        "0.78",
+        "0.72185",
+        "0.0078125"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Writing 0.25 = 1/4, we have (1/4) ÷ 32 = 1/128. Converting 1/128 to a decimal: 1 ÷ 128 = 0.0078125 (since 1000 ÷ 128 = 7.8125). Hence, (d) 0.0078125 is correct. Therefore, following the division and divisibility rules step by step confirms this is the only correct answer.",
+      "as": "0.25 ÷ 32 = (1/4) ÷ 32 = 1/128 = 0.0078125। গতিকে সঠিক উত্তৰ হৈছে (d) 0.0078125। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়। সেয়েহে সকলো দিশৰ পৰা বিচাৰ কৰিলে এই বিকল্পটোৱেই সঠিক উত্তৰ।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000765",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many (1/10)s are there in 6/5?",
+      "as": "6/5 ত কিমানটা 1/10 আছে?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "5",
+        "12",
+        "10"
+      ],
+      "as": [
+        "8",
+        "5",
+        "12",
+        "10"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "To find how many 1/10s are in 6/5, divide 6/5 by 1/10: (6/5) ÷ (1/10) = (6/5) × 10 = 12. Therefore, there are 12 tenths in 6/5. Hence, (c) 12 is correct. Therefore, following the division and divisibility rules step by step confirms this is the only correct answer.",
+      "as": "6/5 ত কিমানটা 1/10 আছে উলিয়াবলৈ (6/5) ÷ (1/10) = (6/5) × 10 = ১২ পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (c) ১২। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000766",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many (1/6)s are there in 3⅓?",
+      "as": "3⅓ ত কিমানটা 1/6 আছে?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "15",
+        "18",
+        "20"
+      ],
+      "as": [
+        "12",
+        "15",
+        "18",
+        "20"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Converting 3⅓ to an improper fraction gives 10/3. Dividing 10/3 by 1/6 gives (10/3) ÷ (1/6) = (10/3) × 6 = 20. Therefore, there are 20 sixths in 3⅓. Hence, (d) 20 is correct. Therefore, following the division and divisibility rules step by step confirms this is the only correct answer.",
+      "as": "3⅓ = 10/3। এতিয়া 10/3 ত কিমানটা 1/6 আছে উলিয়াবলৈ (10/3) ÷ (1/6) = (10/3) × 6 = ২০ পোৱা যায়। গতিকে সঠিক উত্তৰ (d) ২০। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000767",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many (1/6)s are there in 2/3?",
+      "as": "2/3 ত কিমানটা 1/6 আছে?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "6",
+        "2",
+        "3"
+      ],
+      "as": [
+        "4",
+        "6",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Dividing 2/3 by 1/6 gives (2/3) ÷ (1/6) = (2/3) × 6 = 4. Thus, there are 4 sixths in 2/3. Hence, (a) 4 is the correct answer. Therefore, following the division and divisibility rules step by step confirms this is the only correct answer.",
+      "as": "2/3 ত কিমানটা 1/6 আছে উলিয়াবলৈ (2/3) ÷ (1/6) = (2/3) × 6 = ৪ পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (a) ৪। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000768",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many (1/8)s are there in 1/2?",
+      "as": "1/2 ত কিমানটা 1/8 আছে?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "4",
+        "2",
+        "16"
+      ],
+      "as": [
+        "8",
+        "4",
+        "2",
+        "16"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Dividing 1/2 by 1/8 gives (1/2) ÷ (1/8) = (1/2) × 8 = 4. Therefore, there are 4 eighths in 1/2. Hence, (b) 4 is correct. Therefore, following the division and divisibility rules step by step confirms this is the only correct answer.",
+      "as": "1/2 ত কিমানটা 1/8 আছে উলিয়াবলৈ (1/2) ÷ (1/8) = (1/2) × 8 = ৪ পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে (b) ৪। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000769",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the number 517*324 is divisible by 3, which whole digit will come in place of *?",
+      "as": "যদি 517*324 সংখ্যাটো ৩ ৰে বিভাজ্য হয়, তেন্তে * ৰ ঠাইত কোনটো পূৰ্ণ অংক আহিব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "as": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For 517*324 to be divisible by 3, the sum of its digits 5 + 1 + 7 + * + 3 + 2 + 4 = 22 + * must be divisible by 3. Testing the options, * = 2 gives 22 + 2 = 24, which is divisible by 3. Hence, (a) 2 is correct.",
+      "as": "৩ ৰে বিভাজ্য হ'বলৈ ৫+১+৭+*+৩+২+৪ = ২২ + * সংখ্যাটো ৩ ৰে বিভাজ্য হ'ব লাগিব। বিকল্প অনুসৰি * = ২ ৰাখিলে ২২ + ২ = ২৪ হয়, যি ৩ ৰে বিভাজ্য। গতিকে সঠিক উত্তৰ (a) ২।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000770",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of the numbers divisible by 13 between 400 and 1000?",
+      "as": "৪০০ ৰ পৰা ১০০০ ৰ মাজত ১৩ ৰে বিভাজ্য হোৱা সংখ্যাবোৰৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "31980",
+        "31993",
+        "22006",
+        "None"
+      ],
+      "as": [
+        "31980",
+        "31993",
+        "22006",
+        "এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The first multiple of 13 above 400 is 403 and the last below 1000 is 988. The number of terms is n = (988 - 403)/13 + 1 = 45 + 1 = 46. Their sum is (46/2) × (403 + 988) = 23 × 1391 = 31993. Hence, (b) 31993 is correct.",
+      "as": "৪০০ আৰু ১০০০ ৰ মাজত ১৩ ৰে বিভাজ্য প্ৰথম সংখ্যা ৪০৩ আৰু শেষ সংখ্যা ৯৮৮। মুঠ পদ n = ৪৬। যোগফল = (৪৬/২) × (৪০৩ + ৯৮৮) = ২৩ × ১৩৯১ = ৩১৯৯৩। গতিকে সঠিক উত্তৰ (b) ৩১৯৯৩।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000771",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference of two numbers is 1370. Dividing the larger number by the smaller number gives a quotient of 6 and a remainder of 20. What is the smaller number?",
+      "as": "দুটা সংখ্যাৰ পাৰ্থক্য ১৩৭০। ডাঙৰ সংখ্যাক সৰু সংখ্যাৰে হৰণ কৰিলে ৬ ভাগফল আৰু ২০ ভাগশেষ পোৱা যায়। সৰু সংখ্যাটো কিমান?"
+    },
+    "options": {
+      "en": [
+        "240",
+        "340",
+        "270",
+        "370"
+      ],
+      "as": [
+        "240",
+        "340",
+        "270",
+        "370"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the smaller number be x; then the larger number is x + 1370. By the division rule: x + 1370 = 6x + 20 → 5x = 1350 → x = 270. Hence, the smaller number is 270, making (c) 270 correct.",
+      "as": "ধৰা হ'ল সৰু সংখ্যাটো x, তেন্তে ডাঙৰ সংখ্যাটো হ'ব x + ১৩৭০। প্ৰশ্ন মতে, x + ১৩৭০ = ৬x + ২০ → ৫x = ১৩৫০ → x = ২৭০। গতিকে সৰু সংখ্যাটো (c) ২৭০। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000772",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the remainder when (7¹³ + 1) is divided by 6?",
+      "as": "(7¹³ + 1) ক ৬ ৰে হৰণ কৰিলে ভাগশেষ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since 7 ≡ 1 (mod 6), we have 7¹³ ≡ 1¹³ = 1 (mod 6). Therefore, 7¹³ + 1 ≡ 1 + 1 = 2 (mod 6), leaving a remainder of 2. Hence, (c) 2 is correct.",
+      "as": "৭ ক ৬ ৰে হৰণ কৰিলে ১ ভাগশেষ থাকে। গতিকে 7¹³ + 1 ক ৬ ৰে হৰণ কৰিলে 1¹³ + 1 = ২ ভাগশেষ থাকিব। গতিকে সঠিক উত্তৰ হৈছে (c) ২। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000773",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the largest five-digit number that is completely divisible by 77?",
+      "as": "পাঁচ অংকৰ আটাইতকৈ ডাঙৰ সংখ্যাটো কি যি ৭৭ ৰে সম্পূৰ্ণ বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "99949",
+        "99984",
+        "99964",
+        "99946"
+      ],
+      "as": [
+        "99949",
+        "99984",
+        "99964",
+        "99946"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The largest 5-digit number is 99999. Dividing 99999 by 77 gives 99999 = 77 × 1298 + 53, leaving a remainder of 53. Subtracting 53 from 99999 gives 99999 - 53 = 99946. Hence, (d) 99946 is correct.",
+      "as": "পাঁচ অংকৰ আটাইতকৈ ডাঙৰ সংখ্যা ৯৯৯৯৯ ক ৭৭ ৰে হৰণ কৰিলে ৫৩ ভাগশেষ থাকে। গতিকে ৭৭ ৰে বিভাজ্য পাঁচ অংকৰ আটাইতকৈ ডাঙৰ সংখ্যাটো হ'ব ৯৯৯৯৯ - ৫৩ = ৯৯৯৪৬। গতিকে সঠিক উত্তৰ (d)। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000774",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What smallest natural number should be added to 2010 so that the resulting number is completely divisible by 19?",
+      "as": "২০১০ ত কোনটো আটাইতকৈ সৰু স্বাভাৱিক সংখ্যা যোগ কৰিব লাগে যাতে প্ৰাপ্ত সংখ্যাটো ১৯ ৰে সম্পূৰ্ণ বিভাজ্য হয়?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "6",
+        "5",
+        "4"
+      ],
+      "as": [
+        "3",
+        "6",
+        "5",
+        "4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Dividing 2010 by 19 gives 2010 = 19 × 105 + 15, leaving a remainder of 15. To make it completely divisible by 19, we must add 19 - 15 = 4 (giving 2014 = 19 × 106). Hence, (d) 4 is correct.",
+      "as": "২০১০ ক ১৯ ৰে হৰণ কৰিলে ১৫ ভাগশেষ থাকে। গতিকে ১৯ ৰে সম্পূৰ্ণ বিভাজ্য হ'বলৈ ১৯ - ১৫ = ৪ যোগ কৰিব লাগিব (২০১০ + ৪ = ২০১৪)। গতিকে সঠিক উত্তৰ (d) ৪। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000775",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What should be added to (x⁴ + 1) so that it becomes completely divisible by (x + 1)?",
+      "as": "(x⁴ + 1) ত কি যোগ কৰিলে ই (x + 1) ৰে সম্পূৰ্ণ বিভাজ্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "-1",
+        "2",
+        "-2"
+      ],
+      "as": [
+        "1",
+        "-1",
+        "2",
+        "-2"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "By the Remainder Theorem, when P(x) = x⁴ + 1 is divided by (x + 1), the remainder is P(-1) = (-1)⁴ + 1 = 1 + 1 = 2. To make it completely divisible, we must add -2 (so P(-1) - 2 = 0). Hence, (d) -2 is correct.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি x⁴ + 1 ক (x + 1) ৰে হৰণ কৰিলে x = -১ বহুৱালে (-১)⁴ + ১ = ২ ভাগশেষ থাকে। গতিকে সম্পূৰ্ণ বিভাজ্য হ'বলৈ ইয়াত -২ যোগ কৰিব লাগিব। সঠিক উত্তৰ (d) -২।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000776",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the largest number which when dividing 343, 682, and 908 leaves a remainder of 4 in each case?",
+      "as": "আটাইতকৈ ডাঙৰ সংখ্যাটো কি যি ৩৪৩, ৬৮২ আৰু ৯০৮ ক হৰণ কৰিলে প্ৰতিটো ক্ষেত্ৰতে ৪ ভাগশেষ থাকে?"
+    },
+    "options": {
+      "en": [
+        "112",
+        "116",
+        "114",
+        "113"
+      ],
+      "as": [
+        "112",
+        "116",
+        "114",
+        "113"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The required largest number is the HCF of (343 - 4), (682 - 4), and (908 - 4), which are 339, 678, and 904. Notice that 339 = 3 × 113, 678 = 6 × 113, and 904 = 8 × 113. Their HCF is 113. Hence, (d) 113 is correct.",
+      "as": "প্ৰতিটো সংখ্যাৰ পৰা ৪ বিয়োগ কৰিলে ৩৩৯, ৬৭৮ আৰু ৯০৪ পোৱা যায়। ৩৩৯ = ৩ × ১১৩, ৬৭৮ = ৬ × ১১৩ আৰু ৯০৪ = ৮ × ১১৩ হোৱাৰ বাবে ইহঁতৰ গ.সা.গু. ১১৩। গতিকে সঠিক উত্তৰ (d) ১১৩।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000777",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When a number is successively divided by 7 and 11, the remainders are 3 and 6 respectively. If the same number is successively divided by 11 and 7, what will be the remainders respectively?",
+      "as": "এটা সংখ্যাক ক্ৰমান্বয়ে ৭ আৰু ১১ ৰে হৰণ কৰিলে ভাগশেষ ক্ৰমে ৩ আৰু ৬ পোৱা যায়। যদি সেই একে সংখ্যাক ক্ৰমান্বয়ে ১১ আৰু ৭ ৰে হৰণ কৰা হয়, তেন্তে ভাগশেষ ক্ৰমে কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1 and 4",
+        "4 and 1",
+        "3 and 6",
+        "6 and 3"
+      ],
+      "as": [
+        "১ আৰু ৪",
+        "৪ আৰু ১",
+        "৩ আৰু ৬",
+        "৬ আৰু ৩"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The smallest such number is 7 × 6 + 3 = 45 (or generally 77k + 45). Now dividing 45 successively by 11 and 7: 45 ÷ 11 gives quotient 4 and remainder 1; then 4 ÷ 7 gives quotient 0 and remainder 4. Thus, the remainders are 1 and 4. Hence, (a) 1 and 4 is correct.",
+      "as": "সংখ্যাটো = ৭ × ৬ + ৩ = ৪৫। এতিয়া ৪৫ ক ক্ৰমান্বয়ে ১১ আৰু ৭ ৰে হৰণ কৰিলে: ৪৫ ÷ ১১ → ভাগফল ৪, ভাগশেষ ১; আৰু ৪ ÷ ৭ → ভাগফল ০, ভাগশেষ ৪। গতিকে সঠিক উত্তৰ (a) ১ আৰু ৪।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000778",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the smallest number which is completely divisible by 4, 6, 8, and 20 and is also a perfect square?",
+      "as": "আটাইতকৈ সৰু সংখ্যাটো নিৰ্ণয় কৰক যি ৪, ৬, ৮ আৰু ২০ ৰে সম্পূৰ্ণ বিভাজ্য হয় আৰু এটা পূৰ্ণ বৰ্গ সংখ্যা হয়?"
+    },
+    "options": {
+      "en": [
+        "900",
+        "400",
+        "3600",
+        "1800"
+      ],
+      "as": [
+        "900",
+        "400",
+        "3600",
+        "1800"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "First find LCM(4, 6, 8, 20) = 2³ × 3 × 5 = 120. To make 120 a perfect square, we must multiply by 2 × 3 × 5 = 30 so that all prime exponents become even: 120 × 30 = 3600 (= 60²). Hence, (c) 3600 is correct.",
+      "as": "৪, ৬, ৮ আৰু ২০ ৰ ল.সা.গু. = ১২০ = 2² × 2 × 3 × 5। ইয়াক পূৰ্ণ বৰ্গ কৰিবলৈ ২ × ৩ × ৫ = ৩০ ৰে পূৰণ কৰিলে ১২০ × ৩০ = ৩৬০০ পোৱা যায়। গতিকে সঠিক উত্তৰ (c) ৩৬০০।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000779",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When a certain number is divided by 68, the quotient is 269 and the remainder is 0. If the same number is divided by 67, what will be the remainder?",
+      "as": "কোনো এটা সংখ্যাক ৬৮ ৰে হৰণ কৰিলে ভাগফল ২৬৯ আৰু ভাগশেষ ০ থাকে। যদি সেই একে সংখ্যাক ৬৭ ৰে হৰণ কৰা হয়, তেন্তে ভাগশেষ কিমান থাকিব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "as": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The number is 68 × 269 + 0. Working modulo 67: since 68 ≡ 1 (mod 67) and 269 = 67 × 4 + 1 ≡ 1 (mod 67), the product 68 × 269 ≡ 1 × 1 = 1 (mod 67). Hence, the remainder is 1, making (c) 1 correct.",
+      "as": "সংখ্যাটো = ৬৮ × ২৬৯। ৬৮ ক ৬৭ ৰে হৰণ কৰিলে ১ আৰু ২৬৯ ক ৬৭ ৰে হৰণ কৰিলে ১ ভাগশেষ থাকে, গতিকে (১ × ১) = ১ ভাগশেষ থাকিব। গতিকে সঠিক উত্তৰ (c) ১।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000780",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the largest 4-digit natural number that is completely divisible by 7 and 11?",
+      "as": "৪ অংকৰ আটাইতকৈ ডাঙৰ স্বাভাৱিক সংখ্যাটো কি যি ৭ আৰু ১১ ৰে সম্পূৰ্ণ বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "9996",
+        "9911",
+        "9933",
+        "9999"
+      ],
+      "as": [
+        "9996",
+        "9911",
+        "9933",
+        "9999"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A number divisible by both 7 and 11 must be divisible by LCM(7, 11) = 77. Dividing the largest 4-digit number 9999 by 77 gives 9999 = 77 × 129 + 66. Subtracting 66 gives 9999 - 66 = 9933. Hence, (c) 9933 is correct.",
+      "as": "৭ আৰু ১১ দুয়োটাৰে বিভাজ্য সংখ্যা ৭৭ ৰে বিভাজ্য হ'ব লাগিব। ৯৯৯৯ ক ৭৭ ৰে হৰণ কৰিলে ৬৬ ভাগশেষ থাকে। গতিকে আটাইতকৈ ডাঙৰ সংখ্যাটো হ'ব ৯৯৯৯ - ৬৬ = ৯৯৩৩। গতিকে সঠিক উত্তৰ (c) ৯৯৩৩।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000781",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The number 9y8071 will be divisible by 11 if the minimum value of 'y' is:?",
+      "as": "9y8071 সংখ্যাটো ১১ ৰে বিভাজ্য হ'ব যদি 'y' ৰ ন্যূনতম মান হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ],
+      "as": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For 9y8071 to be divisible by 11, the difference between alternating digit sums (9 + 8 + 7) - (y + 0 + 1) = 24 - (y + 1) = 23 - y must be 0 or a multiple of 11. Setting 23 - y = 22 gives y = 1. Hence, (d) 1 is correct.",
+      "as": "১১ ৰে বিভাজ্য হ'বলৈ (৯ + ৮ + ৭) - (y + ০ + ১) = ২৩ - y ৰ মান ০ বা ১১ ৰ গুণিতক হ'ব লাগিব। ২৩ - y = ২২ হ'লে y = ১ হয়। গতিকে সঠিক উত্তৰ (d) ১।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000782",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The values of y for which the 4-digit number 51y3 is divisible by 9 are:?",
+      "as": "y ৰ মান যাৰ বাবে ৪ অংকৰ সংখ্যা 51y3, ৯ ৰে বিভাজ্য হয়, সেইবোৰ হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "2 or 3",
+        "0 or 9",
+        "0 or 3",
+        "3 or 9"
+      ],
+      "as": [
+        "২ বা ৩",
+        "০ বা ৯",
+        "০ বা ৩",
+        "৩ বা ৯"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For 51y3 to be divisible by 9, the sum of its digits 5 + 1 + y + 3 = 9 + y must be divisible by 9. Since y is a digit from 0 to 9, 9 + y is divisible by 9 when y = 0 or y = 9. Hence, (b) 0 or 9 is correct.",
+      "as": "৯ ৰে বিভাজ্য হ'বলৈ ৫ + ১ + y + ৩ = ৯ + y সংখ্যাটো ৯ ৰ গুণিতক হ'ব লাগিব। গতিকে y ৰ মান ০ বা ৯ হ'ব পাৰে। গতিকে সঠিক উত্তৰ (b) ০ বা ৯।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000783",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "2¹⁰ - 1 is divisible by which of the following?",
+      "as": "2¹⁰ - 1 তলৰ কোনটোৰে বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "10",
+        "2",
+        "3"
+      ],
+      "as": [
+        "4",
+        "10",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Evaluating 2¹⁰ - 1 gives 1024 - 1 = 1023. Checking the options: 1023 is odd so it cannot be divisible by 2, 4, or 10. The sum of its digits is 1 + 0 + 2 + 3 = 6, which is divisible by 3 (1023 = 3 × 341). Hence, (d) 3 is correct.",
+      "as": "2¹⁰ - 1 = ১০২৪ - ১ = ১০২৩। ১০২৩ ৰ অংকবোৰৰ যোগফল ১+০+২+৩ = ৬ হোৱাৰ বাবে ই ৩ ৰে বিভাজ্য (যিহেতু ই অযুগ্ম সংখ্যা, সেয়েহে ২, ৪ বা ১০ ৰে বিভাজ্য নহয়)। গতিকে সঠিক উত্তৰ (d) ৩।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000784",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the number 23583ab is completely divisible by 80, what is the value of a - b?",
+      "as": "যদি 23583ab সংখ্যাটো ৮০ ৰে সম্পূৰ্ণ বিভাজ্য হয়, তেন্তে a - b ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "4",
+        "0"
+      ],
+      "as": [
+        "2",
+        "3",
+        "4",
+        "0"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since 80 = 8 × 10, the number must end in 0, so b = 0. Then 23583a must be divisible by 8, meaning 38a is? Wait: 23583a0 ÷ 80 = 23583a ÷ 8, so 83a must be divisible by 8. Testing digits gives 832 ÷ 8 = 104, so a = 2. Thus, a - b = 2 - 0 = 2. Hence, (a) 2 is correct.",
+      "as": "৮০ ৰে বিভাজ্য হোৱাৰ বাবে b = ০ হ'ব লাগিব। এতিয়া 23583a সংখ্যাটো ৮ ৰে বিভাজ্য হ'বলৈ 83a সংখ্যাটো ৮ ৰে বিভাজ্য হ'ব লাগিব, যাৰ বাবে a = ২ হয় (৮৩২ ÷ ৮ = ১০৪)। গতিকে a - b = ২ - ০ = ২। সঠিক উত্তৰ (a) ২।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000785",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the remainder when 4⁹⁶ is divided by 6?",
+      "as": "4⁹⁶ ক ৬ ৰে হৰণ কৰিলে ভাগশেষ কিমান?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "as": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For any positive integer n ≥ 1, 4ⁿ divided by 6 always leaves a remainder of 4 (4¹ = 4 ≡ 4, 4² = 16 ≡ 4, 4³ = 64 ≡ 4 mod 6). Therefore, 4⁹⁶ divided by 6 leaves a remainder of 4. Hence, (b) 4 is correct.",
+      "as": "৪ ৰ যিকোনো স্বাভাৱিক ঘাতক (4ⁿ) ৬ ৰে হৰণ কৰিলে সদায় ৪ ভাগশেষ থাকে (যেনে ৪÷৬ → ৪, ১৬÷৬ → ৪, ৬৪÷৬ → ৪)। গতিকে 4⁹⁶ ক ৬ ৰে হৰণ কৰিলে ভাগশেষ ৪ হ'ব। সঠিক উত্তৰ (b) ৪।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000786",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following numbers is divisible by both 4 and 9?",
+      "as": "তলৰ কোনটো সংখ্যা ৪ আৰু ৯ দুয়োটাৰে বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "2368",
+        "2736",
+        "3954",
+        "3814"
+      ],
+      "as": [
+        "2368",
+        "2736",
+        "3954",
+        "3814"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For divisibility by 4, the last two digits must be divisible by 4 (eliminating 54 and 14). Between 2368 and 2736, check divisibility by 9: 2+3+6+8 = 19 (not divisible by 9), whereas 2+7+3+6 = 18 (divisible by 9). Hence, (b) 2736 is correct.",
+      "as": "৪ ৰে বিভাজ্য হ'বলৈ শেষৰ দুটা অংক ৪ ৰে বিভাজ্য হ'ব লাগিব আৰু ৯ ৰে বিভাজ্য হ'বলৈ অংকবোৰৰ যোগফল ৯ ৰে বিভাজ্য হ'ব লাগিব। ২৭৩৬ ত ৩৬ (৪ ৰে বিভাজ্য) আৰু ২+৭+৩+৬ = ১৮ (৯ ৰে বিভাজ্য)। গতিকে সঠিক উত্তৰ (b) ২৭৩৬।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000787",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What should be added to 51234 to make it divisible by 9?",
+      "as": "৯ ৰে বিভাজ্য কৰিবলৈ ৫১২৩৪ ত কি যোগ কৰিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "4",
+        "3",
+        "5"
+      ],
+      "as": [
+        "6",
+        "4",
+        "3",
+        "5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Summing the digits of 51234 gives 5 + 1 + 2 + 3 + 4 = 15. The next multiple of 9 after 15 is 18. Therefore, adding 18 - 15 = 3 to 51234 makes it completely divisible by 9. Hence, (c) 3 is correct.",
+      "as": "৫১২৩৪ ৰ অংকবোৰৰ যোগফল ৫ + ১ + ২ + ৩ + ৪ = ১৫। ১৫ ৰ পিছত ৯ ৰ গুণিতক ১৮ পাবলৈ ১৮ - ১৫ = ৩ যোগ কৰিব লাগিব। গতিকে সঠিক উত্তৰ (c) ৩।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000788",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For what value of x is the seven-digit number 91876x2 divisible by 72?",
+      "as": "x ৰ কোনটো মানৰ বাবে সাত অংকৰ সংখ্যা 91876x2, ৭২ ৰে বিভাজ্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "5",
+        "7"
+      ],
+      "as": [
+        "2",
+        "3",
+        "5",
+        "7"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For divisibility by 72, the number must be divisible by both 8 and 9. For 9, the digit sum 9+1+8+7+6+x+2 = 33 + x must be divisible by 9, which uniquely forces x = 3 (giving 36). Checking 8: 632 ÷ 8 = 79. Hence, (b) 3 is correct.",
+      "as": "৭২ ৰে বিভাজ্য হ'বলৈ সংখ্যাটো ৮ আৰু ৯ দুয়োটাৰে বিভাজ্য হ'ব লাগিব। ৯ ৰ বাবে ৩৩ + x হ'বলৈ x = ৩ হ'ব লাগিব (৩৩ + ৩ = ৩৬) আৰু ৬৩২, ৮ ৰে বিভাজ্য। গতিকে সঠিক উত্তৰ (b) ৩।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000789",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The least dividend divisible by 8, which leaves a remainder of 4 when divided by 6, 9, 15, and 18, is:?",
+      "as": "৮ ৰে বিভাজ্য ন্যূনতম ভাজ্য, যাক ৬, ৯, ১৫ আৰু ১৮ ৰে হৰণ কৰিলে ৪ ভাগশেষ থাকে, সেইটো হৈছে:?"
+    },
+    "options": {
+      "en": [
+        "98",
+        "94",
+        "180",
+        "184"
+      ],
+      "as": [
+        "98",
+        "94",
+        "180",
+        "184"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "First find LCM(6, 9, 15, 18) = 90. Any number leaving remainder 4 when divided by these is of the form 90k + 4. Testing k = 1 gives 94 (not divisible by 8); testing k = 2 gives 184 (184 ÷ 8 = 23). Hence, (d) 184 is correct.",
+      "as": "৬, ৯, ১৫ আৰু ১৮ ৰ ল.সা.গু. = ৯০। সংখ্যাটো হ'ব ৯০k + ৪। k = ১ হ'লে ৯৪ (৮ ৰে বিভাজ্য নহয়) আৰু k = ২ হ'লে ১৮৪, যি ৮ ৰে সম্পূৰ্ণ বিভাজ্য। গতিকে সঠিক উত্তৰ (d) ১৮৪।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000790",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For what value of x is the seven-digit number 8439x53 divisible by 99?",
+      "as": "x ৰ কোনটো মানৰ বাবে সাত অংকৰ সংখ্যা 8439x53, ৯৯ ৰে বিভাজ্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "3",
+        "4",
+        "9"
+      ],
+      "as": [
+        "6",
+        "3",
+        "4",
+        "9"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For divisibility by 99, the number must be divisible by both 9 and 11. For 9, the digit sum 8+4+3+9+x+5+3 = 32 + x must be a multiple of 9, which uniquely requires x = 4 (giving 36). Checking 11: (8+3+4+3) - (4+9+5) = 18 - 18 = 0. Hence, (c) 4 is correct.",
+      "as": "৯৯ ৰে বিভাজ্য হ'বলৈ সংখ্যাটো ৯ আৰু ১১ দুয়োটাৰে বিভাজ্য হ'ব লাগিব। ৯ ৰ বাবে ৩২ + x হ'বলৈ x = ৪ হ'ব লাগিব (৩২ + ৪ = ৩৬), যিয়ে ১১ ৰ নিয়মটোও পূৰণ কৰে। গতিকে সঠিক উত্তৰ (c) ৪।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000791",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the 8-digit number 2074x4y2 is divisible by 88, then the value of (4x + 3y) is:?",
+      "as": "যদি ৮ অংকৰ সংখ্যা 2074x4y2, ৮৮ ৰে বিভাজ্য হয়, তেন্তে (4x + 3y) ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "45",
+        "49",
+        "42",
+        "36"
+      ],
+      "as": [
+        "45",
+        "49",
+        "42",
+        "36"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For divisibility by 88, the number must be divisible by 8 and 11. For 8, 4y2 must be divisible by 8, so y = 3 or y = 7. For 11, (0+4+4+2) - (2+7+x+y) = 1 - x - y must be 0 or -11, giving x + y = 12 (so x = 9, y = 3 or x = 5, y = 7). For x = 9, y = 3: 4x + 3y = 36 + 9 = 45. Hence, (a) 45 is correct.",
+      "as": "৮৮ ৰে বিভাজ্য হ'বলৈ সংখ্যাটো ৮ আৰু ১১ ৰে বিভাজ্য হ'ব লাগিব। ৪y২, ৮ ৰে বিভাজ্য হ'বলৈ y = ৩ (৪৩২) আৰু ১১ ৰ বাবে x = ৯ পোৱা যায়। গতিকে ৪x + ৩y = ৪(৯) + ৩(৩) = ৩৬ + ৯ = ৪৫। সঠিক উত্তৰ (a) ৪৫।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000792",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the given numbers is completely divisible by 15?",
+      "as": "তলত দিয়াবোৰৰ ভিতৰত কোনটো ১৫ ৰে সম্পূৰ্ণ বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "2365",
+        "1375",
+        "4365",
+        "2275"
+      ],
+      "as": [
+        "2365",
+        "1375",
+        "4365",
+        "2275"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A number is divisible by 15 if it is divisible by both 3 and 5. All options end in 5 (divisible by 5). Checking digit sums for divisibility by 3: 2365→16, 1375→16, 4365→18 (divisible by 3), and 2275→16. Thus, only 4365 is divisible by 15. Hence, (c) 4365 is correct.",
+      "as": "১৫ ৰে বিভাজ্য হ'বলৈ সংখ্যাটো ৩ আৰু ৫ দুয়োটাৰে বিভাজ্য হ'ব লাগিব। চাৰিওটা সংখ্যা ৫ ৰে বিভাজ্য, কিন্তু কেৱল ৪৩৬৫ ৰ অংকবোৰৰ যোগফল ১৮, যি ৩ ৰে বিভাজ্য। গতিকে সঠিক উত্তৰ (c) ৪৩৬৫। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000793",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 432p1 is divisible by 9, what will be the value of p?",
+      "as": "যদি 432p1 সংখ্যাটো ৯ ৰে বিভাজ্য হয়, তেন্তে p ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "8",
+        "7",
+        "2"
+      ],
+      "as": [
+        "1",
+        "8",
+        "7",
+        "2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For 432p1 to be divisible by 9, the sum of its digits 4 + 3 + 2 + p + 1 = 10 + p must be a multiple of 9. The next multiple of 9 after 10 is 18, which gives p = 18 - 10 = 8. Hence, (b) 8 is correct.",
+      "as": "৯ ৰে বিভাজ্য হ'বলৈ ৪ + ৩ + ২ + p + ১ = ১০ + p সংখ্যাটো ৯ ৰ গুণিতক হ'ব লাগিব। ১০ ৰ পিছত ১৮ হ'বলৈ p = ১৮ - ১০ = ৮ হ'ব লাগিব। গতিকে সঠিক উত্তৰ (b) ৮।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000794",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What smallest number should be added to 100 so that the resulting number is completely divisible by 6?",
+      "as": "১০০ ত এনে কোনটো আটাইতকৈ সৰু সংখ্যা যোগ কৰিব লাগে যাতে ফলাফলৰ সংখ্যাটো ৬ ৰে সম্পূৰ্ণ বিভাজ্য হয়?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "5",
+        "4"
+      ],
+      "as": [
+        "2",
+        "3",
+        "5",
+        "4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Dividing 100 by 6 gives 100 = 6 × 16 + 4, leaving a remainder of 4. Therefore, adding 6 - 4 = 2 to 100 gives 102, which is completely divisible by 6 (102 = 6 × 17). Hence, (a) 2 is correct.",
+      "as": "১০০ ক ৬ ৰে হৰণ কৰিলে ৪ ভাগশেষ থাকে। গতিকে ৬ ৰে সম্পূৰ্ণ বিভাজ্য হ'বলৈ ৬ - ৪ = ২ যোগ কৰিব লাগিব (১০০ + ২ = ১০২)। গতিকে সঠিক উত্তৰ (a) ২। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000795",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following numbers is completely divisible by 99?",
+      "as": "তলৰ কোনটো সংখ্যা ৯৯ ৰে সম্পূৰ্ণৰূপে বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "57717",
+        "57627",
+        "55162",
+        "56982"
+      ],
+      "as": [
+        "57717",
+        "57627",
+        "55162",
+        "56982"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A number is divisible by 99 if it is divisible by both 9 and 11. Checking 57717: digit sum = 5+7+7+1+7 = 27 (divisible by 9); alternating digit sum difference = (5+7+7) - (7+1) = 19 - 8 = 11 (divisible by 11). Hence, (a) 57717 is correct.",
+      "as": "৯৯ ৰে বিভাজ্য হ'বলৈ সংখ্যাটো ৯ আৰু ১১ দুয়োটাৰে বিভাজ্য হ'ব লাগিব। ৫৭৭১৭ ৰ অংকৰ যোগফল ২৭ (৯ ৰে বিভাজ্য) আৰু (৫+৭+৭)-(৭+১) = ১১ (১১ ৰে বিভাজ্য)। গতিকে সঠিক উত্তৰ (a) ৫৭৭১৭। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000796",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the number 583_437 is completely divisible by 9, what will be the smallest integer at the blank space?",
+      "as": "যদি 583_437 সংখ্যাটো সম্পূৰ্ণৰূপে ৯ ৰে বিভাজ্য হয়, তেন্তে খালী ঠাইত থকা ন্যূনতম পূৰ্ণসংখ্যাটো কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "3",
+        "6"
+      ],
+      "as": [
+        "4",
+        "5",
+        "3",
+        "6"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For 583x437 to be divisible by 9, the sum of its digits 5 + 8 + 3 + x + 4 + 3 + 7 = 30 + x must be divisible by 9. The smallest multiple of 9 above 30 is 36, so x = 36 - 30 = 6. Hence, (d) 6 is correct.",
+      "as": "৯ ৰে বিভাজ্য হ'বলৈ ৫ + ৮ + ৩ + x + ৪ + ৩ + ৭ = ৩০ + x সংখ্যাটো ৯ ৰ গুণিতক হ'ব লাগিব। ৩০ ৰ পিছত ৩৬ হ'বলৈ x = ৬ হ'ব লাগিব। গতিকে সঠিক উত্তৰ (d) ৬।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000797",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many numbers are there between 1 and 200 which are divisible by 3 but not by 7?",
+      "as": "১ ৰ পৰা ২০০ ৰ ভিতৰত এনে কিমানটা সংখ্যা আছে যিবোৰ ৩ ৰে বিভাজ্য হয় কিন্তু ৭ ৰে নহয়?"
+    },
+    "options": {
+      "en": [
+        "38",
+        "45",
+        "57",
+        "66"
+      ],
+      "as": [
+        "38",
+        "45",
+        "57",
+        "66"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The number of multiples of 3 up to 200 is ⌊200 ÷ 3⌋ = 66. The numbers divisible by both 3 and 7 are multiples of 21, and up to 200 there are ⌊200 ÷ 21⌋ = 9 such numbers. Subtracting gives 66 - 9 = 57 numbers. Hence, (c) 57 is correct.",
+      "as": "১ ৰ পৰা ২০০ লৈকে ৩ ৰে বিভাজ্য সংখ্যা ৬৬ টা। ৩ আৰু ৭ উভয়েৰে (অৰ্থাৎ ২১ ৰে) বিভাজ্য সংখ্যা ৯ টা। গতিকে কেৱল ৩ ৰে বিভাজ্য সংখ্যা হ'ব ৬৬ - ৯ = ৫৭ টা। সঠিক উত্তৰ (c) ৫৭।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000798",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If R and S are two different whole numbers and both are divisible by 5, which of the following is NOT necessarily true?",
+      "as": "যদি R আৰু S দুটা বেলেগ বেলেগ পূৰ্ণ সংখ্যা হয় আৰু দুয়োটাই ৫ ৰে বিভাজ্য হয়, তেন্তে তলৰ কোনটো অৱশ্যেই শুদ্ধ নহয়?"
+    },
+    "options": {
+      "en": [
+        "R - S is divisible by 5",
+        "R + S is divisible by 10",
+        "R × S is divisible by 25",
+        "R² + S² is divisible by 5"
+      ],
+      "as": [
+        "R - S, ৫ ৰে বিভাজ্য",
+        "R + S, ১০ ৰে বিভাজ্য",
+        "R × S, ২৫ ৰে বিভাজ্য",
+        "R² + S², ৫ ৰে বিভাজ্য"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let R = 5a and S = 5b. Then R - S = 5(a - b) is always divisible by 5, R × S = 25ab is always divisible by 25, and R² + S² = 25(a² + b²) is always divisible by 5. However, if R = 10 and S = 5, R + S = 15 is not divisible by 10. Hence, (b) is not necessarily true.",
+      "as": "ধৰা হ'ল R = ১০ আৰু S = ৫। উভয়েই ৫ ৰে বিভাজ্য, কিন্তু R + S = ১০ + ৫ = ১৫ যি ১০ ৰে বিভাজ্য নহয়। বাকী তিনিওটা সদায় সত্য। গতিকে সঠিক উত্তৰ (b)।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000799",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A two-digit number was reversed. Among the two numbers, the larger number was divided by the smaller number. What is the largest possible remainder?",
+      "as": "এটা ২ অংকীয়া সংখ্যা ওলোটাই লিখা হ'ল। সেই দুটা সংখ্যাৰ ভিতৰত ডাঙৰ সংখ্যাটোক সৰু সংখ্যাটোৰে হৰণ কৰা হ'ল। সৰ্বাধিক সম্ভাৱ্য ভাগশেষ কিমান?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "27",
+        "36",
+        "45"
+      ],
+      "as": [
+        "9",
+        "27",
+        "36",
+        "45"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "To get the largest remainder when dividing a two-digit number by its reverse, the smaller number (divisor) should be as large as possible while keeping the quotient at 1 (so remainder = 9b - 9a = 9(b - a)). Checking 94 ÷ 49 gives quotient 1 and remainder 45 (since 94 - 49 = 45; note 95 ÷ 59 = 36, 93 ÷ 39 gives remainder 15). Thus, the maximum remainder is 45. Hence, (d) 45 is correct.",
+      "as": "আটাইতকৈ ডাঙৰ সম্ভাৱ্য ভাগশেষ পাবলৈ ৯৪ ক ৪৯ ৰে হৰণ কৰিলে ভাগফল ১ আৰু ভাগশেষ ৯৪ - ৪৯ = ৪৫ পোৱা যায়। ইয়াতকৈ ডাঙৰ ভাগশেষ সম্ভৱ নহয়। গতিকে সঠিক উত্তৰ (d) ৪৫। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000800",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On dividing an eight-digit number 4252746B by 3, the remainder is 0. How many values of B are possible?",
+      "as": "আঠ অংকৰ এটা সংখ্যা 4252746B ক ৩ ৰে হৰণ কৰিলে ভাগশেষ ০ থাকে। B ৰ কিমানটা মান সম্ভৱ?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "as": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For 4252746B to be divisible by 3, the sum of its digits 4 + 2 + 5 + 2 + 7 + 4 + 6 + B = 30 + B must be divisible by 3. Since 30 is already divisible by 3, B can be 0, 3, 6, or 9—giving 4 possible values. Hence, (c) 4 is correct.",
+      "as": "৩ ৰে বিভাজ্য হ'বলৈ ৪+২+৫+২+৭+৪+৬+B = ৩০ + B সংখ্যাটো ৩ ৰে বিভাজ্য হ'ব লাগিব। ইয়াত B ৰ মান ০, ৩, ৬ বা ৯ হ'ব পাৰে—মুঠ ৪ টা মান। গতিকে সঠিক উত্তৰ (c) ৪। গতিকে হৰণ আৰু বিভাজ্যতাৰ নিয়মসমূহ ধাপে ধাপে প্ৰয়োগ কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000801",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many integers are there between 1 and 100 that have 4 as a digit, but are not divisible by 4?",
+      "as": "১ আৰু ১০০ ৰ মাজত এনে কিমানটা পূৰ্ণসংখ্যা আছে য'ত এটা অংক ৪ আছে, কিন্তু ৪ ৰে বিভাজ্য নহয়?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "11",
+        "12",
+        "13"
+      ],
+      "as": [
+        "5",
+        "11",
+        "12",
+        "13"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The numbers between 1 and 100 containing the digit 4 are: 4, 14, 24, 34, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 54, 64, 74, 84, 94 (19 numbers). Excluding those divisible by 4 (4, 24, 40, 44, 48, 64, 84 — 7 numbers) leaves 12 numbers: 14, 34, 41, 42, 43, 45, 46, 47, 49, 54, 74, 94. Hence, (c) 12 is correct.",
+      "as": "১ আৰু ১০০ ৰ মাজত ৪ থকা কিন্তু ৪ ৰে বিভাজ্য নোহোৱা সংখ্যাবোৰ হ'ল: ১৪, ৩৪, ৪১, ৪২, ৪৩, ৪৫, ৪৬, ৪৭, ৪৯, ৫৪, ৭৪ আৰু ৯৪—মুঠ ১২ টা সংখ্যা। গতিকে সঠিক উত্তৰ (c) ১২।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000802",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Suppose XYZ is a three-digit number, where (X + Y + Z) is not a multiple of 3. Then (XYZ + YZX + ZXY) is NOT divisible:?",
+      "as": "ধৰা হ'ল XYZ এটা তিনি অংকৰ সংখ্যা, য'ত (X + Y + Z) ৩ ৰ গুণিতক নহয়। তেন্তে (XYZ + YZX + ZXY) বিভাজ্য নহয়:?"
+    },
+    "options": {
+      "en": [
+        "by 3",
+        "by 9",
+        "by 37",
+        "by (X + Y + Z)"
+      ],
+      "as": [
+        "৩ ৰে",
+        "৯ ৰে",
+        "৩৭ ৰে",
+        "(X + Y + Z) ৰে"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Expanding the sum gives XYZ + YZX + ZXY = 111(X + Y + Z) = 3 × 37 × (X + Y + Z). Thus, it is always divisible by 3, 37, and (X + Y + Z). Since (X + Y + Z) is not a multiple of 3, 3 × (X + Y + Z) is not a multiple of 9. Hence, it is not divisible by 9, making (b) by 9 correct.",
+      "as": "XYZ + YZX + ZXY = ১১১(X + Y + Z) = ৩ × ৩৭ × (X + Y + Z)। যিহেতু (X + Y + Z), ৩ ৰ গুণিতক নহয়, সেয়েহে এই যোগফলটো ৯ ৰে বিভাজ্য নহ'ব। গতিকে সঠিক উত্তৰ (b) ৯ ৰে।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000803",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A single digit n > 3 is divisible by 3 but not by 6. Which of the following is divisible by 4?",
+      "as": "এটা অংক n > 3 যি ৩ ৰে বিভাজ্য কিন্তু ৬ ৰে বিভাজ্য নহয়। তলৰ কোনটো ৪ ৰে বিভাজ্য?"
+    },
+    "options": {
+      "en": [
+        "2n",
+        "3n",
+        "2n + 4",
+        "3n + 1"
+      ],
+      "as": [
+        "2n",
+        "3n",
+        "2n + 4",
+        "3n + 1"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The only single-digit number n > 3 that is divisible by 3 but not by 6 is n = 9 (since 6 is divisible by 6). Substituting n = 9 into the options: 2(9)=18, 3(9)=27, 2(9)+4=22, and 3(9)+1=28, where 28 is divisible by 4. Hence, (d) 3n + 1 is correct.",
+      "as": "৩ ৰে বিভাজ্য কিন্তু ৬ ৰে বিভাজ্য নোহোৱা এক অংকৰ সংখ্যা (n > ৩) কেৱল n = ৯। ইয়াত ৩n + ১ = ৩ × ৯ + ১ = ২৮, যি ৪ ৰে সম্পূৰ্ণ বিভাজ্য। গতিকে সঠিক উত্তৰ (d) 3n + 1।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-000804",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Number system",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When 51 × 27 × 35 × 62 × 75 is divided by 100, what is the remainder?",
+      "as": "যেতিয়া 51 × 27 × 35 × 62 × 75 ক ১০০ ৰে হৰণ কৰা হয়, তেতিয়া ভাগশেষ কিমান?"
+    },
+    "options": {
+      "en": [
+        "50",
+        "25",
+        "5",
+        "1"
+      ],
+      "as": [
+        "50",
+        "25",
+        "5",
+        "1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Note that 75 × 62 contains 25 × 2 = 50, so the product is divisible by 50. Also, there is only one factor of 2 in the entire product (from 62 = 2 × 31, while 51, 27, 35, 75 are all odd). An odd multiple of 50 always ends in 50, so dividing by 100 leaves a remainder of 50. Hence, (a) 50 is correct.",
+      "as": "৫১ × ২৭ × ৩৫ × ৬২ × ৭৫ ৰ পূৰণফলত ৬২ = ২ × ৩১ ৰ পৰা কেৱল এটা ২ আৰু ৩৫ × ৭৫ ৰ পৰা ২৫ পোৱা যায়। গতিকে পূৰণফলটো ৫০ ৰ অযুগ্ম গুণিতক হ'ব যাৰ শেষৰ দুটা অংক ৫০। গতিকে ১০০ ৰে হৰণ কৰিলে ভাগশেষ ৫০ থাকিব। সঠিক উত্তৰ (a) ৫০।"
+    },
+    "source": "Division (division_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

@@ -42131,5 +42131,347 @@
     },
     "source": "English alphabet test (english_alphabet_test_bilingual_qa.json)",
     "verified": true
+  },
+  {
+    "id": "REAS-000332",
+    "subject": "Reasoning",
+    "topic": "Verbal Reasoning",
+    "subtopic": "Alphabet test",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many meaningful English words can be formed from the letters of DEIV, using each letter only once in each word?",
+      "as": "DEIV শব্দটোৰ আখৰবোৰেৰে ইংৰাজীৰ কিমানটা অৰ্থপূৰ্ণ শব্দ গঠন কৰিব পাৰি, যেতিয়া প্ৰতিটো শব্দত প্ৰতিটো আখৰ কেৱল এবাৰকৈ ব্যৱহাৰ কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "None",
+        "One",
+        "Two",
+        "Three"
+      ],
+      "as": [
+        "এটাও নহয়",
+        "এটা",
+        "দুটা",
+        "তিনিটা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the letters D, E, I and V once each, two meaningful English words can be formed: DIVE and VIED (the past tense of vie). No other common word uses exactly these four letters. Since two words are possible, the correct answer is (c) Two.",
+      "as": "D, E, I আৰু V আখৰবোৰ প্ৰতিটো শব্দত কেৱল এবাৰকৈ ব্যৱহাৰ কৰি দুটা অৰ্থপূৰ্ণ ইংৰাজী শব্দ গঠন কৰিব পাৰি: DIVE আৰু VIED। এই চাৰিটা আখৰেৰে আন কোনো সাধাৰণ শব্দ গঠন নহয়। গতিকে সঠিক উত্তৰ (c) দুটা।"
+    },
+    "source": "English alphabet test (english_alphabet_test_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "REAS-000333",
+    "subject": "Reasoning",
+    "topic": "Verbal Reasoning",
+    "subtopic": "Alphabet test",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many meaningful English words can be formed from the letters of EDSU, using each letter only once in each word?",
+      "as": "EDSU শব্দটোৰ আখৰবোৰেৰে ইংৰাজীৰ কিমানটা অৰ্থপূৰ্ণ শব্দ গঠন কৰিব পাৰি, যেতিয়া প্ৰতিটো শব্দত প্ৰতিটো আখৰ কেৱল এবাৰকৈ ব্যৱহাৰ কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "None",
+        "One",
+        "Two",
+        "Three"
+      ],
+      "as": [
+        "এটাও নহয়",
+        "এটা",
+        "দুটা",
+        "তিনিটা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the four letters E, D, S and U once each per word, three meaningful English words can be formed: DUES, USED and SUED. No other common word uses exactly these four letters. Since three words are possible, the correct answer is (d) Three.",
+      "as": "E, D, S আৰু U আখৰবোৰ প্ৰতিটো শব্দত কেৱল এবাৰকৈ ব্যৱহাৰ কৰি তিনিটা অৰ্থপূৰ্ণ ইংৰাজী শব্দ গঠন কৰিব পাৰি: DUES, USED আৰু SUED। এই চাৰিটা আখৰেৰে আন কোনো সাধাৰণ শব্দ গঠন নহয়। গতিকে সঠিক উত্তৰ (d) তিনিটা।"
+    },
+    "source": "English alphabet test (english_alphabet_test_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "REAS-000334",
+    "subject": "Reasoning",
+    "topic": "Verbal Reasoning",
+    "subtopic": "Alphabet test",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many meaningful English words can be formed from the letters of ESDO, using each letter only once in each word?",
+      "as": "ESDO শব্দটোৰ আখৰবোৰেৰে ইংৰাজীৰ কিমানটা অৰ্থপূৰ্ণ শব্দ গঠন কৰিব পাৰি, যেতিয়া প্ৰতিটো শব্দত প্ৰতিটো আখৰ কেৱল এবাৰকৈ ব্যৱহাৰ কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "None",
+        "One",
+        "Two",
+        "Three"
+      ],
+      "as": [
+        "এটাও নহয়",
+        "এটা",
+        "দুটা",
+        "তিনিটা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the letters E, S, D and O once each per word, three meaningful English words can be formed: DOSE, DOES and ODES. No other common word uses exactly these four letters. Since three words are possible, the correct answer is (d) Three.",
+      "as": "E, S, D আৰু O আখৰবোৰ প্ৰতিটো শব্দত কেৱল এবাৰকৈ ব্যৱহাৰ কৰি তিনিটা অৰ্থপূৰ্ণ ইংৰাজী শব্দ গঠন কৰিব পাৰি: DOSE, DOES আৰু ODES। এই চাৰিটা আখৰেৰে আন কোনো সাধাৰণ শব্দ গঠন নহয়। গতিকে সঠিক উত্তৰ (d) তিনিটা।"
+    },
+    "source": "English alphabet test (english_alphabet_test_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "REAS-000335",
+    "subject": "Reasoning",
+    "topic": "Verbal Reasoning",
+    "subtopic": "Alphabet test",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many meaningful English words can be formed from the letters of LESA, using each letter only once in each word?",
+      "as": "LESA শব্দটোৰ আখৰবোৰেৰে ইংৰাজীৰ কিমানটা অৰ্থপূৰ্ণ শব্দ গঠন কৰিব পাৰি, যেতিয়া প্ৰতিটো শব্দত প্ৰতিটো আখৰ কেৱল এবাৰকৈ ব্যৱহাৰ কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "None",
+        "One",
+        "Two",
+        "Three"
+      ],
+      "as": [
+        "এটাও নহয়",
+        "এটা",
+        "দুটা",
+        "তিনিটা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the letters L, E, S and A once each per word, three meaningful English words can be formed: SALE, SEAL and ALES. No other common word uses exactly these four letters. Since three words are possible, the correct answer is (d) Three.",
+      "as": "L, E, S আৰু A আখৰবোৰ প্ৰতিটো শব্দত কেৱল এবাৰকৈ ব্যৱহাৰ কৰি তিনিটা অৰ্থপূৰ্ণ ইংৰাজী শব্দ গঠন কৰিব পাৰি: SALE, SEAL আৰু ALES। এই চাৰিটা আখৰেৰে আন কোনো সাধাৰণ শব্দ গঠন নহয়। গতিকে সঠিক উত্তৰ (d) তিনিটা।"
+    },
+    "source": "English alphabet test (english_alphabet_test_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "REAS-000336",
+    "subject": "Reasoning",
+    "topic": "Verbal Reasoning",
+    "subtopic": "Alphabet test",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many meaningful English words can be formed from the letters of SLIKL, using each letter only once in each word?",
+      "as": "SLIKL শব্দটোৰ আখৰবোৰেৰে ইংৰাজীৰ কিমানটা অৰ্থপূৰ্ণ শব্দ গঠন কৰিব পাৰি, যেতিয়া প্ৰতিটো শব্দত প্ৰতিটো আখৰ কেৱল এবাৰকৈ ব্যৱহাৰ কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "None",
+        "One",
+        "Two",
+        "Three"
+      ],
+      "as": [
+        "এটাও নহয়",
+        "এটা",
+        "দুটা",
+        "তিনিটা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the five letters S, L, I, K and L once each per word, two meaningful English words can be formed: SKILL and KILLS. No other common word uses exactly these five letters. Since two words are possible, the correct answer is (c) Two.",
+      "as": "S, L, I, K আৰু L আখৰবোৰ প্ৰতিটো শব্দত কেৱল এবাৰকৈ ব্যৱহাৰ কৰি দুটা অৰ্থপূৰ্ণ ইংৰাজী শব্দ গঠন কৰিব পাৰি: SKILL আৰু KILLS। এই পাঁচটা আখৰেৰে আন কোনো সাধাৰণ শব্দ গঠন নহয়। গতিকে সঠিক উত্তৰ (c) দুটা।"
+    },
+    "source": "English alphabet test (english_alphabet_test_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "REAS-000337",
+    "subject": "Reasoning",
+    "topic": "Verbal Reasoning",
+    "subtopic": "Alphabet test",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which seven-letter option follows the rule that exactly one letter is skipped between every two consecutive letters?",
+      "as": "কোনটো সাত আখৰৰ বিকল্পত প্ৰতি দুটা ক্ৰমিক আখৰৰ মাজত ঠিক এটা আখৰ এৰি যোৱা হৈছে?"
+    },
+    "options": {
+      "en": [
+        "RTVYZAC",
+        "KMORTUW",
+        "SUWYACE",
+        "OWZDIOV"
+      ],
+      "as": [
+        "RTVYZAC",
+        "KMORTUW",
+        "SUWYACE",
+        "OWZDIOV"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Check SUWYACE: S(19) + 2 = U(21), U(21) + 2 = W(23), W(23) + 2 = Y(25), Y(25) + 2 = A(1), A(1) + 2 = C(3), C(3) + 2 = E(5). Exactly 1 letter is skipped consistently (+2 wrap-around).",
+      "as": "SUWYACE শৃংখলাটোত S(19) + 2 = U(21), U + 2 = W(23), W + 2 = Y(25), Y + 2 = A(1), A + 2 = C(3), C + 2 = E(5)— প্ৰতিবাৰেই +2 কৈ এটাকৈ আখৰ নিয়মীয়াকৈ এৰি যোৱা হৈছে।"
+    },
+    "source": "English alphabet test (english_alphabet_test_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "REAS-000338",
+    "subject": "Reasoning",
+    "topic": "Verbal Reasoning",
+    "subtopic": "Alphabet test",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which six-letter option follows the rule that exactly one letter is skipped between every two consecutive letters?",
+      "as": "কোনটো ছয় আখৰৰ বিকল্পত প্ৰতি দুটা ক্ৰমিক আখৰৰ মাজত ঠিক এটা আখৰ এৰি যোৱা হৈছে?"
+    },
+    "options": {
+      "en": [
+        "ZXTNCD",
+        "MNXYPQ",
+        "PRTVXZ",
+        "RSABLM"
+      ],
+      "as": [
+        "ZXTNCD",
+        "MNXYPQ",
+        "PRTVXZ",
+        "RSABLM"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Check PRTVXZ: P(16) + 2 = R(18), R(18) + 2 = T(20), T(20) + 2 = V(22), V(22) + 2 = X(24), X(24) + 2 = Z(26). Consistently 1 letter is skipped between every pair (+2 rule).",
+      "as": "PRTVXZ শৃংখলাটোত P(16) + 2 = R(18), R + 2 = T(20), T + 2 = V(22), V + 2 = X(24), X + 2 = Z(26)— প্ৰতিবাৰেই নিয়মীয়াকৈ +2 ব্যৱধানত এটাকৈ আখৰ এৰি যোৱা হৈছে।"
+    },
+    "source": "English alphabet test (english_alphabet_test_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "REAS-000339",
+    "subject": "Reasoning",
+    "topic": "Verbal Reasoning",
+    "subtopic": "Alphabet test",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If it is possible to form any meaningful English word using the 2nd, 5th, 6th, and 10th letters of the word STREAMLINE, what will be the 3rd letter of that word?",
+      "as": "যদি STREAMLINE শব্দটোৰ দ্বিতীয়, পঞ্চম, ষষ্ঠ আৰু দশম আখৰবোৰ লৈ কোনো অৰ্থপূৰ্ণ ইংৰাজী শব্দ গঠন কৰা সম্ভৱ হয়, তেন্তে সেই শব্দটোৰ তৃতীয় আখৰটো কি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "T",
+        "E",
+        "A",
+        "A, M and T"
+      ],
+      "as": [
+        "T",
+        "E",
+        "A",
+        "A, M আৰু T"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In STREAMLINE, the 2nd letter is T, 5th is A, 6th is M and 10th is E. Using T, A, M and E, four meaningful words can be formed: MATE, MEAT, TEAM and TAME. Their 3rd letters are T, A, A and M respectively, so the 3rd letter can be A, M or T. Therefore, the correct answer is (d) A, M and T.",
+      "as": "STREAMLINE শব্দটোৰ দ্বিতীয় আখৰ T, পঞ্চম A, ষষ্ঠ M আৰু দশম E। এইবোৰেৰে MATE, MEAT, TEAM আৰু TAME — চাৰিটা অৰ্থপূৰ্ণ শব্দ গঠন হয়। ইহঁতৰ তৃতীয় আখৰ ক্ৰমে T, A, A আৰু M, গতিকে তৃতীয় আখৰ A, M বা T হ'ব পাৰে। সেয়ে সঠিক উত্তৰ (d) A, M আৰু T।"
+    },
+    "source": "English alphabet test (english_alphabet_test_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "REAS-000340",
+    "subject": "Reasoning",
+    "topic": "Verbal Reasoning",
+    "subtopic": "Alphabet test",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "From the alternatives ANNUAL, LAMINATION, TERMINATE and INTERNAL, which word can be formed using the letters of the word INTERNATIONAL?",
+      "as": "ANNUAL, LAMINATION, TERMINATE আৰু INTERNAL ৰ ভিতৰত কোনটো শব্দ INTERNATIONAL ৰ আখৰবোৰেৰে গঠন কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "ANNUAL",
+        "LAMINATION",
+        "TERMINATE",
+        "INTERNAL"
+      ],
+      "as": [
+        "ANNUAL",
+        "LAMINATION",
+        "TERMINATE",
+        "INTERNAL"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Checking each option against INTERNATIONAL: ANNUAL needs U (missing), LAMINATION needs M (missing), and TERMINATE needs M (missing). All letters of INTERNAL (I, N, T, E, R, N, A, L) are present in INTERNATIONAL. Thus, (d) INTERNAL is correct.",
+      "as": "INTERNATIONAL শব্দটোৰ আখৰবোৰৰ পৰা ANNUAL (U নাই), LAMINATION (M নাই) আৰু TERMINATE (M নাই) গঠন কৰিব নোৱাৰি। কেৱল INTERNAL শব্দটোৰ সকলো আখৰ মূল শব্দটোত আছে। গতিকে সঠিক উত্তৰ (d) INTERNAL। গতিকে আখৰবোৰৰ উপস্থিতি আৰু শব্দ গঠনৰ নিয়ম পৰীক্ষা কৰিলে এইটোৱেই একমাত্ৰ সঠিক উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "English alphabet test (english_alphabet_test_bilingual_qa.json)",
+    "verified": true
   }
 ]

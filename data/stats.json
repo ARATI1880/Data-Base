@@ -1,7 +1,7 @@
 {
-  "total": 731,
-  "verified": 731,
-  "updated": "2026-12-08T10:49:45.171709+00:00",
+  "total": 736,
+  "verified": 736,
+  "updated": "2026-12-08T10:54:07.047456+00:00",
   "by_topic": {
     "Ahom Kingdom": 6,
     "Sports and Culture": 20,
@@ -10,15 +10,15 @@
     "Indian Geography": 13,
     "Culture and Heritage": 12,
     "Science and Technology": 9,
-    "Arithmetic": 638
+    "Arithmetic": 643
   },
   "by_difficulty": {
     "easy": 83,
-    "medium": 646,
+    "medium": 651,
     "hard": 2
   },
   "by_language": {
-    "as": 731,
-    "en": 731
+    "as": 736,
+    "en": 736
   }
 }

@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "updated": "2026-12-08T11:29:41.041002+00:00",
-  "total": 1120,
-  "verified": 1120,
+  "updated": "2026-12-08T11:37:39.905356+00:00",
+  "total": 1661,
+  "verified": 1661,
   "chunk_size": 500,
-  "total_pages": 3,
+  "total_pages": 4,
   "languages": [
     "as",
     "en"
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 1035,
+      "medium": 1576,
       "hard": 2
     },
     "language": {
-      "as": 1120,
-      "en": 1120
+      "as": 1661,
+      "en": 1661
     },
     "period": {
       "Medieval": 6,
-      "General": 1114
+      "General": 1655
     }
   },
   "health": {
@@ -31,10 +31,10 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 42.5,
+  "avg_words": 42.9,
   "subjects_count": 4,
   "topics": 9,
-  "subtopics": 14,
+  "subtopics": 15,
   "subjects": [
     {
       "name": "Assam History",
@@ -241,15 +241,15 @@
     },
     {
       "name": "Reasoning",
-      "count": 340,
-      "verified": 340,
+      "count": 881,
+      "verified": 881,
       "first_page": 1,
       "first_index": 780,
       "topics": [
         {
           "name": "Verbal Reasoning",
-          "count": 340,
-          "verified": 340,
+          "count": 881,
+          "verified": 881,
           "first_page": 1,
           "first_index": 780,
           "subtopics": [
@@ -259,6 +259,14 @@
               "verified": 340,
               "first_page": 1,
               "first_index": 780,
+              "subsubtopics": []
+            },
+            {
+              "name": "Analogy",
+              "count": 541,
+              "verified": 541,
+              "first_page": 2,
+              "first_index": 1120,
               "subsubtopics": []
             }
           ]

@@ -131,6 +131,36 @@
   .kpi .v{font-size:24px;font-weight:750;letter-spacing:-.5px;margin-top:2px}
   .kpi .s{font-size:11px;color:var(--muted)}
   .kpi.accent .v{background:linear-gradient(135deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .recent-panel{border-top:3px solid var(--accent)}
+  .recent-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+  .recent-head h2{font-size:14px;text-transform:none;letter-spacing:0;color:var(--text);margin:0;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+  .recent-sub{font-size:11.5px;color:var(--muted);margin:3px 0 0}
+  .recent-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+  .recent-stat{background:var(--panel-2);border:1px solid var(--border);border-radius:10px;padding:8px 10px}
+  .recent-stat .n{font-size:21px;font-weight:750;letter-spacing:-.3px;line-height:1.1}
+  .recent-stat .l{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-top:2px}
+  .recent-stat.total .n{color:var(--accent)}
+  .recent-cats{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+  .recent-cat{border:1px solid var(--border);background:var(--panel-2);color:var(--text);border-radius:999px;
+    padding:4px 9px;font-size:11.5px;cursor:default}
+  .recent-cat b{color:var(--accent);margin-left:5px;font-variant-numeric:tabular-nums}
+  .recent-list{display:flex;flex-direction:column;gap:8px;max-height:520px;overflow:auto;padding-right:3px}
+  .recent-q{border:1px solid var(--border);border-radius:12px;padding:10px 12px;background:var(--panel)}
+  .recent-q-meta{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-bottom:6px}
+  .recent-q-text{font-size:13px;font-weight:600;margin:0 0 7px;line-height:1.55}
+  .recent-opts{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:0 0 6px}
+  .recent-opt{font-size:12px;border:1px solid var(--border);border-radius:7px;padding:4px 7px;background:var(--panel-2)}
+  .recent-opt b{color:var(--muted);margin-right:3px}
+  .recent-opt.correct{border-color:var(--good);background:color-mix(in srgb,var(--good) 10%,var(--panel))}
+  .recent-exp{font-size:11.5px;color:var(--muted)}
+  .recent-exp summary{cursor:pointer;color:var(--accent);font-weight:600}
+  .recent-exp p{margin:5px 0 0;color:var(--text)}
+  .recent-more{text-align:center;margin-top:8px}
+  .recent-loading,.recent-error{padding:18px;text-align:center;color:var(--muted);font-size:12.5px}
+  .recent-error a{color:var(--accent)}
+  .recent-q-text:has(.katex),.recent-opt:has(.katex),.recent-exp p:has(.katex){line-height:2.1}
+  @media(max-width:860px){.recent-stats{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.recent-opts{grid-template-columns:1fr}.recent-list{max-height:none}.recent-panel{padding:12px}}
 
   .charts{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px}
   .bars{display:flex;flex-direction:column;gap:8px;max-height:220px;overflow:auto}
@@ -357,6 +387,17 @@
       <div class="panel scope-bar" id="scopeBar"></div>
       <section class="kpis" id="kpis"></section>
 
+      <section class="panel recent-panel" id="recentPanel">
+        <div class="recent-head">
+          <div>
+            <h2>Recently added <span class="badge ok">Latest batch</span></h2>
+            <p class="recent-sub" id="recentSub">Checking the latest data commit…</p>
+          </div>
+          <a class="btn hidden" id="recentCommit" target="_blank" rel="noopener">View commit</a>
+        </div>
+        <div id="recentBody"><div class="recent-loading">Loading latest batch…</div></div>
+      </section>
+
       <section class="charts">
         <div class="panel chart"><h2>Questions by subject</h2><div id="topicChart" class="bars"></div></div>
         <div class="panel chart"><h2>Difficulty</h2><div id="diffChart" class="donut-wrap"></div></div>
@@ -403,6 +444,9 @@ const MIN_WORDS = 35;
 const STOP = new Set(['the','and','of','in','to','a','an','is','was','were','by','for','on','at','as','with','from','that','this','which','who','what','when','where','it','its','his','her','their','are','be','been','has','had','have','not','or','but','if','then','than','into','during','after','before','between','under','over','also','all','any','can','could','did','do','does','how','more','most','no','only','other','some','such','these','those','up','out','about','against','because','while','through','both','each','few','own','same','so','too','very','will','would','should','may','might','must','one','two','আৰু','এই','সেই','এটা','হৈছে','আছিল','কৰা']);
 
 const CONFIG = {chunk_size:500, search_buckets:1, base_url:'', search_base_url:''};
+const RECENT_REPO='ARATI1880/Data-Base';
+const RECENT_CACHE='axomexam-recent-v1';
+let recentData=null,recentShowAll=false;
 const S = {
   mode:'empty', manifest:null, chunks:null, searchIndex:null, chunkCache:new Map(),
   bucketCache:new Map(),
@@ -807,6 +851,107 @@ function pickQuestion(r){
   if(S.viewLang==='both')return`<p class="qtext">${esc(r.question.en||'(English missing)')}</p><p class="qtext as" style="margin-top:3px;color:var(--muted)">${esc(r.question.as||'(Assamese missing)')}</p>`;
   return`<p class="qtext">${esc(r.question.en||'(English missing)')}</p>`;
 }
+function groupRecent(added){
+  const m=new Map();
+  (added||[]).forEach(r=>{
+    const subject=r.subject||'',topic=r.topic||'',subtopic=r.subtopic||'';
+    const key=[subject,topic,subtopic].filter(Boolean).join(' › ')||'Uncategorised';
+    const cur=m.get(key)||{subject,topic,subtopic,count:0};
+    cur.count++;m.set(key,cur);
+  });
+  return [...m.values()].sort((a,b)=>b.count-a.count);
+}
+function recentCard(r){
+  const lang=S.viewLang==='as'?'as':'en';
+  const q=(r.question&&(r.question[lang]||r.question.en))||'';
+  const opts=(r.options&&(r.options[lang]||r.options.en))||[];
+  const exp=(r.explanation&&(r.explanation[lang]||r.explanation.en))||'';
+  const path=[r.subject,r.topic,r.subtopic].filter(Boolean).map(esc).join(' › ');
+  const answer='ABCD'[r.answer_index]||'?';
+  const optHTML=(list)=>list.map((o,i)=>`<div class="recent-opt ${i===r.answer_index?'correct':''}"><b>${'ABCD'[i]}</b> ${esc(o)}</div>`).join('');
+  const both=S.viewLang==='both'&&r.question&&r.question.as?`<details class="recent-exp"><summary>অসমীয়া</summary><p>${esc(r.question.as)}</p><div class="recent-opts">${optHTML((r.options&&r.options.as)||[])}</div>${r.explanation&&r.explanation.as?`<p>${esc(r.explanation.as)}</p>`:''}</details>`:'';
+  return `<article class="recent-q">
+    <div class="recent-q-meta">
+      <span class="badge id">${esc(r.id)}</span>
+      ${path?`<span class="badge">${path}</span>`:''}
+      ${r.difficulty?`<span class="badge ${esc(r.difficulty)}">${esc(r.difficulty)}</span>`:''}
+      <span class="badge ok">Answer ${answer}</span>
+      <button class="link-btn recent-view" data-id="${esc(r.id)}">View</button>
+    </div>
+    <p class="recent-q-text">${esc(q)}</p>
+    <div class="recent-opts">${optHTML(opts)}</div>
+    ${exp?`<details class="recent-exp"><summary>Explanation</summary><p>${esc(exp)}</p></details>`:''}
+    ${both}
+  </article>`;
+}
+function renderRecent(data){
+  if(!data)return;
+  const c=data.commit||{};
+  const when=c.date?new Date(c.date).toLocaleString():'';
+  $('#recentSub').innerHTML=`Latest data commit · <b>${esc(c.message||'')}</b>${when?' · '+esc(when):''}${c.sha?' · '+esc(c.sha.slice(0,7)):''}`;
+  const link=$('#recentCommit');
+  if(c.url){link.href=c.url;link.classList.remove('hidden');}else link.classList.add('hidden');
+  const added=data.questions||[];
+  const cats=(data.categories||[]).map(x=>{
+    const label=[x.subject,x.topic,x.subtopic].filter(Boolean).join(' › ')||'Uncategorised';
+    return `<span class="recent-cat" title="Added in this batch">${esc(label)}<b>${x.count}</b></span>`;
+  }).join('');
+  const limit=recentShowAll?added.length:Math.min(10,added.length);
+  const cards=added.slice(0,limit).map(recentCard).join('');
+  const more=added.length>10?`<div class="recent-more"><button class="btn" id="recentMore">${recentShowAll?'Show first 10':`Show all ${added.length}`}</button></div>`:'';
+  $('#recentBody').innerHTML=`
+    <div class="recent-stats">
+      <div class="recent-stat total"><div class="n">${(data.total_added||0).toLocaleString()}</div><div class="l">Total added</div></div>
+      <div class="recent-stat"><div class="n">${(data.assamese||0).toLocaleString()}</div><div class="l">Assamese</div></div>
+      <div class="recent-stat"><div class="n">${(data.english||0).toLocaleString()}</div><div class="l">English</div></div>
+      <div class="recent-stat"><div class="n">${(data.categories||[]).length}</div><div class="l">Categories</div></div>
+    </div>
+    ${cats?`<div class="recent-cats">${cats}</div>`:''}
+    ${added.length?`<div class="recent-list">${cards}</div>${more}`:`<div class="recent-loading">No new questions were added in this data commit.</div>`}
+    ${data.removed?`<p class="recent-sub" style="margin-top:8px">${data.removed} question(s) removed in this commit.</p>`:''}`;
+  typeset($('#recentBody'));
+}
+function renderRecentError(err){
+  $('#recentSub').textContent='Latest data commit could not be loaded';
+  $('#recentCommit').classList.add('hidden');
+  $('#recentBody').innerHTML=`<div class="recent-error">Recent additions are unavailable right now. <a href="https://github.com/${RECENT_REPO}/commits/master/data/assam_history.json" target="_blank" rel="noopener">View data commits on GitHub</a></div>`;
+}
+async function loadRecent(){
+  let cached=null;
+  try{cached=JSON.parse(sessionStorage.getItem(RECENT_CACHE)||'null');}catch{}
+  if(cached&&cached.data){recentData=cached.data;renderRecent(recentData);}
+  try{
+    const res=await fetch(`https://api.github.com/repos/${RECENT_REPO}/commits?path=data/assam_history.json&per_page=2`,{headers:{Accept:'application/vnd.github+json'},cache:'no-store'});
+    if(!res.ok)throw new Error('GitHub API '+res.status);
+    const commits=await res.json();
+    if(!Array.isArray(commits)||!commits.length)throw new Error('No data commits');
+    const latest=commits[0];
+    if(cached&&cached.sha===latest.sha&&cached.data)return;
+    const raw=sha=>fetch(`https://raw.githubusercontent.com/${RECENT_REPO}/${sha}/data/assam_history.json`,{cache:'force-cache'}).then(r=>{
+      if(!r.ok)throw new Error('raw '+r.status);return r.json();
+    });
+    const [cur,prev]=await Promise.all([raw(latest.sha),commits[1]?raw(commits[1].sha):Promise.resolve([])]);
+    if(!Array.isArray(cur))throw new Error('Bad dataset');
+    const prevIds=new Set((prev||[]).map(r=>r.id));
+    const curIds=new Set(cur.map(r=>r.id));
+    const added=cur.filter(r=>!prevIds.has(r.id));
+    const data={
+      commit:{sha:latest.sha,message:(latest.commit.message||'').split('\n')[0],date:latest.commit.committer?.date||latest.commit.author?.date,url:latest.html_url},
+      previous:commits[1]?{sha:commits[1].sha,message:(commits[1].commit.message||'').split('\n')[0]}:null,
+      total_added:added.length,
+      assamese:added.filter(r=>r.question&&r.question.as).length,
+      english:added.filter(r=>r.question&&r.question.en).length,
+      removed:(prev||[]).filter(r=>!curIds.has(r.id)).length,
+      categories:groupRecent(added),
+      questions:added
+    };
+    recentData=data;recentShowAll=false;
+    try{sessionStorage.setItem(RECENT_CACHE,JSON.stringify({sha:latest.sha,data}));}catch{}
+    renderRecent(data);
+  }catch(err){
+    if(!recentData)renderRecentError(err);
+  }
+}
 function renderResults(){
   const items=S.paged==='server'?S.results:S.results.slice((S.page-1)*S.pageSize,S.page*S.pageSize);
   if(!items.length){
@@ -855,8 +1000,8 @@ function renderPagination(){
 }
 
 /* modal */
-function openModal(id){
-  const r=S.results.find(x=>x.id===id);if(!r)return;
+function openModal(id,rec){
+  const r=rec||S.results.find(x=>x.id===id);if(!r)return;
   const block=(lang,label)=>{
     if(!r.question[lang])return'';
     const opts=r.options[lang]||[];
@@ -956,7 +1101,7 @@ function init(){
     if(isBrowseMode())renderBrowse(S.reqId);else renderResults();});
 
   $('#langSeg').addEventListener('click',e=>{const b=e.target.closest('button[data-lang]');if(!b)return;
-    S.viewLang=b.dataset.lang;$$('#langSeg button').forEach(x=>x.classList.toggle('active',x===b));renderResults();});
+    S.viewLang=b.dataset.lang;$$('#langSeg button').forEach(x=>x.classList.toggle('active',x===b));renderResults();if(recentData)renderRecent(recentData);});
   $('#themeBtn').addEventListener('click',()=>{
     const dark=document.documentElement.dataset.theme==='dark';
     document.documentElement.dataset.theme=dark?'light':'dark';
@@ -1026,13 +1171,20 @@ function init(){
   $('#menuBtn').addEventListener('click',()=>{$('#sidebar').classList.toggle('open');$('#overlay').classList.toggle('show');});
   $('#sidebarClose').addEventListener('click',closeSidebar);
   $('#overlay').addEventListener('click',closeSidebar);
+  $('#recentBody').addEventListener('click',e=>{
+    const more=e.target.closest('#recentMore');
+    if(more){recentShowAll=!recentShowAll;renderRecent(recentData);return;}
+    const view=e.target.closest('.recent-view');
+    if(view&&recentData){const r=recentData.questions.find(x=>x.id===view.dataset.id);if(r)openModal(r.id,r);}
+  });
 
   setInterval(()=>{$('#clock').textContent=new Date().toLocaleTimeString();},1000);
   $('#clock').textContent=new Date().toLocaleTimeString();
   setInterval(poll,15000);
   boot();
+  loadRecent();
 }
-window.addEventListener('load',()=>{typeset($('#list'));typeset($('#modalCard'));});
+window.addEventListener('load',()=>{typeset($('#list'));typeset($('#modalCard'));typeset($('#recentBody'));});
 init();
 </script>
 </body>

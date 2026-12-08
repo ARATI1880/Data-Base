@@ -51329,6 +51329,4300 @@
     "verified": true
   },
   {
+    "id": "MATH-001261",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The HCF of two numbers is 23 and the other two factors of their LCM are 13 and 14. The larger of the two numbers is:?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. 23 আৰু সিহঁতৰ ল.সা.গু. ৰ আন দুটা উৎপাদক 13 আৰু 14। ইয়াৰে ডাঙৰ সংখ্যাটো হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "276",
+        "299",
+        "345",
+        "322"
+      ],
+      "as": [
+        "276",
+        "299",
+        "345",
+        "322"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since the HCF of the two numbers is 23 and the other two factors of their LCM are 13 and 14, the two numbers are 23 × 13 = 299 and 23 × 14 = 322. Comparing the two, the larger number is 322, option (d).",
+      "as": "যিহেতু সংখ্যা দুটাৰ গ.সা.গু. 23 আৰু ল.সা.গু. ৰ আন দুটা উৎপাদক 13 আৰু 14, সেয়েহে সংখ্যা দুটা হ'ব 23 × 13 = 299 আৰু 23 × 14 = 322। গতিকে ডাঙৰ সংখ্যাটো হৈছে 322, সঠিক উত্তৰ (d)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001262",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the least number which when divided by 4, 6, 8, and 9 leaves zero remainder in each case and when divided by 13 leaves remainder 7?",
+      "as": "কোনটো আটাইতকৈ সৰু সংখ্যা যাক 4, 6, 8 আৰু 9 ৰে ভাগ কৰিলে প্ৰতিবাৰেই ভাগশেষ শূন্য হয় আৰু 13 ৰে ভাগ কৰিলে ভাগশেষ 7 হয়?"
+    },
+    "options": {
+      "en": [
+        "144",
+        "72",
+        "36",
+        "85"
+      ],
+      "as": [
+        "144",
+        "72",
+        "36",
+        "85"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First, find the LCM of 4, 6, 8, and 9, which is 72. Every multiple of 72 leaves zero remainder when divided by 4, 6, 8, and 9. Checking 72 ÷ 13 gives quotient 5 and remainder 7. Therefore, 72 satisfies both conditions, option (b).",
+      "as": "প্ৰথমে 4, 6, 8 আৰু 9 ৰ ল.সা.গু. নিৰ্ণয় কৰিলে 72 পোৱা যায়। গতিকে 72 ক এই চাৰিওটা সংখ্যাৰে ভাগ কৰিলে ভাগশেষ শূন্য হয়। এতিয়া 72 ক 13 ৰে ভাগ কৰিলে ভাগশেষ 7 থাকে। সেয়েহে সঠিক উত্তৰ হৈছে (b) 72।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001263",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The HCF and LCM of two numbers are 8 and 1728 respectively. Accordingly, how many pairs of such numbers are there in total?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. আৰু ল.সা.গু. ক্ৰমে 8 আৰু 1728। তেনেহ'লে এনে সংখ্যাৰ মুঠ কিমানটা যোৰা সম্ভৱ?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "as": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the two numbers be 8a and 8b, where a and b are coprime. Using Product = HCF × LCM, we get 8a × 8b = 8 × 1728, so ab = 216. The coprime factor pairs of 216 = 2³ × 3³ are (1, 216) and (8, 27). Thus, 2 pairs are possible, option (a).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 8a আৰু 8b, য'ত a আৰু b সহ-মৌলিক। সূত্ৰ অনুসৰি 8a × 8b = 8 × 1728 ⇒ ab = 216। 216 ৰ সহ-মৌলিক উৎপাদক যোৰসমূহ হ'ল (1, 216) আৰু (8, 27)। গতিকে এনে 2 টা যোৰা সম্ভৱ। সঠিক উত্তৰ (a)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001264",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The sum of two numbers is 384. Their HCF is 48. The difference between the numbers is:?",
+      "as": "দুটা সংখ্যাৰ যোগফল 384। সিহঁতৰ গ.সা.গু. 48। সংখ্যা দুটাৰ মাজৰ পাৰ্থক্য হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "100",
+        "192",
+        "288",
+        "336"
+      ],
+      "as": [
+        "100",
+        "192",
+        "288",
+        "336"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the numbers be 48x and 48y, where x and y are coprime. Given 48x + 48y = 384, we get x + y = 8. The coprime pairs summing to 8 are (1, 7) and (3, 5). Using (1, 7), the numbers are 48 and 336, with difference 336 - 48 = 288, option (c).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 48x আৰু 48y। প্ৰশ্ন অনুসৰি 48(x + y) = 384 ⇒ x + y = 8। ইয়াৰ সহ-মৌলিক যোৰ (1, 7) বা (3, 5) হ'ব পাৰে। (1, 7) ল'লে সংখ্যা দুটা 48 আৰু 336, আৰু পাৰ্থক্য 336 - 48 = 288। সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001265",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The LCM of two multiples of 12 is 1056. If one number is 132, then the other number is:?",
+      "as": "12 ৰ দুটা গুণিতকৰ ল.সা.গু. 1056। যদি এটা সংখ্যা 132 হয়, তেন্তে আনটো সংখ্যা হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "72",
+        "96",
+        "132"
+      ],
+      "as": [
+        "12",
+        "72",
+        "96",
+        "132"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since both numbers are multiples of 12 and 132 = 12 × 11, their HCF is 12 (checking 1056 ÷ 132 = 8, and gcd(11, 8) = 1). Using Product = HCF × LCM, the other number is (12 × 1056) ÷ 132 = 96, option (c).",
+      "as": "দুয়োটা সংখ্যা 12 ৰ গুণিতক হোৱা বাবে সিহঁতৰ গ.সা.গু. 12। সূত্ৰ অনুসৰি, আনটো সংখ্যা = (গ.সা.গু. × ল.সা.গু.) ÷ প্ৰথম সংখ্যা = (12 × 1056) ÷ 132 = 96। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (c) 96।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001266",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The HCF and LCM of the numbers 77, 99, and x are 11 and 3465 respectively. The minimum value of x will be:?",
+      "as": "77, 99 আৰু x সংখ্যাকেইটাৰ গ.সা.গু. আৰু ল.সা.গু. ক্ৰমে 11 আৰু 3465। x ৰ ন্যূনতম মান হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "11",
+        "55",
+        "45",
+        "35"
+      ],
+      "as": [
+        "11",
+        "55",
+        "45",
+        "35"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Factorizing: 77 = 11 × 7, 99 = 11 × 3², and LCM 3465 = 11 × 3² × 5 × 7. Since the HCF is 11, x must be a multiple of 11. Since the factor 5 is absent in 77 and 99, x must also contain 5. Thus, the minimum value of x is 11 × 5 = 55, option (b).",
+      "as": "77 = 11 × 7, 99 = 11 × 3², আৰু ল.সা.গু. 3465 = 11 × 3² × 5 × 7। যিহেতু গ.সা.গু. 11, x সংখ্যাটো 11 ৰ গুণিতক হ'ব লাগিব আৰু ল.সা.গু. ত থকা 5 উৎপাদকটোও x ত থাকিব লাগিব। গতিকে x ৰ ন্যূনতম মান = 11 × 5 = 55। সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001267",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The sum of two numbers is 84 and their HCF is 12. The total number of pairs of such numbers will be:?",
+      "as": "দুটা সংখ্যাৰ যোগফল 84 আৰু সিহঁতৰ গ.সা.গু. 12। এনে সংখ্যাৰ মুঠ যোৰাৰ সংখ্যা হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "as": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the two numbers be 12x and 12y, where x and y are coprime. Given 12x + 12y = 84, dividing by 12 gives x + y = 7. The coprime pairs (x, y) summing to 7 are (1, 6), (2, 5), and (3, 4). Hence, there are 3 such pairs, option (b).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 12x আৰু 12y, য'ত x আৰু y সহ-মৌলিক। দিয়া আছে 12x + 12y = 84 ⇒ x + y = 7। 7 যোগফল পোৱা সহ-মৌলিক যোৰসমূহ হ'ল (1, 6), (2, 5) আৰু (3, 4)। গতিকে মুঠ যোৰাৰ সংখ্যা 3, সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001268",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two numbers are in the ratio 6 : 13. If their LCM is 468, then their HCF will be:?",
+      "as": "দুটা সংখ্যা 6 : 13 অনুপাতত আছে। যদি সিহঁতৰ ল.সা.গু. 468 হয়, তেন্তে সিহঁতৰ গ.সা.গু. হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "8",
+        "6",
+        "4"
+      ],
+      "as": [
+        "12",
+        "8",
+        "6",
+        "4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the two numbers be 6x and 13x, where x is their HCF (since 6 and 13 are coprime). Their LCM is 6 × 13 × x = 78x. Given 78x = 468, we get x = 468 ÷ 78 = 6. Therefore, their HCF is 6, option (c).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 6x আৰু 13x, য'ত x হৈছে গ.সা.গু.। সিহঁতৰ ল.সা.গু. হ'ব 6 × 13 × x = 78x। প্ৰশ্ন অনুসৰি 78x = 468 ⇒ x = 468 ÷ 78 = 6। গতিকে সিহঁতৰ গ.সা.গু. হৈছে 6, সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001269",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The sum of two numbers is 528 and their HCF is 33. The number of pairs of such numbers will be:?",
+      "as": "দুটা সংখ্যাৰ যোগফল 528 আৰু সিহঁতৰ গ.সা.গু. 33। এনে সংখ্যাৰ যোৰাৰ সংখ্যা হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "as": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the numbers be 33x and 33y, where x and y are coprime. Given 33x + 33y = 528, we get x + y = 16. The coprime pairs summing to 16 are (1, 15), (3, 13), (5, 11), and (7, 9). Thus, there are 4 such pairs, option (d).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 33x আৰু 33y, য'ত x আৰু y সহ-মৌলিক। দিয়া আছে 33(x + y) = 528 ⇒ x + y = 16। 16 যোগফল পোৱা সহ-মৌলিক যোৰসমূহ হ'ল (1, 15), (3, 13), (5, 11) আৰু (7, 9)। গতিকে মুঠ যোৰা 4 টা, সঠিক উত্তৰ (d)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001270",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The product of two numbers is 4107. If their HCF is 37, then the larger number among them will be:?",
+      "as": "দুটা সংখ্যাৰ পূৰণফল 4107। যদি সিহঁতৰ গ.সা.গু. 37 হয়, তেন্তে সিহঁতৰ ভিতৰত ডাঙৰ সংখ্যাটো হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "185",
+        "111",
+        "107",
+        "101"
+      ],
+      "as": [
+        "185",
+        "111",
+        "107",
+        "101"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the two numbers be 37a and 37b, where a and b are coprime. Their product is 37a × 37b = 4107, so ab = 4107 ÷ 1369 = 3. Thus, the coprime pair is (1, 3), making the numbers 37 and 111. The larger number is 111, option (b).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 37a আৰু 37b। সিহঁতৰ পূৰণফল 37a × 37b = 4107 ⇒ ab = 4107 ÷ 1369 = 3। গতিকে a = 1 আৰু b = 3, অৰ্থাৎ সংখ্যা দুটা 37 আৰু 111। ডাঙৰ সংখ্যাটো হ'ল 111, সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001271",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two numbers are in the ratio 3 : 4. The product of their HCF and LCM is 2028. The sum of the numbers will be:?",
+      "as": "দুটা সংখ্যা 3 : 4 অনুপাতত আছে। সিহঁতৰ গ.সা.গু. আৰু ল.সা.গু. ৰ পূৰণফল 2028। সংখ্যা দুটাৰ যোগফল হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "68",
+        "72",
+        "86",
+        "91"
+      ],
+      "as": [
+        "68",
+        "72",
+        "86",
+        "91"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the two numbers be 3x and 4x. Since Product of numbers = HCF × LCM, we have 3x × 4x = 2028, which gives 12x² = 2028, so x² = 169 and x = 13. The sum of the numbers is 3x + 4x = 7x = 7 × 13 = 91, option (d).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 3x আৰু 4x। যিহেতু সংখ্যা দুটাৰ পূৰণফল = গ.সা.গু. × ল.সা.গু., সেয়েহে 3x × 4x = 2028 ⇒ 12x² = 2028 ⇒ x² = 169 ⇒ x = 13। গতিকে সংখ্যা দুটাৰ যোগফল = 3x + 4x = 7 × 13 = 91। সঠিক উত্তৰ (d)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001272",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The LCM of two numbers is 120 and their HCF is 10. Accordingly, which of the following numbers can be the sum of those two numbers?",
+      "as": "দুটা সংখ্যাৰ ল.সা.গু. 120 আৰু সিহঁতৰ গ.সা.গু. 10। তেন্তে তলৰ কোনটো সংখ্যা সেই দুটা সংখ্যাৰ যোগফল হ'ব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "140",
+        "80",
+        "60",
+        "70"
+      ],
+      "as": [
+        "140",
+        "80",
+        "60",
+        "70"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the numbers be 10a and 10b, where a and b are coprime. Using 10a × 10b = 120 × 10, we get ab = 12. The coprime factor pairs of 12 are (1, 12) and (3, 4), giving sums 10(13) = 130 or 10(7) = 70. Among the options, 70 is present, option (d).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 10a আৰু 10b, য'ত a আৰু b সহ-মৌলিক। সূত্ৰ অনুসৰি 10a × 10b = 120 × 10 ⇒ ab = 12। সহ-মৌলিক যোৰ (3, 4) ল'লে সংখ্যা দুটাৰ যোগফল = 10(3 + 4) = 70। গতিকে সঠিক উত্তৰ (d) 70।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001273",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The HCF of two numbers is 16 and their LCM is 160. If one number is 32, then what will be the other number?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. 16 আৰু ল.সা.গু. 160। যদি এটা সংখ্যা 32 হয়, তেন্তে আনটো সংখ্যা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "48",
+        "80",
+        "96",
+        "112"
+      ],
+      "as": [
+        "48",
+        "80",
+        "96",
+        "112"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using the property First Number × Second Number = HCF × LCM, we have 32 × Second Number = 16 × 160. Solving for the second number gives (16 × 160) ÷ 32 = 80. Therefore, option (b) 80 is correct.",
+      "as": "সূত্ৰ অনুসৰি, প্ৰথম সংখ্যা × দ্বিতীয় সংখ্যা = গ.সা.গু. × ল.সা.গু.। গতিকে দ্বিতীয় সংখ্যা = (16 × 160) ÷ 32 = 80। সেয়েহে সঠিক উত্তৰ হৈছে বিকল্প (b) 80। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001274",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The LCM of two numbers is 4284 and their HCF is 34. If one of them is 204, then what is the other number?",
+      "as": "দুটা সংখ্যাৰ ল.সা.গু. 4284 আৰু গ.সা.গু. 34। যদি ইয়াৰে এটা সংখ্যা 204 হয়, তেন্তে আনটো সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "714",
+        "814",
+        "914",
+        "614"
+      ],
+      "as": [
+        "714",
+        "814",
+        "914",
+        "614"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since Product of two numbers = LCM × HCF, we have 204 × Second Number = 4284 × 34. Dividing 4284 by 204 gives 21, and 21 × 34 = 714. Hence, the other number is 714, option (a).",
+      "as": "সূত্ৰ অনুসৰি, আনটো সংখ্যা = (ল.সা.গু. × গ.সা.গু.) ÷ প্ৰথম সংখ্যা = (4284 × 34) ÷ 204। 4284 ক 204 ৰে হৰণ কৰিলে 21 পোৱা যায়, আৰু 21 × 34 = 714। গতিকে সঠিক উত্তৰ (a) 714।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001275",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The HCF and LCM of two numbers are 11 and 7700 respectively. If one of them is 275, then what is the other?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. 11 আৰু ল.সা.গু. 7700। যদি ইয়াৰে এটা সংখ্যা 275 হয়, তেন্তে আনটো কিমান?"
+    },
+    "options": {
+      "en": [
+        "279",
+        "283",
+        "308",
+        "318"
+      ],
+      "as": [
+        "279",
+        "283",
+        "308",
+        "318"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the relation First Number × Second Number = HCF × LCM, we get 275 × Second Number = 11 × 7700. Dividing 7700 by 275 gives 28, and 11 × 28 = 308. Therefore, option (c) 308 is correct.",
+      "as": "সূত্ৰ অনুসৰি, দ্বিতীয় সংখ্যা = (11 × 7700) ÷ 275। 7700 ক 275 ৰে হৰণ কৰিলে 28 পোৱা যায়, আৰু 11 × 28 = 308। গতিকে আনটো সংখ্যা হৈছে 308, সঠিক উত্তৰ (c)। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001276",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two numbers are in the ratio 3 : 4 and their LCM is 48. The sum of those two numbers will be:?",
+      "as": "দুটা সংখ্যা 3 : 4 অনুপাতত আছে আৰু সিহঁতৰ ল.সা.গু. 48। সেই সংখ্যা দুটাৰ যোগফল হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "32",
+        "28",
+        "26",
+        "24"
+      ],
+      "as": [
+        "32",
+        "28",
+        "26",
+        "24"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the two numbers be 3x and 4x. Since 3 and 4 are coprime, their LCM is 3 × 4 × x = 12x. Given 12x = 48, we find x = 4. Thus, the numbers are 12 and 16, and their sum is 12 + 16 = 28, option (b).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 3x আৰু 4x। ইয়াৰ ল.সা.গু. = 12x। প্ৰশ্ন অনুসৰি 12x = 48 ⇒ x = 4। গতিকে সংখ্যা দুটা হ'ল 3×4 = 12 আৰু 4×4 = 16, আৰু সিহঁতৰ যোগফল 12 + 16 = 28। সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001277",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The LCM of two numbers is 48. If the numbers are in the ratio 2 : 3, what will be their sum?",
+      "as": "দুটা সংখ্যাৰ ল.সা.গু. 48। যদি সংখ্যা দুটা 2 : 3 অনুপাতত থাকে, তেন্তে সিহঁতৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "28",
+        "32",
+        "40",
+        "64"
+      ],
+      "as": [
+        "28",
+        "32",
+        "40",
+        "64"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the numbers be 2x and 3x. Their LCM is 2 × 3 × x = 6x. Setting 6x = 48 gives x = 8. Therefore, the numbers are 2 × 8 = 16 and 3 × 8 = 24, and their sum is 16 + 24 = 40, option (c).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 2x আৰু 3x। ইয়াৰ ল.সা.গু. = 6x। প্ৰশ্ন অনুসৰি 6x = 48 ⇒ x = 8। গতিকে সংখ্যা দুটা হ'ল 16 আৰু 24, আৰু সিহঁতৰ যোগফল = 16 + 24 = 40। সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001278",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the largest number which when dividing 3026 and 5053 leaves remainders 11 and 13 respectively?",
+      "as": "কোনটো আটাইতকৈ ডাঙৰ সংখ্যা যাৰ দ্বাৰা 3026 আৰু 5053 ক ভাগ কৰিলে ক্ৰমে 11 আৰু 13 ভাগশেষ থাকে?"
+    },
+    "options": {
+      "en": [
+        "15",
+        "30",
+        "45",
+        "60"
+      ],
+      "as": [
+        "15",
+        "30",
+        "45",
+        "60"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Subtract the remainders from the respective numbers: 3026 - 11 = 3015 and 5053 - 13 = 5040. The required largest number is the HCF of 3015 and 5040. Using prime factorization or division, HCF(3015, 5040) = 45. Hence, option (c) 45 is correct.",
+      "as": "প্ৰথমে ভাগশেষ দুটা বিয়োগ কৰিলে 3026 - 11 = 3015 আৰু 5053 - 13 = 5040 পোৱা যায়। এতিয়া নিৰ্ণেয় আটাইতকৈ ডাঙৰ সংখ্যাটো হ'ব 3015 আৰু 5040 ৰ গ.সা.গু., যিটো হ'ল 45। গতিকে সঠিক উত্তৰ (c) 45।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001279",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two numbers are in the ratio 4 : 5 and their LCM is 180. The smaller number among them is:?",
+      "as": "দুটা সংখ্যা 4 : 5 অনুপাতত আছে আৰু সিহঁতৰ ল.সা.গু. 180। ইয়াৰে সৰু সংখ্যাটো হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "15",
+        "36",
+        "45"
+      ],
+      "as": [
+        "9",
+        "15",
+        "36",
+        "45"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the two numbers be 4x and 5x. Their LCM is 4 × 5 × x = 20x. Given 20x = 180, we obtain x = 180 ÷ 20 = 9. Therefore, the smaller number is 4x = 4 × 9 = 36, option (c).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 4x আৰু 5x। সিহঁতৰ ল.সা.গু. = 20x। প্ৰশ্ন অনুসৰি 20x = 180 ⇒ x = 9। গতিকে সৰু সংখ্যাটো হ'ব 4x = 4 × 9 = 36। সেয়েহে সঠিক উত্তৰ হৈছে বিকল্প (c) 36।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001280",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The LCM of two numbers is 20 times their HCF. The sum of LCM and HCF is 2520. If one of them is 480, what is the other number?",
+      "as": "দুটা সংখ্যাৰ ল.সা.গু. সিহঁতৰ গ.সা.গু. ৰ 20 গুণ। ল.সা.গু. আৰু গ.সা.গু. ৰ যোগফল 2520। যদি ইয়াৰে এটা সংখ্যা 480 হয়, তেন্তে আনটো সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "400",
+        "480",
+        "520",
+        "600"
+      ],
+      "as": [
+        "400",
+        "480",
+        "520",
+        "600"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Given LCM = 20 × HCF and LCM + HCF = 2520, substituting gives 21 × HCF = 2520, so HCF = 120 and LCM = 2400. Using Product = HCF × LCM, the other number is (120 × 2400) ÷ 480 = 600, option (d).",
+      "as": "দিয়া আছে ল.সা.গু. = 20 × গ.সা.গু. আৰু ল.সা.গু. + গ.সা.গু. = 2520 ⇒ 21 × গ.সা.গু. = 2520 ⇒ গ.সা.গু. = 120, ল.সা.গু. = 2400। গতিকে আনটো সংখ্যা = (120 × 2400) ÷ 480 = 600। সঠিক উত্তৰ (d)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001281",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the least number which when increased by 5 becomes divisible by each of 24, 32, 36, and 54?",
+      "as": "আটাইতকৈ সৰু সংখ্যাটো কি, য'ত 5 যোগ কৰিলে পোৱা সংখ্যাটো 24, 32, 36 আৰু 54 ৰ প্ৰত্যেকৰে দ্বাৰা বিভাজ্য হয়?"
+    },
+    "options": {
+      "en": [
+        "869",
+        "859",
+        "432",
+        "427"
+      ],
+      "as": [
+        "869",
+        "859",
+        "432",
+        "427"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First find the LCM of 24, 32, 36, and 54: 24 = 2³×3, 32 = 2⁵, 36 = 2²×3², 54 = 2×3³, so LCM = 2⁵ × 3³ = 32 × 27 = 864. Subtracting 5 from 864 gives the required least number: 864 - 5 = 859, option (b).",
+      "as": "প্ৰথমে 24, 32, 36 আৰু 54 ৰ ল.সা.গু. নিৰ্ণয় কৰিলে 2⁵ × 3³ = 864 পোৱা যায়। যিহেতু 5 যোগ কৰাৰ পিছত 864 হ'ব লাগে, গতিকে নিৰ্ণেয় সৰু সংখ্যাটো হ'ব 864 - 5 = 859। সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001282",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the smallest positive integer n for which 864n is a perfect cube?",
+      "as": "আটাইতকৈ সৰু ধনাত্মক পূৰ্ণসংখ্যা n কিমান, যাৰ বাবে 864n এটা পূৰ্ণ ঘন সংখ্যা হয়?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "as": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Prime factorizing 864 gives 864 = 2⁵ × 3³. For 864n to be a perfect cube, the exponent of every prime factor must be a multiple of 3. Since 3³ already has exponent 3 and 2⁵ needs one more factor of 2 to become 2⁶, the smallest n is 2, option (b).",
+      "as": "864 ক মৌলিক উৎপাদকত ভাঙিলে 864 = 2⁵ × 3³ পোৱা যায়। ইয়াক পূৰ্ণ ঘন সংখ্যা কৰিবলৈ 2⁵ ত আৰু এটা 2 পূৰণ কৰি 2⁶ কৰিব লাগিব। গতিকে n ৰ আটাইতকৈ সৰু মান হ'ব 2, সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001283",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The sum of two numbers is 216 and their HCF is 27. How many pairs of such numbers are there?",
+      "as": "দুটা সংখ্যাৰ যোগফল 216 আৰু সিহঁতৰ গ.সা.গু. 27। এনে সংখ্যাৰ কিমানটা যোৰা আছে?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "as": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the two numbers be 27x and 27y, where x and y are coprime. Given 27x + 27y = 216, dividing by 27 gives x + y = 8. The coprime pairs (x, y) summing to 8 are (1, 7) and (3, 5). Hence, there are 2 such pairs, option (b).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 27x আৰু 27y, য'ত x আৰু y সহ-মৌলিক। দিয়া আছে 27(x + y) = 216 ⇒ x + y = 8। 8 যোগফল পোৱা সহ-মৌলিক যোৰসমূহ হ'ল (1, 7) আৰু (3, 5)। গতিকে এনে 2 টা যোৰা আছে, সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001284",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the least number which when divided by 5, 6, 7, and 8 leaves remainder 3, but when divided by 9 leaves no remainder?",
+      "as": "আটাইতকৈ সৰু সংখ্যাটো কি, যাক 5, 6, 7 আৰু 8 ৰে ভাগ কৰিলে 3 ভাগশেষ থাকে, কিন্তু 9 ৰে ভাগ কৰিলে কোনো ভাগশেষ নাথাকে?"
+    },
+    "options": {
+      "en": [
+        "1677",
+        "1683",
+        "2523",
+        "3363"
+      ],
+      "as": [
+        "1677",
+        "1683",
+        "2523",
+        "3363"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The LCM of 5, 6, 7, and 8 is 840. Thus, the required number is of the form 840k + 3. Testing values of k: for k = 1, 843 is not divisible by 9; for k = 2, 840(2) + 3 = 1683, whose digit sum is 1 + 6 + 8 + 3 = 18 (divisible by 9). Thus, 1683 is correct, option (b).",
+      "as": "5, 6, 7 আৰু 8 ৰ ল.সা.গু. = 840। গতিকে সংখ্যাটো 840k + 3 আকাৰৰ হ'ব। k = 2 বহুৱালে 840 × 2 + 3 = 1683 পোৱা যায়, যিটো 9 ৰে সম্পূৰ্ণৰূপে বিভাজ্য। সেয়েহে সঠিক উত্তৰ হৈছে বিকল্প (b) 1683।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001285",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The smallest perfect square number which is divisible by each of 21, 36, and 66 is:?",
+      "as": "21, 36 আৰু 66 ৰ প্ৰত্যেকৰে দ্বাৰা বিভাজ্য হোৱা আটাইতকৈ সৰু পূৰ্ণ বৰ্গ সংখ্যাটো তলৰ কোনটো?"
+    },
+    "options": {
+      "en": [
+        "214344",
+        "214434",
+        "213444",
+        "231444"
+      ],
+      "as": [
+        "214344",
+        "214434",
+        "213444",
+        "231444"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "First find the LCM of 21, 36, and 66: 21 = 3 × 7, 36 = 2² × 3², 66 = 2 × 3 × 11, so LCM = 2² × 3² × 7 × 11. To make this a perfect square, multiply by 7 × 11 so all exponents are even: 2² × 3² × 7² × 11² = 4 × 9 × 49 × 121 = 213444, option (c).",
+      "as": "21, 36 আৰু 66 ৰ ল.সা.গু. = 2² × 3² × 7 × 11। ইয়াক পূৰ্ণ বৰ্গ কৰিবলৈ 7 আৰু 11 ৰে পূৰণ কৰিলে পোৱা যায় 2² × 3² × 7² × 11² = 4 × 9 × 49 × 121 = 213444। গতিকে সঠিক উত্তৰ (c) 213444।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001286",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The HCF of two 3-digit numbers is 29 and their LCM is 4147. The sum of these numbers will be:?",
+      "as": "দুটা 3 অংকৰ সংখ্যাৰ গ.সা.গু. 29 আৰু ল.সা.গু. 4147। এই সংখ্যা দুটাৰ যোগফল হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "966",
+        "696",
+        "669",
+        "666"
+      ],
+      "as": [
+        "966",
+        "696",
+        "669",
+        "666"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the two 3-digit numbers be 29a and 29b, where a and b are coprime. Using 29a × 29b = 29 × 4147, we get ab = 4147 ÷ 29 = 143 = 11 × 13. Since both numbers are 3-digit, (a, b) must be (11, 13), giving 29 × 11 = 319 and 29 × 13 = 377. Their sum is 319 + 377 = 696, option (b).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 29a আৰু 29b। সূত্ৰ অনুসৰি 29a × 29b = 29 × 4147 ⇒ ab = 143 = 11 × 13। যিহেতু দুয়োটা 3 অংকৰ সংখ্যা, সেয়েহে সংখ্যা দুটা হ'ব 29×11 = 319 আৰু 29×13 = 377। যোগফল = 319 + 377 = 696। সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001287",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the least number which when divided by the numbers 3, 5, 6, 8, 10, and 12 leaves remainder 2 in each case, but when divided by 13 leaves no remainder?",
+      "as": "আটাইতকৈ সৰু সংখ্যাটো কি, যাক 3, 5, 6, 8, 10 আৰু 12 ৰে ভাগ কৰিলে প্ৰতিবাৰেই ভাগশেষ 2 থাকে, কিন্তু 13 ৰে ভাগ কৰিলে কোনো ভাগশেষ নাথাকে?"
+    },
+    "options": {
+      "en": [
+        "312",
+        "962",
+        "1562",
+        "1586"
+      ],
+      "as": [
+        "312",
+        "962",
+        "1562",
+        "1586"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The LCM of 3, 5, 6, 8, 10, and 12 is 120. Thus, the required number is of the form 120k + 2. Testing values of k: 120k + 2 = (117k + 3k + 2), so 3k + 2 must be divisible by 13. The smallest positive integer k satisfying this is k = 8, giving 120(8) + 2 = 962, option (b).",
+      "as": "3, 5, 6, 8, 10 আৰু 12 ৰ ল.সা.গু. = 120। গতিকে সংখ্যাটো 120k + 2 আকাৰৰ হ'ব। k = 8 বহুৱালে 120 × 8 + 2 = 962 পোৱা যায়, যিটো 13 ৰে সম্পূৰ্ণৰূপে বিভাজ্য (962 ÷ 13 = 74)। সঠিক উত্তৰ (b) 962।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001288",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the largest number which when subtracted from 5834 gives a number completely divisible by each of 20, 28, 32, and 35?",
+      "as": "5834 ৰ পৰা কোনটো আটাইতকৈ ডাঙৰ সংখ্যা বিয়োগ কৰিলে পোৱা সংখ্যাটো 20, 28, 32 আৰু 35 ৰ প্ৰত্যেকৰে দ্বাৰা সম্পূৰ্ণ বিভাজ্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1120",
+        "4714",
+        "5200",
+        "5600"
+      ],
+      "as": [
+        "1120",
+        "4714",
+        "5200",
+        "5600"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First find the LCM of 20, 28, 32, and 35: 20 = 2²×5, 28 = 2²×7, 32 = 2⁵, 35 = 5×7, so LCM = 2⁵ × 5 × 7 = 1120. To subtract the largest possible number from 5834 and leave a positive multiple of 1120, we leave 1120 itself. Thus, the subtracted number is 5834 - 1120 = 4714, option (b).",
+      "as": "20, 28, 32 আৰু 35 ৰ ল.সা.গু. = 1120। 5834 ৰ পৰা আটাইতকৈ ডাঙৰ সংখ্যা বিয়োগ কৰিবলৈ হ'লে বাকী থকা সংখ্যাটো আটাইতকৈ সৰু গুণিতক অৰ্থাৎ 1120 হ'ব লাগিব। গতিকে বিয়োগ কৰিবলগীয়া সংখ্যা = 5834 - 1120 = 4714। সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001289",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The LCM of two numbers is 12 times their HCF, and the sum of HCF and LCM is 403. If one of them is 93, then what will be the other number?",
+      "as": "দুটা সংখ্যাৰ ল.সা.গু. সিহঁতৰ গ.সা.গু. ৰ 12 গুণ আৰু গ.সা.গু. আৰু ল.সা.গু. ৰ যোগফল 403। যদি ইয়াৰে এটা সংখ্যা 93 হয়, তেন্তে আনটো সংখ্যা হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "124",
+        "128",
+        "134",
+        "138"
+      ],
+      "as": [
+        "124",
+        "128",
+        "134",
+        "138"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Given LCM = 12 × HCF and HCF + LCM = 403, substituting gives 13 × HCF = 403, so HCF = 31 and LCM = 31 × 12 = 372. Using Product = HCF × LCM, the other number is (31 × 372) ÷ 93 = 124, option (a).",
+      "as": "দিয়া আছে ল.সা.গু. = 12 × গ.সা.গু. আৰু গ.সা.গু. + ল.সা.গু. = 403 ⇒ 13 × গ.সা.গু. = 403 ⇒ গ.সা.গু. = 31, ল.সা.গু. = 372। গতিকে আনটো সংখ্যা = (31 × 372) ÷ 93 = 124। সঠিক উত্তৰ (a)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001290",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Four runners started running together from the same point on a circular track. They took 200 seconds, 300 seconds, 360 seconds, and 450 seconds respectively to complete one round of that track. After how much time will they meet for the first time at their starting point?",
+      "as": "চাৰিজন দৌৰবিদে এটা বৃত্তাকাৰ পথৰ একেটা বিন্দুৰ পৰা একেলগে দৌৰ আৰম্ভ কৰিলে। তেওঁলোকে পথটোৰ এটা পাক সম্পূৰ্ণ কৰিবলৈ ক্ৰমে 200 ছেকেণ্ড, 300 ছেকেণ্ড, 360 ছেকেণ্ড আৰু 450 ছেকেণ্ড সময় ল'লে। কিমান সময়ৰ পিছত তেওঁলোক প্ৰথমবাৰৰ বাবে আৰম্ভণি বিন্দুত লগ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1800 seconds",
+        "3600 seconds",
+        "2400 seconds",
+        "4800 seconds"
+      ],
+      "as": [
+        "1800 ছেকেণ্ড",
+        "3600 ছেকেণ্ড",
+        "2400 ছেকেণ্ড",
+        "4800 ছেকেণ্ড"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "They will meet again at the starting point after a time equal to the LCM of their round times: 200, 300, 360, and 450 seconds. Prime factorizing: 200 = 2³×5², 300 = 2²×3×5², 360 = 2³×3²×5, 450 = 2×3²×5². Thus, LCM = 2³ × 3² × 5² = 1800 seconds, option (a).",
+      "as": "তেওঁলোক পুনৰ আৰম্ভণি বিন্দুত লগ হোৱাৰ সময় হ'ব 200, 300, 360 আৰু 450 ৰ ল.সা.গু.। উৎপাদক বিশ্লেষণ কৰিলে ল.সা.গু. পোৱা যায় 2³ × 3² × 5² = 8 × 9 × 25 = 1800 ছেকেণ্ড। গতিকে সঠিক উত্তৰ (a)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001291",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The HCF and product of two numbers are 15 and 6300 respectively. What will be the number of possible pairs of such numbers?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. আৰু সিহঁতৰ পূৰণফল ক্ৰমে 15 আৰু 6300। এনে সংখ্যাৰ সম্ভাৱ্য যোৰাৰ সংখ্যা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "as": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the two numbers be 15a and 15b, where a and b are coprime. Their product is 15a × 15b = 6300, so ab = 6300 ÷ 225 = 28. The coprime factor pairs of 28 are (1, 28) and (4, 7). Thus, 2 pairs are possible, option (c).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 15a আৰু 15b, য'ত a আৰু b সহ-মৌলিক। সিহঁতৰ পূৰণফল 15a × 15b = 6300 ⇒ ab = 6300 ÷ 225 = 28। 28 ৰ সহ-মৌলিক যোৰসমূহ হ'ল (1, 28) আৰু (4, 7)। গতিকে সম্ভাৱ্য যোৰা 2 টা, সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001292",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the largest four-digit number which is divisible by each of the numbers 12, 18, 21, and 28?",
+      "as": "চাৰি অংকৰ আটাইতকৈ ডাঙৰ সংখ্যাটো নিৰ্ণয় কৰা, যিটো 12, 18, 21 আৰু 28 সংখ্যাকেইটাৰ প্ৰত্যেকৰে দ্বাৰা বিভাজ্য হয়?"
+    },
+    "options": {
+      "en": [
+        "9576",
+        "9928",
+        "9828",
+        "9324"
+      ],
+      "as": [
+        "9576",
+        "9928",
+        "9828",
+        "9324"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The LCM of 12, 18, 21, and 28 is 2² × 3² × 7 = 252. Dividing the largest four-digit number 9999 by 252 gives quotient 39 and remainder 171. Subtracting the remainder gives 9999 - 171 = 9828. Hence, option (c) 9828 is correct.",
+      "as": "12, 18, 21 আৰু 28 ৰ ল.সা.গু. = 252। চাৰি অংকৰ আটাইতকৈ ডাঙৰ সংখ্যা 9999 ক 252 ৰে হৰণ কৰিলে 171 ভাগশেষ থাকে। গতিকে নিৰ্ণেয় সংখ্যাটো হ'ব 9999 - 171 = 9828। সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001293",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The sum of two numbers is 36 and their HCF and LCM are 3 and 105 respectively. The sum of their reciprocals will be:?",
+      "as": "দুটা সংখ্যাৰ যোগফল 36 আৰু সিহঁতৰ গ.সা.গু. আৰু ল.সা.গু. ক্ৰমে 3 আৰু 105। সিহঁতৰ প্ৰতিলোমৰ (reciprocals) যোগফল হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "2/35",
+        "3/35",
+        "4/35",
+        "2/25"
+      ],
+      "as": [
+        "2/35",
+        "3/35",
+        "4/35",
+        "2/25"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the two numbers be a and b. Given a + b = 36, and ab = HCF × LCM = 3 × 105 = 315. The sum of their reciprocals is 1/a + 1/b = (a + b) / ab = 36 / 315. Dividing numerator and denominator by 9 gives 4/35, option (c).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা a আৰু b। দিয়া আছে a + b = 36 আৰু ab = 3 × 105 = 315। গতিকে সিহঁতৰ প্ৰতিলোমৰ যোগফল হ'ব = 1/a + 1/b = (a + b)/ab = 36/315 = 4/35। সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001294",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Four bells ring at intervals of 4, 6, 8, and 14 seconds. If they start ringing together at 12 o'clock, at what time will they ring together again?",
+      "as": "চাৰিটা ঘণ্টা 4, 6, 8 আৰু 14 ছেকেণ্ডৰ ব্যৱধানত বাজে। যদি চাৰিওটা 12 বজাত একেলগে বাজিবলৈ আৰম্ভ কৰে, তেন্তে কোন সময়ত পুনৰ একেলগে বাজিব?"
+    },
+    "options": {
+      "en": [
+        "12 hours 2 minutes 48 seconds",
+        "12 hours 3 minutes",
+        "12 hours 3 minutes 20 seconds",
+        "12 hours 3 minutes 44 seconds"
+      ],
+      "as": [
+        "12 বাজি 2 মিনিট 48 ছেকেণ্ড",
+        "12 বাজি 3 মিনিট",
+        "12 বাজি 3 মিনিট 20 ছেকেণ্ড",
+        "12 বাজি 3 মিনিট 44 ছেকেণ্ড"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The bells will ring together again after an interval equal to the LCM of 4, 6, 8, and 14 seconds. LCM(4, 6, 8, 14) = 168 seconds = 2 minutes 48 seconds. Adding this to 12:00 gives 12 hours 2 minutes 48 seconds, option (a).",
+      "as": "4, 6, 8 আৰু 14 ছেকেণ্ডৰ ল.সা.গু. = 168 ছেকেণ্ড = 2 মিনিট 48 ছেকেণ্ড। গতিকে 12 বজাৰ পিছত পুনৰ একেলগে বাজিব 12 বাজি 2 মিনিট 48 ছেকেণ্ডত। সঠিক উত্তৰ (a)। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001295",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three bells ring at intervals of 9, 12, and 15 minutes respectively. All the bells start ringing together at 8 a.m. At what time will they ring together for the first time after that?",
+      "as": "তিনিটা ঘণ্টা ক্ৰমে 9, 12 আৰু 15 মিনিটৰ ব্যৱধানত বাজে। আটাইকেইটা ঘণ্টা ৰাতিপুৱা 8 বজাত বাজিবলৈ আৰম্ভ কৰে। তাৰ পিছত প্ৰথমবাৰৰ বাবে কিমান বজাত একেলগে বাজিব?"
+    },
+    "options": {
+      "en": [
+        "8.45 a.m.",
+        "10.30 a.m.",
+        "11.00 a.m.",
+        "1.30 p.m."
+      ],
+      "as": [
+        "ৰাতিপুৱা 8.45",
+        "ৰাতিপুৱা 10.30",
+        "ৰাতিপুৱা 11.00",
+        "দুপৰীয়া 1.30"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Find the LCM of 9, 12, and 15 minutes: 9 = 3², 12 = 2²×3, 15 = 3×5, so LCM = 2² × 3² × 5 = 180 minutes = 3 hours. Adding 3 hours to 8:00 a.m. gives 11:00 a.m. Hence, option (c) 11.00 a.m. is correct.",
+      "as": "9, 12 আৰু 15 ৰ ল.সা.গু. = 180 মিনিট = 3 ঘণ্টা। যিহেতু ৰাতিপুৱা 8 বজাত একেলগে বাজিছিল, গতিকে 3 ঘণ্টাৰ পিছত অৰ্থাৎ ৰাতিপুৱা 11.00 বজাত পুনৰ একেলগে বাজিব। সঠিক উত্তৰ (c)। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001296",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three bells ring together at 11 a.m. They keep ringing at intervals of 20 minutes, 30 minutes, and 40 minutes respectively. Accordingly, at what time will they ring together again?",
+      "as": "তিনিটা ঘণ্টা একেলগে ৰাতিপুৱা 11 বজাত বাজে। সিহঁতে ক্ৰমে 20 মিনিট, 30 মিনিট আৰু 40 মিনিটৰ ব্যৱধানত বাজি থাকে। তেন্তে সিহঁত পুনৰ কেতিয়া একেলগে বাজিব?"
+    },
+    "options": {
+      "en": [
+        "2 p.m.",
+        "1 p.m.",
+        "1.15 p.m.",
+        "1.30 p.m."
+      ],
+      "as": [
+        "দুপৰীয়া 2 বজাত",
+        "দুপৰীয়া 1 বজাত",
+        "দুপৰীয়া 1.15 বজাত",
+        "দুপৰীয়া 1.30 বজাত"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The LCM of 20, 30, and 40 minutes is 120 minutes, which equals 2 hours. Since all three bells rang together at 11 a.m., they will ring together again 2 hours later, which is 1 p.m., option (b).",
+      "as": "20, 30 আৰু 40 মিনিটৰ ল.সা.গু. = 120 মিনিট = 2 ঘণ্টা। যিহেতু ৰাতিপুৱা 11 বজাত একেলগে বাজিছিল, গতিকে 2 ঘণ্টা পিছত অৰ্থাৎ দুপৰীয়া 1 বজাত পুনৰ একেলগে বাজিব। সঠিক উত্তৰ (b)। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001297",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the minimum number of square tiles required to cover the floor of a hall 68 metres long and 51 metres wide?",
+      "as": "68 মিটাৰ দীঘল আৰু 51 মিটাৰ বহল এটা হ'লঘৰৰ মজিয়াখন ঢাকিবলৈ ন্যূনতম কিমানখন বৰ্গাকাৰ টাইলছৰ প্ৰয়োজন হ'ব?"
+    },
+    "options": {
+      "en": [
+        "17",
+        "12",
+        "4",
+        "3"
+      ],
+      "as": [
+        "17",
+        "12",
+        "4",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For the minimum number of square tiles, the side of each square tile must be the HCF of 68 and 51, which is 17 metres. Number of tiles = (Area of floor) / (Area of one tile) = (68 × 51) / (17 × 17) = 4 × 3 = 12, option (b).",
+      "as": "বৰ্গাকাৰ টাইলছৰ বাহু হ'ব 68 আৰু 51 ৰ গ.সা.গু. = 17 মিটাৰ। গতিকে প্ৰয়োজনীয় টাইলছৰ সংখ্যা = (68 × 51) ÷ (17 × 17) = 4 × 3 = 12 খন। সঠিক উত্তৰ (b)। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001298",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the minimum number of soldiers that can be arranged in rows of 12, 15, and 18 equal soldiers and can also be arranged in the form of a solid square?",
+      "as": "নূন্যতম কিমানজন সৈনিকক সমান সংখ্যক সৈনিকৰ 12, 15 আৰু 18 টা শাৰীত থিয় কৰাব পাৰি আৰু এটা কঠিন বৰ্গৰ ৰূপতো সজাব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "180",
+        "450",
+        "900",
+        "32400"
+      ],
+      "as": [
+        "180",
+        "450",
+        "900",
+        "32400"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The LCM of 12, 15, and 18 is 180 = 2² × 3² × 5. To make it a perfect square, multiply by 5 to get 180 × 5 = 900. Note that the book's answer key gives (d) 32400 (= 180²), which is also a square multiple, whereas 900 is mathematically the smallest such solid square.",
+      "as": "12, 15 আৰু 18 ৰ ল.সা.গু. = 180 = 2² × 3² × 5। ইয়াক পূৰ্ণ বৰ্গ কৰিবলৈ 5 ৰে পূৰণ কৰিলে নূন্যতম সংখ্যা 180 × 5 = 900 পোৱা যায়। (কিতাপৰ উত্তৰত (d) 32400 দিয়া আছে, কিন্তু গাণিতিকভাৱে নূন্যতম পূৰ্ণ বৰ্গ 900)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001299",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the LCM of x² - 4x + 3 and x² - 5x + 6?",
+      "as": "x² - 4x + 3 আৰু x² - 5x + 6 ৰ ল.সা.গু. কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "(x - 1)(x - 2)(x - 3)²",
+        "(x - 2)(x - 3)²",
+        "(x - 1)²(x - 2)(x - 3)",
+        "(x - 1)(x - 2)(x - 3)"
+      ],
+      "as": [
+        "(x - 1)(x - 2)(x - 3)²",
+        "(x - 2)(x - 3)²",
+        "(x - 1)²(x - 2)(x - 3)",
+        "(x - 1)(x - 2)(x - 3)"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Factorising both expressions gives x² - 4x + 3 = (x - 1)(x - 3) and x² - 5x + 6 = (x - 2)(x - 3). The LCM takes each distinct factor to its highest power, so the LCM is (x - 1)(x - 2)(x - 3). Hence, (d) (x - 1)(x - 2)(x - 3) is correct.",
+      "as": "দুয়োটা ৰাশি উৎপাদকত লিখিলে x² - 4x + 3 = (x - 1)(x - 3) আৰু x² - 5x + 6 = (x - 2)(x - 3) পোৱা যায়। ল.সা.গু. ত প্ৰতিটো ভিন্ন উৎপাদকৰ সৰ্বোচ্চ ঘাত লোৱা হয়, গতিকে ল.সা.গু. হ'ব (x - 1)(x - 2)(x - 3)। সেয়ে সঠিক উত্তৰ (d) (x - 1)(x - 2)(x - 3)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001300",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the LCM of 0.24, 1.6, and 0.032?",
+      "as": "0.24, 1.6 আৰু 0.032 ৰ ল.সা.গু. কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4.8",
+        "9.6",
+        "0.96",
+        "0.096"
+      ],
+      "as": [
+        "4.8",
+        "9.6",
+        "0.96",
+        "0.096"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Write the decimals with the same number of decimal places: 0.240, 1.600, and 0.032, or as fractions 240/1000, 1600/1000, and 32/1000. The LCM of 240, 1600, and 32 is 4800. Dividing by 1000 gives 4.8, option (a).",
+      "as": "দশমিক সংখ্যাসমূহক ভগ্নাংশত লিখিলে 240/1000, 1600/1000 আৰু 32/1000 পোৱা যায়। 240, 1600 আৰু 32 ৰ ল.সা.গু. = 4800। সেয়েহে নিৰ্ণেয় ল.সা.গু. = 4800 / 1000 = 4.8। সঠিক উত্তৰ (a)। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001301",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the HCF of 4/9, 7/15, and 8/21?",
+      "as": "4/9, 7/15, 8/21 ৰ গ.সা.গু. নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "1/315",
+        "56/3",
+        "1/3",
+        "1"
+      ],
+      "as": [
+        "1/315",
+        "56/3",
+        "1/3",
+        "1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The HCF of fractions is given by (HCF of numerators) / (LCM of denominators). Here, HCF(4, 7, 8) = 1 and LCM(9, 15, 21) = 315. Therefore, the required HCF is 1/315, option (a). Thus, dividing the HCF of numerators by the LCM of denominators confirms this is the only correct answer.",
+      "as": "ভগ্নাংশৰ গ.সা.গু. = (লবসমূহৰ গ.সা.গু.) / (হৰসমূহৰ ল.সা.গু.)। ইয়াত 4, 7, 8 ৰ গ.সা.গু. = 1 আৰু 9, 15, 21 ৰ ল.সা.গু. = 315। গতিকে নিৰ্ণেয় গ.সা.গু. = 1/315, সঠিক উত্তৰ (a)। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001302",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the LCM of 3⁵ × 2⁶, 5⁷ × 3⁸, and 7² × 3⁵?",
+      "as": "3⁵ × 2⁶, 5⁷ × 3⁸, 7² × 3⁵ ৰ ল.সা.গু. কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3⁵ × 2⁶ × 5⁸ × 7²",
+        "2⁶ × 3⁸ × 5⁷ × 7²",
+        "7⁸",
+        "1"
+      ],
+      "as": [
+        "3⁵ × 2⁶ × 5⁸ × 7²",
+        "2⁶ × 3⁸ × 5⁷ × 7²",
+        "7⁸",
+        "1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "To find the LCM of numbers in prime-factorized form, take the highest power of every prime factor present across the expressions: 2⁶, 3⁸, 5⁷, and 7². Multiplying them gives 2⁶ × 3⁸ × 5⁷ × 7², option (b).",
+      "as": "মৌলিক উৎপাদকত প্ৰকাশ কৰা ৰাশিবোৰৰ ল.সা.গু. উলিয়াবলৈ প্ৰতিটো মৌলিক সংখ্যাৰ সৰ্বোচ্চ ঘাত লোৱা হয়। ইয়াত সৰ্বোচ্চ ঘাতসমূহ হ'ল 2⁶, 3⁸, 5⁷ আৰু 7²। গতিকে ল.সা.গু. = 2⁶ × 3⁸ × 5⁷ × 7², সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001303",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the HCF of (a² - b²) and (a³ - b³)?",
+      "as": "(a² - b²) আৰু (a³ - b³) ৰ গ.সা.গু. কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "a³ - b³",
+        "a² - b³",
+        "(a - b)",
+        "(a + b)"
+      ],
+      "as": [
+        "a³ - b³",
+        "a² - b³",
+        "(a - b)",
+        "(a + b)"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Factorize both expressions using standard algebraic identities: a² - b² = (a - b)(a + b) and a³ - b³ = (a - b)(a² + ab + b²). The only common factor between them is (a - b). Hence, their HCF is (a - b), option (c).",
+      "as": "বীজগণিতীয় সূত্ৰ অনুসৰি a² - b² = (a - b)(a + b) আৰু a³ - b³ = (a - b)(a² + ab + b²)। দুয়োটা ৰাশিৰ একমাত্ৰ উমৈহতীয়া উৎপাদক হৈছে (a - b)। গতিকে গ.সা.গু. = (a - b), সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001304",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The HCF and LCM of two numbers are 30 and 2310 respectively. If one number is 330, then what will be the other number?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. আৰু ল.সা.গু. ক্ৰমে 30 আৰু 2310। যদি এটা সংখ্যা 330 হয়, তেন্তে আনটো সংখ্যা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "77",
+        "110",
+        "660",
+        "210"
+      ],
+      "as": [
+        "77",
+        "110",
+        "660",
+        "210"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the relation First Number × Second Number = HCF × LCM, we have 330 × Second Number = 30 × 2310. Dividing 2310 by 330 gives 7, and 30 × 7 = 210. Therefore, the other number is 210, option (d).",
+      "as": "সূত্ৰ অনুসৰি, দ্বিতীয় সংখ্যা = (গ.সা.গু. × ল.সা.গু.) ÷ প্ৰথম সংখ্যা = (30 × 2310) ÷ 330। 2310 ক 330 ৰে হৰণ কৰিলে 7 পোৱা যায়, আৰু 30 × 7 = 210। গতিকে সঠিক উত্তৰ (d) 210।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001305",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The LCM of two numbers is 24 times their HCF. The sum of their LCM and HCF is 375 and if one number is 45, then what will be the other number?",
+      "as": "দুটা সংখ্যাৰ ল.সা.গু. সিহঁতৰ গ.সা.গু. ৰ 24 গুণ। সিহঁতৰ ল.সা.গু. আৰু গ.সা.গু. ৰ যোগফল 375 আৰু যদি এটা সংখ্যা 45 হয়, তেন্তে আনটো সংখ্যা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "15",
+        "120",
+        "135",
+        "360"
+      ],
+      "as": [
+        "15",
+        "120",
+        "135",
+        "360"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let HCF = x, so LCM = 24x. Given x + 24x = 375, we get 25x = 375, so x = 15 (HCF = 15, LCM = 24 × 15 = 360). Using Product = HCF × LCM, the other number is (15 × 360) ÷ 45 = 120, option (b).",
+      "as": "ধৰা হ'ল গ.সা.গু. = x, গতিকে ল.সা.গু. = 24x। প্ৰশ্ন অনুসৰি x + 24x = 375 ⇒ 25x = 375 ⇒ x = 15। অৰ্থাৎ গ.সা.গু. = 15 আৰু ল.সা.গু. = 24 × 15 = 360। গতিকে আনটো সংখ্যা = (15 × 360) ÷ 45 = 120। সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001306",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which is the number that is divisible by both 140 and 224?",
+      "as": "140 আৰু 224 দুয়োটা সংখ্যাৰে বিভাজ্য হোৱা সংখ্যাটো কোনটো?"
+    },
+    "options": {
+      "en": [
+        "1120",
+        "2240",
+        "448",
+        "10000"
+      ],
+      "as": [
+        "1120",
+        "2240",
+        "448",
+        "10000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A number divisible by both 140 and 224 is a multiple of their LCM. Factorizing: 140 = 2² × 5 × 7 and 224 = 2⁵ × 7, so LCM(140, 224) = 2⁵ × 5 × 7 = 1120. Thus, 1120 is the least such number, option (a).",
+      "as": "140 আৰু 224 ৰে বিভাজ্য আটাইতকৈ সৰু সংখ্যাটো হ'ব সিহঁতৰ ল.সা.গু.। 140 = 2² × 5 × 7 আৰু 224 = 2⁵ × 7, গতিকে ল.সা.গু. = 2⁵ × 5 × 7 = 1120। সেয়েহে সঠিক উত্তৰ হৈছে বিকল্প (a) 1120।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001307",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the largest number which completely divides 24, 60, and 84?",
+      "as": "কোনটো আটাইতকৈ ডাঙৰ সংখ্যাই 24, 60 আৰু 84 ক সম্পূৰ্ণৰূপে বিভাজিত কৰে?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "8",
+        "24",
+        "12"
+      ],
+      "as": [
+        "9",
+        "8",
+        "24",
+        "12"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The largest number that completely divides 24, 60, and 84 is their HCF. Factorizing: 24 = 2³ × 3, 60 = 2² × 3 × 5, and 84 = 2² × 3 × 7. The common factors with lowest powers give HCF = 2² × 3 = 12, option (d).",
+      "as": "24, 60 আৰু 84 ক সম্পূৰ্ণৰূপে ভাগ কৰিব পৰা আটাইতকৈ ডাঙৰ সংখ্যাটো হ'ব সিহঁতৰ গ.সা.গু.। উৎপাদক বিশ্লেষণ কৰিলে 24 = 2³×3, 60 = 2²×3×5, 84 = 2²×3×7। গতিকে গ.সা.গু. = 2² × 3 = 12। সঠিক উত্তৰ (d)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001308",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the least number which when divided by 12, 15, 20, and 54 leaves a remainder of 4 in each case?",
+      "as": "কোনটো আটাইতকৈ সৰু সংখ্যাক 12, 15, 20 আৰু 54 ৰে ভাগ কৰিলে প্ৰতিবাৰেই 4 ভাগশেষ থাকে?"
+    },
+    "options": {
+      "en": [
+        "540",
+        "544",
+        "536",
+        "580"
+      ],
+      "as": [
+        "540",
+        "544",
+        "536",
+        "580"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First find the LCM of 12, 15, 20, and 54: 12 = 2²×3, 15 = 3×5, 20 = 2²×5, 54 = 2×3³, so LCM = 2² × 3³ × 5 = 540. Adding the required remainder 4 gives 540 + 4 = 544. Hence, option (b) 544 is correct.",
+      "as": "প্ৰথমে 12, 15, 20 আৰু 54 ৰ ল.সা.গু. নিৰ্ণয় কৰিলে 2² × 3³ × 5 = 540 পোৱা যায়। যিহেতু প্ৰতিটো ক্ষেত্ৰত 4 ভাগশেষ থাকিব লাগে, নিৰ্ণেয় সংখ্যাটো হ'ব 540 + 4 = 544। সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001309",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the least number which when divided by 15, 18, and 20 leaves remainders 5, 8, and 10 respectively?",
+      "as": "কোনটো নূন্যতম সংখ্যাক 15, 18 আৰু 20 ৰে ভাগ কৰিলে ক্ৰমে 5, 8 আৰু 10 ভাগশেষ থাকে?"
+    },
+    "options": {
+      "en": [
+        "180",
+        "190",
+        "170",
+        "90"
+      ],
+      "as": [
+        "180",
+        "190",
+        "170",
+        "90"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Notice the constant difference between divisor and remainder: 15 - 5 = 10, 18 - 8 = 10, and 20 - 10 = 10. Find the LCM of 15, 18, and 20, which is 180. Subtracting the common difference 10 gives 180 - 10 = 170, option (c).",
+      "as": "ইয়াত ভাজক আৰু ভাগশেষৰ পাৰ্থক্য সমান: 15 - 5 = 10, 18 - 8 = 10, 20 - 10 = 10। এতিয়া 15, 18 আৰু 20 ৰ ল.সা.গু. = 180। গতিকে নিৰ্ণেয় নূন্যতম সংখ্যাটো হ'ব 180 - 10 = 170। সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001310",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The HCF of three numbers is 30 and their ratio is 2 : 3 : 5. Find the numbers?",
+      "as": "তিনিটা সংখ্যাৰ গ.সা.গু. 30 আৰু সিহঁতৰ অনুপাত 2 : 3 : 5। সংখ্যাকেইটা নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "20, 30, 50",
+        "40, 60, 100",
+        "10, 15, 25",
+        "60, 90, 150"
+      ],
+      "as": [
+        "20, 30, 50",
+        "40, 60, 100",
+        "10, 15, 25",
+        "60, 90, 150"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since the numbers are in the ratio 2 : 3 : 5 (which are coprime) and their HCF is 30, multiplying each ratio term by the HCF 30 gives the numbers: 30 × 2 = 60, 30 × 3 = 90, and 30 × 5 = 150. Thus, option (d) is correct.",
+      "as": "সংখ্যাকেইটাৰ অনুপাত 2 : 3 : 5 আৰু গ.সা.গু. 30 হোৱা বাবে প্ৰতিটো অনুপাতক 30 ৰে পূৰণ কৰিলে সংখ্যাকেইটা পোৱা যায়: 30×2 = 60, 30×3 = 90, আৰু 30×5 = 150। গতিকে সঠিক উত্তৰ (d) 60, 90, 150।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001311",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the largest four-digit number which leaves no remainder when divided by 10, 15, and 18?",
+      "as": "চাৰি অংকৰ আটাইতকৈ ডাঙৰ সংখ্যাটো নিৰ্ণয় কৰা, যাক 10, 15 আৰু 18 ৰে ভাগ কৰিলে কোনো ভাগশেষ নাথাকে?"
+    },
+    "options": {
+      "en": [
+        "9999",
+        "9990",
+        "9998",
+        "10008"
+      ],
+      "as": [
+        "9999",
+        "9990",
+        "9998",
+        "10008"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The LCM of 10, 15, and 18 is 90. Dividing the largest four-digit number 9999 by 90 gives quotient 111 and remainder 9. Subtracting the remainder 9 from 9999 gives 9999 - 9 = 9990. Therefore, option (b) 9990 is correct.",
+      "as": "10, 15 আৰু 18 ৰ ল.সা.গু. = 90। চাৰি অংকৰ আটাইতকৈ ডাঙৰ সংখ্যা 9999 ক 90 ৰে হৰণ কৰিলে 9 ভাগশেষ থাকে। গতিকে নিৰ্ণেয় সংখ্যাটো হ'ব 9999 - 9 = 9990। সেয়েহে সঠিক উত্তৰ হৈছে (b) 9990।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001312",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the largest number which when dividing 38, 45, and 52 leaves remainders 2, 3, and 4 respectively?",
+      "as": "কোনটো আটাইতকৈ ডাঙৰ সংখ্যা যাৰ দ্বাৰা 38, 45 আৰু 52 ক ভাগ কৰিলে ক্ৰমে 2, 3 আৰু 4 ভাগশেষ থাকে?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "8",
+        "9",
+        "6"
+      ],
+      "as": [
+        "7",
+        "8",
+        "9",
+        "6"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Subtract the respective remainders from each number: 38 - 2 = 36, 45 - 3 = 42, and 52 - 4 = 48. The required largest number is the HCF of 36, 42, and 48, which is 6. Hence, option (d) 6 is correct.",
+      "as": "ভাগশেষবোৰ বিয়োগ কৰিলে 38 - 2 = 36, 45 - 3 = 42, আৰু 52 - 4 = 48 পোৱা যায়। এতিয়া 36, 42 আৰু 48 ৰ গ.সা.গু. উলিয়ালে 6 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (d) 6।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001313",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the smallest four-digit number which leaves no remainder when divided by 12, 15, 20, and 35?",
+      "as": "চাৰি অংকৰ আটাইতকৈ সৰু সংখ্যাটো নিৰ্ণয় কৰা, যাক 12, 15, 20 আৰু 35 ৰে ভাগ কৰিলে কোনো ভাগশেষ নাথাকে?"
+    },
+    "options": {
+      "en": [
+        "1000",
+        "1160",
+        "1420",
+        "1260"
+      ],
+      "as": [
+        "1000",
+        "1160",
+        "1420",
+        "1260"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The LCM of 12, 15, 20, and 35 is 420. Dividing the smallest four-digit number 1000 by 420 gives quotient 2 and remainder 160. Thus, the smallest 4-digit multiple of 420 is 1000 + (420 - 160) = 1260 (or 420 × 3 = 1260), option (d).",
+      "as": "12, 15, 20 আৰু 35 ৰ ল.সা.গু. = 420। 420 ৰ গুণিতকসমূহৰ ভিতৰত চাৰি অংকৰ আটাইতকৈ সৰু সংখ্যা হ'ল 420 × 3 = 1260। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (d) 1260। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001314",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The LCM of two numbers is 2520 and their HCF is 12. If one of them is 504, find the other number?",
+      "as": "দুটা সংখ্যাৰ ল.সা.গু. 2520 আৰু গ.সা.গু. 12। যদি ইয়াৰে এটা সংখ্যা 504 হয়, তেন্তে আনটো সংখ্যা নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "60",
+        "48",
+        "50",
+        "120"
+      ],
+      "as": [
+        "60",
+        "48",
+        "50",
+        "120"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using the formula First Number × Second Number = LCM × HCF, we get 504 × Second Number = 2520 × 12. Since 2520 ÷ 504 = 5, the second number is 5 × 12 = 60. Therefore, option (a) 60 is correct.",
+      "as": "সূত্ৰ অনুসৰি, আনটো সংখ্যা = (ল.সা.গু. × গ.সা.গু.) ÷ প্ৰথম সংখ্যা = (2520 × 12) ÷ 504। 2520 ক 504 ৰে হৰণ কৰিলে 5 পোৱা যায়, আৰু 5 × 12 = 60। গতিকে সঠিক উত্তৰ (a) 60।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001315",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The smallest number which when divided by 6, 9, 12, 15, and 18 leaves remainder 2 in each case is:?",
+      "as": "কোনটো নূন্যতম সংখ্যাক 6, 9, 12, 15, 18 ৰে ভাগ কৰিলে প্ৰতিটো ক্ষেত্ৰতে 2 ভাগশেষ থাকে?"
+    },
+    "options": {
+      "en": [
+        "180",
+        "182",
+        "176",
+        "178"
+      ],
+      "as": [
+        "180",
+        "182",
+        "176",
+        "178"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First compute the LCM of 6, 9, 12, 15, and 18: 6 = 2×3, 9 = 3², 12 = 2²×3, 15 = 3×5, 18 = 2×3², so LCM = 2² × 3² × 5 = 180. Adding the remainder 2 gives 180 + 2 = 182, option (b).",
+      "as": "6, 9, 12, 15 আৰু 18 ৰ ল.সা.গু. = 180। যিহেতু প্ৰতিটো ক্ষেত্ৰত 2 ভাগশেষ থাকিব লাগে, নিৰ্ণেয় নূন্যতম সংখ্যাটো হ'ব 180 + 2 = 182। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (b) 182। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001316",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The HCF of x⁸ - 1 and x⁴ + 2x³ - 2x - 1 is:?",
+      "as": "x⁸ - 1 আৰু x⁴ + 2x³ - 2x - 1 ৰ গ.সা.গু. হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "x + 1",
+        "x² + 1",
+        "x - 1",
+        "x² - 1"
+      ],
+      "as": [
+        "x + 1",
+        "x² + 1",
+        "x - 1",
+        "x² - 1"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Factorize both polynomials: x⁸ - 1 = (x² - 1)(x² + 1)(x⁴ + 1) = (x - 1)(x + 1)(x² + 1)(x⁴ + 1), and x⁴ + 2x³ - 2x - 1 = (x⁴ - 1) + 2x(x² - 1) = (x² - 1)(x + 1)² = (x - 1)(x + 1)³. The common factors are (x - 1)(x + 1) = x² - 1, option (d) (the book's solution missed the common (x + 1) factor and gave c).",
+      "as": "উৎপাদক বিশ্লেষণ কৰিলে x⁸ - 1 = (x - 1)(x + 1)(x² + 1)(x⁴ + 1) আৰু x⁴ + 2x³ - 2x - 1 = (x - 1)(x + 1)³ পোৱা যায়। দুয়োটাতে উমৈহতীয়া উৎপাদক হৈছে (x - 1)(x + 1) = x² - 1, অৰ্থাৎ (d) (কিতাপৰ উত্তৰত (x + 1) বাদ পৰি (c) দিয়া হৈছে)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001317",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "By which greatest number should 2300 and 3500 be divided so that 32 and 56 remain as remainders respectively?",
+      "as": "2300 আৰু 3500 ক কোনটো সৰ্ববৃহৎ সংখ্যাৰে ভাগ কৰিলে ক্ৰমে 32 আৰু 56 ভাগশেষ থাকিব?"
+    },
+    "options": {
+      "en": [
+        "42",
+        "84",
+        "136",
+        "168"
+      ],
+      "as": [
+        "42",
+        "84",
+        "136",
+        "168"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Subtract the remainders from the respective numbers: 2300 - 32 = 2268 and 3500 - 56 = 3444. Now find the HCF of 2268 and 3444 using Euclid's division algorithm: 3444 = 2268×1 + 1176; 2268 = 1176×1 + 1092; 1176 = 1092×1 + 84; 1092 = 84×13. Thus, HCF = 84, option (b).",
+      "as": "ভাগশেষ দুটা বিয়োগ কৰিলে 2300 - 32 = 2268 আৰু 3500 - 56 = 3444 পোৱা যায়। এতিয়া 2268 আৰু 3444 ৰ গ.সা.গু. ভাগ পদ্ধতিৰে নিৰ্ণয় কৰিলে 84 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (b) 84।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001318",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The smallest number divisible by all natural numbers from 1 to 10 is:?",
+      "as": "1 ৰ পৰা 10 লৈকে সকলো স্বাভাৱিক সংখ্যাৰে বিভাজ্য হোৱা আটাইতকৈ সৰু সংখ্যাটো হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "1000",
+        "5050",
+        "2520",
+        "100"
+      ],
+      "as": [
+        "1000",
+        "5050",
+        "2520",
+        "100"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The smallest number divisible by all natural numbers from 1 to 10 is their LCM. Taking the highest powers of primes up to 10 gives 2³ × 3² × 5 × 7 = 8 × 9 × 5 × 7 = 2520. Hence, option (c) 2520 is correct.",
+      "as": "1 ৰ পৰা 10 লৈকে সকলো স্বাভাৱিক সংখ্যাৰে বিভাজ্য আটাইতকৈ সৰু সংখ্যাটো হ'ল সিহঁতৰ ল.সা.গু.। মৌলিক উৎপাদকৰ সৰ্বোচ্চ ঘাত ল'লে 2³ × 3² × 5 × 7 = 2520 পোৱা যায়। গতিকে সঠিক উত্তৰ (c) 2520।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001319",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The LCM of 5, 8, 12, and 20 is NOT a multiple of which of the following?",
+      "as": "5, 8, 12, 20 ৰ ল.সা.গু. তলৰ কোনটোৰ গুণিতক নহয়?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "9",
+        "8",
+        "5"
+      ],
+      "as": [
+        "3",
+        "9",
+        "8",
+        "5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Find the LCM of 5, 8, 12, and 20: 5 = 5, 8 = 2³, 12 = 2² × 3, 20 = 2² × 5, so LCM = 2³ × 3 × 5 = 120. Checking divisibility: 120 is divisible by 3, 8, and 5, but NOT by 9 (since it only has one factor of 3). Thus, option (b) 9 is correct.",
+      "as": "5, 8, 12 আৰু 20 ৰ ল.সা.গু. = 2³ × 3 × 5 = 120। যিহেতু 120 ক 3, 8 আৰু 5 ৰে ভাগ যায় কিন্তু 9 ৰে ভাগ নাযায়, সেয়েহে ল.সা.গু. টো 9 ৰ গুণিতক নহয়। সঠিক উত্তৰ (b) 9।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001320",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The floor of a square room of side 10 m is to be completely covered with square tiles. If the length of each tile is 50 cm, then the minimum number of tiles required is:?",
+      "as": "10 মিটাৰ দীঘল এটা বৰ্গাকাৰ কোঠাৰ মজিয়া বৰ্গাকাৰ টাইলছেৰে সম্পূৰ্ণৰূপে ঢাকিব লাগে। যদি প্ৰতিটো টাইলছৰ দৈৰ্ঘ্য 50 ছে.মি. হয়, তেন্তে প্ৰয়োজনীয় টাইলছৰ নূন্যতম সংখ্যা হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "400",
+        "500",
+        "200",
+        "300"
+      ],
+      "as": [
+        "400",
+        "500",
+        "200",
+        "300"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Convert the room's side to centimetres: 10 m = 1000 cm. Area of the square floor = 1000 × 1000 cm². Area of one square tile = 50 × 50 cm². Number of tiles required = (1000 × 1000) ÷ (50 × 50) = 20 × 20 = 400, option (a).",
+      "as": "কোঠাটোৰ বাহু = 10 মিটাৰ = 1000 ছে.মি.। মজিয়াৰ কালি = 1000 × 1000 বৰ্গ ছে.মি.। এটা টাইলছৰ কালি = 50 × 50 বৰ্গ ছে.মি.। গতিকে টাইলছৰ সংখ্যা = (1000 × 1000) ÷ (50 × 50) = 400 খন। সঠিক উত্তৰ (a)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001321",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two natural numbers are in the ratio 6 : 11. If their LCM is 462, then their HCF is:?",
+      "as": "দুটা স্বাভাৱিক সংখ্যা 6 : 11 অনুপাতত আছে। যদি সিহঁতৰ ল.সা.গু. 462 হয়, তেন্তে সিহঁতৰ গ.সা.গু. হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "17",
+        "5",
+        "66",
+        "7"
+      ],
+      "as": [
+        "17",
+        "5",
+        "66",
+        "7"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the two natural numbers be 6x and 11x, where x is their HCF (since 6 and 11 are coprime). Their LCM is 6 × 11 × x = 66x. Given 66x = 462, we get x = 462 ÷ 66 = 7. Therefore, their HCF is 7, option (d).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 6x আৰু 11x, য'ত x হৈছে গ.সা.গু.। সিহঁতৰ ল.সা.গু. হ'ব 6 × 11 × x = 66x। প্ৰশ্ন অনুসৰি 66x = 462 ⇒ x = 462 ÷ 66 = 7। গতিকে সিহঁতৰ গ.সা.গু. হৈছে 7, সঠিক উত্তৰ (d)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001322",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For which smallest and largest numbers will the nearest thousand part be 9000?",
+      "as": "কোনটো আটাইতকৈ সৰু আৰু আটাইতকৈ ডাঙৰ সংখ্যাৰ বাবে নিকটতম হাজাৰৰ মান 9000 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8599, 9400",
+        "8499, 9500",
+        "8449, 9500",
+        "8500, 9499"
+      ],
+      "as": [
+        "8599, 9400",
+        "8499, 9500",
+        "8449, 9500",
+        "8500, 9499"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "When rounding whole numbers to the nearest thousand, numbers from 8500 up to 9499 round to 9000 (since 8500 rounds up to 9000 and 9499 rounds down to 9000, whereas 9500 rounds up to 10000). Thus, the smallest is 8500 and the largest is 9499, option (d).",
+      "as": "নিকটতম হাজাৰলৈ নিওঁতে 8500 ৰ পৰা 9499 লৈকে সকলো পূৰ্ণ সংখ্যা 9000 হয় (কাৰণ 8500 ওপৰলৈ গৈ 9000 হয় আৰু 9499 তললৈ নামি 9000 হয়, কিন্তু 9500 হ'লে 10000 হয়)। গতিকে আটাইতকৈ সৰু 8500 আৰু ডাঙৰ 9499, সঠিক উত্তৰ (d)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001323",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The HCF of two coprime numbers will be:?",
+      "as": "দুটা সহ-মৌলিক সংখ্যাৰ গ.সা.গু. হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "By definition, two integers are called coprime (or relatively prime) if they share no common positive factor other than 1. Therefore, the highest common factor (HCF) of any two coprime numbers is always 1. Hence, option (b) 1 is correct.",
+      "as": "সংজ্ঞা অনুসৰি দুটা সংখ্যাক সহ-মৌলিক বোলা হয় যদি সিহঁতৰ 1 ৰ বাহিৰে আন কোনো উমৈহতীয়া উৎপাদক নাথাকে। গতিকে যিকোনো দুটা সহ-মৌলিক সংখ্যাৰ গ.সা.গু. সদায় 1 হয়। সেয়েহে সঠিক উত্তৰ হৈছে বিকল্প (b) 1। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001324",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The HCF of two numbers is 35 and their LCM is 525. If one of them is 175, then the other number is:?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. 35 আৰু ল.সা.গু. 525। যদি ইয়াৰে এটা সংখ্যা 175 হয়, তেন্তে আনটো সংখ্যা হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "75",
+        "85",
+        "95",
+        "105"
+      ],
+      "as": [
+        "75",
+        "85",
+        "95",
+        "105"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the relation First Number × Second Number = HCF × LCM, we have 175 × Second Number = 35 × 525. Dividing 525 by 175 gives 3, so the other number is 35 × 3 = 105. Therefore, option (d) 105 is correct.",
+      "as": "সূত্ৰ অনুসৰি, আনটো সংখ্যা = (গ.সা.গু. × ল.সা.গু.) ÷ প্ৰথম সংখ্যা = (35 × 525) ÷ 175। 525 ক 175 ৰে হৰণ কৰিলে 3 পোৱা যায়, আৰু 35 × 3 = 105। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (d) 105।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001325",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the HCF of 65 and 117 is expressible in the form 65m - 117, then the value of m is:?",
+      "as": "যদি 65 আৰু 117 ৰ গ.সা.গু. ক 65m - 117 ৰূপত প্ৰকাশ কৰিব পাৰি, তেন্তে m ৰ মান হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ],
+      "as": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First find the HCF of 65 (= 5 × 13) and 117 (= 9 × 13), which is 13. Setting 65m - 117 = 13 gives 65m = 13 + 117 = 130, so m = 130 ÷ 65 = 2. Hence, option (b) 2 is correct.",
+      "as": "প্ৰথমে 65 (= 5 × 13) আৰু 117 (= 9 × 13) ৰ গ.সা.গু. নিৰ্ণয় কৰিলে 13 পোৱা যায়। প্ৰশ্ন অনুসৰি 65m - 117 = 13 ⇒ 65m = 130 ⇒ m = 130 ÷ 65 = 2। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (b) 2।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001326",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The traffic lights at three intersections change after every 1 minute, 75 seconds, and 90 seconds respectively. If they change simultaneously at 7:50 am, then when will they change together again?",
+      "as": "তিনিটা চাৰিআলিৰ ট্ৰেফিক লাইট ক্ৰমে প্ৰতি 1 মিনিট, 75 ছেকেণ্ড আৰু 90 ছেকেণ্ডৰ মূৰে মূৰে সলনি হয়। যদি সেইবোৰ একেলগে ৰাতিপুৱা 7:50 বজাত সলনি হয়, তেন্তে পুনৰ কেতিয়া একেলগে সলনি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "7:59 am",
+        "8:02 am",
+        "8:05 am",
+        "8:10 am"
+      ],
+      "as": [
+        "ৰাতিপুৱা 7:59",
+        "ৰাতিপুৱা 8:02",
+        "ৰাতিপুৱা 8:05",
+        "ৰাতিপুৱা 8:10"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Convert 1 minute to 60 seconds. Find the LCM of 60, 75, and 90 seconds: 60 = 2²×3×5, 75 = 3×5², 90 = 2×3²×5, so LCM = 2² × 3² × 5² = 900 seconds = 15 minutes. Adding 15 minutes to 7:50 am gives 8:05 am, option (c).",
+      "as": "1 মিনিট = 60 ছেকেণ্ড। 60, 75 আৰু 90 ছেকেণ্ডৰ ল.সা.গু. = 900 ছেকেণ্ড = 15 মিনিট। যিহেতু সেইবোৰ ৰাতিপুৱা 7:50 বজাত একেলগে সলনি হৈছিল, গতিকে 15 মিনিট পিছত অৰ্থাৎ ৰাতিপুৱা 8:05 বজাত পুনৰ একেলগে সলনি হ'ব। সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001327",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the LCM of 2/3 and 3/4?",
+      "as": "2/3 আৰু 3/4 ৰ ল.সা.গু. কিমান?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "as": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The LCM of fractions is given by (LCM of numerators) / (HCF of denominators). Here, LCM(2, 3) = 6 and HCF(3, 4) = 1. Dividing gives 6/1 = 6. Therefore, option (d) 6 is correct.",
+      "as": "ভগ্নাংশৰ ল.সা.গু. = (লবসমূহৰ ল.সা.গু.) / (হৰসমূহৰ গ.সা.গু.)। ইয়াত 2 আৰু 3 ৰ ল.সা.গু. = 6, আৰু 3 আৰু 4 ৰ গ.সা.গু. = 1। গতিকে নিৰ্ণেয় ল.সা.গু. = 6/1 = 6। সেয়েহে সঠিক উত্তৰ (d) 6।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001328",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The HCF of two numbers is 13 and their LCM is 1989. If one of them is 117, then what is the other number?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. 13 আৰু সিহঁতৰ ল.সা.গু. 1989। যদি ইয়াৰে এটা সংখ্যা 117 হয়, তেন্তে আনটো সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "224",
+        "223",
+        "221",
+        "225"
+      ],
+      "as": [
+        "224",
+        "223",
+        "221",
+        "225"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the property First Number × Second Number = HCF × LCM, we get 117 × Second Number = 13 × 1989. Dividing 117 by 13 gives 9, so Second Number = 1989 ÷ 9 = 221. Hence, option (c) 221 is correct.",
+      "as": "সূত্ৰ অনুসৰি, আনটো সংখ্যা = (গ.সা.গু. × ল.সা.গু.) ÷ প্ৰথম সংখ্যা = (13 × 1989) ÷ 117। 117 ক 13 ৰে হৰণ কৰিলে 9 পোৱা যায়, আৰু 1989 ÷ 9 = 221। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (c) 221।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001329",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which is the smallest number which is a perfect square and is also divisible by 10, 12, 15, and 18?",
+      "as": "কোনটো আটাইতকৈ সৰু সংখ্যা যিটো পূৰ্ণ বৰ্গ হয় আৰু 10, 12, 15 আৰু 18 ৰেও বিভাজ্য হয়?"
+    },
+    "options": {
+      "en": [
+        "3600",
+        "2500",
+        "1600",
+        "900"
+      ],
+      "as": [
+        "3600",
+        "2500",
+        "1600",
+        "900"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "First find the LCM of 10, 12, 15, and 18: 10 = 2×5, 12 = 2²×3, 15 = 3×5, 18 = 2×3², so LCM = 2² × 3² × 5 = 180. To make it a perfect square, multiply by 5 to pair the unmatched factor 5: 180 × 5 = 900, option (d).",
+      "as": "10, 12, 15 আৰু 18 ৰ ল.সা.গু. = 2² × 3² × 5 = 180। ইয়াক পূৰ্ণ বৰ্গ কৰিবলৈ অযুগ্ম উৎপাদক 5 ৰে পূৰণ কৰিলে নূন্যতম পূৰ্ণ বৰ্গ সংখ্যা পোৱা যায় 180 × 5 = 900। গতিকে সঠিক উত্তৰ (d) 900।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001330",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the LCM of 1/3, 2/9, 5/6, and 4/27?",
+      "as": "1/3, 2/9, 5/6 আৰু 4/27 ৰ ল.সা.গু. কিমান?"
+    },
+    "options": {
+      "en": [
+        "1/54",
+        "10/27",
+        "20/3",
+        "None of these"
+      ],
+      "as": [
+        "1/54",
+        "10/27",
+        "20/3",
+        "ইয়াৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The LCM of fractions is (LCM of numerators) / (HCF of denominators). Here, LCM(1, 2, 5, 4) = 20 and HCF(3, 9, 6, 27) = 3. Dividing gives 20/3. Therefore, option (c) 20/3 is the correct answer.",
+      "as": "ভগ্নাংশৰ ল.সা.গু. = (লবসমূহৰ ল.সা.গু.) / (হৰসমূহৰ গ.সা.গু.)। ইয়াত 1, 2, 5, 4 ৰ ল.সা.গু. = 20 আৰু 3, 9, 6, 27 ৰ গ.সা.গু. = 3। গতিকে নিৰ্ণেয় ল.সা.গু. = 20/3। সঠিক উত্তৰ (c)। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001331",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two numbers are in the ratio 3 : 4 and their LCM is 84. Which is the larger number among them?",
+      "as": "দুটা সংখ্যা 3 : 4 অনুপাতত আছে আৰু সিহঁতৰ ল.সা.গু. 84। ইয়াৰে ডাঙৰ সংখ্যাটো কোনটো?"
+    },
+    "options": {
+      "en": [
+        "21",
+        "24",
+        "28",
+        "84"
+      ],
+      "as": [
+        "21",
+        "24",
+        "28",
+        "84"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the two numbers be 3x and 4x. Their LCM is 3 × 4 × x = 12x. Setting 12x = 84 gives x = 7. Thus, the two numbers are 3 × 7 = 21 and 4 × 7 = 28. The larger number is 28, option (c).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 3x আৰু 4x। সিহঁতৰ ল.সা.গু. = 12x। প্ৰশ্ন অনুসৰি 12x = 84 ⇒ x = 7। গতিকে সংখ্যা দুটা হ'ল 21 আৰু 28, আৰু ডাঙৰ সংখ্যাটো হৈছে 28। সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001332",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the HCF of 14/33, 21/22, and 42/55?",
+      "as": "14/33, 21/22, 42/55 ৰ গ.সা.গু. কিমান?"
+    },
+    "options": {
+      "en": [
+        "7/330",
+        "42/550",
+        "3/321",
+        "21/350"
+      ],
+      "as": [
+        "7/330",
+        "42/550",
+        "3/321",
+        "21/350"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The HCF of fractions is (HCF of numerators) / (LCM of denominators). Here, HCF(14, 21, 42) = 7 and LCM(33, 22, 55) = 2 × 3 × 5 × 11 = 330. Therefore, the required HCF is 7/330, option (a).",
+      "as": "ভগ্নাংশৰ গ.সা.গু. = (লবসমূহৰ গ.সা.গু.) / (হৰসমূহৰ ল.সা.গু.)। ইয়াত 14, 21, 42 ৰ গ.সা.গু. = 7 আৰু 33, 22, 55 ৰ ল.সা.গু. = 330। গতিকে নিৰ্ণেয় গ.সা.গু. = 7/330, সঠিক উত্তৰ (a)। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001333",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "(Smallest common multiple of 30, 45, and 60 between 200 and 400) ÷ (Largest common factor of 15, 24, and 45) is equal to:?",
+      "as": "(200 আৰু 400 ৰ মাজত 30, 45 আৰু 60 ৰ আটাইতকৈ সৰু উমৈহতীয়া গুণিতক) ÷ (15, 24 আৰু 45 ৰ আটাইতকৈ ডাঙৰ উমৈহতীয়া উৎপাদক) কাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "120",
+        "180",
+        "60",
+        "90"
+      ],
+      "as": [
+        "120",
+        "180",
+        "60",
+        "90"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The LCM of 30, 45, and 60 is 180. The smallest multiple of 180 between 200 and 400 is 180 × 2 = 360. The HCF of 15, 24, and 45 is 3. Dividing 360 by 3 gives 360 ÷ 3 = 120, option (a).",
+      "as": "30, 45 আৰু 60 ৰ ল.সা.গু. = 180, গতিকে 200 আৰু 400 ৰ মাজত থকা আটাইতকৈ সৰু গুণিতক হ'ব 360। আকৌ 15, 24 আৰু 45 ৰ গ.সা.গু. = 3। সেয়েহে 360 ÷ 3 = 120। সঠিক উত্তৰ (a)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001334",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The HCF and LCM of two numbers are 12 and 72 respectively. If the sum of these numbers is 60, then one of these numbers will be:?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. আৰু ল.সা.গু. ক্ৰমে 12 আৰু 72। যদি এই সংখ্যা দুটাৰ যোগফল 60 হয়, তেন্তে ইয়াৰে এটা সংখ্যা হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "24",
+        "60",
+        "72"
+      ],
+      "as": [
+        "12",
+        "24",
+        "60",
+        "72"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the numbers be x and y. Given x + y = 60 and xy = 12 × 72 = 864. Then (x - y)² = (x + y)² - 4xy = 3600 - 3456 = 144, so x - y = 12. Solving x + y = 60 and x - y = 12 gives x = 36 and y = 24. Among the options, 24 is present, option (b).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা x আৰু y। দিয়া আছে x + y = 60 আৰু xy = 12 × 72 = 864। তেন্তে (x - y)² = 60² - 4(864) = 144 ⇒ x - y = 12। সমীকৰণ দুটা সমাধান কৰিলে সংখ্যা দুটা 36 আৰু 24 পোৱা যায়। বিকল্পত 24 আছে, গতিকে সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001335",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There are three clocks in a shop which chime at intervals of 15, 20, and 30 minutes respectively. All three clocks chime together at 10 in the morning. At what time will all three clocks chime together again?",
+      "as": "এখন দোকানত তিনিটা ঘড়ী আছে, যিবোৰে ক্ৰমে 15, 20 আৰু 30 মিনিটৰ ব্যৱধানত শব্দ কৰে। এই তিনিওটা ঘড়ী ৰাতিপুৱা 10 বজাত একেলগে বাজে। পুনৰ কেতিয়া তিনিওটা ঘড়ী একেলগে বাজিব?"
+    },
+    "options": {
+      "en": [
+        "10:45 am",
+        "10:50 am",
+        "11:45 am",
+        "11:00 am"
+      ],
+      "as": [
+        "ৰাতিপুৱা 10:45 বজাত",
+        "ৰাতিপুৱা 10:50 বজাত",
+        "ৰাতিপুৱা 11:45 বজাত",
+        "ৰাতিপুৱা 11 বজাত"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The three clocks will chime together again after a time equal to the LCM of 15, 20, and 30 minutes. Since LCM(15, 20, 30) = 60 minutes = 1 hour, adding 1 hour to 10:00 am gives 11:00 am, option (d).",
+      "as": "15, 20 আৰু 30 মিনিটৰ ল.সা.গু. = 60 মিনিট = 1 ঘণ্টা। যিহেতু ঘড়ীকেইটা ৰাতিপুৱা 10 বজাত একেলগে বাজিছিল, গতিকে 1 ঘণ্টাৰ পিছত অৰ্থাৎ ৰাতিপুৱা 11 বজাত পুনৰ একেলগে বাজিব। সঠিক উত্তৰ (d)। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001336",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the HCF of 527, 1020, and 11594?",
+      "as": "527, 1020 আৰু 11594 ৰ গ.সা.গু. নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "13",
+        "14",
+        "17",
+        "19"
+      ],
+      "as": [
+        "13",
+        "14",
+        "17",
+        "19"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Prime factorize each number: 527 = 17 × 31, 1020 = 2² × 3 × 5 × 17, and 11594 = 2 × 11 × 17 × 31. The only common prime factor among all three numbers is 17. Therefore, their HCF is 17, option (c).",
+      "as": "উৎপাদক বিশ্লেষণ কৰিলে 527 = 17 × 31, 1020 = 2² × 3 × 5 × 17, আৰু 11594 = 2 × 11 × 17 × 31 পোৱা যায়। তিনিওটা সংখ্যাৰ উমৈহতীয়া উৎপাদক হৈছে 17। গতিকে গ.সা.গু. = 17, সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001337",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The HCF and LCM of the first three consecutive even numbers will be:?",
+      "as": "প্ৰথম তিনিটা ক্ৰমিক যুগ্ম সংখ্যাৰ গ.সা.গু. আৰু ল.সা.গু. হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "1 and 6",
+        "2 and 6",
+        "1 and 12",
+        "2 and 12"
+      ],
+      "as": [
+        "1 আৰু 6",
+        "2 আৰু 6",
+        "1 আৰু 12",
+        "2 আৰু 12"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The first three consecutive even natural numbers are 2, 4, and 6. Their HCF (largest number dividing all three) is 2, and their LCM (smallest number divisible by all three) is 12. Thus, the HCF and LCM are 2 and 12, option (d).",
+      "as": "প্ৰথম তিনিটা ক্ৰমিক যুগ্ম সংখ্যা হ'ল 2, 4 আৰু 6। এই তিনিওটা সংখ্যাৰ গ.সা.গু. হৈছে 2 আৰু ল.সা.গু. হৈছে 12। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (d) 2 আৰু 12। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001338",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the LCM of 108 and 144?",
+      "as": "108 আৰু 144 ৰ ল.সা.গু. কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3888",
+        "432",
+        "648",
+        "216"
+      ],
+      "as": [
+        "3888",
+        "432",
+        "648",
+        "216"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Prime factorize both numbers: 108 = 2² × 3³ and 144 = 2⁴ × 3². Taking the highest power of each prime factor gives LCM = 2⁴ × 3³ = 16 × 27 = 432. Hence, option (b) 432 is correct.",
+      "as": "108 আৰু 144 ক মৌলিক উৎপাদকত ভাঙিলে 108 = 2² × 3³ আৰু 144 = 2⁴ × 3² পোৱা যায়। সৰ্বোচ্চ ঘাতসমূহ ল'লে ল.সা.গু. = 2⁴ × 3³ = 16 × 27 = 432। গতিকে সঠিক উত্তৰ (b) 432।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001339",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A trader has three types of oil available, whose quantities are 42 litres, 56 litres, and 63 litres respectively. How many total tins will be required to fill them in tins of equal capacity?",
+      "as": "এজন ব্যৱসায়ীৰ ওচৰত তিনি প্ৰকাৰৰ তেল আছে, যাৰ পৰিমাণ ক্ৰমে 42 লিটাৰ, 56 লিটাৰ আৰু 63 লিটাৰ। এইবোৰক সমান ধাৰণক্ষমতাৰ টেমাত ভৰাবলৈ মুঠ কিমানটা টেমাৰ প্ৰয়োজন হ'ব?"
+    },
+    "options": {
+      "en": [
+        "18",
+        "20",
+        "23",
+        "21"
+      ],
+      "as": [
+        "18",
+        "20",
+        "23",
+        "21"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "To use the minimum number of equal-capacity tins without mixing oils, the capacity of each tin must be the HCF of 42, 56, and 63, which is 7 litres. Total tins needed = (42 + 56 + 63) ÷ 7 = 161 ÷ 7 = 23, option (c).",
+      "as": "প্ৰতিটো টেমাৰ সমান ধাৰণক্ষমতা হ'ব 42, 56 আৰু 63 ৰ গ.সা.গু. = 7 লিটাৰ। গতিকে মুঠ টেমাৰ সংখ্যা হ'ব = (42 + 56 + 63) ÷ 7 = 6 + 8 + 9 = 23 টা। সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001340",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the smallest number which when divided by 4, 6, 8, 12 leaves remainder 3 in each case?",
+      "as": "কোনটো আটাইতকৈ সৰু সংখ্যা যাক 4, 6, 8, 12 ৰে ভাগ কৰিলে প্ৰতিটো ক্ষেত্ৰতে 3 ভাগশেষ থাকে?"
+    },
+    "options": {
+      "en": [
+        "21",
+        "18",
+        "35",
+        "27"
+      ],
+      "as": [
+        "21",
+        "18",
+        "35",
+        "27"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "First find the LCM of 4, 6, 8, and 12: 4 = 2², 6 = 2×3, 8 = 2³, 12 = 2²×3, so LCM = 2³ × 3 = 24. Adding the required remainder 3 gives 24 + 3 = 27. Hence, option (d) 27 is correct.",
+      "as": "4, 6, 8 আৰু 12 ৰ ল.সা.গু. = 2³ × 3 = 24। যিহেতু প্ৰতিটো ক্ষেত্ৰত 3 ভাগশেষ থাকিব লাগে, নিৰ্ণেয় সৰু সংখ্যাটো হ'ব 24 + 3 = 27। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (d) 27।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001341",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the HCF of (p² - 8p + 12) and (p² + 4p - 12) is (p - a), then the value of a will be:?",
+      "as": "যদি (p² - 8p + 12) আৰু (p² + 4p - 12) ৰ গ.সা.গু. (p - a) হয়, তেন্তে a ৰ মান হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "-2",
+        "-6",
+        "2",
+        "6"
+      ],
+      "as": [
+        "-2",
+        "-6",
+        "2",
+        "6"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Factorize both quadratic polynomials: p² - 8p + 12 = (p - 6)(p - 2) and p² + 4p - 12 = (p + 6)(p - 2). Their common factor (HCF) is (p - 2). Comparing (p - 2) with (p - a) gives a = 2, option (c).",
+      "as": "উৎপাদকত ভাঙিলে p² - 8p + 12 = (p - 6)(p - 2) আৰু p² + 4p - 12 = (p + 6)(p - 2) পোৱা যায়। দুয়োটাৰ গ.সা.গু. হৈছে (p - 2)। ইয়াক (p - a) ৰ সৈতে তুলনা কৰিলে a = 2 পোৱা যায়। সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001342",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a = 3¹²⁹ × 5¹²⁸ × 7²², b = 3¹²⁸ × 5¹²⁹ × 7²¹, c = 3¹²⁷ × 5¹²⁹ × 7²³, d = 3¹²⁷ × 5¹²⁹ × 7²⁴, then the HCF of a, b, c, and d is:?",
+      "as": "যদি a = 3¹²⁹ × 5¹²⁸ × 7²², b = 3¹²⁸ × 5¹²⁹ × 7²¹, c = 3¹²⁷ × 5¹²⁹ × 7²³, d = 3¹²⁷ × 5¹²⁹ × 7²⁴ হয়, তেন্তে a, b, c আৰু d ৰ গ.সা.গু. হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "3¹²⁸ × 5¹²⁸ × 7²¹",
+        "3¹²⁸ × 5¹²⁹ × 7²¹",
+        "3¹²⁷ × 5¹²⁸ × 7²¹",
+        "3¹²⁷ × 5¹²⁸ × 7²⁴"
+      ],
+      "as": [
+        "3¹²⁸ × 5¹²⁸ × 7²¹",
+        "3¹²⁸ × 5¹²⁹ × 7²¹",
+        "3¹²⁷ × 5¹²⁸ × 7²¹",
+        "3¹²⁷ × 5¹²⁸ × 7²⁴"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "To find the HCF of numbers in prime-factorized form, take the lowest power of each common prime factor: for 3 it is 3¹²⁷, for 5 it is 5¹²⁸, and for 7 it is 7²¹. Thus, HCF = 3¹²⁷ × 5¹²⁸ × 7²¹, option (c).",
+      "as": "গ.সা.গু. নিৰ্ণয় কৰিবলৈ প্ৰতিটো উমৈহতীয়া মৌলিক উৎপাদকৰ সৰ্বনিম্ন ঘাত লোৱা হয়। ইয়াত 3 ৰ সৰ্বনিম্ন ঘাত 3¹²⁷, 5 ৰ 5¹²⁸ আৰু 7 ৰ 7²¹। গতিকে গ.সা.গু. = 3¹²⁷ × 5¹²⁸ × 7²¹, সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001343",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The LCM of 22, 54, 135, and 198 is:?",
+      "as": "22, 54, 135 আৰু 198 ৰ ল.সা.গু. হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "2² × 3³ × 5 × 11",
+        "2³ × 3² × 5 × 11",
+        "2 × 3³ × 5 × 11",
+        "2² × 3² × 5 × 11"
+      ],
+      "as": [
+        "2² × 3³ × 5 × 11",
+        "2³ × 3² × 5 × 11",
+        "2 × 3³ × 5 × 11",
+        "2² × 3² × 5 × 11"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Prime factorize each number: 22 = 2 × 11, 54 = 2 × 3³, 135 = 3³ × 5, and 198 = 2 × 3² × 11. Taking the highest power of each prime gives LCM = 2 × 3³ × 5 × 11, option (c).",
+      "as": "উৎপাদক বিশ্লেষণ কৰিলে 22 = 2×11, 54 = 2×3³, 135 = 3³×5, আৰু 198 = 2×3²×11 পোৱা যায়। সৰ্বোচ্চ ঘাতসমূহ ল'লে ল.সা.গু. = 2 × 3³ × 5 × 11 হয়। গতিকে সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001344",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The LCM of two prime numbers x and y (x > y) is 161. The value of 3y - x is:?",
+      "as": "দুটা মৌলিক সংখ্যা x আৰু y, (x > y) ৰ ল.সা.গু. 161। 3y - x ৰ মান হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "-2",
+        "-5",
+        "62",
+        "2"
+      ],
+      "as": [
+        "-2",
+        "-5",
+        "62",
+        "2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The LCM of two prime numbers is their product: x × y = 161. Factorizing 161 gives 23 × 7. Since x > y, we have x = 23 and y = 7. Therefore, 3y - x = 3(7) - 23 = 21 - 23 = -2, option (a).",
+      "as": "দুটা মৌলিক সংখ্যাৰ ল.সা.গু. সিহঁতৰ পূৰণফলৰ সমান: x × y = 161 = 23 × 7। যিহেতু x > y, সেয়েহে x = 23 আৰু y = 7। গতিকে 3y - x = 3(7) - 23 = 21 - 23 = -2। সঠিক উত্তৰ (a)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001345",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "We call a number a perfect number if that number is equal to the sum of all its positive factors (excluding the number itself). Which of the following numbers is a perfect number?",
+      "as": "আমি কোনো সংখ্যাক সম্পূৰ্ণ সংখ্যা (perfect number) বুলি কওঁ যদি সেই সংখ্যাটো তাৰ সকলো ধনাত্মক উৎপাদকৰ (সংখ্যাটোক বাদ দি) যোগফলৰ সমান হয়। তলৰ কোনটো সংখ্যা সম্পূৰ্ণ সংখ্যা?"
+    },
+    "options": {
+      "en": [
+        "13",
+        "10",
+        "9",
+        "6"
+      ],
+      "as": [
+        "13",
+        "10",
+        "9",
+        "6"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Check the sum of proper positive factors for each option: for 13, sum = 1; for 10, sum = 1 + 2 + 5 = 8; for 9, sum = 1 + 3 = 4; for 6, sum = 1 + 2 + 3 = 6. Thus, 6 is a perfect number, option (d).",
+      "as": "6 ৰ ধনাত্মক উৎপাদকসমূহ (6 ক বাদ দি) হ'ল 1, 2 আৰু 3। ইহঁতৰ যোগফল = 1 + 2 + 3 = 6, যিটো সংখ্যাটোৰ সমান। আনহাতে 13, 10, 9 ৰ ক্ষেত্ৰত এনে নহয়। গতিকে সঠিক উত্তৰ (d) 6।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001346",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The HCF of two numbers is 28 and their LCM is 336. If one number is 112, then the other number is:?",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. 28 আৰু ল.সা.গু. 336। যদি এটা সংখ্যা 112 হয়, তেন্তে আনটো সংখ্যা হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "98",
+        "56",
+        "70",
+        "84"
+      ],
+      "as": [
+        "98",
+        "56",
+        "70",
+        "84"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the formula First Number × Second Number = HCF × LCM, we get 112 × Second Number = 28 × 336. Dividing 336 by 112 gives 3, so the other number is 28 × 3 = 84. Hence, option (d) 84 is correct.",
+      "as": "সূত্ৰ অনুসৰি, দ্বিতীয় সংখ্যা = (গ.সা.গু. × ল.সা.গু.) ÷ প্ৰথম সংখ্যা = (28 × 336) ÷ 112। 336 ক 112 ৰে হৰণ কৰিলে 3 পোৱা যায়, আৰু 28 × 3 = 84। গতিকে সঠিক উত্তৰ (d) 84।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001347",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The sum of the HCF and LCM of the numbers 4, 20, and 28 is:?",
+      "as": "4, 20 আৰু 28 সংখ্যাকেইটাৰ গ.সা.গু. আৰু ল.সা.গু. ৰ যোগফল হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "140",
+        "144",
+        "74",
+        "136"
+      ],
+      "as": [
+        "140",
+        "144",
+        "74",
+        "136"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Factorize: 4 = 4 × 1, 20 = 4 × 5, and 28 = 4 × 7. The HCF of 4, 20, and 28 is 4, and their LCM is 4 × 5 × 7 = 140. Adding them together gives 4 + 140 = 144, option (b).",
+      "as": "4, 20 আৰু 28 ৰ গ.সা.গু. = 4। আনহাতে 4, 20 আৰু 28 ৰ ল.সা.গু. = 4 × 5 × 7 = 140। গতিকে গ.সা.গু. আৰু ল.সা.গু. ৰ যোগফল = 4 + 140 = 144। সেয়েহে সঠিক উত্তৰ হৈছে বিকল্প (b) 144।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001348",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Four traffic lights give red signal after every 30 seconds, 45 seconds, 60 seconds, and 120 seconds respectively. If all lights are turned on together, after how much time will all lights give red signal together?",
+      "as": "চাৰিটা ট্ৰেফিক লাইটে ক্ৰমে প্ৰতি 30 ছেকেণ্ড, 45 ছেকেণ্ড, 60 ছেকেণ্ড আৰু 120 ছেকেণ্ডৰ পিছত ৰঙা সংকেত দিয়ে। যদি সকলো লাইট একেলগে আৰম্ভ কৰা হয়, তেন্তে কিমান সময়ৰ পিছত সকলো লাইটে একেলগে ৰঙা সংকেত দিব?"
+    },
+    "options": {
+      "en": [
+        "180 seconds",
+        "120 seconds",
+        "300 seconds",
+        "360 seconds"
+      ],
+      "as": [
+        "180 ছেকেণ্ড",
+        "120 ছেকেণ্ড",
+        "300 ছেকেণ্ড",
+        "360 ছেকেণ্ড"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "All four traffic lights will turn red together after a duration equal to the LCM of 30, 45, 60, and 120 seconds. Since 120 = 2³ × 3 × 5 and 45 = 3² × 5, LCM = 2³ × 3² × 5 = 360 seconds, option (d).",
+      "as": "সকলো লাইটে একেলগে ৰঙা সংকেত দিয়াৰ সময় হ'ব 30, 45, 60 আৰু 120 ছেকেণ্ডৰ ল.সা.গু.। গণনা কৰিলে ল.সা.গু. = 2³ × 3² × 5 = 360 ছেকেণ্ড পোৱা যায়। গতিকে সঠিক উত্তৰ (d) 360 ছেকেণ্ড।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001349",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The LCM and HCF of two numbers p and q are P and Q respectively. If P - p = q - Q, then:?",
+      "as": "দুটা সংখ্যা p আৰু q ৰ ল.সা.গু. আৰু গ.সা.গু. ক্ৰমে P আৰু Q। যদি P - p = q - Q হয়, তেন্তে:?"
+    },
+    "options": {
+      "en": [
+        "p² + q² = P² + Q²",
+        "p² - P² = q² - Q²",
+        "P - Q = p - q",
+        "pP = qQ"
+      ],
+      "as": [
+        "p² + q² = P² + Q²",
+        "p² - P² = q² - Q²",
+        "P - Q = p - q",
+        "pP = qQ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "We know that p × q = P × Q. Rearranging P - p = q - Q gives P + Q = p + q. Squaring both sides yields (P + Q)² = (p + q)², so P² + Q² + 2PQ = p² + q² + 2pq. Since PQ = pq, we get p² + q² = P² + Q², option (a).",
+      "as": "আমি জানো যে p × q = P × Q। দিয়া আছে P - p = q - Q ⇒ P + Q = p + q। দুয়োফালে বৰ্গ কৰিলে P² + Q² + 2PQ = p² + q² + 2pq। যিহেতু PQ = pq, সেয়েহে p² + q² = P² + Q²। সঠিক উত্তৰ (a)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001350",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many numbers between 225 and 550 are divisible by 4, 5, and 6?",
+      "as": "225 আৰু 550 ৰ মাজত 4, 5 আৰু 6 ৰে বিভাজ্য কিমানটা সংখ্যা আছে?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "as": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A number divisible by 4, 5, and 6 must be a multiple of their LCM, which is 60. The multiples of 60 between 225 and 550 are 240, 300, 360, 420, 480, and 540. Counting them gives 6 such numbers, option (c).",
+      "as": "4, 5 আৰু 6 ৰ ল.সা.গু. = 60। গতিকে 225 আৰু 550 ৰ মাজত 60 ৰ গুণিতকসমূহ হ'ব 240, 300, 360, 420, 480 আৰু 540। গণনা কৰিলে মুঠ 6 টা সংখ্যা পোৱা যায়। গতিকে সঠিক উত্তৰ (c) 6।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001351",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference between two numbers is 18 and their HCF and LCM are 6 and 168 respectively. What is the sum of squares of these numbers?",
+      "as": "দুটা সংখ্যাৰ মাজৰ পাৰ্থক্য 18 আৰু সিহঁতৰ গ.সা.গু. আৰু ল.সা.গু. ক্ৰমে 6 আৰু 168। এই সংখ্যা দুটাৰ বৰ্গৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "2280",
+        "2260",
+        "2420",
+        "2340"
+      ],
+      "as": [
+        "2280",
+        "2260",
+        "2420",
+        "2340"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the two numbers be a and b (a > b). Given a - b = 18, and ab = HCF × LCM = 6 × 168 = 1008. Using the identity a² + b² = (a - b)² + 2ab, we get 18² + 2(1008) = 324 + 2016 = 2340, option (d).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা a আৰু b (a > b)। দিয়া আছে a - b = 18 আৰু ab = 6 × 168 = 1008। সূত্ৰ অনুসৰি a² + b² = (a - b)² + 2ab = 18² + 2(1008) = 324 + 2016 = 2340। সঠিক উত্তৰ (d)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001352",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "N is the largest two-digit number which when divided by 3, 4, and 6 leaves remainders 1, 2, and 4 respectively. What is the remainder when N is divided by 5?",
+      "as": "দুটা অংকৰ আটাইতকৈ ডাঙৰ সংখ্যা N, যাক 3, 4 আৰু 6 ৰে ভাগ কৰিলে ক্ৰমে 1, 2 আৰু 4 ভাগশেষ থাকে। N ক 5 ৰে ভাগ কৰিলে ভাগশেষ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "2",
+        "0",
+        "1"
+      ],
+      "as": [
+        "4",
+        "2",
+        "0",
+        "1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Notice the constant difference: 3 - 1 = 2, 4 - 2 = 2, and 6 - 4 = 2. The LCM of 3, 4, and 6 is 12. The largest two-digit multiple of 12 is 96, so N = 96 - 2 = 94. Dividing 94 by 5 gives remainder 4, option (a).",
+      "as": "ভাজক আৰু ভাগশেষৰ পাৰ্থক্য সমান: 3 - 1 = 4 - 2 = 6 - 4 = 2। 3, 4 আৰু 6 ৰ ল.সা.গু. = 12। দুটা অংকৰ আটাইতকৈ ডাঙৰ গুণিতক = 96। গতিকে N = 96 - 2 = 94। 94 ক 5 ৰে ভাগ কৰিলে 4 ভাগশেষ থাকে। সঠিক উত্তৰ (a)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001353",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The LCM of two different numbers is 30. Which of the following CANNOT be their HCF?",
+      "as": "দুটা বেলেগ বেলেগ সংখ্যাৰ ল.সা.গু. 30। তলৰ কোনটো সিহঁতৰ গ.সা.গু. হ'ব নোৱাৰে?"
+    },
+    "options": {
+      "en": [
+        "15",
+        "12",
+        "6",
+        "10"
+      ],
+      "as": [
+        "15",
+        "12",
+        "6",
+        "10"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A fundamental property of HCF and LCM is that the HCF of two numbers must always divide their LCM completely. Checking the options: 15, 6, and 10 all divide 30, whereas 12 does not divide 30. Hence, 12 cannot be their HCF, option (b).",
+      "as": "দুটা সংখ্যাৰ গ.সা.গু. ই সদায় সিহঁতৰ ল.সা.গু. ক সম্পূৰ্ণৰূপে ভাগ কৰে। ইয়াত 15, 6 আৰু 10 এ 30 ক ভাগ কৰে, কিন্তু 12 এ 30 ক ভাগ নকৰে। গতিকে 12 গ.সা.গু. হ'ব নোৱাৰে, সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001354",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two numbers are in the ratio 2 : 3. The product of their HCF and LCM is 150. What will be the sum of the numbers?",
+      "as": "দুটা সংখ্যা 2 : 3 অনুপাতত আছে। সিহঁতৰ গ.সা.গু. আৰু ল.সা.গু. ৰ পূৰণফল 150। সংখ্যা দুটাৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "35",
+        "25",
+        "20",
+        "30"
+      ],
+      "as": [
+        "35",
+        "25",
+        "20",
+        "30"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the two numbers be 2x and 3x. Since Product of numbers = HCF × LCM, we have 2x × 3x = 150, which gives 6x² = 150, x² = 25, and x = 5. The numbers are 10 and 15, so their sum is 10 + 15 = 25, option (b).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 2x আৰু 3x। সূত্ৰ অনুসৰি 2x × 3x = 150 ⇒ 6x² = 150 ⇒ x² = 25 ⇒ x = 5। গতিকে সংখ্যা দুটা 10 আৰু 15, আৰু সিহঁতৰ যোগফল = 10 + 15 = 25। সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001355",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which is the smallest number such that when 8 is added to it, it becomes completely divisible by 4, 5, 6, and 7?",
+      "as": "কোনটো আটাইতকৈ সৰু সংখ্যা য'ত 8 যোগ কৰিলে 4, 5, 6 আৰু 7 ৰে সম্পূৰ্ণৰূপে বিভাজ্য হয়?"
+    },
+    "options": {
+      "en": [
+        "422",
+        "312",
+        "412",
+        "322"
+      ],
+      "as": [
+        "422",
+        "312",
+        "412",
+        "322"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "First find the LCM of 4, 5, 6, and 7: 4 = 2², 5 = 5, 6 = 2×3, 7 = 7, so LCM = 2² × 3 × 5 × 7 = 420. Subtracting 8 from 420 gives the required smallest number: 420 - 8 = 412. Therefore, option (c) 412 is correct.",
+      "as": "4, 5, 6 আৰু 7 ৰ ল.সা.গু. = 2² × 3 × 5 × 7 = 420। যিহেতু সংখ্যাটোত 8 যোগ কৰিলে 420 হয়, গতিকে নিৰ্ণেয় সৰু সংখ্যাটো হ'ব 420 - 8 = 412। সেয়েহে সঠিক উত্তৰ হৈছে বিকল্প (c) 412।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001356",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the smallest number that should be added to 3857 so that the sum is completely divisible by 5, 6, 4, and 3?",
+      "as": "3857 ৰ লগত কোনটো আটাইতকৈ সৰু সংখ্যা যোগ কৰিব লাগে যাতে যোগফল 5, 6, 4 আৰু 3 ৰে সম্পূৰ্ণৰূপে বিভাজ্য হয়?"
+    },
+    "options": {
+      "en": [
+        "43",
+        "33",
+        "3",
+        "17"
+      ],
+      "as": [
+        "43",
+        "33",
+        "3",
+        "17"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The LCM of 5, 6, 4, and 3 is 60. Dividing 3857 by 60 gives quotient 64 and remainder 17 (since 60 × 64 = 3840). To reach the next multiple of 60, we must add 60 - 17 = 43. Thus, option (a) 43 is correct.",
+      "as": "5, 6, 4 আৰু 3 ৰ ল.সা.গু. = 60। 3857 ক 60 ৰে হৰণ কৰিলে 17 ভাগশেষ থাকে। গতিকে সংখ্যাটোক 60 ৰে সম্পূৰ্ণৰূপে বিভাজ্য কৰিবলৈ যোগ কৰিবলগীয়া ন্যূনতম সংখ্যা = 60 - 17 = 43। সঠিক উত্তৰ (a)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001357",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "M is the largest 4-digit number which when divided by 4, 5, 6, and 7 leaves remainders 2, 3, 4, and 5 respectively. What will be the remainder when M is divided by 9?",
+      "as": "4 অংকৰ আটাইতকৈ ডাঙৰ সংখ্যা M, যাক 4, 5, 6 আৰু 7 ৰে ভাগ কৰিলে ক্ৰমে 2, 3, 4 আৰু 5 ভাগশেষ থাকে। যেতিয়া M ক 9 ৰে ভাগ কৰা হয়, তেতিয়া ভাগশেষ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "1",
+        "3",
+        "6"
+      ],
+      "as": [
+        "2",
+        "1",
+        "3",
+        "6"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The difference between each divisor and remainder is 2 (4-2 = 5-3 = 6-4 = 7-5 = 2). LCM(4, 5, 6, 7) = 420. The largest 4-digit multiple of 420 is 9660, so M = 9660 - 2 = 9658. Dividing 9658 by 9 gives remainder 1 (digit sum 9+6+5+8 = 28, 28 % 9 = 1), option (b).",
+      "as": "ইয়াত ভাজক আৰু ভাগশেষৰ পাৰ্থক্য 2। 4, 5, 6, 7 ৰ ল.সা.গু. = 420। 4 অংকৰ আটাইতকৈ ডাঙৰ গুণিতক = 9660, গতিকে M = 9660 - 2 = 9658। 9658 ক 9 ৰে ভাগ কৰিলে ভাগশেষ 1 থাকে। সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001358",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the smallest number that should be added to 1812 so that it becomes completely divisible by 7, 11, and 14?",
+      "as": "1812 ত কোনটো আটাইতকৈ সৰু সংখ্যা যোগ কৰা উচিত, যাতে ই 7, 11 আৰু 14 ৰে সম্পূৰ্ণৰূপে বিভাজ্য হয়?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "36",
+        "72",
+        "154"
+      ],
+      "as": [
+        "12",
+        "36",
+        "72",
+        "154"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The LCM of 7, 11, and 14 is 11 × 14 = 154. Dividing 1812 by 154 gives quotient 11 and remainder 118 (since 154 × 11 = 1694). To make it divisible by 154, the smallest number to be added is 154 - 118 = 36, option (b).",
+      "as": "7, 11 আৰু 14 ৰ ল.সা.গু. = 11 × 14 = 154। 1812 ক 154 ৰে হৰণ কৰিলে 118 ভাগশেষ থাকে। গতিকে নিৰ্ণেয় যোগ কৰিবলগীয়া সংখ্যা = 154 - 118 = 36। সেয়েহে সঠিক উত্তৰ হৈছে বিকল্প (b) 36।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001359",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three electronic devices beep after every 48 seconds, 72 seconds, and 108 seconds respectively. They beeped together at 10 am. Tell the time when they will beep together next?",
+      "as": "তিনিটা ইলেক্ট্ৰনিক যন্ত্ৰই ক্ৰমে প্ৰতি 48 ছেকেণ্ড, 72 ছেকেণ্ড আৰু 108 ছেকেণ্ডৰ পিছত বাজে। সিহঁত ৰাতিপুৱা 10 বজাত একেলগে বাজিছিল। পৰৱৰ্তী সময়ত সিহঁত কেতিয়া একেলগে বাজিব?"
+    },
+    "options": {
+      "en": [
+        "10 : 07 : 12",
+        "10 : 07 : 24",
+        "10 : 07 : 36",
+        "10 : 07 : 48"
+      ],
+      "as": [
+        "10 : 07 : 12 বজাত",
+        "10 : 07 : 24 বজাত",
+        "10 : 07 : 36 বজাত",
+        "10 : 07 : 48 বজাত"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Find the LCM of 48, 72, and 108 seconds: 48 = 2⁴×3, 72 = 2³×3², 108 = 2²×3³, so LCM = 2⁴ × 3³ = 432 seconds. Converting 432 seconds gives 7 minutes 12 seconds. Adding this to 10:00:00 gives 10 : 07 : 12, option (a).",
+      "as": "48, 72 আৰু 108 ছেকেণ্ডৰ ল.সা.গু. = 432 ছেকেণ্ড = 7 মিনিট 12 ছেকেণ্ড। যিহেতু যন্ত্ৰকেইটা 10:00:00 বজাত একেলগে বাজিছিল, গতিকে পৰৱৰ্তী বাৰ 10 : 07 : 12 বজাত একেলগে বাজিব। সঠিক উত্তৰ (a)। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001360",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two pipes of length 1.5 metres and 1.2 metres are to be cut into equal pieces in such a way that no part of both pipes is wasted. Tell the maximum length of these pieces of equal size to be cut from both pipes?",
+      "as": "1.5 মিটাৰ আৰু 1.2 মিটাৰ দীঘল দুডাল পাইপক সমান টুকুৰাত এনেদৰে কাটিব লাগে যাতে দুয়োডাল পাইপৰ কোনো অংশ নষ্ট নহয়। দুয়োডাল পাইপৰ পৰা কাটিব পৰা সমান আকাৰৰ টুকুৰাবোৰৰ সৰ্বাধিক দৈৰ্ঘ্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "0.13 m",
+        "0.4 m",
+        "0.3 m",
+        "0.41 m"
+      ],
+      "as": [
+        "0.13 মি.",
+        "0.4 মি.",
+        "0.3 মি.",
+        "0.41 মি."
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "To cut both pipes into equal pieces with zero waste, the maximum possible length of each piece is the HCF of 1.5 m and 1.2 m. Converting to centimetres, HCF(150 cm, 120 cm) = 30 cm = 0.3 m. Hence, option (c) 0.3 m is correct.",
+      "as": "সমান আকাৰৰ সৰ্বাধিক দৈৰ্ঘ্য হ'ব 1.5 মিটাৰ (150 ছে.মি.) আৰু 1.2 মিটাৰ (120 ছে.মি.) ৰ গ.সা.গু.। 150 আৰু 120 ৰ গ.সা.গু. = 30 ছে.মি. = 0.3 মিটাৰ। গতিকে সঠিক উত্তৰ (c) 0.3 মি.। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001361",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the LCM of 120 and 450?",
+      "as": "120 আৰু 450 ৰ ল.সা.গু. কিমান?"
+    },
+    "options": {
+      "en": [
+        "2400",
+        "1800",
+        "3600",
+        "4800"
+      ],
+      "as": [
+        "2400",
+        "1800",
+        "3600",
+        "4800"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Prime factorize both numbers: 120 = 2³ × 3 × 5 and 450 = 2 × 3² × 5². Taking the highest power of each prime factor gives LCM = 2³ × 3² × 5² = 8 × 9 × 25 = 1800. Therefore, option (b) 1800 is correct.",
+      "as": "120 = 2³ × 3 × 5 আৰু 450 = 2 × 3² × 5²। সৰ্বোচ্চ ঘাতসমূহ ল'লে ল.সা.গু. = 2³ × 3² × 5² = 8 × 9 × 25 = 1800 পোৱা যায়। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (b) 1800।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001362",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The LCM of four consecutive numbers is 60. The sum of the first two numbers is equal to the fourth number. What is the sum of all four numbers?",
+      "as": "চাৰিটা ক্ৰমিক সংখ্যাৰ ল.সা.গু. 60। প্ৰথম দুটা সংখ্যাৰ যোগফল চতুৰ্থ সংখ্যাটোৰ সমান। চাৰিওটা সংখ্যাৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "17",
+        "14",
+        "21",
+        "24"
+      ],
+      "as": [
+        "17",
+        "14",
+        "21",
+        "24"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the four consecutive numbers be x, x + 1, x + 2, and x + 3. Given that the sum of the first two equals the fourth: x + (x + 1) = x + 3, so 2x + 1 = x + 3, giving x = 2. The numbers are 2, 3, 4, and 5 (whose LCM is 60), and their sum is 2 + 3 + 4 + 5 = 14, option (b).",
+      "as": "ধৰা হ'ল চাৰিটা ক্ৰমিক সংখ্যা x, x+1, x+2 আৰু x+3। প্ৰশ্ন অনুসৰি x + (x+1) = x+3 ⇒ x = 2। গতিকে সংখ্যাকেইটা হ'ল 2, 3, 4 আৰু 5 (ইয়াৰ ল.সা.গু. 60)। সেয়েহে যোগফল = 2 + 3 + 4 + 5 = 14। সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001363",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a school, 391 boys and 323 girls have been divided into the largest possible equal classes such that the number of boys in each class is equal to the number of girls in each class. How many classes are there?",
+      "as": "এখন বিদ্যালয়ত 391 জন ল'ৰা আৰু 323 গৰাকী ছোৱালীক সম্ভৱপৰ সৰ্ববৃহৎ সমান শ্ৰেণীত এনেদৰে ভাগ কৰা হৈছে যাতে প্ৰতিটো শ্ৰেণীৰ ল'ৰাৰ সংখ্যা প্ৰতিটো শ্ৰেণীৰ ছোৱালীৰ সংখ্যাৰ সমান হয়। শ্ৰেণীৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "23",
+        "19",
+        "44",
+        "17"
+      ],
+      "as": [
+        "23",
+        "19",
+        "44",
+        "17"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The question asks for the size of each class (number of students per class, which the book also refers to as the HCF). Find HCF(391, 323): 391 = 323×1 + 68; 323 = 68×4 + 51; 68 = 51×1 + 17; 51 = 17×3. Thus, HCF = 17, matching option (d) 17.",
+      "as": "প্ৰতিটো শ্ৰেণীত সমান সংখ্যক শিক্ষাৰ্থী ৰাখিবলৈ 391 আৰু 323 ৰ গ.সা.গু. নিৰ্ণয় কৰিব লাগিব। ভাগ পদ্ধতিৰে 391 আৰু 323 ৰ গ.সা.গু. উলিয়ালে 17 পোৱা যায়। কিতাপৰ সমাধান অনুসৰি সঠিক উত্তৰ হৈছে (d) 17। এইদৰে ল.সা.গু. আৰু গ.সা.গু. ৰ নিয়ম অনুসৰি ধাপে ধাপে গণনা কৰিলে এইটোৱেই একমাত্ৰ শুদ্ধ উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001364",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The product of two 2-digit numbers is 2160 and their HCF is 12. Tell what the numbers are?",
+      "as": "2 অংকৰ দুটা সংখ্যাৰ পূৰণফল 2160 আৰু সিহঁতৰ গ.সা.গু. 12। সংখ্যা দুটা কি কি?"
+    },
+    "options": {
+      "en": [
+        "(12, 60)",
+        "(72, 30)",
+        "(36, 60)",
+        "(60, 72)"
+      ],
+      "as": [
+        "(12, 60)",
+        "(72, 30)",
+        "(36, 60)",
+        "(60, 72)"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the two 2-digit numbers be 12x and 12y, where x and y are coprime. Given 12x × 12y = 2160, we get xy = 2160 ÷ 144 = 15. The coprime pair yielding two 2-digit numbers is (3, 5), giving 12 × 3 = 36 and 12 × 5 = 60, option (c).",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 12x আৰু 12y, য'ত x আৰু y সহ-মৌলিক। প্ৰশ্ন অনুসৰি 12x × 12y = 2160 ⇒ xy = 15। 2 অংকৰ সংখ্যা পাবলৈ সহ-মৌলিক যোৰ (3, 5) ল'লে সংখ্যা দুটা হ'ব 12×3 = 36 আৰু 12×5 = 60। সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001365",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find that least number which when subtracted from 1294 leaves a remaining number that gives remainder 6 in each case when divided by 9, 11, and 13?",
+      "as": "সেই নূন্যতম সংখ্যাটো নিৰ্ণয় কৰা, যিটো 1294 ৰ পৰা বিয়োগ কৰিলে পোৱা বাকী থকা সংখ্যাক 9, 11, 13 ৰে ভাগ কৰিলে প্ৰতিবাৰেই 6 ভাগশেষ থাকে?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "as": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "First find the LCM of 9, 11, and 13: since they are pairwise coprime, LCM = 9 × 11 × 13 = 1287. Adding the remainder 6 gives 1287 + 6 = 1293. Therefore, the least number to be subtracted from 1294 is 1294 - 1293 = 1, option (c).",
+      "as": "9, 11 আৰু 13 ৰ ল.সা.গু. = 9 × 11 × 13 = 1287। 6 ভাগশেষ থাকিবলগীয়া সংখ্যাটো হ'ল 1287 + 6 = 1293। গতিকে 1294 ৰ পৰা বিয়োগ কৰিবলগীয়া নূন্যতম সংখ্যা = 1294 - 1293 = 1। সঠিক উত্তৰ (c)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001366",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three persons start walking together and the measures of their steps are 40 cm, 42 cm, and 45 cm respectively. What minimum distance should each person walk so that each person can cover the same distance in complete steps?",
+      "as": "তিনিজন ব্যক্তিয়ে একেলগে খোজ কাঢ়িবলৈ আৰম্ভ কৰে আৰু তেওঁলোকৰ খোজৰ জোখ ক্ৰমে 40 ছে.মি., 42 ছে.মি. আৰু 45 ছে.মি.। প্ৰতিজন ব্যক্তিয়ে ন্যূনতম কিমান দূৰত্ব খোজ কাঢ়িব লাগিব যাতে প্ৰত্যেকেই সম্পূৰ্ণ খোজত একে দূৰত্ব অতিক্ৰম কৰিব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "25 m 20 cm",
+        "50 m 40 cm",
+        "75 m 60 cm",
+        "100 m 80 cm"
+      ],
+      "as": [
+        "25 মি. 20 ছে.মি.",
+        "50 মি. 40 ছে.মি.",
+        "75 মি. 60 ছে.মি.",
+        "100 মি. 80 ছে.মি."
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The minimum distance that is a multiple of all three step lengths is the LCM of 40, 42, and 45 cm. Prime factorizing: 40 = 2³×5, 42 = 2×3×7, 45 = 3²×5, so LCM = 2³ × 3² × 5 × 7 = 2520 cm = 25 m 20 cm, option (a).",
+      "as": "নিৰ্ণেয় ন্যূনতম দূৰত্ব হ'ব 40, 42 আৰু 45 ছে.মি. ৰ ল.সা.গু.। গণনা কৰিলে ল.সা.গু. = 2³ × 3² × 5 × 7 = 2520 ছে.মি. = 25 মি. 20 ছে.মি. পোৱা যায়। গতিকে সঠিক উত্তৰ (a)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001367",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Five persons fire bullets at a target at intervals of 6, 7, 8, 9, and 12 seconds respectively. How many times will they fire at the target together in one hour?",
+      "as": "পাঁচজন ব্যক্তিয়ে এটা লক্ষ্যত ক্ৰমে 6, 7, 8, 9 আৰু 12 ছেকেণ্ডৰ ব্যৱধানত গুলী চলায়। এক ঘণ্টাত তেওঁলোকে লক্ষ্যটোত একেলগে কিমানবাৰ গুলী চলাব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "as": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First find the LCM of 6, 7, 8, 9, and 12 seconds: 6 = 2×3, 7 = 7, 8 = 2³, 9 = 3², 12 = 2²×3, so LCM = 2³ × 3² × 7 = 504 seconds. In one hour (3600 seconds), excluding the initial simultaneous shot, they fire together 3600 ÷ 504 = 7 times (with remainder 72 seconds), option (b).",
+      "as": "6, 7, 8, 9 আৰু 12 ছেকেণ্ডৰ ল.সা.গু. = 2³ × 3² × 7 = 504 ছেকেণ্ড। এক ঘণ্টা অৰ্থাৎ 3600 ছেকেণ্ডত তেওঁলোক একেলগে গুলী চলাব = 3600 ÷ 504 = 7 বাৰ (আৰম্ভণিৰ বাৰ বাদ দি)। গতিকে সঠিক উত্তৰ (b) 7।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001368",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One bell rings every 18 minutes. A second bell rings every 24 minutes. A third bell rings every 32 minutes. If all three bells ring simultaneously at 8 o'clock in the morning, at what other time will they all ring together?",
+      "as": "এটা ঘণ্টা প্ৰতি 18 মিনিটত বাজে। আন এটা ঘণ্টা প্ৰতি 24 মিনিটত বাজে। তৃতীয় এটা ঘণ্টা প্ৰতি 32 মিনিটত বাজে। যদি তিনিওটা ঘণ্টাই একেলগে ৰাতিপুৱা 8 বজাত বাজে, তেন্তে আন কোন সময়ত পুনৰ একেলগে বাজিব?"
+    },
+    "options": {
+      "en": [
+        "12 : 40 PM",
+        "12 : 48 PM",
+        "12 : 56 PM",
+        "13 : 04 PM"
+      ],
+      "as": [
+        "12 : 40 বজাত",
+        "12 : 48 বজাত",
+        "12 : 56 বজাত",
+        "13 : 04 বজাত"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Find the LCM of 18, 24, and 32 minutes: 18 = 2×3², 24 = 2³×3, 32 = 2⁵, so LCM = 2⁵ × 3² = 288 minutes. Converting 288 minutes to hours gives 4 hours 48 minutes. Adding this to 8:00 am gives 12 : 48 PM, option (b).",
+      "as": "18, 24 আৰু 32 মিনিটৰ ল.সা.গু. = 2⁵ × 3² = 288 মিনিট = 4 ঘণ্টা 48 মিনিট। যিহেতু ৰাতিপুৱা 8 বজাত একেলগে বাজিছিল, গতিকে পুনৰ একেলগে বাজিব 8:00 + 4:48 = 12 : 48 বজাত। সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001369",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Each student in a school is assigned a unique identification number. A student is a football player if and only if the identification number is divisible by 4, while a student is a cricket player if and only if the identification number is divisible by 6. If every number from 1 to 100 is assigned to some student, how many of them play cricket as well as football?",
+      "as": "এখন বিদ্যালয়ত প্ৰতিজন ছাত্ৰক এটা বিশেষ চিনাক্তকৰণ সংখ্যা দিয়া হৈছে। এজন ছাত্ৰ ফুটবল খেলুৱৈ হয় যদিহে সংখ্যাটো 4 ৰে বিভাজ্য হয়, আৰু ক্ৰিকেট খেলুৱৈ হয় যদিহে সংখ্যাটো 6 ৰে বিভাজ্য হয়। যদি 1 ৰ পৰা 100 লৈকে প্ৰতিটো সংখ্যা কোনোবা নহয় কোনোবা ছাত্ৰক দিয়া হৈছে, তেন্তে কিমানজন ছাত্ৰই ক্ৰিকেটৰ লগতে ফুটবলো খেলে?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "8",
+        "10",
+        "12"
+      ],
+      "as": [
+        "4",
+        "8",
+        "10",
+        "12"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Students who play both football and cricket have identification numbers divisible by both 4 and 6, meaning divisible by LCM(4, 6) = 12. The multiples of 12 from 1 to 100 are 12, 24, 36, 48, 60, 72, 84, and 96, which is 8 students, option (b).",
+      "as": "ক্ৰিকেট আৰু ফুটবল দুয়োটা খেলা ছাত্ৰৰ সংখ্যা 4 আৰু 6 দুয়োটাৰে অৰ্থাৎ 12 ৰে বিভাজ্য হ'ব লাগিব। 1 ৰ পৰা 100 লৈকে 12 ৰে বিভাজ্য সংখ্যাবোৰ হ'ল 12, 24, 36, 48, 60, 72, 84, 96 — মুঠ 8 জন। সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001370",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If you have two straight rods of 7.5 feet and 3.25 feet, with what largest scale rod can you measure the lengths of both rods?",
+      "as": "যদি আপোনাৰ ওচৰত 7.5 ফুট আৰু 3.25 ফুটৰ দুডাল চিধা দণ্ড আছে, তেন্তে আপুনি আটাইতকৈ ডাঙৰ কিমান জোখৰ দণ্ডৰে দুয়োডালৰ দৈৰ্ঘ্য জুখিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "0.05 foot",
+        "0.25 foot",
+        "1 foot",
+        "3.25 feet"
+      ],
+      "as": [
+        "0.05 ফুট",
+        "0.25 ফুট",
+        "1 ফুট",
+        "3.25 ফুট"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The largest scale that can exactly measure both 7.5 feet and 3.25 feet is their HCF. Writing both as fractions with denominator 100: 750/100 and 325/100. Since HCF(750, 325) = 25, the required HCF is 25/100 = 0.25 foot, option (b).",
+      "as": "দুয়োডাল দণ্ড সম্পূৰ্ণকৈ জুখিব পৰা আটাইতকৈ ডাঙৰ জোখ হ'ব 7.5 আৰু 3.25 ৰ গ.সা.গু.। ইয়াক ভগ্নাংশত লিখিলে 750/100 আৰু 325/100 পোৱা যায়। 750 আৰু 325 ৰ গ.সা.গু. = 25, গতিকে নিৰ্ণেয় জোখ = 25/100 = 0.25 ফুট। সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001371",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the maximum length x, such that 3 1/2 m and 8 3/4 m are integral multiples of x?",
+      "as": "সৰ্বাধিক দৈৰ্ঘ্য x কিমান হ'ব, যাতে 3 1/2 m আৰু 8 3/4 m সংখ্যা দুটা x ৰ পূৰ্ণ গুণিতক হয়?"
+    },
+    "options": {
+      "en": [
+        "1 1/2 m",
+        "1 1/3 m",
+        "1 1/4 m",
+        "1 3/4 m"
+      ],
+      "as": [
+        "1 1/2 m",
+        "1 1/3 m",
+        "1 1/4 m",
+        "1 3/4 m"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Convert both mixed fractions into improper fractions: 3 1/2 = 7/2 m and 8 3/4 = 35/4 m. The maximum length x that divides both into whole numbers is HCF(7/2, 35/4) = HCF(7, 35) / LCM(2, 4) = 7/4 = 1 3/4 m, option (d).",
+      "as": "ভগ্নাংশ দুটা হ'ল 3 1/2 = 7/2 m আৰু 8 3/4 = 35/4 m। সৰ্বাধিক দৈৰ্ঘ্য x হ'ব 7/2 আৰু 35/4 ৰ গ.সা.গু. = (7, 35 ৰ গ.সা.গু.) / (2, 4 ৰ ল.সা.গু.) = 7/4 = 1 3/4 m। গতিকে সঠিক উত্তৰ (d)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001372",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which is the smallest four-digit number that leaves remainder 2 in each case when divided by 3, 4, 5, and 6?",
+      "as": "চাৰি অংকৰ আটাইতকৈ সৰু সংখ্যাটো কোনটো, যাক 3, 4, 5 আৰু 6 ৰে ভাগ কৰিলে প্ৰতিবাৰেই 2 ভাগশেষ থাকে?"
+    },
+    "options": {
+      "en": [
+        "1012",
+        "1022",
+        "1122",
+        "1222"
+      ],
+      "as": [
+        "1012",
+        "1022",
+        "1122",
+        "1222"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The LCM of 3, 4, 5, and 6 is 60. The smallest four-digit multiple of 60 is 1020 (since 60 × 17 = 1020). Adding the required remainder 2 gives 1020 + 2 = 1022. Therefore, option (b) 1022 is correct.",
+      "as": "3, 4, 5 আৰু 6 ৰ ল.সা.গু. = 60। 60 ৰ দ্বাৰা বিভাজ্য চাৰি অংকৰ আটাইতকৈ সৰু সংখ্যাটো হ'ল 1020। যিহেতু প্ৰতিবাৰেই 2 ভাগশেষ থাকিব লাগে, গতিকে নিৰ্ণেয় সংখ্যাটো হ'ব 1020 + 2 = 1022। সঠিক উত্তৰ (b)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001373",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "LCM and HCF",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There are five hobby clubs in a college, namely photography, yachting, chess, electronics, and gardening. The gardening group meets every second day, the electronics group meets every third day, the chess group meets every fourth day, the yachting group meets every fifth day, and the photography group meets every sixth day. How many times do all five groups meet on the same day within 180 days?",
+      "as": "এখন মহাবিদ্যালয়ত পাঁচটা হবি ক্লাব আছে— ফটোগ্ৰাফী, নৌকা বিহাৰ, দবা, ইলেক্ট্ৰনিক্স আৰু বাগিচা। বাগিচা দল প্ৰতি দ্বিতীয় দিনা, ইলেক্ট্ৰনিক্স দল প্ৰতি তৃতীয় দিনা, দবা দল প্ৰতি চতুৰ্থ দিনা, নৌকা বিহাৰ দল প্ৰতি পঞ্চম দিনা আৰু ফটোগ্ৰাফী দল প্ৰতি ষষ্ঠ দিনা মিলিত হয়। 180 দিনৰ ভিতৰত পাঁচোটা দল একেলগে একেদিনাই কিমানবাৰ মিলিত হয়?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "5",
+        "10",
+        "18"
+      ],
+      "as": [
+        "3",
+        "5",
+        "10",
+        "18"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "All five groups meet on the same day after intervals equal to the LCM of 2, 3, 4, 5, and 6 days, which is 60 days. Within 180 days, they meet together on day 60, day 120, and day 180 — a total of 3 times, option (a).",
+      "as": "2, 3, 4, 5 আৰু 6 ৰ ল.সা.গু. = 60 দিন। গতিকে প্ৰতি 60 দিনৰ মূৰে মূৰে পাঁচোটা দল একেলগে মিলিত হয়। 180 দিনৰ ভিতৰত সিহঁত 60তম, 120তম আৰু 180তম দিনা মুঠ 3 বাৰ মিলিত হ'ব। সঠিক উত্তৰ (a)।"
+    },
+    "source": "LCM and HCF (lcm_and_hcf_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

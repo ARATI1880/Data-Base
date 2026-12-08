@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <style>
   :root{
     --bg:#f6f7f9; --panel:#fff; --panel-2:#f4f5f7; --text:#101828; --muted:#5f6b7a;
@@ -167,6 +168,16 @@
   .badge.book{color:var(--accent-2)}
   .qtext{margin:0;font-size:13.5px;font-weight:550;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
   .qtext.as{font-size:14px}
+  .katex{font-size:1.06em}
+  .qtext .katex{font-size:1.18em}
+  #modalCard .katex{font-size:1.12em}
+  #modalCard .opt .katex{font-size:1.18em}
+  .explain .katex{font-size:1.06em}
+  .katex-display{overflow-x:auto;overflow-y:hidden;padding:2px 0;margin:6px 0}
+  .qtext:has(.katex),.lang-block p:has(.katex),.explain:has(.katex),.opt:has(.katex){line-height:2.4}
+  .qtext:has(.katex){-webkit-line-clamp:3}
+  .lang-block p:has(.katex){margin-bottom:14px !important}
+  .explain:has(.katex){padding-top:4px}
   .qsub{margin:4px 0 0;font-size:11.5px;color:var(--muted)}
   .qcard-actions{display:flex;gap:6px;align-items:flex-start}
   .qcard-actions .icon-btn{width:30px;height:30px;font-size:13px}
@@ -381,6 +392,8 @@
 <div class="modal" id="modal"><div class="modal-card" id="modalCard"></div></div>
 <div class="toast" id="toast"></div>
 
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 <script>
 const CHUNK = 500;
 const RESULT_CAP = 5000;
@@ -406,6 +419,23 @@ const S = {
 const $ = (s,el=document)=>el.querySelector(s);
 const $$ = (s,el=document)=>[...el.querySelectorAll(s)];
 const esc = s => String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function typeset(el){
+  if(!el||!window.renderMathInElement)return;
+  try{
+    renderMathInElement(el,{
+      delimiters:[
+        {left:'$$',right:'$$',display:true},
+        {left:'$',right:'$',display:false},
+        {left:'\\(',right:'\\)',display:false},
+        {left:'\\[',right:'\\]',display:true}
+      ],
+      throwOnError:false,
+      strict:false,
+      macros:{'\\frac':'\\dfrac'},
+      ignoredTags:['script','noscript','style','textarea','pre','code','option']
+    });
+  }catch(e){}
+}
 const words = s => (s||'').trim().split(/\s+/).filter(Boolean).length;
 const sleep = ms => new Promise(r=>setTimeout(r,ms));
 const tokenize = text => (text||'').toLowerCase().split(/[\s\u200c\u200d]+/)
@@ -809,6 +839,7 @@ function renderResults(){
   if(S.scanInfo){note.textContent=`Scanned ${S.scanInfo.scanned.toLocaleString()} / ${S.scanInfo.total.toLocaleString()} pages${S.scanInfo.capped?' · capped':''}`;}
   else note.textContent='';
   renderPagination();
+  typeset($('#list'));
 }
 function renderPagination(){
   const totalItems=S.paged==='server'?S.resultTotal:S.results.length;
@@ -852,6 +883,7 @@ function openModal(id){
       <button class="btn" id="modalCopy">Copy JSON</button>
     </div>`;
   $('#modal').classList.add('show');
+  typeset($('#modalCard'));
   $('#modalClose').onclick=closeModal;
   $('#modalFlag').onclick=()=>{toggleSet(S.local.flagged,r.id);saveLocal();openModal(id);refresh();};
   $('#modalBook').onclick=()=>{toggleSet(S.local.bookmarked,r.id);saveLocal();openModal(id);refresh();};
@@ -1000,6 +1032,7 @@ function init(){
   setInterval(poll,15000);
   boot();
 }
+window.addEventListener('load',()=>{typeset($('#list'));typeset($('#modalCard'));});
 init();
 </script>
 </body>

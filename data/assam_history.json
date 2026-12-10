@@ -100311,6 +100311,1678 @@
     "verified": true
   },
   {
+    "id": "MATH-002550",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two pipes A and B can fill a tank in 20 minutes and 30 minutes respectively. If both pipes are opened together, how much time will it take to fill the tank?",
+      "as": "দুটা নল A আৰু B-এ এটা টেংকি ক্ৰমে 20 মিনিট আৰু 30 মিনিটত পূৰ কৰিব পাৰে। যদি দুয়োটা নল একেলগে খুলি দিয়া হয়, তেন্তে টেংকিটো ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "50 minutes",
+        "12 minutes",
+        "25 minutes",
+        "15 minutes"
+      ],
+      "as": [
+        "50 মিনিট",
+        "12 মিনিট",
+        "25 মিনিট",
+        "15 মিনিট"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Pipe A fills 1/20 of the tank in 1 minute and pipe B fills 1/30 of the tank in 1 minute. When both pipes are opened together, their combined 1-minute work is 1/20 + 1/30 = (3 + 2)/60 = 5/60 = 1/12. Hence, the tank will be filled in 12 minutes.",
+      "as": "নল A-এ 1 মিনিটত টেংকিটোৰ 1/20 অংশ আৰু নল B-এ 1 মিনিটত 1/30 অংশ পূৰ কৰে। দুয়োটা নল একেলগে খুলি দিলে 1 মিনিটত মুঠ ভৰা অংশ = 1/20 + 1/30 = (3 + 2)/60 = 5/60 = 1/12। গতিকে টেংকিটো পূৰ্ণ হ'বলৈ 12 মিনিট সময় লাগিব।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002551",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Pipe A can fill a cistern in 6 hours and pipe B can fill it in 8 hours. Both pipes are opened together, but after 2 hours pipe A is closed. How many hours will B take to fill the remaining part of the cistern?",
+      "as": "নল A-এ এটা চৌবাচ্চা 6 ঘণ্টাত আৰু নল B-এ 8 ঘণ্টাত পূৰ কৰিব পাৰে। দুয়োটা নল একেলগে খুলি দিয়া হয়, কিন্তু 2 ঘণ্টাৰ পিছত নল A বন্ধ কৰি দিয়া হয়। চৌবাচ্চাটোৰ বাকী অংশ পূৰ কৰিবলৈ B-এ কিমান ঘণ্টা সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3 1/3",
+        "2 2/3",
+        "4"
+      ],
+      "as": [
+        "2",
+        "3 1/3",
+        "2 2/3",
+        "4"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In the first 2 hours, both A and B together fill 2 × (1/6 + 1/8) = 2 × (7/24) = 7/12 of the cistern. The remaining fraction to be filled is 1 − 7/12 = 5/12. Pipe B alone fills 1/8 per hour, so B takes (5/12) × 8 = 10/3 = 3 1/3 hours.",
+      "as": "প্ৰথম 2 ঘণ্টাত A আৰু B-এ একেলগে 2 × (1/6 + 1/8) = 2 × (7/24) = 7/12 অংশ পূৰ কৰে। গতিকে বাকী থকা অংশ = 1 − 7/12 = 5/12। নল B-এ অকলে প্ৰতি ঘণ্টাত 1/8 অংশ ভৰায়, সেয়েহে বাকী অংশ ভৰাবলৈ B-ক (5/12) × 8 = 10/3 = 3 1/3 ঘণ্টা লাগিব।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002552",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three taps A, B, and C can fill a tank in 6 hours. After working together for 2 hours, C is closed and A and B take 7 more hours to fill it. How much time will C alone take to fill the tank?",
+      "as": "তিনিটা নল A, B আৰু C-এ এটা টেংকি 6 ঘণ্টাত পূৰ কৰিব পাৰে। 2 ঘণ্টা একেলগে কাম কৰাৰ পিছত C বন্ধ কৰি দিয়া হয় আৰু A তথা B-এ বাকী অংশ 7 ঘণ্টাত পূৰ কৰে। C-এ অকলে টেংকিটো ভৰাবলৈ কিমান সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "14 hours",
+        "15 hours",
+        "16 hours",
+        "17 hours"
+      ],
+      "as": [
+        "14 ঘণ্টা",
+        "15 ঘণ্টা",
+        "16 ঘণ্টা",
+        "17 ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In 2 hours, A, B, and C together fill 2/6 = 1/3 of the tank, leaving 2/3 of the tank empty. Since A and B fill this 2/3 part in 7 hours, together they would fill the full tank in 7 × 3/2 = 21/2 hours. Therefore, C's 1-hour work = 1/6 − 2/21 = 3/42 = 1/14, so C alone takes 14 hours.",
+      "as": "2 ঘণ্টাত A, B আৰু C-এ মিলি 2/6 = 1/3 অংশ ভৰায়, গতিকে বাকী অংশ = 2/3। A আৰু B-এ এই 2/3 অংশ 7 ঘণ্টাত ভৰোৱাত দুয়ো মিলি সম্পূৰ্ণ টেংকিটো 7 × 3/2 = 21/2 ঘণ্টাত ভৰাব। গতিকে C-ৰ এঘণ্টাৰ কাম = 1/6 − 2/21 = 3/42 = 1/14, অৰ্থাৎ C-এ অকলে 14 ঘণ্টাত ভৰাব।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002553",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Taps A, B, and C together can fill an empty water tank in 10 minutes. Tap A alone can fill it in 30 minutes and tap B alone in 40 minutes. How much time will tap C alone take to fill it?",
+      "as": "নল A, B আৰু C-এ মিলি এটা খালী পানীৰ টেংকি 10 মিনিটত পূৰ কৰিব পাৰে। অকলে নল A-এ 30 মিনিটত আৰু নল B-এ 40 মিনিটত ভৰাব পাৰে। তেন্তে নল C-এ অকলে এইটো ভৰাবলৈ কিমান সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "16 minutes",
+        "24 minutes",
+        "32 minutes",
+        "40 minutes"
+      ],
+      "as": [
+        "16 মিনিট",
+        "24 মিনিট",
+        "32 মিনিট",
+        "40 মিনিট"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The combined 1-minute work of A, B, and C is 1/10, while A's 1-minute work is 1/30 and B's is 1/40. Subtracting A and B from the total gives C's 1-minute work = 1/10 − 1/30 − 1/40 = (12 − 4 − 3)/120 = 5/120 = 1/24. Thus, tap C alone takes 24 minutes.",
+      "as": "A, B আৰু C-ৰ একেলগে 1 মিনিটৰ কাম = 1/10, আনহাতে A-ৰ 1/30 আৰু B-ৰ 1/40। গতিকে নল C-ৰ 1 মিনিটৰ কাম = 1/10 − 1/30 − 1/40 = (12 − 4 − 3)/120 = 5/120 = 1/24 অংশ। সেয়েহে নল C-এ অকলে টেংকিটো ভৰাবলৈ 24 মিনিট সময় ল'ব।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002554",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A pump can fill a tank with water in 2 hours. Because of a leak in the tank, it takes 2 1/3 hours to fill the tank. In how much time will the full tank be emptied due to the leak?",
+      "as": "এটা পাম্পে এটা টেংকি পানীৰে 2 ঘণ্টাত ভৰাব পাৰে। টেংকিটোত পানী নিগৰি থকাৰ বাবে ভৰোৱাত 2 1/3 ঘণ্টা সময় লাগে। পানী নিগৰাৰ বাবে ভৰ্তি টেংকিটো কিমান সময়ত খালী হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8 hours",
+        "7 hours",
+        "4 1/3 hours",
+        "14 hours"
+      ],
+      "as": [
+        "8 ঘণ্টা",
+        "7 ঘণ্টা",
+        "4 1/3 ঘণ্টা",
+        "14 ঘণ্টা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The pump fills 1/2 of the tank in 1 hour. With the leak, the tank fills in 2 1/3 = 7/3 hours, so the net 1-hour filling is 3/7. Therefore, the fraction emptied by the leak in 1 hour is 1/2 − 3/7 = (7 − 6)/14 = 1/14. Hence, the leak empties the full tank in 14 hours.",
+      "as": "পাম্পটোৱে 1 ঘণ্টাত টেংকিটোৰ 1/2 অংশ ভৰায়। কিন্তু পানী নিগৰাৰ বাবে 2 1/3 = 7/3 ঘণ্টা লাগে, অৰ্থাৎ 1 ঘণ্টাত প্ৰকৃততে 3/7 অংশ ভৰে। গতিকে 1 ঘণ্টাত নিগৰি খালী হোৱা অংশ = 1/2 − 3/7 = 1/14। সেয়েহে ভৰ্তি টেংকিটো 14 ঘণ্টাত খালী হ'ব।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002555",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One pipe fills a water tank three times as fast as another pipe. If both pipes together take 36 minutes to fill the empty tank completely, how much time will the slower pipe alone take to fill the tank?",
+      "as": "এটা নলে আন এটা নলতকৈ তিনিগুণ বেগেৰে পানীৰ টেংকি এটা ভৰায়। যদি দুয়োটা নলে মিলি খালী টেংকিটো সম্পূৰ্ণ ভৰাবলৈ 36 মিনিট সময় লয়, তেন্তে লেহেমীয়া নলটোৱে অকলে টেংকিটো ভৰাবলৈ কিমান সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "1 hour",
+        "1 hour 48 minutes",
+        "2 hours",
+        "2 hours 24 minutes"
+      ],
+      "as": [
+        "1 ঘণ্টা",
+        "1 ঘণ্টা 48 মিনিট",
+        "2 ঘণ্টা",
+        "2 ঘণ্টা 24 মিনিট"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the slower pipe alone take t minutes to fill the tank, so the faster pipe (three times as fast) takes t/3 minutes. Together in 1 minute they fill 3/t + 1/t = 1/36, which gives 4/t = 1/36, so t = 144 minutes = 2 hours 24 minutes.",
+      "as": "ধৰা হ'ল লেহেমীয়া নলটোৱে অকলে টেংকিটো ভৰাবলৈ t মিনিট সময় লয়, তেন্তে বেগী নলটোৱে t/3 মিনিট ল'ব। দুয়ো মিলি 1 মিনিটত ভৰোৱা অংশ = 3/t + 1/t = 1/36, অৰ্থাৎ 4/t = 1/36। গতিকে t = 36 × 4 = 144 মিনিট = 2 ঘণ্টা 24 মিনিট।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002556",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There is a hole at the bottom of a tank due to which a tank full of water gets emptied in 10 hours. If the tank is full and an inlet pipe filling water at 4 litres per minute is also kept open, the hole takes 15 hours to empty the tank. How many litres of water can be filled in the tank?",
+      "as": "এটা টেংকিৰ তলিত এটা ফুটা আছে, যাৰ বাবে পানীৰে ভৰি থকা টেংকিটো 10 ঘণ্টাত খালী হয়। যদি টেংকিটো ভৰ্তি অৱস্থাত প্ৰতি মিনিটত 4 লিটাৰ বেগেৰে পানী ভৰোৱা নল এটাও খোলা ৰখা হয়, তেন্তে ফুটাটোৱে টেংকিটো খালী কৰিবলৈ 15 ঘণ্টা সময় লয়। টেংকিটোত কিমান লিটাৰ পানী ধৰে?"
+    },
+    "options": {
+      "en": [
+        "2,400",
+        "4,500",
+        "1,200",
+        "7,200"
+      ],
+      "as": [
+        "2,400",
+        "4,500",
+        "1,200",
+        "7,200"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the inlet pipe fill the tank in x hours. Then in 1 hour: 1/10 − 1/x = 1/15, so 1/x = 1/10 − 1/15 = 1/30, meaning the inlet pipe fills the tank in 30 hours = 1800 minutes. At 4 litres/minute, the tank's capacity is 4 × 1800 = 7,200 litres.",
+      "as": "ধৰা হ'ল পানী ভৰোৱা নলটোৱে টেংকিটো x ঘণ্টাত ভৰায়। গতিকে 1/10 − 1/x = 1/15, যাৰ পৰা 1/x = 1/10 − 1/15 = 1/30, অৰ্থাৎ নলটোৱে 30 ঘণ্টা = 1800 মিনিটত ভৰায়। প্ৰতি মিনিটত 4 লিটাৰ হিচাপে টেংকিৰ ধাৰক ক্ষমতা = 4 × 1800 = 7,200 লিটাৰ।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002557",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One pipe can fill a cistern in 12 hours and another pipe can empty the full cistern in 18 hours. If both pipes are opened together, how much time will it take to fill the cistern completely?",
+      "as": "এটা নলে এটা চৌবাচ্চা 12 ঘণ্টাত পূৰ কৰিব পাৰে আৰু আন এটা নলে ভৰ্তি চৌবাচ্চাটো 18 ঘণ্টাত খালী কৰিব পাৰে। যদি দুয়োটা নল একেলগে খুলি দিয়া হয়, তেন্তে চৌবাচ্চাটো সম্পূৰ্ণ ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "30 hours",
+        "36 hours",
+        "40 hours",
+        "44 hours"
+      ],
+      "as": [
+        "30 ঘণ্টা",
+        "36 ঘণ্টা",
+        "40 ঘণ্টা",
+        "44 ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The filling pipe fills 1/12 of the cistern in 1 hour, while the emptying pipe empties 1/18 in 1 hour. When both are opened together, the net fraction filled in 1 hour is 1/12 − 1/18 = (3 − 2)/36 = 1/36. Hence, it takes 36 hours to fill the cistern.",
+      "as": "ভৰোৱা নলটোৱে 1 ঘণ্টাত 1/12 অংশ ভৰায় আৰু খালী কৰা নলটোৱে 1 ঘণ্টাত 1/18 অংশ খালী কৰে। দুয়োটা একেলগে খুলি দিলে 1 ঘণ্টাত প্ৰকৃত ভৰা অংশ = 1/12 − 1/18 = (3 − 2)/36 = 1/36। গতিকে চৌবাচ্চাটো ভৰিবলৈ 36 ঘণ্টা সময় লাগিব।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002558",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The weight of a vessel completely filled with water is 28 kg. When 1/4 of this vessel is filled with water, its weight is 19 kg. If 2/3 of it is filled with water, what will be its weight?",
+      "as": "পানীৰে সম্পূৰ্ণ ভৰি থকা এটা পাত্ৰৰ ওজন 28 কিলোগ্ৰাম। যেতিয়া পাত্ৰটোৰ 1/4 অংশ পানীৰে ভৰোৱা হয়, তেতিয়া ইয়াৰ ওজন 19 কিলোগ্ৰাম হয়। যদি ইয়াৰ 2/3 অংশ পানীৰে ভৰোৱা হয়, তেন্তে ইয়াৰ ওজন কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8 kg",
+        "20 kg",
+        "24 kg",
+        "18.6 kg"
+      ],
+      "as": [
+        "8 কিলোগ্ৰাম",
+        "20 কিলোগ্ৰাম",
+        "24 কিলোগ্ৰাম",
+        "18.6 কিলোগ্ৰাম"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the weight of the empty vessel be w kg and the full water weight be x kg. Then w + x = 28 and w + x/4 = 19. Subtracting the second equation from the first gives 3x/4 = 9, so x = 12 kg and w = 28 − 12 = 16 kg. When 2/3 full, total weight = 16 + (2/3)×12 = 16 + 8 = 24 kg.",
+      "as": "ধৰা হ'ল খালী পাত্ৰৰ ওজন w কিগ্ৰা আৰু সম্পূৰ্ণ পানীৰ ওজন x কিগ্ৰা। তেন্তে w + x = 28 আৰু w + x/4 = 19। বিয়োগ কৰিলে 3x/4 = 9, গতিকে x = 12 কিগ্ৰা আৰু w = 28 − 12 = 16 কিগ্ৰা। সেয়েহে 2/3 অংশ পানীৰে ভৰালে মুঠ ওজন = 16 + (2/3)×12 = 24 কিগ্ৰা।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002559",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A drum of kerosene is 3/4 full. When 30 litres of kerosene is drawn from it, it remains 7/12 full. What is the capacity of the drum?",
+      "as": "কেৰাচিন তেলৰ এটা ড্ৰাম 3/4 অংশ ভৰি আছে। তাৰ পৰা 30 লিটাৰ কেৰাচিন তেল উলিয়াই লোৱাৰ পিছত ই 7/12 অংশ ভৰি থাকে। ড্ৰামটোৰ ধাৰক ক্ষমতা কিমান?"
+    },
+    "options": {
+      "en": [
+        "120 litres",
+        "135 litres",
+        "150 litres",
+        "180 litres"
+      ],
+      "as": [
+        "120 লিটাৰ",
+        "135 লিটাৰ",
+        "150 লিটাৰ",
+        "180 লিটাৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the total capacity of the drum be x litres. According to the problem, (3/4)x − (7/12)x = 30. Taking 12 as the common denominator gives (9x − 7x)/12 = 30, so 2x/12 = 30, which yields x = 30 × 6 = 180 litres.",
+      "as": "ধৰা হ'ল ড্ৰামটোৰ মুঠ ধাৰক ক্ষমতা x লিটাৰ। প্ৰশ্ন অনুসৰি (3/4)x − (7/12)x = 30। ল.সা.গু. 12 লৈ সৰল কৰিলে (9x − 7x)/12 = 30 অৰ্থাৎ 2x/12 = 30 পোৱা যায়, যাৰ পৰা x = 30 × 6 = 180 লিটাৰ।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002560",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Water is being pumped through a circular pipe of internal diameter 7 cm. If the flow of water is 12 cm per second, how many litres of water will be pumped in one hour?",
+      "as": "7 চেমি অভ্যন্তৰীণ ব্যাসৰ এটা বৃত্তাকাৰ নলীৰে পানী পাম্প কৰা হৈছে। যদি পানীৰ প্ৰৱাহ প্ৰতি ছেকেণ্ডত 12 চেমি হয়, তেন্তে এঘণ্টাত কিমান লিটাৰ পানী পাম্প হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1663.2",
+        "1500",
+        "1747.6",
+        "2000"
+      ],
+      "as": [
+        "1663.2",
+        "1500",
+        "1747.6",
+        "2000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Radius r = 7/2 cm and flow speed = 12 cm/s. Volume of water pumped in 1 second = πr²h = (22/7) × (7/2) × (7/2) × 12 = 462 cm³. In 1 hour (3600 seconds), volume = 462 × 3600 = 1,663,200 cm³ = 1,663,200 / 1000 = 1663.2 litres.",
+      "as": "নলীৰ ব্যাসাৰ্ধ r = 7/2 চেমি আৰু বেগ = 12 চেমি/ছেকেণ্ড। 1 ছেকেণ্ডত পাম্প কৰা পানীৰ আয়তন = πr²h = (22/7) × (7/2) × (7/2) × 12 = 462 ঘন চেমি। গতিকে 1 ঘণ্টাত (3600 ছেকেণ্ডত) মুঠ পানী = 462 × 3600 = 1663200 ঘন চেমি = 1663.2 লিটাৰ।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002561",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Water is flowing at the rate of 5 km/hour through a pipe of diameter 14 cm into a rectangular tank which is 50 m long and 44 m wide. In how much time will the level of water in the tank rise by 7 cm? (Take π = 22/7)?",
+      "as": "14 চেমি ব্যাসৰ এটা নলেৰে 5 কিমি/ঘণ্টা বেগেৰে 50 মিটাৰ দীঘল আৰু 44 মিটাৰ বহল আয়তাকাৰ টেংকি এটাত পানী বৈ আছে। টেংকিটোত 7 চেমিলৈকে পানী ভৰিবলৈ কিমান সময় লাগিব? (π = 22/7 লোৱা)?"
+    },
+    "options": {
+      "en": [
+        "2.1 hours",
+        "2.0 hours",
+        "2.5 hours",
+        "2.2 hours"
+      ],
+      "as": [
+        "2.1 ঘণ্টা",
+        "2.0 ঘণ্টা",
+        "2.5 ঘণ্টা",
+        "2.2 ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Required volume in the tank = 50 × 44 × 0.07 = 154 m³. The pipe has radius 7 cm = 0.07 m and flow rate 5000 m/hour, so volume discharged in 1 hour = (22/7) × 0.07 × 0.07 × 5000 = 77 m³. Therefore, time taken = 154 / 77 = 2.0 hours.",
+      "as": "টেংকিটোত প্ৰয়োজনীয় পানীৰ আয়তন = 50 × 44 × 0.07 = 154 ঘন মিটাৰ। নলৰ ব্যাসাৰ্ধ = 0.07 মিটাৰ আৰু বেগ = 5000 মিটাৰ/ঘণ্টা, গতিকে 1 ঘণ্টাত পৰা পানী = (22/7) × 0.07 × 0.07 × 5000 = 77 ঘন মিটাৰ। সেয়েহে মুঠ সময় = 154 / 77 = 2.0 ঘণ্টা।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002562",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Water is flowing at the rate of 20 km/hour through a rectangular pipe of cross-section 0.3 m × 0.2 m into a tank 200 m long and 150 m wide. In how many hours will the water level in the tank rise by 8 m?",
+      "as": "200 মিটাৰ দীঘল আৰু 150 মিটাৰ বহল টেংকি এটাত 0.3 মি × 0.2 মি আকাৰৰ নলী এডালেৰে 20 কিমি/ঘণ্টা বেগেৰে পানী এৰা হৈছে। তেন্তে টেংকিটোত পানীৰ স্তৰ 8 মিটাৰ উচ্চ হ'বলৈ কিমান ঘণ্টা সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "50",
+        "120",
+        "150",
+        "200"
+      ],
+      "as": [
+        "50",
+        "120",
+        "150",
+        "200"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Required volume of water in the tank = 200 × 150 × 8 = 240,000 m³. The pipe has cross-sectional area 0.3 × 0.2 = 0.06 m² and flow speed 20,000 m/hour, so water discharged per hour = 0.06 × 20,000 = 1200 m³. Thus, time required = 240,000 / 1200 = 200 hours.",
+      "as": "টেংকিটোত 8 মিটাৰ উচ্চতাৰ পানীৰ আয়তন = 200 × 150 × 8 = 240,000 ঘন মিটাৰ। নলীডালেৰে 1 ঘণ্টাত বৈ অহা পানীৰ আয়তন = 0.3 × 0.2 × 20,000 = 1200 ঘন মিটাৰ। গতিকে 8 মিটাৰ উচ্চ হ'বলৈ সময় লাগিব = 240,000 / 1200 = 200 ঘণ্টা।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002563",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two taps can fill a cistern in 20 minutes and 25 minutes respectively. If both taps are opened together, in how much time will the cistern be filled?",
+      "as": "দুটা নলে এটা চৌবাচ্চা ক্ৰমে 20 মিনিট আৰু 25 মিনিটত পূৰ কৰিব পাৰে। যদি দুয়োটা নল একেলগে খুলি দিয়া হয়, তেন্তে চৌবাচ্চাটো কিমান সময়ত ভৰিব?"
+    },
+    "options": {
+      "en": [
+        "11 1/9 minutes",
+        "9 1/11 minutes",
+        "10 minutes",
+        "12 1/2 minutes"
+      ],
+      "as": [
+        "11 1/9 মিনিট",
+        "9 1/11 মিনিট",
+        "10 মিনিট",
+        "12 1/2 মিনিট"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The first tap fills 1/20 of the cistern per minute and the second fills 1/25 per minute. Using the combined rate formula (A × B) / (A + B), the time taken when both taps are opened together is (20 × 25) / (20 + 25) = 500 / 45 = 100 / 9 = 11 1/9 minutes.",
+      "as": "প্ৰথম নলে 1 মিনিটত 1/20 আৰু দ্বিতীয় নলে 1/25 অংশ পূৰ কৰে। সূত্ৰ (A × B) / (A + B) অনুসৰি দুয়োটা নল একেলগে খুলি দিলে চৌবাচ্চাটো ভৰিবলৈ সময় লাগিব = (20 × 25) / (20 + 25) = 500 / 45 = 100 / 9 = 11 1/9 মিনিট।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002564",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One tap can fill an empty cistern in 10 hours while another tap can empty the full cistern in 15 hours. If both taps are opened together, in how much time will the cistern be filled?",
+      "as": "এটা নলে এটা খালী চৌবাচ্চা 10 ঘণ্টাত পূৰ কৰিব পাৰে, আনহাতে আন এটা নলে ভৰ্তি চৌবাচ্চাটো 15 ঘণ্টাত খালী কৰিব পাৰে। যদি দুয়োটা নল একেলগে খুলি দিয়া হয়, তেন্তে চৌবাচ্চাটো কিমান সময়ত ভৰিব?"
+    },
+    "options": {
+      "en": [
+        "25 hours",
+        "5 hours",
+        "30 hours",
+        "12.30 hours"
+      ],
+      "as": [
+        "25 ঘণ্টা",
+        "5 ঘণ্টা",
+        "30 ঘণ্টা",
+        "12.30 ঘণ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The inlet tap fills 1/10 of the cistern per hour and the outlet tap empties 1/15 per hour. When both are opened together, the net filling in 1 hour is 1/10 − 1/15 = (3 − 2)/30 = 1/30. Therefore, the cistern will be filled in 30 hours.",
+      "as": "প্ৰথম নলে 1 ঘণ্টাত 1/10 অংশ পূৰ কৰে আৰু দ্বিতীয় নলে 1 ঘণ্টাত 1/15 অংশ খালী কৰে। দুয়োটা একেলগে খুলি দিলে 1 ঘণ্টাত ভৰা অংশ = 1/10 − 1/15 = (3 − 2)/30 = 1/30। গতিকে চৌবাচ্চাটো 30 ঘণ্টাত সম্পূৰ্ণ ভৰিব।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002565",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two taps can fill a cistern in 15 hours and 20 hours respectively, while a third tap can empty the full cistern in 25 hours. If all three taps are opened together, in how much time will the cistern be filled?",
+      "as": "দুটা নলে এটা চৌবাচ্চা ক্ৰমে 15 আৰু 20 ঘণ্টাত পূৰ কৰিব পাৰে, আনহাতে তৃতীয় নলে ভৰ্তি চৌবাচ্চাটো 25 ঘণ্টাত খালী কৰিব পাৰে। যদি তিনিওটা নল একেলগে খুলি দিয়া হয়, তেন্তে চৌবাচ্চাটো কিমান সময়ত ভৰিব?"
+    },
+    "options": {
+      "en": [
+        "18 hours",
+        "13 1/23 hours",
+        "23 1/13 hours",
+        "23 hours"
+      ],
+      "as": [
+        "18 ঘণ্টা",
+        "13 1/23 ঘণ্টা",
+        "23 1/13 ঘণ্টা",
+        "23 ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The net fraction filled in 1 hour when all three taps are open is 1/15 + 1/20 − 1/25. Taking 300 as the LCM gives (20 + 15 − 12) / 300 = 23 / 300. Hence, the total time required to fill the cistern is 300 / 23 = 13 1/23 hours.",
+      "as": "তিনিওটা নল একেলগে খুলি দিলে 1 ঘণ্টাত ভৰা অংশ = 1/15 + 1/20 − 1/25। ল.সা.গু. 300 লৈ হিচাপ কৰিলে (20 + 15 − 12) / 300 = 23 / 300 পোৱা যায়। গতিকে চৌবাচ্চাটো ভৰিবলৈ মুঠ সময় লাগিব 300 / 23 = 13 1/23 ঘণ্টা।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002566",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A tap can fill a cistern in 4 hours, but due to a hole at the bottom of the cistern, it gets filled in 5 hours. In how much time will the full cistern be emptied due to the hole?",
+      "as": "এটা নলে এটা চৌবাচ্চা 4 ঘণ্টাত পূৰ কৰিব পাৰে, কিন্তু চৌবাচ্চাটোৰ তলিত ফুটা থকাৰ বাবে ই 5 ঘণ্টাত ভৰে। ফুটাটোৰ বাবে ভৰ্তি চৌবাচ্চাটো কিমান সময়ত খালী হ'ব?"
+    },
+    "options": {
+      "en": [
+        "10 hours",
+        "15 hours",
+        "9 hours",
+        "20 hours"
+      ],
+      "as": [
+        "10 ঘণ্টা",
+        "15 ঘণ্টা",
+        "9 ঘণ্টা",
+        "20 ঘণ্টা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Without the hole, the tap fills 1/4 of the cistern in 1 hour. With the hole, the net filling in 1 hour is 1/5. Therefore, the fraction emptied by the hole in 1 hour is 1/4 − 1/5 = 1/20. Hence, the full cistern will be emptied in 20 hours.",
+      "as": "ফুটা নথকা অৱস্থাত নলটোৱে 1 ঘণ্টাত 1/4 অংশ ভৰায়, কিন্তু ফুটা থকা বাবে 1 ঘণ্টাত 1/5 অংশ ভৰে। গতিকে ফুটাটোৱে 1 ঘণ্টাত খালী কৰা অংশ = 1/4 − 1/5 = 1/20। সেয়েহে ভৰ্তি চৌবাচ্চাটো ফুটাটোৰ দ্বাৰা 20 ঘণ্টাত খালী হ'ব।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002567",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two taps A and B can fill a cistern in 15 hours and 20 hours respectively. Both taps are opened, but after 4 hours tap A is closed. How much total time will it take to fill the cistern?",
+      "as": "দুটা নল A আৰু B-এ এটা চৌবাচ্চা ক্ৰমে 15 আৰু 20 ঘণ্টাত পূৰ কৰিব পাৰে। দুয়োটা নল খুলি দিয়া হয়, কিন্তু 4 ঘণ্টাৰ পিছত নল A বন্ধ কৰি দিয়া হয়। চৌবাচ্চাটো ভৰাবলৈ মুঠ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "14 2/3 hours",
+        "17 1/2 hours",
+        "16 hours",
+        "18 2/3 hours"
+      ],
+      "as": [
+        "14 2/3 ঘণ্টা",
+        "17 1/2 ঘণ্টা",
+        "16 ঘণ্টা",
+        "18 2/3 ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the total time taken to fill the cistern be x hours. Tap A works for 4 hours and tap B works for the entire x hours. Thus, 4/15 + x/20 = 1, which gives (16 + 3x)/60 = 1, so 3x = 44 and x = 14 2/3 hours.",
+      "as": "ধৰা হ'ল চৌবাচ্চাটো ভৰিবলৈ মুঠ x ঘণ্টা সময় লাগে। নল A-এ 4 ঘণ্টা আৰু নল B-এ সম্পূৰ্ণ x ঘণ্টা কাম কৰে। গতিকে 4/15 + x/20 = 1, অৰ্থাৎ (16 + 3x)/60 = 1। ইয়াৰ পৰা 3x = 60 − 16 = 44, গতিকে মুঠ সময় x = 14 2/3 ঘণ্টা।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002568",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One tap empties a full cistern in 8 hours while a second tap fills water into the cistern at the rate of 5 litres/minute. When both taps are opened in the full cistern, it gets emptied in 12 hours. Find the capacity of the cistern?",
+      "as": "এটা নলে ভৰ্তি চৌবাচ্চা এটা 8 ঘণ্টাত খালী কৰে, আনহাতে দ্বিতীয় নল এটাই চৌবাচ্চাটোত প্ৰতি মিনিটত 5 লিটাৰ বেগেৰে পানী ভৰায়। ভৰ্তি চৌবাচ্চাত দুয়োটা নল খুলি দিলে 12 ঘণ্টাত চৌবাচ্চাটো খালী হয়। চৌবাচ্চাটোৰ ধাৰক ক্ষমতা নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "3000 litres",
+        "7200 litres",
+        "2400 litres",
+        "3600 litres"
+      ],
+      "as": [
+        "3000 লিটাৰ",
+        "7200 লিটাৰ",
+        "2400 লিটাৰ",
+        "3600 লিটাৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The emptying tap empties 1/8 per hour, and with the inlet tap running, the net emptying rate is 1/12 per hour. Thus, the inlet tap's 1-hour filling rate is 1/8 − 1/12 = 1/24, meaning it fills the cistern in 24 hours = 1440 minutes. At 5 litres/minute, capacity = 5 × 1440 = 7200 litres.",
+      "as": "খালী কৰা নলৰ এঘণ্টাৰ কাম 1/8 আৰু দুয়োটা খোলা থাকিলে 1/12 অংশ খালী হয়। গতিকে পানী ভৰোৱা নলটোৱে অকলে পূৰ কৰিবলৈ লোৱা সময় = (8 × 12) / (12 − 8) = 24 ঘণ্টা = 1440 মিনিট। প্ৰতি মিনিটত 5 লিটাৰ হিচাপে ধাৰক ক্ষমতা = 5 × 1440 = 7200 লিটাৰ।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002569",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two taps A and B can fill a cistern in 40 minutes and 48 minutes respectively. Both taps are opened together. After how much time should tap B be closed so that the cistern is filled in 30 minutes?",
+      "as": "দুটা নল A আৰু B-এ এটা চৌবাচ্চা ক্ৰমে 40 মিনিট আৰু 48 মিনিটত পূৰ কৰিব পাৰে। দুয়োটা নল একেলগে খুলি দিয়া হয়। কিমান সময়ৰ পিছত নল B বন্ধ কৰিলে চৌবাচ্চাটো 30 মিনিটত ভৰিব?"
+    },
+    "options": {
+      "en": [
+        "8 minutes",
+        "10 minutes",
+        "15 minutes",
+        "12 minutes"
+      ],
+      "as": [
+        "8 মিনিট",
+        "10 মিনিট",
+        "15 মিনিট",
+        "12 মিনিট"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since the cistern is filled in 30 minutes and tap A stays open the whole time, work done by tap A in 30 minutes = 30/40 = 3/4. The remaining 1 − 3/4 = 1/4 of the cistern must be filled by tap B, which takes (1/4) × 48 = 12 minutes. So tap B should be closed after 12 minutes.",
+      "as": "নল A সম্পূৰ্ণ 30 মিনিট খোলা থকাৰ বাবে A-এ কৰা কাম = 30/40 = 3/4 অংশ। বাকী থকা 1 − 3/4 = 1/4 অংশ কাম নল B-এ পূৰ কৰিব লাগিব। নল B-এ 1/4 অংশ ভৰাবলৈ সময় ল'ব = (1/4) × 48 = 12 মিনিট। গতিকে নল B-ক 12 মিনিটৰ পিছত বন্ধ কৰিব লাগিব।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002570",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three taps A, B, and C together fill a cistern in 6 hours. All three taps were opened together, and after 2 hours tap C was closed. In this way it took a total of 7 hours to fill the cistern. Tell in how much time C alone can fill that cistern?",
+      "as": "তিনিটা নল A, B আৰু C-এ মিলি এটা চৌবাচ্চা 6 ঘণ্টাত পূৰ কৰে। তিনিওটা নল একেলগে খুলি দি 2 ঘণ্টাৰ পিছত নল C বন্ধ কৰা হ'ল। এনেদৰে চৌবাচ্চাটো ভৰিবলৈ মুঠ 7 ঘণ্টা সময় লাগিল। তেন্তে C-এ অকলে চৌবাচ্চাটো কিমান সময়ত পূৰ কৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "10 hours",
+        "20 hours",
+        "30 hours",
+        "40 hours"
+      ],
+      "as": [
+        "10 ঘণ্টা",
+        "20 ঘণ্টা",
+        "30 ঘণ্টা",
+        "40 ঘণ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In 2 hours, A, B, and C together fill 2/6 = 1/3 of the cistern. The remaining 2/3 is filled by A and B in 7 − 2 = 5 hours, so A and B together fill the full cistern in 5 × 3/2 = 15/2 = 7.5 hours. Thus, C alone takes (7.5 × 6) / (7.5 − 6) = 45 / 1.5 = 30 hours.",
+      "as": "A, B আৰু C-এ 2 ঘণ্টাত 2/6 = 1/3 অংশ পূৰ কৰে। বাকী 2/3 অংশ A আৰু B-এ 7 − 2 = 5 ঘণ্টাত ভৰায়, গতিকে দুয়ো মিলি সম্পূৰ্ণ চৌবাচ্চাটো 5 × 3/2 = 7.5 ঘণ্টাত ভৰাব। সেয়েহে C-এ অকলে লোৱা সময় = (7.5 × 6) / (7.5 − 6) = 45 / 1.5 = 30 ঘণ্টা।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002571",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The capacity of bucket A is three times the capacity of bucket B. Bucket A takes 60 turns to fill an empty cistern. If both buckets are used together, in how many turns will the cistern be filled?",
+      "as": "বাল্টি A-ৰ ধাৰক ক্ষমতা বাল্টি B-ৰ ধাৰক ক্ষমতাতকৈ তিনিগুণ। এটা খালী চৌবাচ্চা ভৰাবলৈ বাল্টি A-ৰ 60 বাৰ লাগে। যদি দুয়োটা বাল্টি একেলগে ব্যৱহাৰ কৰা হয়, তেন্তে কিমান বাৰত চৌবাচ্চাটো ভৰিব?"
+    },
+    "options": {
+      "en": [
+        "40 turns",
+        "45 turns",
+        "60 turns",
+        "90 turns"
+      ],
+      "as": [
+        "40 বাৰ",
+        "45 বাৰ",
+        "60 বাৰ",
+        "90 বাৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the capacity of bucket B be x, so the capacity of bucket A is 3x. Since bucket A fills the cistern in 60 turns, the total capacity of the cistern is 60 × 3x = 180x. Using both buckets together fills 3x + x = 4x per turn, requiring 180x / 4x = 45 turns.",
+      "as": "ধৰা হ'ল বাল্টি B-ৰ ক্ষমতা = x, তেন্তে বাল্টি A-ৰ ক্ষমতা = 3x। বাল্টি A-এ 60 বাৰত চৌবাচ্চাটো ভৰোৱাত মুঠ ক্ষমতা = 60 × 3x = 180x। দুয়োটা বাল্টি একেলগে ল'লে প্ৰতিবাৰত 3x + x = 4x পানী ভৰিব, গতিকে মুঠ বাৰ লাগিব = 180x / 4x = 45 বাৰ।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002572",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two taps A and B together can fill a cistern in 6 hours. If B takes 5 hours more than A to fill the cistern, how much time will B take to fill the empty cistern?",
+      "as": "দুটা নল A আৰু B-এ মিলি এটা চৌবাচ্চা 6 ঘণ্টাত পূৰ কৰিব পাৰে। যদি চৌবাচ্চাটো ভৰাবলৈ B-এ A-তকৈ 5 ঘণ্টা বেছি সময় লয়, তেন্তে B-এ খালী চৌবাচ্চাটো ভৰাবলৈ কিমান সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "15 hours",
+        "10 hours",
+        "11 hours",
+        "12 hours"
+      ],
+      "as": [
+        "15 ঘণ্টা",
+        "10 ঘণ্টা",
+        "11 ঘণ্টা",
+        "12 ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let tap A fill the cistern in x hours, so tap B takes (x + 5) hours. Working together, x(x + 5) / (2x + 5) = 6, which gives x² + 5x = 12x + 30, or x² − 7x − 30 = 0. Factoring gives (x − 10)(x + 3) = 0, so x = 10 hours. Thus, B takes 10 + 5 = 15 hours.",
+      "as": "ধৰা হ'ল নল A-এ চৌবাচ্চাটো x ঘণ্টাত আৰু B-এ (x + 5) ঘণ্টাত ভৰায়। প্ৰশ্ন অনুসৰি x(x + 5)/(2x + 5) = 6, অৰ্থাৎ x² − 7x − 30 = 0। উৎপাদক কৰিলে (x − 10)(x + 3) = 0, গতিকে x = 10 ঘণ্টা। সেয়েহে B-এ ল'ব = 10 + 5 = 15 ঘণ্টা।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002573",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Pipe A can fill a tank in 4 hours and pipe B can fill it in 6 hours. If they are opened alternately for one hour each and pipe A is opened first, in how many hours will the tank be filled?",
+      "as": "নল A-এ এটা টেংকি 4 ঘণ্টাত আৰু নল B-এ 6 ঘণ্টাত পূৰ কৰিব পাৰে। যদি সিহঁতক এঘণ্টা এৰি এঘণ্টাকৈ খোলা হয় আৰু প্ৰথমে নল A খোলা হয়, তেন্তে টেংকিটো কিমান ঘণ্টাত ভৰিব?"
+    },
+    "options": {
+      "en": [
+        "4 2/3",
+        "3 1/4",
+        "4 1/2",
+        "3 2/3"
+      ],
+      "as": [
+        "4 2/3",
+        "3 1/4",
+        "4 1/2",
+        "3 2/3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In a 2-hour cycle (A then B), the fraction filled is 1/4 + 1/6 = 5/12. In 4 hours (2 cycles), 10/12 of the tank is filled, leaving 2/12 = 1/6 empty. On the 5th hour, pipe A works and fills this 1/6 part in (1/6) × 4 = 2/3 hour. Total time = 4 2/3 hours.",
+      "as": "প্ৰতি 2 ঘণ্টাত (প্ৰথমে A, তাৰ পিছত B) ভৰা অংশ = 1/4 + 1/6 = 5/12। গতিকে 4 ঘণ্টাত (2 চক্ৰত) 10/12 অংশ ভৰিব আৰু বাকী 2/12 = 1/6 অংশ থাকিব। পঞ্চম ঘণ্টাত A-এ এই 1/6 অংশ (1/6) × 4 = 2/3 ঘণ্টাত ভৰাব। গতিকে মুঠ সময় = 4 2/3 ঘণ্টা।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002574",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One tap can empty a tank in 30 minutes and another tap can empty it in 45 minutes. If both taps are opened together, how much time will it take to empty the tank?",
+      "as": "এটা নলে 30 মিনিটত এটা টেংকি খালী কৰিব পাৰে আৰু আন এটা নলে ইয়াক 45 মিনিটত খালী কৰিব পাৰে। যদি দুয়োটা নল একেলগে খুলি দিয়া হয়, তেন্তে টেংকিটো খালী কৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "18 minutes",
+        "14 minutes",
+        "15 minutes",
+        "30 minutes"
+      ],
+      "as": [
+        "18 মিনিট",
+        "14 মিনিট",
+        "15 মিনিট",
+        "30 মিনিট"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The first tap empties 1/30 of the tank in 1 minute and the second tap empties 1/45 in 1 minute. When both emptying taps are opened together, the time required to empty the entire tank is (30 × 45) / (30 + 45) = 1350 / 75 = 18 minutes.",
+      "as": "প্ৰথম নলে 1 মিনিটত টেংকিৰ 1/30 অংশ আৰু দ্বিতীয় নলে 1/45 অংশ খালী কৰে। দুয়োটা নল একেলগে খুলি দিলে সম্পূৰ্ণ টেংকিটো খালী হ'বলৈ লগা মুঠ সময় = (30 × 45) / (30 + 45) = 1350 / 75 = 18 মিনিট।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002575",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One pipe can fill a tank in x hours and another pipe can empty it in y hours. In how much time can they fill it together? (y > x)?",
+      "as": "এটা নলে এটা টেংকি x ঘণ্টাত পূৰ কৰিব পাৰে আৰু আন এটা নলে ইয়াক y ঘণ্টাত খালী কৰিব পাৰে। দুয়োটাই মিলি টেংকিটো কিমান সময়ত ভৰাব পাৰিব? (y > x)?"
+    },
+    "options": {
+      "en": [
+        "x = y",
+        "y − x",
+        "xy / (x − y)",
+        "xy / (y − x)"
+      ],
+      "as": [
+        "x = y",
+        "y − x",
+        "xy / (x − y)",
+        "xy / (y − x)"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The filling pipe fills 1/x of the tank per hour, while the emptying pipe empties 1/y of the tank per hour. Since y > x, 1/x > 1/y, so the net fraction filled in 1 hour is 1/x − 1/y = (y − x) / (xy). Therefore, the tank will be filled in xy / (y − x) hours.",
+      "as": "ভৰোৱা নলটোৱে 1 ঘণ্টাত 1/x অংশ ভৰায় আৰু খালী কৰা নলটোৱে 1 ঘণ্টাত 1/y অংশ খালী কৰে। যিহেতু y > x, সেয়েহে 1 ঘণ্টাত মুঠ ভৰা অংশ = 1/x − 1/y = (y − x) / (xy)। গতিকে সম্পূৰ্ণ টেংকিটো ভৰিবলৈ সময় লাগিব xy / (y − x) ঘণ্টা।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002576",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two taps A and B can fill a tank in 54 minutes and 45 minutes respectively. Both taps are opened together. After how long should tap B be closed so that the tank is filled in exactly half an hour?",
+      "as": "দুটা নল A আৰু B-এ এটা টেংকি ক্ৰমে 54 মিনিট আৰু 45 মিনিটত পূৰ কৰিব পাৰে। দুয়োটা নল একেলগে খুলি দিয়া হয়। টেংকিটো ঠিক আধা ঘণ্টাত ভৰিবলৈ নল B কিমান সময়ৰ পিছত বন্ধ কৰিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "9 minutes",
+        "10 minutes",
+        "15 minutes",
+        "20 minutes"
+      ],
+      "as": [
+        "9 মিনিট",
+        "10 মিনিট",
+        "15 মিনিট",
+        "20 মিনিট"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Tap A remains open for the entire 30 minutes, so the fraction of the tank filled by tap A is 30/54 = 5/9. The remaining 1 − 5/9 = 4/9 of the tank must be filled by tap B, which takes (4/9) × 45 = 20 minutes. Hence, tap B should be closed after 20 minutes.",
+      "as": "নল A সম্পূৰ্ণ 30 মিনিট খোলা থকাৰ বাবে A-এ ভৰোৱা অংশ = 30/54 = 5/9 অংশ। বাকী থকা 1 − 5/9 = 4/9 অংশ কাম নল B-এ কৰিব লাগিব, যাৰ বাবে B-ক সময় লাগিব = (4/9) × 45 = 20 মিনিট। গতিকে নল B-ক 20 মিনিটৰ পিছত বন্ধ কৰিব লাগিব।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002577",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two taps A and B can fill an empty tank in 15 hours and 12 hours respectively. Both taps are opened together, but due to a hole at the bottom of the tank it takes 20 minutes more to fill the tank. How much time will the hole take to empty the full tank?",
+      "as": "দুটা নল A আৰু B-এ এটা খালী টেংকি ক্ৰমে 15 ঘণ্টা আৰু 12 ঘণ্টাত পূৰ কৰিব পাৰে। দুয়োটা নল একেলগে খোলা হয়, কিন্তু টেংকিৰ তলিত ফুটা থকাৰ বাবে ভৰিবলৈ 20 মিনিট বেছি সময় লাগে। ফুটাটোৱে ভৰ্তি টেংকিটো খালী কৰিবলৈ কিমান সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "120 hours",
+        "180 hours",
+        "150 hours",
+        "140 hours"
+      ],
+      "as": [
+        "120 ঘণ্টা",
+        "180 ঘণ্টা",
+        "150 ঘণ্টা",
+        "140 ঘণ্টা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Together, A and B fill 1/15 + 1/12 = 3/20 per hour, taking 20/3 hours. With the hole, it takes 20/3 + 20/60 = 7 hours, giving a net rate of 1/7 per hour. The hole's emptying rate is 3/20 − 1/7 = 1/140 per hour, so it empties the tank in 140 hours.",
+      "as": "A আৰু B-এ 1 ঘণ্টাত 1/15 + 1/12 = 3/20 অংশ ভৰায়, অৰ্থাৎ সময় 20/3 ঘণ্টা। ফুটাৰ বাবে 20/3 + 1/3 = 7 ঘণ্টা লাগে। গতিকে ফুটাটোৱে 1 ঘণ্টাত খালী কৰা অংশ = 3/20 − 1/7 = 1/140, অৰ্থাৎ ফুটাটোৱে 140 ঘণ্টাত খালী কৰিব।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002578",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Pipe A can empty a tank in 20 minutes. The diameter of a second pipe B is twice the diameter of pipe A. If both pipes A and B are connected to the tank, how much time will it take to empty the tank?",
+      "as": "নল A-এ 20 মিনিটত এটা টেংকি খালী কৰিব পাৰে। দ্বিতীয় নল B-ৰ ব্যাস নল A-ৰ ব্যাসৰ দুগুণ। যদি দুয়োটা নল A আৰু B টেংকিটোৰ সৈতে সংযুক্ত থাকে, তেন্তে টেংকিটো খালী কৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "10 1/2 minutes",
+        "6 2/3 minutes",
+        "15 minutes",
+        "25 minutes"
+      ],
+      "as": [
+        "10 1/2 মিনিট",
+        "6 2/3 মিনিট",
+        "15 মিনিট",
+        "25 মিনিট"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Pipe A takes 20 minutes to empty the tank. Treating pipe B's emptying capacity as twice that of A (since its diameter is twice A's), pipe B takes 20 / 2 = 10 minutes to empty the tank. Together, A and B empty the tank in (20 × 10) / (20 + 10) = 200 / 30 = 6 2/3 minutes.",
+      "as": "নল A-এ টেংকিটো খালী কৰিবলৈ 20 মিনিট লয়। নল B-ৰ ব্যাস দুগুণ হোৱাত B-এ খালী কৰিবলৈ আধা সময় অৰ্থাৎ 10 মিনিট সময় লয়। দুয়োটা নলে মিলি টেংকিটো খালী কৰিবলৈ লগা সময় = (20 × 10) / (20 + 10) = 200 / 30 = 6 2/3 মিনিট।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002579",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two pipes A and B can fill a tank in 12 minutes and 15 minutes respectively. When an outlet pipe C is also opened, the three pipes together can fill the tank in 10 minutes. In how many minutes can C alone empty the full tank?",
+      "as": "দুটা নল A আৰু B-এ ক্ৰমে 12 মিনিট আৰু 15 মিনিটত এটা টেংকি পূৰ কৰিব পাৰে। যেতিয়া এটা নিৰ্গমন নল C-ও খোলা হয়, তেতিয়া তিনিওটা নলে একেলগে টেংকিটো 10 মিনিটত ভৰাব পাৰে। C-এ অকলে কিমান মিনিটত পূৰ্ণ টেংকিটো খালী কৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "18",
+        "16",
+        "24",
+        "20"
+      ],
+      "as": [
+        "18",
+        "16",
+        "24",
+        "20"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let outlet pipe C alone empty the tank in x minutes. When all three pipes are open, the net 1-minute work is 1/12 + 1/15 − 1/x = 1/10. Rearranging gives 1/x = 1/12 + 1/15 − 1/10 = (5 + 4 − 6)/60 = 3/60 = 1/20, so x = 20 minutes.",
+      "as": "ধৰা হ'ল নল C-এ অকলে x মিনিটত টেংকিটো খালী কৰে। প্ৰশ্ন অনুসৰি 1/12 + 1/15 − 1/x = 1/10। ইয়াৰ পৰা 1/x = 1/12 + 1/15 − 1/10 = (5 + 4 − 6)/60 = 3/60 = 1/20, গতিকে C-এ অকলে 20 মিনিটত খালী কৰিব।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002580",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Pipes A and B can fill an empty tank in 10 hours and 16 hours respectively. Starting with pipe A, they are opened alternately for 1 hour each. In how many hours will the empty tank be filled?",
+      "as": "নল A আৰু B-এ এটা খালী টেংকি ক্ৰমে 10 আৰু 16 ঘণ্টাত পূৰ কৰিব পাৰে। প্ৰথমে নল A-ৰে আৰম্ভ কৰি দুয়োটাক পাল পাতি 1 ঘণ্টাকৈ খোলা হয়। খালী টেংকিটো কিমান ঘণ্টাত ভৰিব?"
+    },
+    "options": {
+      "en": [
+        "12 1/3",
+        "12 1/8",
+        "12 1/6",
+        "12 1/4"
+      ],
+      "as": [
+        "12 1/3",
+        "12 1/8",
+        "12 1/6",
+        "12 1/4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In a 2-hour cycle (A then B), the tank is filled by 1/10 + 1/16 = 13/80. In 12 hours (6 cycles), 6 × 13/80 = 78/80 is filled, leaving 2/80 = 1/40 empty. On the 13th hour, A works and fills this 1/40 part in (1/40) × 10 = 1/4 hour. Total time = 12 1/4 hours.",
+      "as": "2 ঘণ্টাত (A আৰু B-এ) ভৰা অংশ = 1/10 + 1/16 = 13/80। গতিকে 12 ঘণ্টাত 6 × 13/80 = 78/80 অংশ ভৰে, আৰু বাকী থাকে 1 − 78/80 = 1/40 অংশ। 13তম ঘণ্টাত A-এ এই 1/40 অংশ (1/40) × 10 = 1/4 ঘণ্টাত ভৰাব। সেয়েহে মুঠ সময় = 12 1/4 ঘণ্টা।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002581",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the capacity of each bucket is 13.5 litres, 12 buckets of water fill a tank. How many buckets will be needed to fill the same tank if the capacity of each bucket is 9 litres?",
+      "as": "যদি প্ৰতিটো বাল্টিৰ ক্ষমতা 13.5 লিটাৰ হয়, তেন্তে 12 বাল্টি পানীয়ে এটা টেংকি পূৰ কৰে। যদি প্ৰতিটো বাল্টিৰ ক্ষমতা 9 লিটাৰ হয়, তেন্তে এই একেটা টেংকি ভৰাবলৈ কিমানটা বাল্টিৰ প্ৰয়োজন হ'ব?"
+    },
+    "options": {
+      "en": [
+        "17",
+        "16",
+        "15",
+        "18"
+      ],
+      "as": [
+        "17",
+        "16",
+        "15",
+        "18"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 12 buckets of 13.5 litres each fill the tank completely, the total capacity of the tank is 12 × 13.5 = 162 litres. If each bucket has a capacity of 9 litres, the number of buckets required to fill the tank is 162 / 9 = 18 buckets.",
+      "as": "13.5 লিটাৰ ক্ষমতাৰ 12 টা বাল্টিয়ে টেংকিটো ভৰাব পাৰে, গতিকে টেংকিটোৰ মুঠ ধাৰক ক্ষমতা = 12 × 13.5 = 162 লিটাৰ। যদি প্ৰতিটো বাল্টিৰ ক্ষমতা 9 লিটাৰ হয়, তেন্তে টেংকিটো ভৰাবলৈ প্ৰয়োজনীয় বাল্টিৰ সংখ্যা = 162 / 9 = 18 টা।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002582",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A tap can fill a tank in 3 hours and a leak can empty the tank in 5 hours. If the tap and the leak (which is half closed) are left open, how much time will it take to fill the tank?",
+      "as": "এটা নলে 3 ঘণ্টাত এটা টেংকি ভৰাব পাৰে আৰু এটা ফুটাৰে 5 ঘণ্টাত টেংকিটো খালী হ'ব পাৰে। যদি নলটো আৰু ফুটাটো (যি আধা বন্ধ আছে) খোলা এৰি দিয়া হয়, তেন্তে টেংকিটো ভৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "4 2/7 hours",
+        "7 1/2 hours",
+        "5 1/3 hours",
+        "6 2/3 hours"
+      ],
+      "as": [
+        "4 2/7 ঘণ্টা",
+        "7 1/2 ঘণ্টা",
+        "5 1/3 ঘণ্টা",
+        "6 2/3 ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since the leak is half closed, its emptying rate is halved, so it will take 5 × 2 = 10 hours to empty the full tank. Working against the tap (3 hours), the net time to fill the tank is (10 × 3) / (10 − 3) = 30 / 7 = 4 2/7 hours.",
+      "as": "যিহেতু ফুটাটো আধা বন্ধ আছে, সেয়েহে ফুটাটোৱে পূৰ্ণ টেংকিটো খালী কৰিবলৈ দুগুণ সময় অৰ্থাৎ 5 × 2 = 10 ঘণ্টা ল'ব। এতিয়া 3 ঘণ্টাত ভৰোৱা নলৰ সৈতে টেংকিটো ভৰিবলৈ লগা মুঠ সময় = (10 × 3) / (10 − 3) = 30 / 7 = 4 2/7 ঘণ্টা।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002583",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two taps can fill a tank in 10 hours and 12 hours respectively, and an outlet tap can empty 80 gallons of water in one hour. All three taps together can fill the empty tank in 20 hours. What is the capacity of the tank (in gallons)?",
+      "as": "দুটা নলে এটা টেংকি ক্ৰমে 10 আৰু 12 ঘণ্টাত ভৰাব পাৰে, আৰু এটা নিৰ্গমন নলে এঘণ্টাত 80 গেলন পানী খালী কৰিব পাৰে। তিনিওটা নলে একেলগে খালী টেংকিটো 20 ঘণ্টাত ভৰাব পাৰে। টেংকিটোৰ ক্ষমতা (গেলনত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "360",
+        "300",
+        "600",
+        "900"
+      ],
+      "as": [
+        "360",
+        "300",
+        "600",
+        "900"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the outlet tap empty the tank in x hours. Then 1/10 + 1/12 − 1/x = 1/20, so 1/x = 1/10 + 1/12 − 1/20 = (6 + 5 − 3)/60 = 8/60 = 2/15, meaning x = 15/2 hours. At 80 gallons/hour, the tank's capacity = 80 × (15/2) = 600 gallons.",
+      "as": "ধৰা হ'ল নিৰ্গমন নলটোৱে x ঘণ্টাত টেংকিটো খালী কৰে। গতিকে 1/10 + 1/12 − 1/x = 1/20, যাৰ পৰা 1/x = (6 + 5 − 3)/60 = 8/60 = 2/15, অৰ্থাৎ x = 15/2 ঘণ্টা। প্ৰতি ঘণ্টাত 80 গেলন হিচাপে টেংকিটোৰ ক্ষমতা = 80 × (15/2) = 600 গেলন।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002584",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "6/7 of a tank is filled with oil. After drawing out 60 litres of oil, 4/5 of the tank remains filled. What is the capacity of the tank (in litres)?",
+      "as": "এটা টেংকিৰ 6/7 অংশ তেলেৰে ভৰি আছে। তাৰ পৰা 60 লিটাৰ তেল উলিয়াই লোৱাৰ পিছত টেংকিটোৰ 4/5 অংশ ভৰি থাকে। টেংকিটোৰ ক্ষমতা (লিটাৰত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "350",
+        "700",
+        "360",
+        "1050"
+      ],
+      "as": [
+        "350",
+        "700",
+        "360",
+        "1050"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the capacity of the tank be x litres. According to the problem, (6/7)x − (4/5)x = 60. Taking 35 as the common denominator gives (30x − 28x)/35 = 60, so 2x/35 = 60, which yields x = (60 × 35) / 2 = 1050 litres.",
+      "as": "ধৰা হ'ল টেংকিটোৰ মুঠ ক্ষমতা x লিটাৰ। প্ৰশ্ন অনুসৰি (6/7)x − (4/5)x = 60। ল.সা.গু. 35 লৈ সৰল কৰিলে (30x − 28x)/35 = 60 অৰ্থাৎ 2x/35 = 60 পোৱা যায়। গতিকে x = (60 × 35) / 2 = 1050 লিটাৰ।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002585",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two taps A and B can fill a tank in 10 hours and 12 hours respectively. If both taps are opened at 10 a.m., at what time (p.m.) should tap A be closed so that the tank is completely filled at exactly 4 p.m.?",
+      "as": "দুটা নল A আৰু B-এ এটা টেংকি ক্ৰমে 10 আৰু 12 ঘণ্টাত পূৰ কৰিব পাৰে। যদি দুয়োটা নল পুৱা 10 বজাত খুলি দিয়া হয়, তেন্তে ঠিক আবেলি 4 বজাত টেংকিটো সম্পূৰ্ণ ভৰিবলৈ নল A কেইবজাত বন্ধ কৰিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "2:00",
+        "3:00",
+        "1:00",
+        "1:20"
+      ],
+      "as": [
+        "2:00",
+        "3:00",
+        "1:00",
+        "1:20"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "From 10 a.m. to 4 p.m. is 6 hours. Tap B remains open for all 6 hours, filling 6/12 = 1/2 of the tank. The remaining 1/2 of the tank must be filled by tap A, which takes (1/2) × 10 = 5 hours. Five hours after 10 a.m. is 3:00 p.m.",
+      "as": "পুৱা 10 বজাৰ পৰা আবেলি 4 বজালৈ মুঠ সময় 6 ঘণ্টা। নল B সম্পূৰ্ণ 6 ঘণ্টা খোলা থাকে, সেয়েহে B-এ 6/12 = 1/2 অংশ ভৰায়। বাকী 1/2 অংশ নল A-এ ভৰাবলৈ (1/2) × 10 = 5 ঘণ্টা লাগিব। গতিকে পুৱা 10 বজাৰ 5 ঘণ্টা পিছত অৰ্থাৎ 3:00 বজাত A বন্ধ কৰিব লাগিব।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002586",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two pipes 'K' and 'Kh' can independently fill a tank in 20 minutes and 25 minutes respectively. Both pipes are opened together and after 5 minutes the second pipe is closed. How much time will be taken by the first pipe to fill the remaining part of the bucket/tank?",
+      "as": "দুটা নল 'ক' আৰু 'খ'-এ স্বতন্ত্ৰভাৱে এটা টেংকি ক্ৰমে 20 মিনিট আৰু 25 মিনিটত পূৰ কৰিব পাৰে। দুয়োটা নল একেলগে খোলা হয় আৰু 5 মিনিটৰ পিছত দ্বিতীয় নলটো বন্ধ কৰি দিয়া হয়। বাকী থকা অংশ পূৰ কৰিবলৈ প্ৰথম নলটোৱে কিমান সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "11 minutes",
+        "16 minutes",
+        "20 minutes",
+        "15 minutes"
+      ],
+      "as": [
+        "11 মিনিট",
+        "16 মিনিট",
+        "20 মিনিট",
+        "15 মিনিট"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Taking LCM(20, 25) = 100 units as the total capacity, the first pipe fills 5 units/min and the second fills 4 units/min. In 5 minutes together, they fill 5 × (5 + 4) = 45 units. The remaining 100 − 45 = 55 units are filled by the first pipe in 55 / 5 = 11 minutes.",
+      "as": "ধৰা হ'ল মুঠ ধাৰক ক্ষমতা = ল.সা.গু.(20, 25) = 100 একক। প্ৰথম নলৰ দক্ষতা = 5 একক/মিনিট আৰু দ্বিতীয় নলৰ দক্ষতা = 4 একক/মিনিট। 5 মিনিটত দুয়োটাই 5 × 9 = 45 একক ভৰায়। বাকী থকা 100 − 45 = 55 একক প্ৰথম নলে 55 / 5 = 11 মিনিটত ভৰাব।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002587",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Pipe X can fill a tank in 20 hours and pipe Y can fill the tank in 35 hours. Both pipes are opened alternately for one hour each. If pipe Y is opened first, in how much time (in hours) will the tank be filled?",
+      "as": "নল X-এ এটা টেংকি 20 ঘণ্টাত আৰু নল Y-এ 35 ঘণ্টাত পূৰ কৰিব পাৰে। দুয়োটা নলক পাল পাতি এঘণ্টা-এঘণ্টাকৈ খোলা হয়। যদি নল Y প্ৰথমে খোলা হয়, তেন্তে টেংকিটো কিমান সময়ত (ঘণ্টাত) ভৰিব?"
+    },
+    "options": {
+      "en": [
+        "269/11",
+        "286/11",
+        "179/7",
+        "172/7"
+      ],
+      "as": [
+        "269/11",
+        "286/11",
+        "179/7",
+        "172/7"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Taking LCM(20, 35) = 140 units, Y fills 4 units/hour and X fills 7 units/hour. In a 2-hour cycle (Y then X), 4 + 7 = 11 units are filled. In 24 hours (12 cycles), 12 × 11 = 132 units are filled. On the 25th hour, Y adds 4 units (total 136). Remaining 4 units are filled by X in 4/7 hour. Total = 25 + 4/7 = 179/7 hours.",
+      "as": "মুঠ কাম = ল.সা.গু.(20, 35) = 140 একক। Y-ৰ দক্ষতা 4 আৰু X-ৰ 7 একক/ঘণ্টা। 2 ঘণ্টাত 11 একক ভৰে, গতিকে 24 ঘণ্টাত 132 একক ভৰে। 25তম ঘণ্টাত Y-এ 4 একক ভৰোৱাত মুঠ 136 একক হয়। বাকী 4 একক X-এ 4/7 ঘণ্টাত ভৰাব। মুঠ সময় = 25 + 4/7 = 179/7 ঘণ্টা।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002588",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two pipes 'K' and 'Kh' can fill a tank in 36 minutes and 45 minutes respectively. Another pipe 'G' can empty the tank in 30 minutes. First 'K' and 'Kh' are opened. After 7 minutes 'G' is also opened. In how many minutes will the tank be filled?",
+      "as": "দুটা নল 'ক' আৰু 'খ'-এ এটা টেংকি ক্ৰমে 36 মিনিট আৰু 45 মিনিটত পূৰ কৰিব পাৰে। আন এটা নল 'গ'-এ টেংকিটো 30 মিনিটত খালী কৰিব পাৰে। প্ৰথমে 'ক' আৰু 'খ' খোলা হয়, আৰু 7 মিনিটৰ পিছত 'গ'-ও খুলি দিয়া হয়। টেংকিটো কিমান মিনিটত ভৰিব?"
+    },
+    "options": {
+      "en": [
+        "39 minutes",
+        "46 minutes",
+        "40 minutes",
+        "45 minutes"
+      ],
+      "as": [
+        "39 মিনিট",
+        "46 মিনিট",
+        "40 মিনিট",
+        "45 মিনিট"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the total time taken to fill the tank be x minutes. Pipes K and Kh remain open for x minutes, while pipe G remains open for (x − 7) minutes. Setting up the work equation: x/36 + x/45 − (x − 7)/30 = 1. Multiplying by 180 gives 5x + 4x − 6x + 42 = 180, so 3x = 138 and x = 46 minutes.",
+      "as": "ধৰা হ'ল টেংকিটো ভৰিবলৈ মুঠ x মিনিট লাগে। 'ক' আৰু 'খ' x মিনিট আৰু 'গ' (x − 7) মিনিট খোলা থাকে। গতিকে x/36 + x/45 − (x − 7)/30 = 1। 180-এৰে পূৰণ কৰিলে 5x + 4x − 6x + 42 = 180, অৰ্থাৎ 3x = 138, গতিকে x = 46 মিনিট।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002589",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Pipes P and Q can fill a tank in 12 hours and 36 hours respectively. If both pipes are opened together, how much time (in hours) will it take to fill the tank?",
+      "as": "নল P আৰু Q-এ এটা টেংকি ক্ৰমে 12 ঘণ্টা আৰু 36 ঘণ্টাত পূৰ কৰিব পাৰে। যদি দুয়োটা নল একেলগে খুলি দিয়া হয়, তেন্তে টেংকিটো ভৰিবলৈ কিমান সময় (ঘণ্টাত) লাগিব?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "8",
+        "10",
+        "7"
+      ],
+      "as": [
+        "9",
+        "8",
+        "10",
+        "7"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Taking the total capacity as LCM(12, 36) = 36 units, pipe P fills 36/12 = 3 units/hour and pipe Q fills 36/36 = 1 unit/hour. Working together, they fill 3 + 1 = 4 units/hour. Therefore, the time taken to fill the tank is 36 / 4 = 9 hours.",
+      "as": "ধৰা হ'ল টেংকিৰ মুঠ ক্ষমতা = ল.সা.গু.(12, 36) = 36 একক। নল P-এ প্ৰতি ঘণ্টাত 36/12 = 3 একক আৰু নল Q-এ 36/36 = 1 একক ভৰায়। দুয়ো মিলি প্ৰতি ঘণ্টাত 3 + 1 = 4 একক ভৰোৱাত, টেংকিটো ভৰিবলৈ মুঠ সময় লাগিব = 36 / 4 = 9 ঘণ্টা।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002590",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two taps A and B can fill a cistern in 3 hours and 5 hours respectively. A tap C can empty it in 2 hours. Accordingly, if all three taps remain open, in how many hours will the full cistern be filled?",
+      "as": "দুটা নল A আৰু B-এ এটা চৌবাচ্চা ক্ৰমে 3 ঘণ্টা আৰু 5 ঘণ্টাত পূৰ কৰিব পাৰে। নল C-এ ইয়াক 2 ঘণ্টাত খালী কৰিব পাৰে। যদি তিনিওটা নল খোলা থাকে, তেন্তে সম্পূৰ্ণ চৌবাচ্চাটো কিমান ঘণ্টাত ভৰিব?"
+    },
+    "options": {
+      "en": [
+        "Cannot fill",
+        "10 hours",
+        "15 hours",
+        "30 hours"
+      ],
+      "as": [
+        "নভৰিব",
+        "10 ঘণ্টা",
+        "15 ঘণ্টা",
+        "30 ঘণ্টা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Taking LCM(3, 5, 2) = 30 units as the total capacity, A fills 10 units/hour, B fills 6 units/hour, and C empties 15 units/hour. When all three are open, the net filling rate is 10 + 6 − 15 = 1 unit/hour. Therefore, the cistern will be filled in 30 / 1 = 30 hours.",
+      "as": "ধৰা হ'ল মুঠ কাম = ল.সা.গু.(3, 5, 2) = 30 একক। A-এ 10 একক আৰু B-এ 6 একক ভৰায়, আনহাতে C-এ 15 একক খালী কৰে। গতিকে তিনিওটা খোলা থাকিলে 1 ঘণ্টাত ভৰা অংশ = 10 + 6 − 15 = 1 একক। সেয়েহে চৌবাচ্চাটো 30 / 1 = 30 ঘণ্টাত ভৰিব।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002591",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three taps A, B, and C can fill an overhead tank in 4, 6, and 12 hours respectively. If all three taps are opened together, how much time will they take to fill that tank?",
+      "as": "তিনিটা নল A, B আৰু C-এ এটা অভাৰহেড টেংকি ক্ৰমে 4, 6 আৰু 12 ঘণ্টাত পূৰ কৰিব পাৰে। যদি তিনিওটা নল একেলগে খুলি দিয়া হয়, তেন্তে টেংকিটো ভৰাবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "2 hours",
+        "4 hours",
+        "3 hours",
+        "5 hours"
+      ],
+      "as": [
+        "2 ঘণ্টা",
+        "4 ঘণ্টা",
+        "3 ঘণ্টা",
+        "5 ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Taking LCM(4, 6, 12) = 12 units as the tank capacity, tap A fills 3 units/hour, tap B fills 2 units/hour, and tap C fills 1 unit/hour. Together, they fill 3 + 2 + 1 = 6 units/hour. Therefore, the tank will be filled in 12 / 6 = 2 hours.",
+      "as": "ধৰা হ'ল টেংকিটোৰ মুঠ ক্ষমতা = ল.সা.গু.(4, 6, 12) = 12 একক। নল A-এ 3 একক, B-এ 2 একক আৰু C-এ 1 একক প্ৰতি ঘণ্টাত ভৰায়। তিনিওটাই মিলি প্ৰতি ঘণ্টাত 3 + 2 + 1 = 6 একক ভৰোৱাত টেংকিটো 12 / 6 = 2 ঘণ্টাত পূৰ্ণ হ'ব।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002592",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A water tap can fill a tub in 'p' hours and a sink below can empty it in 'q' hours. If p < q and both the tap and sink are open, the tub fills in 'r' hours, then:?",
+      "as": "পানীৰ এটা নলে এটা টাব 'p' ঘণ্টাত পূৰ কৰিব পাৰে আৰু তলত থকা চিংকটোৱে ইয়াক 'q' ঘণ্টাত খালী কৰিব পাৰে। যদি p < q আৰু নল তথা চিংক দুয়োটাই খোলা থাকে, তেন্তে টাবটো 'r' ঘণ্টাত ভৰিলে:?"
+    },
+    "options": {
+      "en": [
+        "1/r = 1/p + 1/q",
+        "1/r = 1/p − 1/q",
+        "r = p + q",
+        "r = p − q"
+      ],
+      "as": [
+        "1/r = 1/p + 1/q",
+        "1/r = 1/p − 1/q",
+        "r = p + q",
+        "r = p − q"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In 1 hour, the tap fills 1/p of the tub and the sink empties 1/q of the tub. Since p < q, the filling rate exceeds the emptying rate, and the net fraction filled in 1 hour is 1/r. Thus, equating the 1-hour net work gives 1/r = 1/p − 1/q.",
+      "as": "1 ঘণ্টাত নলটোৱে টাবটোৰ 1/p অংশ ভৰায় আৰু চিংকটোৱে 1/q অংশ খালী কৰে। যিহেতু p < q, সেয়েহে ভৰা অংশ বেছি হয় আৰু 1 ঘণ্টাত প্ৰকৃত ভৰা অংশ 1/r হয়। গতিকে এঘণ্টাৰ কাম সমান কৰিলে আমি পাওঁ 1/r = 1/p − 1/q।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002593",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Pipes and cisterns",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One water tap can fill a tank in 50 minutes and a second tap can empty the full tank in 75 minutes. If both taps are opened together, in how much time will a 1/2-full tank be completely filled?",
+      "as": "এটা পানীৰ নলে এটা টেংকি 50 মিনিটত পূৰ কৰিব পাৰে আৰু আন এটা নলে ভৰ্তি টেংকিটো 75 মিনিটত খালী কৰিব পাৰে। যদি দুয়োটা নল একেলগে খুলি দিয়া হয়, তেন্তে আধা ভৰি থকা টেংকি এটা কিমান সময়ত সম্পূৰ্ণ ভৰিব?"
+    },
+    "options": {
+      "en": [
+        "60 minutes",
+        "75 minutes",
+        "125 minutes",
+        "150 minutes"
+      ],
+      "as": [
+        "60 মিনিট",
+        "75 মিনিট",
+        "125 মিনিট",
+        "150 মিনিট"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "When both taps are opened together, the time required to fill the full tank is (50 × 75) / (75 − 50) = 3750 / 25 = 150 minutes. Since the tank is already 1/2 full, only the remaining 1/2 needs to be filled, which takes 150 × (1/2) = 75 minutes.",
+      "as": "দুয়োটা নল একেলগে খুলি দিলে সম্পূৰ্ণ টেংকিটো ভৰিবলৈ লগা সময় = (50 × 75) / (75 − 50) = 3750 / 25 = 150 মিনিট। যিহেতু টেংকিটো আগতেই 1/2 অংশ ভৰি আছে, গতিকে বাকী 1/2 অংশ ভৰিবলৈ সময় লাগিব = 150 × (1/2) = 75 মিনিট।"
+    },
+    "source": "Pipes and cisterns (pipes_and_cisterns_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

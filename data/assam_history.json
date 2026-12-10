@@ -112091,6 +112091,1450 @@
     "verified": true
   },
   {
+    "id": "MATH-002860",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of (7x + 8y)²?",
+      "as": "(7x + 8y)²-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "49x² + 112xy + 64y²",
+        "7x² + 56xy + 8y²",
+        "49x² + 64y²",
+        "None of these"
+      ],
+      "as": [
+        "49x² + 112xy + 64y²",
+        "7x² + 56xy + 8y²",
+        "49x² + 64y²",
+        "এইবোৰৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using the algebraic identity (a + b)² = a² + 2ab + b², substitute a = 7x and b = 8y. We get (7x)² + 2(7x)(8y) + (8y)² = 49x² + 112xy + 64y². Therefore, option (a) is the correct expanded value.",
+      "as": "বীজগণিতীয় অভেদ (a + b)² = a² + 2ab + b² ব্যৱহাৰ কৰি a = 7x আৰু b = 8y বহুৱালে আমি পাওঁ (7x)² + 2(7x)(8y) + (8y)² = 49x² + 112xy + 64y²। গতিকে ইয়াত বিকল্প (a) হৈছে সঠিক বিস্তৃত মান।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002861",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of (5x − y)²?",
+      "as": "(5x − y)²-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "5x² − y²",
+        "25x² − y²",
+        "25x² − 10xy + y²",
+        "None of these"
+      ],
+      "as": [
+        "5x² − y²",
+        "25x² − y²",
+        "25x² − 10xy + y²",
+        "এইবোৰৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Applying the standard algebraic identity (a − b)² = a² − 2ab + b² with a = 5x and b = y, we obtain (5x)² − 2(5x)(y) + y² = 25x² − 10xy + y². Hence, option (c) gives the correct expansion.",
+      "as": "মানক বীজগণিতীয় অভেদ (a − b)² = a² − 2ab + b²-ত a = 5x আৰু b = y বহুৱালে আমি পাওঁ (5x)² − 2(5x)(y) + y² = 25x² − 10xy + y²। সেয়েহে বিকল্প (c) ইয়াত সঠিক উত্তৰ।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002862",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What are the factors of 16x² − 24xy + 9y²?",
+      "as": "16x² − 24xy + 9y²-ৰ উৎপাদকসমূহ কি?"
+    },
+    "options": {
+      "en": [
+        "(4x + 3y)(4x − 3y)",
+        "(4x − 3y)²",
+        "(4x + 3y)²",
+        "None of these"
+      ],
+      "as": [
+        "(4x + 3y)(4x − 3y)",
+        "(4x − 3y)²",
+        "(4x + 3y)²",
+        "এইবোৰৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rewrite the expression 16x² − 24xy + 9y² in the form a² − 2ab + b², which gives (4x)² − 2(4x)(3y) + (3y)². Using the identity a² − 2ab + b² = (a − b)², this factors directly into (4x − 3y)², matching option (b).",
+      "as": "প্ৰদত্ত ৰাশি 16x² − 24xy + 9y²-ক আমি a² − 2ab + b² ৰূপত অৰ্থাৎ (4x)² − 2(4x)(3y) + (3y)² হিচাপে লিখিব পাৰোঁ। অভেদ a² − 2ab + b² = (a − b)² প্ৰয়োগ কৰিলে ইয়াৰ উৎপাদক (4x − 3y)² পোৱা যায়, যি বিকল্প (b)।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002863",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of (P + 2xy)(P − 2xy)?",
+      "as": "(P + 2xy)(P − 2xy)-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "P² − 4xy",
+        "2P",
+        "P² − 4x²y²",
+        "P² + 4x²y²"
+      ],
+      "as": [
+        "P² − 4xy",
+        "2P",
+        "P² − 4x²y²",
+        "P² + 4x²y²"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the difference of squares identity (a + b)(a − b) = a² − b², let a = P and b = 2xy. Multiplying them yields P² − (2xy)² = P² − 4x²y². Thus, option (c) is the correct product.",
+      "as": "বৰ্গৰ অন্তৰফলৰ অভেদ (a + b)(a − b) = a² − b² ব্যৱহাৰ কৰি a = P আৰু b = 2xy ল'লে গুণফল হ'ব P² − (2xy)² = P² − 4x²y²। গতিকে এই প্ৰশ্নটোৰ সঠিক উত্তৰ হৈছে বিকল্প (c)।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002864",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of (a − x)(a + x)(a² + x²)?",
+      "as": "(a − x)(a + x)(a² + x²)-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "(a − x)(a + x)³",
+        "a² + x²",
+        "a⁴ − x⁴",
+        "a³ − x³"
+      ],
+      "as": [
+        "(a − x)(a + x)³",
+        "a² + x²",
+        "a⁴ − x⁴",
+        "a³ − x³"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "First multiply (a − x)(a + x) using the identity (A − B)(A + B) = A² − B² to get (a² − x²). Next, multiply (a² − x²)(a² + x²) using the same identity to obtain (a²)² − (x²)² = a⁴ − x⁴, which is option (c).",
+      "as": "প্ৰথমে (a − x)(a + x) পূৰণ কৰিলে (A − B)(A + B) = A² − B² অভেদ অনুসৰি (a² − x²) পোৱা যায়। তাৰ পাছত পুনৰ (a² − x²)(a² + x²) পূৰণ কৰিলে (a²)² − (x²)² = a⁴ − x⁴ পোৱা যায়, অৰ্থাৎ বিকল্প (c) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002865",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What are the factors of x⁵ − 16x?",
+      "as": "x⁵ − 16x-ৰ উৎপাদকসমূহ কি?"
+    },
+    "options": {
+      "en": [
+        "(x + 2)(x⁴ + 8)",
+        "x(x² + 2)(x² − y)",
+        "(x² + 4)(x + 2)(x − 2)",
+        "None of these"
+      ],
+      "as": [
+        "(x + 2)(x⁴ + 8)",
+        "x(x² + 2)(x² − y)",
+        "(x² + 4)(x + 2)(x − 2)",
+        "এইবোৰৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Factor out the common term x first: x⁵ − 16x = x(x⁴ − 16). Applying difference of squares twice gives x(x² + 4)(x² − 4) = x(x² + 4)(x + 2)(x − 2). Since option (c) omits the factor x, option (d) None of these is correct.",
+      "as": "প্ৰথমে সাধাৰণ পদ x বাহিৰলৈ ল'লে x⁵ − 16x = x(x⁴ − 16) পোৱা যায়। দুবাৰ বৰ্গৰ অন্তৰফলৰ সূত্ৰ প্ৰয়োগ কৰিলে x(x² + 4)(x + 2)(x − 2) পোৱা যায়। যিহেতু বিকল্প (c)-ত x বাদ পৰিছে, সেয়েহে সঠিক উত্তৰ বিকল্প (d)।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002866",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What are the factors of x⁴ − y⁴?",
+      "as": "x⁴ − y⁴-ৰ উৎপাদকসমূহ কি?"
+    },
+    "options": {
+      "en": [
+        "(x² + y²)(x + y)(x − y)",
+        "(x² − y²)(x + y)(x − y)",
+        "(x² + y²)(x − y)(x − y)",
+        "(x² + y²)²(x + y)(x − y)"
+      ],
+      "as": [
+        "(x² + y²)(x + y)(x − y)",
+        "(x² − y²)(x + y)(x − y)",
+        "(x² + y²)(x − y)(x − y)",
+        "(x² + y²)²(x + y)(x − y)"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Write x⁴ − y⁴ as (x²)² − (y²)², which factors into (x² + y²)(x² − y²). Then factor (x² − y²) further using the difference of squares identity into (x + y)(x − y). Thus, the complete factorization is (x² + y²)(x + y)(x − y), which is option (a).",
+      "as": "x⁴ − y⁴-ক (x²)² − (y²)² হিচাপে লিখিলে ইয়াৰ উৎপাদক (x² + y²)(x² − y²) হয়। তাৰ পাছত (x² − y²)-ক পুনৰ বৰ্গৰ অন্তৰফলৰ সূত্ৰেৰে ভাঙিলে (x + y)(x − y) পোৱা যায়। গতিকে সম্পূৰ্ণ উৎপাদক (x² + y²)(x + y)(x − y), অৰ্থাৎ বিকল্প (a)।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002867",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What are the factors of 64x² − 81?",
+      "as": "64x² − 81-ৰ উৎপাদকসমূহ কি?"
+    },
+    "options": {
+      "en": [
+        "(8x − 9)(8x + 9)",
+        "(8x − 3)(8x + 3)",
+        "(8x + 9)(8x − 3)",
+        "(8x + 3)(8x − 9)"
+      ],
+      "as": [
+        "(8x − 9)(8x + 9)",
+        "(8x − 3)(8x + 3)",
+        "(8x + 9)(8x − 3)",
+        "(8x + 3)(8x − 9)"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Express both terms as perfect squares: 64x² − 81 = (8x)² − 9². Applying the algebraic identity a² − b² = (a − b)(a + b), we get (8x − 9)(8x + 9). Therefore, option (a) is the correct factorization.",
+      "as": "দুয়োটা পদকে পূৰ্ণ বৰ্গ ৰূপত প্ৰকাশ কৰিলে 64x² − 81 = (8x)² − 9² পোৱা যায়। এতিয়া a² − b² = (a − b)(a + b) অভেদ ব্যৱহাৰ কৰিলে আমি (8x − 9)(8x + 9) পাওঁ। গতিকে ইয়াত সঠিক উত্তৰ হৈছে বিকল্প (a)।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002868",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What are the factors of x² + 16x + 55?",
+      "as": "x² + 16x + 55-ৰ উৎপাদকসমূহ কি?"
+    },
+    "options": {
+      "en": [
+        "(x + 5)(x + 11)",
+        "(x + 8)(x + 2)",
+        "(x + 6)(x + 10)",
+        "None of these"
+      ],
+      "as": [
+        "(x + 5)(x + 11)",
+        "(x + 8)(x + 2)",
+        "(x + 6)(x + 10)",
+        "এইবোৰৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Split the middle term 16x into two parts whose product is 55 and sum is 16, namely 11x and 5x. Thus, x² + 11x + 5x + 55 = x(x + 11) + 5(x + 11) = (x + 5)(x + 11), which corresponds to option (a).",
+      "as": "মাজৰ পদ 16x-ক এনে দুটা ভাগত ভগাব লাগিব যাতে সিহঁতৰ যোগফল 16 আৰু পূৰণফল 55 হয়, অৰ্থাৎ 11x আৰু 5x। সেয়েহে x² + 11x + 5x + 55 = x(x + 11) + 5(x + 11) = (x + 5)(x + 11), যি বিকল্প (a)।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002869",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What are the factors of x² − 14x + 40?",
+      "as": "x² − 14x + 40-ৰ উৎপাদকসমূহ কি?"
+    },
+    "options": {
+      "en": [
+        "(x + 5)(x + 8)",
+        "(x − 4)(x − 10)",
+        "(x + 4)(x + 10)",
+        "(x − 8)(x − 6)"
+      ],
+      "as": [
+        "(x + 5)(x + 8)",
+        "(x − 4)(x − 10)",
+        "(x + 4)(x + 10)",
+        "(x − 8)(x − 6)"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "We need two numbers whose sum is −14 and product is 40; these are −10 and −4. Splitting the middle term gives x² − 10x − 4x + 40 = x(x − 10) − 4(x − 10) = (x − 4)(x − 10), which matches option (b).",
+      "as": "ইয়াত এনে দুটা সংখ্যা লাগে যাৰ যোগফল −14 আৰু গুণফল 40 হয়; সেই সংখ্যা দুটা হ'ল −10 আৰু −4। মাজৰ পদটো ভাঙি ল'লে x² − 10x − 4x + 40 = x(x − 10) − 4(x − 10) = (x − 4)(x − 10) পোৱা যায়, অৰ্থাৎ বিকল্প (b)।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002870",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a factor of x² + 7x − 120?",
+      "as": "তলৰ কোনটো x² + 7x − 120-ৰ এটা উৎপাদক?"
+    },
+    "options": {
+      "en": [
+        "x + 15",
+        "x + 8",
+        "x + 5",
+        "x + 7"
+      ],
+      "as": [
+        "x + 15",
+        "x + 8",
+        "x + 5",
+        "x + 7"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Find two numbers whose difference is 7 and product is −120, which are 15 and −8. Splitting the middle term gives x² + 15x − 8x − 120 = x(x + 15) − 8(x + 15) = (x + 15)(x − 8). Hence, x + 15 in option (a) is a factor.",
+      "as": "ইয়াত এনে দুটা সংখ্যা লাগে যাৰ যোগফল 7 আৰু গুণফল −120 হয়; সেই দুটা হ'ল 15 আৰু −8। মাজৰ পদ ভাঙিলে x² + 15x − 8x − 120 = x(x + 15) − 8(x + 15) = (x + 15)(x − 8) পোৱা যায়। গতিকে বিকল্প (a) x + 15 সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002871",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a factor of p² + p − 72?",
+      "as": "তলৰ কোনটো p² + p − 72-ৰ এটা উৎপাদক?"
+    },
+    "options": {
+      "en": [
+        "p + 7",
+        "p + 8",
+        "p + 9",
+        "None of these"
+      ],
+      "as": [
+        "p + 7",
+        "p + 8",
+        "p + 9",
+        "এইবোৰৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Split the middle term p as 9p − 8p because 9 × (−8) = −72 and 9 − 8 = 1. Factoring by grouping gives p² + 9p − 8p − 72 = p(p + 9) − 8(p + 9) = (p + 9)(p − 8). Thus, p + 9 in option (c) is a factor.",
+      "as": "মাজৰ পদ p-ক 9p − 8p হিচাপে ভাঙিব পাৰি কাৰণ 9 × (−8) = −72 আৰু 9 − 8 = 1। সমূহন পদ্ধতিৰে উৎপাদক কৰিলে p² + 9p − 8p − 72 = p(p + 9) − 8(p + 9) = (p + 9)(p − 8) পোৱা যায়। গতিকে বিকল্প (c) p + 9 সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002872",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What are the factors of 3x² + 10x + 8?",
+      "as": "3x² + 10x + 8-ৰ উৎপাদকসমূহ কি?"
+    },
+    "options": {
+      "en": [
+        "(x + 2)(x + 4)",
+        "(x + 2)(3x + 4)",
+        "(3x + 2)(x + 4)",
+        "(3x + 2)(3x + 4)"
+      ],
+      "as": [
+        "(x + 2)(x + 4)",
+        "(x + 2)(3x + 4)",
+        "(3x + 2)(x + 4)",
+        "(3x + 2)(3x + 4)"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Here the product of the first and last coefficients is 3 × 8 = 24, and we split 10x into 6x + 4x since 6 × 4 = 24. Grouping gives 3x(x + 2) + 4(x + 2) = (x + 2)(3x + 4), which is option (b).",
+      "as": "ইয়াত প্ৰথম আৰু শেষৰ সহগৰ পূৰণফল 3 × 8 = 24, গতিকে 10x-ক 6x + 4x হিচাপে ভাঙিব পাৰি (য'ত 6 × 4 = 24)। সমূহন কৰিলে 3x(x + 2) + 4(x + 2) = (x + 2)(3x + 4) পোৱা যায়, অৰ্থাৎ বিকল্প (b) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002873",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What are the factors of x² − 2x − 143?",
+      "as": "x² − 2x − 143-ৰ উৎপাদকসমূহ কি?"
+    },
+    "options": {
+      "en": [
+        "(x − 11)(x − 13)",
+        "(x − 13)(x − 11)",
+        "(x − 13)(x + 11)",
+        "(x + 13)(x + 11)"
+      ],
+      "as": [
+        "(x − 11)(x − 13)",
+        "(x − 13)(x − 11)",
+        "(x − 13)(x + 11)",
+        "(x + 13)(x + 11)"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Find two numbers whose sum is −2 and product is −143; these are −13 and 11. Rewriting the expression gives x² − 13x + 11x − 143 = x(x − 13) + 11(x − 13) = (x − 13)(x + 11), matching option (c).",
+      "as": "ইয়াত এনে দুটা সংখ্যা বিচাৰিব লাগিব যাৰ যোগফল −2 আৰু পূৰণফল −143 হয়; সেই সংখ্যা দুটা হ'ল −13 আৰু 11। ৰাশিটো পুনৰ লিখিলে x² − 13x + 11x − 143 = x(x − 13) + 11(x − 13) = (x − 13)(x + 11) পোৱা যায়, যি বিকল্প (c)।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002874",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What are the factors of x² + 2x − 8?",
+      "as": "x² + 2x − 8-ৰ উৎপাদকসমূহ কি?"
+    },
+    "options": {
+      "en": [
+        "(x + 4)(x − 2)",
+        "(x − 4)(x + 2)",
+        "(x − 4)(x − 2)",
+        "(x + 4)(x + 2)"
+      ],
+      "as": [
+        "(x + 4)(x − 2)",
+        "(x − 4)(x + 2)",
+        "(x − 4)(x − 2)",
+        "(x + 4)(x + 2)"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Split the middle term 2x into 4x − 2x because 4 × (−2) = −8 and 4 − 2 = 2. Factoring by grouping yields x² + 4x − 2x − 8 = x(x + 4) − 2(x + 4) = (x + 4)(x − 2), which is option (a).",
+      "as": "মাজৰ পদ 2x-ক 4x − 2x হিচাপে ভাঙিব পাৰি কাৰণ 4 × (−2) = −8 আৰু 4 − 2 = 2। সমূহন পদ্ধতিৰে উৎপাদক কৰিলে x² + 4x − 2x − 8 = x(x + 4) − 2(x + 4) = (x + 4)(x − 2) পোৱা যায়, অৰ্থাৎ বিকল্প (a) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002875",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "(x + 2)(2x − 3) are the factors of which of the following expressions?",
+      "as": "(x + 2)(2x − 3) তলৰ কোনটো ৰাশিৰ উৎপাদক?"
+    },
+    "options": {
+      "en": [
+        "2x² − x − 6",
+        "2x² + x + 6",
+        "2x² − x + 6",
+        "2x² + x − 6"
+      ],
+      "as": [
+        "2x² − x − 6",
+        "2x² + x + 6",
+        "2x² − x + 6",
+        "2x² + x − 6"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Expand the product (x + 2)(2x − 3) by multiplying each term of the first binomial with the second: x(2x − 3) + 2(2x − 3) = 2x² − 3x + 4x − 6 = 2x² + x − 6. Therefore, option (d) is the correct expression.",
+      "as": "(x + 2)(2x − 3) গুণফলটো বিস্তাৰ কৰিলে প্ৰথম দ্বিপদৰ প্ৰতিটো পদেৰে দ্বিতীয়টোক পূৰণ কৰিব লাগিব: x(2x − 3) + 2(2x − 3) = 2x² − 3x + 4x − 6 = 2x² + x − 6। গতিকে বিকল্প (d) হৈছে সঠিক ৰাশি।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002876",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 9x²y² + P + 16 is a perfect square number, then what is the value of P?",
+      "as": "যদি 9x²y² + P + 16 এটা পূৰ্ণ বৰ্গ সংখ্যা হয়, তেন্তে P-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "12xy",
+        "24xy",
+        "144xy",
+        "288xy"
+      ],
+      "as": [
+        "12xy",
+        "24xy",
+        "144xy",
+        "288xy"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Write the given expression in the form a² + 2ab + b², where a² = 9x²y² = (3xy)² and b² = 16 = 4². For the expression to be a perfect square (3xy + 4)², the middle term P must equal 2 × 3xy × 4 = 24xy, matching option (b).",
+      "as": "প্ৰদত্ত ৰাশিটোক a² + 2ab + b² আৰ্হিত লিখিলে a² = 9x²y² = (3xy)² আৰু b² = 16 = 4² পোৱা যায়। ৰাশিটো পূৰ্ণ বৰ্গ (3xy + 4)² হ'বলৈ হ'লে মাজৰ পদ P-ৰ মান 2 × 3xy × 4 = 24xy হ'ব লাগিব। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002877",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the expression 9x² + 12x + P is a perfect square, then what is the value of P?",
+      "as": "যদি 9x² + 12x + P ৰাশিটো এটা পূৰ্ণ বৰ্গ হয়, তেন্তে P-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "as": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Compare 9x² + 12x + P with the perfect square identity a² + 2ab + b². Here a = 3x since (3x)² = 9x², and 2ab = 12x gives 2(3x)b = 12x, so b = 2. Therefore, P = b² = 2² = 4, which is option (d).",
+      "as": "9x² + 12x + P-ক পূৰ্ণ বৰ্গ অভেদ a² + 2ab + b²-ৰ সৈতে তুলনা কৰিলে ইয়াত a = 3x (কাৰণ (3x)² = 9x²) আৰু 2ab = 12x অৰ্থাৎ 2(3x)b = 12x-ৰ পৰা b = 2 পোৱা যায়। সেয়েহে P = b² = 2² = 4, অৰ্থাৎ বিকল্প (d) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002878",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a factor of x³ + y³?",
+      "as": "তলৰ কোনটো x³ + y³-ৰ এটা উৎপাদক?"
+    },
+    "options": {
+      "en": [
+        "x − y",
+        "x² + xy + y²",
+        "x² − xy + y²",
+        "x² + y²"
+      ],
+      "as": [
+        "x − y",
+        "x² + xy + y²",
+        "x² − xy + y²",
+        "x² + y²"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the sum of cubes identity, x³ + y³ factors as (x + y)(x² − xy + y²). Among the given options, x² − xy + y² appears in option (c), while x − y and x² + xy + y² are not factors of x³ + y³.",
+      "as": "ঘনফলৰ যোগফলৰ অভেদ অনুসৰি x³ + y³-ৰ উৎপাদক হ'ল (x + y)(x² − xy + y²)। প্ৰদত্ত বিকল্পসমূহৰ ভিতৰত x² − xy + y² কেৱল বিকল্প (c)-ত আছে, গতিকে বিকল্প (c) হৈছে ইয়াত সঠিক উত্তৰ।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002879",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a factor of y³ + 64?",
+      "as": "তলৰ কোনটো y³ + 64-ৰ এটা উৎপাদক?"
+    },
+    "options": {
+      "en": [
+        "y + 8",
+        "y² + 4y + 16",
+        "y² + 8y + 8",
+        "y + 4"
+      ],
+      "as": [
+        "y + 8",
+        "y² + 4y + 16",
+        "y² + 8y + 8",
+        "y + 4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Rewrite y³ + 64 as the sum of two cubes: y³ + 4³. Using the identity a³ + b³ = (a + b)(a² − ab + b²), we get (y + 4)(y² − 4y + 16). Among the options, y + 4 in option (d) is a valid factor.",
+      "as": "y³ + 64-ক দুটা ঘনৰ যোগফল হিচাপে y³ + 4³ লিখিব পাৰি। অভেদ a³ + b³ = (a + b)(a² − ab + b²) প্ৰয়োগ কৰিলে ই (y + 4)(y² − 4y + 16) হয়। গতিকে বিকল্পসমূহৰ ভিতৰত বিকল্প (d) y + 4 এটা সঠিক উৎপাদক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002880",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x − 5 is a factor of the polynomial x³ − 3x² + ax − 10, then what is the value of a?",
+      "as": "যদি x − 5 বহুপদ x³ − 3x² + ax − 10-ৰ এটা উৎপাদক হয়, তেন্তে a-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "−8",
+        "6",
+        "5"
+      ],
+      "as": [
+        "8",
+        "−8",
+        "6",
+        "5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "By the Factor Theorem, if x − 5 is a factor, substituting x = 5 must make the polynomial equal to zero. Thus, 5³ − 3(5)² + a(5) − 10 = 0, giving 125 − 75 + 5a − 10 = 0, so 40 + 5a = 0 and a = −8, matching option (b).",
+      "as": "উৎপাদক উপপাদ্য অনুসৰি x − 5 এটা উৎপাদক হ'লে x = 5 বহুৱালে বহুপদটোৰ মান শূন্য হ'ব। সেয়েহে 5³ − 3(5)² + 5a − 10 = 0, অৰ্থাৎ 125 − 75 + 5a − 10 = 0 বা 5a = −40, যাৰ পৰা a = −8 পোৱা যায়। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002881",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a factor of x² − 3x + 2?",
+      "as": "তলৰ কোনটো x² − 3x + 2-ৰ এটা উৎপাদক?"
+    },
+    "options": {
+      "en": [
+        "(x + 3)",
+        "(x + 1)",
+        "(x − 2)",
+        "(x + 2)"
+      ],
+      "as": [
+        "(x + 3)",
+        "(x + 1)",
+        "(x − 2)",
+        "(x + 2)"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Split the middle term −3x into −2x − x, since (−2) × (−1) = 2 and −2 − 1 = −3. Factoring gives x² − 2x − x + 2 = x(x − 2) − 1(x − 2) = (x − 2)(x − 1). Hence, (x − 2) in option (c) is a factor.",
+      "as": "মাজৰ পদ −3x-ক −2x − x হিচাপে ভাঙি ল'ব পাৰি, কাৰণ (−2) × (−1) = 2। উৎপাদক কৰিলে x² − 2x − x + 2 = x(x − 2) − 1(x − 2) = (x − 2)(x − 1) পোৱা যায়। গতিকে বিকল্প (c) (x − 2) সঠিক উত্তৰ।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002882",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a factor of 2y³ + y² − 2y − 1?",
+      "as": "তলৰ কোনটো 2y³ + y² − 2y − 1-ৰ এটা উৎপাদক?"
+    },
+    "options": {
+      "en": [
+        "(2y − 1)",
+        "(y − 2)",
+        "(y + 2)",
+        "(y − 1)"
+      ],
+      "as": [
+        "(2y − 1)",
+        "(y − 2)",
+        "(y + 2)",
+        "(y − 1)"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Factor by grouping: y²(2y + 1) − 1(2y + 1) = (2y + 1)(y² − 1) = (2y + 1)(y + 1)(y − 1). Also, substituting y = 1 gives 2(1)³ + (1)² − 2(1) − 1 = 0, confirming that (y − 1) in option (d) is a factor.",
+      "as": "সমূহন পদ্ধতিৰে উৎপাদক কৰিলে y²(2y + 1) − 1(2y + 1) = (2y + 1)(y² − 1) = (2y + 1)(y + 1)(y − 1) পোৱা যায়। তদুপৰি y = 1 বহুৱালে বহুপদটোৰ মান 2 + 1 − 2 − 1 = 0 হয়। গতিকে (y − 1) এটা উৎপাদক, অৰ্থাৎ বিকল্প (d) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002883",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the product of (2x + y)(2x − y)(4x² + y²)?",
+      "as": "(2x + y)(2x − y)(4x² + y²)-ৰ গুণফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "16x⁴ − y⁴",
+        "16x⁴ + y⁴",
+        "16x² − y²",
+        "16x² + y²"
+      ],
+      "as": [
+        "16x⁴ − y⁴",
+        "16x⁴ + y⁴",
+        "16x² − y²",
+        "16x² + y²"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "First apply (a + b)(a − b) = a² − b² to (2x + y)(2x − y) to obtain (4x² − y²). Next, multiply (4x² − y²)(4x² + y²) using the same identity to get (4x²)² − (y²)² = 16x⁴ − y⁴, matching option (a).",
+      "as": "প্ৰথমে (2x + y)(2x − y)-ত (a + b)(a − b) = a² − b² সূত্ৰ লগালে (4x² − y²) পোৱা যায়। তাৰ পাছত (4x² − y²)(4x² + y²) পূৰণ কৰিলে (4x²)² − (y²)² = 16x⁴ − y⁴ পোৱা যায়। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002884",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the product of (x − 1)(x + 1)(x² + 1)(x⁴ + 1)?",
+      "as": "(x − 1)(x + 1)(x² + 1)(x⁴ + 1)-ৰ গুণফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "x⁴ − 1",
+        "x⁸ − 1",
+        "x¹⁶ + 1",
+        "x¹⁶ − 1"
+      ],
+      "as": [
+        "x⁴ − 1",
+        "x⁸ − 1",
+        "x¹⁶ + 1",
+        "x¹⁶ − 1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Multiply sequentially using (a − b)(a + b) = a² − b²: first (x − 1)(x + 1) = (x² − 1); then (x² − 1)(x² + 1) = (x⁴ − 1); and finally (x⁴ − 1)(x⁴ + 1) = x⁸ − 1. Thus, option (b) is the correct product.",
+      "as": "ক্ৰমান্বয়ে (a − b)(a + b) = a² − b² অভেদ প্ৰয়োগ কৰিলে প্ৰথমে (x − 1)(x + 1) = (x² − 1), তাৰ পাছত (x² − 1)(x² + 1) = (x⁴ − 1), আৰু অৱশেষত (x⁴ − 1)(x⁴ + 1) = x⁸ − 1 পোৱা যায়। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002885",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What are the factors of x² + 2x − 15?",
+      "as": "x² + 2x − 15-ৰ উৎপাদকসমূহ কি?"
+    },
+    "options": {
+      "en": [
+        "(x − 5)(x − 3)",
+        "(x + 5)(x + 3)",
+        "(x + 5)(x − 3)",
+        "(x − 5)(x + 3)"
+      ],
+      "as": [
+        "(x − 5)(x − 3)",
+        "(x + 5)(x + 3)",
+        "(x + 5)(x − 3)",
+        "(x − 5)(x + 3)"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Find two numbers whose sum is 2 and product is −15, which are 5 and −3. Splitting the middle term gives x² + 5x − 3x − 15 = x(x + 5) − 3(x + 5) = (x + 5)(x − 3). Therefore, option (c) is correct.",
+      "as": "ইয়াত এনে দুটা সংখ্যা লাগে যাৰ যোগফল 2 আৰু পূৰণফল −15 হয়; সেই দুটা হ'ল 5 আৰু −3। মাজৰ পদ ভাঙিলে x² + 5x − 3x − 15 = x(x + 5) − 3(x + 5) = (x + 5)(x − 3) পোৱা যায়, অৰ্থাৎ বিকল্প (c) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002886",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What are the factors of the polynomial x³ − 6x² + 11x − 6?",
+      "as": "x³ − 6x² + 11x − 6 বহুপদটোৰ উৎপাদকসমূহ কি?"
+    },
+    "options": {
+      "en": [
+        "(x − 1)(x − 2)(x − 3)",
+        "(x + 1)(x + 2)(x − 3)",
+        "(x − 1)(x + 2)(x − 3)",
+        "(x − 1)(x − 2)(x + 3)"
+      ],
+      "as": [
+        "(x − 1)(x − 2)(x − 3)",
+        "(x + 1)(x + 2)(x − 3)",
+        "(x − 1)(x + 2)(x − 3)",
+        "(x − 1)(x − 2)(x + 3)"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Testing x = 1 in x³ − 6x² + 11x − 6 gives 1 − 6 + 11 − 6 = 0, so (x − 1) is a factor. Similarly, substituting x = 2 gives 8 − 24 + 22 − 6 = 0 and x = 3 gives 27 − 54 + 33 − 6 = 0. Thus, the factors are (x − 1)(x − 2)(x − 3), matching option (a).",
+      "as": "প্ৰদত্ত বহুপদ x³ − 6x² + 11x − 6-ত x = 1 বহুৱালে 1 − 6 + 11 − 6 = 0 হয়, গতিকে (x − 1) এটা উৎপাদক। একেদৰে x = 2 আৰু x = 3 বহুৱালেও মান শূন্য হয়। সেয়েহে ইয়াৰ উৎপাদকসমূহ হ'ল (x − 1)(x − 2)(x − 3), অৰ্থাৎ বিকল্প (a) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002887",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a factor of 4x² + y² + 14x − 7y − 4xy + 12?",
+      "as": "তলৰ কোনটো 4x² + y² + 14x − 7y − 4xy + 12-ৰ এটা উৎপাদক?"
+    },
+    "options": {
+      "en": [
+        "(2x + y + 4)",
+        "2x − y − 3",
+        "2x + y − 4",
+        "2x − y + 3"
+      ],
+      "as": [
+        "(2x + y + 4)",
+        "2x − y − 3",
+        "2x + y − 4",
+        "2x − y + 3"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Group the quadratic terms as 4x² − 4xy + y² = (2x − y)², and factor 7 from 14x − 7y to get 7(2x − y). The expression becomes (2x − y)² + 7(2x − y) + 12 = (2x − y + 3)(2x − y + 4). Hence, 2x − y + 3 in option (d) is a factor.",
+      "as": "বৰ্গ পদবোৰ একেলগ কৰিলে 4x² − 4xy + y² = (2x − y)² পোৱা যায় আৰু 14x − 7y = 7(2x − y) হয়। তেতিয়া সম্পূৰ্ণ ৰাশিটো (2x − y)² + 7(2x − y) + 12 = (2x − y + 3)(2x − y + 4) হয়। গতিকে বিকল্প (d) 2x − y + 3 সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002888",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x is an integer, then (x + 1)⁴ − (x − 1)⁴ is always divisible by which of the following?",
+      "as": "যদি x এটা অখণ্ড সংখ্যা হয়, তেন্তে (x + 1)⁴ − (x − 1)⁴ সদায় তলৰ কোনটো সংখ্যাৰে বিভাজ্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "9",
+        "12",
+        "6"
+      ],
+      "as": [
+        "8",
+        "9",
+        "12",
+        "6"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Factor (x + 1)⁴ − (x − 1)⁴ using a² − b² = (a − b)(a + b): [(x + 1)² − (x − 1)²][(x + 1)² + (x − 1)²] = (4x)(2x² + 2) = 8x(x² + 1). Since x is an integer, 8x(x² + 1) is always a multiple of 8, matching option (a).",
+      "as": "(x + 1)⁴ − (x − 1)⁴-ক a² − b² = (a − b)(a + b) সূত্ৰেৰে ভাঙিলে [(x + 1)² − (x − 1)²][(x + 1)² + (x − 1)²] = (4x)(2x² + 2) = 8x(x² + 1) পোৱা যায়। যিহেতু x এটা অখণ্ড সংখ্যা, এই ৰাশিটো সদায় 8-ৰে বিভাজ্য। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002889",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a factor of x⁴ + x² + 1?",
+      "as": "তলৰ কোনটো x⁴ + x² + 1-ৰ এটা উৎপাদক?"
+    },
+    "options": {
+      "en": [
+        "x² + 1",
+        "x² + x − 1",
+        "x² − x + 1",
+        "x² − x − 1"
+      ],
+      "as": [
+        "x² + 1",
+        "x² + x − 1",
+        "x² − x + 1",
+        "x² − x − 1"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Add and subtract x² to complete the square: x⁴ + x² + 1 = (x⁴ + 2x² + 1) − x² = (x² + 1)² − x². Applying difference of squares gives (x² + 1 + x)(x² + 1 − x) = (x² + x + 1)(x² − x + 1). Thus, option (c) is correct.",
+      "as": "পূৰ্ণ বৰ্গ কৰিবলৈ x² যোগ আৰু বিয়োগ কৰিলে x⁴ + x² + 1 = (x⁴ + 2x² + 1) − x² = (x² + 1)² − x² পোৱা যায়। বৰ্গৰ অন্তৰফলৰ সূত্ৰ লগালে ই (x² + x + 1)(x² − x + 1) হয়। গতিকে বিকল্প (c) x² − x + 1 সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002890",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is a common factor of x² + 7x + 10 and x² − 3x − 10?",
+      "as": "x² + 7x + 10 আৰু x² − 3x − 10-ৰ এটা উমৈহতীয়া উৎপাদক কি?"
+    },
+    "options": {
+      "en": [
+        "x + 2",
+        "x − 2",
+        "x − 5",
+        "x + 5"
+      ],
+      "as": [
+        "x + 2",
+        "x − 2",
+        "x − 5",
+        "x + 5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Factor both quadratic expressions separately: x² + 7x + 10 = x² + 5x + 2x + 10 = (x + 5)(x + 2), and x² − 3x − 10 = x² − 5x + 2x − 10 = (x − 5)(x + 2). The common factor between both polynomials is x + 2, which is option (a).",
+      "as": "পৃথকে পৃথকে উৎপাদক বিশ্লেষণ কৰিলে x² + 7x + 10 = (x + 5)(x + 2) আৰু x² − 3x − 10 = (x − 5)(x + 2) পোৱা যায়। দুয়োটা বহুপদৰে উমৈহতীয়া উৎপাদকটো হ'ল x + 2। গতিকে এই প্ৰশ্নটোৰ সঠিক উত্তৰ হৈছে বিকল্প (a)।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002891",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a factor of x² − y² + x + y − z² + 2yz − z?",
+      "as": "তলৰ কোনটো x² − y² + x + y − z² + 2yz − z-ৰ এটা উৎপাদক?"
+    },
+    "options": {
+      "en": [
+        "x − y + z + 1",
+        "x + y − z + 1",
+        "x − y − z + 1",
+        "y − x + z"
+      ],
+      "as": [
+        "x − y + z + 1",
+        "x + y − z + 1",
+        "x − y − z + 1",
+        "y − x + z"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Group the terms as x² − (y² − 2yz + z²) + (x + y − z) = x² − (y − z)² + (x + y − z). Factoring x² − (y − z)² gives (x + y − z)(x − y + z). Taking (x + y − z) common yields (x + y − z)(x − y + z + 1), matching option (a).",
+      "as": "পদসমূহ গোটাই ল'লে x² − (y² − 2yz + z²) + (x + y − z) = x² − (y − z)² + (x + y − z) পোৱা যায়। ইয়াক উৎপাদক কৰি (x + y − z) উমৈহতীয়া ল'লে (x + y − z)(x − y + z + 1) হয়। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002892",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What are the factors of 25 − p² − q² − 2pq?",
+      "as": "25 − p² − q² − 2pq-ৰ উৎপাদকসমূহ কি?"
+    },
+    "options": {
+      "en": [
+        "(5 + p − q)(5 − p + q)",
+        "(5 + p − q)(5 − p − q)",
+        "(5 + p + q)(5 − p + q)",
+        "(5 + p + q)(5 − p − q)"
+      ],
+      "as": [
+        "(5 + p − q)(5 − p + q)",
+        "(5 + p − q)(5 − p − q)",
+        "(5 + p + q)(5 − p + q)",
+        "(5 + p + q)(5 − p − q)"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Group the last three terms by factoring out −1: 25 − (p² + q² + 2pq) = 5² − (p + q)². Applying the difference of squares identity a² − b² = (a + b)(a − b), we get (5 + p + q)(5 − p − q), which is option (d).",
+      "as": "শেষৰ তিনিটা পদৰ পৰা −1 উমৈহতীয়া ল'লে 25 − (p² + q² + 2pq) = 5² − (p + q)² পোৱা যায়। এতিয়া a² − b² = (a + b)(a − b) অভেদ ব্যৱহাৰ কৰিলে (5 + p + q)(5 − p − q) পোৱা যায়, অৰ্থাৎ বিকল্প (d) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002893",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If one factor of x³ + ax² + bx + 16 is (x − 2) and b = 4a, then what are a and b respectively?",
+      "as": "যদি x³ + ax² + bx + 16-ৰ এটা উৎপাদক (x − 2) হয় আৰু b = 4a হয়, তেন্তে a আৰু b-ৰ মান ক্ৰমে কিমান?"
+    },
+    "options": {
+      "en": [
+        "2, −8",
+        "−2, 8",
+        "−2, −8",
+        "2, 8"
+      ],
+      "as": [
+        "2, −8",
+        "−2, 8",
+        "−2, −8",
+        "2, 8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since (x − 2) is a factor, putting x = 2 gives 2³ + a(2)² + b(2) + 16 = 0, so 8 + 4a + 2b + 16 = 0, or 2a + b = −12. Substituting b = 4a yields 6a = −12, giving a = −2 and b = 4(−2) = −8, matching option (c).",
+      "as": "যিহেতু (x − 2) এটা উৎপাদক, x = 2 বহুৱালে 2³ + 4a + 2b + 16 = 0 অৰ্থাৎ 2a + b = −12 পোৱা যায়। ইয়াত b = 4a বহুৱালে 6a = −12 হয়, যাৰ পৰা a = −2 আৰু b = −8 পোৱা যায়। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002894",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When the expression P(x) = x⁴ − 2x³ + 3x² − ax + 3a − 7 is divided by (x + 1), the remainder is 19. What is the value of a?",
+      "as": "P(x) = x⁴ − 2x³ + 3x² − ax + 3a − 7 ৰাশিটোক (x + 1)-ৰে ভাগ কৰিলে ভাগশেষ 19 পোৱা যায়। তেন্তে a-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "2",
+        "5",
+        "4"
+      ],
+      "as": [
+        "3",
+        "2",
+        "5",
+        "4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "By the Remainder Theorem, dividing P(x) by (x + 1) gives remainder P(−1) = 19. Substituting x = −1: (−1)⁴ − 2(−1)³ + 3(−1)² − a(−1) + 3a − 7 = 19, so 1 + 2 + 3 + a + 3a − 7 = 19, giving 4a − 1 = 19, or 4a = 20 and a = 5, which is option (c).",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি P(−1) = 19 হ'ব। সেয়েহে (−1)⁴ − 2(−1)³ + 3(−1)² − a(−1) + 3a − 7 = 19 অৰ্থাৎ 1 + 2 + 3 + 4a − 7 = 19 পোৱা যায়। ইয়াৰ পৰা 4a − 1 = 19 বা 4a = 20, গতিকে a = 5, অৰ্থাৎ বিকল্প (c) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002895",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a factor of x² − 2xy + y² − x + y?",
+      "as": "তলৰ কোনটো x² − 2xy + y² − x + y-ৰ এটা উৎপাদক?"
+    },
+    "options": {
+      "en": [
+        "x − y + 1",
+        "x + y − 1",
+        "x − y − 1",
+        "x + y + 1"
+      ],
+      "as": [
+        "x − y + 1",
+        "x + y − 1",
+        "x − y − 1",
+        "x + y + 1"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rewrite the first three terms as a perfect square and group the remaining two: (x² − 2xy + y²) − (x − y) = (x − y)² − (x − y). Factoring out (x − y) yields (x − y)(x − y − 1). Hence, x − y − 1 in option (c) is a factor.",
+      "as": "প্ৰথম তিনিটা পদক পূৰ্ণ বৰ্গ হিচাপে লিখি বাকী দুটা পদ গোটাই ল'লে (x − y)² − (x − y) পোৱা যায়। এতিয়া (x − y) উমৈহতীয়া ল'লে (x − y)(x − y − 1) পোৱা যায়। গতিকে বিকল্প (c) x − y − 1 ইয়াত এটা সঠিক উৎপাদক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002896",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a factor of a² + b² − 2(ab − ac + bc)?",
+      "as": "তলৰ কোনটো a² + b² − 2(ab − ac + bc)-ৰ এটা উৎপাদক?"
+    },
+    "options": {
+      "en": [
+        "a + b − 2c",
+        "2a + b − c",
+        "a + 2b − c",
+        "a − b + 2c"
+      ],
+      "as": [
+        "a + b − 2c",
+        "2a + b − c",
+        "a + 2b − c",
+        "a − b + 2c"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Expand the bracket first: a² + b² − 2ab + 2ac − 2bc = (a² − 2ab + b²) + 2c(a − b) = (a − b)² + 2c(a − b). Factoring out (a − b) gives (a − b)(a − b + 2c). Therefore, a − b + 2c in option (d) is a factor.",
+      "as": "প্ৰথমে বন্ধনীটো খুলিলে a² + b² − 2ab + 2ac − 2bc = (a − b)² + 2c(a − b) পোৱা যায়। তাৰ পাছত (a − b) উমৈহতীয়া ল'লে (a − b)(a − b + 2c) উৎপাদক হিচাপে পোৱা যায়। গতিকে বিকল্প (d) a − b + 2c সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002897",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Factorisation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What are the factors of the expression (x² − 2xy + y²) − z²?",
+      "as": "(x² − 2xy + y²) − z² ৰাশিটোৰ উৎপাদকসমূহ কি?"
+    },
+    "options": {
+      "en": [
+        "(x + y − z)(x + y + z)",
+        "(x − y − z)(x − y + z)",
+        "(x − y − z)(x + y + z)",
+        "(x − y − z)(x + y − z)"
+      ],
+      "as": [
+        "(x + y − z)(x + y + z)",
+        "(x − y − z)(x − y + z)",
+        "(x − y − z)(x + y + z)",
+        "(x − y − z)(x + y − z)"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Recognize that x² − 2xy + y² equals (x − y)², so the expression becomes (x − y)² − z². Applying the difference of squares identity a² − b² = (a − b)(a + b) yields (x − y − z)(x − y + z), which corresponds to option (b).",
+      "as": "ইয়াত x² − 2xy + y²-ৰ মান (x − y)² হয়, গতিকে সম্পূৰ্ণ ৰাশিটো (x − y)² − z² হয়। বৰ্গৰ অন্তৰফলৰ অভেদ a² − b² = (a − b)(a + b) প্ৰয়োগ কৰিলে (x − y − z)(x − y + z) পোৱা যায়, অৰ্থাৎ বিকল্প (b) সঠিক।"
+    },
+    "source": "Algebraic factorisation (algebraic_factor_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

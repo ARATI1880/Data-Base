@@ -95485,6 +95485,4376 @@
     "verified": true
   },
   {
+    "id": "MATH-002423",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A does half as much work as B in 1/6 of the time B takes. If together they take 10 days to complete the work, how much time will B alone take to complete that work?",
+      "as": "B-এ যিমান সময়ত কোনো কাম কৰে, তাৰ 1/6 সময়ত A-এ আধা কাম কৰে। যদি কামটো সম্পূৰ্ণ কৰিবলৈ দুয়োৰে মুঠ 10 দিন লাগে, তেন্তে অকলে B-এ সেই কামটো কিমান সময়ত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "70 days",
+        "30 days",
+        "40 days",
+        "50 days"
+      ],
+      "as": [
+        "70 দিন",
+        "30 দিন",
+        "40 দিন",
+        "50 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let B alone complete the work in x days, so B's 1-day work is 1/x. A does 1/2 of the work in x/6 days, so A completes the full work in x/3 days (1-day work = 3/x). Together, 1/x + 3/x = 1/10, giving 4/x = 1/10, so x = 40 days.",
+      "as": "ধৰা হ'ল B-এ অকলে কামটো x দিনত কৰে, গতিকে B-ৰ এদিনৰ কাম = 1/x। A-এ সম্পূৰ্ণ কাম x/3 দিনত কৰে, অৰ্থাৎ এদিনৰ কাম = 3/x। দুয়ো মিলি 1/x + 3/x = 1/10 হোৱাত 4/x = 1/10, গতিকে x = 40 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002424",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A does 4/5 of a work in 20 days. Then he calls B and together they complete the remaining work in 3 days. How long will B take to do that work alone?",
+      "as": "A-এ এটা কামৰ 4/5 অংশ 20 দিনত কৰে। তাৰ পিছত তেওঁ B-ক মাতি আনি দুয়ো মিলি বাকী কাম 3 দিনত সম্পূৰ্ণ কৰে। অকলে B-ক সেই কামটো কৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "37½ days",
+        "37 days",
+        "40 days",
+        "23 days"
+      ],
+      "as": [
+        "37½ দিন",
+        "37 দিন",
+        "40 দিন",
+        "23 দিন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A's 1-day work = (4/5) / 20 = 1/25. Remaining work = 1 − 4/5 = 1/5, which A and B complete together in 3 days, so (A + B)'s 1-day work = (1/5) / 3 = 1/15. Thus, B's 1-day work = 1/15 − 1/25 = 2/75, so B alone takes 75/2 = 37½ days.",
+      "as": "A-ৰ এদিনৰ কাম = (4/5) / 20 = 1/25। বাকী 1/5 কাম (A + B)-এ 3 দিনত কৰাত (A + B)-ৰ এদিনৰ কাম = 1/15। গতিকে B-ৰ এদিনৰ কাম = 1/15 − 1/25 = 2/75, অৰ্থাৎ B-এ 75/2 = 37½ দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002425",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A can plough 2/5 of a field in 6 days, and B can plough 1/3 of the same field in 10 days. In how much time can A and B together plough 4/5 of that field?",
+      "as": "এখন পথাৰৰ 2/5 অংশ A-এ 6 দিনত চহাব পাৰে, আৰু সেই পথাৰৰ 1/3 অংশ B-এ 10 দিনত চহাব পাৰে। A আৰু B দুয়ো মিলি সেই পথাৰৰ 4/5 অংশ কিমান সময়ত চহাব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "4 days",
+        "5 days",
+        "8 days",
+        "10 days"
+      ],
+      "as": [
+        "4 দিন",
+        "5 দিন",
+        "8 দিন",
+        "10 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A's 1-day work = (2/5) / 6 = 1/15. B's 1-day work = (1/3) / 10 = 1/30. Together, (A + B)'s 1-day work = 1/15 + 1/30 = 3/30 = 1/10, so they can plough the whole field in 10 days. Therefore, they will plough 4/5 of the field in (4/5) × 10 = 8 days.",
+      "as": "A-ৰ এদিনৰ কাম = (2/5)/6 = 1/15 আৰু B-ৰ এদিনৰ কাম = (1/3)/10 = 1/30। দুয়ো মিলি এদিনত 1/15 + 1/30 = 1/10 অংশ কৰে, অৰ্থাৎ গোটেই পথাৰ 10 দিনত চহাব। গতিকে 4/5 অংশ চহাবলৈ (4/5) × 10 = 8 দিন লাগিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002426",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B can complete a work in 15 days and 10 days respectively. They started working together, but after 2 days B had to leave due to some reason and A alone completed the remaining work. In how much time was the entire work completed?",
+      "as": "A আৰু B-এ কোনো কাম ক্ৰমে 15 দিন আৰু 10 দিনত সম্পূৰ্ণ কৰিব পাৰে। তেওঁলোকে মিলি কাম আৰম্ভ কৰিলে, কিন্তু 2 দিন পিছত কোনো কাৰণত B-এ কাম এৰিব লগা হ'ল আৰু বাকী কাম অকলে A-এ সম্পূৰ্ণ কৰিলে। সম্পূৰ্ণ কাম কিমান সময়ত সমাপ্ত হ'ল?"
+    },
+    "options": {
+      "en": [
+        "10 days",
+        "8 days",
+        "12 days",
+        "15 days"
+      ],
+      "as": [
+        "10 দিন",
+        "8 দিন",
+        "12 দিন",
+        "15 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Work done by A and B together in 2 days = 2 × (1/15 + 1/10) = 2 × (5/30) = 1/3. Remaining work = 1 − 1/3 = 2/3. Since A completes the full work in 15 days, A takes (2/3) × 15 = 10 days for the remaining work. Total time = 2 + 10 = 12 days.",
+      "as": "A আৰু B-এ 2 দিনত কৰা কাম = 2 × (1/15 + 1/10) = 1/3 অংশ। বাকী কাম = 1 − 1/3 = 2/3 অংশ, যিটো অকলে A-এ (2/3) × 15 = 10 দিনত সম্পূৰ্ণ কৰে। গতিকে মুঠ সময় = 2 + 10 = 12 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002427",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B can do a work in 10 days, B and C in 15 days, and C and A in 20 days. C alone will complete that work in how much time?",
+      "as": "A আৰু B-এ এটা কাম 10 দিনত, B আৰু C-এ 15 দিনত তথা C আৰু A-এ 20 দিনত কৰিব পাৰে। C-এ অকলে সেই কাম কিমান সময়ত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "60 days",
+        "120 days",
+        "80 days",
+        "30 days"
+      ],
+      "as": [
+        "60 দিন",
+        "120 দিন",
+        "80 দিন",
+        "30 দিন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Adding the 1-day work of all three pairs: 2(A + B + C) = 1/10 + 1/15 + 1/20 = 13/60, so (A + B + C)'s 1-day work = 13/120. Subtracting (A + B)'s 1-day work (1/10) gives C's 1-day work = 13/120 − 1/10 = 1/120. Thus, C alone takes 120 days.",
+      "as": "2(A + B + C)-ৰ এদিনৰ কাম = 1/10 + 1/15 + 1/20 = 13/60, গতিকে (A + B + C)-ৰ এদিনৰ কাম = 13/120। ইয়াৰ পৰা C-ৰ এদিনৰ কাম = 13/120 − 1/10 = 1/120। সেয়েহে C-এ অকলে 120 দিনত সম্পূৰ্ণ কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002428",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A work is completed by P and Q in 12 days, by Q and R in 15 days, and by R and P in 20 days. Accordingly, in how many days can P alone complete it?",
+      "as": "P আৰু Q-ৰ দ্বাৰা এটা কাম 12 দিনত, Q আৰু R-ৰ দ্বাৰা 15 দিনত তথা R আৰু P-ৰ দ্বাৰা 20 দিনত সম্পূৰ্ণ হয়। তেন্তে অকলে P-এ ইয়াক কিমান দিনত সম্পূৰ্ণ কৰিব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "10 days",
+        "20 days",
+        "30 days",
+        "60 days"
+      ],
+      "as": [
+        "10 দিন",
+        "20 দিন",
+        "30 দিন",
+        "60 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Adding the 1-day work of pairs: 2(P + Q + R) = 1/12 + 1/15 + 1/20 = 12/60 = 1/5, so (P + Q + R)'s 1-day work = 1/10. Subtracting (Q + R)'s 1-day work (1/15) gives P's 1-day work = 1/10 − 1/15 = 1/30. Thus, P alone takes 30 days.",
+      "as": "2(P + Q + R)-ৰ এদিনৰ কাম = 1/12 + 1/15 + 1/20 = 1/5, গতিকে (P + Q + R)-ৰ এদিনৰ কাম = 1/10। সেয়েহে P-ৰ এদিনৰ কাম = 1/10 − 1/15 = 1/30, অৰ্থাৎ P-এ অকলে 30 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002429",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A can complete a work in 24 days, B in 9 days, and C in 12 days. B and C start the work, but after 3 days they have to leave this work. The time taken by A to complete the remaining work was?",
+      "as": "A-এ এটা কাম 24 দিনত, B-এ 9 দিনত আৰু C-এ 12 দিনত সম্পূৰ্ণ কৰিব পাৰে। B আৰু C-এ কাম আৰম্ভ কৰে কিন্তু 3 দিন পিছত কাম এৰিব লগা হয়। বাকী কাম কৰিবলৈ A-ক লগা সময় আছিল?"
+    },
+    "options": {
+      "en": [
+        "8 days",
+        "12 days",
+        "10 days",
+        "6 days"
+      ],
+      "as": [
+        "8 দিন",
+        "12 দিন",
+        "10 দিন",
+        "6 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Work done by B and C together in 1 day = 1/9 + 1/12 = 7/36. In 3 days, B and C complete 3 × (7/36) = 7/12 of the work. Remaining work = 1 − 7/12 = 5/12. Since A finishes the whole work in 24 days, A completes 5/12 of the work in (5/12) × 24 = 10 days.",
+      "as": "B আৰু C-ৰ একেলগে এদিনৰ কাম = 1/9 + 1/12 = 7/36 অংশ। গতিকে 3 দিনত তেওঁলোকে 3 × 7/36 = 7/12 অংশ কাম সম্পূৰ্ণ কৰে। বাকী থকা 1 − 7/12 = 5/12 অংশ কাম A-এ অকলে (5/12) × 24 = 10 দিনত সম্পূৰ্ণ কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002430",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B together can complete a work in 72 days, B and C together in 120 days, and C and A together in 90 days. In how many days will A alone be able to complete it?",
+      "as": "A আৰু B-এ মিলি এটা কাম 72 দিনত, B আৰু C-এ মিলি 120 দিনত আৰু C আৰু A-এ মিলি 90 দিনত সম্পূৰ্ণ কৰিব পাৰে। A-এ অকলে সেই কাম কিমান দিনত সম্পূৰ্ণ কৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "80 days",
+        "100 days",
+        "120 days",
+        "150 days"
+      ],
+      "as": [
+        "80 দিন",
+        "100 দিন",
+        "120 দিন",
+        "150 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Adding the 1-day work of all pairs: 2(A + B + C) = 1/72 + 1/120 + 1/90 = (5 + 3 + 4)/360 = 12/360 = 1/30, so (A + B + C)'s 1-day work = 1/60. Subtracting (B + C)'s 1-day work (1/120) gives A's 1-day work = 1/60 − 1/120 = 1/120. Thus, A alone takes 120 days.",
+      "as": "2(A + B + C)-ৰ এদিনৰ কাম = 1/72 + 1/120 + 1/90 = 1/30, গতিকে (A + B + C)-ৰ এদিনৰ কাম = 1/60। সেয়েহে A-ৰ এদিনৰ কাম = 1/60 − 1/120 = 1/120, অৰ্থাৎ A-এ অকলে 120 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002431",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B together do a work in 72 days. B and C can do it in 120 days, and A and C in 90 days. Accordingly, if A, B, and C all three work together, how much work will they do in 3 days?",
+      "as": "A আৰু B-এ মিলি এটা কাম 72 দিনত কৰে। B আৰু C-এ 120 দিনত আৰু A আৰু C-এ 90 দিনত সম্পূৰ্ণ কৰিব পাৰে। যদি A, B আৰু C তিনিওজনে মিলি কাম কৰে, তেন্তে 3 দিনত কিমান কাম কৰিব?"
+    },
+    "options": {
+      "en": [
+        "1/40",
+        "1/30",
+        "1/20",
+        "1/10"
+      ],
+      "as": [
+        "1/40",
+        "1/30",
+        "1/20",
+        "1/10"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "2(A + B + C)'s 1-day work = 1/72 + 1/120 + 1/90 = (5 + 3 + 4)/360 = 12/360 = 1/30, so (A + B + C)'s 1-day work = 1/60. Therefore, the fraction of work done by all three together in 3 days = 3 × (1/60) = 1/20.",
+      "as": "2(A + B + C)-ৰ এদিনৰ কাম = 1/72 + 1/120 + 1/90 = 1/30, গতিকে (A + B + C)-ৰ এদিনৰ কাম = 1/60। সেয়েহে 3 দিনত তিনিওজনে মিলি কৰা কাম = 3 × (1/60) = 1/20 অংশ।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002432",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Working 7 hours a day, A alone can complete a work in 6 days and B alone in 8 days. Working 8 hours a day, in how much time will both together complete that work?",
+      "as": "প্ৰতিদিনে 7 ঘণ্টা কাম কৰি A-এ অকলে এটা কাম 6 দিনত আৰু B-এ অকলে 8 দিনত সম্পূৰ্ণ কৰিব পাৰে। প্ৰতিদিনে 8 ঘণ্টা কাম কৰি দুয়ো মিলি সেই কাম কিমান সময়ত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "3 days",
+        "4 days",
+        "2.5 days",
+        "3.6 days"
+      ],
+      "as": [
+        "3 দিন",
+        "4 দিন",
+        "2.5 দিন",
+        "3.6 দিন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A completes the work in 7 × 6 = 42 hours, and B completes it in 7 × 8 = 56 hours. Together, their 1-hour work = 1/42 + 1/56 = (4 + 3)/168 = 7/168 = 1/24, so they need 24 hours in total. Working 8 hours a day, they will finish in 24 / 8 = 3 days.",
+      "as": "A-ৰ মুঠ সময় = 7 × 6 = 42 ঘণ্টা আৰু B-ৰ = 7 × 8 = 56 ঘণ্টা। দুয়ো মিলি 1 ঘণ্টাত কৰা কাম = 1/42 + 1/56 = 7/168 = 1/24, অৰ্থাৎ মুঠ 24 ঘণ্টা। প্ৰতিদিনে 8 ঘণ্টাকৈ কৰিলে 24 / 8 = 3 দিন লাগিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002433",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A's efficiency is half that of B, and C does half the work done by A and B together. Accordingly, if C alone can do a work in 20 days, in how many days can A, B, and C together do the same work?",
+      "as": "A-ৰ কৰ্মদক্ষতা B-তকৈ আধা আৰু C-এ A তথা B-এ একেলগে কৰা কামৰ আধা কৰিব পাৰে। তেন্তে C-এ অকলে এটা কাম 20 দিনত কৰিব পাৰিলে A, B আৰু C তিনিওজনে মিলি সেই কাম কিমান দিনত কৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "5 2/3 days",
+        "6 2/3 days",
+        "6 days",
+        "7 days"
+      ],
+      "as": [
+        "5 2/3 দিন",
+        "6 2/3 দিন",
+        "6 দিন",
+        "7 দিন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since C's efficiency is half of (A + B), and C alone takes 20 days (1-day work = 1/20), (A + B) take 20 / 2 = 10 days (1-day work = 1/10). Thus, (A + B + C)'s 1-day work = 1/10 + 1/20 = 3/20, so together they take 20/3 = 6 2/3 days.",
+      "as": "C-এ অকলে কামটো 20 দিনত সম্পূৰ্ণ কৰিলে, (A + B)-এ তাৰ আধা সময় অৰ্থাৎ 10 দিনত কৰিব। গতিকে তিনিওজনৰ একেলগে এদিনৰ কাম = 1/10 + 1/20 = 3/20 অংশ। সেয়েহে মুঠ সময় লাগিব 20/3 = 6 2/3 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002434",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B can complete a work in 12 days and 15 days respectively. They started working together, but after 4 days A left the work. In how many days was the remaining work completed by B alone?",
+      "as": "A আৰু B-এ ক্ৰমে এটা কাম 12 দিন আৰু 15 দিনত সম্পূৰ্ণ কৰিব পাৰে। তেওঁলোকে মিলি কাম আৰম্ভ কৰিলে, কিন্তু 4 দিন পিছত A কাম এৰি গুচি গ'ল। বাকী কাম অকলে B-এ কিমান দিনত সম্পূৰ্ণ কৰিলে?"
+    },
+    "options": {
+      "en": [
+        "20/3 days",
+        "25/3 days",
+        "6 days",
+        "5 days"
+      ],
+      "as": [
+        "20/3 দিন",
+        "25/3 দিন",
+        "6 দিন",
+        "5 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Work done by A and B together in 4 days = 4 × (1/12 + 1/15) = 4 × (9/60) = 3/5. Remaining work = 1 − 3/5 = 2/5. Since B completes the entire work in 15 days, B takes (2/5) × 15 = 6 days to finish the remaining work.",
+      "as": "A আৰু B-এ 4 দিনত কৰা কাম = 4 × (1/12 + 1/15) = 3/5 অংশ। বাকী কাম = 1 − 3/5 = 2/5 অংশ, যিটো B-এ (2/5) × 15 = 6 দিনত সম্পূৰ্ণ কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002435",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B together can complete a work in 5 days and A alone can complete that work in 8 days, then in how much time will B alone complete it?",
+      "as": "A আৰু B-এ মিলি এটা কাম 5 দিনত সম্পূৰ্ণ কৰিব পাৰে তথা A-এ অকলে সেই কাম 8 দিনত সম্পূৰ্ণ কৰিব পাৰে, তেন্তে B-এ অকলে ইয়াক কিমান সময়ত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "11 1/3 days",
+        "12 3/5 days",
+        "13 1/3 days",
+        "16 4/5 days"
+      ],
+      "as": [
+        "11 1/3 দিন",
+        "12 3/5 দিন",
+        "13 1/3 দিন",
+        "16 4/5 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "(A + B)'s 1-day work = 1/5 and A's 1-day work = 1/8. Subtracting A's work from their combined work gives B's 1-day work = 1/5 − 1/8 = (8 − 5)/40 = 3/40. Therefore, B alone will complete the work in 40/3 = 13 1/3 days.",
+      "as": "(A + B)-ৰ একেলগে এদিনৰ কাম = 1/5 অংশ আৰু A-ৰ অকলে এদিনৰ কাম = 1/8 অংশ। গতিকে B-ৰ অকলে এদিনৰ কাম = 1/5 − 1/8 = 3/40 অংশ। সেয়েহে B-এ অকলে কামটো 40/3 = 13 1/3 দিনত সম্পূৰ্ণ কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002436",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A takes twice as much time as B and C takes thrice as much time as B to do a piece of work. If all three work together, the work will be completed in 12 days. Accordingly, in how many days can A alone do that work?",
+      "as": "এটা কাম কৰিবলৈ A-ক B-তকৈ দুগুণ সময় লাগে আৰু C-ক B-তকৈ তিনিগুণ সময় লাগে। যদি তিনিওজনে মিলি কাম কৰে তেন্তে কামটো 12 দিনত হ'ব। তেন্তে অকলে A-এ সেই কাম কিমান দিনত কৰিব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "20 days",
+        "22 days",
+        "33 days",
+        "44 days"
+      ],
+      "as": [
+        "20 দিন",
+        "22 দিন",
+        "33 দিন",
+        "44 দিন"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let B take x days, so A takes 2x days and C takes 3x days. Working together for 12 days: 1/x + 1/(2x) + 1/(3x) = 1/12. Combining fractions gives 11/(6x) = 1/12, so 6x = 132 and x = 22 days. Therefore, A alone takes 2x = 44 days.",
+      "as": "ধৰা হ'ল B-এ x দিন, A-এ 2x দিন আৰু C-এ 3x দিন লয়। তিনিওজনে মিলি 1/x + 1/(2x) + 1/(3x) = 1/12, অৰ্থাৎ 11/(6x) = 1/12, যাৰ পৰা x = 22 দিন। গতিকে A-এ 2 × 22 = 44 দিন ল'ব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002437",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B together can do a work in 12 days, B and C together in 15 days, and C and A together in 20 days. In how many days will all three A, B, and C together be able to complete that work?",
+      "as": "A আৰু B-এ মিলি এটা কাম 12 দিনত, B আৰু C-এ মিলি 15 দিনত তথা C আৰু A-এ মিলি 20 দিনত কৰিব পাৰে। A, B আৰু C তিনিওজনে মিলি সেই কাম কিমান দিনত সম্পূৰ্ণ কৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "5 days",
+        "10 days",
+        "24 days",
+        "30 days"
+      ],
+      "as": [
+        "5 দিন",
+        "10 দিন",
+        "24 দিন",
+        "30 দিন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Adding the 1-day work of all three pairs gives 2(A + B + C) = 1/12 + 1/15 + 1/20 = (5 + 4 + 3)/60 = 12/60 = 1/5. Thus, (A + B + C)'s 1-day work = 1/10, so together they complete the work in 10 days.",
+      "as": "2(A + B + C)-ৰ এদিনৰ কাম = 1/12 + 1/15 + 1/20 = 12/60 = 1/5। গতিকে (A + B + C)-ৰ এদিনৰ কাম = 1/10। সেয়েহে তিনিওজনে মিলি কামটো 10 দিনত সম্পূৰ্ণ কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002438",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B together can do a work in 12 days. B and C together can do the same work in 15 days. If A's efficiency is twice that of C, in how many days will B alone be able to do the same work?",
+      "as": "A আৰু B-এ একেলগে এটা কাম 12 দিনত কৰিব পাৰে। B আৰু C-এ একেলগে সেই কাম 15 দিনত কৰিব পাৰে। যদি A-ৰ দক্ষতা C-ৰ দুগুণ হয়, তেন্তে B-এ অকলে সেই কাম কিমান দিনত কৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "60 days",
+        "30 days",
+        "20 days",
+        "15 days"
+      ],
+      "as": [
+        "60 দিন",
+        "30 দিন",
+        "20 দিন",
+        "15 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let A take x days, so C (being half as efficient) takes 2x days. Subtracting (B + C)'s 1-day work from (A + B)'s gives 1/A − 1/C = 1/12 − 1/15 = 1/60. Substituting 1/x − 1/(2x) = 1/60 gives 1/(2x) = 1/60, so x = 30 days. Thus, B's 1-day work = 1/12 − 1/30 = 1/20, so B takes 20 days.",
+      "as": "A-এ x দিন ল'লে C-এ 2x দিন ল'ব। (1/A − 1/C) = 1/12 − 1/15 = 1/60 হোৱাত 1/x − 1/(2x) = 1/60, যাৰ পৰা x = 30 দিন। গতিকে B-ৰ এদিনৰ কাম = 1/12 − 1/30 = 1/20, অৰ্থাৎ 20 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002439",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B can complete a work separately in 20 days and 30 days respectively. They worked together for some time, after which B left the work. If A completed the remaining work in 10 days, for how many days did B work?",
+      "as": "A আৰু B-এ কোনো কাম পৃথকে ক্ৰমে 20 দিন আৰু 30 দিনত সম্পূৰ্ণ কৰিব পাৰে। তেওঁলোকে কিছু সময় একেলগে কাম কৰিলে, তাৰ পিছত B-এ কাম এৰি গ'ল। যদি বাকী কাম A-এ 10 দিনত সম্পূৰ্ণ কৰিলে, তেন্তে B-এ কিমান দিন কাম কৰিলে?"
+    },
+    "options": {
+      "en": [
+        "6 days",
+        "8 days",
+        "12 days",
+        "16 days"
+      ],
+      "as": [
+        "6 দিন",
+        "8 দিন",
+        "12 দিন",
+        "16 দিন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A's 10-day work alone = 10/20 = 1/2. The remaining 1 − 1/2 = 1/2 of the work was done by A and B together. Since (A + B)'s 1-day work = 1/20 + 1/30 = 1/12, they worked together for (1/2) / (1/12) = 6 days. Thus, B worked for 6 days.",
+      "as": "A-এ অকলে 10 দিনত 10/20 = 1/2 কাম কৰে। বাকী 1/2 কাম (A + B)-এ মিলি কৰিছে। (A + B)-ৰ এদিনৰ কাম = 1/20 + 1/30 = 1/12 হোৱাত B-এ 12 × (1/2) = 6 দিন কাম কৰিছিল।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002440",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "x alone can complete a work in 40 days. He worked for 8 days and left. y alone completed the remaining work in 16 days. In how much time could both x and y together complete that work?",
+      "as": "x-এ অকলে এটা কাম 40 দিনত সম্পূৰ্ণ কৰিব পাৰে। তেওঁ 8 দিন কাম কৰি এৰি দিলে। বাকী কাম অকলে y-এ 16 দিনত সম্পূৰ্ণ কৰিলে। দুয়ো x আৰু y-এ মিলি সেই কাম কিমান সময়ত সম্পূৰ্ণ কৰিব পাৰিলেহেঁতেন?"
+    },
+    "options": {
+      "en": [
+        "13 1/3 days",
+        "14 days",
+        "15 days",
+        "16 2/3 days"
+      ],
+      "as": [
+        "13 1/3 দিন",
+        "14 দিন",
+        "15 দিন",
+        "16 2/3 দিন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "x's 8-day work = 8/40 = 1/5. Remaining work = 1 − 1/5 = 4/5, which y completes in 16 days, so y completes the full work in 16 × (5/4) = 20 days. Together, (x + y)'s 1-day work = 1/40 + 1/20 = 3/40, so together they take 40/3 = 13 1/3 days.",
+      "as": "x-ৰ 8 দিনৰ কাম = 8/40 = 1/5। বাকী 4/5 কাম y-এ 16 দিনত কৰাত সম্পূৰ্ণ কাম 20 দিনত কৰিব। দুয়ো মিলি এদিনত 1/40 + 1/20 = 3/40 অংশ কৰে, গতিকে মুঠ সময় = 40/3 = 13 1/3 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002441",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A alone can complete a work in 18 days and B alone in 15 days. B worked alone on this work for 10 days and then left the work. In how many more days will A alone complete the remaining work?",
+      "as": "A-এ অকলে এটা কাম 18 দিনত আৰু B-এ অকলে 15 দিনত সম্পূৰ্ণ কৰিব পাৰে। B-এ অকলে এই কামত 10 দিন কাম কৰি এৰি দিলে। বাকী কাম A-এ অকলে আৰু কিমান দিনত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "5 days",
+        "5½ days",
+        "6 days",
+        "8 days"
+      ],
+      "as": [
+        "5 দিন",
+        "5½ দিন",
+        "6 দিন",
+        "8 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "B's 10-day work = 10/15 = 2/3. Remaining work = 1 − 2/3 = 1/3. Since A completes the full work in 18 days (1-day work = 1/18), A will complete 1/3 of the work in (1/3) × 18 = 6 days.",
+      "as": "B-ৰ 10 দিনৰ কাম = 10/15 = 2/3 অংশ। বাকী কাম = 1 − 2/3 = 1/3 অংশ। A-এ সম্পূৰ্ণ কাম 18 দিনত কৰে, গতিকে 1/3 কাম কৰিবলৈ (1/3) × 18 = 6 দিন লাগিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002442",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 5 men or 8 women can do a work in 12 days, in how many days will 2 men and 4 women be able to do the same work?",
+      "as": "যদি পাঁচজন পুৰুষ অথবা আঠগৰাকী মহিলাই কোনো কাম 12 দিনত কৰিব পাৰে, তেন্তে সেই কাম 2 জন পুৰুষ আৰু 4 গৰাকী মহিলাই কিমান দিনত কৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "15 days",
+        "13½ days",
+        "13 1/3 days",
+        "10 days"
+      ],
+      "as": [
+        "15 দিন",
+        "13½ দিন",
+        "13 1/3 দিন",
+        "10 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since 5 men = 8 women, 4 women = 5/2 men. Therefore, 2 men + 4 women = 2 + 5/2 = 9/2 men. Using M1 × D1 = M2 × D2: 5 × 12 = (9/2) × D2, which gives D2 = (5 × 12 × 2) / 9 = 40/3 = 13 1/3 days.",
+      "as": "8 গৰাকী মহিলা = 5 জন পুৰুষ হোৱাত 4 গৰাকী মহিলা = 5/2 পুৰুষ। এতেকে 2 পুৰুষ + 4 মহিলা = 9/2 পুৰুষ। গতিকে নিৰ্ণেয় দিন = (5 × 12) / (9/2) = 40/3 = 13 1/3 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002443",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "2 men and 3 women working together, or 4 men working together, can complete a work in 20 days. In how much time will 3 men and 3 women working together complete the same work?",
+      "as": "2 জন পুৰুষ আৰু 3 গৰাকী মহিলাই একেলগে অথবা 4 জন পুৰুষে একেলগে এটা কাম 20 দিনত সম্পূৰ্ণ কৰিব পাৰে। 3 জন পুৰুষ আৰু 3 গৰাকী মহিলাই একেলগে সেই কাম কিমান সময়ত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "12 days",
+        "16 days",
+        "18 days",
+        "19 days"
+      ],
+      "as": [
+        "12 দিন",
+        "16 দিন",
+        "18 দিন",
+        "19 দিন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Given 2 men + 3 women = 4 men, which means 3 women = 2 men. Thus, 3 men + 3 women = 3 men + 2 men = 5 men. Since 4 men take 20 days, 5 men will take (4 × 20) / 5 = 16 days.",
+      "as": "2 পুৰুষ + 3 মহিলা = 4 পুৰুষ হোৱাত 3 মহিলা = 2 পুৰুষ। গতিকে 3 পুৰুষ + 3 মহিলা = 5 পুৰুষ। 4 জন পুৰুষে 20 দিনত কৰিলে 5 জন পুৰুষে (20 × 4) / 5 = 16 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002444",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "2 men, 3 women, and 4 children together can weed a 10 hectare field in 10 days. If the efficiencies of a man, a woman, and a child are in the ratio 5 : 4 : 2, in how much time will 6 men, 4 women, and 7 children together weed a 16 hectare field?",
+      "as": "2 জন পুৰুষ, 3 গৰাকী মহিলা আৰু 4 টা শিশুৱে মিলি 10 হেক্টৰ পথাৰ 10 দিনত নিৰণি কৰে। যদি পুৰুষ, মহিলা আৰু শিশুৰ কৰ্মদক্ষতা 5 : 4 : 2 অনুপাতত হয়, তেন্তে 6 পুৰুষ, 4 মহিলা আৰু 7 শিশুৱে 16 হেক্টৰ পথাৰ কিমান সময়ত নিৰণি কৰিব?"
+    },
+    "options": {
+      "en": [
+        "5 days",
+        "6 days",
+        "7 days",
+        "8 days"
+      ],
+      "as": [
+        "5 দিন",
+        "6 দিন",
+        "7 দিন",
+        "8 দিন"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using efficiency weights (M=5, W=4, C=2): Group 1 total efficiency = 2(5) + 3(4) + 4(2) = 10 + 12 + 8 = 30 units (does 10 ha in 10 days). Group 2 total efficiency = 6(5) + 4(4) + 7(2) = 30 + 16 + 14 = 60 units. By (E1 × D1)/W1 = (E2 × D2)/W2: (30 × 10)/10 = (60 × D2)/16, giving D2 = 8 days.",
+      "as": "প্ৰথম দলৰ মুঠ দক্ষতা = 2(5) + 3(4) + 4(2) = 30 একক, দ্বিতীয় দলৰ = 6(5) + 4(4) + 7(2) = 60 একক। সূত্ৰ অনুসৰি (30 × 10) / 10 = (60 × x) / 16, যাৰ পৰা x = 8 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002445",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 5 men or 7 women earn ₹5,250 per day, how much will 7 men and 13 women earn per day?",
+      "as": "যদি পাঁচজন পুৰুষ অথবা 7 গৰাকী মহিলাই প্ৰতিদিনে ₹5,250 উপাৰ্জন কৰে, তেন্তে 7 জন পুৰুষ আৰু 13 গৰাকী মহিলাই প্ৰতিদিনে কিমান উপাৰ্জন কৰিব?"
+    },
+    "options": {
+      "en": [
+        "₹11,600",
+        "₹11,700",
+        "₹16,100",
+        "₹17,100"
+      ],
+      "as": [
+        "₹11,600",
+        "₹11,700",
+        "₹16,100",
+        "₹17,100"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 5 men = 7 women, 1 man = 7/5 women. Thus, 7 men + 13 women = 7 × (7/5) + 13 = 49/5 + 13 = 114/5 women. Since 7 women earn ₹5250 per day, 1 woman earns ₹750, so 114/5 women earn (114/5) × 750 = ₹17,100.",
+      "as": "5 পুৰুষ = 7 মহিলা হোৱাত 7 পুৰুষ + 13 মহিলা = 49/5 + 13 = 114/5 মহিলা। 7 মহিলাই ₹5250 পালে 114/5 মহিলাই (5250 / 7) × (114 / 5) = ₹17,100 উপাৰ্জন কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002446",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A man, a woman, and a boy can complete a work in 20 days, 30 days, and 60 days respectively. How many boys should be employed to assist 2 men and 8 women to complete that work in 2 days?",
+      "as": "এজন পুৰুষ, এগৰাকী মহিলা আৰু এটা ল'ৰাই এটা কাম ক্ৰমে 20 দিন, 30 দিন আৰু 60 দিনত কৰিব পাৰে। 2 জন পুৰুষ আৰু 8 গৰাকী মহিলাক সহায় কৰি কামটো 2 দিনত শেষ কৰিবলৈ কিমানটা ল'ৰা ৰাখিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "12",
+        "4",
+        "6"
+      ],
+      "as": [
+        "8",
+        "12",
+        "4",
+        "6"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let x boys be employed. In 1 day, the team must finish 1/2 of the work. Thus, 2/20 + 8/30 + x/60 = 1/2. Multiplying through by 60 gives 6 + 16 + x = 30, so x = 30 − 22 = 8 boys.",
+      "as": "ধৰা হ'ল x-টা ল'ৰা ৰখা হ'ল। 2 দিনত কাম শেষ কৰিবলৈ এদিনত 1/2 অংশ কৰিব লাগিব: 2/20 + 8/30 + x/60 = 1/2। ইয়াৰ পৰা 6 + 16 + x = 30, গতিকে x = 8 টা ল'ৰা।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002447",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "2 men and 1 woman together can complete a work in 14 days, whereas 4 women and 2 men together can complete it in 8 days. If a man gets ₹600 per day for doing the work, how much should a woman get per day?",
+      "as": "2 জন পুৰুষ আৰু 1 গৰাকী মহিলাই মিলি এটা কাম 14 দিনত কৰে, আনহাতে 4 গৰাকী মহিলা আৰু 2 জন পুৰুষে 8 দিনত কৰে। যদি এজন পুৰুষে দৈনিক ₹600 পায়, তেন্তে এগৰাকী মহিলাই দৈনিক কিমান পাব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "₹400",
+        "₹450",
+        "₹480",
+        "₹360"
+      ],
+      "as": [
+        "₹400",
+        "₹450",
+        "₹480",
+        "₹360"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Equating total work: 14(2M + 1W) = 8(2M + 4W), which gives 28M + 14W = 16M + 32W, so 12M = 18W, or 1W = (2/3)M. Since a man's daily wage is ₹600, a woman's daily wage = (2/3) × 600 = ₹400.",
+      "as": "14(2M + W) = 8(2M + 4W) হোৱাত 28M + 14W = 16M + 32W, অৰ্থাৎ 12M = 18W বা 1W = (2/3)M। ইয়াৰ অৰ্থ হ'ল এগৰাকী মহিলাৰ কৰ্মদক্ষতা এজন পুৰুষৰ 2/3 অংশ, গতিকে এগৰাকী মহিলাৰ দৈনিক মজুৰি = (2/3) × 600 = ₹400।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002448",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A man and a woman together can complete a work in 8 days. The man alone can complete that work in 10 days. In how many days will the woman alone be able to complete that work?",
+      "as": "এজন পুৰুষ আৰু এগৰাকী মহিলাই মিলি এটা কাম 8 দিনত কৰিব পাৰে। অকলে পুৰুষজনে 10 দিনত কৰিব পাৰে। অকলে মহিলাগৰাকীয়ে সেই কাম কিমান দিনত কৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "140/9",
+        "30",
+        "40",
+        "42"
+      ],
+      "as": [
+        "140/9",
+        "30",
+        "40",
+        "42"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Combined 1-day work of the man and woman is 1/8, and the man's 1-day work is 1/10. Subtracting gives the woman's 1-day work = 1/8 − 1/10 = (5 − 4)/40 = 1/40. Thus, the woman alone takes 40 days.",
+      "as": "পুৰুষ আৰু মহিলাগৰাকীৰ একেলগে এদিনৰ কাম = 1/8 অংশ আৰু পুৰুষজনৰ অকলে এদিনৰ কাম = 1/10 অংশ। গতিকে মহিলাগৰাকীৰ অকলে এদিনৰ কাম = 1/8 − 1/10 = 1/40 অংশ। অৰ্থাৎ মহিলাগৰাকীয়ে অকলে 40 দিনত কামটো সম্পূৰ্ণ কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002449",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "20 women together can complete a work in 16 days. 16 men together can complete the same work in 15 days. What is the ratio of the efficiency of a man to the efficiency of a woman?",
+      "as": "20 গৰাকী মহিলাই মিলি এটা কাম 16 দিনত কৰিব পাৰে। 16 জন পুৰুষে মিলি সেই কাম 15 দিনত কৰিব পাৰে। এজন পুৰুষৰ কৰ্মদক্ষতা আৰু এগৰাকী মহিলাৰ কৰ্মদক্ষতাৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "3 : 4",
+        "4 : 3",
+        "5 : 3",
+        "4 : 4"
+      ],
+      "as": [
+        "3 : 4",
+        "4 : 3",
+        "5 : 3",
+        "4 : 4"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total work done by women = 20 × 16 = 320 woman-days; total work done by men = 16 × 15 = 240 man-days. Thus, 240M = 320W, giving the ratio of efficiency M : W = 320 : 240 = 4 : 3.",
+      "as": "20 গৰাকী মহিলাই 16 দিনত কৰা কামৰ বাবে মুঠ মহিলা-দিন = 20 × 16 = 320 আৰু 16 জন পুৰুষে 15 দিনত কৰা কামৰ বাবে মুঠ পুৰুষ-দিন = 16 × 15 = 240। গতিকে এজন পুৰুষ আৰু এগৰাকী মহিলাৰ কৰ্মদক্ষতাৰ অনুপাত = 320 : 240 = 4 : 3।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002450",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 1 man or 2 women or 3 boys can complete a work in 88 days, in how much time will 1 man, 1 woman, and 1 boy together complete that work?",
+      "as": "যদি 1 জন পুৰুষ অথবা 2 গৰাকী মহিলা অথবা 3 টা ল'ৰাই কোনো কাম 88 দিনত সম্পূৰ্ণ কৰে, তেন্তে 1 পুৰুষ, 1 মহিলা আৰু 1 ল'ৰাই মিলি সেই কাম কিমান সময়ত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "36 days",
+        "42 days",
+        "48 days",
+        "54 days"
+      ],
+      "as": [
+        "36 দিন",
+        "42 দিন",
+        "48 দিন",
+        "54 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since 1 man = 3 boys and 2 women = 3 boys (so 1 woman = 3/2 boys), 1 man + 1 woman + 1 boy = 3 + 3/2 + 1 = 11/2 boys. Since 3 boys take 88 days, 11/2 boys take (3 × 88) / (11/2) = 48 days.",
+      "as": "1 পুৰুষ = 3 ল'ৰা আৰু 1 মহিলা = 3/2 ল'ৰা। গতিকে 1 পুৰুষ + 1 মহিলা + 1 ল'ৰা = 3 + 3/2 + 1 = 11/2 ল'ৰা। এতেকে নিৰ্ণেয় সময় = (88 × 3 × 2) / 11 = 48 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002451",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A contractor undertakes to build a road in 40 days and employs 25 men. After 24 days, he finds that only one-third of the road is built. How many more men should the contractor employ so that the road is built 4 days before the scheduled period?",
+      "as": "এজন ঠিকাদাৰে 40 দিনত এটা ৰাস্তা বনোৱাৰ ঠিকা লৈ 25 জন মানুহ লগালে। 24 দিন পিছত গম পোৱা গ'ল যে কেৱল এক-তৃতীয়াংশ ৰাস্তাহে হৈছে। নিৰ্ধাৰিত সময়ৰ 4 দিন আগতে ৰাস্তাটো শেষ কৰিবলৈ আৰু কিমান মানুহ লগাব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "100",
+        "60",
+        "75",
+        "None of these"
+      ],
+      "as": [
+        "100",
+        "60",
+        "75",
+        "ইয়াৰ কোনো এটা নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Remaining work = 1 − 1/3 = 2/3. Remaining time to finish 4 days early = 40 − 24 − 4 = 12 days. Using (M1 × D1)/W1 = (M2 × D2)/W2: (25 × 24)/(1/3) = (M2 × 12)/(2/3), giving M2 = 100 men. Extra men needed = 100 − 25 = 75.",
+      "as": "বাকী কাম = 2/3 অংশ আৰু বাকী দিন = 40 − 24 − 4 = 12 দিন। সূত্ৰ মতে (25 × 24) / (1/3) = (x × 12) / (2/3), যাৰ পৰা x = 100 জন। গতিকে অতিৰিক্ত মানুহ = 100 − 25 = 75 জন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002452",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 6 persons working 8 hours a day earn ₹8,400 per week, what will be the amount earned per week by 9 persons working 6 hours a day?",
+      "as": "যদি 6 জন ব্যক্তিয়ে দৈনিক 8 ঘণ্টা কাম কৰি সপ্তাহত ₹8,400 উপাৰ্জন কৰে, তেন্তে 9 জন ব্যক্তিয়ে দৈনিক 6 ঘণ্টা কাম কৰি প্ৰতি সপ্তাহত কিমান উপাৰ্জন কৰিব?"
+    },
+    "options": {
+      "en": [
+        "₹8,400",
+        "₹16,800",
+        "₹9,450",
+        "₹16,200"
+      ],
+      "as": [
+        "₹8,400",
+        "₹16,800",
+        "₹9,450",
+        "₹16,200"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Earnings are proportional to (persons × hours per day). For 1 person working 1 hour/day, weekly earning = 8400 / (6 × 8). Therefore, 9 persons working 6 hours/day earn (8400 × 9 × 6) / (6 × 8) = 1050 × 9 = ₹9,450 per week.",
+      "as": "যিহেতু 6 জন ব্যক্তিয়ে সপ্তাহত 8 ঘণ্টাকৈ কাম কৰি ₹8,400 উপাৰ্জন কৰে, সেয়েহে অনুপাত অনুসৰি 9 জন ব্যক্তিয়ে সপ্তাহত 6 ঘণ্টাকৈ কাম কৰি প্ৰতি সপ্তাহত মুঠ উপাৰ্জন কৰিব = (8400 × 9 × 6) / (6 × 8) = 1050 × 9 = ₹9,450।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002453",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A 5 km road is to be built in 100 days. 280 labourers were employed for it. But after 80 days it was seen that 3½ km of road was completed. How many more people are needed now to complete the work in the scheduled time?",
+      "as": "5 কিমিৰ এটা ৰাস্তা 100 দিনত বনাব লাগে। ইয়াত 280 জন শ্ৰমিক লগোৱা হ'ল। কিন্তু 80 দিন পিছত দেখা গ'ল যে 3½ কিমি ৰাস্তাহে সম্পূৰ্ণ হৈছে। নিৰ্ধাৰিত সময়ত কাম শেষ কৰিবলৈ এতিয়া আৰু কিমান মানুহৰ প্ৰয়োজন?"
+    },
+    "options": {
+      "en": [
+        "480",
+        "80",
+        "200",
+        "100"
+      ],
+      "as": [
+        "480",
+        "80",
+        "200",
+        "100"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Remaining road = 5 − 3.5 = 1.5 km, and remaining days = 100 − 80 = 20 days. Using (M1 × D1)/W1 = (M2 × D2)/W2: (280 × 80) / 3.5 = (M2 × 20) / 1.5, which gives M2 = 480 labourers. Additional labourers needed = 480 − 280 = 200.",
+      "as": "বাকী ৰাস্তা = 1.5 কিমি আৰু বাকী দিন = 20 দিন। সূত্ৰ মতে (280 × 80) / 3.5 = (x × 20) / 1.5, যাৰ পৰা x = 480 জন শ্ৰমিক। গতিকে অতিৰিক্ত মানুহ = 480 − 280 = 200 জন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002454",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 10 men can do a work in 12 days, in how much time will 12 men do the same work?",
+      "as": "যদি 10 জন মানুহে এটা কাম 12 দিনত কৰিব পাৰে, তেন্তে 12 জন মানুহে সেই কাম কিমান সময়ত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "12 days",
+        "10 days",
+        "9 days",
+        "8 days"
+      ],
+      "as": [
+        "12 দিন",
+        "10 দিন",
+        "9 দিন",
+        "8 দিন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since the total amount of work in man-days remains constant (M1 × D1 = M2 × D2), we can set up the equation 10 × 12 = 12 × D2. Dividing both sides by 12 gives D2 = 10 days for 12 men to finish.",
+      "as": "কামৰ পৰিমাণ একে থকাৰ বাবে মুঠ মানুহ-দিন সদায় ধ্ৰুৱক হয়, অৰ্থাৎ M1 × D1 = M2 × D2। গতিকে প্ৰদত্ত মান বহুৱালে 10 × 12 = 12 × x পোৱা যায়, যাৰ পৰা x = (10 × 12) / 12 = 10 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002455",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "7 men can complete a work in 12 days. How many additional men will be required to complete double the work in 8 days?",
+      "as": "7 জন মানুহে এটা কাম 12 দিনত সম্পূৰ্ণ কৰিব পাৰে। তাতকৈ দুগুণ কাম 8 দিনত সম্পূৰ্ণ কৰিবলৈ কিমান অতিৰিক্ত মানুহৰ প্ৰয়োজন হ'ব?"
+    },
+    "options": {
+      "en": [
+        "28",
+        "21",
+        "14",
+        "7"
+      ],
+      "as": [
+        "28",
+        "21",
+        "14",
+        "7"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using (M1 × D1) / W1 = (M2 × D2) / W2 with W1 = 1 and W2 = 2: (7 × 12) / 1 = (M2 × 8) / 2, which gives 84 = 4 × M2, so M2 = 21 total men. Additional men required = 21 − 7 = 14.",
+      "as": "মুঠ কামৰ সূত্ৰ (M1 × D1)/W1 = (M2 × D2)/W2 অনুসৰি (7 × 12)/1 = (x × 8)/2, ইয়াৰ পৰা 8x = 168 বা x = 21 জন মানুহ পোৱা যায়। গতিকে 8 দিনত দুগুণ কাম কৰিবলৈ অতিৰিক্ত মানুহ লাগিব = 21 − 7 = 14 জন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002456",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "'x' number of men can complete a work in 30 days. If 6 more men join there, the same work will be completed 10 days earlier. Accordingly, what is the number 'x'?",
+      "as": "'x' সংখ্যক মানুহে এটা কাম 30 দিনত সম্পূৰ্ণ কৰিব পাৰে। যদি তাত আৰু 6 জন মানুহ যোগ দিয়ে, তেন্তে সেই কাম আগতকৈ কম সময় অৰ্থাৎ 20 দিনত সম্পূৰ্ণ হ'ব। তেন্তে 'x'-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "10",
+        "12",
+        "15"
+      ],
+      "as": [
+        "6",
+        "10",
+        "12",
+        "15"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Equating total man-days for the work when completed in 20 days instead of 30 days: x × 30 = (x + 6) × 20. Expanding gives 30x = 20x + 120, so 10x = 120 and x = 12 men initially.",
+      "as": "কামটো 30 দিনৰ সলনি 20 দিনত সম্পূৰ্ণ হ'লে মুঠ মানুহ-দিন সমান হোৱাত x × 30 = (x + 6) × 20। ইয়াৰ পৰা 30x = 20x + 120, অৰ্থাৎ 10x = 120, গতিকে আৰম্ভণিতে মুঠ x = 12 জন মানুহ আছিল।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002457",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two persons take 9 days to complete a work. How many more persons will be required to complete double that work in 12 days?",
+      "as": "দুজন ব্যক্তিয়ে এটা কাম 9 দিনত সম্পূৰ্ণ কৰে। তাতকৈ দুগুণ কাম 12 দিনত সম্পূৰ্ণ কৰিবলৈ আৰু কিমানজন ব্যক্তিৰ প্ৰয়োজন হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "as": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using (M1 × D1) / W1 = (M2 × D2) / W2 with W1 = 1 and W2 = 2: (2 × 9) / 1 = (M2 × 12) / 2, which gives 18 = 6 × M2, so M2 = 3 total persons. Additional persons needed = 3 − 2 = 1.",
+      "as": "সূত্ৰ (M1 × D1)/W1 = (M2 × D2)/W2 অনুসৰি (2 × 9)/1 = (M2 × 12)/2, অৰ্থাৎ 18 = 6 × M2, গতিকে মুঠ মানুহ M2 = 3 জন। সেয়েহে 12 দিনত দুগুণ কাম কৰিবলৈ অতিৰিক্ত ব্যক্তি লাগিব = 3 − 2 = 1 জন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002458",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A does a work twice as fast as B. If both together complete that work in 12 days, in how many days will B alone do it?",
+      "as": "A-এ কোনো কাম B-তকৈ দুগুণ বেগেৰে কৰে। যদি দুয়ো মিলি সেই কাম 12 দিনত সম্পূৰ্ণ কৰে, তেন্তে অকলে B-এ ইয়াক কিমান দিনত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "48",
+        "36",
+        "27",
+        "24"
+      ],
+      "as": [
+        "48",
+        "36",
+        "27",
+        "24"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let B alone take x days to finish the work, so A (who works twice as fast) takes x/2 days. Working together for 1 day: 2/x + 1/x = 1/12, which simplifies to 3/x = 1/12, giving x = 36 days.",
+      "as": "ধৰা হ'ল B-এ অকলে কামটো কৰিবলৈ x দিন সময় লয়, গতিকে দুগুণ দ্ৰুত A-এ x/2 দিন সময় ল'ব। দুয়োজনে মিলি এদিনত 2/x + 1/x = 1/12 অংশ কাম কৰে, অৰ্থাৎ 3/x = 1/12, গতিকে B-এ অকলে x = 36 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002459",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A is twice as good a workman as B, and together they complete a work in 14 days. Accordingly, if A alone does that work, in how many days will he complete it?",
+      "as": "A, B-তকৈ দুগুণ ভাল কৰ্মী আৰু দুয়ো মিলি এটা কাম 14 দিনত সম্পূৰ্ণ কৰে। তেন্তে যদি A-এ অকলে সেই কাম কৰে, কিমান দিনত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "11 days",
+        "21 days",
+        "28 days",
+        "42 days"
+      ],
+      "as": [
+        "11 দিন",
+        "21 দিন",
+        "28 দিন",
+        "42 দিন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let A take x days, so B (half as efficient) takes 2x days. Together in 1 day: 1/x + 1/(2x) = 1/14, which gives 3/(2x) = 1/14, so 2x = 42 and x = 21 days.",
+      "as": "ধৰা হ'ল A-এ অকলে কামটো কৰিবলৈ x দিন সময় লয়, তেন্তে B-এ অকলে 2x দিন সময় ল'ব। দুয়োজনে মিলি এদিনত 1/x + 1/(2x) = 1/14 অংশ কাম কৰে, অৰ্থাৎ 3/(2x) = 1/14, গতিকে A-এ অকলে x = 21 দিনত শেষ কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002460",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A is thrice as efficient as B and therefore takes 60 days less than B to complete a work. Working together, in how much time will they complete this work?",
+      "as": "A কাৰ্যকুশলতাত B-তকৈ তিনিগুণ দক্ষ আৰু সেয়েহে কামটো কৰিবলৈ B-তকৈ 60 দিন কম সময় লয়। একেলগে কাম কৰি তেওঁলোকে কামটো কিমান সময়ত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "20 days",
+        "22½ days",
+        "25 days",
+        "30 days"
+      ],
+      "as": [
+        "20 দিন",
+        "22½ দিন",
+        "25 দিন",
+        "30 দিন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Efficiency ratio A : B = 3 : 1, so time ratio A : B = 1 : 3 (say x and 3x days). Given 3x − x = 60, we get 2x = 60, so x = 30 days (A) and 3x = 90 days (B). Together they take (30 × 90) / (30 + 90) = 2700 / 120 = 22½ days.",
+      "as": "সময়ৰ অনুপাত A : B = 1 : 3 (x আৰু 3x)। গতিকে 3x − x = 60, অৰ্থাৎ A = 30 দিন আৰু B = 90 দিন। দুয়ো মিলি (30 × 90) / (30 + 90) = 22½ দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002461",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Jyoti can do 3/4 of a work in 12 days. Mala is twice as efficient as Jyoti. In how many days will Mala finish that work?",
+      "as": "জ্যোতিয়ে এটা কামৰ 3/4 অংশ 12 দিনত কৰিব পাৰে। মালা জ্যোতিতকৈ দুগুণ দক্ষ। মালাই সেই কাম কিমান দিনত শেষ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "8",
+        "12",
+        "16"
+      ],
+      "as": [
+        "6",
+        "8",
+        "12",
+        "16"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since Jyoti does 3/4 of the work in 12 days, Jyoti completes the full work in 12 × (4/3) = 16 days. Because Mala is twice as efficient as Jyoti, Mala takes half the time: 16 / 2 = 8 days.",
+      "as": "জ্যোতিয়ে 3/4 অংশ কাম 12 দিনত কৰে, গতিকে জ্যোতিয়ে সম্পূৰ্ণ কাম কৰিবলৈ লোৱা সময় = 12 × (4/3) = 16 দিন। মালা জ্যোতিতকৈ দুগুণ দক্ষ হোৱাত মালাই অকলে কামটো 16 / 2 = 8 দিনত শেষ কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002462",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "40 men can complete a work in 40 days. They started working together, but at the end of every 10th day, 5 men keep leaving the work. In how much time will the work be completed?",
+      "as": "40 জন মানুহে এটা কাম 40 দিনত সম্পূৰ্ণ কৰিব পাৰে। তেওঁলোকে একেলগে কাম আৰম্ভ কৰিলে, কিন্তু প্ৰতি 10ম দিনৰ শেষত 5 জনকৈ মানুহে কাম এৰি যায়। কামটো কিমান সময়ত সম্পূৰ্ণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "56 2/3 days",
+        "53 1/3 days",
+        "52 days",
+        "50 days"
+      ],
+      "as": [
+        "56 2/3 দিন",
+        "53 1/3 দিন",
+        "52 দিন",
+        "50 দিন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total work = 40 × 40 = 1600 man-days. Man-days done in successive 10-day blocks: 40×10 + 35×10 + 30×10 + 25×10 + 20×10 = 400 + 350 + 300 + 250 + 200 = 1500 man-days in 50 days. Remaining 100 man-days are done by 15 men in 100/15 = 6 2/3 days. Total time = 56 2/3 days.",
+      "as": "মুঠ কাম = 1600 মানুহ-দিন। প্ৰথম 50 দিনত হোৱা কাম = 400 + 350 + 300 + 250 + 200 = 1500। বাকী 100 কাম 15 জনে 100/15 = 6 2/3 দিনত কৰিব। গতিকে মুঠ সময় = 56 2/3 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002463",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 28 men complete 7/8 of a work in one week, how many men will have to be employed to complete the remaining work in another week?",
+      "as": "যদি 28 জন মানুহে এটা কামৰ 7/8 অংশ এসপ্তাহত সম্পূৰ্ণ কৰে, তেন্তে বাকী কাম আন এসপ্তাহত সম্পূৰ্ণ কৰিবলৈ কিমানজন মানুহ লগাব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "6",
+        "4",
+        "3"
+      ],
+      "as": [
+        "5",
+        "6",
+        "4",
+        "3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "After 7/8 of the work is completed, the remaining work is 1 − 7/8 = 1/8. Since 28 men complete 7/8 of the work in 1 week, completing the remaining 1/8 of the work in 1 week requires 28 / 7 = 4 men.",
+      "as": "প্ৰথম সপ্তাহত 7/8 অংশ কাম সম্পূৰ্ণ হোৱাৰ পিছত বাকী থকা কাম = 1 − 7/8 = 1/8 অংশ। যিহেতু 7/8 অংশ কাম এসপ্তাহত 28 জন মানুহে কৰে, সেয়েহে বাকী 1/8 অংশ কাম এসপ্তাহত কৰিবলৈ 28 / 7 = 4 জন মানুহ লাগিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002464",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ganga and Saraswati can reap a field separately in 8 hours and 12 hours respectively. If Ganga starts reaping at 9 a.m. and they work alternately for one hour each, when will the entire reaping work be completed?",
+      "as": "গংগা আৰু সৰস্বতীয়ে বেলেগ বেলেগকৈ এখন পথাৰৰ শস্য ক্ৰমে 8 আৰু 12 ঘণ্টাত কাটিব পাৰে। যদি গংগাই পুৱা 9 বজাত আৰম্ভ কৰি দুয়ো পাল পাতি এঘণ্টাকৈ কাম কৰে, তেন্তে সম্পূৰ্ণ কাম কেতিয়া শেষ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6 p.m.",
+        "6:30 p.m.",
+        "5 p.m.",
+        "5:30 p.m."
+      ],
+      "as": [
+        "আবেলি 6 বজাত",
+        "আবেলি 6:30 বজাত",
+        "আবেলি 5 বজাত",
+        "আবেলি 5:30 বজাত"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Work in 1st 2 hours = 1/8 + 1/12 = 5/24. In 8 hours (4 cycles), work done = 4 × (5/24) = 5/6. In the 9th hour, Ganga does 1/8, making total 5/6 + 1/8 = 23/24. Remaining 1/24 is done by Saraswati in (1/24) / (1/12) = 1/2 hour. Total time = 9½ hours from 9 a.m., which is 6:30 p.m.",
+      "as": "2 ঘণ্টাত হোৱা কাম = 1/8 + 1/12 = 5/24। 8 ঘণ্টাত = 5/6 আৰু 9ম ঘণ্টাত গংগাই 1/8 কৰাত মুঠ 23/24 হয়। বাকী 1/24 কাম সৰস্বতীয়ে 1/2 ঘণ্টাত কৰিব। পুৱা 9 বজাৰ পৰা 9½ ঘণ্টা পিছত অৰ্থাৎ আবেলি 6:30 বজাত শেষ হ'ব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002465",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If P can complete 1/4 of a work in 10 days, Q can complete 40% of the same work in 15 days, R can complete 1/3 of the same work in 13 days, and S can complete 1/6 of the work in 7 days, who will be able to complete that work first?",
+      "as": "যদি P-এ এটা কামৰ 1/4 অংশ 10 দিনত, Q-এ 40% অংশ 15 দিনত, R-এ 1/3 অংশ 13 দিনত আৰু S-এ 1/6 অংশ 7 দিনত সম্পূৰ্ণ কৰিব পাৰে, তেন্তে আটাইতকৈ আগতে কোনে কামটো সম্পূৰ্ণ কৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "as": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Time to complete the full work: P = 10 × 4 = 40 days; Q = 15 × (100/40) = 37½ days; R = 13 × 3 = 39 days; S = 7 × 6 = 42 days. Since Q takes the least time (37½ days), Q will complete the work first.",
+      "as": "সম্পূৰ্ণ কাম কৰিবলৈ লগা সময়: P = 40 দিন, Q = 15 × 100/40 = 37½ দিন, R = 39 দিন, S = 42 দিন। যিহেতু Q-ৰ সময় আটাইতকৈ কম, সেয়েহে Q-এ আটাইতকৈ আগতে সম্পূৰ্ণ কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002466",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "8 men or 12 boys can do a work in 16 days. Accordingly, in how many days will 12 men and 6 boys together be able to do the same work?",
+      "as": "8 জন পুৰুষ বা 12 টা ল'ৰাই এটা কাম 16 দিনত কৰিব পাৰে। তেন্তে 12 জন পুৰুষ আৰু 6 টা ল'ৰাই মিলি সেই কাম কিমান দিনত কৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "8 days",
+        "12 days",
+        "10 days",
+        "7 days"
+      ],
+      "as": [
+        "8 দিন",
+        "12 দিন",
+        "10 দিন",
+        "7 দিন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since 8 men = 12 boys, 2 men = 3 boys, so 6 boys = 4 men. Therefore, 12 men + 6 boys = 12 + 4 = 16 men. Because 8 men take 16 days, 16 men will take (8 × 16) / 16 = 8 days.",
+      "as": "8 পুৰুষ = 12 ল'ৰা হোৱাত 6 ল'ৰা = 4 পুৰুষ। গতিকে 12 পুৰুষ + 6 ল'ৰা = 16 পুৰুষ। 8 জন পুৰুষে 16 দিনত কৰিলে 16 জন পুৰুষে (8 × 16) / 16 = 8 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002467",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A is twice as capable a worker as B. Together they complete a work in 18 days. Accordingly, in how many days can B alone complete that work?",
+      "as": "A, B-তকৈ দুগুণ দক্ষ কৰ্মী। দুয়ো মিলি এটা কাম 18 দিনত কৰে। তেন্তে অকলে B-এ সেই কাম কিমান দিনত কৰিব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "9 days",
+        "36 days",
+        "54 days",
+        "27 days"
+      ],
+      "as": [
+        "9 দিন",
+        "36 দিন",
+        "54 দিন",
+        "27 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let A take x days, so B takes 2x days. Together in 1 day: 1/x + 1/(2x) = 1/18, which gives 3/(2x) = 1/18, so 2x = 54 days. Thus, B alone takes 54 days.",
+      "as": "ধৰা হ'ল A-এ অকলে x দিন আৰু B-এ অকলে 2x দিন সময় লয়। দুয়োজনে মিলি এদিনত 1/x + 1/(2x) = 1/18 অংশ কাম কৰে, অৰ্থাৎ 3/(2x) = 1/18। ইয়াৰ পৰা 2x = 54, গতিকে B-এ অকলে 54 দিনত কামটো কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002468",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B together can complete a work in 12 days. A alone can complete it in 20 days. If B works only half a day every day, in how many days will A and B together complete that work?",
+      "as": "A আৰু B-এ মিলি এটা কাম 12 দিনত সম্পূৰ্ণ কৰিব পাৰে। A-এ অকলে 20 দিনত কৰে। যদি B-এ প্ৰতিদিনে কেৱল আধা দিন কাম কৰে, তেন্তে A আৰু B-এ মিলি কামটো কিমান দিনত শেষ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "10 days",
+        "20 days",
+        "11 days",
+        "15 days"
+      ],
+      "as": [
+        "10 দিন",
+        "20 দিন",
+        "11 দিন",
+        "15 দিন"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "B's full 1-day work = 1/12 − 1/20 = 1/30, so B alone takes 30 days. Working half a day daily, B takes 60 days (1-day work = 1/60). Together, (A + B)'s 1-day work = 1/20 + 1/60 = 4/60 = 1/15, so they take 15 days.",
+      "as": "B-ৰ পূৰ্ণ এদিনৰ কাম = 1/12 − 1/20 = 1/30 (30 দিন)। আধা দিনকৈ কৰিলে B-এ 60 দিন ল'ব। গতিকে A আৰু B-ৰ এদিনৰ কাম = 1/20 + 1/60 = 1/15, অৰ্থাৎ 15 দিন লাগিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002469",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A can do a work in 70 days and B is 40% more efficient than A. How many days will B take to do the same work?",
+      "as": "A-এ এটা কাম 70 দিনত কৰিব পাৰে আৰু B, A-তকৈ 40% অধিক দক্ষ। সেই একে কাম কৰিবলৈ B-ক কিমান দিন লাগিব?"
+    },
+    "options": {
+      "en": [
+        "40 days",
+        "60 days",
+        "50 days",
+        "45 days"
+      ],
+      "as": [
+        "40 দিন",
+        "60 দিন",
+        "50 দিন",
+        "45 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since B is 40% more efficient than A, the efficiency ratio of B to A is 140 : 100 = 1.4 : 1. Therefore, time taken by B = 70 / 1.4 = (70 × 10) / 14 = 50 days.",
+      "as": "B, A-তকৈ 40% অধিক দক্ষ হোৱাত B আৰু A-ৰ কৰ্মদক্ষতাৰ অনুপাত = 140 : 100 = 1.4 : 1। যিহেতু সময় কৰ্মদক্ষতাৰ ব্যস্তানুপাতিক, সেয়েহে B-এ কামটো সম্পূৰ্ণ কৰিবলৈ লোৱা সময় = 70 / 1.4 = 50 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002470",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Some carpenters promised to do a work in 9 days, but 5 of them remained absent and the remaining men did the work in 12 days. The original number of carpenters was?",
+      "as": "কিছুমান বাঢ়ৈয়ে এটা কাম 9 দিনত কৰাৰ কথা দিছিল। কিন্তু তাৰে 5 জন অনুপস্থিত থাকিল আৰু বাকী মানুহে কামটো 12 দিনত শেষ কৰিলে। বাঢ়ৈৰ মূল সংখ্যা আছিল?"
+    },
+    "options": {
+      "en": [
+        "24",
+        "20",
+        "16",
+        "18"
+      ],
+      "as": [
+        "24",
+        "20",
+        "16",
+        "18"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the original number of carpenters be x. Since total man-days remain the same whether x carpenters work for 9 days or (x − 5) carpenters work for 12 days, we have 9x = 12(x − 5). Thus 3x = 60, so x = 20 carpenters.",
+      "as": "ধৰা হ'ল আৰম্ভণিতে থকা মুঠ বাঢ়ৈৰ সংখ্যা x জন। প্ৰশ্ন অনুসৰি x জনে 9 দিনত কৰা কাম আৰু (x − 5) জনে 12 দিনত কৰা কাম সমান, অৰ্থাৎ 9x = 12(x − 5)। ইয়াৰ পৰা 3x = 60, গতিকে x = 20 জন বাঢ়ৈ আছিল।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002471",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "8 women complete a work in 10 days and 10 children complete the same work in 16 days. In how many days will 10 women and 12 children complete this work?",
+      "as": "8 গৰাকী মহিলাই এটা কাম 10 দিনত সম্পূৰ্ণ কৰে আৰু 10 টা শিশুৱে সেই কাম 16 দিনত সম্পূৰ্ণ কৰে। 10 গৰাকী মহিলা আৰু 12 টা শিশুৱে এই কাম কিমান দিনত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "7",
+        "3",
+        "None of these"
+      ],
+      "as": [
+        "5",
+        "7",
+        "3",
+        "ইয়াৰ কোনো এটা নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total work = 8 × 10 = 80 woman-days = 10 × 16 = 160 child-days, so 1 woman = 2 children. Thus, 10 women + 12 children = 10 + 6 = 16 women. Since 8 women take 10 days, 16 women take (8 × 10) / 16 = 5 days.",
+      "as": "10 গৰাকী মহিলাই 8 দিনত কৰা কাম = 80 মহিলা-দিন আৰু 10 টা শিশুৱে 16 দিনত কৰা কাম = 160 শিশু-দিন, গতিকে 1 মহিলা = 2 শিশু। এতেকে 10 মহিলা + 12 শিশু = 16 মহিলা, যাৰ বাবে নিৰ্ণেয় সময় = (8 × 10) / 16 = 5 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002472",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "12 men or 18 women can do a work in 14 days, then in how many days will 8 men and 16 women be able to do that work?",
+      "as": "12 জন পুৰুষ বা 18 গৰাকী মহিলাই কোনো কাম 14 দিনত কৰিব পাৰে, তেন্তে 8 জন পুৰুষ আৰু 16 গৰাকী মহিলাই সেই কাম কিমান দিনত কৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "12 days",
+        "10 days",
+        "14 days",
+        "9 days"
+      ],
+      "as": [
+        "12 দিন",
+        "10 দিন",
+        "14 দিন",
+        "9 দিন"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 12 men = 18 women, 2 men = 3 women. Thus, 8 men + 16 women = 4 × (3 women) + 16 women = 12 + 16 = 28 women. Since 18 women take 14 days, 28 women take (18 × 14) / 28 = 9 days.",
+      "as": "12 পুৰুষ = 18 মহিলা হোৱাত 2 পুৰুষ = 3 মহিলা। গতিকে 8 পুৰুষ + 16 মহিলা = 12 + 16 = 28 মহিলা। সেয়েহে নিৰ্ণেয় সময় = (18 × 14) / 28 = 9 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002473",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 8 men or 12 women complete a work in 25 days, in how many days will 6 men and 11 women together complete the same work?",
+      "as": "যদি 8 জন পুৰুষ বা 12 গৰাকী মহিলাই কোনো কাম 25 দিনত সম্পূৰ্ণ কৰে, তেন্তে সেই কাম 6 জন পুৰুষ আৰু 11 গৰাকী মহিলাই মিলি কিমান দিনত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "12 days",
+        "16 days",
+        "18 days",
+        "15 days"
+      ],
+      "as": [
+        "12 দিন",
+        "16 দিন",
+        "18 দিন",
+        "15 দিন"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 8 men = 12 women, 2 men = 3 women, so 6 men = 9 women. Thus, 6 men + 11 women = 9 + 11 = 20 women. Since 12 women take 25 days, 20 women take (12 × 25) / 20 = 15 days.",
+      "as": "8 জন পুৰুষৰ কাম = 12 গৰাকী মহিলাৰ কাম হোৱাত 2 জন পুৰুষ = 3 গৰাকী মহিলা, অৰ্থাৎ 6 জন পুৰুষ = 9 গৰাকী মহিলা। গতিকে 6 পুৰুষ + 11 মহিলা = 20 গৰাকী মহিলা, সেয়েহে নিৰ্ণেয় সময় = (12 × 25) / 20 = 15 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002474",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The work done by a child in a day is one-third of the work done by a man and half of the work done by a woman. If 1 man, 1 woman, and 1 child together can complete a work in 2 days, in how many days will 4 children together complete this work?",
+      "as": "এটা শিশুৱে এদিনত কৰা কাম এজন পুৰুষৰ কামৰ এক-তৃতীয়াংশ আৰু এগৰাকী মহিলাৰ কামৰ আধা। যদি 1 পুৰুষ, 1 মহিলা আৰু 1 শিশুৱে মিলি কামটো 2 দিনত কৰে, তেন্তে 4 টা শিশুৱে মিলি সেই কাম কিমান দিনত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "3",
+        "6",
+        "8"
+      ],
+      "as": [
+        "12",
+        "3",
+        "6",
+        "8"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Given 1 man = 3 children and 1 woman = 2 children. Thus, 1 man + 1 woman + 1 child = 3 + 2 + 1 = 6 children, who finish the work in 2 days (total = 12 child-days). Therefore, 4 children will complete it in 12 / 4 = 3 days.",
+      "as": "1 পুৰুষ = 3 শিশু আৰু 1 মহিলা = 2 শিশু। গতিকে 1 পুৰুষ + 1 মহিলা + 1 শিশু = 6 শিশু, যিয়ে 2 দিনত কাম কৰে। এতেকে 4 টা শিশুৱে (6 × 2) / 4 = 3 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002475",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 12 boys earn ₹2400 in 5 days, how many boys will earn ₹4200 in 21 days?",
+      "as": "যদি 12 টা ল'ৰাই 5 দিনত ₹2400 উপাৰ্জন কৰে, তেন্তে কিমানটা ল'ৰাই 21 দিনত ₹4200 উপাৰ্জন কৰিব?"
+    },
+    "options": {
+      "en": [
+        "5 boys",
+        "7 boys",
+        "3 boys",
+        "12 boys"
+      ],
+      "as": [
+        "5 টা ল'ৰা",
+        "7 টা ল'ৰা",
+        "3 টা ল'ৰা",
+        "12 টা ল'ৰা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using (M1 × D1) / W1 = (M2 × D2) / W2, where wages represent work: (12 × 5) / 2400 = (M2 × 21) / 4200. Simplifying gives 1 / 40 = M2 / 200, so M2 = 5 boys.",
+      "as": "কাম আৰু পাৰিশ্ৰমিকৰ সূত্ৰ (M1 × D1) / W1 = (M2 × D2) / W2 অনুসৰি (12 × 5) / 2400 = (x × 21) / 4200। এই সমীকৰণটো সৰল কৰিলে 60 / 2400 = 21x / 4200 বা 1/40 = x/200, যাৰ পৰা x = 5 টা ল'ৰা পোৱা যায়।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002476",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There is food in proper quantity for 400 people for 31 days. After 28 days, 280 people leave the place. For how many days will the remaining food be sufficient for the remaining people?",
+      "as": "400 জন মানুহৰ বাবে 31 দিনৰ উপযুক্ত পৰিমাণৰ খাদ্য আছে। 28 দিনৰ পিছত 280 জন মানুহ গুচি যায়। বাকী থকা খাদ্য বাকী মানুহৰ বাবে কিমান দিনলৈ জুৰিব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "10",
+        "15",
+        "9"
+      ],
+      "as": [
+        "5",
+        "10",
+        "15",
+        "9"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "After 28 days, food remains for 400 people for 31 − 28 = 3 days (= 1200 person-days). The remaining number of people is 400 − 280 = 120. Thus, the remaining food will last for 1200 / 120 = 10 days.",
+      "as": "28 দিনৰ পিছত 400 জনৰ বাবে 31 − 28 = 3 দিনৰ খাদ্য বাকী আছে। বাকী মানুহ = 400 − 280 = 120 জন। গতিকে খাদ্য জুৰিব = (400 × 3) / 120 = 10 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002477",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "8 men and 12 women can complete a work in 25 days. In how many days can 6 men and 11 women together complete the same work?",
+      "as": "8 জন পুৰুষ আৰু 12 গৰাকী মহিলাই এটা কাম 25 দিনত সম্পূৰ্ণ কৰিব পাৰে। 6 জন পুৰুষ আৰু 11 গৰাকী মহিলাই মিলি সেই কাম কিমান দিনত সম্পূৰ্ণ কৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "16",
+        "18",
+        "Data inadequate"
+      ],
+      "as": [
+        "12",
+        "16",
+        "18",
+        "তথ্য অসম্পূৰ্ণ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Only one equation (8M + 12W = 1/25) is given, with no relationship between the efficiencies of a man and a woman. Since we cannot express men in terms of women or vice versa, the data is inadequate.",
+      "as": "এই প্ৰশ্নটোত পুৰুষ আৰু মহিলাৰ কৰ্মদক্ষতাৰ মাজত কোনো নিৰ্দিষ্ট সম্পৰ্ক দিয়া হোৱা নাই আৰু সমীকৰণ গঠন কৰিবলৈ কেৱল এটা তথ্যহে দিয়া আছে। দুটা অজ্ঞাত ৰাশিৰ বাবে দুটা সমীকৰণৰ প্ৰয়োজন হোৱাত তথ্য অসম্পূৰ্ণ বাবে সমাধান কৰিব নোৱাৰি।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002478",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B together can complete a work in 16 days, and B and C together can complete it in 24 days. If A's efficiency is 3 times that of C, in how many days can all together complete that work?",
+      "as": "A আৰু B-এ একেলগে এটা কাম 16 দিনত কৰিব পাৰে, B আৰু C-এ 24 দিনত কৰে। যদি A-ৰ দক্ষতা C-তকৈ 3 গুণ হয়, তেন্তে আটাইকেইজনে মিলি কামটো কিমান দিনত কৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "96/7",
+        "48/7",
+        "24/3",
+        "48/5"
+      ],
+      "as": [
+        "96/7",
+        "48/7",
+        "24/3",
+        "48/5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Subtracting (B + C)'s 1-day work from (A + B)'s gives 1/A − 1/C = 1/16 − 1/24 = 1/48. Since A = 3C, 1/A = 3/C, so 3/C − 1/C = 2/C = 1/48, giving C = 96 days and A = 32 days. Then B = 1/16 − 1/32 = 1/32. Together: 1/32 + 1/32 + 1/96 = 7/96, so 96/7 days.",
+      "as": "(A + B) − (B + C) = 1/16 − 1/24 = 1/48। যিহেতু A = 3C, গতিকে 2C = 1/48 অৰ্থাৎ C = 96 দিন, A = 32 দিন আৰু B = 32 দিন। তিনিওজনৰ এদিনৰ কাম = 1/32 + 1/32 + 1/96 = 7/96, গতিকে 96/7 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002479",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Rajan can do a work in 42 days. Ramesh is 50% more efficient than Rajan. In how many days can Ramesh complete that work?",
+      "as": "ৰাজনে এটা কাম 42 দিনত কৰিব পাৰে। ৰমেশ ৰাজনতকৈ 50% অধিক দক্ষ। ৰমেশে সেই কাম কিমান দিনত সম্পূৰ্ণ কৰিব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "21 days",
+        "28 days",
+        "26 days",
+        "25 days"
+      ],
+      "as": [
+        "21 দিন",
+        "28 দিন",
+        "26 দিন",
+        "25 দিন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since Ramesh is 50% more efficient than Rajan, Ramesh's work efficiency is 150/100 = 3/2 times Rajan's efficiency. Because time taken is inversely proportional to efficiency, Ramesh takes 2/3 of Rajan's time: 42 × (2/3) = 28 days.",
+      "as": "ৰমেশ ৰাজনতকৈ 50% অধিক দক্ষ হোৱাত ৰমেশৰ কৰ্মদক্ষতা ৰাজনৰ 150/100 = 3/2 গুণ। যিহেতু লগা সময় কৰ্মদক্ষতাৰ ব্যস্তানুপাতিক, সেয়েহে ৰাজনতকৈ ৰমেশক 2/3 অংশ সময় লাগিব, অৰ্থাৎ ৰমেশক লগা সময় = 42 × (2/3) = 28 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002480",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A chameleon climbs 50 metres up in half an hour and immediately slips down 10 metres. Tell how much time it will take to reach the top of a 200 metre high wall?",
+      "as": "এটা গিৰগিটিয়ে আধা ঘণ্টাত 50 মিটাৰ ওপৰলৈ উঠে আৰু লগে লগে 10 মিটাৰ তললৈ পিছলি পৰে। 200 মিটাৰ ওখ দেৱালৰ ওপৰলৈ উঠিবলৈ তাৰ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "3 hours",
+        "2 hours 30 minutes",
+        "2 hours 24 minutes",
+        "Will never reach the top"
+      ],
+      "as": [
+        "3 ঘণ্টা",
+        "2 ঘণ্টা 30 মিনিট",
+        "2 ঘণ্টা 24 মিনিট",
+        "কেতিয়াও ওপৰত নাপাব"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In every 30 minutes, the net climb is 50 − 10 = 40 metres. In 2 hours (four 30-minute intervals), it climbs 4 × 40 = 160 metres. For the final 40 metres (without slipping back after reaching 200 m), it takes (40/50) × 30 = 24 minutes. Total time = 2 hours 24 minutes.",
+      "as": "প্ৰতি আধা ঘণ্টাত 50 − 10 = 40 মিটাৰ উঠে, অৰ্থাৎ 2 ঘণ্টাত 160 মিটাৰ উঠিব। বাকী 40 মিটাৰ উঠিবলৈ (40/50) × 30 = 24 মিনিট লাগিব। গতিকে মুঠ সময় = 2 ঘণ্টা 24 মিনিট।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002481",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B together can finish a work in 30 days, while B and C together can finish it in 20 days, and C and A together in 15 days. In how many days will all three together be able to finish it?",
+      "as": "A আৰু B-এ মিলি এটা কাম 30 দিনত শেষ কৰিব পাৰে, আনহাতে B আৰু C-এ 20 দিনত আৰু C আৰু A-এ 15 দিনত শেষ কৰিব পাৰে। তিনিওজনে মিলি সেই কাম কিমান দিনত শেষ কৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "10 days",
+        "13 1/3 days",
+        "13 2/3 days",
+        "12 days"
+      ],
+      "as": [
+        "10 দিন",
+        "13 1/3 দিন",
+        "13 2/3 দিন",
+        "12 দিন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Adding the 1-day work of all pairs: 2(A + B + C) = 1/30 + 1/20 + 1/15 = (2 + 3 + 4)/60 = 9/60 = 3/20, so (A + B + C)'s 1-day work = 3/40. Thus, all three together take 40/3 = 13 1/3 days.",
+      "as": "2(A + B + C)-ৰ এদিনৰ কাম = 1/30 + 1/20 + 1/15 = 9/60, গতিকে (A + B + C)-ৰ এদিনৰ কাম = 9/120 = 3/40। সেয়েহে মুঠ সময় = 40/3 = 13 1/3 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002482",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A's 2 days' work is equal to B's 3 days' work. If A completes that work in 8 days, in how many days will B complete that work?",
+      "as": "A-ৰ 2 দিনৰ কাম B-ৰ 3 দিনৰ কামৰ সমান। যদি A-এ সেই কাম 8 দিনত সম্পূৰ্ণ কৰে, তেন্তে B-এ সেই কাম কিমান দিনত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "15 days",
+        "16 days",
+        "14 days",
+        "12 days"
+      ],
+      "as": [
+        "15 দিন",
+        "16 দিন",
+        "14 দিন",
+        "12 দিন"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since A's 2 days' work equals B's 3 days' work, the ratio of time taken by A to B is 2 : 3. Given A takes 8 days, B's time x satisfies 2 : 3 = 8 : x, giving x = (3 × 8) / 2 = 12 days.",
+      "as": "যিহেতু A আৰু B-ৰ কৰ্মদক্ষতাৰ অনুপাত 3 : 2, সেয়েহে কামটো কৰিবলৈ তেওঁলোকে লোৱা সময়ৰ অনুপাত হ'ব 2 : 3। যিহেতু A-এ 8 দিন সময় লয়, সেয়েহে অনুপাত অনুসৰি 2 : 3 :: 8 : x হোৱাত x = (24 / 2) = 12 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002483",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 4 men or 8 women can do a work in 15 days, in how many days will 6 men and 12 women do the same work?",
+      "as": "যদি 4 জন পুৰুষ বা 8 গৰাকী মহিলাই কোনো কাম 15 দিনত কৰিব পাৰে, তেন্তে 6 জন পুৰুষ আৰু 12 গৰাকী মহিলাই সেই কাম কিমান দিনত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "30 days",
+        "20 days",
+        "45 days",
+        "5 days"
+      ],
+      "as": [
+        "30 দিন",
+        "20 দিন",
+        "45 দিন",
+        "5 দিন"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 4 men = 8 women, 1 man = 2 women, so 6 men = 12 women. Therefore, 6 men + 12 women = 12 + 12 = 24 women. Because 8 women take 15 days, 24 women will take (8 × 15) / 24 = 5 days.",
+      "as": "4 পুৰুষ = 8 মহিলা হোৱাত 6 পুৰুষ = 12 মহিলা। গতিকে 6 পুৰুষ + 12 মহিলা = 24 মহিলা। 8 মহিলাই 15 দিনত কৰিলে 24 মহিলাই (8 × 15) / 24 = 5 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002484",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 4 men and 6 women complete a work in 8 days, and 2 men and 9 women also complete it in 8 days, in how many days will 18 women complete that work?",
+      "as": "যদি 4 জন পুৰুষ আৰু 6 গৰাকী মহিলাই এটা কাম 8 দিনত কৰে, 2 জন পুৰুষ আৰু 9 গৰাকী মহিলাইও সেই কাম 8 দিনত কৰে, তেন্তে 18 গৰাকী মহিলাই সেই কাম কিমান দিনত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "4 2/3 days",
+        "4 1/3 days",
+        "5 1/3 days",
+        "5 2/3 days"
+      ],
+      "as": [
+        "4 2/3 দিন",
+        "4 1/3 দিন",
+        "5 1/3 দিন",
+        "5 2/3 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since both groups take 8 days, 4M + 6W = 2M + 9W, which gives 2M = 3W. Thus, 4M + 6W = 6W + 6W = 12 women, who finish the work in 8 days (96 woman-days). Therefore, 18 women take 96 / 18 = 16/3 = 5 1/3 days.",
+      "as": "4M + 6W = 2M + 9W হোৱাত 2M = 3W। গতিকে 4M + 6W = 12 গৰাকী মহিলাই 8 দিনত কাম কৰে। সেয়েহে 18 গৰাকী মহিলাই (12 × 8) / 18 = 16/3 = 5 1/3 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002485",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A can do a work in 10 days and B in 20 days. If both together do that work for 5 days, what fraction of the work will be left?",
+      "as": "A-এ এটা কাম 10 দিনত আৰু B-এ 20 দিনত কৰিব পাৰে। যদি দুয়ো মিলি 5 দিন কামটো কৰে তেন্তে কামৰ কিমান অংশ বাকী থাকিব?"
+    },
+    "options": {
+      "en": [
+        "1/4",
+        "3/4",
+        "3/20",
+        "4/3"
+      ],
+      "as": [
+        "1/4",
+        "3/4",
+        "3/20",
+        "4/3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A's 1-day work is 1/10 and B's 1-day work is 1/20. The total work done by A and B together in 5 days is 5/10 + 5/20 = 1/2 + 1/4 = 3/4. Therefore, the fraction of work remaining is 1 − 3/4 = 1/4.",
+      "as": "A-ৰ এদিনৰ কাম = 1/10 অংশ আৰু B-ৰ এদিনৰ কাম = 1/20 অংশ। দুয়োজনে মিলি 5 দিনত কৰা মুঠ কাম = 5/10 + 5/20 = 1/2 + 1/4 = 3/4 অংশ। গতিকে 5 দিনৰ পিছত বাকী থকা কামৰ অংশ = 1 − 3/4 = 1/4 অংশ।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002486",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A, B, and C can do a work in 24, 30, and 40 days respectively. They started working together, but C left the work 4 days before completion. In how many days was the work completed?",
+      "as": "A, B আৰু C-এ এটা কাম ক্ৰমে 24, 30 আৰু 40 দিনত কৰিব পাৰে। তেওঁলোকে একেলগে কাম আৰম্ভ কৰিলে কিন্তু C-এ কাম শেষ হোৱাৰ 4 দিন আগতে কাম এৰি গ'ল। কামটো কিমান দিনত সম্পূৰ্ণ কৰা হ'ল?"
+    },
+    "options": {
+      "en": [
+        "13",
+        "14",
+        "11",
+        "12"
+      ],
+      "as": [
+        "13",
+        "14",
+        "11",
+        "12"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the total time taken be x days. A and B worked for x days, while C worked for (x − 4) days. Thus, x/24 + x/30 + (x − 4)/40 = 1. Multiplying by 120 gives 5x + 4x + 3x − 12 = 120, so 12x = 132 and x = 11 days.",
+      "as": "ধৰা হ'ল মুঠ সময় x দিন। তেন্তে x/24 + x/30 + (x − 4)/40 = 1 হ'ব। 120-এৰে পূৰণ কৰিলে 5x + 4x + 3x − 12 = 120, অৰ্থাৎ 12x = 132, গতিকে x = 11 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002487",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B together can do a work in 6 days. If A can complete that work alone in 18 days, in how many days can B complete that work?",
+      "as": "A আৰু B-এ মিলি কোনো কাম 6 দিনত কৰিব পাৰে। যদি A-এ সেই কাম অকলে 18 দিনত সম্পূৰ্ণ কৰিব পাৰে, তেন্তে B-এ সেই কাম কিমান দিনত সম্পূৰ্ণ কৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "9",
+        "15",
+        "10"
+      ],
+      "as": [
+        "12",
+        "9",
+        "15",
+        "10"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "(A + B)'s 1-day work = 1/6 and A's 1-day work = 1/18. Thus, B's 1-day work = 1/6 − 1/18 = (3 − 1)/18 = 2/18 = 1/9, so B alone takes 9 days.",
+      "as": "(A + B)-ৰ একেলগে এদিনৰ কাম = 1/6 অংশ আৰু A-ৰ অকলে এদিনৰ কাম = 1/18 অংশ। গতিকে B-ৰ এদিনৰ কাম = 1/6 − 1/18 = 2/18 = 1/9 অংশ। সেয়েহে B-এ অকলে কামটো (6 × 18) / (18 − 6) = 9 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002488",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A can do a work in 25 days and B can do the same work in 30 days. Together they worked for 5 days, so how much work remained?",
+      "as": "A-এ এটা কাম 25 দিনত আৰু B-এ সেই কাম 30 দিনত কৰিব পাৰে। তেওঁলোকে মিলি 5 দিন কাম কৰিলে, তেন্তে কিমান কাম বাকী থাকিল?"
+    },
+    "options": {
+      "en": [
+        "11/30",
+        "12/30",
+        "15/30",
+        "19/30"
+      ],
+      "as": [
+        "11/30",
+        "12/30",
+        "15/30",
+        "19/30"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In 5 days, A does 5/25 = 1/5 of the work and B does 5/30 = 1/6 of the work. Total work done in 5 days = 1/5 + 1/6 = 11/30. Therefore, remaining work = 1 − 11/30 = 19/30.",
+      "as": "5 দিনত A-এ কৰা কাম = 5/25 = 1/5 অংশ আৰু B-এ কৰা কাম = 5/30 = 1/6 অংশ। দুয়োজনে মিলি 5 দিনত কৰা মুঠ কাম = 1/5 + 1/6 = 11/30 অংশ। গতিকে বাকী থকা কামৰ অংশ = 1 − 11/30 = 19/30 অংশ।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002489",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 12 carpenters working 6 hours a day can make 460 chairs in 24 days, how many chairs will 18 carpenters working 8 hours a day make in 36 days?",
+      "as": "যদি 12 জন বাঢ়ৈয়ে দৈনিক 6 ঘণ্টা কাম কৰি 24 দিনত 460 খন চকী বনাব পাৰে, তেন্তে 18 জন বাঢ়ৈয়ে দৈনিক 8 ঘণ্টা কাম কৰি 36 দিনত কিমানখন চকী বনাব?"
+    },
+    "options": {
+      "en": [
+        "1320",
+        "1260",
+        "1380",
+        "1920"
+      ],
+      "as": [
+        "1320",
+        "1260",
+        "1380",
+        "1920"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using (M1 × H1 × D1) / W1 = (M2 × H2 × D2) / W2: (12 × 6 × 24) / 460 = (18 × 8 × 36) / x. Solving gives x = (18 × 8 × 36 × 460) / (12 × 6 × 24) = 3 × 460 = 1380 chairs.",
+      "as": "সূত্ৰ (M1 × H1 × D1)/W1 = (M2 × H2 × D2)/W2 অনুসৰি x = (18 × 8 × 36 × 460) / (12 × 6 × 24) = 3 × 460 = 1380 খন চকী।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002490",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "24 girls work on a project for 4 days and complete one-ninth of it. 30 boys work for x days and complete one-third of this project. After (x + 4) days, 24 girls and 30 boys work together and complete the remaining work in 6 2/3 days. In how many days will 30 boys together complete the entire work?",
+      "as": "24 গৰাকী ছোৱালীয়ে এটা প্ৰকল্পত 4 দিন কাম কৰি 1/9 অংশ কৰে। 30 জন ল'ৰাই x দিন কাম কৰি 1/3 অংশ কৰে। বাকী কাম 24 ছোৱালী আৰু 30 ল'ৰাই মিলি 6 2/3 দিনত শেষ কৰে। 30 জন ল'ৰাই মিলি সম্পূৰ্ণ কাম কিমান দিনত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "21",
+        "20",
+        "18",
+        "17"
+      ],
+      "as": [
+        "21",
+        "20",
+        "18",
+        "17"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "24 girls do 1/9 in 4 days, so 24 girls do full work in 36 days. Remaining work = 1 − 1/9 − 1/3 = 5/9, done by (24 girls + 30 boys) in 20/3 days, so they do full work in (20/3)×(9/5) = 12 days. Thus, 30 boys' 1-day work = 1/12 − 1/36 = 2/36 = 1/18, so 30 boys take 18 days.",
+      "as": "24 ছোৱালীয়ে পূৰ্ণ কাম 36 দিনত কৰে। বাকী 5/9 কাম দুয়ো দলে 20/3 দিনত কৰাত মিলি পূৰ্ণ কাম 12 দিনত কৰিব। গতিকে 30 ল'ৰাৰ এদিনৰ কাম = 1/12 − 1/36 = 1/18, অৰ্থাৎ 18 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002491",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A alone can complete a work in 20 days. B takes 20% more time than A to do the same work. B started the work and worked alone for two days, and then A became his partner until the completion of the work. In how many days was the work finished?",
+      "as": "A-এ অকলে এটা কাম 20 দিনত কৰে। B-এ সেই কাম কৰিবলৈ A-তকৈ 20% বেছি সময় লয়। B-এ অকলে দুদিন কাম কৰাৰ পিছত A-ও সহযোগী হ'ল। কামটো কিমান দিনত সমাপ্ত হ'ল?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "12",
+        "10",
+        "14"
+      ],
+      "as": [
+        "8",
+        "12",
+        "10",
+        "14"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Time taken by B = 20 × 1.20 = 24 days. In 2 days alone, B completes 2/24 = 1/12 of the work, leaving 11/12. Together, (A + B)'s 1-day work = 1/20 + 1/24 = 11/120, so they finish 11/12 in (11/12) × (120/11) = 10 days. Total time = 2 + 10 = 12 days.",
+      "as": "B-এ লোৱা সময় = 24 দিন। B-ৰ 2 দিনৰ কাম = 1/12, বাকী 11/12 কাম। (A + B)-ৰ এদিনৰ কাম = 1/20 + 1/24 = 11/120 হোৱাত বাকী কাম 10 দিনত শেষ হয়। গতিকে মুঠ সময় = 2 + 10 = 12 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002492",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A alone can complete a work in x days. A worked for 6½ days and after this, B and C together completed the remaining work in 3 days. Working alone, B and C take 0.5x and 8 days respectively to finish the entire work. What is the value of x?",
+      "as": "A-এ অকলে এটা কাম x দিনত কৰে। A-এ 6½ দিন কাম কৰিলে আৰু বাকী কাম B আৰু C-এ 3 দিনত শেষ কৰিলে। অকলে B আৰু C-এ ক্ৰমে 0.5x আৰু 8 দিন লয়। x-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "24",
+        "20",
+        "16"
+      ],
+      "as": [
+        "8",
+        "24",
+        "20",
+        "16"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A's work in 13/2 days = 13/(2x). Remaining work = (2x − 13)/(2x), which (B + C) finish in 3 days. Since B's 1-day work is 2/x and C's is 1/8, 3(2/x + 1/8) = (2x − 13)/(2x). Solving: 6/x + 3/8 = 1 − 13/(2x) gives 25/(2x) = 5/8, so 10x = 200 and x = 20.",
+      "as": "A-এ 13/2 দিনত কৰা কাম = 13/(2x)। বাকী থকা (2x − 13)/(2x) অংশ কাম B আৰু C-এ মিলি 3 দিনত সম্পূৰ্ণ কৰে, অৰ্থাৎ (2x − 13)/(2x) = 3(2/x + 1/8) = 6/x + 3/8। সমীকৰণটো সৰল কৰিলে 25/(2x) = 5/8, গতিকে x = 20 পোৱা যায়।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002493",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Given that A, B, and C together can complete a work in 16 days, B and C together in 32 days, C alone in 80 days, and after A works for 4 days and B works for 12 days, C takes x days to finish the remaining work: P, Q, and R separately complete a work in (x − 28) days, (x − 18) days, and (x − 8) days respectively. All three work alternately (only one person works on a day). Who should start the work so that the work is completed in the minimum possible time?",
+      "as": "দিয়া আছে A, B, C-এ মিলি এটা কাম 16 দিনত, B আৰু C-এ 32 দিনত, C-এ 80 দিনত কৰে, আৰু A-এ 4 দিন তথা B-এ 12 দিন কৰাৰ পিছত C-এ বাকী কাম x দিনত কৰে। এতিয়া P, Q আৰু R-এ পৃথকে ক্ৰমে (x − 28), (x − 18) আৰু (x − 8) দিনত কাম কৰে। পাল পাতি কাম কৰিলে কোনে আৰম্ভ কৰিলে কামটো আটাইতকৈ কম সময়ত শেষ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "P",
+        "Cannot be determined",
+        "Q",
+        "Any of the three"
+      ],
+      "as": [
+        "P",
+        "নিৰ্ণয় কৰিব নোৱাৰি",
+        "Q",
+        "তিনিওজনৰ যিকোনো এজন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From the shared conditions: A = 1/16 − 1/32 = 1/32 (32 days), B = 1/32 − 1/80 = 3/160. Work done by A (4d) and B (12d) = 4/32 + 36/160 = 7/20, leaving 13/20 for C in x = (13/20)×80 = 52 days. Thus P, Q, R take 24, 34, 44 days. To finish in minimum time, the fastest worker (P) should start.",
+      "as": "A = 32 দিন, B = 160/3 দিন আৰু C = 80 দিন; A (4 দিন) আৰু B (12 দিন)-ৰ পিছত বাকী 13/20 কাম C-এ x = 52 দিনত কৰে। গতিকে P = 24, Q = 34, R = 44 দিন। আটাইতকৈ বেগী কৰ্মী P-এ আৰম্ভ কৰিলে কম সময়ত শেষ হ'ব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002494",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Given x = 52 (from the shared conditions: A, B, and C finish a work in 16 days, B and C in 32 days, C in 80 days; A works 4 days, B works 12 days, and C finishes the rest in x days): Tap A can fill an empty tank in (x − 44) days. Tap B can fill the same tank in (x − 42) days. If both taps are opened together, what fraction of the tank was filled by Tap A when the tank gets filled?",
+      "as": "প্ৰদত্ত তথ্যৰ পৰা x = 52 পাওঁ: নল A-এ এটা খালী টেংকি (x − 44) দিনত ভৰাব পাৰে আৰু নল B-এ (x − 42) দিনত ভৰাব পাৰে। যদি দুয়োটা নল একেলগে খোলা হয়, তেন্তে টেংকিটো ভৰোতে নল A-ৰ দ্বাৰা কিমান অংশ ভৰা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2/5",
+        "2/3",
+        "1/5",
+        "5/9"
+      ],
+      "as": [
+        "2/5",
+        "2/3",
+        "1/5",
+        "5/9"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "With x = 52, Tap A fills the tank in 52 − 44 = 8 days, and Tap B fills it in 52 − 42 = 10 days. When opened together, their work ratio A : B is inversely proportional to their times = 10 : 8 = 5 : 4. Therefore, Tap A fills 5 / (5 + 4) = 5/9 of the tank.",
+      "as": "x = 52 হোৱাত নল A-এ 52 − 44 = 8 দিনত আৰু নল B-এ 52 − 42 = 10 দিনত টেংকি ভৰায়। দুয়োটা একেলগে খুলিলে কামৰ অনুপাত A : B = 10 : 8 = 5 : 4। গতিকে নল A-ৰ অংশ = 5 / 9।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002495",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A alone can complete a work in 10 days. A and B worked together for 3 days, after which B was replaced by C. C was 50% more efficient than A. After A and C worked for 3 days, 13% of the work was incomplete. In approximately how many days can B alone finish the work?",
+      "as": "A-এ অকলে এটা কাম 10 দিনত কৰিব পাৰে। A আৰু B-এ 3 দিন কাম কৰাৰ পিছত B-ৰ ঠাইত C আহিল। C, A-তকৈ 50% অধিক দক্ষ (কিতাপৰ সমাধান মতে 15 দিন)। A আৰু C-এ 3 দিন কাম কৰাৰ পিছত 13% কাম বাকী থাকিল। B-এ অকলে প্ৰায় কিমান দিনত শেষ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "64",
+        "12",
+        "20",
+        "43"
+      ],
+      "as": [
+        "64",
+        "12",
+        "20",
+        "43"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the solution's value of C = (150/100) × 10 = 15 days for C alone: A works for 6 days (6/10), B works for 3 days (3/x), and C works for 3 days (3/15), totaling 87/100 of the work. Thus 3/x = 87/100 − 6/10 − 3/15 = 21/300, giving x = 300/7 ≈ 43 days.",
+      "as": "কিতাপৰ সমাধান অনুসৰি C-এ অকলে কামটো 15 দিনত কৰে। A-এ 6 দিন, B-এ 3 দিন আৰু C-এ 3 দিন কাম কৰি মুঠ 87/100 অংশ কাম কৰাত 6/10 + 3/x + 3/15 = 87/100 হয়, যাৰ পৰা 3/x = 21/300 অৰ্থাৎ x = 300/7 ≈ 43 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002496",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A can complete a work in 20 days, whereas B is 25% more efficient than A. B worked for 6 days and left the work. The remaining work was completed by C in 15 days. In how many days will C alone complete the entire work?",
+      "as": "A-এ এটা কাম 20 দিনত কৰিব পাৰে, আনহাতে B, A-তকৈ 25% অধিক দক্ষ। B-এ 6 দিন কাম কৰি এৰি দিলে। বাকী কাম C-এ 15 দিনত সম্পূৰ্ণ কৰিলে। C-এ অকলে সম্পূৰ্ণ কাম কিমান দিনত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "27 days",
+        "21 days",
+        "18 days",
+        "24 days"
+      ],
+      "as": [
+        "27 দিন",
+        "21 দিন",
+        "18 দিন",
+        "24 দিন"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since B is 25% more efficient than A (20 days), B takes (100/125) × 20 = 16 days. In 6 days, B completes 6/16 = 3/8 of the work, leaving 1 − 3/8 = 5/8. Since C completes 5/8 of the work in 15 days, C alone completes the full work in 15 × (8/5) = 24 days.",
+      "as": "B, A-তকৈ 25% অধিক দক্ষ হোৱাত B-এ অকলে কামটো কৰিবলৈ লোৱা সময় = (100/125) × 20 = 16 দিন। 6 দিনত B-এ 6/16 = 3/8 অংশ কাম কৰে। বাকী 5/8 অংশ কাম C-এ 15 দিনত কৰাত C-এ পূৰ্ণ কাম (15 × 8)/5 = 24 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002497",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A can do a work in 24 days. B is 20% more efficient than A. C is 25% more efficient than B. In how many days will B and C together complete the same work?",
+      "as": "A-এ এটা কাম 24 দিনত কৰিব পাৰে। B, A-তকৈ 20% অধিক দক্ষ আৰু C, B-তকৈ 25% অধিক দক্ষ। B আৰু C-এ মিলি সেই কাম কিমান দিনত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "8 8/9",
+        "9 1/3",
+        "8 5/8",
+        "10 2/9"
+      ],
+      "as": [
+        "8 8/9",
+        "9 1/3",
+        "8 5/8",
+        "10 2/9"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since B is 20% more efficient than A (24 days), B takes 24 × (100/120) = 20 days. Since C is 25% more efficient than B, C takes 20 × (100/125) = 16 days. Together, (B + C)'s 1-day work = 1/20 + 1/16 = 9/80, so they finish in 80/9 = 8 8/9 days.",
+      "as": "B-এ লোৱা সময় = 24 × (100/120) = 20 দিন আৰু C-এ লোৱা সময় = 20 × (100/125) = 16 দিন। দুয়ো মিলি এদিনত 1/20 + 1/16 = 9/80 কাম কৰে, গতিকে 80/9 = 8 8/9 দিনত শেষ হ'ব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002498",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "To complete a work, the ratio of efficiencies of A and B is 3 : 4 respectively. Both started the work together, but A left the work after 2 days. A third person C, together with B, finished the remaining work in 6 days. If A and B together can complete the same work in 8 days, how much time will C alone take to do that work?",
+      "as": "A আৰু B-ৰ দক্ষতাৰ অনুপাত 3 : 4। দুয়ো 2 দিন কাম কৰাৰ পিছত A আঁতৰি যায়। C-এ B-ৰ সৈতে বাকী কাম 6 দিনত শেষ কৰে। যদি A আৰু B-এ মিলি কামটো 8 দিনত কৰে, তেন্তে C-এ অকলে কিমান সময়ত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "27/4 days",
+        "56/3 days",
+        "41/3 days",
+        "28/3 days"
+      ],
+      "as": [
+        "27/4 দিন",
+        "56/3 দিন",
+        "41/3 দিন",
+        "28/3 দিন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Efficiency ratio A : B = 3 : 4, so time ratio = 4 : 3 (4x and 3x). Since 1/(4x) + 1/(3x) = 1/8, x = 14/3, so B takes 3x = 14 days. In 2 days, (A + B) do 2/8 = 1/4, leaving 3/4. Since (B + C) do 3/4 in 6 days: 6/14 + 6/C = 3/4, giving 6/C = 9/28, so C = 56/3 days.",
+      "as": "B-এ লোৱা সময় = 14 দিন। 2 দিনত (A + B)-এ 1/4 কাম কৰাত বাকী 3/4 কাম B আৰু C-এ 6 দিনত কৰে: 6/14 + 6/C = 3/4, গতিকে 6/C = 9/28 অৰ্থাৎ C = 56/3 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002499",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A can do a work in 3 hours. B and C together can do it in 4 hours, while A and C together can do it in 2 hours. How long will B take to do it alone?",
+      "as": "A-এ এটা কাম 3 ঘণ্টাত কৰিব পাৰে। B আৰু C-এ মিলি ইয়াক 4 ঘণ্টাত কৰিব পাৰে, আনহাতে A আৰু C-এ মিলি 2 ঘণ্টাত কৰিব পাৰে। B-ক অকলে ইয়াক কৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "8 hours",
+        "10 hours",
+        "12 hours",
+        "14 hours"
+      ],
+      "as": [
+        "8 ঘণ্টা",
+        "10 ঘণ্টা",
+        "12 ঘণ্টা",
+        "14 ঘণ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A's 1-hour work = 1/3, (B + C)'s 1-hour work = 1/4, and (A + C)'s 1-hour work = 1/2. Subtracting A from (A + C) gives C's 1-hour work = 1/2 − 1/3 = 1/6. Subtracting C from (B + C) gives B's 1-hour work = 1/4 − 1/6 = 1/12, so B alone takes 12 hours.",
+      "as": "(A + C)-এ 2 ঘণ্টাত আৰু A-এ অকলে 3 ঘণ্টাত কাম কৰে, গতিকে C-ৰ এঘণ্টাৰ কাম = 1/2 − 1/3 = 1/6 অংশ। আকৌ (B + C)-ৰ এঘণ্টাৰ কাম = 1/4, সেয়েহে B-ৰ এঘণ্টাৰ কাম = 1/4 − 1/6 = 1/12। গতিকে B-ক 12 ঘণ্টা লাগিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002500",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A can do a work in 10 days, B in 15 days. If they work together for 5 days, what will be the fraction of work left?",
+      "as": "A-এ 10 দিনত এটা কাম কৰিব পাৰে, B-এ 15 দিনত। যদি তেওঁলোকে 5 দিনৰ বাবে একেলগে কাম কৰে, তেন্তে বাকী থকা কামৰ অংশ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/6",
+        "3/4",
+        "5/6",
+        "2/3"
+      ],
+      "as": [
+        "1/6",
+        "3/4",
+        "5/6",
+        "2/3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A's 1-day work is 1/10 and B's 1-day work is 1/15. The total work completed by A and B together in 5 days is 5/10 + 5/15 = 1/2 + 1/3 = 5/6. Therefore, the fraction of work remaining is 1 − 5/6 = 1/6.",
+      "as": "A-ৰ এদিনৰ কাম = 1/10 অংশ আৰু B-ৰ এদিনৰ কাম = 1/15 অংশ। দুয়োজনে মিলি 5 দিনত কৰা মুঠ কাম = 5/10 + 5/15 = 1/2 + 1/3 = 5/6 অংশ। গতিকে বাকী থকা কামৰ অংশ = 1 − 5/6 = 1/6 অংশ।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002501",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 10 men can do a work in 10 days, what fraction of that work can one man do in 1 day?",
+      "as": "যদি 10 জন মানুহে এটা কাম 10 দিনত কৰিব পাৰে, তেন্তে সেই কামৰ কিমান অংশ এজন মানুহে 1 দিনত কৰিব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "1/20",
+        "1/100",
+        "1/10",
+        "1/2"
+      ],
+      "as": [
+        "1/20",
+        "1/100",
+        "1/10",
+        "1/2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 10 men complete the entire work in 10 days, 1 man alone will take 10 × 10 = 100 days to complete the work. Therefore, in 1 day, 1 man completes 1/100 of the work.",
+      "as": "10 জন মানুহে 10 দিনত এটা কাম সম্পূৰ্ণ কৰিব পাৰিলে, এজন মানুহে অকলে সেই কামটো সম্পূৰ্ণ কৰিবলৈ 10 × 10 = 100 দিন সময় ল'ব। গতিকে এজন মানুহে এদিনত মুঠ কামৰ 1/100 অংশ সম্পূৰ্ণ কৰিব পাৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002502",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A can complete 33 1/3% of a work in 5 days and B can complete 40% of the same work in 10 days. They work together for 5 days and then B leaves the work. In how much time will A alone complete the remaining work?",
+      "as": "A-এ এটা কামৰ 33 1/3% অংশ 5 দিনত আৰু B-এ সেই কামৰ 40% অংশ 10 দিনত সম্পূৰ্ণ কৰিব পাৰে। তেওঁলোকে 5 দিন একেলগে কাম কৰিলে আৰু তাৰ পিছত B-এ কাম এৰি দিলে। A-এ অকলে বাকী কাম কিমান সময়ত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "5 days",
+        "5½ days",
+        "7 days",
+        "7½ days"
+      ],
+      "as": [
+        "5 দিন",
+        "5½ দিন",
+        "7 দিন",
+        "7½ দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A does 1/3 of the work in 5 days, so A takes 15 days for full work. B does 40% (= 2/5) in 10 days, so B takes 25 days for full work. In 5 days together, they do 5(1/15 + 1/25) = 8/15, leaving 7/15. A finishes 7/15 in 15 × (7/15) = 7 days.",
+      "as": "A-এ পূৰ্ণ কাম 15 দিনত আৰু B-এ পূৰ্ণ কাম 25 দিনত কৰে। 5 দিনত দুয়োজনে মিলি 5(1/15 + 1/25) = 8/15 অংশ কাম সম্পূৰ্ণ কৰে। বাকী থকা 7/15 অংশ কাম A-এ অকলে 15 × (7/15) = 7 দিনত সম্পূৰ্ণ কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002503",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A can complete a certain work in 12 days. B is 60% more efficient than A. How much time will B take to complete the same work?",
+      "as": "A-এ 12 দিনত এটা নিৰ্দিষ্ট কাম কৰিব পাৰে। B, A-তকৈ 60% অধিক দক্ষ। B-ক সেই একে কাম সম্পূৰ্ণ কৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "8 days",
+        "7½ days",
+        "7 days",
+        "10 days"
+      ],
+      "as": [
+        "8 দিন",
+        "7½ দিন",
+        "7 দিন",
+        "10 দিন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since B is 60% more efficient than A, the ratio of B's efficiency to A's efficiency is 160 : 100 = 8 : 5. Because time is inversely proportional to efficiency, B takes 12 × (100 / 160) = 12 × (5 / 8) = 15/2 = 7½ days.",
+      "as": "B, A-তকৈ 60% অধিক দক্ষ হোৱাত A-ৰ তুলনাত B-ৰ কৰ্মদক্ষতা 160/100 গুণ। যিহেতু সময় কৰ্মদক্ষতাৰ ব্যস্তানুপাতিক, সেয়েহে A-এ 12 দিনত কৰা কামটো সম্পূৰ্ণ কৰিবলৈ B-ক লগা সময় = 12 × (100 / 160) = 15/2 = 7½ দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002504",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A can complete a work in 8 days, B can complete the same work in 10 days, and C can complete the same work in 12 days. In how many days can all three together complete that work?",
+      "as": "A-এ এটা কাম 8 দিনত, B-এ সেই কাম 10 দিনত আৰু C-এ সেই কাম 12 দিনত সম্পূৰ্ণ কৰিব পাৰে। তিনিওজনে মিলি একে কাম কিমান দিনত সম্পূৰ্ণ কৰিব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "3 3/37",
+        "3 5/37",
+        "3 9/27",
+        "3 9/37"
+      ],
+      "as": [
+        "3 3/37",
+        "3 5/37",
+        "3 9/27",
+        "3 9/37"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "(A + B + C)'s combined 1-day work = 1/8 + 1/10 + 1/12 = (15 + 12 + 10) / 120 = 37 / 120. Therefore, all three together will complete the entire work in 120 / 37 = 3 9/37 days.",
+      "as": "A, B আৰু C-ৰ অকলে এদিনৰ কাম ক্ৰমে 1/8, 1/10 আৰু 1/12 অংশ। গতিকে (A + B + C)-ৰ একেলগে এদিনৰ মুঠ কাম = 1/8 + 1/10 + 1/12 = (15 + 12 + 10)/120 = 37/120। সেয়েহে তিনিওজনে মিলি কামটো 120/37 = 3 9/37 দিনত সম্পূৰ্ণ কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002505",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A, B, and C can do a work in 12, 15, and 30 days respectively. If they work together, find the ratio in which the amount is to be distributed?",
+      "as": "A, B আৰু C-এ ক্ৰমে 12, 15 আৰু 30 দিনত এটা কাম কৰিব পাৰে। যদি তেওঁলোকে একেলগে কাম কৰে, তেন্তে ধনৰাশি কি অনুপাতত বিতৰণ কৰা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4 : 5 : 2",
+        "5 : 4 : 2",
+        "2 : 5 : 4",
+        "2 : 4 : 5"
+      ],
+      "as": [
+        "4 : 5 : 2",
+        "5 : 4 : 2",
+        "2 : 5 : 4",
+        "2 : 4 : 5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "When they work together for the same duration, wages are distributed in the ratio of their efficiencies (1-day work): 1/12 : 1/15 : 1/30. Multiplying all terms by 60 gives the ratio 5 : 4 : 2.",
+      "as": "সমান সময় ধৰি কাম কৰিলে মজুৰি তেওঁলোকৰ কৰ্মদক্ষতাৰ অনুপাতত ভাগ হয়। ইয়াত এদিনৰ কামৰ অনুপাত হ'ল 1/12 : 1/15 : 1/30। প্ৰতিটো পদক ল.সা.গু. 60-এৰে পূৰণ কৰিলে অনুপাত 5 : 4 : 2 পোৱা যায়।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002506",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of efficiencies of A, B, and C is 4 : 5 : 3. Working together, all three complete that work in 25 days. In how many days will A and C together complete 35% of the work?",
+      "as": "A, B আৰু C-ৰ দক্ষতাৰ অনুপাত 4 : 5 : 3। একেলগে কাম কৰি তিনিওজনে সেই কাম 25 দিনত সম্পূৰ্ণ কৰে। A আৰু C-এ মিলি কামৰ 35% কিমান দিনত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "18 days",
+        "15 days",
+        "12 days",
+        "10 days"
+      ],
+      "as": [
+        "18 দিন",
+        "15 দিন",
+        "12 দিন",
+        "10 দিন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let daily efficiencies of A, B, and C be 4, 5, and 3 units (total 12 units/day). Total work = 12 × 25 = 300 units. 35% of the work = 0.35 × 300 = 105 units. Together, A and C do 4 + 3 = 7 units/day, so they take 105 / 7 = 15 days.",
+      "as": "মুঠ কাম = (4 + 5 + 3) × 25 = 300 একক। 35% কাম = 105 একক। A আৰু C-ৰ দৈনিক কাম = 4 + 3 = 7 একক হোৱাত 105 / 7 = 15 দিন লাগিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002507",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of efficiencies of A, B, and C to do a work is 7 : 5 : 6. Working together, they can complete that work in 35 days. B and C worked together for 21 days. How much time will A take to complete the remaining work alone?",
+      "as": "A, B আৰু C-ৰ দক্ষতাৰ অনুপাত 7 : 5 : 6। একেলগে কাম কৰি 35 দিনত কামটো সম্পূৰ্ণ কৰে। B আৰু C-এ মিলি 21 দিন কাম কৰিলে, বাকী কাম A-এ অকলে কিমান দিনত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "57 days",
+        "60 days",
+        "54 days",
+        "50 days"
+      ],
+      "as": [
+        "57 দিন",
+        "60 দিন",
+        "54 দিন",
+        "50 দিন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let daily efficiencies of A, B, and C be 7, 5, and 6 units (total 18 units/day). Total work = 18 × 35 = 630 units. In 21 days, B and C do 21 × (5 + 6) = 231 units. Remaining work = 630 − 231 = 399 units, which A completes in 399 / 7 = 57 days.",
+      "as": "মুঠ কাম = (7 + 5 + 6) × 35 = 630 একক। B আৰু C-এ 21 দিনত 21 × 11 = 231 একক কৰে। বাকী 399 একক কাম A-এ 399 / 7 = 57 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002508",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "3 men, 4 women, and 6 children can complete a work in 7 days. A woman does double the work of a man, and a child does half the work of a man. How many women alone can do this work in 7 days?",
+      "as": "3 জন পুৰুষ, 4 গৰাকী মহিলা আৰু 6 টা শিশুৱে এটা কাম 7 দিনত কৰিব পাৰে। এগৰাকী মহিলাই পুৰুষতকৈ দুগুণ আৰু শিশুৱে পুৰুষৰ আধা কাম কৰে। কিমানগৰাকী মহিলাই অকলে এই কাম 7 দিনত কৰিব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "7",
+        "6",
+        "8"
+      ],
+      "as": [
+        "9",
+        "7",
+        "6",
+        "8"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Given 1 woman = 2 men (so 1 man = 1/2 woman) and 1 child = 1/2 man = 1/4 woman. Thus, 3 men + 4 women + 6 children = 3(1/2) + 4 + 6(1/4) = 1.5 + 4 + 1.5 = 7 women. Therefore, 7 women alone can finish the work in 7 days.",
+      "as": "এজন পুৰুষৰ কাম = W/2 আৰু এটা শিশুৰ কাম = W/4 হোৱাত 3M + 4W + 6C = 3W/2 + 4W + 6W/4 = 28W/4 = 7W। অৰ্থাৎ 7 গৰাকী মহিলাই 7 দিনত কামটো শেষ কৰিব পাৰিব, গতিকে 7 গৰাকী মহিলাৰ প্ৰয়োজন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002509",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A alone can do a work in 20 days, whereas B alone can do the same work in 25 days. They jointly started the work. After a few days, C also joined them and thus all of them together completed the entire work in 10 days. A total of ₹700 was paid to all of them. What is C's share?",
+      "as": "A-এ এটা কাম 20 দিনত আৰু B-এ 25 দিনত কৰিব পাৰে। দুয়ো মিলি কাম আৰম্ভ কৰাৰ কিছুদিন পিছত C-ও যোগ দিলে আৰু 10 দিনত কাম শেষ হ'ল। মুঠ ₹700 পালে C-ৰ অংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "70",
+        "75",
+        "55",
+        "65"
+      ],
+      "as": [
+        "70",
+        "75",
+        "55",
+        "65"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In 10 days, A completes 10/20 = 1/2 of the work and B completes 10/25 = 2/5 of the work. Thus, the fraction of work done by C = 1 − (1/2 + 2/5) = 1 − 9/10 = 1/10. Therefore, C's share = (1/10) × 700 = ₹70.",
+      "as": "10 দিনত A-এ 10/20 = 1/2 অংশ আৰু B-এ 10/25 = 2/5 অংশ কাম সম্পূৰ্ণ কৰে। গতিকে C-এ 10 দিনত কৰা কাম = 1 − 1/2 − 2/5 = 1/10 অংশ। সেয়েহে মুঠ ₹700 মজুৰিত C-ৰ অংশ = (1/10) × 700 = ₹70।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002510",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A's efficiency is thrice that of B, and B's efficiency is twice that of C. If B alone can complete the work in 15 days, in how many days will A and C together complete this work?",
+      "as": "A-ৰ দক্ষতা B-ৰ তিনিগুণ আৰু B-ৰ দক্ষতা C-ৰ দুগুণ। যদি B-এ অকলে কামটো 15 দিনত সম্পূৰ্ণ কৰিব পাৰে, তেন্তে A আৰু C-এ মিলি এই কাম কিমান দিনত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "4 1/3",
+        "6 1/2",
+        "4 2/7",
+        "7 4/5"
+      ],
+      "as": [
+        "4 1/3",
+        "6 1/2",
+        "4 2/7",
+        "7 4/5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since A is 3 times as efficient as B (15 days), A takes 15 / 3 = 5 days. Since B is 2 times as efficient as C, C takes 15 × 2 = 30 days. Together, (A + C)'s 1-day work = 1/5 + 1/30 = 7/30, so they take 30/7 = 4 2/7 days.",
+      "as": "A-এ পূৰ্ণ কাম 15/3 = 5 দিনত আৰু C-এ পূৰ্ণ কাম 15 × 2 = 30 দিনত সম্পূৰ্ণ কৰে। গতিকে A আৰু C-এ একেলগে কাম কৰিলে পূৰ্ণ কাম (30 × 5) / (30 + 5) = 150/35 = 30/7 = 4 2/7 দিনত সম্পূৰ্ণ হ'ব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002511",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A can do a work in 12 days and B can do the same work in 18 days. After working together for 5 days, how much work will be left?",
+      "as": "A-এ এটা কাম 12 দিনত আৰু B-এ সেই কাম 18 দিনত কৰিব পাৰে। 5 দিন একেলগে কাম কৰাৰ পিছত কিমান কাম বাকী থাকিব?"
+    },
+    "options": {
+      "en": [
+        "5/12",
+        "7/25",
+        "5/13",
+        "11/36"
+      ],
+      "as": [
+        "5/12",
+        "7/25",
+        "5/13",
+        "11/36"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In 5 days, A completes 5/12 of the work and B completes 5/18 of the work. Total work completed = 5/12 + 5/18 = (15 + 10)/36 = 25/36. Remaining work = 1 − 25/36 = 11/36.",
+      "as": "A-ৰ এদিনৰ কাম = 1/12 আৰু B-ৰ এদিনৰ কাম = 1/18। দুয়োজনে মিলি 5 দিনত কৰা মুঠ কাম = 5/12 + 5/18 = (15 + 10)/36 = 25/36 অংশ। গতিকে বাকী থকা কামৰ অংশ = 1 − 25/36 = 11/36 অংশ।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002512",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The efficiencies of A, B, and C are in the ratio 2 : 5 : 7. Working together, they complete a work in 10 days. In how many days will A alone complete 30% of that work?",
+      "as": "A, B আৰু C-ৰ কৰ্মদক্ষতা 2 : 5 : 7 অনুপাতত আছে। একেলগে কাম কৰি 10 দিনত কামটো সম্পূৰ্ণ কৰে। A-এ অকলে সেই কামৰ 30% কিমান দিনত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "30",
+        "28",
+        "20",
+        "21"
+      ],
+      "as": [
+        "30",
+        "28",
+        "20",
+        "21"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let daily efficiencies of A, B, and C be 2, 5, and 7 units (total 14 units/day). Total work = 14 × 10 = 140 units. 30% of the work = 0.30 × 140 = 42 units. Since A does 2 units per day, A takes 42 / 2 = 21 days.",
+      "as": "মুঠ দক্ষতা = 2 + 5 + 7 = 14 একক, গতিকে মুঠ কাম = 14 × 10 = 140 একক। 30% কাম = 42 একক, যিটো A-এ 42 / 2 = 21 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002513",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "18 persons working 8 hours a day can complete 3 units of a work in 10 days. How many persons will be required to complete 5 units of the same work in 16 days working 6 hours a day?",
+      "as": "18 জন ব্যক্তিয়ে প্ৰতিদিনে 8 ঘণ্টা কাম কৰি 10 দিনত এটা কামৰ 3 একক সম্পূৰ্ণ কৰিব পাৰে। সেই কামৰ 5 একক 16 দিনত দৈনিক 6 ঘণ্টাকৈ কাম কৰি সম্পূৰ্ণ কৰিবলৈ কিমানজন ব্যক্তিৰ প্ৰয়োজন হ'ব?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "9",
+        "15",
+        "25"
+      ],
+      "as": [
+        "20",
+        "9",
+        "15",
+        "25"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using (M1 × D1 × H1) / W1 = (M2 × D2 × H2) / W2: (18 × 10 × 8) / 3 = (M2 × 16 × 6) / 5. Simplifying gives 480 = (96 × M2) / 5, so M2 = (480 × 5) / 96 = 25 persons.",
+      "as": "সূত্ৰ (M1 × D1 × H1)/W1 = (M2 × D2 × H2)/W2 অনুসৰি (18 × 10 × 8)/3 = (M2 × 16 × 6)/5, যাৰ পৰা M2 = (18 × 10 × 8 × 5)/(3 × 16 × 6) = 25 জন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002514",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A, B, and C working alone can complete a work in 50, 75, and 20 days respectively. All of them work together for four days and then C leaves the work. In how many days will A and B complete the remaining work?",
+      "as": "A, B আৰু C-এ অকলে ক্ৰমে 50, 75 আৰু 20 দিনত এটা কাম কৰে। চাৰিওজনে চাৰিদিন একেলগে কাম কৰাৰ পিছত C-এ কাম এৰি দিয়ে। বাকী কাম A আৰু B-এ কিমান দিনত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "30",
+        "18",
+        "24"
+      ],
+      "as": [
+        "20",
+        "30",
+        "18",
+        "24"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using LCM(50, 75, 20) = 300 units: A = 6, B = 4, C = 15 units/day (total 25 units/day). In 4 days, they complete 4 × 25 = 100 units, leaving 200 units. A and B together do 6 + 4 = 10 units/day, so they finish in 200 / 10 = 20 days.",
+      "as": "ধৰা হ'ল মুঠ কাম = 300 একক, গতিকে A=6, B=4, C=15 একক/দিন। প্ৰথম 4 দিনত তিনিওজনে মিলি 4 × 25 = 100 একক কাম কৰাত বাকী 200 একক কাম A আৰু B-এ 200 / (6 + 4) = 20 দিনত সম্পূৰ্ণ কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002515",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "9 men and 12 women can complete a work in 4 days, whereas 3 men and 6 women can complete it in 10 days. In how many days will 15 women complete the same work?",
+      "as": "9 জন পুৰুষ আৰু 12 গৰাকী মহিলাই এটা কাম 4 দিনত সম্পূৰ্ণ কৰিব পাৰে, আনহাতে 3 জন পুৰুষ আৰু 6 গৰাকী মহিলাই 10 দিনত কৰে। 15 গৰাকী মহিলাই সেই কাম কিমান দিনত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "9",
+        "8",
+        "12"
+      ],
+      "as": [
+        "10",
+        "9",
+        "8",
+        "12"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Equating total work: (9M + 12W) × 4 = (3M + 6W) × 10, which gives 36M + 48W = 30M + 60W, so 6M = 12W, or 1M = 2W. Thus, 9M + 12W = 18W + 12W = 30 women, who finish in 4 days. Therefore, 15 women take (30 × 4) / 15 = 8 days.",
+      "as": "(9M + 12W)×4 = (3M + 6W)×10 সমীকৰণটো সমাধান কৰিলে 36M + 48W = 30M + 60W, অৰ্থাৎ 1M = 2W। এতেকে 9M + 12W = 30 গৰাকী মহিলাই 4 দিনত কামটো কৰে। গতিকে 15 গৰাকী মহিলাই (30 × 4)/15 = 8 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002516",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A alone can do a work in 12 days, and B alone can do it in 16 days. They undertook to do the work for ₹350. How much will B get?",
+      "as": "A-এ অকলে 12 দিনত আৰু B-এ অকলে 16 দিনত এটা কাম কৰিব পাৰে। তেওঁলোকে ₹350-ত কামটো কৰাৰ দায়িত্ব ল'লে। B-এ কিমান পাব?"
+    },
+    "options": {
+      "en": [
+        "₹150",
+        "₹130",
+        "₹125",
+        "₹155"
+      ],
+      "as": [
+        "₹150",
+        "₹130",
+        "₹125",
+        "₹155"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "When A and B work together, wages are divided in the ratio of their efficiencies: (1/12) : (1/16) = 4 : 3 (sum = 7). Therefore, B's share out of ₹350 = (3 / 7) × 350 = ₹150.",
+      "as": "যিহেতু A আৰু B-এ একেলগে কাম কৰিছে, মজুৰি তেওঁলোকৰ কৰ্মদক্ষতাৰ অনুপাতত ভাগ হ'ব: 1/12 : 1/16 = 4 : 3 (মুঠ অনুপাত = 7)। গতিকে ₹350 মুঠ মজুৰিৰ পৰা B-ৰ অংশ হ'ব = (3 / 7) × 350 = ₹150।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002517",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Rama and Hari together can complete a work in 15 days. Rama works twice as fast as Hari, then in how many days can Hari alone complete this work?",
+      "as": "ৰামা আৰু হৰিয়ে মিলি এটা কাম 15 দিনত সম্পূৰ্ণ কৰিব পাৰে। ৰামাই হৰিতকৈ দুগুণ বেগেৰে কাম কৰে, তেন্তে হৰিয়ে অকলে এই কাম কিমান দিনত সম্পূৰ্ণ কৰিব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "45 days",
+        "30 days",
+        "20 days",
+        "25 days"
+      ],
+      "as": [
+        "45 দিন",
+        "30 দিন",
+        "20 দিন",
+        "25 দিন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let Rama take x days, so Hari (half as fast) takes 2x days. Together in 1 day: 1/x + 1/(2x) = 1/15, which gives 3/(2x) = 1/15, so 2x = 45 days. Thus, Hari alone takes 45 days.",
+      "as": "ধৰা হ'ল ৰামাই অকলে x দিনত আৰু হৰিয়ে অকলে 2x দিনত কামটো সম্পূৰ্ণ কৰে। দুয়োজনে মিলি এদিনত 1/x + 1/(2x) = 1/15 অংশ কাম কৰে, অৰ্থাৎ 3/(2x) = 1/15। গতিকে হৰিয়ে অকলে 2x = 45 দিনত কামটো সম্পূৰ্ণ কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002518",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Raju and Vinod are working on an assignment. Raju takes 8 hours to type 32 pages on a computer, while Vinod takes 6 hours to type 44 pages. How much time will they take working together to type an assignment of 102 pages on two separate computers?",
+      "as": "ৰাজু আৰু বিনোদে এটা এছাইনমেণ্টত কাম কৰি আছে। ৰাজুৱে কম্পিউটাৰত 32 পৃষ্ঠা টাইপ কৰিবলৈ 8 ঘণ্টা লয়, আনহাতে বিনোদে 44 পৃষ্ঠা টাইপ কৰিবলৈ 6 ঘণ্টা লয়। দুয়ো মিলি 102 পৃষ্ঠা টাইপ কৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "14 hours",
+        "10 hours",
+        "9 hours",
+        "12 hours"
+      ],
+      "as": [
+        "14 ঘণ্টা",
+        "10 ঘণ্টা",
+        "9 ঘণ্টা",
+        "12 ঘণ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Raju's typing speed = 32 / 8 = 4 pages/hour. Vinod's typing speed = 44 / 6 = 22/3 pages/hour. Together, their combined speed = 4 + 22/3 = 34/3 pages/hour. Time to type 102 pages = 102 / (34/3) = (102 × 3) / 34 = 9 hours.",
+      "as": "ৰাজুৰ টাইপিঙৰ গতি = 32/8 = 4 পৃষ্ঠা/ঘণ্টা আৰু বিনোদৰ গতি = 44/6 = 22/3 পৃষ্ঠা/ঘণ্টা। একেলগে কাম কৰিলে দুয়োৰে মুঠ গতি = 4 + 22/3 = 34/3 পৃষ্ঠা/ঘণ্টা। গতিকে 102 পৃষ্ঠা টাইপ কৰিবলৈ 102 × (3/34) = 9 ঘণ্টা লাগিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002519",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A can do a certain work in the same time in which B and C together can do it. If A and B together can do it in 8 days and C alone can do it in 40 days, in how many days can B alone do it?",
+      "as": "B আৰু C-এ মিলি যিমান সময়ত এটা কাম কৰে, A-এ অকলে সিমান সময়তে কৰিব পাৰে। যদি A আৰু B-এ মিলি 8 দিনত আৰু C-এ 40 দিনত কৰে, তেন্তে B-এ অকলে কিমান দিনত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "20 days",
+        "30 days",
+        "15 days",
+        "25 days"
+      ],
+      "as": [
+        "20 দিন",
+        "30 দিন",
+        "15 দিন",
+        "25 দিন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Given 1/A = 1/B + 1/C = 1/B + 1/40, so 1/A − 1/B = 1/40. Also, 1/A + 1/B = 1/8. Adding both equations gives 2/A = 1/8 + 1/40 = 6/40 = 3/20, so 1/A = 3/40. Then 1/B = 1/8 − 3/40 = 2/40 = 1/20, so B alone takes 20 days.",
+      "as": "প্ৰশ্ন অনুসৰি 1/A − 1/B = 1/40 আৰু 1/A + 1/B = 1/8। সমীকৰণ দুটা যোগ কৰিলে 2/A = 6/40 বা 1/A = 3/40। সেয়েহে 1/B = 1/8 − 3/40 = 2/40 = 1/20, গতিকে B-এ অকলে 20 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002520",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A is twice as good a workman as B and together they finish a work in 20 days. In how many days will A alone complete the work?",
+      "as": "এজন কৰ্মী হিচাপে A, B-তকৈ দুগুণ ভাল আৰু দুয়ো মিলি 20 দিনত এটা কাম সম্পূৰ্ণ কৰে। A-এ অকলে কিমান দিনত কামটো সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "30 days",
+        "26 days",
+        "25 days",
+        "28 days"
+      ],
+      "as": [
+        "30 দিন",
+        "26 দিন",
+        "25 দিন",
+        "28 দিন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let A take x days, so B (half as good) takes 2x days. Together in 1 day: 1/x + 1/(2x) = 1/20, which gives 3/(2x) = 1/20, so 2x = 60 and x = 30 days. Thus, A alone takes 30 days.",
+      "as": "ধৰা হ'ল A-এ অকলে x দিন আৰু B-এ অকলে 2x দিন সময় লয়। দুয়োজনে মিলি এদিনত 1/x + 1/(2x) = 1/20 অংশ কাম কৰে, অৰ্থাৎ 3/(2x) = 1/20। ইয়াৰ পৰা 2x = 60, গতিকে A-এ লোৱা সময় x = 30 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002521",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 15 workers can earn ₹1800 in 10 days, what will be the earning (in ₹) of 5 workers in 8 days?",
+      "as": "যদি 15 জন শ্ৰমিকে 10 দিনত ₹1800 উপাৰ্জন কৰিব পাৰে, তেন্তে 8 দিনত 5 জন শ্ৰমিকৰ উপাৰ্জন (₹-ত) কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹540",
+        "₹480",
+        "₹400",
+        "₹360"
+      ],
+      "as": [
+        "₹540",
+        "₹480",
+        "₹400",
+        "₹360"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total earnings of 15 workers in 10 days = ₹1800, so the earning of 1 worker in 1 day = 1800 / (15 × 10) = ₹12. Therefore, the total earning of 5 workers working for 8 days = 12 × 5 × 8 = ₹480.",
+      "as": "15 জন শ্ৰমিকে 10 দিনত মুঠ ₹1800 উপাৰ্জন কৰে, গতিকে এজন শ্ৰমিকৰ এদিনৰ উপাৰ্জন = 1800 / (15 × 10) = ₹12। গতিকে 5 জন শ্ৰমিকে 8 দিনত মুঠ উপাৰ্জন কৰিব = 12 × 5 × 8 = ₹480।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002522",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A alone can make a chair in 40 days, while B alone can make that chair in 24 days. If A and B work on alternate days for one day each and A works on the first day, in how many days will the chair be made?",
+      "as": "A-এ অকলে এখন চকী 40 দিনত আৰু B-এ 24 দিনত বনাব পাৰে। যদি A আৰু B-এ পাল পাতি এদিন-এদিনকৈ কাম কৰে আৰু প্ৰথম দিনা A-এ কাম কৰে, তেন্তে চকীখন কিমান দিনত বনোৱা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "32 days",
+        "28 days",
+        "34 days",
+        "30 days"
+      ],
+      "as": [
+        "32 দিন",
+        "28 দিন",
+        "34 দিন",
+        "30 দিন"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Work done in 1st 2 days (A + B) = 1/40 + 1/24 = (3 + 5)/120 = 8/120 = 1/15. Since 1/15 of the work is completed every 2 days, the full chair is made in 15 × 2 = 30 days.",
+      "as": "A-এ প্ৰথম দিনা 1/40 আৰু B-এ দ্বিতীয় দিনা 1/24 অংশ কাম কৰে, গতিকে প্ৰথম 2 দিনত হোৱা কাম = 1/40 + 1/24 = 8/120 = 1/15 অংশ। প্ৰতি 2 দিনত 1/15 কাম হোৱাত পূৰ্ণ কাম শেষ হ'বলৈ 15 × 2 = 30 দিন লাগিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002523",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B can complete a work in 18 hours. After 6 hours, A leaves the work. To complete the remaining work, B takes 36 hours. If A works alone, how many hours will he take to do that work?",
+      "as": "A আৰু B-এ এটা কাম 18 ঘণ্টাত শেষ কৰে। 6 ঘণ্টা পিছত A-এ কাম এৰি দিয়ে। বাকী কাম B-এ 36 ঘণ্টাত শেষ কৰে। যদি A-এ অকলে কাম কৰে, তেন্তে সেই কাম কৰিবলৈ কিমান ঘণ্টা লাগিব?"
+    },
+    "options": {
+      "en": [
+        "54",
+        "45",
+        "21",
+        "27"
+      ],
+      "as": [
+        "54",
+        "45",
+        "21",
+        "27"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In 6 hours, (A + B) complete 6/18 = 1/3 of the work, leaving 2/3. B finishes 2/3 in 36 hours, so B takes 36 × (3/2) = 54 hours alone. Thus, A's 1-hour work = 1/18 − 1/54 = 2/54 = 1/27, so A takes 27 hours.",
+      "as": "6 ঘণ্টাত (A + B)-এ 1/3 কাম কৰে। বাকী 2/3 কাম B-এ 36 ঘণ্টাত কৰাত B-এ অকলে 54 ঘণ্টা লয়। গতিকে A-এ লোৱা সময় = (18 × 54) / (54 − 18) = 27 ঘণ্টা।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002524",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B together can do a work in 40 days, B and C can do it in 36 days, and all three together can do a work in 24 days. In how many days will B alone do this work?",
+      "as": "A আৰু B-এ একেলগে এটা কাম 40 দিনত, B আৰু C-এ 36 দিনত আৰু তিনিওজনে মিলি 24 দিনত কৰে। B-এ অকলে এই কাম কিমান দিনত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "60",
+        "90",
+        "72",
+        "120"
+      ],
+      "as": [
+        "60",
+        "90",
+        "72",
+        "120"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using LCM(40, 36, 24) = 360 units: (A + B) = 9, (B + C) = 10, and (A + B + C) = 15 units/day. Adding (A + B) and (B + C) and subtracting (A + B + C) gives B's efficiency = 9 + 10 − 15 = 4 units/day. Thus, B alone takes 360 / 4 = 90 days.",
+      "as": "মুঠ কাম = 360 একক। (A + B)=9, (B + C)=10 আৰু (A + B + C)=15 একক/দিন। গতিকে B-ৰ দক্ষতা = 9 + 10 − 15 = 4 একক/দিন, সেয়েহে B-এ 360 / 4 = 90 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002525",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Working alone, A can complete a work in 27 hours and B can complete it in 54 hours. Find C's share (in rupees) if A, B, and C get paid ₹4,320 for completing a work together in 12 hours?",
+      "as": "অকলে কাম কৰিলে A-এ 27 ঘণ্টাত আৰু B-এ 54 ঘণ্টাত কাম সম্পূৰ্ণ কৰিব পাৰে। যদি A, B আৰু C-এ মিলি 12 ঘণ্টাত কামটো কৰি ₹4,320 পায়, তেন্তে C-ৰ অংশ (টকাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "1440",
+        "960",
+        "1920",
+        "1280"
+      ],
+      "as": [
+        "1440",
+        "960",
+        "1920",
+        "1280"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using LCM(27, 54, 12) = 108 units: A = 4, B = 2, and (A + B + C) = 9 units/hour. Thus, C's efficiency = 9 − (4 + 2) = 3 units/hour. Therefore, C's share = (3 / 9) × 4320 = ₹1440.",
+      "as": "মুঠ কাম = 108 একক। A=4, B=2 আৰু (A + B + C)=9 একক/ঘণ্টা। গতিকে C-ৰ দক্ষতা = 9 − 6 = 3 একক। সেয়েহে C-ৰ অংশ = (3 / 9) × 4320 = ₹1440।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002526",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "B takes 10 hours more than A to complete a work, if each of them had worked alone. Working together, they can complete that work in 12 hours. How many hours will B take to do 50% of that work?",
+      "as": "অকলে কাম কৰিলে B-ক এটা কাম কৰিবলৈ A-তকৈ 10 ঘণ্টা বেছি সময় লাগে। দুয়ো একেলগে কামটো 12 ঘণ্টাত কৰিব পাৰে। B-ক সেই কামৰ 50% কৰিবলৈ কিমান ঘণ্টা লাগিব?"
+    },
+    "options": {
+      "en": [
+        "30",
+        "15",
+        "20",
+        "10"
+      ],
+      "as": [
+        "30",
+        "15",
+        "20",
+        "10"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let A take x hours, so B takes (x + 10) hours. Together: 1/x + 1/(x + 10) = 1/12, giving x^2 − 14x − 120 = 0, so (x − 20)(x + 6) = 0 and x = 20 hours. Thus, B takes 20 + 10 = 30 hours for full work, and 30 / 2 = 15 hours for 50%.",
+      "as": "A-এ x ঘণ্টা আৰু B-এ (x + 10) ঘণ্টা ল'লে 1/x + 1/(x + 10) = 1/12, যাৰ পৰা x = 20 ঘণ্টা। গতিকে B-এ পূৰ্ণ কাম 30 ঘণ্টাত আৰু 50% কাম 15 ঘণ্টাত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002527",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A does 50% of a work in 16 days, B does 1/4 of the same work in 24 days. Working together, in how many days will they complete 3/4 of the work?",
+      "as": "A-এ এটা কামৰ 50% অংশ 16 দিনত কৰে, B-এ সেই কামৰ 1/4 অংশ 24 দিনত কৰে। একেলগে কাম কৰি তেওঁলোকে কামটোৰ 3/4 অংশ কিমান দিনত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "24",
+        "9",
+        "21",
+        "18"
+      ],
+      "as": [
+        "24",
+        "9",
+        "21",
+        "18"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "A completes the full work in 16 × 2 = 32 days, and B completes it in 24 × 4 = 96 days. Together they complete the full work in (32 × 96) / (32 + 96) = (32 × 96) / 128 = 24 days. Thus, they finish 3/4 of the work in 24 × (3/4) = 18 days.",
+      "as": "A-এ পূৰ্ণ কাম 32 দিনত আৰু B-এ 96 দিনত কৰে। দুয়ো মিলি পূৰ্ণ কাম (32 × 96)/(32 + 96) = 24 দিনত কৰিব। গতিকে 3/4 অংশ কাম 24 × (3/4) = 18 দিনত সম্পূৰ্ণ কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002528",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A garrison had a month's food for 1000 soldiers. After 10 days, 1000 additional soldiers joined the garrison. How many days will the soldiers be able to manage with the remaining food?",
+      "as": "এটা গেৰিছনত 1000 সৈনিকৰ বাবে এমাহৰ খাদ্য আছিল। 10 দিনৰ পিছত 1000 অতিৰিক্ত সৈনিক যোগ দিলে। বাকী খাদ্যৰে সৈনিকসকলে কিমান দিন চলাব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "25 days",
+        "20 days",
+        "15 days",
+        "10 days"
+      ],
+      "as": [
+        "25 দিন",
+        "20 দিন",
+        "15 দিন",
+        "10 দিন"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Taking a month as 30 days, after 10 days the remaining food is enough for 1000 soldiers for 30 − 10 = 20 days. With 1000 additional soldiers, total soldiers = 2000. Thus, the food will last for (1000 × 20) / 2000 = 10 days.",
+      "as": "এমাহ মানে 30 দিন ধৰিলে 10 দিনৰ পিছত 1000 জন সৈনিকৰ বাবে 30 − 10 = 20 দিনৰ খাদ্য বাকী আছে। নতুনকৈ 1000 জন অহাত মুঠ সৈনিক 2000 জন হ'ল, গতিকে বাকী খাদ্য (1000 × 20) / 2000 = 10 দিন চলিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002529",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ram and Shyam work together for four days to do a work and complete 60% of the work. Then Ram goes on leave and Shyam takes eight more days to complete the work. How many days will Ram take to complete the work alone?",
+      "as": "ৰাম আৰু শ্যামে কোনো কাম কৰিবলৈ চাৰিদিন একেলগে কাম কৰে আৰু 60% কাম শেষ কৰে। তাৰ পিছত ৰাম ছুটীত যায় আৰু শ্যামে বাকী কাম 8 দিনত শেষ কৰে। ৰামক অকলে কামটো শেষ কৰিবলৈ কিমান দিন লাগিব?"
+    },
+    "options": {
+      "en": [
+        "6 days",
+        "8 days",
+        "10 days",
+        "11 days"
+      ],
+      "as": [
+        "6 দিন",
+        "8 দিন",
+        "10 দিন",
+        "11 দিন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Shyam completes the remaining 40% of the work in 8 days, so Shyam does 20% in 4 days. Since Ram and Shyam together did 60% in 4 days, Ram did 60% − 20% = 40% in 4 days. Therefore, Ram alone completes 100% in 4 × (100/40) = 10 days.",
+      "as": "শ্যামে বাকী 40% কাম 8 দিনত কৰে, অৰ্থাৎ 4 দিনত 20% কাম কৰে। প্ৰথম 4 দিনত দুয়োজনে 60% কাম কৰাত ৰামে 4 দিনত 60% − 20% = 40% কাম কৰে। সেয়েহে ৰামে 100% কাম 4 × (100/40) = 10 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002530",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "W can do 25% of a work in 30 days; X can do 1/4 of the work in 10 days; Y can do 40% of the work in 40 days; and Z can do 1/3 of the work in 13 days. Who will complete the work first?",
+      "as": "W-এ কোনো কামৰ 25% অংশ 30 দিনত, X-এ 1/4 অংশ 10 দিনত, Y-এ 40% অংশ 40 দিনত আৰু Z-এ 1/3 অংশ 13 দিনত কৰে। কামটো আটাইতকৈ আগতে কোনে সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "as": [
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Time to complete the full work: W = 30 × 4 = 120 days; X = 10 × 4 = 40 days; Y = 40 × (100/40) = 100 days; Z = 13 × 3 = 39 days. Since Z takes the least time (39 days), Z will complete the work first.",
+      "as": "পূৰ্ণ কাম কৰিবলৈ লগা সময়: W = 120 দিন, X = 40 দিন, Y = 100 দিন আৰু Z = 13 × 3 = 39 দিন। যিহেতু Z-ৰ সময় আটাইতকৈ কম, সেয়েহে Z-এ আটাইতকৈ আগতে কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002531",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "P works three times as fast as Q, whereas P and Q together can work four times as fast as R. If P, Q, and R together do a work, in what ratio should they divide their income among themselves?",
+      "as": "P-এ Q-তকৈ তিনিগুণ বেগেৰে কাম কৰে, আনহাতে P আৰু Q-এ মিলি R-তকৈ চাৰিগুণ বেগেৰে কাম কৰিব পাৰে। যদি P, Q আৰু R-এ একেলগে কাম কৰে, তেন্তে তেওঁলোকে নিজৰ আয় কি অনুপাতত ভগাব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "3 : 1 : 1",
+        "3 : 2 : 4",
+        "4 : 3 : 4",
+        "3 : 1 : 4"
+      ],
+      "as": [
+        "3 : 1 : 1",
+        "3 : 2 : 4",
+        "4 : 3 : 4",
+        "3 : 1 : 4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let Q's 1-day work be x units, so P's 1-day work is 3x units. Together, (P + Q) do 4x units, which is 4 times R's work, so R's 1-day work is x units. Therefore, their income ratio P : Q : R = 3x : x : x = 3 : 1 : 1.",
+      "as": "ধৰা হ'ল Q-ৰ এদিনৰ কাম x, তেন্তে P-ৰ কাম 3x। P + Q = 4x হোৱাত R-ৰ কাম হ'ব 4x / 4 = x। গতিকে আয়ৰ অনুপাত P : Q : R = 3x : x : x = 3 : 1 : 1।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002532",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A lift has the capacity to carry 18 adults or 30 children. How many children can board the lift with 12 adults?",
+      "as": "এটা লিফ্টত 18 জন প্ৰাপ্তবয়স্ক বা 30 টা শিশু কঢ়িওৱাৰ ক্ষমতা আছে। লিফ্টত 12 জন প্ৰাপ্তবয়স্কৰ সৈতে কিমানটা শিশু উঠিব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "10",
+        "12",
+        "15"
+      ],
+      "as": [
+        "6",
+        "10",
+        "12",
+        "15"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 18 adults = 30 children, 3 adults = 5 children, so 12 adults = 20 children. The remaining capacity for children is 30 − 20 = 10 children. Thus, 10 children can board with 12 adults.",
+      "as": "যিহেতু 18 জন প্ৰাপ্তবয়স্কৰ আহাৰ = 30 টা শিশুৰ আহাৰ, সেয়েহে 3 জন প্ৰাপ্তবয়স্ক = 5 টা শিশু, অৰ্থাৎ 12 জন প্ৰাপ্তবয়স্ক = 20 টা শিশু। গতিকে 12 জন প্ৰাপ্তবয়স্কই খোৱাৰ পিছত বাকী থকা খাদ্য 30 − 20 = 10 টা শিশুৱে খাব পাৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002533",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person X can complete 20% of a work in 8 days and another person Y can complete 25% of the same work in 6 days. If both of them work together, in how many days will 40% of that work be completed?",
+      "as": "এজন ব্যক্তি X-এ কোনো কামৰ 20% 8 দিনত আৰু Y-এ 25% 6 দিনত কৰিব পাৰে। দুয়োজনে একেলগে কাম কৰিলে সেই কামৰ 40% কিমান দিনত সম্পূৰ্ণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "as": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "X completes 100% in 8 × (100/20) = 40 days; Y completes 100% in 6 × (100/25) = 24 days. Together they finish 100% in (40 × 24) / (40 + 24) = 15 days. Therefore, they finish 40% of the work in 15 × (40/100) = 6 days.",
+      "as": "X-এ পূৰ্ণ কাম 10 × 4 = 40 দিনত আৰু Y-এ পূৰ্ণ কাম 40 × (3/5) = 24 দিনত কৰে। দুয়োজনে মিলি পূৰ্ণ কাম (40 × 24)/(40 + 24) = 15 দিনত কৰিব। গতিকে 40% কাম শেষ হ'বলৈ 15 × (40/100) = 6 দিন লাগিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002534",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A car travels from place X to place Y at an average speed of v km/hr, from Y to X at 2v km/hr, then from X to Y at 3v km/hr, and then from Y to X at 4v km/hr. Then the average speed of the car for the entire journey?",
+      "as": "এখন গাড়ীয়ে X-ৰ পৰা Y-লৈ v কিমি/ঘণ্টা, Y-ৰ পৰা X-লৈ 2v, X-ৰ পৰা Y-লৈ 3v আৰু Y-ৰ পৰা X-লৈ 4v গড় বেগেৰে যাত্ৰা কৰে। সম্পূৰ্ণ যাত্ৰাৰ বাবে গাড়ীখনৰ গড় বেগ?"
+    },
+    "options": {
+      "en": [
+        "is less than v km/hr",
+        "lies between v and 2v km/hr",
+        "lies between 2v and 3v km/hr",
+        "lies between 3v and 4v km/hr"
+      ],
+      "as": [
+        "v কিমি/ঘণ্টাতকৈ কম",
+        "v আৰু 2v কিমি/ঘণ্টাৰ মাজত থাকে",
+        "2v আৰু 3v কিমি/ঘণ্টাৰ মাজত থাকে",
+        "3v আৰু 4v কিমি/ঘণ্টাৰ মাজত থাকে"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let distance XY = d. Total distance = 4d. Total time = d/v + d/(2v) + d/(3v) + d/(4v) = (12 + 6 + 4 + 3)d / (12v) = 25d / (12v). Average speed = 4d / (25d / 12v) = 48v / 25 = 1.92v km/hr, which lies between v and 2v km/hr.",
+      "as": "মুঠ দূৰত্ব 4 একক ধৰিলে মুঠ সময় = 1/v + 1/(2v) + 1/(3v) + 1/(4v) = 25/(12v)। গতিকে গড় বেগ = 4 / (25/12v) = 48v/25 = 1.92v কিমি/ঘণ্টা, যি v আৰু 2v-ৰ মাজত থাকে।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002535",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A + B and B + C can do a work in 12 and 16 days respectively. If A worked for 5 days and B worked for 7 days and C completed the remaining work in 13 days, in how many days will C complete the work?",
+      "as": "A + B আৰু B + C-এ এটা কাম ক্ৰমে 12 আৰু 16 দিনত কৰিব পাৰে। যদি A-এ 5 দিন, B-এ 7 দিন কাম কৰিলে আৰু C-এ বাকী কাম 13 দিনত শেষ কৰিলে, তেন্তে C-এ অকলে কামটো কিমান দিনত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "24",
+        "48",
+        "26",
+        "25"
+      ],
+      "as": [
+        "24",
+        "48",
+        "26",
+        "25"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Group the work as: (A + B) for 5 days, (B + C) for 2 days, and C alone for 11 days. Work done by (A + B) in 5 days = 5/12; by (B + C) in 2 days = 2/16 = 1/8. Remaining work = 1 − 5/12 − 1/8 = 11/24, which C finishes in 11 days. Thus, C completes the full work in 11 × (24/11) = 24 days.",
+      "as": "(A + B)-ৰ 5 দিনৰ কাম = 5/12 আৰু (B + C)-ৰ 2 দিনৰ কাম = 2/16। বাকী থকা কাম = 1 − 5/12 − 1/8 = 22/48 = 11/24, যিটো C-এ 11 দিনত কৰে। গতিকে C-এ পূৰ্ণ কাম 24 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002536",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "3 men A, B, and C work in such a way that A works on all days, B works on the first and second days, and C works on the third, fourth, and fifth days. (B + C) do as much work in 2 days as A alone does in 3 days. In how many days will all three separately complete the work, if B + C do a work in 6 days without A's help?",
+      "as": "A, B আৰু C-এ এনেদৰে কাম কৰে যে A-এ সদায়, B-এ ১ম-২য় দিনা আৰু C-এ ৩য়, ৪ৰ্থ-৫ম দিনা কাম কৰে। (B + C)-এ 2 দিনত A-ৰ 3 দিনৰ সমান কাম কৰে। যদি B + C-এ অকলে 6 দিনত কাম শেষ কৰে, তেন্তে তিনিওজনে পৃথকে কিমান দিনত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "9",
+        "15",
+        "10"
+      ],
+      "as": [
+        "12",
+        "9",
+        "15",
+        "10"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since (B + C) take 6 days for the full work, they complete in 2 days what A completes in 3 days, meaning A alone takes 3 × 3 = 9 days. In the 5-day period, A does 5/9 of the work, and following the solution's relation for the remaining work yields B = 9 days and C = 9 days, so A, B, and C each take 9 days.",
+      "as": "(B + C)-এ 6 দিনত কৰিলে A-এ 9 দিনত কৰিব। C-ৰ এদিনৰ কাম = 1 − (5/9 + 2/6) = 1/9 (9 দিন) আৰু B-ৰ এদিনৰ কাম = 1 − (5/9 + 3/9) = 1/9 (9 দিন)। গতিকে সঠিক উত্তৰ 9 দিন।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002537",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time and work",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A man has 3 sons. The first and the second can do a work in 24 and 36 days respectively. In how many days will the third son complete the work, if the man alone can complete the same work in 3 3/11 days and in the time his three sons work, the man does twice as much work as all three of them?",
+      "as": "এজন মানুহৰ 3 জন পুত্ৰ আছে। প্ৰথম আৰু দ্বিতীয়জনে এটা কাম ক্ৰমে 24 আৰু 36 দিনত কৰে। যদি মানুহজনে অকলে 3 3/11 দিনত কৰে আৰু তিনিও পুত্ৰতকৈ দুগুণ কাম কৰে, তেন্তে তৃতীয় পুত্ৰই কিমান দিনত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "15",
+        "18",
+        "6"
+      ],
+      "as": [
+        "12",
+        "15",
+        "18",
+        "6"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The man completes the work in 3 3/11 = 36/11 days (1-day work = 11/36). Since the man does twice the work of his 3 sons, the 3 sons together take 2 × (36/11) = 72/11 days (1-day work = 11/72). Subtracting the first two sons: 11/72 − 1/24 − 1/36 = (11 − 3 − 2)/72 = 6/72 = 1/12, so the third son takes 12 days.",
+      "as": "মানুহজনে অকলে 36/11 দিনত কৰাত তিনিও পুত্ৰই মিলি দুগুণ সময় অৰ্থাৎ 72/11 দিনত (এদিনত 11/72 অংশ) কাম কৰিব। গতিকে তৃতীয় পুত্ৰৰ এদিনৰ কাম = 11/72 − 1/24 − 1/36 = 6/72 = 1/12 অংশ, অৰ্থাৎ তৃতীয় পুত্ৰই অকলে 12 দিনত কৰিব।"
+    },
+    "source": "Time and work (time_and_work_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

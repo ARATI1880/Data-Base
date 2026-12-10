@@ -74585,6 +74585,3236 @@
     "verified": true
   },
   {
+    "id": "MATH-001873",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A single discount equivalent to successive discounts of 10% and 20% is—?",
+      "as": "10% আৰু 20% ক্ৰমিক ৰেহাইৰ সমতুল্য এটা একক ৰেহাই তলৰ কোনটো—?"
+    },
+    "options": {
+      "en": [
+        "30%",
+        "15%",
+        "28%",
+        "12%"
+      ],
+      "as": [
+        "30%",
+        "15%",
+        "28%",
+        "12%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the successive discount formula x + y − (xy / 100), where x = 10% and y = 20%, the single equivalent discount is 10 + 20 − (10 × 20) / 100 = 30 − 2 = 28%. Therefore, the single equivalent discount is 28%.",
+      "as": "ক্ৰমিক ৰেহাইৰ সূত্ৰ x + y − (xy / 100) ব্যৱহাৰ কৰিলে, য'ত x = 10% আৰু y = 20%, একক সমতুল্য ৰেহাই হ'ব 10 + 20 − (10 × 20) / 100 = 30 − 2 = 28%। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (c) 28%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001874",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "An article whose marked price is ₹650 is sold for ₹572. The discount given is—?",
+      "as": "এটা বস্তু যাৰ অংকিত মূল্য ₹650, সেইটো ₹572-ত বিক্ৰী কৰা হৈছে। দিয়া ৰেহাইৰ পৰিমাণ হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "12%",
+        "13%",
+        "21%",
+        "26%"
+      ],
+      "as": [
+        "12%",
+        "13%",
+        "21%",
+        "26%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The marked price is ₹650 and the selling price is ₹572. So the discount amount is ₹650 − ₹572 = ₹78. Dividing the discount by the marked price gives the discount percentage: (78 / 650) × 100 = 12%. Thus, the discount given is 12%.",
+      "as": "বস্তুটোৰ অংকিত মূল্য ₹650 আৰু বিক্ৰয় মূল্য ₹572। গতিকে দিয়া ৰেহাইৰ পৰিমাণ হ'ব ₹650 − ₹572 = ₹78। অংকিত মূল্যৰ ওপৰত ৰেহাইৰ শতাংশ উলিয়ালে পোৱা যায় (78 / 650) × 100 = 12%। সেয়েহে দিয়া ৰেহাই হৈছে 12%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001875",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following series of successive discounts is the best for a customer?",
+      "as": "তলৰ ক্ৰমিক ৰেহাইৰ শ্ৰেণীবোৰৰ ভিতৰত কোনটো শ্ৰেণী এজন গ্ৰাহকৰ বাবে আটাইতকৈ ভাল?"
+    },
+    "options": {
+      "en": [
+        "30%, 20%, 10%",
+        "25%, 20%, 15%",
+        "30%, 10%, 15%",
+        "25%, 15%, 10%"
+      ],
+      "as": [
+        "30%, 20%, 10%",
+        "25%, 20%, 15%",
+        "30%, 10%, 15%",
+        "25%, 15%, 10%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the marked price be ₹100. For (a) 30%, 20%, 10%: SP = 100 × 0.70 × 0.80 × 0.90 = ₹50.40 (49.6% discount). For (b): 100 × 0.75 × 0.80 × 0.85 = ₹51.00 (49% discount). For (c): 100 × 0.70 × 0.90 × 0.85 = ₹53.55 (46.45% discount). For (d): 100 × 0.75 × 0.85 × 0.90 = ₹57.375 (42.625% discount). Thus, (a) gives the maximum discount.",
+      "as": "ধৰা হ'ল অংকিত মূল্য ₹100। বিকল্প (a) 30%, 20%, 10%-ৰ ক্ষেত্ৰত বিক্ৰয় মূল্য = 100 × 0.70 × 0.80 × 0.90 = ₹50.40 (49.6% ৰেহাই)। বিকল্প (b)-ত ₹51.00 (49% ৰেহাই), (c)-ত ₹53.55 (46.45% ৰেহাই), আৰু (d)-ত ₹57.375 (42.625% ৰেহাই) হয়। যিহেতু (a)-ত সৰ্বাধিক ৰেহাই পোৱা যায়, সেয়েহে (a) গ্ৰাহকৰ বাবে শ্ৰেষ্ঠ।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001876",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A trader marks his goods 20% above their cost price. Thereafter, he gives a discount on the marked price such that he earns a 10% profit. The rate of discount given is—?",
+      "as": "এজন ব্যৱসায়ীয়ে নিজৰ সামগ্ৰীৰ মূল্য ক্ৰয় মূল্যতকৈ 20% বেছিকৈ অংকিত কৰে। তাৰ পিছত তেওঁ অংকিত মূল্যৰ ওপৰত এনে এক ৰেহাই দিয়ে যাৰ ফলত তেওঁৰ 10% লাভ হয়। দিয়া ৰেহাইৰ হাৰ হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "10 1/3%",
+        "9 1/3%",
+        "8 2/3%",
+        "8 1/3%"
+      ],
+      "as": [
+        "10 1/3%",
+        "9 1/3%",
+        "8 2/3%",
+        "8 1/3%"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the cost price be ₹100. Since he marks his goods 20% above cost price, the marked price is ₹120. To earn a 10% profit, the selling price must be ₹110. Thus, the discount given is ₹120 − ₹110 = ₹10 on ₹120, giving a discount rate of (10 / 120) × 100 = 8 1/3%.",
+      "as": "ধৰা হ'ল ক্ৰয় মূল্য ₹100। যিহেতু তেওঁ 20% বেছিকৈ দাম অংকিত কৰে, সেয়েহে অংকিত মূল্য ₹120। 10% লাভ পাবলৈ হ'লে বিক্ৰয় মূল্য হ'ব লাগিব ₹110। গতিকে দিয়া ৰেহাই = ₹120 − ₹110 = ₹10, আৰু ৰেহাইৰ হাৰ = (10 / 120) × 100 = 8 1/3%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001877",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A single discount equivalent to successive discounts of 30%, 20%, and 10% is—?",
+      "as": "30%, 20% আৰু 10% ক্ৰমিক ৰেহাইৰ সমতুল্য একক ৰেহাই হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "50%",
+        "49.60%",
+        "49.40%",
+        "51%"
+      ],
+      "as": [
+        "50%",
+        "49.60%",
+        "49.40%",
+        "51%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Combining 30% and 20% first gives 30 + 20 − (30 × 20) / 100 = 50 − 6 = 44%. Now combining 44% and 10% gives 44 + 10 − (44 × 10) / 100 = 54 − 4.4 = 49.60%. Thus, the single equivalent discount is 49.60%.",
+      "as": "প্ৰথমে 30% আৰু 20%-ৰ সমতুল্য ৰেহাই হ'ব 30 + 20 − (30 × 20) / 100 = 50 − 6 = 44%। এতিয়া 44% আৰু 10%-ৰ সমতুল্য ৰেহাই উলিয়ালে পোৱা যায় 44 + 10 − (44 × 10) / 100 = 54 − 4.4 = 49.60%। গতিকে একক ৰেহাই হৈছে 49.60%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001878",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The marked price of an article is ₹920. A customer buys it for ₹742.90 after getting two successive discounts. If the rate of the first discount is 15%, what will be the rate of the second discount?",
+      "as": "এটা বস্তুৰ অংকিত মূল্য ₹920। এজন গ্ৰাহকে দুটা ক্ৰমিক ৰেহাই লৈ সেইটো ₹742.90-ত কিনে। যদি প্ৰথম ৰেহাইৰ হাৰ 15% হয়, তেন্তে দ্বিতীয় ৰেহাইৰ হাৰ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3%",
+        "5%",
+        "8%",
+        "12%"
+      ],
+      "as": [
+        "3%",
+        "5%",
+        "8%",
+        "12%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the second discount rate be r%. After the first 15% discount on ₹920, the price becomes 920 × (85 / 100) = ₹782. Since the final selling price is ₹742.90, the second discount is ₹782 − ₹742.90 = ₹39.10. Thus, r = (39.10 / 782) × 100 = 5%.",
+      "as": "ধৰা হ'ল দ্বিতীয় ৰেহাইৰ হাৰ r%। ₹920-ৰ ওপৰত প্ৰথম 15% ৰেহাইৰ পিছত মূল্য হয় 920 × (85 / 100) = ₹782। চূড়ান্ত বিক্ৰয় মূল্য ₹742.90 হোৱাত দ্বিতীয় ৰেহাইৰ পৰিমাণ = ₹782 − ₹742.90 = ₹39.10। গতিকে r = (39.10 / 782) × 100 = 5%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001879",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Giving a 10% discount on the marked price of a toy yields a 20% profit to a shopkeeper. If he had given a 20% discount, what would have been his profit percentage?",
+      "as": "এটা খেলনাৰ অংকিত মূল্যৰ ওপৰত 10% ৰেহাই দিলে এজন দোকানীৰ 20% লাভ হয়। যদি তেওঁ 20% ৰেহাই দিলেহেঁতেন, তেন্তে তেওঁৰ লাভৰ শতাংশ কিমান হ'লহেঁতেন?"
+    },
+    "options": {
+      "en": [
+        "6 2/3",
+        "8 1/3",
+        "10",
+        "15"
+      ],
+      "as": [
+        "6 2/3",
+        "8 1/3",
+        "10",
+        "15"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the marked price be ₹100. After a 10% discount, the selling price is ₹90, which gives a 20% profit. Hence, the cost price is 90 × (100 / 120) = ₹75. If he gives a 20% discount on ₹100, the new selling price is ₹80. Profit = ₹80 − ₹75 = ₹5, so profit percentage = (5 / 75) × 100 = 6 2/3%.",
+      "as": "ধৰা হ'ল অংকিত মূল্য ₹100। 10% ৰেহাই দিলে বিক্ৰয় মূল্য হয় ₹90, য'ত 20% লাভ হয়। গতিকে ক্ৰয় মূল্য = 90 × (100 / 120) = ₹75। যদি ₹100-ত 20% ৰেহাই দিয়া হয়, তেন্তে নতুন বিক্ৰয় মূল্য হ'ব ₹80। লাভ = ₹80 − ₹75 = ₹5, গতিকে লাভৰ শতাংশ = (5 / 75) × 100 = 6 2/3%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001880",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The marked price of a radio is ₹4,800. The shopkeeper gives a 10% discount and earns an 8% profit. If he gives no discount, what will be his profit percentage?",
+      "as": "এটা ৰেডিঅ'ৰ অংকিত মূল্য ₹4,800। দোকানীজনে 10% ৰেহাই দিয়ে আৰু 8% লাভ কৰে। যদি তেওঁ কোনো ৰেহাই নিদিয়ে, তেন্তে তেওঁৰ লাভৰ শতাংশ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "18",
+        "20",
+        "22",
+        "25"
+      ],
+      "as": [
+        "18",
+        "20",
+        "22",
+        "25"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "With a 10% discount on ₹4,800, the selling price is 4,800 × 0.90 = ₹4,320. Since this yields an 8% profit, the cost price is 4,320 × (100 / 108) = ₹4,000. If no discount is given, the selling price is ₹4,800, giving a profit of ₹800 and a profit percentage of (800 / 4,000) × 100 = 20%.",
+      "as": "₹4,800 অংকিত মূল্যত 10% ৰেহাই দিলে বিক্ৰয় মূল্য হয় 4,800 × 0.90 = ₹4,320। ইয়াত 8% লাভ হোৱা বাবে ক্ৰয় মূল্য = 4,320 × (100 / 108) = ₹4,000। কোনো ৰেহাই নিদিলে বিক্ৰয় মূল্য হ'ব ₹4,800, অৰ্থাৎ লাভ = ₹800। গতিকে লাভৰ শতাংশ = (800 / 4,000) × 100 = 20%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001881",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A trader marks his goods 25% above their cost price and gives a 12 1/2% discount to buyers for cash payment. The profit earned by him in this way is—?",
+      "as": "এজন ব্যৱসায়ীয়ে নিজৰ সামগ্ৰীৰ মূল্য ক্ৰয় মূল্যতকৈ 25% বেছিকৈ অংকিত কৰে আৰু ক্ৰেতাসকলক নগদ পৰিশোধৰ বাবে 12 1/2% ৰেহাই দিয়ে। এনেদৰে তেওঁ লাভ কৰা শতাংশ হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "9 3/8%",
+        "9 1/2%",
+        "8 1/2%",
+        "8 3/8%"
+      ],
+      "as": [
+        "9 3/8%",
+        "9 1/2%",
+        "8 1/2%",
+        "8 3/8%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the cost price be ₹100. Marking it 25% higher gives a marked price of ₹125. Giving a 12.5% (1/8) discount reduces the price to 125 × (100 − 12.5) / 100 = 125 × (7 / 8) = ₹109.375. Hence, the profit percentage is 109.375 − 100 = 9.375% = 9 3/8%.",
+      "as": "ধৰা হ'ল ক্ৰয় মূল্য ₹100। 25% বেছিকৈ অংকিত কৰাত অংকিত মূল্য হ'ব ₹125। ইয়াৰ ওপৰত 12.5% ৰেহাই দিলে বিক্ৰয় মূল্য হয় 125 × (87.5 / 100) = ₹109.375। সেয়েহে তেওঁৰ লাভৰ শতাংশ = 109.375 − 100 = 9.375% = 9 3/8%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001882",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What price should a shopkeeper mark on an article costing ₹200 so that after giving a 25% discount he earns a 35% profit?",
+      "as": "এজন দোকানীয়ে ₹200 ক্ৰয় মূল্যৰ এটা বস্তুৰ মূল্য কিমান অংকিত কৰা উচিত যাতে 25% ৰেহাই দিয়াৰ পিছতো তেওঁৰ 35% লাভ হয়?"
+    },
+    "options": {
+      "en": [
+        "₹270",
+        "₹300",
+        "₹330",
+        "₹360"
+      ],
+      "as": [
+        "₹270",
+        "₹300",
+        "₹330",
+        "₹360"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "With a cost price of ₹200 and a desired 35% profit, the selling price must be 200 × (135 / 100) = ₹270. Since this selling price is obtained after a 25% discount on the marked price (75% of MP), the marked price is 270 × (100 / 75) = ₹360.",
+      "as": "₹200 ক্ৰয় মূল্যৰ ওপৰত 35% লাভ কৰিবলৈ হ'লে বিক্ৰয় মূল্য হ'ব লাগিব 200 × (135 / 100) = ₹270। যিহেতু অংকিত মূল্যত 25% ৰেহাই দি এই বিক্ৰয় মূল্য পোৱা যায়, সেয়েহে অংকিত মূল্য = 270 × (100 / 75) = ₹360।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001883",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A trader gives a 15% discount on the marked price. How much percent above the cost price should he mark his goods so that he earns a 19% profit?",
+      "as": "এজন ব্যৱসায়ীয়ে অংকিত মূল্যৰ ওপৰত 15% ৰেহাই দিয়ে। 19% লাভ পাবলৈ তেওঁ নিজৰ সামগ্ৰীৰ মূল্য ক্ৰয় মূল্যতকৈ কিমান শতাংশ বেছিকৈ অংকিত কৰিব লাগে?"
+    },
+    "options": {
+      "en": [
+        "34%",
+        "40%",
+        "25%",
+        "30%"
+      ],
+      "as": [
+        "34%",
+        "40%",
+        "25%",
+        "30%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the cost price be ₹100. For a 19% profit, the selling price must be ₹119. Since a 15% discount is given on the marked price, 85% of MP = ₹119, which gives MP = (119 × 100) / 85 = ₹140. Thus, he should mark his goods 140 − 100 = 40% above the cost price.",
+      "as": "ধৰা হ'ল ক্ৰয় মূল্য ₹100। 19% লাভ পাবলৈ হ'লে বিক্ৰয় মূল্য হ'ব লাগিব ₹119। যিহেতু অংকিত মূল্যত 15% ৰেহাই দিয়া হয়, গতিকে অংকিত মূল্যৰ 85% = ₹119। ইয়াৰ পৰা অংকিত মূল্য = (119 × 100) / 85 = ₹140, অৰ্থাৎ ক্ৰয় মূল্যতকৈ 40% বেছি।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001884",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A customer is given a 2 1/2% discount on the marked price of an article. A person bought that article for ₹39. What is the marked price of the article?",
+      "as": "এটা বস্তুৰ অংকিত মূল্যৰ ওপৰত গ্ৰাহকক 2 1/2% ৰেহাই দিয়া হয়। এজন ব্যক্তিয়ে সেই বস্তুটো ₹39-ত কিনিলে। বস্তুটোৰ অংকিত মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "42",
+        "36.5",
+        "40",
+        "41.5"
+      ],
+      "as": [
+        "42",
+        "36.5",
+        "40",
+        "41.5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the marked price be ₹100. After a 2.5% discount, the selling price is 100 − 2.5 = ₹97.50. Since 97.5% of the marked price equals ₹39, the marked price is (39 × 100) / 97.50 = ₹40.",
+      "as": "ধৰা হ'ল বস্তুটোৰ অংকিত মূল্য ₹100। 2.5% ৰেহাই দিয়াৰ পিছত বিক্ৰয় মূল্য হ'ব 100 − 2.5 = ₹97.50। যিহেতু অংকিত মূল্যৰ 97.5% = ₹39, সেয়েহে বস্তুটোৰ অংকিত মূল্য হ'ব (39 × 100) / 97.50 = ₹40।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001885",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A shopkeeper gives a 10% discount on the marked price of an article and still earns a 20% profit. If its marked price is ₹800, what is the cost price of that article?",
+      "as": "এজন দোকানীয়ে এটা বস্তুৰ অংকিত মূল্যৰ ওপৰত 10% ৰেহাই দিয়ে আৰু তথাপিও 20% লাভ কৰে। যদি ইয়াৰ অংকিত মূল্য ₹800 হয়, তেন্তে সেই বস্তুটোৰ ক্ৰয় মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹900",
+        "₹800",
+        "₹700",
+        "₹600"
+      ],
+      "as": [
+        "₹900",
+        "₹800",
+        "₹700",
+        "₹600"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "With a marked price of ₹800 and a 10% discount, the selling price is 800 × (90 / 100) = ₹720. Since this selling price gives a 20% profit, the cost price of the article is 720 × (100 / 120) = ₹600.",
+      "as": "অংকিত মূল্য ₹800-ৰ ওপৰত 10% ৰেহাই দিলে বিক্ৰয় মূল্য হয় 800 × (90 / 100) = ₹720। যিহেতু এই বিক্ৰয় মূল্যত 20% লাভ জড়িত হৈ আছে, সেয়েহে বস্তুটোৰ ক্ৰয় মূল্য হ'ব 720 × (100 / 120) = ₹600।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001886",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the difference between a single discount of 40% on ₹500 and two successive discounts of 30% and 10% on the same amount?",
+      "as": "₹500-ৰ ওপৰত 40%-ৰ এটা একক ৰেহাই আৰু সেই একেটা পৰিমাণৰ ওপৰত 30% আৰু 10%-ৰ দুটা ক্ৰমিক ৰেহাইৰ মাজৰ পাৰ্থক্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹15",
+        "₹0",
+        "₹20",
+        "₹10"
+      ],
+      "as": [
+        "₹15",
+        "₹0",
+        "₹20",
+        "₹10"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "With a single 40% discount on ₹500, the price becomes 500 × 0.60 = ₹300 (discount = ₹200). With successive discounts of 30% and 10%, the price becomes 500 × 0.70 × 0.90 = ₹315 (discount = ₹185). The difference between the two discounts is ₹200 − ₹185 = ₹15.",
+      "as": "₹500-ৰ ওপৰত 40% একক ৰেহাই দিলে মূল্য হয় 500 × 0.60 = ₹300। আনহাতে 30% আৰু 10% ক্ৰমিক ৰেহাই দিলে মূল্য হয় 500 × 0.70 × 0.90 = ₹315। গতিকে দুয়োটা ৰেহাইৰ মাজৰ পাৰ্থক্য হ'ব ₹315 − ₹300 = ₹15।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001887",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A shopkeeper gives a 4% discount on his marked price. If the cost price of an article is ₹100 and he wants to earn a 20% profit on it, what will be its marked price?",
+      "as": "এজন দোকানীয়ে নিজৰ অংকিত মূল্যৰ ওপৰত 4% ৰেহাই দিয়ে। যদি এটা বস্তুৰ ক্ৰয় মূল্য ₹100 হয় আৰু তেওঁ বস্তুটোত 20% লাভ কৰিব বিচাৰে, তেন্তে ইয়াৰ অংকিত মূল্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹96",
+        "₹120",
+        "₹125",
+        "₹130"
+      ],
+      "as": [
+        "₹96",
+        "₹120",
+        "₹125",
+        "₹130"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "With a cost price of ₹100 and a 20% profit, the selling price must be ₹120. Since a 4% discount is given on the marked price, 96% of MP = ₹120, which gives MP = (120 × 100) / 96 = ₹125.",
+      "as": "₹100 ক্ৰয় মূল্যত 20% লাভ পাবলৈ হ'লে বিক্ৰয় মূল্য হ'ব লাগিব ₹120। যিহেতু অংকিত মূল্যত 4% ৰেহাই দিয়া হয়, গতিকে অংকিত মূল্যৰ 96% = ₹120। ইয়াৰ পৰা অংকিত মূল্য = (120 × 100) / 96 = ₹125।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001888",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the difference between the selling prices obtained by giving a single discount of 30% and two successive discounts of 20% and 10% on a marked price is ₹72, then what is the marked price (in ₹)?",
+      "as": "যদি কোনো অংকিত মূল্যৰ ওপৰত 30%-ৰ এটা ৰেহাই আৰু 20% তথা 10%-ৰ দুটা ক্ৰমিক ৰেহাই দি পোৱা বিক্ৰয় মূল্যৰ পাৰ্থক্য ₹72 হয়, তেন্তে অংকিত মূল্য (টকাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "3600",
+        "3000",
+        "2500",
+        "2400"
+      ],
+      "as": [
+        "3600",
+        "3000",
+        "2500",
+        "2400"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The single equivalent discount for 20% and 10% is 20 + 10 − (20 × 10) / 100 = 28%. The difference between 30% and 28% is 2% of the marked price. Since 2% of MP = ₹72, the marked price is (72 / 2) × 100 = ₹3600.",
+      "as": "20% আৰু 10% ক্ৰমিক ৰেহাইৰ সমতুল্য একক ৰেহাই = 20 + 10 − (20 × 10) / 100 = 28%। এতিয়া 30% আৰু 28%-ৰ পাৰ্থক্য হৈছে অংকিত মূল্যৰ 2%। যিহেতু অংকিত মূল্যৰ 2% = ₹72, সেয়েহে অংকিত মূল্য = (72 / 2) × 100 = ₹3600।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001889",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A bicycle whose marked price is ₹2000 is sold with two successive discounts of 20% and 10%. An additional discount of 5% is given for cash payment. What will be the selling price of the bicycle for cash payment?",
+      "as": "₹2000 অংকিত মূল্যৰ এখন চাইকেল 20% আৰু 10%-ৰ দুটা ক্ৰমিক ৰেহাইৰ সৈতে বিক্ৰী কৰা হয়। নগদ পৰিশোধৰ বাবে অতিৰিক্ত 5% ৰেহাই দিয়া হয়। নগদ পৰিশোধৰ বাবে চাইকেলখনৰ বিক্ৰয় মূল্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹1,368",
+        "₹1,648",
+        "₹1,568",
+        "₹1,668"
+      ],
+      "as": [
+        "₹1,368",
+        "₹1,648",
+        "₹1,568",
+        "₹1,668"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Starting with a marked price of ₹2000, after successive discounts of 20%, 10%, and 5%, the selling price is 2000 × (80 / 100) × (90 / 100) × (95 / 100) = 1440 × 0.95 = ₹1,368.",
+      "as": "চাইকেলখনৰ অংকিত মূল্য ₹2000-ৰ ওপৰত ক্ৰমে 20%, 10% আৰু 5% ৰেহাই দিলে চূড়ান্ত বিক্ৰয় মূল্য হ'ব 2000 × (80 / 100) × (90 / 100) × (95 / 100) = 1440 × 0.95 = ₹1,368।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001890",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On getting a 5% discount on the price of sugar, a buyer could buy 2 kg more sugar for ₹608. What is the original selling price of sugar per kg?",
+      "as": "চেনীৰ দামত 5% ৰেহাই পোৱাত এজন ক্ৰেতাই ₹608-ত 2 কিগ্ৰা বেছি চেনী কিনিব পাৰিলে। চেনীৰ প্ৰাৰম্ভিক বিক্ৰয় মূল্য প্ৰতি কিগ্ৰাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹15.50",
+        "₹15",
+        "₹16.50",
+        "₹16"
+      ],
+      "as": [
+        "₹15.50",
+        "₹15",
+        "₹16.50",
+        "₹16"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "A 5% discount on ₹608 saves 608 × (5 / 100) = ₹30.40, which buys 2 kg of sugar at the reduced price. Thus, reduced price per kg = 30.40 / 2 = ₹15.20. Since this is 95% of the original price, the original price per kg = 15.20 / 0.95 = ₹16.",
+      "as": "₹608-ৰ ওপৰত 5% ৰেহাই হ'লে ৰাহি হয় 608 × (5 / 100) = ₹30.40, যিটোৱে হ্ৰাস পোৱা দামত 2 কিগ্ৰা চেনী কিনে। গতিকে হ্ৰাস পোৱা মূল্য প্ৰতি কিগ্ৰাত = 30.40 / 2 = ₹15.20। যিহেতু এই মূল্য মূল দামৰ 95%, সেয়েহে প্ৰাৰম্ভিক মূল্য = 15.20 / 0.95 = ₹16।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001891",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The marked price of an article is 20% more than its cost price. A discount of 20% is given on the marked price. In this type of sale, the seller will have—?",
+      "as": "এটা বস্তুৰ অংকিত মূল্য ইয়াৰ ক্ৰয় মূল্যতকৈ 20% বেছি। অংকিত মূল্যৰ ওপৰত 20% ৰেহাই দিয়া হয়। এনেধৰণৰ বিক্ৰীত বিক্ৰেতাজনৰ কি হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "No profit no loss",
+        "4% loss",
+        "4% profit",
+        "8% profit"
+      ],
+      "as": [
+        "লাভো নহয় লোকচানো নহয়",
+        "4% লোকচান",
+        "4% লাভ",
+        "8% লাভ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the cost price be ₹100. Marking it 20% higher makes the marked price ₹120. Giving a 20% discount on ₹120 yields a selling price of 120 × 0.80 = ₹96. Since ₹96 is ₹4 less than ₹100, the seller incurs a 4% loss.",
+      "as": "ধৰা হ'ল বস্তুটোৰ ক্ৰয় মূল্য ₹100। 20% বেছিকৈ অংকিত কৰিলে অংকিত মূল্য হয় ₹120। ইয়াৰ ওপৰত 20% ৰেহাই দিলে বিক্ৰয় মূল্য হয় 120 × 0.80 = ₹96। যিহেতু ₹96 ক্ৰয় মূল্য ₹100-তকৈ ₹4 কম, সেয়েহে বিক্ৰেতাজনৰ 4% লোকচান হ'ব।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001892",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A shopkeeper marks the price of an article as ₹6000 and gives a 10% discount on it. Find the selling price of the article?",
+      "as": "এজন দোকানীয়ে এটা বস্তুৰ মূল্য ₹6000 অংকিত কৰে আৰু তাৰ ওপৰত 10% ৰেহাই দিয়ে। বস্তুটোৰ বিক্ৰয় মূল্য নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "₹600",
+        "₹5400",
+        "₹4500",
+        "₹5000"
+      ],
+      "as": [
+        "₹600",
+        "₹5400",
+        "₹4500",
+        "₹5000"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The marked price of the article is ₹6000. Giving a 10% discount reduces the price by 6000 × (10 / 100) = ₹600. Therefore, the selling price of the article is ₹6000 − ₹600 = ₹5400.",
+      "as": "ইয়াত বস্তুটোৰ অংকিত মূল্য ₹6000 দিয়া আছে আৰু ইয়াৰ ওপৰত 10% ৰেহাই দিয়া হৈছে। সেয়েহে ৰেহাইৰ পৰিমাণ হ'ব 6000 × (10 / 100) = ₹600। অংকিত মূল্যৰ পৰা এই ৰেহাই বাদ দিলে বস্তুটোৰ বিক্ৰয় মূল্য হ'ব ₹6000 − ₹600 = ₹5400।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001893",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A shopkeeper marks the price of an article as ₹10,000 and gives successive discounts of 10%, 20%, and 30% on it. Find its selling price?",
+      "as": "এজন দোকানীয়ে এটা বস্তুৰ মূল্য ₹10,000 অংকিত কৰে আৰু তাৰ ওপৰত ক্ৰমে 10%, 20% আৰু 30% ক্ৰমিক ৰেহাই দিয়ে। তেন্তে ইয়াৰ বিক্ৰয় মূল্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹6000",
+        "₹6340",
+        "₹5040",
+        "₹7000"
+      ],
+      "as": [
+        "₹6000",
+        "₹6340",
+        "₹5040",
+        "₹7000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Starting with a marked price of ₹10,000, applying successive discounts of 10%, 20%, and 30% gives the selling price: 10,000 × (90 / 100) × (80 / 100) × (70 / 100) = 10,000 × 0.504 = ₹5040.",
+      "as": "বস্তুটোৰ অংকিত মূল্য ₹10,000। ইয়াৰ ওপৰত ক্ৰমে 10%, 20% আৰু 30% ক্ৰমিক ৰেহাই দিলে চূড়ান্ত বিক্ৰয় মূল্য হ'ব 10,000 × (90 / 100) × (80 / 100) × (70 / 100) = 10,000 × 0.504 = ₹5040। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (c) ₹5040।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001894",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A shopkeeper marks the price of an article as ₹20,000 and gives successive discounts of 25% and 20% on it. Find its selling price?",
+      "as": "এজন দোকানীয়ে এটা বস্তুৰ মূল্য ₹20,000 অংকিত কৰে আৰু তাৰ ওপৰত 25% আৰু 20% ক্ৰমিক ৰেহাই দিয়ে। তেন্তে ইয়াৰ বিক্ৰয় মূল্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹15000",
+        "₹10000",
+        "₹12000",
+        "₹16000"
+      ],
+      "as": [
+        "₹15000",
+        "₹10000",
+        "₹12000",
+        "₹16000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The marked price of the article is ₹20,000. After applying the first discount of 25%, the price becomes 20,000 × (75 / 100) = ₹15,000. Applying the second discount of 20% on ₹15,000 gives the selling price: 15,000 × (80 / 100) = ₹12,000.",
+      "as": "বস্তুটোৰ অংকিত মূল্য ₹20,000 দিয়া আছে। ইয়াৰ ওপৰত প্ৰথমে 25% ৰেহাই দিলে মূল্য হয় 20,000 × (75 / 100) = ₹15,000। তাৰ পিছত পুনৰ 20% ৰেহাই দিলে বস্তুটোৰ চূড়ান্ত বিক্ৰয় মূল্য হ'ব 15,000 × (80 / 100) = ₹12,000।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001895",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A shopkeeper sold an article for ₹2520 after giving successive discounts of 10% and 30%. Find the marked price of that article?",
+      "as": "এজন দোকানীয়ে 10% আৰু 30% ক্ৰমিক ৰেহাই দি এটা বস্তু ₹2520-ত বিক্ৰী কৰিলে। সেই বস্তুটোৰ অংকিত মূল্য নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "₹6000",
+        "₹4000",
+        "₹5450",
+        "₹6800"
+      ],
+      "as": [
+        "₹6000",
+        "₹4000",
+        "₹5450",
+        "₹6800"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "After successive discounts of 10% and 30%, the selling price is 0.90 × 0.70 = 0.63 (or 63%) of the marked price. Since 63% of MP = ₹2520, the marked price is 2520 × (100 / 90) × (100 / 70) = ₹4000.",
+      "as": "10% আৰু 30% ক্ৰমিক ৰেহাই দিয়াৰ পিছত বিক্ৰয় মূল্য অংকিত মূল্যৰ 0.90 × 0.70 = 63% হয়। যিহেতু অংকিত মূল্যৰ 63% = ₹2520, সেয়েহে অংকিত মূল্য = 2520 × (100 / 90) × (100 / 70) = ₹4000।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001896",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Aruna bought a suitcase with a 30% discount on the marked price and sold it at a 20% profit on the marked price. Approximately what percentage profit did she earn on her purchase price?",
+      "as": "অৰুণাই অংকিত মূল্যৰ ওপৰত 30% ৰেহাই লৈ এটা চুটকেছ কিনিলে আৰু সেইটো অংকিত মূল্যতকৈ 20% লাভত বিক্ৰী কৰিলে। তেওঁৰ ক্ৰয় মূল্যৰ ওপৰত আনুমানিক কিমান শতাংশ লাভ হ'ল?"
+    },
+    "options": {
+      "en": [
+        "70",
+        "85",
+        "65",
+        "50"
+      ],
+      "as": [
+        "70",
+        "85",
+        "65",
+        "50"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the marked price be ₹100. Aruna's purchase price (CP) is 100 − 30 = ₹70, and her selling price is 100 + 20 = ₹120. Her profit is ₹120 − ₹70 = ₹50, so the profit percentage on her purchase price is (50 / 70) × 100 ≈ 71.4% ≈ 70%.",
+      "as": "ধৰা হ'ল চুটকেছটোৰ অংকিত মূল্য ₹100। অৰুণাৰ ক্ৰয় মূল্য = 100 − 30 = ₹70 আৰু বিক্ৰয় মূল্য = 100 + 20 = ₹120। গতিকে লাভ = ₹120 − ₹70 = ₹50, আৰু ক্ৰয় মূল্যৰ ওপৰত লাভৰ শতাংশ = (50 / 70) × 100 ≈ 71.4% ≈ 70%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001897",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Pramod bought a toy on which he got a 30% discount on the marked price, and he sold it at a 40% profit on the marked price. At what percentage profit did he sell it on the price at which he bought the toy?",
+      "as": "প্ৰমোদে এটা খেলনা কিনিলে য'ত তেওঁ অংকিত মূল্যৰ ওপৰত 30% ৰেহাই পালে আৰু সেইটো অংকিত মূল্যতকৈ 40% লাভত বিক্ৰী কৰিলে। তেওঁ খেলনাটো যি দামত কিনিছিল, তাৰ ওপৰত কিমান শতাংশ লাভত বিক্ৰী কৰিলে?"
+    },
+    "options": {
+      "en": [
+        "50",
+        "70",
+        "80",
+        "100"
+      ],
+      "as": [
+        "50",
+        "70",
+        "80",
+        "100"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the marked price be ₹100. Pramod bought the toy for 100 − 30 = ₹70 and sold it for 100 + 40 = ₹140. Since his profit is ₹140 − ₹70 = ₹70 on a purchase price of ₹70, his profit percentage is (70 / 70) × 100 = 100%.",
+      "as": "ধৰা হ'ল খেলনাটোৰ অংকিত মূল্য ₹100। প্ৰমোদৰ ক্ৰয় মূল্য = 100 − 30 = ₹70 আৰু বিক্ৰয় মূল্য = 100 + 40 = ₹140। গতিকে লাভ = ₹140 − ₹70 = ₹70, আৰু ক্ৰয় মূল্যৰ ওপৰত লাভৰ শতাংশ = (70 / 70) × 100 = 100%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001898",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Pratap bought a radio at a 25% discount on its actual price. When he sold it for 40% more than his purchase price, he received ₹40 more than its actual price. At what price did he buy the radio?",
+      "as": "প্ৰতাপে এটা ৰেডিঅ' তাৰ প্ৰকৃত দামতকৈ 25% ৰেহাইত কিনিলে। যেতিয়া তেওঁ ইয়াক কিনা দামতকৈ 40% বেছিকৈ বিক্ৰী কৰিলে, তেতিয়া তেওঁ প্ৰকৃত দামতকৈ ₹40 বেছি পালে। তেওঁ ৰেডিঅ'টো কি দামত কিনিছিল?"
+    },
+    "options": {
+      "en": [
+        "₹800",
+        "₹700",
+        "₹900",
+        "₹600"
+      ],
+      "as": [
+        "₹800",
+        "₹700",
+        "₹900",
+        "₹600"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the actual price be A. Pratap paid 0.75A for it and sold it for 1.40 × 0.75A = 1.05A, which is ₹40 more than A. So 0.05A = 40 and A = ₹800, giving a purchase price of 0.75 × 800 = ₹600. Hence, (d) ₹600 is correct.",
+      "as": "ধৰা হ'ল প্ৰকৃত দাম A। প্ৰতাপে ইয়াক 0.75A দি কিনিলে আৰু 1.40 × 0.75A = 1.05A ত বিক্ৰী কৰিলে, যি A তকৈ ₹40 বেছি। গতিকে 0.05A = 40, A = ₹800, আৰু ক্ৰয় মূল্য = 0.75 × 800 = ₹600। সেয়ে সঠিক উত্তৰ (d) ₹600।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001899",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Sameer bought an article at a 30% discount on the marked price and sold it for ₹8750 at a 25% profit. What was the marked price of that article?",
+      "as": "সমীৰে অংকিত মূল্যৰ ওপৰত 30% ৰেহাইত এটা বস্তু কিনি সেইটো 25% লাভত ₹8750-ত বিক্ৰী কৰিলে। সেই বস্তুটোৰ অংকিত মূল্য কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "₹10000",
+        "₹12000",
+        "₹16000",
+        "Data inadequate"
+      ],
+      "as": [
+        "₹10000",
+        "₹12000",
+        "₹16000",
+        "তথ্য অপৰ্যাপ্ত"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Sameer sold the article for ₹8750 at a 25% profit, so his purchase price was 8750 × (100 / 125) = ₹7000. Since he bought it at a 30% discount on the marked price (70% of MP), the marked price is 7000 × (100 / 70) = ₹10,000.",
+      "as": "সমীৰে 25% লাভত বস্তুটো ₹8750-ত বিক্ৰী কৰাত তেওঁৰ ক্ৰয় মূল্য আছিল 8750 × (100 / 125) = ₹7000। যিহেতু তেওঁ অংকিত মূল্যৰ ওপৰত 30% ৰেহাইত কিনিছিল, সেয়েহে অংকিত মূল্য হ'ব 7000 × (100 / 70) = ₹10,000।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001900",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What price should a shopkeeper mark on a radio for sale which he bought for ₹1200, if he wants to give a 20% discount on its marked price and still earn a 25% profit on its sale?",
+      "as": "এজন দোকানীয়ে ₹1200-ত কিনা এটা ৰেডিঅ'ৰ বিক্ৰীৰ বাবে কিমান দাম অংকিত কৰিব লাগে, যাতে ইয়াৰ অংকিত মূল্যত 20% ৰেহাই দিয়াৰ পিছতো তেওঁৰ 25% লাভ হয়?"
+    },
+    "options": {
+      "en": [
+        "₹1675",
+        "₹1875",
+        "₹2025",
+        "₹1900"
+      ],
+      "as": [
+        "₹1675",
+        "₹1875",
+        "₹2025",
+        "₹1900"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "With a cost price of ₹1200 and a desired 25% profit, the selling price must be 1200 × (125 / 100) = ₹1500. Since this selling price is after a 20% discount on the marked price (80% of MP), the marked price is 1500 × (100 / 80) = ₹1875.",
+      "as": "₹1200 ক্ৰয় মূল্যত 25% লাভ পাবলৈ হ'লে বিক্ৰয় মূল্য হ'ব লাগিব 1200 × (125 / 100) = ₹1500। যিহেতু অংকিত মূল্যত 20% ৰেহাই দিয়া হয়, গতিকে অংকিত মূল্য = 1500 × (100 / 80) = ₹1875।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001901",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A trader bought an article for ₹2000 and sold it at a 40% profit after giving a 20% discount. Find the marked price of the article?",
+      "as": "এজন ব্যৱসায়ীয়ে এটা বস্তু ₹2000-ত কিনি 20% ৰেহাই দি 40% লাভত বিক্ৰী কৰিলে। বস্তুটোৰ অংকিত মূল্য নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "₹2800",
+        "₹2500",
+        "₹3500",
+        "₹3000"
+      ],
+      "as": [
+        "₹2800",
+        "₹2500",
+        "₹3500",
+        "₹3000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "With a cost price of ₹2000 and a 40% profit, the selling price is 2000 × (140 / 100) = ₹2800. Since this selling price is obtained after a 20% discount on the marked price, the marked price is 2800 × (100 / 80) = ₹3500.",
+      "as": "₹2000 ক্ৰয় মূল্যত 40% লাভ কৰিলে বিক্ৰয় মূল্য হয় 2000 × (140 / 100) = ₹2800। যিহেতু অংকিত মূল্যত 20% ৰেহাই দি এই মূল্য পোৱা গৈছে, সেয়েহে অংকিত মূল্য = 2800 × (100 / 80) = ₹3500।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001902",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The marked price of an article is ₹400 and the discount is 15%. What is the selling price of the article?",
+      "as": "এটা বস্তুৰ অংকিত মূল্য ₹400 আৰু ৰেহাই 15%। বস্তুটোৰ বিক্ৰয় মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹240",
+        "₹260",
+        "₹340",
+        "₹360"
+      ],
+      "as": [
+        "₹240",
+        "₹260",
+        "₹340",
+        "₹360"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The marked price of the article is ₹400 and the discount given on it is 15%. Calculating the discount amount gives 400 × (15 / 100) = ₹60. Subtracting the discount from the marked price yields the selling price: ₹400 − ₹60 = ₹340.",
+      "as": "ইয়াত বস্তুটোৰ অংকিত মূল্য ₹400 আৰু ইয়াৰ ওপৰত 15% ৰেহাই দিয়া হৈছে। গতিকে ৰেহাইৰ পৰিমাণ হ'ব 400 × (15 / 100) = ₹60। এতিয়া অংকিত মূল্যৰ পৰা ৰেহাই বিয়োগ কৰিলে বস্তুটোৰ বিক্ৰয় মূল্য পোৱা যায়: ₹400 − ₹60 = ₹340।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001903",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The selling price of an article is ₹455 and the discount is 9%. What is the marked price of the article?",
+      "as": "এটা বস্তুৰ বিক্ৰয় মূল্য ₹455 আৰু ৰেহাই 9%। বস্তুটোৰ অংকিত মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹400",
+        "₹500",
+        "₹600",
+        "₹700"
+      ],
+      "as": [
+        "₹400",
+        "₹500",
+        "₹600",
+        "₹700"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since a 9% discount is given on the marked price, the selling price of ₹455 represents 100% − 9% = 91% of the marked price. Therefore, the marked price is 455 × (100 / 91) = ₹500.",
+      "as": "অংকিত মূল্যৰ ওপৰত 9% ৰেহাই দিয়াৰ বাবে বস্তুটোৰ বিক্ৰয় মূল্য ₹455-য়ে অংকিত মূল্যৰ (100% − 9%) = 91%-ক বুজায়। সেয়েহে বস্তুটোৰ সম্পূৰ্ণ অৰ্থাৎ 100% অংকিত মূল্য নিৰ্ণয় কৰিবলৈ হ'লে 455 × (100 / 91) গণনা কৰিব লাগিব, যাৰ উত্তৰ ₹500।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001904",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Cash payment of a bill of ₹900 was made for ₹828. What is the rate of discount?",
+      "as": "₹900-ৰ এখন বিলৰ নগদ পৰিশোধ ₹828-ত কৰা হ'ল। ৰেহাইৰ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "8%",
+        "9%",
+        "10%",
+        "11%"
+      ],
+      "as": [
+        "8%",
+        "9%",
+        "10%",
+        "11%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The bill amount is ₹900 and the cash paid is ₹828, giving a discount of ₹900 − ₹828 = ₹72. Dividing the discount by the bill amount gives the discount rate: (72 / 900) × 100 = 8%.",
+      "as": "ইয়াত বিলখনৰ মূল পৰিমাণ ₹900 আৰু নগদ পৰিশোধ কৰা ধন ₹828। গতিকে গ্ৰাহকে পোৱা ৰেহাইৰ পৰিমাণ হ'ব ₹900 − ₹828 = ₹72। এতিয়া মূল বিলৰ ওপৰত ৰেহাইৰ হাৰ উলিয়াবলৈ (72 / 900) × 100 গণনা কৰিলে পোৱা যায় 8%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001905",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A trader bought goods worth ₹3225. He paid ₹3063.75 after deducting discount. What is the rate of discount?",
+      "as": "এজন ব্যৱসায়ীয়ে ₹3225 মূল্যৰ সামগ্ৰী কিনিলে। তেওঁ ৰেহাই কাটি তাৰ পৰিশোধ ₹3063.75-ত কৰিলে। ৰেহাইৰ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "5%",
+        "8%",
+        "9%",
+        "10%"
+      ],
+      "as": [
+        "5%",
+        "8%",
+        "9%",
+        "10%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The original price of the goods is ₹3225 and the discounted amount paid by the trader is ₹3063.75. Therefore, the discount received is ₹3225 − ₹3063.75 = ₹161.25. Dividing this discount by the original price gives the discount rate: (161.25 / 3225) × 100 = 5%.",
+      "as": "ব্যৱসায়ীজনে কিনা সামগ্ৰীৰ মূল মূল্য ₹3225 আৰু ৰেহাই কটাৰ পিছত পৰিশোধ কৰা ধন ₹3063.75। গতিকে তেওঁ পোৱা মুঠ ৰেহাই হ'ব ₹3225 − ₹3063.75 = ₹161.25। মূল মূল্যৰ ওপৰত ৰেহাইৰ হাৰ উলিয়ালে পোৱা যায় (161.25 / 3225) × 100 = 5%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001906",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The marked price of a bicycle is ₹2400 and the selling price is ₹1920. What is the rate of discount?",
+      "as": "এখন চাইকেলৰ অংকিত মূল্য ₹2400 আৰু বিক্ৰয় মূল্য ₹1920। ৰেহাইৰ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "10%",
+        "25%",
+        "20%",
+        "15%"
+      ],
+      "as": [
+        "10%",
+        "25%",
+        "20%",
+        "15%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The marked price is ₹2400 and the selling price is ₹1920, which means a discount of ₹2400 − ₹1920 = ₹480 was given. Therefore, the rate of discount is (480 / 2400) × 100 = 20%.",
+      "as": "ইয়াত চাইকেলখনৰ অংকিত মূল্য ₹2400 আৰু বিক্ৰয় মূল্য ₹1920 দিয়া আছে। ইয়াৰ অৰ্থ হৈছে গ্ৰাহকে পোৱা ৰেহাইৰ পৰিমাণ = ₹2400 − ₹1920 = ₹480। সেয়েহে অংকিত মূল্যৰ ওপৰত ৰেহাইৰ হাৰ নিৰ্ণয় কৰিলে পোৱা যায় (480 / 2400) × 100 = 20%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001907",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The selling price of a fan is ₹2640. If a 12% discount is payable, what is the marked price of the fan?",
+      "as": "এখন ফেনৰ বিক্ৰয় মূল্য ₹2640। যদি 12% ৰেহাই দিয়া হয়, তেন্তে ফেনখনৰ অংকিত মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹3000",
+        "₹2676",
+        "₹2604",
+        "₹2694"
+      ],
+      "as": [
+        "₹3000",
+        "₹2676",
+        "₹2604",
+        "₹2694"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "With a 12% discount on the marked price, the selling price of ₹2640 equals 100% − 12% = 88% of the marked price. Therefore, the marked price of the fan is 2640 × (100 / 88) = ₹3000.",
+      "as": "ফেনখনৰ অংকিত মূল্যৰ ওপৰত 12% ৰেহাই দিয়াৰ বাবে ইয়াৰ বিক্ৰয় মূল্য ₹2640-য়ে অংকিত মূল্যৰ (100% − 12%) = 88%-ক বুজায়। গতিকে ফেনখনৰ সম্পূৰ্ণ অৰ্থাৎ 100% অংকিত মূল্য হ'ব 2640 × (100 / 88) = 30 × 100 = ₹3000।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001908",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the marked price of an article is ₹2025 and a 12% discount is payable, what is the amount paid by the customer?",
+      "as": "যদি এটা বস্তুৰ অংকিত মূল্য ₹2025 হয় আৰু 12% ৰেহাই দিয়া হয়, তেন্তে গ্ৰাহকে পৰিশোধ কৰা ধনৰাশি কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹1500",
+        "₹1782",
+        "₹1243",
+        "₹1872"
+      ],
+      "as": [
+        "₹1500",
+        "₹1782",
+        "₹1243",
+        "₹1872"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The marked price of the article is ₹2025 and a 12% discount is given on it. After deducting 12% from 100%, the customer pays 88% of the marked price. Thus, the amount paid by the customer is 2025 × (88 / 100) = ₹1782.",
+      "as": "ইয়াত বস্তুটোৰ অংকিত মূল্য ₹2025 আৰু ইয়াৰ ওপৰত 12% ৰেহাই দিয়া হৈছে। 100%-ৰ পৰা 12% ৰেহাই বাদ দিলে গ্ৰাহকে অংকিত মূল্যৰ 88% ধন পৰিশোধ কৰিব লাগিব। সেয়েহে গ্ৰাহকে দিয়া মুঠ ধনৰাশি হ'ব 2025 × (88 / 100) = ₹1782।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001909",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A trader marks his goods 20% above the cost price. If he gives a 10% discount to customers, what is his profit percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে নিজৰ সামগ্ৰীৰ মূল্য ক্ৰয় মূল্যতকৈ 20% বেছিকৈ অংকিত কৰে। যদি তেওঁ গ্ৰাহকসকলক 10% ৰেহাই দিয়ে, তেন্তে তেওঁৰ লাভৰ শতাংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "8%",
+        "10%",
+        "18%",
+        "32%"
+      ],
+      "as": [
+        "8%",
+        "10%",
+        "18%",
+        "32%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the cost price be ₹100. Marking it 20% higher gives a marked price of ₹120. After giving a 10% discount on ₹120, the selling price becomes 120 × 0.90 = ₹108. Hence, the profit percentage is 108 − 100 = 8%.",
+      "as": "ধৰা হ'ল ক্ৰয় মূল্য ₹100। 20% বেছিকৈ অংকিত কৰিলে অংকিত মূল্য হয় ₹120। ইয়াৰ ওপৰত 10% ৰেহাই দিলে বিক্ৰয় মূল্য হয় 120 × 0.90 = ₹108। সেয়েহে লাভৰ শতাংশ হ'ব 108 − 100 = 8%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001910",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A merchant marks his goods 15% above the cost price. If he gives a 10% commission to customers, what is the merchant's profit percentage?",
+      "as": "এজন সদাগৰে নিজৰ সামগ্ৰীত ক্ৰয় মূল্যতকৈ 15% বেছিকৈ অংকিত কৰে। যদি তেওঁ গ্ৰাহকসকলক 10% কমিচন দিয়ে, তেন্তে সদাগৰজনৰ লাভৰ শতাংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "2 1/2%",
+        "3 1/2%",
+        "4 1/2%",
+        "5 1/2%"
+      ],
+      "as": [
+        "2 1/2%",
+        "3 1/2%",
+        "4 1/2%",
+        "5 1/2%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the cost price be ₹100. Marking it 15% above cost gives a marked price of ₹115. Giving a 10% commission (discount) on ₹115 reduces the selling price to 115 × 0.90 = ₹103.50. Thus, his profit percentage is 103.50 − 100 = 3.5% = 3 1/2%.",
+      "as": "ধৰা হ'ল ক্ৰয় মূল্য ₹100। 15% বেছিকৈ অংকিত কৰিলে অংকিত মূল্য হয় ₹115। ইয়াৰ ওপৰত 10% কমিচন দিলে বিক্ৰয় মূল্য হয় 115 × 0.90 = ₹103.50। গতিকে লাভৰ শতাংশ হ'ব 103.50 − 100 = 3.5% = 3 1/2%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001911",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "By what percentage should a trader mark his goods above the cost price so that after giving a 20% commission to customers he can still earn a 20% profit?",
+      "as": "এজন ব্যৱসায়ীয়ে নিজৰ সামগ্ৰীৰ মূল্য ক্ৰয় মূল্যতকৈ কিমান শতাংশ বেছিকৈ অংকিত কৰিব লাগে যাতে গ্ৰাহকসকলক 20% কমিচন দিয়াৰ পিছতো 20% লাভ কৰিব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "20%",
+        "30%",
+        "40%",
+        "50%"
+      ],
+      "as": [
+        "20%",
+        "30%",
+        "40%",
+        "50%"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the cost price be ₹100. For a 20% profit, the selling price must be ₹120. Since a 20% commission is given on the marked price, 80% of MP = ₹120, so MP = (120 × 100) / 80 = ₹150. Thus, he must mark his goods 150 − 100 = 50% above the cost price.",
+      "as": "ধৰা হ'ল ক্ৰয় মূল্য ₹100। 20% লাভ পাবলৈ হ'লে বিক্ৰয় মূল্য হ'ব লাগিব ₹120। যিহেতু অংকিত মূল্যত 20% কমিচন দিয়া হয়, গতিকে অংকিত মূল্যৰ 80% = ₹120, অৰ্থাৎ অংকিত মূল্য = (120 × 100) / 80 = ₹150। সেয়েহে 50% বেছিকৈ অংকিত কৰিব লাগিব।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001912",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Manish marks his goods 40% higher and gives a 40% commission to customers. What is his loss percentage?",
+      "as": "মনীষে নিজৰ সামগ্ৰীৰ মূল্য 40% বেছিকৈ অংকিত কৰে আৰু গ্ৰাহকসকলক 40% কমিচন দিয়ে। তেওঁৰ লোকচানৰ শতাংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "12%",
+        "14%",
+        "16%",
+        "18%"
+      ],
+      "as": [
+        "12%",
+        "14%",
+        "16%",
+        "18%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the cost price be ₹100. Marking the price 40% higher gives a marked price of ₹140. After giving a 40% commission on ₹140, the selling price is 140 × 0.60 = ₹84. Thus, his loss is ₹100 − ₹84 = ₹16, or 16%.",
+      "as": "ধৰা হ'ল ক্ৰয় মূল্য ₹100। 40% বেছিকৈ অংকিত কৰিলে অংকিত মূল্য হয় ₹140। ইয়াৰ ওপৰত 40% কমিচন দিলে বিক্ৰয় মূল্য হয় 140 × 0.60 = ₹84। গতিকে লোকচান = ₹100 − ₹84 = ₹16, অৰ্থাৎ 16%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001913",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A trader gives a 20% discount on cash payment. Tell how much percent above the cost price he should mark his goods so that he earns a 40% profit?",
+      "as": "এজন ব্যৱসায়ীয়ে নগদ দাম দিলে 20% ৰেহাই দিয়ে। কওকচোন তেওঁ নিজৰ সামগ্ৰীৰ মূল্য ক্ৰয় মূল্যতকৈ কিমান শতাংশ বেছিকৈ অংকিত কৰিব লাগে যাতে তেওঁৰ 40% লাভ হয়?"
+    },
+    "options": {
+      "en": [
+        "25%",
+        "50%",
+        "75%",
+        "80%"
+      ],
+      "as": [
+        "25%",
+        "50%",
+        "75%",
+        "80%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the cost price be ₹100. For a 40% profit, the selling price must be ₹140. With a 20% discount on the marked price, 80% of MP = ₹140, giving MP = (140 × 100) / 80 = ₹175. Therefore, he should mark his goods 175 − 100 = 75% above the cost price.",
+      "as": "ধৰা হ'ল ক্ৰয় মূল্য ₹100। 40% লাভ পাবলৈ হ'লে বিক্ৰয় মূল্য হ'ব লাগিব ₹140। অংকিত মূল্যত 20% ৰেহাই দিয়াৰ বাবে অংকিত মূল্যৰ 80% = ₹140, অৰ্থাৎ অংকিত মূল্য = (140 × 100) / 80 = ₹175। গতিকে ক্ৰয় মূল্যতকৈ 75% বেছিকৈ অংকিত কৰিব লাগিব।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001914",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "By what percentage above cost should a bookseller mark foreign books so that even after giving a 25% commission he earns a 12.5% profit?",
+      "as": "এজন কিতাপ বিক্ৰেতাই বিদেশী কিতাপত কিমান শতাংশ অধিক মূল্য অংকিত কৰিব লাগে যাতে 25% কমিচন দিয়াৰ পিছতো তেওঁৰ 12.5% লাভ হয়?"
+    },
+    "options": {
+      "en": [
+        "20%",
+        "30%",
+        "40%",
+        "50%"
+      ],
+      "as": [
+        "20%",
+        "30%",
+        "40%",
+        "50%"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the cost price be ₹100. For a 12.5% profit, the selling price must be ₹112.50. After a 25% commission on the marked price, 75% of MP = ₹112.50, so MP = (112.50 × 100) / 75 = ₹150. Thus, he should mark the price 150 − 100 = 50% higher.",
+      "as": "ধৰা হ'ল ক্ৰয় মূল্য ₹100। 12.5% লাভৰ বাবে বিক্ৰয় মূল্য হ'ব লাগিব ₹112.50। অংকিত মূল্যত 25% কমিচন দিয়াৰ বাবে অংকিত মূল্যৰ 75% = ₹112.50, অৰ্থাৎ অংকিত মূল্য = (112.50 × 100) / 75 = ₹150। গতিকে ক্ৰয় মূল্যতকৈ 50% বেছি অংকিত কৰিব লাগিব।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001915",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A watch seller tells his customers the price of a watch is ₹600 and gives a 10% commission on it. If he earned an 8% profit on that watch, what is the cost price of the watch?",
+      "as": "এজন ঘড়ী বিক্ৰেতাই গ্ৰাহকসকলক এটা ঘড়ীৰ দাম ₹600 বুলি কৈ তাৰ ওপৰত 10% কমিচন দিয়ে। যদি তেওঁ সেই ঘড়ীটোত 8% লাভ কৰিলে, তেন্তে ঘড়ীটোৰ ক্ৰয় মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹500",
+        "₹600",
+        "₹700",
+        "₹800"
+      ],
+      "as": [
+        "₹500",
+        "₹600",
+        "₹700",
+        "₹800"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "With a marked price of ₹600 and a 10% commission, the selling price of the watch is 600 × (90 / 100) = ₹540. Since he earns an 8% profit at this price, the cost price of the watch is 540 × (100 / 108) = ₹500.",
+      "as": "ঘড়ীটোৰ অংকিত মূল্য ₹600-ত 10% কমিচন দিলে বিক্ৰয় মূল্য হয় 600 × (90 / 100) = ₹540। যিহেতু এই বিক্ৰয় মূল্যত 8% লাভ হৈছে, সেয়েহে ঘড়ীটোৰ ক্ৰয় মূল্য হ'ব 540 × (100 / 108) = ₹500।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001916",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The terms of an invoice are—Cash 6, 5/10, 4/20, n/30. What is the amount payable on the 4th day for ₹700?",
+      "as": "এখন বীজকৰ চৰ্তসমূহ হ'ল— নগদ 6, 5/10, 4/20, n/30। তেন্তে ₹700-ৰ বাবে 4ৰ্থ দিনা পৰিশোধ কৰিবলগীয়া ধনৰাশি কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹565",
+        "₹600",
+        "₹665",
+        "₹700"
+      ],
+      "as": [
+        "₹565",
+        "₹600",
+        "₹665",
+        "₹700"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "According to the invoice terms '5/10, 4/20, n/30', a 5% discount is allowed if payment is made within 10 days. Since the payment is made on the 4th day, a 5% discount applies: 700 − (700 × 5 / 100) = 700 − 35 = ₹665.",
+      "as": "বীজকৰ চৰ্ত '5/10, 4/20, n/30' অনুসৰি 10 দিনৰ ভিতৰত ধন পৰিশোধ কৰিলে 5% ৰেহাই পোৱা যায়। যিহেতু 4ৰ্থ দিনা পৰিশোধ কৰা হৈছে, সেয়েহে 5% ৰেহাই কাটি পৰিশোধ কৰিবলগীয়া ধন হ'ব 700 − (700 × 5 / 100) = 700 − 35 = ₹665।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001917",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When the terms of an invoice are Cash 15, 9/4, 6/8, n/10, what is the amount payable on the 9th day for ₹820?",
+      "as": "নগদ 15, 9/4, 6/8, n/10 বীজকৰ চৰ্ত থাকিলে ₹820-ৰ বাবে 9ম দিনা পৰিশোধ কৰিবলগীয়া ধনৰাশি কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹800",
+        "₹811",
+        "₹820",
+        "None of these"
+      ],
+      "as": [
+        "₹800",
+        "₹811",
+        "₹820",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "According to the terms '9/4, 6/8, n/10', a 9% discount applies within 4 days and a 6% discount applies within 8 days. On the 9th day, no discount applies (net amount due within 10 days), so the full amount of ₹820 must be paid.",
+      "as": "বীজকৰ চৰ্ত '9/4, 6/8, n/10' অনুসৰি 4 দিনৰ ভিতৰত 9% আৰু 8 দিনৰ ভিতৰত 6% ৰেহাই পোৱা যায়। 9ম দিনা কোনো ৰেহাই প্ৰযোজ্য নহয় (n/10 মানে 10 দিনৰ ভিতৰত সম্পূৰ্ণ ধন পৰিশোধ), সেয়েহে ₹820-য়েই পৰিশোধ কৰিব লাগিব।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001918",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Kishor marks his goods 10% above the cost price and gives a 10% commission to customers. Write his profit or loss percentage?",
+      "as": "কিশোৰে নিজৰ সামগ্ৰীত 10% বঢ়াই মূল্য অংকিত কৰে আৰু গ্ৰাহকসকলক 10% কমিচন দিয়ে। তেওঁৰ লাভ বা লোকচানৰ শতাংশ লিখক?"
+    },
+    "options": {
+      "en": [
+        "2% profit",
+        "1% loss",
+        "2% loss",
+        "None of these"
+      ],
+      "as": [
+        "2% লাভ",
+        "1% লোকচান",
+        "2% লোকচান",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let Kishor's cost price be ₹100. Marking it 10% higher gives a marked price of ₹110. After giving a 10% commission on ₹110, the selling price is 110 × 0.90 = ₹99. Since ₹99 is ₹1 less than ₹100, he suffers a 1% loss.",
+      "as": "ধৰা হ'ল কিশোৰৰ সামগ্ৰীৰ ক্ৰয় মূল্য ₹100। 10% বঢ়াই অংকিত কৰিলে অংকিত মূল্য হয় ₹110। ইয়াৰ ওপৰত 10% কমিচন দিলে বিক্ৰয় মূল্য হয় 110 × 0.90 = ₹99। যিহেতু ₹99 ক্ৰয় মূল্য ₹100-তকৈ ₹1 কম, গতিকে তেওঁৰ 1% লোকচান হ'ব।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001919",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A trader sells an article priced at ₹120 after deducting a 10% commission. Find the selling price of the article?",
+      "as": "এজন ব্যৱসায়ীয়ে ₹120-ৰ বস্তু এটা 10% কমিচন কাটি বিক্ৰী কৰে। বস্তুটোৰ বিক্ৰয় মূল্য নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "₹108",
+        "₹110",
+        "₹98",
+        "None of these"
+      ],
+      "as": [
+        "₹108",
+        "₹110",
+        "₹98",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The price of the article is ₹120 and the commission rate is 10%. The commission amount is 120 × (10 / 100) = ₹12. Subtracting the commission gives the selling price: ₹120 − ₹12 = ₹108.",
+      "as": "বস্তুটোৰ মূল্য ₹120 আৰু ইয়াৰ ওপৰত 10% কমিচন দিয়া হৈছে। গতিকে কমিচনৰ পৰিমাণ হ'ব 120 × (10 / 100) = ₹12। মূল দামৰ পৰা কমিচন বাদ দিলে বস্তুটোৰ বিক্ৰয় মূল্য হ'ব ₹120 − ₹12 = ₹108।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001920",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The marked price of an article is ₹2000. On this, successive discounts of 15% and 20% are payable. Due to changing seasons, the shopkeeper announced an additional 25% discount. How much less will have to be paid now compared to earlier?",
+      "as": "এটা বস্তুৰ অংকিত মূল্য ₹2000। ইয়াত 15% আৰু 20% ক্ৰমিক ৰেহাই দিয়া হয়। বতৰ সলনি হোৱাৰ বাবে দোকানীজনে অতিৰিক্ত 25% ৰেহাইৰ ঘোষণা কৰিলে। এতিয়া আগতকৈ কিমান কম মূল্য দিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "₹1340",
+        "₹440",
+        "₹24",
+        "₹340"
+      ],
+      "as": [
+        "₹1340",
+        "₹440",
+        "₹24",
+        "₹340"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Earlier selling price after 15% and 20% discounts = 2000 × 0.85 × 0.80 = ₹1360. With an additional 25% discount, the new selling price = 1360 × 0.75 = ₹1020. Thus, the customer pays ₹1360 − ₹1020 = ₹340 less than earlier.",
+      "as": "আগতে 15% আৰু 20% ৰেহাইৰ পিছত বিক্ৰয় মূল্য আছিল 2000 × 0.85 × 0.80 = ₹1360। এতিয়া অতিৰিক্ত 25% ৰেহাই দিয়াত নতুন বিক্ৰয় মূল্য হ'ব 1360 × 0.75 = ₹1020। গতিকে আগতকৈ ₹1360 − ₹1020 = ₹340 কম মূল্য দিব লাগিব।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001921",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a possible discount series?",
+      "as": "তলৰ কোনটো এটা সম্ভৱপৰ ৰেহাই শ্ৰেণী?"
+    },
+    "options": {
+      "en": [
+        "100%, 40%, 60%",
+        "40%, 50%, 70%",
+        "125%, 30%, 70%",
+        "160%, 70%, 40%"
+      ],
+      "as": [
+        "100%, 40%, 60%",
+        "40%, 50%, 70%",
+        "125%, 30%, 70%",
+        "160%, 70%, 40%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A valid discount in a series can never be 100% or more than 100%, because a 100% discount already reduces the price to zero (free), and discounts above 100% would make the price negative. Only option (b) 40%, 50%, 70% has all discounts strictly less than 100%.",
+      "as": "কোনো এটা ৰেহাই শ্ৰেণীত ৰেহাই কেতিয়াও 100% বা তাতকৈ বেছি হ'ব নোৱাৰে, কাৰণ 100% ৰেহাই দিলে মূল্য শূন্য হয় আৰু তাতকৈ বেছি হ'লে মূল্য ঋণাত্মক হৈ পৰিব। কেৱল বিকল্প (b) 40%, 50%, 70%-তহে সকলো ৰেহাই 100%-তকৈ কম।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001922",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "An invoice of ₹9700 has the following terms—Cash 6, 5/10, 4/20, 2/30, n/40. What will be the payment amount on the 15th day?",
+      "as": "₹9700-ৰ এখন বীজকৰ চৰ্তসমূহ তলত দিয়া ধৰণৰ— নগদ 6, 5/10, 4/20, 2/30, n/40। 15তম দিনা পৰিশোধ কৰিবলগীয়া ধনৰাশি কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹9322",
+        "₹9313",
+        "₹9314",
+        "₹9312"
+      ],
+      "as": [
+        "₹9322",
+        "₹9313",
+        "₹9314",
+        "₹9312"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The 15th day falls after 10 days and within 20 days, so the term '4/20' (4% discount within 20 days) applies. Subtracting 4% from ₹9700 gives the payment amount: 9700 × (96 / 100) = ₹9312.",
+      "as": "15তম দিনটো 10 দিনৰ পিছত কিন্তু 20 দিনৰ ভিতৰত পৰে, সেয়েহে ইয়াত '4/20' চৰ্ত অৰ্থাৎ 4% ৰেহাই প্ৰযোজ্য হ'ব। ₹9700-ৰ পৰা 4% ৰেহাই দিলে পৰিশোধ কৰিবলগীয়া ধন হ'ব 9700 × (96 / 100) = ₹9312।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001923",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The marked price of a fan is ₹1600, on which successive discounts of 50% and 30% are given. What is the selling price of the fan?",
+      "as": "এখন ফেনৰ অংকিত মূল্য ₹1600, যাৰ ওপৰত ক্ৰমিক ৰেহাই 50% আৰু 30% হ'লে ফেনখনৰ বিক্ৰয় মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹800",
+        "₹240",
+        "₹560",
+        "₹224"
+      ],
+      "as": [
+        "₹800",
+        "₹240",
+        "₹560",
+        "₹224"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The marked price of the fan is ₹1600. After applying the first discount of 50%, the price drops to 1600 × (50 / 100) = ₹800. Applying the second discount of 30% on ₹800 gives the selling price: 800 × (70 / 100) = ₹560.",
+      "as": "ফেনখনৰ অংকিত মূল্য ₹1600। ইয়াৰ ওপৰত 50% আৰু 30% ক্ৰমিক ৰেহাই দিলে ফেনখনৰ চূড়ান্ত বিক্ৰয় মূল্য হ'ব 1600 × (50 / 100) × (70 / 100) = 800 × 0.70 = ₹560। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (c) ₹560।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001924",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Successive discounts of 10%, 20%, and 40% are payable on a saree priced at ₹1200. What is the payment amount for the saree by the customer?",
+      "as": "₹1200 মূল্যৰ এখন শাৰীত 10%, 20%, 40% ক্ৰমিক ৰেহাই দিয়া হয়। গ্ৰাহকে শাৰীখনৰ বাবে পৰিশোধ কৰিবলগীয়া ধনৰাশি কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹864",
+        "₹345.60",
+        "₹518.40",
+        "None of these"
+      ],
+      "as": [
+        "₹864",
+        "₹345.60",
+        "₹518.40",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Starting from ₹1200 and applying successive discounts of 10%, 20%, and 40%, the final payment amount is 1200 × (90 / 100) × (80 / 100) × (60 / 100) = 1200 × 0.432 = ₹518.40.",
+      "as": "শাৰীখনৰ অংকিত মূল্য ₹1200-ৰ ওপৰত ক্ৰমে 10%, 20% আৰু 40% ৰেহাই দিলে গ্ৰাহকে পৰিশোধ কৰিবলগীয়া চূড়ান্ত ধনৰাশি হ'ব 1200 × (90 / 100) × (80 / 100) × (60 / 100) = 1200 × 0.432 = ₹518.40।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001925",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The marked price of a small cooker is ₹225. If successive discounts of 15% and 20% are given on it, what is the selling price of the cooker?",
+      "as": "এটা সৰু কুকাৰৰ অংকিত মূল্য ₹225। যদি ইয়াত 15% আৰু 20% ক্ৰমিক ৰেহাই দিয়া হয়, তেন্তে কুকাৰটোৰ বিক্ৰয় মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹191",
+        "₹135",
+        "₹153",
+        "₹140"
+      ],
+      "as": [
+        "₹191",
+        "₹135",
+        "₹153",
+        "₹140"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "With a marked price of ₹225 and successive discounts of 15% and 20%, the selling price of the cooker is 225 × (85 / 100) × (80 / 100) = 225 × 0.68 = ₹153.",
+      "as": "কুকাৰটোৰ অংকিত মূল্য ₹225-ৰ ওপৰত 15% আৰু 20% ক্ৰমিক ৰেহাই দিলে কুকাৰটোৰ বিক্ৰয় মূল্য হ'ব 225 × (85 / 100) × (80 / 100) = 225 × 0.68 = ₹153। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (c) ₹153।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001926",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A radio priced at ₹1000 is available at a 10% discount. The shopkeeper gives an additional discount on cash payment, and Anil bought it for ₹855 by paying cash. What is the rate of cash payment discount?",
+      "as": "₹1000 মূল্যৰ এটা ৰেডিঅ' 10% ৰেহাইত পোৱা যায়। দোকানীজনে নগদ ধন দিলে অতিৰিক্ত ৰেহাই দিয়ে আৰু অনিলে নগদ ধন দি ₹855-ত কিনিলে। নগদ পৰিশোধৰ ৰেহাইৰ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "2%",
+        "5%",
+        "7%",
+        "9%"
+      ],
+      "as": [
+        "2%",
+        "5%",
+        "7%",
+        "9%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "After the initial 10% discount on ₹1000, the price becomes 1000 × 0.90 = ₹900. Anil bought it for ₹855, receiving an additional cash discount of ₹900 − ₹855 = ₹45. Thus, the cash discount rate is (45 / 900) × 100 = 5%.",
+      "as": "ৰেডিঅ'টোৰ অংকিত মূল্য ₹1000-ৰ ওপৰত প্ৰথমে 10% ৰেহাই দিয়াত মূল্য হয় ₹900। অনিলে নগদ ধন দি ₹855-ত কিনাত তেওঁ অতিৰিক্ত নগদ ৰেহাই পালে ₹900 − ₹855 = ₹45। গতিকে নগদ ৰেহাইৰ হাৰ হ'ব (45 / 900) × 100 = 5%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001927",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A mechanic bought an old scooter marked at ₹7000 and received successive discounts of 10% and 20% on it. He spent ₹500 on repairs and sold it for ₹6094. What is the profit or loss percentage?",
+      "as": "এজন মেকানিকে ₹7000 অংকিত মূল্যৰ এখন পুৰণি স্কুটাৰ কিনিলে, য'ত তেওঁ 10% আৰু 20% ক্ৰমিক ৰেহাই পালে। তেওঁ মেৰামতিৰ বাবে ₹500 খৰচ কৰিলে আৰু স্কুটাৰখন ₹6094-ত বিক্ৰী কৰিলে। লাভ বা লোকচানৰ শতাংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "5% profit",
+        "10% profit",
+        "15% loss",
+        "10% loss"
+      ],
+      "as": [
+        "5% লাভ",
+        "10% লাভ",
+        "15% লোকচান",
+        "10% লোকচান"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "After successive discounts of 10% and 20% on ₹7000, the purchase price is 7000 × 0.90 × 0.80 = ₹5040. Adding ₹500 for repairs gives a total cost price of ₹5040 + ₹500 = ₹5540. Selling it for ₹6094 yields a profit of ₹6094 − ₹5540 = ₹554, so profit percentage = (554 / 5540) × 100 = 10% profit.",
+      "as": "₹7000-ৰ ওপৰত 10% আৰু 20% ক্ৰমিক ৰেহাইৰ পিছত স্কুটাৰখনৰ ক্ৰয় মূল্য = 7000 × 0.90 × 0.80 = ₹5040। মেৰামতিৰ ₹500 যোগ কৰিলে মুঠ খৰচ হয় ₹5040 + ₹500 = ₹5540। ₹6094-ত বিক্ৰী কৰাত লাভ = ₹6094 − ₹5540 = ₹554, গতিকে লাভৰ শতাংশ = (554 / 5540) × 100 = 10% লাভ।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001928",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "An article with a marked price of ₹975 is sold for ₹897. What is the discount percentage?",
+      "as": "₹975 অংকিত মূল্যৰ এটা বস্তু ₹897-ত বিক্ৰী কৰা হয়। ৰেহাইৰ শতাংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "10%",
+        "12%",
+        "6%",
+        "8%"
+      ],
+      "as": [
+        "10%",
+        "12%",
+        "6%",
+        "8%"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The marked price is ₹975 and the selling price is ₹897, so the discount given is ₹975 − ₹897 = ₹78. Dividing the discount by the marked price gives the discount percentage: (78 / 975) × 100 = 8%.",
+      "as": "ইয়াত বস্তুটোৰ অংকিত মূল্য ₹975 আৰু বিক্ৰয় মূল্য ₹897 দিয়া আছে। গতিকে বস্তুটোৰ ওপৰত দিয়া ৰেহাইৰ পৰিমাণ হ'ব ₹975 − ₹897 = ₹78। এতিয়া অংকিত মূল্যৰ ওপৰত ৰেহাইৰ শতাংশ উলিয়ালে পোৱা যায় (78 / 975) × 100 = 8%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001929",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the single discount equivalent to the discount series of 10%, 20%, and 25%?",
+      "as": "10%, 20% আৰু 25% ৰেহাই শ্ৰেণীৰ সমতুল্য একক ৰেহাই নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "46%",
+        "52%",
+        "55%",
+        "45%"
+      ],
+      "as": [
+        "46%",
+        "52%",
+        "55%",
+        "45%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the marked price be ₹100. After successive discounts of 10%, 20%, and 25%, the selling price is 100 × 0.90 × 0.80 × 0.75 = ₹54. Therefore, the single equivalent discount is 100 − 54 = 46%.",
+      "as": "ধৰা হ'ল অংকিত মূল্য ₹100। 10%, 20% আৰু 25% ক্ৰমিক ৰেহাই দিয়াৰ পিছত বিক্ৰয় মূল্য হ'ব 100 × 0.90 × 0.80 × 0.75 = ₹54। গতিকে সমতুল্য একক ৰেহাই হ'ব 100 − 54 = 46%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001930",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference between successive discounts of 40% followed by 30% and 45% followed by 20% on the marked price of an article is ₹12. What is the marked price of that article?",
+      "as": "এটা বস্তুৰ অংকিত মূল্যৰ ওপৰত 40% তাৰ পিছত 30% আৰু 45% তাৰ পিছত 20% ক্ৰমিক ৰেহাইৰ মাজৰ পাৰ্থক্য ₹12। সেই বস্তুটোৰ অংকিত মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹600",
+        "₹800",
+        "₹200",
+        "₹400"
+      ],
+      "as": [
+        "₹600",
+        "₹800",
+        "₹200",
+        "₹400"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The equivalent discount for 40% and 30% is 40 + 30 − (40 × 30)/100 = 58%. The equivalent discount for 45% and 20% is 45 + 20 − (45 × 20)/100 = 56%. Their difference is 58% − 56% = 2%, which equals ₹12. Thus, the marked price (100%) is (12 / 2) × 100 = ₹600.",
+      "as": "40% আৰু 30%-ৰ সমতুল্য ৰেহাই = 40 + 30 − 12 = 58%, আনহাতে 45% আৰু 20%-ৰ সমতুল্য ৰেহাই = 45 + 20 − 9 = 56%। দুয়োটাৰ পাৰ্থক্য 58% − 56% = 2%, যিটো ₹12-ৰ সমান। গতিকে অংকিত মূল্য = (12 / 2) × 100 = ₹600।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001931",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The price of a book listed in a catalogue is ₹100. A seller sells 3 such books for ₹274.50 after giving a special discount. Find the rate of discount?",
+      "as": "এখন কিতাপৰ তালিকাত দিয়া মূল্য ₹100। এজন বিক্ৰেতাই এনে 3 খন কিতাপ কোনো বিশেষ ৰেহাইত ₹274.50-ত বিক্ৰী কৰে। ৰেহাইৰ হাৰ নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "8.5%",
+        "8.34%",
+        "8.33%",
+        "8.16%"
+      ],
+      "as": [
+        "8.5%",
+        "8.34%",
+        "8.33%",
+        "8.16%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The marked price of 3 books is 3 × ₹100 = ₹300, and the selling price of 3 books is ₹274.50. The discount given is ₹300 − ₹274.50 = ₹25.50. Thus, the discount rate is (25.50 / 300) × 100 = 8.5%.",
+      "as": "3 খন কিতাপৰ মুঠ অংকিত মূল্য = 3 × ₹100 = ₹300 আৰু বিক্ৰয় মূল্য = ₹274.50। গতিকে দিয়া ৰেহাইৰ পৰিমাণ = ₹300 − ₹274.50 = ₹25.50। সেয়েহে ৰেহাইৰ হাৰ হ'ব (25.50 / 300) × 100 = 8.5%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001932",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The marked price of an article is 40% more than its cost price. What is the rate of discount to be given on it to earn a 12% profit?",
+      "as": "এটা বস্তুৰ অংকিত মূল্য ইয়াৰ ক্ৰয় মূল্যতকৈ 40% বেছি। তেন্তে 12% লাভ পাবলৈ তাৰ ওপৰত দিবলগীয়া ৰেহাইৰ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "21%",
+        "18%",
+        "20%",
+        "15%"
+      ],
+      "as": [
+        "21%",
+        "18%",
+        "20%",
+        "15%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the cost price be ₹100. Marking it 40% higher gives a marked price of ₹140. To earn a 12% profit, the selling price must be ₹112. The discount is ₹140 − ₹112 = ₹28, so the discount rate is (28 / 140) × 100 = 20%.",
+      "as": "ধৰা হ'ল বস্তুটোৰ ক্ৰয় মূল্য ₹100। 40% বেছিকৈ অংকিত কৰিলে অংকিত মূল্য হয় ₹140। 12% লাভ পাবলৈ হ'লে বিক্ৰয় মূল্য হ'ব লাগিব ₹112। গতিকে ৰেহাই = ₹140 − ₹112 = ₹28, আৰু ৰেহাইৰ হাৰ = (28 / 140) × 100 = 20%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001933",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Successive discounts of 10% and 20% are equivalent to a total discount of—?",
+      "as": "10% আৰু 20%-ৰ ক্ৰমিক ৰেহাই মুঠ কিমান শতাংশ ৰেহাইৰ সমান—?"
+    },
+    "options": {
+      "en": [
+        "15%",
+        "30%",
+        "24%",
+        "28%"
+      ],
+      "as": [
+        "15%",
+        "30%",
+        "24%",
+        "28%"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the successive discount formula x + y − (xy / 100) with x = 10% and y = 20%, the equivalent single discount is 10 + 20 − (10 × 20) / 100 = 30 − 2 = 28%.",
+      "as": "ক্ৰমিক ৰেহাইৰ সূত্ৰ x + y − (xy / 100) ব্যৱহাৰ কৰিলে, য'ত x = 10% আৰু y = 20%, মুঠ সমতুল্য ৰেহাই হ'ব 10 + 20 − (10 × 20) / 100 = 30 − 2 = 28%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001934",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The marked price of a watch is ₹720. A person bought it for ₹550.80 after getting two successive discounts. If the first discount was 10%, what is the second discount?",
+      "as": "এটা ঘড়ীৰ অংকিত মূল্য ₹720। এজন ব্যক্তিয়ে দুটা ক্ৰমিক ৰেহাই লাভ কৰি সেইটো ₹550.80-ত কিনিলে। যদি প্ৰথম ৰেহাই 10% আছিল, তেন্তে দ্বিতীয় ৰেহাই কিমান?"
+    },
+    "options": {
+      "en": [
+        "12%",
+        "14%",
+        "15%",
+        "18%"
+      ],
+      "as": [
+        "12%",
+        "14%",
+        "15%",
+        "18%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "After the first 10% discount on ₹720, the price becomes 720 × 0.90 = ₹648. Since the final selling price is ₹550.80, the second discount amount is ₹648 − ₹550.80 = ₹97.20. Thus, the second discount rate is (97.20 / 648) × 100 = 15%.",
+      "as": "₹720-ৰ ওপৰত প্ৰথম 10% ৰেহাইৰ পিছত মূল্য হয় 720 × 0.90 = ₹648। চূড়ান্ত বিক্ৰয় মূল্য ₹550.80 হোৱাত দ্বিতীয় ৰেহাইৰ পৰিমাণ = ₹648 − ₹550.80 = ₹97.20। গতিকে দ্বিতীয় ৰেহাইৰ হাৰ হ'ব (97.20 / 648) × 100 = 15%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001935",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the cost price of an article is 5/9 of its marked price and the profit is 20%, what is the discount percentage?",
+      "as": "যদি এটা বস্তুৰ ক্ৰয় মূল্য ইয়াৰ অংকিত মূল্যৰ 5/9 অংশ হয় আৰু লাভ 20% হয়, তেন্তে ৰেহাইৰ শতাংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "33 1/3%",
+        "63 1/3%",
+        "66 1/2%",
+        "70 1/3%"
+      ],
+      "as": [
+        "33 1/3%",
+        "63 1/3%",
+        "66 1/2%",
+        "70 1/3%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the cost price be ₹5 and the marked price be ₹9. With a 20% profit, the selling price is 5 × (120 / 100) = ₹6. The discount given on the marked price of ₹9 is ₹9 − ₹6 = ₹3, so the discount percentage is (3 / 9) × 100 = 33 1/3%.",
+      "as": "ধৰা হ'ল ক্ৰয় মূল্য ₹5 আৰু অংকিত মূল্য ₹9। 20% লাভ কৰিলে বিক্ৰয় মূল্য হ'ব 5 × (120 / 100) = ₹6। ₹9 অংকিত মূল্যত দিয়া ৰেহাই = ₹9 − ₹6 = ₹3, গতিকে ৰেহাইৰ শতাংশ = (3 / 9) × 100 = 33 1/3%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001936",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For a meal at a restaurant, a customer got a 10% instant discount, but he paid 2.5% CGST and 2.5% SGST on the remaining amount after the discount. Had he got a ₹200 discount and paid the above taxes on the remaining amount, he would have had to pay ₹42 more. What was the price of the meal before the discount?",
+      "as": "এখন ৰেষ্টুৰেণ্টত আহাৰৰ বাবে এজন গ্ৰাহকে তাৎক্ষণিকভাৱে 10% ৰেহাই পালে, কিন্তু ৰেহাইৰ পিছত বাকী থকা ধনৰ ওপৰত তেওঁ 2.5% CGST আৰু 2.5% SGST পৰিশোধ কৰিলে। যদি তেওঁ ₹200 ৰেহাই পালেহেঁতেন আৰু তাৰ পিছত বাকী ধনৰ ওপৰত উক্ত কৰ দিলেহেঁতেন, তেন্তে তেওঁ ₹42 বেছি পৰিশোধ কৰিব লগা হ'লহেঁতেন। ৰেহাইৰ আগতে আহাৰৰ মূল্য কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "₹3200",
+        "₹2400",
+        "₹2000",
+        "₹3600"
+      ],
+      "as": [
+        "₹3200",
+        "₹2400",
+        "₹2000",
+        "₹3600"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the price before discount be x. Total tax is 2.5% + 2.5% = 5%. In the first case, final bill = 0.90x × 1.05 = 0.945x. In the second case, final bill = (x − 200) × 1.05 = 1.05x − 210. Since the second bill is ₹42 higher, (1.05x − 210) − 0.945x = 42, which gives 0.105x = 252, so x = ₹2400.",
+      "as": "ধৰা হ'ল ৰেহাইৰ আগতে মূল্য x। মুঠ কৰ = 2.5% + 2.5% = 5%। প্ৰথম ক্ষেত্ৰত মুঠ বিল = 0.90x × 1.05 = 0.945x। দ্বিতীয় ক্ষেত্ৰত মুঠ বিল = (x − 200) × 1.05 = 1.05x − 210। প্ৰশ্ন অনুসৰি (1.05x − 210) − 0.945x = 42, অৰ্থাৎ 0.105x = 252, গতিকে x = ₹2400।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001937",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There was a 25% discount on bags. A woman bought a bag and paid ₹600 in cash. What was the price tag (in ₹) on the bag?",
+      "as": "বেগসমূহৰ ওপৰত 25% ৰেহাই আছিল। এগৰাকী মহিলাই এটা বেগ কিনি নগদ ₹600 পৰিশোধ কৰিলে। বেগটোত কিমান মূল্যৰ টেগ (টকাত) আছিল?"
+    },
+    "options": {
+      "en": [
+        "800",
+        "950",
+        "750",
+        "825"
+      ],
+      "as": [
+        "800",
+        "950",
+        "750",
+        "825"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The woman paid ₹600 in cash after receiving a 25% discount on the price tag, so ₹600 represents 75% of the price tag. Dividing 600 by 0.75 gives 600 / 0.75 = ₹800, which is the price tag on the bag. Hence, (a) ₹800 is correct.",
+      "as": "মহিলাগৰাকীয়ে মূল্য টেগৰ ওপৰত 25% ৰেহাই পাই নগদ ₹600 পৰিশোধ কৰিলে, গতিকে ₹600 হ'ল মূল্য টেগৰ 75%। 600 ক 0.75 ৰে হৰণ কৰিলে 600 / 0.75 = ₹800 পোৱা যায়, যি বেগটোৰ মূল্য টেগ। সেয়ে সঠিক উত্তৰ হৈছে (a) ₹800।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001938",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A dealer buys an article with two successive discounts of 10% and 8% on a marked price of ₹20,000. He spends ₹1440 on repairs and sells it for ₹20,000. What is his profit/loss percentage (correct to one decimal place)?",
+      "as": "এজন ডিলাৰে ₹20,000 অংকিত মূল্যৰ ওপৰত 10% আৰু 8%-ৰ দুটা ক্ৰমিক ৰেহাইৰ সৈতে এটা বস্তু কিনে। তেওঁ মেৰামতিৰ বাবে ₹1440 খৰচ কৰে আৰু বস্তুটো ₹20,000-ত বিক্ৰী কৰে। তেওঁৰ লাভ/লোকচানৰ শতাংশ কিমান (দশমিকৰ এটা স্থানলৈকে শুদ্ধ)?"
+    },
+    "options": {
+      "en": [
+        "12.3% loss",
+        "12.3% profit",
+        "11.1% profit",
+        "11.1% loss"
+      ],
+      "as": [
+        "12.3% লোকচান",
+        "12.3% লাভ",
+        "11.1% লাভ",
+        "11.1% লোকচান"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Purchase price after 10% and 8% discounts on ₹20,000 = 20,000 × 0.90 × 0.92 = ₹16,560. Adding ₹1440 for repairs gives a total cost price of 16,560 + 1440 = ₹18,000. Selling it for ₹20,000 earns a profit of ₹2,000, so profit percentage = (2000 / 18000) × 100 = 11.1% profit.",
+      "as": "₹20,000-ৰ ওপৰত 10% আৰু 8% ৰেহাইৰ পিছত ক্ৰয় মূল্য = 20,000 × 0.90 × 0.92 = ₹16,560। মেৰামতিৰ ₹1440 যোগ কৰিলে মুঠ খৰচ = ₹18,000। ₹20,000-ত বিক্ৰী কৰাত লাভ = ₹2000, গতিকে লাভৰ শতাংশ = (2000 / 18000) × 100 = 11.1% লাভ।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001939",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The marked price of an article is ₹900. It is sold for ₹648 after two successive discounts. The first discount was 20%. What was the rate of the second discount?",
+      "as": "এটা বস্তুৰ অংকিত মূল্য ₹900। দুটা ক্ৰমিক ৰেহাইৰ পিছত ইয়াক ₹648-ত বিক্ৰী কৰা হয়। প্ৰথম ৰেহাই 20% আছিল। দ্বিতীয় ৰেহাইৰ হাৰ কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "15",
+        "12.5",
+        "10",
+        "16"
+      ],
+      "as": [
+        "15",
+        "12.5",
+        "10",
+        "16"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "After the first 20% discount on ₹900, the price becomes 900 × 0.80 = ₹720. Since the article was finally sold for ₹648, the second discount is ₹720 − ₹648 = ₹72. Thus, the rate of the second discount is (72 / 720) × 100 = 10%.",
+      "as": "₹900-ৰ ওপৰত প্ৰথম 20% ৰেহাইৰ পিছত মূল্য হয় 900 × 0.80 = ₹720। চূড়ান্ত বিক্ৰয় মূল্য ₹648 হোৱাত দ্বিতীয় ৰেহাই = ₹720 − ₹648 = ₹72। গতিকে দ্বিতীয় ৰেহাইৰ হাৰ হ'ব (72 / 720) × 100 = 10%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001940",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "An article is sold for ₹547.40 after successive discounts of 30% and 15%. What is the marked price of that article?",
+      "as": "এটা বস্তু 30% আৰু 15%-ৰ ক্ৰমিক ৰেহাইৰ পিছত ₹547.40-ত বিক্ৰী কৰা হয়। সেই বস্তুটোৰ অংকিত মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹940",
+        "₹900",
+        "₹920",
+        "₹960"
+      ],
+      "as": [
+        "₹940",
+        "₹900",
+        "₹920",
+        "₹960"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the marked price be x. After successive discounts of 30% and 15%, the selling price is x × (70 / 100) × (85 / 100) = 0.595x. Given 0.595x = 547.40, we get x = 547.40 / 0.595 = ₹920.",
+      "as": "ধৰা হ'ল বস্তুটোৰ অংকিত মূল্য x। 30% আৰু 15% ক্ৰমিক ৰেহাইৰ পিছত বিক্ৰয় মূল্য হ'ব x × 0.70 × 0.85 = 0.595x। প্ৰশ্ন অনুসৰি 0.595x = 547.40, গতিকে x = 547.40 / 0.595 = ₹920।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001941",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A shopkeeper marks his goods 40% above the cost price and gives a 25% discount on the marked price. What is his profit or loss percentage?",
+      "as": "এজন দোকানীয়ে ক্ৰয় মূল্যতকৈ 40% বেছিকৈ নিজৰ সামগ্ৰীৰ মূল্য অংকিত কৰে আৰু অংকিত মূল্যৰ ওপৰত 25% ৰেহাই দিয়ে। তেওঁৰ লাভ বা লোকচানৰ শতাংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "15% profit",
+        "5% loss",
+        "10% loss",
+        "5% profit"
+      ],
+      "as": [
+        "15% লাভ",
+        "5% লোকচান",
+        "10% লোকচান",
+        "5% লাভ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the cost price be ₹100. Marking it 40% higher gives a marked price of ₹140. After giving a 25% discount on ₹140, the selling price is 140 × 0.75 = ₹105. Thus, his profit percentage is 105 − 100 = 5% profit.",
+      "as": "ধৰা হ'ল ক্ৰয় মূল্য ₹100। 40% বেছিকৈ অংকিত কৰিলে অংকিত মূল্য হয় ₹140। ইয়াৰ ওপৰত 25% ৰেহাই দিলে বিক্ৰয় মূল্য হয় 140 × 0.75 = ₹105। গতিকে তেওঁৰ লাভৰ শতাংশ হ'ব 105 − 100 = 5% লাভ।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001942",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The marked price of a computer is ₹48,000 and the discount is 13%. What additional discount (in percentage) should be given to the customer so that the price of the computer becomes ₹39,672?",
+      "as": "এটা কম্পিউটাৰৰ অংকিত মূল্য ₹48,000 আৰু ৰেহাই 13%। গ্ৰাহকক কিমান অতিৰিক্ত ৰেহাই (শতাংশত) দিব লাগে যাতে কম্পিউটাৰটোৰ মূল্য ₹39,672 হয়?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "5",
+        "8",
+        "9"
+      ],
+      "as": [
+        "10",
+        "5",
+        "8",
+        "9"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "After the 13% discount on ₹48,000, the price becomes 48,000 × 0.87 = ₹41,760. To bring the price down to ₹39,672, the additional discount needed is ₹41,760 − ₹39,672 = ₹2,088. Thus, the additional discount percentage is (2088 / 41760) × 100 = 5%.",
+      "as": "₹48,000-ত 13% ৰেহাইৰ পিছত মূল্য হয় 48,000 × 0.87 = ₹41,760। মূল্য ₹39,672 কৰিবলৈ অতিৰিক্ত ৰেহাই দিব লাগিব ₹41,760 − ₹39,672 = ₹2,088। গতিকে অতিৰিক্ত ৰেহাইৰ শতাংশ হ'ব (2088 / 41760) × 100 = 5%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001943",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ramesh marks his article at ₹6000 and earns a 60% profit even after giving a 20% discount. What is the cost price (in ₹) of the article?",
+      "as": "ৰমেশে নিজৰ বস্তুৰ মূল্য ₹6000 অংকিত কৰে আৰু 20% ৰেহাই দিয়াৰ পিছতো 60% লাভ কৰে। বস্তুটোৰ ক্ৰয় মূল্য (টকাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "3600",
+        "4800",
+        "3000",
+        "4200"
+      ],
+      "as": [
+        "3600",
+        "4800",
+        "3000",
+        "4200"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "With a marked price of ₹6000 and a 20% discount, the selling price is 6000 × 0.80 = ₹4800. Since this selling price yields a 60% profit, the cost price of the article is 4800 × (100 / 160) = ₹3000.",
+      "as": "ৰমেশে ₹6000 অংকিত মূল্যৰ ওপৰত 20% ৰেহাই দিয়াত বিক্ৰয় মূল্য হয় 6000 × 0.80 = ₹4800। যিহেতু এই বিক্ৰয় মূল্যত তেওঁৰ 60% লাভ হৈছে (অৰ্থাৎ ই ক্ৰয় মূল্যৰ 160%), সেয়েহে বস্তুটোৰ ক্ৰয় মূল্য হ'ব 4800 × (100 / 160) = ₹3000।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001944",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The cost price of an article is ₹x. It is marked up by 200%. After giving a 25% discount, it is sold for ₹540. What is the value of x (in ₹)?",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ₹x। ইয়াক 200% বঢ়াই অংকিত কৰা হ'ল। 25% ৰেহাই দিয়াৰ পিছত ইয়াক ₹540-ত বিক্ৰী কৰা হয়। x-ৰ মান (টকাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "360",
+        "250",
+        "300",
+        "240"
+      ],
+      "as": [
+        "360",
+        "250",
+        "300",
+        "240"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Marking up ₹x by 200% makes the marked price x + 2x = 3x. After giving a 25% discount on 3x, the selling price becomes 3x × 0.75 = 2.25x. Given 2.25x = 540, we get x = 540 / 2.25 = ₹240.",
+      "as": "₹x-ক 200% বঢ়াই অংকিত কৰিলে অংকিত মূল্য হয় x + 2x = 3x। 3x-ৰ ওপৰত 25% ৰেহাই দিলে বিক্ৰয় মূল্য হয় 3x × 0.75 = 2.25x। প্ৰশ্ন অনুসৰি 2.25x = 540, গতিকে x = 540 / 2.25 = ₹240।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001945",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A retailer marks his goods 150% above cost and gives a 40% discount. If the cost of the article is ₹800, what will be its selling price (in ₹)?",
+      "as": "এজন খুচুৰা বিক্ৰেতাই নিজৰ সামগ্ৰীৰ মূল্য 150% বঢ়াই অংকিত কৰে আৰু 40% ৰেহাই দিয়ে। যদি বস্তুটোৰ মূল্য ₹800 হয়, তেন্তে ইয়াৰ বিক্ৰয় মূল্য (টকাত) কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1200",
+        "1500",
+        "1000",
+        "2000"
+      ],
+      "as": [
+        "1200",
+        "1500",
+        "1000",
+        "2000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "With a cost price of ₹800, marking it up by 150% gives a marked price of 800 × (250 / 100) = ₹2000. After giving a 40% discount on ₹2000, the selling price is 2000 × (60 / 100) = ₹1200.",
+      "as": "বস্তুটোৰ ক্ৰয় মূল্য ₹800। ইয়াৰ ওপৰত 150% বঢ়াই অংকিত কৰিলে অংকিত মূল্য হয় 800 + (800 × 150 / 100) = ₹2000। এতিয়া এই অংকিত মূল্যৰ ওপৰত 40% ৰেহাই দিলে বস্তুটোৰ বিক্ৰয় মূল্য হ'ব 2000 × (60 / 100) = ₹1200।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001946",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There is a 25% discount on a Brand A television and a 40% discount on a Brand B television. After the discount, the price of B is ₹2250 more than the price of A after the discount. What is the marked price (in ₹) of A, if the marked price of B is ₹35,000?",
+      "as": "ব্ৰেণ্ড A-ৰ এটা টেলিভিছনত 25% ৰেহাই আছে আৰু ব্ৰেণ্ড B-ৰ টেলিভিছনত 40% ৰেহাই আছে। ৰেহাইৰ পিছত B-ৰ মূল্য ৰেহাইৰ পিছত A-ৰ মূল্যতকৈ ₹2250 বেছি। A-ৰ অংকিত মূল্য (টকাত) কিমান, যদি B-ৰ অংকিত মূল্য ₹35,000 হয়?"
+    },
+    "options": {
+      "en": [
+        "18750",
+        "21000",
+        "25000",
+        "17850"
+      ],
+      "as": [
+        "18750",
+        "21000",
+        "25000",
+        "17850"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The marked price of Brand B is ₹35,000. After a 40% discount, B's selling price is 35,000 × 0.60 = ₹21,000. Since B's discounted price is ₹2250 more than A's discounted price, A's selling price is 21,000 − 2250 = ₹18,750. With a 25% discount on A, 75% of A's marked price = 18,750, so A's marked price = 18,750 / 0.75 = ₹25,000.",
+      "as": "B-ৰ অংকিত মূল্য ₹35,000-ত 40% ৰেহাইৰ পিছত বিক্ৰয় মূল্য = 35,000 × 0.60 = ₹21,000। যিহেতু B-ৰ মূল্য A-ৰ বিক্ৰয় মূল্যতকৈ ₹2250 বেছি, গতিকে A-ৰ বিক্ৰয় মূল্য = 21,000 − 2250 = ₹18,750। A-ত 25% ৰেহাই থকা বাবে A-ৰ অংকিত মূল্য = 18,750 / 0.75 = ₹25,000।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001947",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The selling price of an article is ₹816 if a 15% discount is given on it. If a 25% discount is given, what will be the selling price (in ₹) of the article?",
+      "as": "এটা বস্তুৰ বিক্ৰয় মূল্য ₹816 হয় যদি তাৰ ওপৰত 15% ৰেহাই দিয়া হয়। যদি 25% ৰেহাই দিয়া হয়, তেন্তে বস্তুটোৰ বিক্ৰয় মূল্য (টকাত) কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "750",
+        "720",
+        "800",
+        "700"
+      ],
+      "as": [
+        "750",
+        "720",
+        "800",
+        "700"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Selling at a 15% discount means ₹816 equals 85% of the marked price. Thus, the marked price is 816 × (100 / 85) = ₹960. If a 25% discount is given on ₹960, the new selling price is 960 × (75 / 100) = ₹720.",
+      "as": "15% ৰেহাই দি ₹816-ত বিক্ৰী কৰাৰ অৰ্থ হৈছে ₹816-য়ে অংকিত মূল্যৰ 85%-ক বুজায়। গতিকে অংকিত মূল্য = 816 × (100 / 85) = ₹960। এতিয়া 25% ৰেহাই দিলে নতুন বিক্ৰয় মূল্য হ'ব 960 × (75 / 100) = ₹720।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001948",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A trader gives a 30% discount on the marked price. If he wants to earn a 17% profit, by what percentage above cost should he mark his article?",
+      "as": "এজন ব্যৱসায়ীয়ে অংকিত মূল্যৰ ওপৰত 30% ৰেহাই দিয়ে। যদি তেওঁ 17% লাভ কৰিব বিচাৰে, তেন্তে তেওঁ নিজৰ বস্তুটো কিমান শতাংশ অধিক মূল্যত অংকিত কৰিব লাগে?"
+    },
+    "options": {
+      "en": [
+        "72.08",
+        "48.93",
+        "67.14",
+        "32.6"
+      ],
+      "as": [
+        "72.08",
+        "48.93",
+        "67.14",
+        "32.6"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the cost price be ₹100. For a 17% profit, the selling price must be ₹117. Since a 30% discount is given on the marked price, 70% of MP = ₹117, so MP = (117 × 100) / 70 ≈ ₹167.14. Thus, he should mark the article 167.14 − 100 = 67.14% above cost.",
+      "as": "ধৰা হ'ল ক্ৰয় মূল্য ₹100। 17% লাভ পাবলৈ বিক্ৰয় মূল্য হ'ব লাগিব ₹117। অংকিত মূল্যত 30% ৰেহাই দিয়াৰ বাবে অংকিত মূল্যৰ 70% = ₹117, অৰ্থাৎ অংকিত মূল্য = (117 × 100) / 70 ≈ ₹167.14। গতিকে ক্ৰয় মূল্যতকৈ 67.14% বেছিকৈ অংকিত কৰিব লাগিব।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001949",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The selling price and cost price of an article are ₹3960 and ₹3600 respectively. If a 12% discount was given, by what percentage was its marked price increased?",
+      "as": "এটা বস্তুৰ বিক্ৰয় মূল্য আৰু ক্ৰয় মূল্য ক্ৰমে ₹3960 আৰু ₹3600। যদি 12% ৰেহাই দিয়া হৈছিল, তেন্তে ইয়াৰ অংকিত মূল্য কিমান শতাংশ বঢ়োৱা হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "25",
+        "30",
+        "35",
+        "20"
+      ],
+      "as": [
+        "25",
+        "30",
+        "35",
+        "20"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since ₹3960 is obtained after a 12% discount (88% of MP), the marked price is 3960 × (100 / 88) = ₹4500. Comparing this to the cost price of ₹3600, the markup is ₹4500 − ₹3600 = ₹900, which is (900 / 3600) × 100 = 25% above cost.",
+      "as": "12% ৰেহাইৰ পিছত বিক্ৰয় মূল্য ₹3960 হোৱাত অংকিত মূল্য = 3960 × (100 / 88) = ₹4500। ক্ৰয় মূল্য ₹3600-তকৈ এই অংকিত মূল্য ₹4500 − ₹3600 = ₹900 বেছি। গতিকে বঢ়োৱা শতাংশ হ'ব (900 / 3600) × 100 = 25%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001950",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The cost price of an article is ₹5500. It was sold at a profit of 9.09%. If the article was sold at a 20% discount, what is the marked price (in ₹) of the article?",
+      "as": "এটা বস্তুৰ ক্ৰয় মূল্য ₹5500। ইয়াক 9.09% লাভত বিক্ৰী কৰা হ'ল। যদি বস্তুটো 20% ৰেহাইত বিক্ৰী কৰা হৈছিল, তেন্তে বস্তুটোৰ অংকিত মূল্য (টকাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "6000",
+        "7500",
+        "6600",
+        "6800"
+      ],
+      "as": [
+        "6000",
+        "7500",
+        "6600",
+        "6800"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Note that 9.09% equals 1/11. So a 9.09% profit on ₹5500 is 5500 × (1 / 11) = ₹500, making the selling price ₹5500 + ₹500 = ₹6000. Since this selling price is after a 20% discount (80% of MP), the marked price is 6000 × (100 / 80) = ₹7500.",
+      "as": "9.09% মানে হৈছে 1/11 অংশ। গতিকে ₹5500-ৰ ওপৰত 9.09% লাভ = 5500 × (1 / 11) = ₹500, যাৰ ফলত বিক্ৰয় মূল্য হয় ₹6000। 20% ৰেহাইৰ পিছত এই বিক্ৰয় মূল্য পোৱা বাবে অংকিত মূল্য হ'ব 6000 × (100 / 80) = ₹7500।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001951",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Peter bought an article at a 20% discount on its original price. He sold it by increasing his purchase price by 40%. By what percentage is the new selling price more than the original price?",
+      "as": "পিটাৰে এটা বস্তু ইয়াৰ মূল দামতকৈ 20% ৰেহাইত কিনিলে। তেওঁ ইয়াক কিনা দামতকৈ 40% বঢ়াই বিক্ৰী কৰিলে। নতুন বিক্ৰয় মূল্য মূল দামতকৈ কিমান শতাংশ বেছি?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "8",
+        "7.5",
+        "12"
+      ],
+      "as": [
+        "10",
+        "8",
+        "7.5",
+        "12"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the original price of the article be ₹100. Peter bought it at a 20% discount for ₹80. He sold it at 40% above ₹80, so his selling price is 80 × (140 / 100) = ₹112. Therefore, the new selling price is 112 − 100 = 12% more than the original price.",
+      "as": "ধৰা হ'ল বস্তুটোৰ মূল দাম ₹100। পিটাৰে 20% ৰেহাইত ₹80-ত কিনিলে আৰু 40% বঢ়াই 80 × (140 / 100) = ₹112-ত বিক্ৰী কৰিলে। গতিকে নতুন বিক্ৰয় মূল্য মূল দাম ₹100-তকৈ 112 − 100 = 12% বেছি।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001952",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a computer with a marked price of ₹30,000 is sold for ₹28,000, what will be the rate of discount?",
+      "as": "যদি ₹30,000 অংকিত মূল্য থকা এটা কম্পিউটাৰ ₹28,000-ত বিক্ৰী কৰা হয়, তেন্তে ৰেহাইৰ হাৰ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "20%",
+        "7 1/7%",
+        "6 2/3%",
+        "15%"
+      ],
+      "as": [
+        "20%",
+        "7 1/7%",
+        "6 2/3%",
+        "15%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The marked price is ₹30,000 and the selling price is ₹28,000, giving a discount of ₹30,000 − ₹28,000 = ₹2,000. Dividing the discount by the marked price gives the discount rate: (2,000 / 30,000) × 100 = 20 / 3 = 6 2/3%.",
+      "as": "কম্পিউটাৰটোৰ অংকিত মূল্য ₹30,000 আৰু বিক্ৰয় মূল্য ₹28,000। গতিকে দিয়া ৰেহাইৰ পৰিমাণ হ'ব ₹30,000 − ₹28,000 = ₹2,000। অংকিত মূল্যৰ ওপৰত ৰেহাইৰ হাৰ উলিয়ালে পোৱা যায় (2,000 / 30,000) × 100 = 20 / 3 = 6 2/3%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001953",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A trader marks the selling price 25% above the cost price and gives a 10% discount at the time of sale. What is his profit percentage?",
+      "as": "এজন ব্যৱসায়ীয়ে ক্ৰয় মূল্যতকৈ 25% বেছিকৈ বিক্ৰয় মূল্য অংকিত কৰে আৰু বিক্ৰীৰ সময়ত 10% ৰেহাই দিয়ে। লাভৰ শতাংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "12 1/2%",
+        "12 1/3%",
+        "11 1/2%",
+        "12%"
+      ],
+      "as": [
+        "12 1/2%",
+        "12 1/3%",
+        "11 1/2%",
+        "12%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the cost price be ₹100. Marking the price 25% higher makes the marked price ₹125. Giving a 10% discount on ₹125 yields a selling price of 125 × 0.90 = ₹112.50. Thus, his profit percentage is 112.50 − 100 = 12.5% = 12 1/2%.",
+      "as": "ধৰা হ'ল ক্ৰয় মূল্য ₹100। 25% বেছিকৈ অংকিত কৰিলে অংকিত মূল্য হয় ₹125। ইয়াৰ ওপৰত 10% ৰেহাই দিলে বিক্ৰয় মূল্য হয় 125 × 0.90 = ₹112.50। গতিকে লাভৰ শতাংশ হ'ব 112.50 − 100 = 12.5% = 12 1/2%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001954",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The marked price of an article is 40% more than its cost price. If a 25% discount is given, what will be the profit percentage?",
+      "as": "এটা বস্তুৰ অংকিত মূল্য ইয়াৰ ক্ৰয় মূল্যতকৈ 40% বেছি। যদি 25% ৰেহাই দিয়া হয়, তেন্তে লাভৰ শতাংশ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "12.5",
+        "10",
+        "15",
+        "5"
+      ],
+      "as": [
+        "12.5",
+        "10",
+        "15",
+        "5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the cost price be ₹100. Marking it 40% higher gives a marked price of ₹140. After giving a 25% discount on ₹140, the selling price is 140 × 0.75 = ₹105. Therefore, the profit percentage is 105 − 100 = 5%.",
+      "as": "ধৰা হ'ল ক্ৰয় মূল্য ₹100। 40% বেছিকৈ অংকিত কৰিলে অংকিত মূল্য হয় ₹140। ইয়াৰ ওপৰত 25% ৰেহাই দিলে বিক্ৰয় মূল্য হয় 140 × 0.75 = ₹105। গতিকে লাভৰ শতাংশ হ'ব 105 − 100 = 5%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001955",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The marked price of an article is ₹650 and a customer pays ₹585 for it. What is the discount percentage?",
+      "as": "এটা বস্তুৰ অংকিত মূল্য ₹650 আৰু এজন গ্ৰাহকে ইয়াৰ বাবে ₹585 দিয়ে। ৰেহাইৰ শতাংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "10%",
+        "12%",
+        "9%",
+        "15%"
+      ],
+      "as": [
+        "10%",
+        "12%",
+        "9%",
+        "15%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The marked price is ₹650 and the customer pays ₹585, so the discount amount is 650 − 585 = ₹65. The discount percentage is (65 / 650) × 100 = 10%. Hence, (a) 10% is correct.",
+      "as": "বস্তুটোৰ অংকিত মূল্য ₹650 আৰু গ্ৰাহকে ইয়াৰ বাবে ₹585 দিয়ে, গতিকে ৰেহাইৰ পৰিমাণ = 650 − 585 = ₹65 হয়। ৰেহাইৰ শতাংশ গণনা কৰিলে (65 / 650) × 100 = 10% পোৱা যায়। সেয়ে সঠিক উত্তৰ হৈছে (a) 10%।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001956",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the selling price of a radio after giving a 15% discount is ₹255, what was the marked price of the radio?",
+      "as": "যদি 15% ৰেহাই দিয়াৰ পিছত এটা ৰেডিঅ'ৰ বিক্ৰয় মূল্য ₹255 হয়, তেন্তে ৰেডিঅ'টোৰ অংকিত মূল্য কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "₹275",
+        "₹300",
+        "₹350",
+        "₹400"
+      ],
+      "as": [
+        "₹275",
+        "₹300",
+        "₹350",
+        "₹400"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since a 15% discount is given on the marked price, the selling price of ₹255 represents 100% − 15% = 85% of the marked price. Therefore, the marked price of the radio is 255 × (100 / 85) = ₹300.",
+      "as": "ৰেডিঅ'টোৰ অংকিত মূল্যৰ ওপৰত 15% ৰেহাই দিয়াৰ পিছত বিক্ৰয় মূল্য ₹255 হোৱাৰ অৰ্থ হৈছে এই মূল্যই অংকিত মূল্যৰ (100% − 15%) = 85%-ক বুজায়। সেয়েহে ৰেডিঅ'টোৰ অংকিত মূল্য হ'ব 255 × (100 / 85) = 3 × 100 = ₹300।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001957",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Discount",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Rakesh had money to buy 8 mobile handsets of a specific company. But the retailer offered a very good discount on that particular handset. Rakesh was able to buy 10 mobile handsets with the money he had. What was the discount offered by the retailer?",
+      "as": "ৰাকেশৰ ওচৰত এটা নিৰ্দিষ্ট কোম্পানীৰ 8 টা মোবাইল হেণ্ডছেট কিনিবলৈ ধন আছিল। কিন্তু খুচুৰা ব্যৱসায়ীজনে সেই বিশেষ হেণ্ডছেটটোত বহুত ভাল ৰেহাইৰ প্ৰস্তাৱ দিলে। ৰাকেশে নিজৰ ওচৰত থকা ধনেৰে 10 টা মোবাইল হেণ্ডছেট কিনিব পাৰিলে। খুচুৰা ব্যৱসায়ীজনে আগবঢ়োৱা ৰেহাই কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "as": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the original price of each handset be ₹1000, so Rakesh had ₹8000 (the cost of 8 handsets). With the discount, he bought 10 handsets (original total price ₹10,000) for ₹8000, getting a discount of ₹2000 on ₹10,000. Thus, the discount percentage is (2000 / 10000) × 100 = 20% (option b). Note: The book's key erroneously lists (c) 25% by dividing ₹2000 by ₹8000 instead of ₹10,000.",
+      "as": "ধৰা হ'ল প্ৰতিটো ফোনৰ মূল দাম ₹1000, গতিকে ৰাকেশৰ ওচৰত আছিল ₹8000। ৰেহাইৰ ফলত তেওঁ ₹10,000 মূল দামৰ 10 টা ফোন ₹8000-ত পালে, অৰ্থাৎ ₹10,000-ত ₹2000 ৰেহাই পালে। সেয়েহে ৰেহাইৰ শতাংশ = (2000 / 10000) × 100 = 20% (বিকল্প b)। টোকা: কিতাপত ₹10,000-ৰ সলনি ₹8000-ৰে ভাগ কৰি ভুলকৈ (c) 25% দিয়া হৈছে।"
+    },
+    "source": "Discount (discount_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

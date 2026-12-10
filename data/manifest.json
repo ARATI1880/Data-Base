@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-10T17:43:59.180978+00:00",
-  "total": 5141,
-  "verified": 5141,
+  "updated": "2026-12-10T18:03:04.468895+00:00",
+  "total": 5292,
+  "verified": 5292,
   "chunk_size": 500,
   "total_pages": 11,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 224,
-      "medium": 4915,
+      "medium": 5066,
       "hard": 2
     },
     "language": {
-      "as": 5141,
-      "en": 5141
+      "as": 5292,
+      "en": 5292
     },
     "period": {
       "Medieval": 6,
-      "General": 5135
+      "General": 5286
     }
   },
   "health": {
@@ -31,10 +31,10 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 46.1,
+  "avg_words": 46.2,
   "subjects_count": 4,
   "topics": 11,
-  "subtopics": 50,
+  "subtopics": 51,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,8 +183,8 @@
     },
     {
       "name": "Mathematics",
-      "count": 4167,
-      "verified": 4167,
+      "count": 4318,
+      "verified": 4318,
       "first_page": 0,
       "first_index": 93,
       "topics": [
@@ -464,8 +464,8 @@
         },
         {
           "name": "Geometry",
-          "count": 774,
-          "verified": 774,
+          "count": 925,
+          "verified": 925,
           "first_page": 6,
           "first_index": 3486,
           "subtopics": [
@@ -526,11 +526,19 @@
               "subsubtopics": []
             },
             {
+              "name": "Trigonometric relations",
+              "count": 151,
+              "verified": 151,
+              "first_page": 8,
+              "first_index": 4115,
+              "subsubtopics": []
+            },
+            {
               "name": "Volume and surface area",
               "count": 145,
               "verified": 145,
               "first_page": 8,
-              "first_index": 4115,
+              "first_index": 4266,
               "subsubtopics": []
             }
           ]
@@ -542,21 +550,21 @@
       "count": 881,
       "verified": 881,
       "first_page": 8,
-      "first_index": 4260,
+      "first_index": 4411,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
           "first_page": 8,
-          "first_index": 4260,
+          "first_index": 4411,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
               "first_page": 8,
-              "first_index": 4260,
+              "first_index": 4411,
               "subsubtopics": []
             },
             {
@@ -564,7 +572,7 @@
               "count": 541,
               "verified": 541,
               "first_page": 9,
-              "first_index": 4600,
+              "first_index": 4751,
               "subsubtopics": []
             }
           ]

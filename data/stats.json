@@ -1,7 +1,7 @@
 {
-  "total": 5320,
-  "verified": 5320,
-  "updated": "2026-12-10T18:05:30.537247+00:00",
+  "total": 5911,
+  "verified": 5911,
+  "updated": "2026-12-10T18:47:32.756150+00:00",
   "by_topic": {
     "Ahom Kingdom": 6,
     "Sports and Culture": 20,
@@ -13,15 +13,16 @@
     "Arithmetic": 2884,
     "Algebra": 509,
     "Geometry": 953,
+    "Data interpretation": 591,
     "Verbal Reasoning": 881
   },
   "by_difficulty": {
     "easy": 224,
-    "medium": 5094,
+    "medium": 5685,
     "hard": 2
   },
   "by_language": {
-    "as": 5320,
-    "en": 5320
+    "as": 5911,
+    "en": 5911
   }
 }

@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "updated": "2026-12-10T18:05:30.794950+00:00",
-  "total": 5320,
-  "verified": 5320,
+  "updated": "2026-12-10T18:47:33.056064+00:00",
+  "total": 5911,
+  "verified": 5911,
   "chunk_size": 500,
-  "total_pages": 11,
+  "total_pages": 12,
   "languages": [
     "as",
     "en"
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 224,
-      "medium": 5094,
+      "medium": 5685,
       "hard": 2
     },
     "language": {
-      "as": 5320,
-      "en": 5320
+      "as": 5911,
+      "en": 5911
     },
     "period": {
       "Medieval": 6,
-      "General": 5314
+      "General": 5905
     }
   },
   "health": {
@@ -31,10 +31,10 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 46.3,
+  "avg_words": 46.6,
   "subjects_count": 4,
-  "topics": 11,
-  "subtopics": 52,
+  "topics": 12,
+  "subtopics": 56,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,8 +183,8 @@
     },
     {
       "name": "Mathematics",
-      "count": 4346,
-      "verified": 4346,
+      "count": 4937,
+      "verified": 4937,
       "first_page": 0,
       "first_index": 93,
       "topics": [
@@ -463,90 +463,131 @@
           ]
         },
         {
+          "name": "Data interpretation",
+          "count": 591,
+          "verified": 591,
+          "first_page": 6,
+          "first_index": 3486,
+          "subtopics": [
+            {
+              "name": "Bar charts",
+              "count": 104,
+              "verified": 104,
+              "first_page": 6,
+              "first_index": 3486,
+              "subsubtopics": []
+            },
+            {
+              "name": "Line graphs",
+              "count": 80,
+              "verified": 80,
+              "first_page": 7,
+              "first_index": 3590,
+              "subsubtopics": []
+            },
+            {
+              "name": "Pie charts",
+              "count": 75,
+              "verified": 75,
+              "first_page": 7,
+              "first_index": 3670,
+              "subsubtopics": []
+            },
+            {
+              "name": "Tables",
+              "count": 332,
+              "verified": 332,
+              "first_page": 7,
+              "first_index": 3745,
+              "subsubtopics": []
+            }
+          ]
+        },
+        {
           "name": "Geometry",
           "count": 953,
           "verified": 953,
-          "first_page": 6,
-          "first_index": 3486,
+          "first_page": 8,
+          "first_index": 4077,
           "subtopics": [
             {
               "name": "Angles and their measurement",
               "count": 12,
               "verified": 12,
-              "first_page": 6,
-              "first_index": 3486,
+              "first_page": 8,
+              "first_index": 4077,
               "subsubtopics": []
             },
             {
               "name": "Area and perimeter",
               "count": 239,
               "verified": 239,
-              "first_page": 6,
-              "first_index": 3498,
+              "first_page": 8,
+              "first_index": 4089,
               "subsubtopics": []
             },
             {
               "name": "Circles",
               "count": 69,
               "verified": 69,
-              "first_page": 7,
-              "first_index": 3737,
+              "first_page": 8,
+              "first_index": 4328,
               "subsubtopics": []
             },
             {
               "name": "Coordinate geometry",
               "count": 13,
               "verified": 13,
-              "first_page": 7,
-              "first_index": 3806,
+              "first_page": 8,
+              "first_index": 4397,
               "subsubtopics": []
             },
             {
               "name": "Height and distance",
               "count": 28,
               "verified": 28,
-              "first_page": 7,
-              "first_index": 3819,
+              "first_page": 8,
+              "first_index": 4410,
               "subsubtopics": []
             },
             {
               "name": "Lines and angles",
               "count": 76,
               "verified": 76,
-              "first_page": 7,
-              "first_index": 3847,
+              "first_page": 8,
+              "first_index": 4438,
               "subsubtopics": []
             },
             {
               "name": "Mixed geometry",
               "count": 147,
               "verified": 147,
-              "first_page": 7,
-              "first_index": 3923,
+              "first_page": 9,
+              "first_index": 4514,
               "subsubtopics": []
             },
             {
               "name": "Triangles",
               "count": 73,
               "verified": 73,
-              "first_page": 8,
-              "first_index": 4070,
+              "first_page": 9,
+              "first_index": 4661,
               "subsubtopics": []
             },
             {
               "name": "Trigonometric relations",
               "count": 151,
               "verified": 151,
-              "first_page": 8,
-              "first_index": 4143,
+              "first_page": 9,
+              "first_index": 4734,
               "subsubtopics": []
             },
             {
               "name": "Volume and surface area",
               "count": 145,
               "verified": 145,
-              "first_page": 8,
-              "first_index": 4294,
+              "first_page": 9,
+              "first_index": 4885,
               "subsubtopics": []
             }
           ]
@@ -557,30 +598,30 @@
       "name": "Reasoning",
       "count": 881,
       "verified": 881,
-      "first_page": 8,
-      "first_index": 4439,
+      "first_page": 10,
+      "first_index": 5030,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
-          "first_page": 8,
-          "first_index": 4439,
+          "first_page": 10,
+          "first_index": 5030,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
-              "first_page": 8,
-              "first_index": 4439,
+              "first_page": 10,
+              "first_index": 5030,
               "subsubtopics": []
             },
             {
               "name": "Analogy",
               "count": 541,
               "verified": 541,
-              "first_page": 9,
-              "first_index": 4779,
+              "first_page": 10,
+              "first_index": 5370,
               "subsubtopics": []
             }
           ]

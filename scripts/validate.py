@@ -49,6 +49,75 @@ def norm(text: str) -> str:
     return re.sub(r"\s+", " ", text.strip().lower())
 
 
+FIG_TYPES = {"table", "pie", "bar", "line"}
+
+
+def validate_figure(fig: dict) -> list[str]:
+    errors: list[str] = []
+    if not isinstance(fig, dict):
+        return ["figure must be an object"]
+    if not isinstance(fig.get("id"), str) or not fig["id"].startswith("FIG-"):
+        errors.append("figure.id must start with FIG-")
+    kind = fig.get("type")
+    if kind not in FIG_TYPES:
+        errors.append("figure.type must be table/pie/bar/line")
+        return errors
+    for field in ("title", "alt"):
+        block = fig.get(field)
+        if not isinstance(block, dict) or not str(block.get("en", "")).strip():
+            errors.append(f"figure.{field}.en is required")
+
+    if kind == "table":
+        spec = fig.get("table") or {}
+        cols = spec.get("columns") or []
+        rows = spec.get("rows") or []
+        keys = [c.get("key") for c in cols]
+        if len(keys) < 2 or any(not k for k in keys):
+            errors.append("figure.table.columns needs at least two keyed columns")
+        if not rows:
+            errors.append("figure.table.rows is empty")
+        for i, row in enumerate(rows):
+            missing = [k for k in keys if k not in row]
+            if missing:
+                errors.append(f"figure.table.rows[{i}] missing {missing}")
+            for k in keys:
+                if k in row and not isinstance(row[k], (int, float, str)):
+                    errors.append(f"figure.table.rows[{i}].{k} must be a number or string")
+    elif kind == "pie":
+        spec = fig.get("pie") or {}
+        slices = spec.get("slices") or []
+        total = spec.get("total")
+        if len(slices) < 2:
+            errors.append("figure.pie.slices needs at least two slices")
+        values = [s.get("value") for s in slices]
+        if any(not isinstance(v, (int, float)) for v in values):
+            errors.append("figure.pie slice values must be numbers")
+        elif not isinstance(total, (int, float)):
+            errors.append("figure.pie.total is required")
+        elif abs(sum(values) - total) > 0.01:
+            errors.append(f"figure.pie slices sum to {sum(values)} but total is {total}")
+        for i, sl in enumerate(slices):
+            if not isinstance(sl.get("label"), dict) or not sl["label"].get("en"):
+                errors.append(f"figure.pie.slices[{i}].label.en is required")
+    else:
+        spec = fig.get(kind) or {}
+        axis = spec.get("categories") if kind == "bar" else spec.get("x")
+        series = spec.get("series") or []
+        if not axis:
+            errors.append(f"figure.{kind} axis labels are required")
+        if not series:
+            errors.append(f"figure.{kind}.series is empty")
+        for i, sr in enumerate(series):
+            vals = sr.get("values") or []
+            if axis and len(vals) != len(axis):
+                errors.append(f"figure.{kind}.series[{i}] has {len(vals)} values for {len(axis)} axis points")
+            if any(not isinstance(v, (int, float)) for v in vals):
+                errors.append(f"figure.{kind}.series[{i}] values must be numbers")
+            if not isinstance(sr.get("name"), dict) or not sr["name"].get("en"):
+                errors.append(f"figure.{kind}.series[{i}].name.en is required")
+    return errors
+
+
 def validate_lang(rec: dict, lang: str) -> list[str]:
     errors: list[str] = []
 
@@ -103,6 +172,10 @@ def validate_record(rec: dict, require: tuple[str, ...] = ("en",)) -> list[str]:
     fmt = rec.get("format", "text")
     if fmt not in {"text", "latex", "mixed"}:
         errors.append("format must be text/latex/mixed")
+    fig = rec.get("figure")
+    if fig is not None:
+        errors.extend(validate_figure(fig))
+
     svg = rec.get("diagram_svg")
     if svg is not None:
         if not isinstance(svg, str) or not svg.strip().lower().startswith("<svg"):

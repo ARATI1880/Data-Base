@@ -116613,6 +116613,1336 @@
     "verified": true
   },
   {
+    "id": "MATH-002979",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If α and β are the zeroes of the quadratic polynomial p(x) = x² − px + q, then the value of 1/α + 1/β will be?",
+      "as": "যদি α আৰু β দ্বিঘাত বহুপদ p(x) = x² − px + q-ৰ শূন্যক হয়, তেন্তে 1/α + 1/β-ৰ মান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "−q/p",
+        "q/p",
+        "−p/q",
+        "p/q"
+      ],
+      "as": [
+        "−q/p",
+        "q/p",
+        "−p/q",
+        "p/q"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For the quadratic polynomial p(x) = x² − px + q, the sum of zeroes is α + β = −(−p)/1 = p, and the product of zeroes is αβ = q/1 = q. Therefore, 1/α + 1/β = (α + β)/(αβ) = p/q, which matches option (d).",
+      "as": "দ্বিঘাত বহুপদ p(x) = x² − px + q-ৰ বাবে শূন্যকৰ যোগফল α + β = −(−p)/1 = p আৰু শূন্যকৰ পূৰণফল αβ = q/1 = q। সেয়েহে 1/α + 1/β = (α + β)/(αβ) = p/q হ'ব, অৰ্থাৎ বিকল্প (d) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002980",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If α and β are the zeroes of the quadratic polynomial p(x) = 6x² + x − 2, find the value of α/β + β/α?",
+      "as": "যদি α আৰু β দ্বিঘাত বহুপদ p(x) = 6x² + x − 2-ৰ শূন্যক হয়, তেন্তে α/β + β/α-ৰ মান উলিওৱা?"
+    },
+    "options": {
+      "en": [
+        "25/12",
+        "25/18",
+        "−25/12",
+        "−25/18"
+      ],
+      "as": [
+        "25/12",
+        "25/18",
+        "−25/12",
+        "−25/18"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For p(x) = 6x² + x − 2, α + β = −1/6 and αβ = −2/6 = −1/3. Now α/β + β/α = (α² + β²)/(αβ) = [(α + β)² − 2αβ]/(αβ) = [(−1/6)² − 2(−1/3)]/(−1/3) = (1/36 + 2/3)/(−1/3) = (25/36) × (−3) = −25/12, matching option (c).",
+      "as": "p(x) = 6x² + x − 2-ৰ বাবে α + β = −1/6 আৰু αβ = −2/6 = −1/3। সেয়েহে α/β + β/α = [(α + β)² − 2αβ]/(αβ) = [(−1/6)² − 2(−1/3)]/(−1/3) = (25/36) × (−3) = −25/12, অৰ্থাৎ বিকল্প (c) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002981",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If α and β are the zeroes of the quadratic polynomial p(x) = 4x² − 5x − 1, find the value of α²β + αβ²?",
+      "as": "যদি α আৰু β দ্বিঘাত বহুপদ p(x) = 4x² − 5x − 1-ৰ শূন্যক হয়, তেন্তে α²β + αβ²-ৰ মান উলিওৱা?"
+    },
+    "options": {
+      "en": [
+        "−5/16",
+        "5/16",
+        "4/15",
+        "−4/15"
+      ],
+      "as": [
+        "−5/16",
+        "5/16",
+        "4/15",
+        "−4/15"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For p(x) = 4x² − 5x − 1, the sum of zeroes is α + β = 5/4 and the product is αβ = −1/4. Factoring the expression gives α²β + αβ² = αβ(α + β) = (−1/4)(5/4) = −5/16, which corresponds to option (a).",
+      "as": "p(x) = 4x² − 5x − 1-ৰ বাবে α + β = 5/4 আৰু αβ = −1/4। এতিয়া α²β + αβ² = αβ(α + β) = (−1/4)(5/4) = −5/16 পোৱা যায়। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002982",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If α and β are the zeroes of the quadratic polynomial p(x) = x² − 4x + 3, find the value of α⁴β³ + α³β⁴?",
+      "as": "যদি α আৰু β দ্বিঘাত বহুপদ p(x) = x² − 4x + 3-ৰ শূন্যক হয়, তেন্তে α⁴β³ + α³β⁴-ৰ মান উলিওৱা?"
+    },
+    "options": {
+      "en": [
+        "110",
+        "108",
+        "106",
+        "112"
+      ],
+      "as": [
+        "110",
+        "108",
+        "106",
+        "112"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For p(x) = x² − 4x + 3, α + β = 4 and αβ = 3. Factoring out α³β³ gives α⁴β³ + α³β⁴ = (αβ)³(α + β) = 3³ × 4 = 27 × 4 = 108. Therefore, option (b) is correct.",
+      "as": "p(x) = x² − 4x + 3-ৰ বাবে α + β = 4 আৰু αβ = 3। এতিয়া α⁴β³ + α³β⁴ = (αβ)³(α + β) = 3³ × 4 = 27 × 4 = 108 পোৱা যায়। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002983",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If α and β are the zeroes of the quadratic polynomial p(x) = x² − 5x + 4, find the value of 1/α + 1/β − 2αβ?",
+      "as": "যদি α আৰু β দ্বিঘাত বহুপদ p(x) = x² − 5x + 4-ৰ শূন্যক হয়, তেন্তে 1/α + 1/β − 2αβ-ৰ মান উলিওৱা?"
+    },
+    "options": {
+      "en": [
+        "25/4",
+        "−25/4",
+        "−27/4",
+        "27/4"
+      ],
+      "as": [
+        "25/4",
+        "−25/4",
+        "−27/4",
+        "27/4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For p(x) = x² − 5x + 4, α + β = 5 and αβ = 4. Substitute these into the expression: 1/α + 1/β − 2αβ = (α + β)/(αβ) − 2αβ = 5/4 − 2(4) = 5/4 − 8 = −27/4, matching option (c).",
+      "as": "p(x) = x² − 5x + 4-ৰ বাবে α + β = 5 আৰু αβ = 4। মানবোৰ বহুৱালে 1/α + 1/β − 2αβ = (α + β)/(αβ) − 2αβ = 5/4 − 2(4) = 5/4 − 8 = −27/4 পোৱা যায়। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002984",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. x² − 22x + 117 = 0\nII. y² + 4y − 96 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. x² − 22x + 117 = 0\nII. y² + 4y − 96 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x > y",
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y"
+      ],
+      "as": [
+        "যদি x > y হয়",
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Solving equation I: x² − 13x − 9x + 117 = 0 gives (x − 9)(x − 13) = 0, so x = 9 or 13. Solving equation II: y² + 12y − 8y − 96 = 0 gives (y − 8)(y + 12) = 0, so y = −12 or 8. Clearly x > y in all comparisons, matching option (a).",
+      "as": "সমীকৰণ I সমাধান কৰিলে (x − 9)(x − 13) = 0 অৰ্থাৎ x = 9 বা 13 পোৱা যায়। সমীকৰণ II সমাধান কৰিলে (y − 8)(y + 12) = 0 অৰ্থাৎ y = −12 বা 8 পোৱা যায়। সকলো ক্ষেত্ৰতে x > y হয়, গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002985",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. x² = 144\nII. (y + 12)² = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. x² = 144\nII. (y + 12)² = 0?"
+    },
+    "options": {
+      "en": [
+        "If x > y",
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y"
+      ],
+      "as": [
+        "যদি x > y হয়",
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "From equation I, x² = 144 gives x = +12 or x = −12. From equation II, (y + 12)² = 0 gives y + 12 = 0, so y = −12. Comparing values: 12 > −12 and −12 = −12, which means x ≥ y, matching option (b).",
+      "as": "সমীকৰণ I-ৰ পৰা x = ±12 পোৱা যায়। সমীকৰণ II-ৰ পৰা (y + 12)² = 0 অৰ্থাৎ y = −12 পোৱা যায়। তুলনা কৰিলে দেখা যায় যে 12 > −12 আৰু −12 = −12, অৰ্থাৎ x ≥ y। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002986",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. 6x² − 7x + 2 = 0\nII. 2y² − 5y + 3 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. 6x² − 7x + 2 = 0\nII. 2y² − 5y + 3 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x > y",
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y"
+      ],
+      "as": [
+        "যদি x > y হয়",
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Factoring equation I: 6x² − 3x − 4x + 2 = (2x − 1)(3x − 2) = 0, giving x = 1/2 or 2/3. Factoring equation II: 2y² − 2y − 3y + 3 = (y − 1)(2y − 3) = 0, giving y = 1 or 3/2. Since every x-value is less than every y-value, x < y, matching option (c).",
+      "as": "সমীকৰণ I সমাধান কৰিলে (2x − 1)(3x − 2) = 0 অৰ্থাৎ x = 1/2 বা 2/3 পোৱা যায়। সমীকৰণ II সমাধান কৰিলে (y − 1)(2y − 3) = 0 অৰ্থাৎ y = 1 বা 3/2 পোৱা যায়। স্পষ্টতঃ x < y, গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002987",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. x² − 14x + 48 = 0\nII. y² − 16y + 63 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. x² − 14x + 48 = 0\nII. y² − 16y + 63 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y",
+        "If x = y or no relationship can be established between x and y"
+      ],
+      "as": [
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়",
+        "যদি x = y হয় অথবা x আৰু y-ৰ মাজত কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Equation I factors as (x − 6)(x − 8) = 0, giving x = 6 or 8. Equation II factors as (y − 7)(y − 9) = 0, giving y = 7 or 9. Since 6 < 7 while 8 > 7, no consistent relationship can be established between x and y, matching option (e).",
+      "as": "সমীকৰণ I-ৰ পৰা (x − 6)(x − 8) = 0 ⇒ x = 6 বা 8 পোৱা যায়। সমীকৰণ II-ৰ পৰা (y − 7)(y − 9) = 0 ⇒ y = 7 বা 9 পোৱা যায়। যিহেতু 6 < 7 কিন্তু 8 > 7, সেয়েহে x আৰু y-ৰ মাজত কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি। গতিকে বিকল্প (e) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002988",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. 3x² − 7x + 2 = 0\nII. y² − 7y + 10 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. 3x² − 7x + 2 = 0\nII. y² − 7y + 10 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x > y",
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y"
+      ],
+      "as": [
+        "যদি x > y হয়",
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Equation I factors as (x − 2)(3x − 1) = 0, giving x = 1/3 or 2. Equation II factors as (y − 2)(y − 5) = 0, giving y = 2 or 5. Comparing all pairs shows 1/3 < 2, 1/3 < 5, 2 = 2, and 2 < 5, so x ≤ y, matching option (d).",
+      "as": "সমীকৰণ I-ৰ পৰা (x − 2)(3x − 1) = 0 ⇒ x = 1/3 বা 2 পোৱা যায়। সমীকৰণ II-ৰ পৰা (y − 2)(y − 5) = 0 ⇒ y = 2 বা 5 পোৱা যায়। তুলনা কৰিলে সকলো ক্ষেত্ৰতে x ≤ y হয়। গতিকে বিকল্প (d) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002989",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. x² + 8x + 15 = 0\nII. y² + 13y + 40 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. x² + 8x + 15 = 0\nII. y² + 13y + 40 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x > y",
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y"
+      ],
+      "as": [
+        "যদি x > y হয়",
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Equation I factors as (x + 3)(x + 5) = 0, giving x = −3 or −5. Equation II factors as (y + 5)(y + 8) = 0, giving y = −5 or −8. Comparing values: −3 > −5, −3 > −8, −5 = −5, and −5 > −8, so x ≥ y, matching option (b).",
+      "as": "সমীকৰণ I-ৰ পৰা (x + 3)(x + 5) = 0 ⇒ x = −3 বা −5 পোৱা যায়। সমীকৰণ II-ৰ পৰা (y + 5)(y + 8) = 0 ⇒ y = −5 বা −8 পোৱা যায়। তুলনা কৰিলে সকলো ক্ষেত্ৰতে x ≥ y পোৱা যায়, গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002990",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. x² − 5x + 6 = 0\nII. y² − 9y + 20 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. x² − 5x + 6 = 0\nII. y² − 9y + 20 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x > y",
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y"
+      ],
+      "as": [
+        "যদি x > y হয়",
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Equation I factors as (x − 2)(x − 3) = 0, giving x = 2 or 3. Equation II factors as (y − 4)(y − 5) = 0, giving y = 4 or 5. Since both x-values are strictly less than both y-values, x < y, matching option (c).",
+      "as": "সমীকৰণ I-ৰ পৰা (x − 2)(x − 3) = 0 ⇒ x = 2 বা 3 পোৱা যায়। সমীকৰণ II-ৰ পৰা (y − 4)(y − 5) = 0 ⇒ y = 4 বা 5 পোৱা যায়। স্পষ্টতঃ x < y, গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002991",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. 6x² − 11x + 4 = 0\nII. 50y² − 25y + 3 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. 6x² − 11x + 4 = 0\nII. 50y² − 25y + 3 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x > y",
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y"
+      ],
+      "as": [
+        "যদি x > y হয়",
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Equation I factors as (2x − 1)(3x − 4) = 0, giving x = 1/2 (0.5) or 4/3 (1.33). Equation II factors as (5y − 1)(10y − 3) = 0, giving y = 1/5 (0.2) or 3/10 (0.3). Clearly x > y in all comparisons, matching option (a).",
+      "as": "সমীকৰণ I-ৰ পৰা (2x − 1)(3x − 4) = 0 ⇒ x = 1/2 বা 4/3 পোৱা যায়। সমীকৰণ II-ৰ পৰা (5y − 1)(10y − 3) = 0 ⇒ y = 1/5 বা 3/10 পোৱা যায়। সকলো ক্ষেত্ৰতে x > y, গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002992",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. 10x² + 29x + 18 = 0\nII. 10y² + 11y + 3 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. 10x² + 29x + 18 = 0\nII. 10y² + 11y + 3 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x > y",
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y"
+      ],
+      "as": [
+        "যদি x > y হয়",
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Equation I factors as (x + 2)(10x + 9) = 0, giving x = −2 or −9/10 (−0.9). Equation II factors as (2y + 1)(5y + 3) = 0, giving y = −1/2 (−0.5) or −3/5 (−0.6). Since both x-values are less than both y-values, x < y, matching option (c).",
+      "as": "সমীকৰণ I-ৰ পৰা (x + 2)(10x + 9) = 0 ⇒ x = −2 বা −9/10 পোৱা যায়। সমীকৰণ II-ৰ পৰা (2y + 1)(5y + 3) = 0 ⇒ y = −1/2 বা −3/5 পোৱা যায়। স্পষ্টতঃ x < y, গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002993",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. 4x² − 17x + 18 = 0\nII. 3y² − 8y + 4 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. 4x² − 17x + 18 = 0\nII. 3y² − 8y + 4 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x > y",
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y"
+      ],
+      "as": [
+        "যদি x > y হয়",
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Equation I factors as (x − 2)(4x − 9) = 0, giving x = 2 or 9/4 (2.25). Equation II factors as (y − 2)(3y − 2) = 0, giving y = 2 or 2/3 (0.67). Comparing all pairs shows x ≥ y, matching option (b).",
+      "as": "সমীকৰণ I-ৰ পৰা (x − 2)(4x − 9) = 0 ⇒ x = 2 বা 9/4 পোৱা যায়। সমীকৰণ II-ৰ পৰা (y − 2)(3y − 2) = 0 ⇒ y = 2 বা 2/3 পোৱা যায়। তুলনা কৰিলে সকলো ক্ষেত্ৰতে x ≥ y পোৱা যায়, গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002994",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. x² − 4x − 12 = 0\nII. y² − 5y − 14 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. x² − 4x − 12 = 0\nII. y² − 5y − 14 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y",
+        "If x = y or no relationship can be established between x and y"
+      ],
+      "as": [
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়",
+        "যদি x = y হয় অথবা x আৰু y-ৰ মাজত কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Equation I factors as (x + 2)(x − 6) = 0, giving x = −2 or 6. Equation II factors as (y + 2)(y − 7) = 0, giving y = −2 or 7. Comparing x = 6 with y = −2 gives x > y, while comparing x = −2 with y = 7 gives x < y, so no relationship can be established (option e).",
+      "as": "সমীকৰণ I-ৰ পৰা (x + 2)(x − 6) = 0 ⇒ x = −2 বা 6 পোৱা যায়। সমীকৰণ II-ৰ পৰা (y + 2)(y − 7) = 0 ⇒ y = −2 বা 7 পোৱা যায়। ইয়াত x = 6 > y = −2 কিন্তু x = −2 < y = 7 হোৱাৰ বাবে কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি, অৰ্থাৎ বিকল্প (e)।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002995",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. 3x² + 8x + 4 = 0\nII. 6y² + 7y + 2 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. 3x² + 8x + 4 = 0\nII. 6y² + 7y + 2 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x > y",
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y"
+      ],
+      "as": [
+        "যদি x > y হয়",
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Equation I factors as (x + 2)(3x + 2) = 0, giving x = −2 or −2/3. Equation II factors as (3y + 2)(2y + 1) = 0, giving y = −2/3 or −1/2. Comparing values shows −2 < −2/3, −2 < −1/2, −2/3 = −2/3, and −2/3 < −1/2, so x ≤ y, matching option (d).",
+      "as": "সমীকৰণ I-ৰ পৰা (x + 2)(3x + 2) = 0 ⇒ x = −2 বা −2/3 পোৱা যায়। সমীকৰণ II-ৰ পৰা (3y + 2)(2y + 1) = 0 ⇒ y = −2/3 বা −1/2 পোৱা যায়। তুলনা কৰিলে সকলো ক্ষেত্ৰতে x ≤ y পোৱা যায়, গতিকে বিকল্প (d) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002996",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. x² = 49\nII. y² = 16?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. x² = 49\nII. y² = 16?"
+    },
+    "options": {
+      "en": [
+        "If x > y",
+        "If x ≤ y",
+        "If x ≥ y",
+        "No relationship can be established between x and y"
+      ],
+      "as": [
+        "যদি x > y হয়",
+        "যদি x ≤ y হয়",
+        "যদি x ≥ y হয়",
+        "x আৰু y-ৰ মাজত কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From equation I, x² = 49 gives x = 7 or −7. From equation II, y² = 16 gives y = 4 or −4. Since 7 > 4 while −7 < −4, no consistent relationship can be established between x and y, matching option (e).",
+      "as": "সমীকৰণ I-ৰ পৰা x = ±7 পোৱা যায় আৰু সমীকৰণ II-ৰ পৰা y = ±4 পোৱা যায়। যিহেতু 7 > 4 কিন্তু −7 < −4, সেয়েহে x আৰু y-ৰ মাজত কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি। গতিকে বিকল্প (e) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002997",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. x² − 13x + 40 = 0\nII. y² − 16y + 63 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. x² − 13x + 40 = 0\nII. y² − 16y + 63 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x > y",
+        "If x ≤ y",
+        "If x ≥ y",
+        "No relationship can be established between x and y"
+      ],
+      "as": [
+        "যদি x > y হয়",
+        "যদি x ≤ y হয়",
+        "যদি x ≥ y হয়",
+        "x আৰু y-ৰ মাজত কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Equation I factors as (x − 5)(x − 8) = 0, giving x = 5 or 8. Equation II factors as (y − 7)(y − 9) = 0, giving y = 7 or 9. Since 5 < 7 while 8 > 7, no relationship can be established between x and y, matching option (e).",
+      "as": "সমীকৰণ I-ৰ পৰা (x − 5)(x − 8) = 0 ⇒ x = 5 বা 8 পোৱা যায়। সমীকৰণ II-ৰ পৰা (y − 7)(y − 9) = 0 ⇒ y = 7 বা 9 পোৱা যায়। ইয়াত 5 < 7 কিন্তু 8 > 7 হোৱা বাবে কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি। গতিকে বিকল্প (e) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002998",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. x² + 4x + 3 = 0\nII. 5y² + 8y + 3 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. x² + 4x + 3 = 0\nII. 5y² + 8y + 3 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x < y",
+        "If x > y",
+        "If x ≤ y",
+        "If x ≥ y"
+      ],
+      "as": [
+        "যদি x < y হয়",
+        "যদি x > y হয়",
+        "যদি x ≤ y হয়",
+        "যদি x ≥ y হয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Equation I factors as (x + 1)(x + 3) = 0, giving x = −1 or −3. Equation II factors as (5y + 3)(y + 1) = 0, giving y = −3/5 or −1. Comparing values shows x ≤ y, which corresponds to option (c) in this set.",
+      "as": "সমীকৰণ I-ৰ পৰা (x + 1)(x + 3) = 0 ⇒ x = −1 বা −3 পোৱা যায়। সমীকৰণ II-ৰ পৰা (5y + 3)(y + 1) = 0 ⇒ y = −3/5 বা −1 পোৱা যায়। তুলনা কৰিলে সকলো ক্ষেত্ৰতে x ≤ y পোৱা যায়, যি বিকল্প (c)-ত আছে।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002999",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. 22x² − x − 21 = 0\nII. 22y² + 43y + 21 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. 22x² − x − 21 = 0\nII. 22y² + 43y + 21 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x < y",
+        "If x > y",
+        "If x ≤ y",
+        "If x ≥ y"
+      ],
+      "as": [
+        "যদি x < y হয়",
+        "যদি x > y হয়",
+        "যদি x ≤ y হয়",
+        "যদি x ≥ y হয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Equation I factors as (x − 1)(22x + 21) = 0, giving x = 1 or −21/22. Equation II factors as (y + 1)(22y + 21) = 0, giving y = −1 or −21/22. Since 1 > −21/22 > −1, we have x ≥ y, which is option (d) in this set.",
+      "as": "সমীকৰণ I-ৰ পৰা (x − 1)(22x + 21) = 0 ⇒ x = 1 বা −21/22 পোৱা যায়। সমীকৰণ II-ৰ পৰা (y + 1)(22y + 21) = 0 ⇒ y = −1 বা −21/22 পোৱা যায়। তুলনা কৰিলে সকলো ক্ষেত্ৰতে x ≥ y পোৱা যায়, অৰ্থাৎ বিকল্প (d) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003000",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. 55x² − 495x + 1100 = 0\nII. 5y² + 10y − 120 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. 55x² − 495x + 1100 = 0\nII. 5y² + 10y − 120 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x < y",
+        "If x > y",
+        "If x ≤ y",
+        "If x ≥ y"
+      ],
+      "as": [
+        "যদি x < y হয়",
+        "যদি x > y হয়",
+        "যদি x ≤ y হয়",
+        "যদি x ≥ y হয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Divide equation I by 55 to get x² − 9x + 20 = (x − 4)(x − 5) = 0, so x = 4 or 5. Divide equation II by 5 to get y² + 2y − 24 = (y + 6)(y − 4) = 0, so y = −6 or 4. Clearly x ≥ y, matching option (d) in this set.",
+      "as": "সমীকৰণ I-ক 55-ৰে ভাগ কৰিলে x² − 9x + 20 = 0 ⇒ x = 4 বা 5 পোৱা যায়। সমীকৰণ II-ক 5-ৰে ভাগ কৰিলে y² + 2y − 24 = 0 ⇒ y = −6 বা 4 পোৱা যায়। তুলনা কৰিলে স্পষ্টতঃ x ≥ y হয়, গতিকে বিকল্প (d) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003001",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. 2x² + 9x + 9 = 0\nII. 15y² + 16y + 4 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. 2x² + 9x + 9 = 0\nII. 15y² + 16y + 4 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x > y",
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y"
+      ],
+      "as": [
+        "যদি x > y হয়",
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Equation I factors as (x + 3)(2x + 3) = 0, giving x = −3 or −3/2 (−1.5). Equation II factors as (3y + 2)(5y + 2) = 0, giving y = −2/3 (−0.67) or −2/5 (−0.4). Since both x-values are less than both y-values, x < y, matching option (c).",
+      "as": "সমীকৰণ I-ৰ পৰা (x + 3)(2x + 3) = 0 ⇒ x = −3 বা −3/2 পোৱা যায়। সমীকৰণ II-ৰ পৰা (3y + 2)(5y + 2) = 0 ⇒ y = −2/3 বা −2/5 পোৱা যায়। স্পষ্টতঃ x < y, গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003002",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. 2x³ = √256\nII. 2y² − 9y + 10 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. 2x³ = √256\nII. 2y² − 9y + 10 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x > y",
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y"
+      ],
+      "as": [
+        "যদি x > y হয়",
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From equation I, √256 = 16 gives 2x³ = 16, so x³ = 8 and x = 2 (even taking ±16 gives x = ±2). From equation II, (y − 2)(2y − 5) = 0 gives y = 2 or 5/2. In all cases x ≤ y, matching option (d).",
+      "as": "সমীকৰণ I-ৰ পৰা 2x³ = 16 অৰ্থাৎ x³ = 8 ⇒ x = 2 (বা ±2) পোৱা যায়। সমীকৰণ II-ৰ পৰা (y − 2)(2y − 5) = 0 ⇒ y = 2 বা 5/2 পোৱা যায়। সকলো ক্ষেত্ৰতে x ≤ y হয়, গতিকে বিকল্প (d) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003003",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. 6x² − 11x + 4 = 0\nII. 3y² − 5y + 2 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. 6x² − 11x + 4 = 0\nII. 3y² − 5y + 2 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y",
+        "If x = y or no relationship can be established between x and y"
+      ],
+      "as": [
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়",
+        "যদি x = y হয় অথবা x আৰু y-ৰ মাজত কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Equation I factors as (2x − 1)(3x − 4) = 0, giving x = 1/2 or 4/3. Equation II factors as (y − 1)(3y − 2) = 0, giving y = 1 or 2/3. Since 1/2 < 2/3 while 4/3 > 1, no consistent relationship can be established, matching option (e).",
+      "as": "সমীকৰণ I-ৰ পৰা (2x − 1)(3x − 4) = 0 ⇒ x = 1/2 বা 4/3 পোৱা যায়। সমীকৰণ II-ৰ পৰা (y − 1)(3y − 2) = 0 ⇒ y = 1 বা 2/3 পোৱা যায়। যিহেতু 1/2 < 2/3 কিন্তু 4/3 > 1, সেয়েহে কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি। গতিকে বিকল্প (e) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003004",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. 3x² + 11x + 10 = 0\nII. 2y² + 11y + 14 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. 3x² + 11x + 10 = 0\nII. 2y² + 11y + 14 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x > y",
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y"
+      ],
+      "as": [
+        "যদি x > y হয়",
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Equation I factors as (x + 2)(3x + 5) = 0, giving x = −2 or −5/3 (−1.67). Equation II factors as (y + 2)(2y + 7) = 0, giving y = −2 or −7/2 (−3.5). Comparing values shows x ≥ y in all cases, matching option (b).",
+      "as": "সমীকৰণ I-ৰ পৰা (x + 2)(3x + 5) = 0 ⇒ x = −2 বা −5/3 পোৱা যায়। সমীকৰণ II-ৰ পৰা (y + 2)(2y + 7) = 0 ⇒ y = −2 বা −7/2 পোৱা যায়। তুলনা কৰিলে সকলো ক্ষেত্ৰতে x ≥ y হয়, গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003005",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. 12x² + 11x + 2 = 0\nII. 12y² + 7y + 1 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. 12x² + 11x + 2 = 0\nII. 12y² + 7y + 1 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y",
+        "If x = y or no relationship can be established between x and y"
+      ],
+      "as": [
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়",
+        "যদি x = y হয় অথবা x আৰু y-ৰ মাজত কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Equation I factors as (3x + 2)(4x + 1) = 0, giving x = −2/3 or −1/4. Equation II factors as (3y + 1)(4y + 1) = 0, giving y = −1/3 or −1/4. Taking x = −1/4 with y = −1/3 gives x > y, while taking x = −2/3 with y = −1/3 gives x < y. Both orders occur, so no definite relationship can be established, and option (e) is correct.",
+      "as": "সমীকৰণ I-ৰ পৰা (3x + 2)(4x + 1) = 0 ⇒ x = −2/3 বা −1/4 পোৱা যায়। সমীকৰণ II-ৰ পৰা (3y + 1)(4y + 1) = 0 ⇒ y = −1/3 বা −1/4 পোৱা যায়। x = −1/4 আৰু y = −1/3 ল'লে x > y হয়, আনহাতে x = −2/3 আৰু y = −1/3 ল'লে x < y হয়। দুয়োটা ক্ৰমেই পোৱা যায়, গতিকে x আৰু y-ৰ মাজত নিশ্চিত সম্পৰ্ক স্থাপন কৰিব নোৱাৰি; সেয়েহে বিকল্প (e) শুদ্ধ।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003006",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the two equations and choose the correct relationship between x and y:\nI. 21x² + 10x + 1 = 0\nII. 24y² + 26y + 5 = 0?",
+      "as": "তলৰ সমীকৰণ দুটা সমাধান কৰি x আৰু y-ৰ মাজৰ সঠিক সম্পৰ্কটো নিৰ্ণয় কৰা:\nI. 21x² + 10x + 1 = 0\nII. 24y² + 26y + 5 = 0?"
+    },
+    "options": {
+      "en": [
+        "If x ≥ y",
+        "If x < y",
+        "If x ≤ y",
+        "If x = y or no relationship can be established between x and y"
+      ],
+      "as": [
+        "যদি x ≥ y হয়",
+        "যদি x < y হয়",
+        "যদি x ≤ y হয়",
+        "যদি x = y হয় অথবা x আৰু y-ৰ মাজত কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Equation I factors as (3x + 1)(7x + 1) = 0, giving x = −1/3 or −1/7. Equation II factors as (4y + 1)(6y + 5) = 0, giving y = −1/4 or −5/6. Since −1/7 > −1/4 while −1/3 < −1/4, no relationship can be established, matching option (e).",
+      "as": "সমীকৰণ I-ৰ পৰা x = −1/3 বা −1/7 পোৱা যায়। সমীকৰণ II-ৰ পৰা y = −1/4 বা −5/6 পোৱা যায়। যিহেতু −1/7 > −1/4 কিন্তু −1/3 < −1/4, সেয়েহে x আৰু y-ৰ মাজত কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি। গতিকে বিকল্প (e) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003007",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following represents all values of x for 1 − x² ≥ 0?",
+      "as": "তলৰ কোনটোৱে 1 − x² ≥ 0-ৰ বাবে 'x'-ৰ সকলো মান বুজায়?"
+    },
+    "options": {
+      "en": [
+        "0 ≤ x ≤ 1",
+        "x ≤ 1 or x ≥ 1",
+        "−1 ≤ x ≤ 1",
+        "x ≤ −1"
+      ],
+      "as": [
+        "0 ≤ x ≤ 1",
+        "x ≤ 1 বা x ≥ 1",
+        "−1 ≤ x ≤ 1",
+        "x ≤ −1"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The inequality 1 − x² ≥ 0 rearranges to x² ≤ 1. Taking the square root of both sides gives |x| ≤ 1, which means −1 ≤ x ≤ 1. Therefore, option (c) is the correct solution set.",
+      "as": "1 − x² ≥ 0 অসমতাটোক সৰল কৰিলে x² ≤ 1 পোৱা যায়। দুয়োফালে বৰ্গমূল ল'লে |x| ≤ 1 হয়, অৰ্থাৎ x-ৰ মান −1-তকৈ ডাঙৰ বা সমান আৰু 1-তকৈ সৰু বা সমান হ'ব, অৰ্থাৎ −1 ≤ x ≤ 1। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003008",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The equation whose roots are (p − q)/(p + q) and −(p + q)/(p − q) will be?",
+      "as": "যি সমীকৰণৰ মূল দুটা (p − q)/(p + q) আৰু −(p + q)/(p − q), সেই সমীকৰণটো হ'ব?"
+    },
+    "options": {
+      "en": [
+        "(p² − q²)x² + 4pqx − p² + q² = 0",
+        "(p² + q²)x² + 8pqx − 2(p + q)² = 0",
+        "p²q²x² + pqx + 2(p + q)² = 0",
+        "(p²/q²)x² + (p/q)x + (p + q)² = 0"
+      ],
+      "as": [
+        "(p² − q²)x² + 4pqx − p² + q² = 0",
+        "(p² + q²)x² + 8pqx − 2(p + q)² = 0",
+        "p²q²x² + pqx + 2(p + q)² = 0",
+        "(p²/q²)x² + (p/q)x + (p + q)² = 0"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Sum of roots = (p − q)/(p + q) − (p + q)/(p − q) = [(p − q)² − (p + q)²]/(p² − q²) = −4pq/(p² − q²). Product of roots = −1. Forming x² − (sum)x + product = 0 gives x² + [4pq/(p² − q²)]x − 1 = 0, or (p² − q²)x² + 4pqx − p² + q² = 0, matching option (a).",
+      "as": "মূল দুটাৰ যোগফল = −4pq/(p² − q²) আৰু মূল দুটাৰ পূৰণফল = −1। এতিয়া x² − (মূলৰ যোগফল)x + (মূলৰ পূৰণফল) = 0 সমীকৰণত বহুৱালে (p² − q²)x² + 4pqx − p² + q² = 0 পোৱা যায়। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003009",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 4x² + 12xy − 8x + 9y² − 12y = (ax + by)(ax + by − 4), then what is the value of a² + b²?",
+      "as": "যদি 4x² + 12xy − 8x + 9y² − 12y = (ax + by)(ax + by − 4) হয়, তেন্তে a² + b²-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "13",
+        "25",
+        "5"
+      ],
+      "as": [
+        "10",
+        "13",
+        "25",
+        "5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rearrange the left side: (4x² + 12xy + 9y²) − (8x + 12y) = (2x + 3y)² − 4(2x + 3y) = (2x + 3y)(2x + 3y − 4). Comparing this with (ax + by)(ax + by − 4) gives a = 2 and b = 3. Thus, a² + b² = 2² + 3² = 4 + 9 = 13, matching option (b).",
+      "as": "বাওঁফালৰ ৰাশিটো সজাই ল'লে (2x + 3y)² − 4(2x + 3y) = (2x + 3y)(2x + 3y − 4) পোৱা যায়। ইয়াক (ax + by)(ax + by − 4)-ৰ সৈতে তুলনা কৰিলে a = 2 আৰু b = 3 পোৱা যায়। সেয়েহে a² + b² = 2² + 3² = 13, অৰ্থাৎ বিকল্প (b)।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003010",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of the coefficients of x² and x in the product of (5x + 2) and (2x² − 3x + 5)?",
+      "as": "(5x + 2) আৰু (2x² − 3x + 5)-ৰ গুণফলত x² আৰু x-ৰ সহগ দুটাৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "9",
+        "−8",
+        "−9"
+      ],
+      "as": [
+        "8",
+        "9",
+        "−8",
+        "−9"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Multiply (5x + 2)(2x² − 3x + 5) = 5x(2x² − 3x + 5) + 2(2x² − 3x + 5) = 10x³ − 15x² + 25x + 4x² − 6x + 10 = 10x³ − 11x² + 19x + 10. The coefficient of x² is −11 and of x is 19, so their sum is −11 + 19 = 8, matching option (a).",
+      "as": "(5x + 2)(2x² − 3x + 5) পূৰণ কৰিলে 10x³ − 15x² + 25x + 4x² − 6x + 10 = 10x³ − 11x² + 19x + 10 পোৱা যায়। ইয়াত x²-ৰ সহগ −11 আৰু x-ৰ সহগ 19, গতিকে যোগফল = −11 + 19 = 8, অৰ্থাৎ বিকল্প (a) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003011",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum of the coefficients of x² and x in the product of (x² − 2) and (1 − 3x + 2x²)?",
+      "as": "(x² − 2) আৰু (1 − 3x + 2x²)-ৰ গুণফলত x² আৰু x-ৰ সহগ দুটাৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "3",
+        "6",
+        "2"
+      ],
+      "as": [
+        "5",
+        "3",
+        "6",
+        "2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Expand (x² − 2)(1 − 3x + 2x²) = x² − 3x³ + 2x⁴ − 2 + 6x − 4x² = 2x⁴ − 3x³ − 3x² + 6x − 2. The coefficient of x² is −3 and the coefficient of x is 6, so their sum is −3 + 6 = 3, matching option (b).",
+      "as": "(x² − 2)(1 − 3x + 2x²) বিস্তাৰ কৰিলে 2x⁴ − 3x³ − 3x² + 6x − 2 পোৱা যায়। ইয়াত x²-ৰ সহগ হ'ল −3 আৰু x-ৰ সহগ হ'ল 6। গতিকে সহগ দুটাৰ যোগফল = −3 + 6 = 3, অৰ্থাৎ বিকল্প (b) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003012",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A polynomial expression f(x) has two roots equal to −1, one root equal to 1, and one root equal to 0. Then f(x) equals?",
+      "as": "ৰাশি f(x)-ৰ দুটা মূল −1, এটা মূল 1, আৰু এটা মূল 0। তেন্তে f(x) কাৰ সমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "(x − 1)²(x + 1)",
+        "x(x + 1)(x − 1)²",
+        "x(x + 1)²(x − 1)",
+        "x²(x + 1)(x − 1)²"
+      ],
+      "as": [
+        "(x − 1)²(x + 1)",
+        "x(x + 1)(x − 1)²",
+        "x(x + 1)²(x − 1)",
+        "x²(x + 1)(x − 1)²"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since −1 is a root with multiplicity 2, (x + 1)² is a factor. Since 1 is a root, (x − 1) is a factor, and since 0 is a root, x is a factor. Multiplying these factors gives f(x) = x(x + 1)²(x − 1), matching option (c).",
+      "as": "যিহেতু f(x)-ৰ দুটা মূল −1, এটা মূল 1 আৰু এটা মূল 0, সেয়েহে ইয়াৰ উৎপাদকসমূহ ক্ৰমে (x + 1)², (x − 1) আৰু x হ'ব। গতিকে f(x) = x(x + 1)²(x − 1) হ'ব, অৰ্থাৎ বিকল্প (c) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003013",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Quadratic equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If ax² + bx + c = 0 is a quadratic equation in x, then?",
+      "as": "যদি ax² + bx + c = 0, x-ত এটা দ্বিঘাত সমীকৰণ হয়, তেন্তে?"
+    },
+    "options": {
+      "en": [
+        "x = (−b ± √(b² − 4ac)) / (2a)",
+        "c = 0, x = 0, x = −b/a",
+        "c = 0, x = −b/a, x = b/a",
+        "a = 0, b = 0, c = 0"
+      ],
+      "as": [
+        "x = (−b ± √(b² − 4ac)) / (2a)",
+        "c = 0, x = 0, x = −b/a",
+        "c = 0, x = −b/a, x = b/a",
+        "a = 0, b = 0, c = 0"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For a standard quadratic equation ax² + bx + c = 0 (with a ≠ 0), the roots are given directly by the quadratic formula x = (−b ± √(b² − 4ac)) / (2a). Therefore, option (a) is the correct expression.",
+      "as": "আমি জানোঁ যে যদি ax² + bx + c = 0 (য'ত a ≠ 0) এটা দ্বিঘাত সমীকৰণ হয়, তেন্তে শ্ৰীধৰ আচাৰ্যৰ দ্বিঘাত সূত্ৰ অনুসৰি ইয়াৰ মূল দুটা হ'ব x = (−b ± √(b² − 4ac)) / (2a)। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Quadratic equations (quadratic_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

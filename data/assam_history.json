@@ -157957,6 +157957,1450 @@
     "verified": true
   },
   {
+    "id": "MATH-004067",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many numbers between 400 and 1000 can be formed using the digits 2, 3, 4, 5, 6, and 0 without repetition of any digit?",
+      "as": "2, 3, 4, 5, 6 আৰু 0 অংকবোৰ ব্যৱহাৰ কৰি কোনো অংকৰ পুনৰাবৃত্তি নকৰাকৈ 400 আৰু 1000-ৰ মাজত কিমানটা সংখ্যা গঠন কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "36",
+        "60",
+        "49",
+        "120"
+      ],
+      "as": [
+        "36",
+        "60",
+        "49",
+        "120"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Every number between 400 and 1000 is a three-digit number. The hundreds place can be filled using 4, 5, or 6 (3 ways). The remaining 2 places can be filled from the remaining 5 digits in ⁵P₂ = 5 × 4 = 20 ways. Total numbers = 3 × 20 = 60, matching option (b).",
+      "as": "400 আৰু 1000-ৰ মাজৰ প্ৰতিটো সংখ্যা তিনি অংকৰ হয়। শতকৰ স্থানটো 4, 5 বা 6-ৰ যিকোনো এটাৰে 3 ধৰণে পূৰণ কৰিব পাৰি। বাকী থকা 2 টা স্থান বাকী 5 টা অংকৰ পৰা ⁵P₂ = 5 × 4 = 20 ধৰণে পূৰণ কৰিব পাৰি। মুঠ সংখ্যা = 3 × 20 = 60, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004068",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many numbers between 300 and 3000 can be formed using the digits 0, 1, 2, 3, 4, 5, and 6 without repetition of any digit?",
+      "as": "0, 1, 2, 3, 4, 5 আৰু 6 অংকবোৰ ব্যৱহাৰ কৰি কোনো অংকৰ পুনৰাবৃত্তি নকৰাকৈ 300 আৰু 3000-ৰ মাজত কিমানটা সংখ্যা গঠন কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "120",
+        "240",
+        "360",
+        "480"
+      ],
+      "as": [
+        "120",
+        "240",
+        "360",
+        "480"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Between 300 and 3000, both 3-digit and 4-digit numbers are formed. For 3-digit numbers (≥300), the hundreds place has 4 choices (3, 4, 5, 6) and the remaining two places have ⁶P₂ = 30 ways, giving 4 × 30 = 120. For 4-digit numbers (<3000), the thousands place has 2 choices (1, 2) and the remaining three places have ⁶P₃ = 120 ways, giving 2 × 120 = 240. Total = 120 + 240 = 360, matching option (c).",
+      "as": "300-ৰ পৰা 3000-ৰ মাজত 3 অংকৰ আৰু 4 অংকৰ সংখ্যা গঠিত হয়। 3 অংকৰ সংখ্যাৰ শতকৰ স্থান 4 ধৰণে (3, 4, 5, 6) আৰু বাকী দুটা স্থান ⁶P₂ = 30 ধৰণে পূৰণ হয়, অৰ্থাৎ 4 × 30 = 120। 4 অংকৰ সংখ্যাৰ হাজাৰৰ স্থান 2 ধৰণে (1, 2) আৰু বাকী তিনিটা স্থান ⁶P₃ = 120 ধৰণে পূৰণ হয়, অৰ্থাৎ 2 × 120 = 240। মুঠ সংখ্যা = 120 + 240 = 360, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004069",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many 4-digit even numbers can be formed using the digits 0, 1, 2, 3, 4, 5, and 6 without repetition of any digit?",
+      "as": "0, 1, 2, 3, 4, 5 আৰু 6 অংকবোৰ ব্যৱহাৰ কৰি কোনো অংকৰ পুনৰাবৃত্তি নকৰাকৈ 4 অংকৰ কিমানটা যুগ্ম সংখ্যা গঠন কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "420",
+        "120",
+        "300",
+        "180"
+      ],
+      "as": [
+        "420",
+        "120",
+        "300",
+        "180"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For an even 4-digit number, the units digit must be 0, 2, 4, or 6. Case 1: When 0 is at the units place (1 way), the remaining 3 places are filled from 6 digits in ⁶P₃ = 120 ways. Case 2: When 2, 4, or 6 is at the units place (3 ways), the thousands place cannot be 0 (5 ways) and the middle 2 places take ⁵P₂ = 20 ways, giving 5 × 20 × 3 = 300. Total = 120 + 300 = 420, matching option (a).",
+      "as": "যুগ্ম সংখ্যাৰ বাবে এককৰ স্থানত 0, 2, 4 বা 6 থাকিব লাগিব। যেতিয়া 0 এককৰ স্থানত থাকে, তেতিয়া বাকী স্থানসমূহ ⁶P₃ = 120 ধৰণে পূৰণ হয়। যেতিয়া 0 এককৰ স্থানত নাথাকে (2, 4 বা 6 অৰ্থাৎ 3 ধৰণে), তেতিয়া প্ৰথম স্থান 5 ধৰণে আৰু মাজৰ দুটা স্থান ⁵P₂ = 20 ধৰণে পূৰণ হয়, অৰ্থাৎ 5 × 20 × 3 = 300। মুঠ সংখ্যা = 120 + 300 = 420, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004070",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many 4-digit numbers greater than 2300 can be formed using the digits 0, 1, 2, 3, 4, 5, and 6 without repetition of any digit?",
+      "as": "0, 1, 2, 3, 4, 5 আৰু 6 অংকবোৰ ব্যৱহাৰ কৰি কোনো অংকৰ পুনৰাবৃত্তি নকৰাকৈ 2300-তকৈ ডাঙৰ চাৰি অংকৰ কিমানটা সংখ্যা গঠন কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "80",
+        "480",
+        "560",
+        "160"
+      ],
+      "as": [
+        "80",
+        "480",
+        "560",
+        "160"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Case 1: When 2 is at the thousands place (1 way), the hundreds place can be 3, 4, 5, or 6 (4 ways), and the remaining 2 places take ⁵P₂ = 20 ways, giving 1 × 4 × 20 = 80 numbers. Case 2: When 3, 4, 5, or 6 is at the thousands place (4 ways), the remaining 3 places take ⁶P₃ = 120 ways, giving 4 × 120 = 480 numbers. Total = 80 + 480 = 560, matching option (c).",
+      "as": "যেতিয়া হাজাৰৰ স্থানত 2 থাকে (1 ধৰণে), তেতিয়া শতকৰ স্থানত 3, 4, 5 বা 6 থাকিব পাৰে (4 ধৰণে) আৰু বাকী দুটা স্থান ⁵P₂ = 20 ধৰণে পূৰণ হয়, অৰ্থাৎ 1 × 4 × 20 = 80। যেতিয়া হাজাৰৰ স্থানত 3, 4, 5 বা 6 থাকে (4 ধৰণে), তেতিয়া বাকী তিনিটা স্থান ⁶P₃ = 120 ধৰণে পূৰণ হয়, অৰ্থাৎ 4 × 120 = 480। মুঠ সংখ্যা = 80 + 480 = 560, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004071",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many numbers can be formed using the digits 0, 1, 2, 3, and 4 without repetition of any digit?",
+      "as": "0, 1, 2, 3 আৰু 4 অংকবোৰ ব্যৱহাৰ কৰি কোনো অংকৰ পুনৰাবৃত্তি নকৰাকৈ কিমানটা সংখ্যা গঠন কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "360",
+        "620",
+        "280",
+        "260"
+      ],
+      "as": [
+        "360",
+        "620",
+        "280",
+        "260"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Counting numbers of 1 to 5 digits (with non-zero leading digit): 5-digit numbers = 4 × ⁴P₄ = 96; 4-digit numbers = 4 × ⁴P₃ = 96; 3-digit numbers = 4 × ⁴P₂ = 48; 2-digit numbers = 4 × ⁴P₁ = 16; and 1-digit numbers (1, 2, 3, 4) = 4. Total numbers = 96 + 96 + 48 + 16 + 4 = 260, matching option (d).",
+      "as": "1-ৰ পৰা 5 অংকৰ সংখ্যাবোৰ গণনা কৰিলে: 5 অংকৰ সংখ্যা = 4 × ⁴P₄ = 96; 4 অংকৰ সংখ্যা = 4 × ⁴P₃ = 96; 3 অংকৰ সংখ্যা = 4 × ⁴P₂ = 48; 2 অংকৰ সংখ্যা = 4 × ⁴P₁ = 16; আৰু 1 অংকৰ সংখ্যা (1, 2, 3, 4) = 4। মুঠ সংখ্যা = 96 + 96 + 48 + 16 + 4 = 260, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004072",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many ways can 3 prizes be given to 7 boys when each boy is eligible for all three prizes?",
+      "as": "7 জন ল'ৰাক 3 টা পুৰস্কাৰ কিমান ধৰণে দিব পাৰি, যেতিয়া প্ৰতিজন ল'ৰা তিনিওটা পুৰস্কাৰৰ বাবে যোগ্য হয়?"
+    },
+    "options": {
+      "en": [
+        "243",
+        "343",
+        "49",
+        "543"
+      ],
+      "as": [
+        "243",
+        "343",
+        "49",
+        "543"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since a single boy can receive more than one prize (each prize can be awarded to any of the 7 boys independently), the first prize can be given in 7 ways, the second in 7 ways, and the third in 7 ways. Total ways = 7³ = 7 × 7 × 7 = 343, matching option (b).",
+      "as": "যিহেতু এজন ল'ৰাই এটাতকৈ অধিক পুৰস্কাৰ পাব পাৰে, গতিকে প্ৰথম পুৰস্কাৰ 7 ধৰণে, দ্বিতীয় পুৰস্কাৰ 7 ধৰণে আৰু তৃতীয় পুৰস্কাৰো 7 ধৰণে দিব পাৰি। সেয়েহে মুঠ ধৰণ হ'ব 7³ = 7 × 7 × 7 = 343, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004073",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There are 10 students in a class, out of which 3 are girls. In how many different ways can they be seated in a row such that no two girls sit together?",
+      "as": "এটা শ্ৰেণীত 10 জন ছাত্ৰ-ছাত্ৰী আছে, ইয়াৰে 3 জনী ছোৱালী। কোনো দুজনী ছোৱালী একেলগে নবহাকৈ সিহঁতক কিমান বিভিন্ন ধৰণে এটা শাৰীত বহাব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "8!7!/5!",
+        "10!9!/5!",
+        "8!7!/3!",
+        "10!9!/3!"
+      ],
+      "as": [
+        "8!7!/5!",
+        "10!9!/5!",
+        "8!7!/3!",
+        "10!9!/3!"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "There are 7 boys and 3 girls. First, arrange the 7 boys in a row in 7! ways. This creates 8 gaps (including the two ends): _B_B_B_B_B_B_B_. The 3 girls can be placed in these 8 gaps in ⁸P₃ = 8! / (8 - 3)! = 8! / 5! ways. Total ways = (8! × 7!) / 5!, matching option (a).",
+      "as": "মুঠ 10 জনৰ ভিতৰত 7 জন ল'ৰা আৰু 3 জনী ছোৱালী। প্ৰথমে 7 জন ল'ৰাক 7! ধৰণে শাৰীত বহাব পাৰি। ইয়াৰ ফলত ছোৱালীবোৰ বহিবলৈ মুঠ 8 টা খালী ঠাই সৃষ্টি হয়। এই 8 টা স্থানত 3 জনী ছোৱালীক ⁸P₃ = 8! / 5! ধৰণে বহাব পাৰি। গতিকে মুঠ ধৰণ = 8!7!/5!, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004074",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "11 books are to be arranged in a cupboard such that the oldest and the newest books are never together. In how many ways can this be done?",
+      "as": "11 খন কিতাপ এটা আলমাৰীত এনেদৰে ৰাখিব লাগে যাতে আটাইতকৈ পুৰণি আৰু আটাইতকৈ নতুন কিতাপ দুখন কেতিয়াও একেলগে নাথাকে। ইয়াক কিমান ধৰণে ৰাখিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "10 × 9!",
+        "9 × 10!",
+        "8 × 9!",
+        "9 × 8!"
+      ],
+      "as": [
+        "10 × 9!",
+        "9 × 10!",
+        "8 × 9!",
+        "9 × 8!"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "All 11 books can be arranged in 11! ways. Treating the oldest and the newest book as one block leaves 10! arrangements of the block with the other nine books, and the two books inside the block can swap in 2! ways, so they sit together in 2 × 10! arrangements. The number of arrangements with them apart is 11! − 2 × 10! = 10!(11 − 2) = 9 × 10!, which is option (b).",
+      "as": "১১ খন কিতাপ 11! ভাবে সজাব পাৰি। আটাইতকৈ পুৰণি আৰু নতুন কিতাপ দুখনক এটা গোট বুলি ল'লে বাকী নখনৰ সৈতে 10! ভাবে সজোৱা যায় আৰু গোটটোৰ ভিতৰত দুখন কিতাপ 2! ভাবে সলনি হ'ব পাৰে, গতিকে একেলগে থকা সজোৱাৰ সংখ্যা 2 × 10!। সেয়েহে একেলগে নথকা সজোৱাৰ সংখ্যা 11! − 2 × 10! = 10!(11 − 2) = 9 × 10!, অৰ্থাৎ বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004075",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many ways can 5 boys and 3 girls be seated in a row such that all three girls do not sit together?",
+      "as": "5 জন ল'ৰা আৰু 3 জনী ছোৱালীক এটা শাৰীত কিমান ধৰণে বহাব পাৰি যাতে তিনিওজনী ছোৱালী একেলগে নবহে?"
+    },
+    "options": {
+      "en": [
+        "3600",
+        "36000",
+        "720",
+        "7200"
+      ],
+      "as": [
+        "3600",
+        "36000",
+        "720",
+        "7200"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total unrestricted arrangements of 8 people (5 boys + 3 girls) = 8!. Treating all 3 girls as a single unit gives 5 + 1 = 6 units, which can be arranged in 6! ways, and the 3 girls can permute among themselves in 3! ways. Ways when girls are NOT all together = 8! - 6! × 3! = 6!(56 - 6) = 720 × 50 = 36,000, matching option (b).",
+      "as": "মুঠ 8 জনক (5 ল'ৰা + 3 ছোৱালী) সাধাৰণভাৱে 8! ধৰণে বহাব পাৰি। যদি তিনিওজনী ছোৱালীক এটা একক ধৰা হয়, তেন্তে মুঠ 6 টা এককক 6! ধৰণে আৰু ছোৱালীকেইজনীক নিজৰ মাজত 3! ধৰণে বহাব পাৰি। গতিকে একেলগে নবহাৰ ধৰণ = 8! - 6! × 3! = 6!(56 - 6) = 36000, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004076",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many ways can 4 boys and 4 girls be seated alternately in a row?",
+      "as": "4 জন ল'ৰা আৰু 4 জনী ছোৱালীক এটা শাৰীত একান্তৰ ক্ৰমত (alternately) কিমান ধৰণে বহাব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "256",
+        "526",
+        "576",
+        "1152"
+      ],
+      "as": [
+        "256",
+        "526",
+        "576",
+        "1152"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "There are two alternating arrangements: starting with a boy (BGBGBGBG) or starting with a girl (GBGBGBGB). In each case, the 4 boys can be arranged in 4! = 24 ways and the 4 girls in 4! = 24 ways. Total arrangements = 2 × (4! × 4!) = 2 × 24 × 24 = 1152, matching option (d).",
+      "as": "একান্তৰ ক্ৰমত বহোৱাৰ দুটা উপায় আছে: ল'ৰাৰে আৰম্ভ কৰি (BGBGBGBG) বা ছোৱালীৰে আৰম্ভ কৰি (GBGBGBGB)। প্ৰতিটো ক্ষেত্ৰত 4 জন ল'ৰা 4! = 24 ধৰণে আৰু 4 জনী ছোৱালী 4! = 24 ধৰণে বহিব পাৰে। গতিকে মুঠ ধৰণ = 2 × (4! × 4!) = 2 × 576 = 1152, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004077",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "4 boys and 3 girls are to be seated alternately in a row such that no two boys and no two girls sit together. How many ways of seating will there be?",
+      "as": "4 জন ল'ৰা আৰু 3 জনী ছোৱালীক এটা শাৰীত একান্তৰ ক্ৰমত বহাব লাগে যাতে কোনো দুজন ল'ৰা বা দুজনী ছোৱালী একেলগে নবহে। বহোৱাৰ মুঠ কিমান ধৰণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "144",
+        "72",
+        "288",
+        "2880"
+      ],
+      "as": [
+        "144",
+        "72",
+        "288",
+        "2880"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "To ensure no two boys or two girls sit together with 4 boys and 3 girls, the only possible pattern is BGBGBGB. The 4 boys can sit in the 4 'B' positions in 4! = 24 ways, and the 3 girls can sit in the 3 'G' positions in 3! = 6 ways. Total ways = 4! × 3! = 24 × 6 = 144, matching option (a).",
+      "as": "4 জন ল'ৰা আৰু 3 জনী ছোৱালীক কোনো দুজন একেলগে নবহাকৈ একান্তৰ ক্ৰমত কেৱল BGBGBGB আৰ্হিত বহাব পাৰি। ইয়াত 4 জন ল'ৰা 4! = 24 ধৰণে আৰু 3 জনী ছোৱালী 3! = 6 ধৰণে বহিব পাৰে। গতিকে মুঠ ধৰণ = 4! × 3! = 24 × 6 = 144, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004078",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many ways can 5 boys and 4 girls be seated alternately in a row?",
+      "as": "5 জন ল'ৰা আৰু 4 জনী ছোৱালীক এটা শাৰীত একান্তৰ ক্ৰমত কিমান ধৰণে বহাব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "288",
+        "1440",
+        "2880",
+        "2160"
+      ],
+      "as": [
+        "288",
+        "1440",
+        "2880",
+        "2160"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "With 5 boys and 4 girls, the only alternating seating arrangement in a row is BGBGBGBGB. The 5 boys can be arranged in the 5 odd positions in 5! = 120 ways, and the 4 girls can be arranged in the 4 even positions in 4! = 24 ways. Total ways = 5! × 4! = 120 × 24 = 2880, matching option (c).",
+      "as": "5 জন ল'ৰা আৰু 4 জনী ছোৱালীক শাৰী এটাত একান্তৰ ক্ৰমত কেৱল BGBGBGBGB আৰ্হিত বহাব পাৰি। ইয়াত 5 জন ল'ৰা 5! = 120 ধৰণে আৰু 4 জনী ছোৱালী 4! = 24 ধৰণে বহিব পাৰে। গতিকে মুঠ ধৰণ = 5! × 4! = 120 × 24 = 2880, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004079",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many ways can 4 Indians and 3 Americans be seated alternately in a circular ring?",
+      "as": "4 জন ভাৰতীয় আৰু 3 জন আমেৰিকান ব্যক্তিক এটা বৃত্তাকাৰ ঘেৰাত একান্তৰ ক্ৰমত কিমান ধৰণে বহাব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "144",
+        "288",
+        "576",
+        "72"
+      ],
+      "as": [
+        "144",
+        "288",
+        "576",
+        "72"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Note: In a circle, 4 Indians and 3 Americans cannot strictly alternate without two Indians sitting together, so the problem uses the formula m!(m - 1)! for circular alternating seating with m = 4 and m - 1 = 3: 4! × 3! = 24 × 6 = 144, matching option (a).",
+      "as": "বৃত্তাকাৰ ঘেৰাত বহোৱাৰ সূত্ৰ m!(m - 1)! ব্যৱহাৰ কৰি ইয়াত 4 জন ভাৰতীয় আৰু 3 জন আমেৰিকানক বহোৱাৰ ধৰণ নিৰ্ণয় কৰা হয়: 4! × 3! = 24 × 6 = 144। কিতাপখনৰ সমাধান অনুসৰি মুঠ ধৰণ 144, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004080",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many ways can a garland of 10 different flowers be made?",
+      "as": "10 টা বিভিন্ন ফুলেৰে এডাল মালা কিমান ধৰণে বনাব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "60",
+        "75843",
+        "18140",
+        "181440"
+      ],
+      "as": [
+        "60",
+        "75843",
+        "18140",
+        "181440"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For a garland (or necklace) where clockwise and anticlockwise arrangements look the same when flipped, the number of distinct circular permutations of n different flowers is (n - 1)! / 2. For n = 10, this gives (10 - 1)! / 2 = 9! / 2 = 362,880 / 2 = 181,440, matching option (d).",
+      "as": "মালা এডালত ঘড়ীৰ কাঁটাৰ দিশত আৰু বিপৰীত দিশত থকা সজ্জা একে হয় বাবে n টা বিভিন্ন ফুলেৰে মালা বনোৱাৰ ধৰণ হৈছে (n - 1)! / 2। ইয়াত n = 10 হ'লে (10 - 1)! / 2 = 9! / 2 = 362,880 / 2 = 181,440, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004081",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many different words can be formed from the word UNIVERSITY such that the vowels always come together?",
+      "as": "UNIVERSITY শব্দটোৰ পৰা কিমানটা বিভিন্ন শব্দ বনাব পাৰি য'ত স্বৰবৰ্ণবোৰ সদায় একেলগে থাকে?"
+    },
+    "options": {
+      "en": [
+        "3628800",
+        "60480",
+        "720",
+        "5040"
+      ],
+      "as": [
+        "3628800",
+        "60480",
+        "720",
+        "5040"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The word UNIVERSITY has 10 letters: 6 consonants (N, V, R, S, T, Y) and 4 vowels (U, I, E, I, where I appears twice). Treating the 4 vowels as 1 unit gives 6 + 1 = 7 units, arranged in 7! = 5040 ways. The 4 vowels arrange among themselves in 4!/2! = 12 ways. Total words = 5040 × 12 = 60,480, matching option (b).",
+      "as": "UNIVERSITY শব্দটোত 6 টা ব্যঞ্জনবৰ্ণ আৰু 4 টা স্বৰবৰ্ণ (U, I, E, I) আছে। 4 টা স্বৰবৰ্ণক 1 টা একক ধৰিলে মুঠ 7 টা একক হয়, যাক 7! = 5040 ধৰণে সজাব পাৰি। স্বৰবৰ্ণকেইটা নিজৰ মাজত 4!/2! = 12 ধৰণে সজাব পাৰি (কাৰণ 'I' দুবাৰ আছে)। মুঠ শব্দ = 5040 × 12 = 60480, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004082",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many ways can 8 Rajasthanis, 4 Haryanvis, and 4 Gujaratis sit in a row such that persons from each state sit together in the same row?",
+      "as": "8 জন ৰাজস্থানী, 4 জন হাৰিয়ানৱী আৰু 4 জন গুজৰাটী ব্যক্তিক এটা শাৰীত কিমান ধৰণে বহাব পাৰি, যেতিয়া প্ৰতিখন ৰাজ্যৰ ব্যক্তিসকল একেলগে বহে?"
+    },
+    "options": {
+      "en": [
+        "8!4!4!3!",
+        "14!",
+        "8!4!4!",
+        "16!3!"
+      ],
+      "as": [
+        "8!4!4!3!",
+        "14!",
+        "8!4!4!",
+        "16!3!"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The 8 Rajasthanis can sit among themselves in 8! ways, the 4 Haryanvis in 4! ways, and the 4 Gujaratis in 4! ways. Furthermore, these 3 state groups can be arranged among themselves in 3! ways. Multiplying all together gives 8! × 4! × 4! × 3! ways, matching option (a).",
+      "as": "8 জন ৰাজস্থানী নিজৰ মাজত 8! ধৰণে, 4 জন হাৰিয়ানৱী 4! ধৰণে আৰু 4 জন গুজৰাটী 4! ধৰণে বহিব পাৰে। তদুপৰি এই তিনিখন ৰাজ্যৰ গোটকেইটা নিজৰ মাজত 3! ধৰণে বহিব পাৰে। গতিকে মুঠ ধৰণ = 8!4!4!3!, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004083",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If ⁿC₆ : ⁿ⁻³C₃ = 33 : 4, then what will be the value of n?",
+      "as": "যদি ⁿC₆ : ⁿ⁻³C₃ = 33 : 4 হয়, তেন্তে n-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "9",
+        "11",
+        "12"
+      ],
+      "as": [
+        "10",
+        "9",
+        "11",
+        "12"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Expanding ⁿC₆ / ⁿ⁻³C₃ = 33 / 4 gives [n! / ((n - 6)! 6!)] × [3! (n - 6)! / (n - 3)!] = 33 / 4. Canceling (n - 6)! yields [n(n - 1)(n - 2)] / (6 × 5 × 4) = 33 / 4, so n(n - 1)(n - 2) = 6 × 5 × 33 = 990 = 11 × 10 × 9. Thus, n = 11, matching option (c).",
+      "as": "দিয়া আছে [n! / ((n - 6)!6!)] × [3!(n - 6)! / (n - 3)!] = 33 / 4। ইয়াক সৰল কৰিলে [n(n - 1)(n - 2)] / (6 × 5 × 4) = 33 / 4 পোৱা যায়, অৰ্থাৎ n(n - 1)(n - 2) = 6 × 5 × 33 = 11 × 10 × 9। গতিকে n = 11 হ'ব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004084",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many different ways can 3 apples be selected from 10 apples?",
+      "as": "10 টা আপেলৰ পৰা 3 টা আপেল কিমান বিভিন্ন ধৰণে বাছনি কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "30",
+        "60",
+        "120"
+      ],
+      "as": [
+        "10",
+        "30",
+        "60",
+        "120"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The number of ways to select 3 apples out of 10 apples without regard to order is given by the combination formula ¹⁰C₃ = 10! / (3! × 7!) = (10 × 9 × 8) / (3 × 2 × 1) = 720 / 6 = 120 ways, matching option (d).",
+      "as": "10 টা আপেলৰ পৰা 3 টা আপেল বাছনি কৰাৰ মুঠ ধৰণ সঞ্চয় সূত্ৰৰ সহায়ত উলিওৱা হয়: ¹⁰C₃ = 10! / (3! × 7!) = (10 × 9 × 8) / (3 × 2 × 1) = 120। গতিকে শুদ্ধ উত্তৰ 120, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004085",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many triangles can be formed by joining the vertices (sides) of a regular hexagon?",
+      "as": "এটা সুষম ষড়ভুজৰ বাহুসমূহ (শীৰ্ষবিন্দুসমূহ) সংযোগ কৰি কিমানটা ত্ৰিভুজ গঠন কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "18",
+        "24",
+        "12"
+      ],
+      "as": [
+        "20",
+        "18",
+        "24",
+        "12"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A regular hexagon has 6 vertices, no three of which are collinear. Forming a triangle requires choosing any 3 vertices out of these 6. The number of triangles is ⁶C₃ = 6! / (3! × 3!) = (6 × 5 × 4) / (3 × 2 × 1) = 20, matching option (a).",
+      "as": "এটা সুষম ষড়ভুজৰ 6 টা শীৰ্ষবিন্দু থাকে। যিকোনো 3 টা শীৰ্ষবিন্দু সংযোগ কৰিলে এটা ত্ৰিভুজ পোৱা যায়। গতিকে গঠন কৰিব পৰা ত্ৰিভুজৰ সংখ্যা হ'ব ⁶C₃ = 6! / (3! × 3!) = (6 × 5 × 4) / (3 × 2 × 1) = 20, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004086",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many different triangles can be formed by joining the diagonals (vertices) of an octagon?",
+      "as": "এটা অষ্টভুজৰ কৰ্ণসমূহ (শীৰ্ষবিন্দুসমূহ) সংযোগ কৰি কিমানটা বিভিন্ন ত্ৰিভুজ নিৰ্মাণ কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "40",
+        "42",
+        "56",
+        "64"
+      ],
+      "as": [
+        "40",
+        "42",
+        "56",
+        "64"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "An octagon has 8 vertices, no three of which are collinear. Choosing any 3 vertices forms a unique triangle. Therefore, the total number of triangles is ⁸C₃ = 8! / (3! × 5!) = (8 × 7 × 6) / (3 × 2 × 1) = 56, matching option (c).",
+      "as": "এটা অষ্টভুজত 8 টা শীৰ্ষবিন্দু থাকে। যিকোনো 3 টা শীৰ্ষবিন্দু বাছনি কৰিলে এটা ত্ৰিভুজ গঠিত হয়। গতিকে মুঠ ত্ৰিভুজৰ সংখ্যা হ'ব ⁸C₃ = 8! / (3! × 5!) = (8 × 7 × 6) / (3 × 2 × 1) = 56, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004087",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the maximum number of diagonals that an octagon can have?",
+      "as": "এটা অষ্টভুজত সৰ্বাধিক কিমানডাল কৰ্ণ থাকিব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "16",
+        "20",
+        "24",
+        "28"
+      ],
+      "as": [
+        "16",
+        "20",
+        "24",
+        "28"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The number of diagonals in an m-sided polygon is given by m(m - 3) / 2 (or ᵐC₂ - m). For an octagon, m = 8, so the number of diagonals is 8 × (8 - 3) / 2 = (8 × 5) / 2 = 20, matching option (b).",
+      "as": "m বাহুযুক্ত বহুভুজ এটাত থকা কৰ্ণৰ সংখ্যা নিৰ্ণয় কৰা সূত্ৰটো হ'ল m(m - 3) / 2 (বা ᵐC₂ - m)। অষ্টভুজৰ বাবে m = 8 বহুৱালে কৰ্ণৰ সংখ্যা হ'ব 8 × (8 - 3) / 2 = (8 × 5) / 2 = 20, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004088",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the maximum number of rectangular parts that can be formed from 6 vertical lines and 5 horizontal lines?",
+      "as": "6 ডাল উলম্ব ৰেখা আৰু 5 ডাল আনুভূমিক ৰেখাৰ পৰা সৰ্বাধিক কিমানটা আয়তাকাৰ অংশ গঠন কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "150",
+        "121",
+        "20",
+        "21"
+      ],
+      "as": [
+        "150",
+        "121",
+        "20",
+        "21"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A rectangle is formed by choosing any 2 vertical lines and any 2 horizontal lines. From 6 vertical lines, 2 can be chosen in ⁶C₂ = (6 × 5) / 2 = 15 ways. From 5 horizontal lines, 2 can be chosen in ⁵C₂ = (5 × 4) / 2 = 10 ways. Total rectangles = 15 × 10 = 150, matching option (a).",
+      "as": "এটা আয়ত গঠন কৰিবলৈ 2 ডাল উলম্ব ৰেখা আৰু 2 ডাল আনুভূমিক ৰেখাৰ প্ৰয়োজন হয়। 6 ডাল উলম্ব ৰেখাৰ পৰা 2 ডাল ⁶C₂ = 15 ধৰণে আৰু 5 ডাল আনুভূমিক ৰেখাৰ পৰা 2 ডাল ⁵C₂ = 10 ধৰণে বাছনি কৰিব পাৰি। মুঠ আয়ত = 15 × 10 = 150, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004089",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "At a party, every person shakes hands with every other person. In this way, a total of 210 handshakes take place. Find the total number of persons at the party?",
+      "as": "এটা পাৰ্টীত প্ৰতিজন ব্যক্তিয়ে আন প্ৰতিজন ব্যক্তিৰ সৈতে কৰমৰ্দন কৰে। এনেদৰে মুঠ 210 বাৰ কৰমৰ্দন হয়, তেন্তে পাৰ্টীত মুঠ ব্যক্তিৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "15",
+        "20",
+        "21",
+        "25"
+      ],
+      "as": [
+        "15",
+        "20",
+        "21",
+        "25"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "If there are n persons, the number of handshakes is ⁿC₂ = n(n - 1) / 2. Setting n(n - 1) / 2 = 210 gives n(n - 1) = 420. Solving n² - n - 420 = 0 factors into (n - 21)(n + 20) = 0, so n = 21 persons, matching option (c).",
+      "as": "যদি মুঠ ব্যক্তিৰ সংখ্যা n হয়, তেন্তে কৰমৰ্দনৰ সংখ্যা হ'ব ⁿC₂ = n(n - 1) / 2 = 210। ইয়াৰ পৰা n(n - 1) = 420 পোৱা যায়, অৰ্থাৎ n² - n - 420 = 0 বা (n - 21)(n + 20) = 0। গতিকে মুঠ ব্যক্তিৰ সংখ্যা n = 21, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004090",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a group, 8 persons shake hands with each other. How many handshakes will take place in total?",
+      "as": "এটা দলত 8 জন ব্যক্তিয়ে ইজনে সিজনৰ সৈতে কৰমৰ্দন কৰে। মুঠ কিমান বাৰ কৰমৰ্দন হ'ব?"
+    },
+    "options": {
+      "en": [
+        "64",
+        "16",
+        "28",
+        "8"
+      ],
+      "as": [
+        "64",
+        "16",
+        "28",
+        "8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Each handshake involves 2 persons out of 8. Therefore, the total number of handshakes among 8 people is ⁸C₂ = 8! / (6! × 2!) = (8 × 7) / 2 = 28 handshakes, which matches option (c).",
+      "as": "প্ৰতিটো কৰমৰ্দনৰ বাবে 8 জনৰ মাজৰ পৰা 2 জন ব্যক্তিৰ প্ৰয়োজন হয়। গতিকে 8 জন ব্যক্তিৰ মাজত মুঠ কৰমৰ্দনৰ সংখ্যা হ'ব ⁸C₂ = 8! / (6! × 2!) = (8 × 7) / 2 = 28 বাৰ, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004091",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There are a total of 20 students in a class. On New Year's Day, every student sends a card to all other students. Tell how many cards were sent in total?",
+      "as": "এটা শ্ৰেণীত মুঠ 20 জন ছাত্ৰ-ছাত্ৰী আছে। নৱবৰ্ষত প্ৰতিজন ছাত্ৰই বাকী সকলো ছাত্ৰ-ছাত্ৰীলৈ কাৰ্ড পঠিয়ায়, তেন্তে মুঠ কিমানখন কাৰ্ড পঠিওৱা হ'ল?"
+    },
+    "options": {
+      "en": [
+        "190",
+        "380",
+        "400",
+        "420"
+      ],
+      "as": [
+        "190",
+        "380",
+        "400",
+        "420"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Each of the 20 students sends a card to the remaining 20 - 1 = 19 students (unlike handshakes, sending a card is directional). Therefore, the total number of cards sent is n(n - 1) = 20 × 19 = 380, matching option (b).",
+      "as": "মুঠ 20 জন ছাত্ৰ-ছাত্ৰীৰ প্ৰত্যেকেই নিজৰ বাহিৰে বাকী 19 জনলৈ কাৰ্ড পঠিয়ায়। যিহেতু কাৰ্ড পঠিওৱাটো একমুখী কাম, সেয়েহে মুঠ কাৰ্ডৰ সংখ্যা হ'ব n(n - 1) = 20 × 19 = 380, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004092",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A student appears in an examination of 5 subjects. In how many ways can he fail?",
+      "as": "এজন ছাত্ৰই 5 টা বিষয়ৰ পৰীক্ষা দিয়ে। তেওঁ কিমান ধৰণে অকৃতকাৰ্য (fail) হ'ব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "25",
+        "5",
+        "15",
+        "31"
+      ],
+      "as": [
+        "25",
+        "5",
+        "15",
+        "31"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "A student fails if he fails in 1 or more of the 5 subjects. The number of ways is ⁵C₁ + ⁵C₂ + ⁵C₃ + ⁵C₄ + ⁵C₅ = 5 + 10 + 10 + 5 + 1 = 31 (or using 2ⁿ - 1 = 2⁵ - 1 = 32 - 1 = 31), matching option (d).",
+      "as": "এজন ছাত্ৰ 1 বা ততোধিক বিষয়ত অকৃতকাৰ্য হ'লেই ফেল হয়। গতিকে ফেল হোৱাৰ ধৰণ হ'ব ⁵C₁ + ⁵C₂ + ⁵C₃ + ⁵C₄ + ⁵C₅ = 5 + 10 + 10 + 5 + 1 = 31 (বা 2⁵ - 1 = 31), যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004093",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There are 6 questions in a question paper. In how many ways can a student solve one or more questions?",
+      "as": "এখন প্ৰশ্নকাকতত 6 টা প্ৰশ্ন আছে। এজন ছাত্ৰই এটা বা ততোধিক প্ৰশ্ন কিমান ধৰণে সমাধান কৰিব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "36",
+        "6",
+        "63",
+        "64"
+      ],
+      "as": [
+        "36",
+        "6",
+        "63",
+        "64"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Each of the 6 questions can either be solved or left unsolved (2 choices per question), giving 2⁶ = 64 total combinations. Excluding the single case where none of the questions are solved, the number of ways to solve one or more questions is 2⁶ - 1 = 64 - 1 = 63, matching option (c).",
+      "as": "এজন ছাত্ৰই 6 টা প্ৰশ্নৰ পৰা এটা বা ততোধিক প্ৰশ্ন সমাধান কৰাৰ মুঠ ধৰণ হ'ব ⁶C₁ + ⁶C₂ + ⁶C₃ + ⁶C₄ + ⁶C₅ + ⁶C₆ = 6 + 15 + 20 + 15 + 6 + 1 = 63 (বা 2⁶ - 1 = 63), যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004094",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many ways can 12 bananas be distributed among 4 girls?",
+      "as": "12 টা কল 4 জনী ছোৱালীৰ মাজত কিমান ধৰণে ভগাই দিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "¹⁵C₃",
+        "¹²C₄",
+        "¹²C₃",
+        "¹⁶C₄"
+      ],
+      "as": [
+        "¹⁵C₃",
+        "¹²C₄",
+        "¹²C₃",
+        "¹⁶C₄"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The number of ways to distribute n identical items (12 bananas) among r recipients (4 girls), where any recipient may get zero or more items, is given by ⁿ⁺ʳ⁻¹Cᵣ₋₁. Substituting n = 12 and r = 4 gives ¹²⁺⁴⁻¹C₄₋₁ = ¹⁵C₃, matching option (a).",
+      "as": "n টা একে ধৰণৰ বস্তু r জনৰ মাজত বিতৰণ কৰাৰ সূত্ৰটো হ'ল ⁿ⁺ʳ⁻¹Cᵣ₋₁। ইয়াত n = 12 টা কল আৰু r = 4 জনী ছোৱালী বহুৱালে পোৱা যায় ¹²⁺⁴⁻¹C₄₋₁ = ¹⁵C₃, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004095",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "5 students appeared in an examination. In how many ways can their results be declared?",
+      "as": "এটা পৰীক্ষাত 5 জন ছাত্ৰ বহিছে। তেওঁলোকৰ ফলাফল কিমান ধৰণে ঘোষণা কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "10",
+        "32",
+        "25"
+      ],
+      "as": [
+        "5",
+        "10",
+        "32",
+        "25"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Each student has 2 possible outcomes in the examination: either pass or fail. Since there are 5 students and each student's result is independent, the total number of ways to declare their results is 2⁵ = 32, matching option (c).",
+      "as": "এটা পৰীক্ষাত প্ৰতিজন ছাত্ৰৰ ফলাফলৰ বাবে কেৱল দুটা সম্ভাৱ্য পৰিণাম থাকে— হয় উত্তীৰ্ণ (পাছ) নহয় অনুত্তীৰ্ণ (ফেল)। যিহেতু মুঠ 5 জন ছাত্ৰ আছে, গতিকে তেওঁলোকৰ ফলাফল ঘোষণা কৰাৰ মুঠ উপায় হ'ব 2⁵ = 32, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004096",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "4 matches were played in a chess tournament. In how many ways can their results be declared?",
+      "as": "এখন দবা প্ৰতিযোগিতাত 4 খন মেচ খেলা হ'ল। সেই মেচকেইখনৰ ফলাফল কিমান ধৰণে ঘোষণা কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "16",
+        "32",
+        "8",
+        "81"
+      ],
+      "as": [
+        "16",
+        "32",
+        "8",
+        "81"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Every match in a chess tournament has 3 possible outcomes: win, loss, or draw. Since 4 matches are played independently, the total number of ways their results can be declared is 3⁴ = 3 × 3 × 3 × 3 = 81, matching option (d).",
+      "as": "দবা খেলৰ যিকোনো মেচৰ তিনিটা ফলাফল হ'ব পাৰে— জয়, পৰাজয় বা ড্ৰ। গতিকে 4 খন মেচৰ ফলাফল ঘোষণা কৰাৰ মুঠ ধৰণ হ'ব 3⁴ = 3 × 3 × 3 × 3 = 81, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004097",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many 3-digit numbers can be formed from the digits 1, 3, 5, 7, and 9 if repetition of digits is not allowed?",
+      "as": "যদি অংকৰ পুনৰাবৃত্তি কৰা নহয়, তেন্তে 1, 3, 5, 7, 9-ৰ পৰা তিনি অংকৰ মুঠ কিমানটা সংখ্যা গঠন কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "50",
+        "60",
+        "40",
+        "70"
+      ],
+      "as": [
+        "50",
+        "60",
+        "40",
+        "70"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "There are 5 distinct non-zero digits (1, 3, 5, 7, 9), and we need to form 3-digit numbers without repetition. The number of such permutations is ⁵P₃ = 5! / (5 - 3)! = 5 × 4 × 3 = 60, matching option (b).",
+      "as": "ইয়াত 5 টা পৃথক অংক (1, 3, 5, 7, 9) দিয়া আছে আৰু পুনৰাবৃত্তি নকৰাকৈ 3 অংকৰ সংখ্যা গঠন কৰিব লাগে। গতিকে মুঠ সংখ্যা হ'ব ⁵P₃ = 5! / (5 - 3)! = 5 × 4 × 3 = 60, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004098",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many total words can be formed from the letters of the word \"ABLONG\"?",
+      "as": "\"ABLONG\" শব্দটোৰ আখৰসমূহৰ পৰা মুঠ কিমানটা শব্দ বনাব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "720",
+        "300",
+        "540",
+        "216"
+      ],
+      "as": [
+        "720",
+        "300",
+        "540",
+        "216"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The word \"ABLONG\" consists of 6 distinct letters (A, B, L, O, N, G) with no repetitions. The total number of permutations of 6 distinct letters taken all at a time is ⁶P₆ = 6! = 6 × 5 × 4 × 3 × 2 × 1 = 720, matching option (a).",
+      "as": "\"ABLONG\" শব্দটোত মুঠ 6 টা পৃথক আখৰ (A, B, L, O, N, G) আছে। কোনো আখৰৰ পুনৰাবৃত্তি নথকা বাবে এই 6 টা আখৰৰ পৰা বনাব পৰা মুঠ শব্দৰ সংখ্যা হ'ব ⁶P₆ = 6! = 6 × 5 × 4 × 3 × 2 × 1 = 720, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004099",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many total words can be formed from the letters of the word \"BETTER\"?",
+      "as": "\"BETTER\" শব্দটোৰ আখৰসমূহৰ পৰা মুঠ কিমানটা শব্দ বনাব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "360",
+        "720",
+        "540",
+        "180"
+      ],
+      "as": [
+        "360",
+        "720",
+        "540",
+        "180"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The word \"BETTER\" has 6 letters in total, in which the letter 'E' appears twice and the letter 'T' appears twice. Therefore, the number of distinct words is 6! / (2! × 2!) = 720 / 4 = 180, matching option (d).",
+      "as": "\"BETTER\" শব্দটোত মুঠ 6 টা আখৰ আছে, যাৰ ভিতৰত 'T' দুবাৰ আৰু 'E' দুবাৰ আছে। সেয়েহে ইয়াৰ পৰা গঠন কৰিব পৰা বিভিন্ন শব্দৰ সংখ্যা হ'ব 6! / (2! × 2!) = 720 / (2 × 2) = 180, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004100",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many total words can be formed from the letters of the word \"ORANGE\" if every word starts with a vowel?",
+      "as": "\"ORANGE\" শব্দটোৰ আখৰসমূহৰ পৰা মুঠ কিমানটা শব্দ বনাব পাৰি যদি প্ৰতিটো শব্দ স্বৰবৰ্ণৰে আৰম্ভ হয়?"
+    },
+    "options": {
+      "en": [
+        "120",
+        "240",
+        "360",
+        "480"
+      ],
+      "as": [
+        "120",
+        "240",
+        "360",
+        "480"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The word \"ORANGE\" has 6 distinct letters: 3 vowels (O, A, E) and 3 consonants (R, N, G). The first position can be filled by any of the 3 vowels in 3 ways. The remaining 5 positions can be filled by the remaining 5 letters in ⁵P₅ = 5! = 120 ways. Total words = 3 × 120 = 360, matching option (c).",
+      "as": "\"ORANGE\" শব্দটোত 6 টা আখৰ আছে, ইয়াৰে 3 টা স্বৰবৰ্ণ (O, A, E)। প্ৰথম স্থানটো 3 টা স্বৰবৰ্ণৰ যিকোনো এটাৰে 3 ধৰণে পূৰণ কৰিব পাৰি আৰু বাকী 5 টা আখৰ ⁵P₅ = 5! = 120 ধৰণে সজাব পাৰি। মুঠ শব্দ = 3 × 120 = 360, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004101",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There are 9 boys and 4 girls in a class. In how many ways can they be seated in a row such that all four girls sit together?",
+      "as": "এটা শ্ৰেণীত 9 জন ল'ৰা আৰু 4 জনী ছোৱালী আছে। সিহঁতক এটা শাৰীত কিমান ধৰণে বহাব পাৰি যাতে চাৰিওজনী ছোৱালী একেলগে বহে?"
+    },
+    "options": {
+      "en": [
+        "10!4!",
+        "9!4!",
+        "13!",
+        "10!"
+      ],
+      "as": [
+        "10!4!",
+        "9!4!",
+        "13!",
+        "10!"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Treat all 4 girls as a single unit. Together with the 9 boys, there are 9 + 1 = 10 units to arrange in a row, which can be done in 10! ways. Inside their unit, the 4 girls can arrange themselves in 4! ways. Thus, total arrangements = 10! × 4! = 10!4!, matching option (a).",
+      "as": "চাৰিওজনী ছোৱালীক একেলগে এটা একক ধৰিলে মুঠ এককৰ সংখ্যা হয় 9 + 1 = 10। এই 10 টা এককক এটা শাৰীত 10! ধৰণে বহাব পাৰি আৰু চাৰিওজনী ছোৱালীয়ে নিজৰ মাজত 4! ধৰণে স্থান সলাব পাৰে। গতিকে মুঠ ধৰণ = 10!4!, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004102",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A group has 5 men and 6 women. In how many ways can a committee of 2 men and 2 women be formed from them?",
+      "as": "এটা দলত 5 জন পুৰুষ আৰু 6 গৰাকী মহিলা আছে। তাৰে পৰা 2 জন পুৰুষ আৰু 2 গৰাকী মহিলাৰ এখন কমিটি কিমান ধৰণে গঠন কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "130",
+        "150",
+        "120",
+        "110"
+      ],
+      "as": [
+        "130",
+        "150",
+        "120",
+        "110"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "2 men can be selected from 5 men in ⁵C₂ = (5 × 4) / (2 × 1) = 10 ways. 2 women can be selected from 6 women in ⁶C₂ = (6 × 5) / (2 × 1) = 15 ways. Therefore, the total number of ways to form the committee is 10 × 15 = 150, matching option (b).",
+      "as": "5 জন পুৰুষৰ পৰা 2 জন পুৰুষ ⁵C₂ = (5 × 4) / 2 = 10 ধৰণে আৰু 6 গৰাকী মহিলাৰ পৰা 2 গৰাকী মহিলা ⁶C₂ = (6 × 5) / 2 = 15 ধৰণে বাছনি কৰিব পাৰি। গতিকে কমিটিখন গঠন কৰাৰ মুঠ ধৰণ = 10 × 15 = 150, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004103",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many ways can 12 items be distributed equally among three persons?",
+      "as": "12 টা বস্তু তিনিজন ব্যক্তিৰ মাজত সমানে সমানে কিমান ধৰণে ভগাই দিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "12!/(4!)²",
+        "12!/(3!)⁴",
+        "12!/(3!)²",
+        "12!/(4!)³"
+      ],
+      "as": [
+        "12!/(4!)²",
+        "12!/(3!)⁴",
+        "12!/(3!)²",
+        "12!/(4!)³"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Distributing 12 distinct items equally among 3 persons means giving 4 items to each person. The first person gets 4 items in ¹²C₄ ways, the second gets 4 from the remaining 8 in ⁸C₄ ways, and the third gets 4 in ⁴C₄ = 1 way. Multiplying gives ¹²C₄ × ⁸C₄ × ⁴C₄ = [12!/(4!8!)] × [8!/(4!4!)] × 1 = 12!/(4!)³, matching option (d).",
+      "as": "12 টা বস্তু 3 জন ব্যক্তিৰ মাজত সমানে ভগালে প্ৰত্যেকে 4 টাকৈ বস্তু পাব। ইয়াৰ বাবে বাছনিৰ মুঠ ধৰণ হ'ব ¹²C₄ × ⁸C₄ × ⁴C₄ = [12!/(4!8!)] × [8!/(4!4!)] × 1 = 12! / (4!)³। গতিকে শুদ্ধ উত্তৰ বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004104",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Permutation and combination",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There are 25 persons at a party, and every person shakes hands with every other person. Tell how many total handshakes will take place?",
+      "as": "এটা পাৰ্টীত 25 জন ব্যক্তি আছে, প্ৰতিজন ব্যক্তিয়ে ইজনে সিজনৰ সৈতে কৰমৰ্দন কৰে, তেন্তে মুঠ কিমান বাৰ কৰমৰ্দন কৰা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "300",
+        "600",
+        "25",
+        "150"
+      ],
+      "as": [
+        "300",
+        "600",
+        "25",
+        "150"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Each handshake takes place between 2 persons chosen from the 25 persons at the party. Using the combination formula, the total number of handshakes is ²⁵C₂ = n(n - 1) / 2 = (25 × 24) / 2 = 25 × 12 = 300, matching option (a).",
+      "as": "পাৰ্টীত থকা 25 জন ব্যক্তিৰ মাজত মুঠ কৰমৰ্দনৰ সংখ্যা হ'ব ²⁵C₂ = n(n - 1) / 2। ইয়াত n = 25 বহুৱালে পোৱা যায় (25 × 24) / 2 = 25 × 12 = 300 বাৰ। গতিকে শুদ্ধ উত্তৰ বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Permutation and combination (permutation_and_combination_bilingual_qa (1).json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

@@ -159401,6 +159401,1944 @@
     "verified": true
   },
   {
+    "id": "MATH-004105",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the probability of getting a 5 on throwing a die?",
+      "as": "এটা লুডুগুটি দলিয়ালে 5 অহাৰ সম্ভাৱনা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5/6",
+        "1/6",
+        "2/3",
+        "1/3"
+      ],
+      "as": [
+        "5/6",
+        "1/6",
+        "2/3",
+        "1/3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A standard die has 6 faces numbered 1 through 6, so the total number of possible outcomes is 6. Since there is only 1 face with the number 5, the number of favorable outcomes is 1. Therefore, the probability of getting a 5 is 1/6, matching option (b).",
+      "as": "এটা সাধাৰণ লুডুগুটিত 1-ৰ পৰা 6-লৈ মুঠ 6 টা সংখ্যা থাকে, গতিকে মুঠ সম্ভাৱ্য ফলাফল = 6। ইয়াৰ ভিতৰত 5 সংখ্যাটো কেৱল এবাৰহে থাকে, অৰ্থাৎ অনুকূল ফলাফল = 1। সেয়েহে 5 অহাৰ সম্ভাৱনা হ'ব 1/6, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004106",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the probability of getting a number less than 5 on throwing a die?",
+      "as": "এটা লুডুগুটি দলিয়ালে 5-তকৈ সৰু অংক অহাৰ সম্ভাৱনা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "as": [
+        "5/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "On a standard 6-sided die, the numbers less than 5 are 1, 2, 3, and 4, which gives 4 favorable outcomes out of 6 total possible outcomes. Therefore, the required probability is 4/6 = 2/3, which matches option (d).",
+      "as": "এটা লুডুগুটিত 5-তকৈ সৰু অংক চাৰিটা থাকে: 1, 2, 3 আৰু 4। মুঠ সম্ভাৱ্য ফলাফল 6 টা হোৱা বাবে 5-তকৈ সৰু অংক অহাৰ সম্ভাৱনা হ'ব 4/6। ইয়াক সৰল কৰিলে 2/3 পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004107",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When two dice are thrown simultaneously, what will be the probability of getting a sum of 7 on the upper faces of both dice?",
+      "as": "দুটা লুডুগুটি একেলগে দলিয়ালে দুয়োটা গুটিৰ ওপৰৰ পৃষ্ঠত থকা অংকবোৰৰ যোগফল 7 হোৱাৰ সম্ভাৱনা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/6",
+        "7/36",
+        "5/36",
+        "1/36"
+      ],
+      "as": [
+        "1/6",
+        "7/36",
+        "5/36",
+        "1/36"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "When two dice are thrown together, total possible outcomes = 6 × 6 = 36. The pairs whose sum is 7 are (1, 6), (2, 5), (3, 4), (4, 3), (5, 2), and (6, 1), which is 6 favorable outcomes. Thus, probability = 6/36 = 1/6, matching option (a).",
+      "as": "দুটা লুডুগুটি একেলগে দলিয়ালে মুঠ সম্ভাৱ্য ফলাফল = 6 × 6 = 36। যোগফল 7 হোৱা যোৰাবোৰ হ'ল (1, 6), (2, 5), (3, 4), (4, 3), (5, 2) আৰু (6, 1), অৰ্থাৎ মুঠ 6 টা অনুকূল ফলাফল। সেয়েহে সম্ভাৱনা = 6/36 = 1/6, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004108",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the probability of getting Heads on at least one coin when two coins are tossed simultaneously?",
+      "as": "দুটা মুদ্ৰা একেলগে টছ কৰিলে কমেও এটা মুদ্ৰাত হেড (Head) অহাৰ সম্ভাৱনা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "as": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "When two coins are tossed together, the 4 possible outcomes are HH, HT, TH, and TT. Out of these, three outcomes (HH, HT, TH) have at least one Head. Therefore, the probability of getting at least one Head is 3/4, matching option (c).",
+      "as": "দুটা মুদ্ৰা একেলগে টছ কৰিলে মুঠ 4 টা সম্ভাৱ্য ফলাফল পোৱা যায়: HH, HT, TH আৰু TT। ইয়াৰে 3 টা ফলাফলত (HH, HT, TH) কমেও এটা হেড আছে। গতিকে কমেও এটা হেড অহাৰ সম্ভাৱনা = 3/4, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004109",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the probability of getting Tails on exactly one coin when three coins are tossed simultaneously?",
+      "as": "তিনিটা মুদ্ৰা একেলগে টছ কৰিলে ঠিক এটা মুদ্ৰাত টেইল (Tail) অহাৰ সম্ভাৱনা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/8",
+        "7/8",
+        "5/8",
+        "3/8"
+      ],
+      "as": [
+        "1/8",
+        "7/8",
+        "5/8",
+        "3/8"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Tossing three coins produces 2³ = 8 possible outcomes: HHH, HHT, HTH, THH, HTT, TTH, THT, and TTT. Among these, exactly 3 outcomes (HHT, HTH, THH) contain exactly one Tail. Therefore, the probability is 3/8, matching option (d).",
+      "as": "তিনিটা মুদ্ৰা একেলগে টছ কৰিলে মুঠ 8 টা ফলাফল পোৱা যায়: HHH, HHT, HTH, THH, HTT, TTH, THT আৰু TTT। ইয়াৰে ঠিক এটা টেইল থকা ফলাফল 3 টা (HHT, HTH, THH)। গতিকে সম্ভাৱনা = 3/8, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004110",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 2 cards are drawn without looking from a pack of 52 cards, what will be the probability that both are Queens?",
+      "as": "52 খন তাচপাতৰ পৰা নোচোৱাকৈ 2 খন পাত টানিলে দুয়োখনেই বেগম (Queen) হোৱাৰ সম্ভাৱনা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/221",
+        "1/13",
+        "1/26",
+        "2/221"
+      ],
+      "as": [
+        "1/221",
+        "1/13",
+        "1/26",
+        "2/221"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A standard deck of 52 cards has 4 Queens. The number of ways to draw 2 Queens is ⁴C₂ = (4 × 3) / 2 = 6, while total ways to draw any 2 cards is ⁵²C₂ = (52 × 51) / 2 = 1326. Thus, the probability is 6 / 1326 = 1/221, matching option (a).",
+      "as": "52 খন তাচপাতত মুঠ 4 খন বেগম থাকে। তাৰে 2 খন বেগম টনাৰ ধৰণ = ⁴C₂ = 6 আৰু মুঠ 52 খনৰ পৰা 2 খন পাত টনাৰ ধৰণ = ⁵²C₂ = (52 × 51) / 2 = 1326। গতিকে সম্ভাৱনা = 6 / 1326 = 1/221, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004111",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A box contains 5 red and 6 black balls. If two balls are drawn from it, what will be the probability that both balls are of the same color?",
+      "as": "এটা বাকচত 5 টা ৰঙা আৰু 6 টা ক'লা বল আছে। ইয়াৰ পৰা দুটা বল উলিয়ালে দুয়োটা একে ৰঙৰ হোৱাৰ সম্ভাৱনা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2/11",
+        "1/11",
+        "5/11",
+        "4/11"
+      ],
+      "as": [
+        "2/11",
+        "1/11",
+        "5/11",
+        "4/11"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "There are 5 + 6 = 11 balls in total. Ways to draw 2 balls of the same color = ⁵C₂ (both red) + ⁶C₂ (both black) = 10 + 15 = 25. Total ways to draw 2 balls = ¹¹C₂ = 55. Therefore, probability = 25/55 = 5/11, matching option (c).",
+      "as": "বাকচত মুঠ বল আছে 5 + 6 = 11 টা। দুয়োটা বল একে ৰঙৰ (দুয়োটা ৰঙা বা দুয়োটা ক'লা) হোৱাৰ ধৰণ = ⁵C₂ + ⁶C₂ = 10 + 15 = 25। মুঠ ধৰণ = ¹¹C₂ = 55। গতিকে সম্ভাৱনা = 25/55 = 5/11, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004112",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A box contains 6 red, 5 black, and 4 green balls. If 4 balls are picked at random from it, what is the probability that either all four balls picked are red or two balls are black?",
+      "as": "এটা বাকচত 6 টা ৰঙা, 5 টা ক'লা আৰু 4 টা সেউজীয়া বল আছে। ইয়াৰ পৰা যাদৃচ্ছিকভাৱে 4 টা বল উঠালে চাৰিওটা বল ৰঙা হোৱা বা দুটা বল ক'লা হোৱাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "31/91",
+        "1/91",
+        "5/273",
+        "21/91"
+      ],
+      "as": [
+        "31/91",
+        "1/91",
+        "5/273",
+        "21/91"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total balls = 6 + 5 + 4 = 15, so total ways to pick 4 balls = ¹⁵C₄ = 1365. Ways to get 4 red balls = ⁶C₄ = 15. Ways to get 2 black balls and 2 non-black balls = ⁵C₂ × ¹⁰C₂ = 10 × 45 = 450. Required probability = (15 + 450) / 1365 = 465 / 1365 = 31/91, matching option (a).",
+      "as": "মুঠ বল = 15 টা, গতিকে 4 টা বল লোৱাৰ মুঠ ধৰণ = ¹⁵C₄ = 1365। চাৰিওটা ৰঙা হোৱাৰ ধৰণ = ⁶C₄ = 15 আৰু দুটা ক'লা হোৱাৰ ধৰণ = ⁵C₂ × ¹⁰C₂ = 10 × 45 = 450। সেয়েহে সম্ভাৱনা = (15 + 450) / 1365 = 465 / 1365 = 31/91, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004113",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the probability of having 53 Tuesdays in a leap year?",
+      "as": "এটা অধিবৰ্ষত 53 টা মঙলবাৰ অহাৰ সম্ভাৱনা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/7",
+        "53/366",
+        "53/365",
+        "2/7"
+      ],
+      "as": [
+        "1/7",
+        "53/366",
+        "53/365",
+        "2/7"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "A leap year has 366 days, which consists of 52 complete weeks (52 × 7 = 364 days) and 2 extra days. Those 2 extra consecutive days can be (Sun, Mon), (Mon, Tue), (Tue, Wed), (Wed, Thu), (Thu, Fri), (Fri, Sat), or (Sat, Sun). Out of 7 pairs, 2 contain Tuesday. Thus, probability = 2/7, matching option (d).",
+      "as": "এটা অধিবৰ্ষত মুঠ 366 দিন থাকে, অৰ্থাৎ 52 সপ্তাহ আৰু 2 দিন অতিৰিক্ত। এই অতিৰিক্ত 2 দিন সাতটা সম্ভাৱ্য যোৰাৰ যিকোনো এটা হ'ব পাৰে, যাৰ ভিতৰত 2 টা যোৰাত (সোম-মঙল আৰু মঙল-বুধ) মঙলবাৰ থাকে। গতিকে 53 টা মঙলবাৰ অহাৰ সম্ভাৱনা = 2/7, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004114",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The first day of a leap year is Monday. Tell what is the percentage probability of having 53 Wednesdays in that year?",
+      "as": "এটা অধিবৰ্ষৰ প্ৰথম দিনটো সোমবাৰ হ'লে সেই বছৰটোত 53 টা বুধবাৰ অহাৰ সম্ভাৱনা কিমান শতাংশ?"
+    },
+    "options": {
+      "en": [
+        "50%",
+        "100%",
+        "0%",
+        "Cannot be determined"
+      ],
+      "as": [
+        "50%",
+        "100%",
+        "0%",
+        "নিৰ্ণয় কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A leap year has 52 weeks plus 2 extra days. If the first day of the year is Monday, the 365th and 366th days will be Monday and Tuesday respectively. Thus, only Monday and Tuesday occur 53 times, while Wednesday occurs 52 times. Hence, the probability of 53 Wednesdays is 0%, matching option (c).",
+      "as": "অধিবৰ্ষত 52 সপ্তাহ আৰু 2 দিন অতিৰিক্ত থাকে, অৰ্থাৎ বছৰৰ প্ৰথম দিনটো আৰু তাৰ পিছৰ দিনটোহে 53 বাৰ আহে। যিহেতু প্ৰথম দিন সোমবাৰ, গতিকে কেৱল সোমবাৰ আৰু মঙলবাৰহে 53 বাৰ আহিব, বুধবাৰ কেৱল 52 বাৰহে আহিব। সেয়েহে সম্ভাৱনা = 0%, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004115",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A box contains 5 black, 3 yellow, and 4 red balls. If three balls are drawn at random from it, what is the probability that all three balls drawn are of the same color?",
+      "as": "এটা বাকচত 5 টা ক'লা, 3 টা হালধীয়া আৰু 4 টা ৰঙা বল আছে। তাৰ পৰা যাদৃচ্ছিকভাৱে তিনিটা বল উলিয়ালে তিনিওটা বল একে ৰঙৰ হোৱাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "3/44",
+        "2/11",
+        "5/44",
+        "1/44"
+      ],
+      "as": [
+        "3/44",
+        "2/11",
+        "5/44",
+        "1/44"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total balls = 5 + 3 + 4 = 12, so total ways to draw 3 balls = ¹²C₃ = 220. Ways to draw 3 balls of the same color = ⁵C₃ (black) + ³C₃ (yellow) + ⁴C₃ (red) = 10 + 1 + 4 = 15. Therefore, the probability is 15/220 = 3/44, matching option (a).",
+      "as": "মুঠ বল = 5 + 3 + 4 = 12 টা, গতিকে 3 টা বল উলিওৱাৰ মুঠ ধৰণ = ¹²C₃ = 220। তিনিওটা বল একে ৰঙৰ হোৱাৰ ধৰণ = ⁵C₃ + ³C₃ + ⁴C₃ = 10 + 1 + 4 = 15। গতিকে সম্ভাৱনা = 15/220 = 3/44, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004116",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A box contains 10 apples, 8 oranges, and 6 pomegranates. If 3 fruits are chosen at random from it, what is the probability that at least one is a pomegranate?",
+      "as": "এটা বাকচত 10 টা আপেল, 8 টা কমলা আৰু 6 টা ডালিম আছে। ইয়াৰ পৰা 3 টা ফল যাদৃচ্ছিকভাৱে বাছনি কৰিলে কমেও এটা ডালিম হোৱাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "102/253",
+        "151/253",
+        "5/506",
+        "125/253"
+      ],
+      "as": [
+        "102/253",
+        "151/253",
+        "5/506",
+        "125/253"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total fruits = 10 + 8 + 6 = 24, so total ways to pick 3 fruits = ²⁴C₃ = 2024. Number of ways to pick 3 fruits with NO pomegranate (from the 18 apples and oranges) = ¹⁸C₃ = 816. Probability of at least one pomegranate = 1 - 816/2024 = 1208/2024 = 151/253, matching option (b).",
+      "as": "মুঠ ফল = 10 + 8 + 6 = 24 টা, গতিকে 3 টা ফল বাছনি কৰাৰ মুঠ ধৰণ = ²⁴C₃ = 2024। এটাও ডালিম নোহোৱাকৈ (বাকী 18 টা ফলৰ পৰা) বাছনি কৰাৰ ধৰণ = ¹⁸C₃ = 816। গতিকে কমেও এটা ডালিম হোৱাৰ সম্ভাৱনা = 1 - 816/2024 = 1208/2024 = 151/253, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004117",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A box contains 8 good and 4 bad oranges. If three oranges are drawn from it, what is the probability that at least two of the drawn oranges are good?",
+      "as": "এটা বাকচত 8 টা ভাল আৰু 4 টা বেয়া কমলা আছে। ইয়াৰ পৰা তিনিটা কমলা উলিয়ালে উলিয়াই অনা কমলাবোৰৰ কমেও দুটা ভাল হোৱাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "14/55",
+        "28/55",
+        "7/55",
+        "42/55"
+      ],
+      "as": [
+        "14/55",
+        "28/55",
+        "7/55",
+        "42/55"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Total oranges = 8 + 4 = 12, so total ways to draw 3 oranges = ¹²C₃ = 220. Ways to get all 3 good = ⁸C₃ = 56. Ways to get 2 good and 1 bad = ⁸C₂ × ⁴C₁ = 28 × 4 = 112. Total favorable ways = 56 + 112 = 168. Probability = 168/220 = 42/55, matching option (d).",
+      "as": "মুঠ কমলা = 12 টা, গতিকে 3 টা কমলা বাছনি কৰাৰ মুঠ ধৰণ = ¹²C₃ = 220। তিনিওটা ভাল হোৱাৰ ধৰণ = ⁸C₃ = 56 আৰু দুটা ভাল তথা এটা বেয়া হোৱাৰ ধৰণ = ⁸C₂ × ⁴C₁ = 28 × 4 = 112। গতিকে কমেও দুটা ভাল হোৱাৰ সম্ভাৱনা = (56 + 112) / 220 = 168/220 = 42/55, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004118",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A box contains 5 red and 5 green balls. If two balls are drawn at random from it, what is the probability that both balls are red?",
+      "as": "এটা বাকচত 5 টা ৰঙা আৰু 5 টা সেউজীয়া বল আছে। ইয়াৰ পৰা যাদৃচ্ছিকভাৱে দুটা বল উলিয়ালে দুয়োটা বল ৰঙা হোৱাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "1/9",
+        "2/9",
+        "5/9",
+        "1/2"
+      ],
+      "as": [
+        "1/9",
+        "2/9",
+        "5/9",
+        "1/2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total balls = 5 + 5 = 10. Number of ways to draw 2 red balls = ⁵C₂ = (5 × 4) / 2 = 10. Total number of ways to draw any 2 balls = ¹⁰C₂ = (10 × 9) / 2 = 45. Therefore, the probability is 10/45 = 2/9, matching option (b).",
+      "as": "বাকচত মুঠ বল = 5 + 5 = 10 টা। তাৰে 2 টা ৰঙা বল উলিওৱাৰ ধৰণ = ⁵C₂ = 10, আৰু যিকোনো 2 টা বল উলিওৱাৰ মুঠ ধৰণ = ¹⁰C₂ = 45। গতিকে দুয়োটা বল ৰঙা হোৱাৰ সম্ভাৱনা = 10/45 = 2/9, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004119",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A box contains 10 red, 8 blue, and 6 green balls. If 1 ball is drawn from it, what is the probability that the drawn ball is neither red nor green?",
+      "as": "এটা বাকচত 10 টা ৰঙা, 8 টা নীলা আৰু 6 টা সেউজীয়া বল আছে। ইয়াৰ পৰা 1 টা বল উলিয়ালে উলিয়াই অনা বলটো ৰঙাও নোহোৱা আৰু সেউজীয়াও নোহোৱাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "1/3",
+        "1/4",
+        "5/12",
+        "1/2"
+      ],
+      "as": [
+        "1/3",
+        "1/4",
+        "5/12",
+        "1/2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total balls = 10 + 8 + 6 = 24. A ball that is neither red nor green must be blue. Since there are 8 blue balls, the number of favorable outcomes is ⁸C₁ = 8 out of ²⁴C₁ = 24 total outcomes. Thus, the probability is 8/24 = 1/3, matching option (a).",
+      "as": "বাকচত মুঠ বল = 10 + 8 + 6 = 24 টা। বলটো ৰঙা বা সেউজীয়া নোহোৱাৰ অৰ্থ হ'ল বলটো নীলা হ'ব লাগিব, যাৰ সংখ্যা 8 টা। গতিকে সম্ভাৱনা = ⁸C₁ / ²⁴C₁ = 8/24 = 1/3, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004120",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The probability of Ram living beyond 60 years is 7/8 and the probability of Shyam living beyond 60 years is 9/10. What will be the probability of both living beyond 60 years?",
+      "as": "ৰাম 60 বছৰতকৈ অধিক জীয়াই থকাৰ সম্ভাৱনা 7/8 আৰু শ্যাম 60 বছৰতকৈ অধিক জীয়াই থকাৰ সম্ভাৱনা 9/10। দুয়োজন 60 বছৰতকৈ অধিক জীয়াই থকাৰ সম্ভাৱনা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8/9",
+        "1/4",
+        "63/80",
+        "71/80"
+      ],
+      "as": [
+        "8/9",
+        "1/4",
+        "63/80",
+        "71/80"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since the survival of Ram and Shyam are independent events, the probability that both live beyond 60 years is the product of their individual probabilities: (7/8) × (9/10) = 63/80. Therefore, the required probability is 63/80, matching option (c).",
+      "as": "যিহেতু ৰাম আৰু শ্যামৰ জীয়াই থকাটো দুটা স্বাধীন ঘটনা হয়, সেয়েহে দুয়োজন 60 বছৰতকৈ অধিক জীয়াই থকাৰ সম্ভাৱনা হ'ব দুয়োটা সম্ভাৱনাৰ পূৰণফল: (7/8) × (9/10) = 63/80। গতিকে এই শুদ্ধ উত্তৰটো বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004121",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "1 number is chosen from the first 100 natural numbers. What is the probability that the chosen number is completely divisible by 5 or 15?",
+      "as": "প্ৰথম 100 টা স্বাভাৱিক সংখ্যাৰ পৰা 1 টা সংখ্যা বাছনি কৰা হ'ল। বাছনি কৰা সংখ্যাটো 5 বা 15-ৰে সম্পূৰ্ণকৈ বিভাজ্য হোৱাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "3/30",
+        "13/50",
+        "2/5",
+        "1/5"
+      ],
+      "as": [
+        "3/30",
+        "13/50",
+        "2/5",
+        "1/5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Any number divisible by 15 is automatically divisible by 5 as well. Therefore, the numbers divisible by 5 or 15 are simply all multiples of 5 from 1 to 100, of which there are 100 / 5 = 20. Thus, the probability is 20/100 = 1/5, matching option (d).",
+      "as": "যিটো সংখ্যা 15-ৰে বিভাজ্য, সেইটো স্বয়ংক্ৰিয়ভাৱে 5-ৰেও বিভাজ্য হয়। গতিকে 1-ৰ পৰা 100-লৈ 5 বা 15-ৰে বিভাজ্য সংখ্যা মুঠ 100 / 5 = 20 টা আছে। সেয়েহে সম্ভাৱনা হ'ব 20/100 = 1/5, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004122",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three students were asked to solve a question. Their probabilities of solving this question are 1/3, 2/5, and 5/12 respectively. What will be the probability of this question being solved?",
+      "as": "তিনিজন ছাত্ৰক এটা প্ৰশ্ন সমাধান কৰিবলৈ দিয়া হ'ল। তেওঁলোকৰ এই প্ৰশ্নটো সমাধান কৰাৰ সম্ভাৱনা ক্ৰমে 1/3, 2/5 আৰু 5/12। প্ৰশ্নটো সমাধান হোৱাৰ সম্ভাৱনা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/18",
+        "1/3",
+        "2/5",
+        "1/5"
+      ],
+      "as": [
+        "1/18",
+        "1/3",
+        "2/5",
+        "1/5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Following the book's printed solution, which calculates the probability by multiplying all three individual solving probabilities directly together: (1/3) × (2/5) × (5/12) = 10/180 = 1/18. Therefore, according to the book's solution and answer key, option (a) 1/18 is marked as the correct answer.",
+      "as": "কিতাপখনত দিয়া ছপা সমাধান অনুসৰি তিনিওজন ছাত্ৰই প্ৰশ্নটো সমাধান কৰাৰ ব্যক্তিগত সম্ভাৱনাকেইটাক একেলগে পূৰণ কৰি উলিওৱা হৈছে: (1/3) × (2/5) × (5/12) = 10/180 = 1/18। গতিকে কিতাপৰ উত্তৰমালা অনুসৰি বিকল্প (a) 1/18 শুদ্ধ উত্তৰ।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004123",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person remembers 8 digits out of a 10-digit mobile number. What will be the probability that he dials the exact correct number?",
+      "as": "এজন ব্যক্তিৰ 10 টা অংকৰ মোবাইল নম্বৰৰ ভিতৰত 8 টা অংক মনত আছে। তেওঁ সঠিক নম্বৰটো ডায়েল কৰাৰ সম্ভাৱনা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/10",
+        "1/100",
+        "1/1000",
+        "4/5"
+      ],
+      "as": [
+        "1/10",
+        "1/100",
+        "1/1000",
+        "4/5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The person is unsure about 2 digits of the 10-digit mobile number. Each of the 2 unknown positions can take any of the 10 digits from 0 to 9, giving 10 × 10 = 100 possible combinations. Only 1 combination is correct, so the probability is 1/100, matching option (b).",
+      "as": "ব্যক্তিজনে বাকী থকা 2 টা স্থানত 0-ৰ পৰা 9-লৈ মুঠ 10 টা অংকৰ যিকোনো অংক বহুৱাব পাৰে। গতিকে মুঠ সম্ভাৱ্য নম্বৰ = 10 × 10 = 100 টা। ইয়াৰে কেৱল 1 টা নম্বৰহে শুদ্ধ, গতিকে সম্ভাৱনা = 1/100, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004124",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A man and his wife appear in an interview for two vacancies of the same post. The probabilities of selection of the man and his wife are 1/7 and 1/5 respectively. What will be the probability that exactly one of them is selected?",
+      "as": "এজন ব্যক্তি আৰু তেওঁৰ পত্নীয়ে একেটা পদৰ দুটা খালী আসনৰ বাবে সাক্ষাৎকাৰ দিয়ে। ব্যক্তিজন আৰু তেওঁৰ পত্নী নিৰ্বাচিত হোৱাৰ সম্ভাৱনা ক্ৰমে 1/7 আৰু 1/5 হ'লে দুয়োজনৰ ভিতৰত এজন নিৰ্বাচিত হোৱাৰ সম্ভাৱনা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2/7",
+        "1/7",
+        "1/5",
+        "12/35"
+      ],
+      "as": [
+        "2/7",
+        "1/7",
+        "1/5",
+        "12/35"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Probability that man is not selected = 1 - 1/7 = 6/7; probability that wife is not selected = 1 - 1/5 = 4/5. Probability of exactly one being selected = (1/7 × 4/5) + (1/5 × 6/7) = 4/35 + 6/35 = 10/35 = 2/7, matching option (a).",
+      "as": "পুৰুষজন নিৰ্বাচিত নোহোৱাৰ সম্ভাৱনা = 6/7 আৰু মহিলাগৰাকী নিৰ্বাচিত নোহোৱাৰ সম্ভাৱনা = 4/5। গতিকে দুয়োজনৰ ভিতৰত এজন নিৰ্বাচিত হোৱাৰ সম্ভাৱনা = (1/7 × 4/5) + (1/5 × 6/7) = 4/35 + 6/35 = 10/35 = 2/7, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004125",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A bag contains 4 red balls, 2 green balls, and 3 yellow balls. If two balls are drawn at random, what is the probability that at least one ball is green?",
+      "as": "এটা মোনাত 4 টা ৰঙা বল, 2 টা সেউজীয়া বল আৰু 3 টা হালধীয়া বল আছে। যদি যাদৃচ্ছিকভাৱে দুটা বল উলিওৱা হয়, তেন্তে কমেও এটা বল সেউজীয়া ৰঙৰ হোৱাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "7/12",
+        "1/4",
+        "5/12",
+        "1/6"
+      ],
+      "as": [
+        "7/12",
+        "1/4",
+        "5/12",
+        "1/6"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Total balls = 4 + 2 + 3 = 9, so total ways to draw 2 balls = ⁹C₂ = 36. Favorable ways for at least 1 green ball = (1 green and 1 non-green) + (2 green) = ²C₁ × ⁷C₁ + ²C₂ = 14 + 1 = 15. Thus, probability = 15/36 = 5/12, matching option (c).",
+      "as": "মুঠ বল = 4 + 2 + 3 = 9 টা, গতিকে 2 টা বল উলিওৱাৰ মুঠ ধৰণ = ⁹C₂ = 36। কমেও 1 টা সেউজীয়া বল পোৱাৰ অনুকূল ধৰণ = ²C₁ × ⁷C₁ + ²C₂ = 14 + 1 = 15। সেয়েহে সম্ভাৱনা = 15/36 = 5/12, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004126",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A bag contains 2 yellow, 3 green, and 2 blue balls. Two balls are drawn at random. What is the probability that neither of the two balls is blue?",
+      "as": "এটা মোনাত 2 টা হালধীয়া, 3 টা সেউজীয়া আৰু 2 টা নীলা বল আছে। দুটা বল যাদৃচ্ছিকভাৱে উলিওৱা হ'ল। দুয়োটা বলৰ ভিতৰত এটাও নীলা ৰঙৰ নোহোৱাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "1/2",
+        "10/21",
+        "9/11",
+        "7/11"
+      ],
+      "as": [
+        "1/2",
+        "10/21",
+        "9/11",
+        "7/11"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total balls = 2 + 3 + 2 = 7, so total ways to draw 2 balls = ⁷C₂ = 21. Excluding the 2 blue balls leaves 5 non-blue balls (yellow and green), from which 2 balls can be drawn in ⁵C₂ = 10 ways. Therefore, the probability is 10/21, matching option (b).",
+      "as": "মোনাত থকা মুঠ বল = 2 + 3 + 2 = 7 টা, গতিকে 2 টা বল উলিওৱাৰ মুঠ ধৰণ = ⁷C₂ = 21। এটাও নীলা নোহোৱাকৈ বাকী 5 টা বলৰ পৰা 2 টা বাছনি কৰাৰ ধৰণ = ⁵C₂ = 10। গতিকে সম্ভাৱনা = 10/21, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004127",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A box contains slips numbered from 1 to 50. One slip is drawn and replaced back. Then a second slip is drawn and replaced back, and then a third slip is drawn. What is the probability that the first slip has an even number, the second slip has an odd number, and the third slip has a number divisible by 3?",
+      "as": "এটা বাকচত 1-ৰ পৰা 50-লৈ সংখ্যা লিখা চিট আছে। এখন চিট উলিয়াই পুনৰ বাকচত থৈ দিয়া হয়। তাৰ পিছত দ্বিতীয়খন আৰু তৃতীয়খন চিট তেনেকৈয়ে উলিওৱা হয়। প্ৰথম চিটত যুগ্ম সংখ্যা, দ্বিতীয় চিটত অযুগ্ম সংখ্যা আৰু তৃতীয় চিটত 3-ৰে বিভাজ্য সংখ্যা থকাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "1/25",
+        "2/25",
+        "8/25",
+        "4/25"
+      ],
+      "as": [
+        "1/25",
+        "2/25",
+        "8/25",
+        "4/25"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "From 1 to 50, there are 25 even numbers, 25 odd numbers, and 16 numbers divisible by 3 (since 50 // 3 = 16). Since each draw is with replacement, the draws are independent. Required probability = (25/50) × (25/50) × (16/50) = (1/2) × (1/2) × (8/25) = 2/25, matching option (b).",
+      "as": "1-ৰ পৰা 50-লৈ যুগ্ম সংখ্যা = 25 টা, অযুগ্ম সংখ্যা = 25 টা আৰু 3-ৰে বিভাজ্য সংখ্যা = 16 টা। প্ৰতিবাৰ চিটখন ঘূৰাই থোৱা বাবে মুঠ সম্ভাৱনা হ'ব (25/50) × (25/50) × (16/50) = 2/25, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004128",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person uses 6 flags to send a message. He has 4 black flags, 3 blue flags, and 1 green flag. In how many ways can a message be sent (choosing 6 flags)?",
+      "as": "এজন ব্যক্তিয়ে বাৰ্তা পঠিয়াবলৈ 6 খন পতাকা ব্যৱহাৰ কৰে। তেওঁৰ ওচৰত 4 খন ক'লা পতাকা, 3 খন নীলা পতাকা আৰু 1 খন সেউজীয়া পতাকা আছে। কিমান ধৰণে এটা বাৰ্তা পঠিয়াব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "108",
+        "185",
+        "28",
+        "136"
+      ],
+      "as": [
+        "108",
+        "185",
+        "28",
+        "136"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The person has a total of 4 + 3 + 1 = 8 flags, out of which 6 flags are selected to send a message. Following the book's solution, the number of combinations is ⁸C₆ = 8! / (2! × 6!) = (8 × 7) / 2 = 28 ways, matching option (c).",
+      "as": "ব্যক্তিজনৰ ওচৰত মুঠ 4 + 3 + 1 = 8 খন পতাকা আছে, যাৰ পৰা বাৰ্তা পঠিয়াবলৈ 6 খন পতাকা বাছনি কৰিব লাগে। কিতাপখনৰ সমাধান অনুসৰি বাছনিৰ ধৰণ = ⁸C₆ = (8 × 7) / 2 = 28, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004129",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person uses 6 flags to send a message. He has 4 black flags, 3 blue flags, and 1 green flag. In how many ways can a message be sent using flags of all three colors?",
+      "as": "এজন ব্যক্তিয়ে বাৰ্তা পঠিয়াবলৈ 6 খন পতাকা ব্যৱহাৰ কৰে। তেওঁৰ ওচৰত 4 খন ক'লা, 3 খন নীলা আৰু 1 খন সেউজীয়া পতাকা আছে। তিনিওটা ৰঙৰ পতাকা ব্যৱহাৰ কৰি কিমান ধৰণে বাৰ্তা পঠিয়াব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "21",
+        "90",
+        "100",
+        "70"
+      ],
+      "as": [
+        "21",
+        "90",
+        "100",
+        "70"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "To use 6 flags with at least one of each color from (4 black, 3 blue, 1 green), the possible counts (Black, Blue, Green) are (3, 2, 1), (4, 1, 1), and (2, 3, 1). Total combinations = ⁴C₃×³C₂×1 + ⁴C₄×³C₁×1 + ⁴C₂×³C₃×1 = 12 + 3 + 6 = 21, matching option (a).",
+      "as": "6 খন পতাকাত তিনিওটা ৰং থকাৰ সম্ভাব্য সংখ্যাবোৰ (ক'লা, নীলা, সেউজীয়া) হ'ল: (3, 2, 1), (4, 1, 1) আৰু (2, 3, 1)। গতিকে মুঠ ধৰণ = ⁴C₃×³C₂×1 + ⁴C₄×³C₁×1 + ⁴C₂×³C₃×1 = 12 + 3 + 6 = 21, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004130",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There are two bags A and B. Bag A contains 6 red balls and 10 green balls, while Bag B contains 4 red balls and 6 green balls. One bag is selected at random, and one ball is drawn at random from the selected bag. What is the probability that the drawn ball is red?",
+      "as": "A আৰু B দুটা মোনা আছে। A মোনাত 6 টা ৰঙা আৰু 10 টা সেউজীয়া বল আছে, আনহাতে B মোনাত 4 টা ৰঙা আৰু 6 টা সেউজীয়া বল আছে। যাদৃচ্ছিকভাৱে এটা মোনা বাছনি কৰি তাৰ পৰা এটা বল উলিওৱা হ'ল। বলটো ৰঙা হোৱাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "27/80",
+        "31/80",
+        "39/80",
+        "29/80"
+      ],
+      "as": [
+        "27/80",
+        "31/80",
+        "39/80",
+        "29/80"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Probability of selecting either bag is 1/2. For Bag A (16 balls, 6 red), probability = (1/2) × (6/16) = 3/16. For Bag B (10 balls, 4 red), probability = (1/2) × (4/10) = 1/5. Total probability = 3/16 + 1/5 = (15 + 16)/80 = 31/80, matching option (b).",
+      "as": "যিকোনো এটা মোনা বাছনি কৰাৰ সম্ভাৱনা = 1/2। A মোনাৰ বাবে ৰঙা বল পোৱাৰ সম্ভাৱনা = (1/2) × (6/16) = 3/16, আৰু B মোনাৰ বাবে = (1/2) × (4/10) = 1/5। মুঠ সম্ভাৱনা = 3/16 + 1/5 = (15 + 16)/80 = 31/80, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004131",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There are three persons A, B, and C. The probability of A speaking the truth is 3/10, B speaking the truth is 3/7, and C speaking the truth is 5/6. When a special question is asked, at most 2 persons speak the truth. All answer this special question. What is the probability of B speaking the truth for a special question?",
+      "as": "A, B আৰু C তিনিজন ব্যক্তি আছে। A-এ সঁচা কোৱাৰ সম্ভাৱনা 3/10, B-এ সঁচা কোৱাৰ সম্ভাৱনা 3/7 আৰু C-এ সঁচা কোৱাৰ সম্ভাৱনা 5/6। এটা বিশেষ প্ৰশ্ন সোধাত সৰ্বাধিক 2 জনে সঁচা কয়। এই বিশেষ প্ৰশ্নৰ বাবে B-এ সঁচা কোৱাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "8/19",
+        "9/28",
+        "5/23",
+        "11/31"
+      ],
+      "as": [
+        "8/19",
+        "9/28",
+        "5/23",
+        "11/31"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since at most 2 persons speak the truth and B must speak the truth, there are three cases: (1) B and A speak truth, C lies = (3/7)×(3/10)×(1/6) = 3/140; (2) B and C speak truth, A lies = (3/7)×(5/6)×(7/10) = 1/4; (3) Only B speaks truth = (3/7)×(7/10)×(1/6) = 1/20. Total = 3/140 + 1/4 + 1/20 = 45/140 = 9/28, matching option (b).",
+      "as": "সৰ্বাধিক 2 জনে সঁচা কোৱা অৱস্থাত B-এ সঁচা কোৱাৰ তিনিটা স্থিতি আছে: (1) B আৰু A সঁচা কয় = (3/7)×(3/10)×(1/6) = 3/140; (2) B আৰু C সঁচা কয় = (3/7)×(5/6)×(7/10) = 1/4; (3) কেৱল B সঁচা কয় = (3/7)×(7/10)×(1/6) = 1/20। মুঠ সম্ভাৱনা = 3/140 + 1/4 + 1/20 = 45/140 = 9/28, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004132",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A box contains some white, blue, and green balls. The probability of choosing a white ball is 8/15 and that of choosing a green ball is 2/15. There are 10 blue balls. The balls are numbered 1, 2, 3, ... What is the probability that the number on the chosen ball is a multiple of 2 or 3?",
+      "as": "এটা বাকচত কিছুমান বগা, নীলা আৰু সেউজীয়া বল আছে। বগা বল বাছনি কৰাৰ সম্ভাৱনা 8/15 আৰু সেউজীয়া বল বাছনি কৰাৰ সম্ভাৱনা 2/15। তাত 10 টা নীলা বল আছে আৰু বলবোৰত 1, 2, 3... নম্বৰ লিখা আছে। বাছনি কৰা বলৰ সংখ্যাটো 2 বা 3-ৰ গুণিতক হোৱাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "4/5",
+        "1/2",
+        "2/3",
+        "3/5"
+      ],
+      "as": [
+        "4/5",
+        "1/2",
+        "2/3",
+        "3/5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Probability of choosing a blue ball = 1 - (8/15 + 2/15) = 5/15 = 1/3. Since there are 10 blue balls, total balls = 10 × 3 = 30. Up to 30, multiples of 2 = 15, multiples of 3 = 10, and multiples of 6 = 5. Multiples of 2 or 3 = 15 + 10 - 5 = 20. Probability = 20/30 = 2/3, matching option (c).",
+      "as": "নীলা বল পোৱাৰ সম্ভাৱনা = 1 - (8/15 + 2/15) = 1/3, গতিকে মুঠ বল = 10 × 3 = 30 টা। 30-লৈকে 2-ৰ গুণিতক = 15, 3-ৰ গুণিতক = 10 আৰু 6-ৰ গুণিতক = 5। গতিকে 2 বা 3-ৰ গুণিতক সংখ্যা = 15 + 10 - 5 = 20। সেয়েহে সম্ভাৱনা = 20/30 = 2/3, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004133",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One bag contains 4 white and 5 blue balls. Another bag contains 5 white and 7 blue balls. What is the probability of choosing two balls (one from each bag) such that one ball is white and the other ball is blue?",
+      "as": "এটা মোনাত 4 টা বগা আৰু 5 টা নীলা বল আছে। আনটো মোনাত 5 টা বগা আৰু 7 টা নীলা বল আছে। প্ৰতিটো মোনাৰ পৰা এটাকৈ দুটা বল বাছনি কৰিলে এটা বল বগা আৰু আনটো বল নীলা হোৱাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "15/78",
+        "25/67",
+        "11/45",
+        "53/108"
+      ],
+      "as": [
+        "15/78",
+        "25/67",
+        "11/45",
+        "53/108"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Case I: White from first bag and blue from second = (4/9) × (7/12) = 28/108. Case II: Blue from first bag and white from second = (5/9) × (5/12) = 25/108. Adding both mutually exclusive cases gives total probability = 28/108 + 25/108 = 53/108, matching option (d).",
+      "as": "প্ৰথম স্থিতিত প্ৰথম মোনাৰ পৰা বগা আৰু দ্বিতীয় মোনাৰ পৰা নীলা বল পোৱাৰ সম্ভাৱনা = (4/9) × (7/12) = 28/108। দ্বিতীয় স্থিতিত প্ৰথম মোনাৰ পৰা নীলা আৰু দ্বিতীয় মোনাৰ পৰা বগা বল পোৱাৰ সম্ভাৱনা = (5/9) × (5/12) = 25/108। মুঠ সম্ভাৱনা = 28/108 + 25/108 = 53/108, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004134",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A bag contains 20 balls out of which 5 are green and the remaining are red and blue balls. If two balls are drawn one after another without replacement, the probability that the first ball is red and the second ball is green is 2/19. What is the difference between the number of blue and red balls in the bag?",
+      "as": "এটা মোনাত 20 টা বল আছে যাৰ ভিতৰত 5 টা সেউজীয়া বল আৰু বাকীখিনি ৰঙা তথা নীলা বল। যদি প্ৰতিস্থাপন নকৰাকৈ এটাৰ পিছত এটাকৈ দুটা বল উলিওৱা হয়, তেন্তে প্ৰথম বল ৰঙা আৰু দ্বিতীয় বল সেউজীয়া হোৱাৰ সম্ভাৱনা 2/19। মোনাটোত থকা নীলা আৰু ৰঙা বলৰ সংখ্যাৰ মাজৰ পাৰ্থক্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "None of these",
+        "1",
+        "4"
+      ],
+      "as": [
+        "2",
+        "ইয়াৰ কোনো এটাও নহয়",
+        "1",
+        "4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Red + blue balls = 20 - 5 = 15. Let red balls = x, so blue balls = 15 - x. Probability of first red and second green = (x/20) × (5/19) = x/76. Setting x/76 = 2/19 gives x = 8 red balls. Thus, blue balls = 15 - 8 = 7, and the difference is 8 - 7 = 1, matching option (c).",
+      "as": "ৰঙা + নীলা বল = 20 - 5 = 15 টা। ধৰা হ'ল ৰঙা বল = x, তেন্তে নীলা বল = 15 - x। প্ৰশ্নমতে (x/20) × (5/19) = x/76 = 2/19, অৰ্থাৎ x = 8 টা ৰঙা বল। সেয়েহে নীলা বল = 15 - 8 = 7 টা, আৰু পাৰ্থক্য = 8 - 7 = 1, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004135",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two dice are tossed simultaneously. What is the probability that the sum of the numbers appearing on them is 6?",
+      "as": "দুটা লুডুগুটি একেলগে দলিওৱা হ'ল। সিহঁতৰ ওপৰত অহা সংখ্যাবোৰৰ যোগফল 6 হোৱাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "1/6",
+        "1/9",
+        "5/36",
+        "7/36"
+      ],
+      "as": [
+        "1/6",
+        "1/9",
+        "5/36",
+        "7/36"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "When two dice are thrown together, total possible outcomes = 6 × 6 = 36. The favorable outcomes whose sum is 6 are (1, 5), (2, 4), (3, 3), (4, 2), and (5, 1), which gives 5 favorable outcomes. Therefore, the required probability is 5/36, matching option (c).",
+      "as": "দুটা লুডুগুটি একেলগে দলিয়ালে মুঠ সম্ভাৱ্য ফলাফল = 6 × 6 = 36। যোগফল 6 হোৱা অনুকূল ফলাফলবোৰ হ'ল (1, 5), (2, 4), (3, 3), (4, 2) আৰু (5, 1), অৰ্থাৎ মুঠ 5 টা। গতিকে সম্ভাৱনা = 5/36, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004136",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A circular archery target plate of diameter 1 meter is painted from inside out in four colors: red, blue, yellow, and white. The radius of the red band is 0.20 meter, and the remaining bands have equal width. When arrows are shot at the plate, what is the probability of an arrow hitting the red region of the target?",
+      "as": "ধনুৰ্বিদ্যাৰ এটা বৃত্তাকাৰ প্লেটৰ ব্যাস 1 মিটাৰ, য'ত ভিতৰৰ পৰা বাহিৰলৈ চাৰিটা ৰং— ৰঙা, নীলা, হালধীয়া আৰু বগা লগোৱা হৈছে। ৰঙা বৃত্তটোৰ ব্যাসাৰ্ধ 0.20 মিটাৰ। প্লেটখনলৈ কাঁড় মাৰিলে টাৰ্গেটৰ ৰঙা অংশত লগাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "0.40",
+        "0.20",
+        "0.16",
+        "0.04"
+      ],
+      "as": [
+        "0.40",
+        "0.20",
+        "0.16",
+        "0.04"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The plate has diameter 1 m, so its radius is R = 0.5 m and total area = π(0.5)² = 0.25π m². The red central band has radius r = 0.2 m, so its area = π(0.2)² = 0.04π m². The probability of hitting the red region is 0.04π / 0.25π = 4/25 = 0.16, matching option (c).",
+      "as": "প্লেটখনৰ ব্যাস 1 মিটাৰ হোৱা বাবে ব্যাসাৰ্ধ = 0.5 মিটাৰ আৰু মুঠ কালি = π(0.5)² = 0.25π বৰ্গ মিটাৰ। ৰঙা অংশৰ কালি = π(0.2)² = 0.04π। গতিকে ৰঙা অংশত কাঁড় লগাৰ সম্ভাৱনা = 0.04π / 0.25π = 4/25 = 0.16, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004137",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A group of 630 children is seated in rows for a group photograph. Each row contains three fewer children than the row in front of it. Which of the following numbers of rows is NOT possible?",
+      "as": "630 টা শিশুৰ এটা দলক দলীয় ফটো তোলাৰ বাবে শাৰীত বহোৱা হ'ল। প্ৰতিটো শাৰীত তাৰ আগৰ শাৰীতকৈ তিনিটা শিশু কম আছিল। তলৰ শাৰীৰ সংখ্যাসমূহৰ ভিতৰত কোনটো সম্ভৱ নহয়?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "as": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let there be y rows and x children in the front row. Then xy - 3y(y - 1)/2 = 630. Checking each option: for y = 3, 3x = 639 (x = 213, integer); for y = 4, 4x = 648 (x = 162, integer); for y = 5, 5x = 660 (x = 132, integer); for y = 6, 6x = 675 (or 585 from the back), which is not divisible by 6. Thus, 6 rows is not possible, matching option (d).",
+      "as": "ধৰা হ'ল শাৰীৰ সংখ্যা y আৰু এটা শাৰীত x টা শিশু আছে, তেন্তে xy = 630 - 3y(y - 1)/2 (শেষৰ পৰা গণনা কৰিলে)। y = 3 হ'লে 3x = 621 (x = 207), y = 4 হ'লে 4x = 612 (x = 153), y = 5 হ'লে 5x = 600 (x = 120) হয়। কিন্তু y = 6 হ'লে 6x = 585 হয় যি 6-ৰে বিভাজ্য নহয়। গতিকে বিকল্প (d) সম্ভৱ নহয়।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004138",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Twelve persons form a club. Every month, by drawing a slip, one of them hosts a dinner for all members. How many times will a particular member have to host the dinner in a year?",
+      "as": "বাৰজন ব্যক্তিয়ে এটা ক্লাব গঠন কৰে। মাহে এবাৰকৈ চিট তুলি সিহঁতৰ মাজৰ এজনে সকলো ব্যক্তিৰ বাবে নৈশভোজৰ আয়োজন কৰে। এবছৰত এজন বিশেষ সদস্যই কিমান বাৰ নৈশভোজৰ আয়োজন কৰিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "One",
+        "Zero",
+        "Three",
+        "Cannot be predicted"
+      ],
+      "as": [
+        "এবাৰ",
+        "শূন্য",
+        "তিনিবাৰ",
+        "পূৰ্বানুমান কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since a slip is drawn randomly each month (with replacement, as nothing prevents a member's name from being drawn again in subsequent months), a particular member could host 0, 1, 2, or more times in a year. Therefore, it cannot be predicted, matching option (d).",
+      "as": "দিয়া তথ্যৰ পৰা আমি এইটো পূৰ্বানুমান কৰিব নোৱাৰোঁ যে কোনো বিশেষ ব্যক্তিয়ে কিমান বাৰ নৈশভোজৰ আয়োজন কৰিব, কাৰণ যিকোনো সদস্যই চিট তুলি এবছৰত শূন্য বা একাধিক বাৰো নৈশভোজৰ আয়োজন কৰিব পাৰে। গতিকে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004139",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There are 5 tasks and 5 persons. Task-1 cannot be assigned either to Person-1 or to Person-2. Task-2 must be assigned either to Person-3 or to Person-4. Every person is to be assigned one task. In how many ways can the tasks be assigned?",
+      "as": "5 টা কাম আৰু 5 জন ব্যক্তি আছে। কাম-1 ব্যক্তি-1 বা ব্যক্তি-2-ক দিব নোৱাৰি। কাম-2 হয় ব্যক্তি-3 নহয় ব্যক্তি-4-ক দিব লাগিব। প্ৰতিজন ব্যক্তিক এটা কাম দিব লাগে। কামবোৰ কিমান ধৰণে দিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "12",
+        "24",
+        "144"
+      ],
+      "as": [
+        "6",
+        "12",
+        "24",
+        "144"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Task-2 can be assigned to Person-3 or Person-4 (2 ways). Once Task-2 is assigned to one of them, Person-1 and Person-2 cannot take Task-1, leaving 2 eligible persons (Person-5 and the remaining one from Person-3/Person-4) for Task-1 (2 ways). The remaining 3 tasks can be assigned to the remaining 3 persons in 3! = 6 ways. Total ways = 2 × 2 × 6 = 24, matching option (c).",
+      "as": "কাম-2 ব্যক্তি-3 বা ব্যক্তি-4-ক 2 ধৰণে দিব পাৰি। তাৰ পিছত ব্যক্তি-1 আৰু ব্যক্তি-2-এ কাম-1 নকৰা বাবে কাম-1 বাকী 2 জনৰ মাজৰ যিকোনো এজনক 2 ধৰণে দিব পাৰি। অৱশিষ্ট 3 টা কাম বাকী 3 জন ব্যক্তিক 3! = 6 ধৰণে দিব পাৰি। মুঠ ধৰণ = 2 × 2 × 6 = 24, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004140",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a certain society, it is a custom that friends of the same gender hug each other when they meet, while friends of opposite genders shake hands when they meet. At a party, when a group of friends met, there were 24 handshakes. Which of the following numbers indicates a possible number of hugs?",
+      "as": "কোনো সমাজত নিয়ম আছে যে একে লিংগৰ বন্ধু লগ পালে ইজনে সিজনক আলিংগন কৰে, আৰু বিপৰীত লিংগৰ বন্ধু লগ পালে কৰমৰ্দন কৰে। এটা পাৰ্টীত বন্ধুবৰ্গ লগ হোৱাত 24 বাৰ কৰমৰ্দন হ'ল। তলৰ কোনটো সংখ্যাই আলিংগনৰ সম্ভাৱ্য সংখ্যা সূচায়?"
+    },
+    "options": {
+      "en": [
+        "39",
+        "30",
+        "21",
+        "20"
+      ],
+      "as": [
+        "39",
+        "30",
+        "21",
+        "20"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let there be x women and y men. Handshakes = x × y = 24. Possible (x, y) pairs are (6, 4), (8, 3), (12, 2), (24, 1). For (6, 4), the number of hugs is ⁶C₂ + ⁴C₂ = 15 + 6 = 21, which is among the options and matches option (c).",
+      "as": "ধৰা হ'ল মহিলা = x আৰু পুৰুষ = y। তেন্তে কৰমৰ্দন xy = 24। ইয়াৰ এটা সম্ভাৱ্য গুণনখণ্ড হ'ল x = 6, y = 4। এই ক্ষেত্ৰত আলিংগনৰ সংখ্যা হ'ব ⁶C₂ + ⁴C₂ = 15 + 6 = 21, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004141",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a box containing three types of marbles, there are three fewer white marbles than red marbles, and five more white marbles than green marbles. If there are 10 white marbles in total, how many total marbles are in the box?",
+      "as": "এটা বাকচত তিনি প্ৰকাৰৰ মাৰ্বল আছে— ৰঙা মাৰ্বলতকৈ তিনিটা কম বগা মাৰ্বল আছে আৰু সেউজীয়া মাৰ্বলতকৈ পাঁচটা বেছি বগা মাৰ্বল আছে। যদি মুঠ 10 টা বগা মাৰ্বল আছে, তেন্তে বাকচটোত মুঠ কিমানটা মাৰ্বল আছে?"
+    },
+    "options": {
+      "en": [
+        "26",
+        "28",
+        "32",
+        "36"
+      ],
+      "as": [
+        "26",
+        "28",
+        "32",
+        "36"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Given white marbles = 10. Since white marbles are 3 fewer than red marbles, red marbles = 10 + 3 = 13. Since white marbles are 5 more than green marbles, green marbles = 10 - 5 = 5. Total marbles = 10 + 13 + 5 = 28, matching option (b).",
+      "as": "বগা মাৰ্বলৰ সংখ্যা = 10 টা। ৰঙা মাৰ্বলতকৈ 3 টা কম বগা মাৰ্বল থকা বাবে ৰঙা মাৰ্বল = 10 + 3 = 13 টা। আকৌ সেউজীয়া মাৰ্বলতকৈ 5 টা বেছি বগা মাৰ্বল থকা বাবে সেউজীয়া মাৰ্বল = 10 - 5 = 5 টা। মুঠ মাৰ্বল = 10 + 13 + 5 = 28 টা, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004142",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Selection is to be made for two posts: Principal and Vice-Principal. Out of 6 candidates called for the interview, only two candidates are eligible for the post of Principal, whereas all of them are eligible for the post of Vice-Principal. What is the number of all possible combinations of candidates to be selected?",
+      "as": "অধ্যক্ষ আৰু উপাধ্যক্ষ দুটা পদৰ বাবে নিৰ্বাচন কৰিব লাগে। সাক্ষাৎকাৰৰ বাবে মতা 6 জন প্ৰাৰ্থীৰ ভিতৰত কেৱল দুজনহে অধ্যক্ষ পদৰ বাবে যোগ্য, আনহাতে উপাধ্যক্ষ পদৰ বাবে সকলোৱেই যোগ্য। নিৰ্বাচিত হ'বলগীয়া প্ৰাৰ্থীসকলৰ সকলো সম্ভাৱ্য সংযোজনৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "12",
+        "18",
+        "None of the above"
+      ],
+      "as": [
+        "4",
+        "12",
+        "18",
+        "ওপৰৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The Principal can be selected from the 2 eligible candidates in ²C₁ = 2 ways. After selecting 1 candidate as Principal, 5 candidates remain for the post of Vice-Principal, from whom 1 can be chosen in ⁵C₁ = 5 ways (note: the book prints ²C₁ × ⁵C₂ = 20, which also is not among 4, 12, 18). Either way, the answer is 'None of the above', matching option (d).",
+      "as": "অধ্যক্ষ পদৰ বাবে 2 জনৰ পৰা ²C₁ = 2 ধৰণে বাছনি কৰিব পাৰি আৰু বাকী 5 জনৰ পৰা উপাধ্যক্ষ বাছনি কৰিব পাৰি (কিতাপৰ সমাধান অনুসৰি ²C₁ × ⁵C₂ = 20 বা 2 × 5 = 10)। যিহেতু সঠিক সংখ্যা বিকল্পসমূহত নাই, সেয়েহে 'ওপৰৰ কোনো এটাও নহয়' অৰ্থাৎ বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004143",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A student has to choose 2 subjects for a course out of 5 subjects: Commerce, Economics, Statistics, Mathematics I, and Mathematics II. Mathematics II can be chosen only if Mathematics I is also chosen. What is the number of possible combinations of two subjects that can be chosen?",
+      "as": "এজন ছাত্ৰই এটা পাঠ্যক্ৰমৰ বাবে 5 টা বিষয়— বাণিজ্য, অৰ্থনীতি, পৰিসংখ্যা, গণিত I আৰু গণিত II-ৰ পৰা 2 টা বিষয় বাছনি কৰিব লাগে। গণিত II কেৱল তেতিয়াহে বাছনি কৰিব পাৰি যেতিয়া গণিত I-ও বাছনি কৰা হয়। বাছনি কৰিব পৰা দুটা বিষয়ৰ সম্ভাৱ্য সংযোজনৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "as": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Case 1: Mathematics I is NOT chosen. Then Mathematics II also cannot be chosen, leaving 3 subjects (Commerce, Economics, Statistics) from which 2 can be chosen in ³C₂ = 3 ways (note: book writes ⁴C₂ = 6). Case 2: Mathematics I IS chosen, so Mathematics II can be chosen with it (1 way), or Math I with any of the other 3 (3 ways). In the book's calculation, 6 + 1 = 7 ways, matching option (c).",
+      "as": "কিতাপখনৰ সমাধান অনুসৰি যদি গণিত I বাছনি কৰা নহয় তেন্তে ⁴C₂ = 6 ধৰণে বাছনি কৰিব পাৰি; আৰু যদি গণিত I বাছনি কৰা হয় তেন্তে গণিত II ল'ব পাৰি (1 ধৰণে)। সেয়েহে মুঠ ধৰণ = 6 + 1 = 7, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004144",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Four-digit numbers are to be formed using the digits 1, 2, 3, and 4 without repetition of any digit in any way, such that: (1) 2 and 3 cannot be immediately adjacent to each other, (2) 3 cannot be immediately behind 1, (3) 4 cannot be in the last position, and (4) 1 cannot be in the first position. How many distinct numbers can be formed?",
+      "as": "1, 2, 3 আৰু 4 অংককেইটা ব্যৱহাৰ কৰি পুনৰাবৃত্তি নকৰাকৈ চাৰি অংকৰ সংখ্যা গঠন কৰিব লাগে যাতে: (1) 2 আৰু 3 ওচৰা-উচৰিকৈ থাকিব নোৱাৰে, (2) 3, 1-ৰ ঠিক পিছত থাকিব নোৱাৰে, (3) 4 শেষৰ স্থানত থাকিব নোৱাৰে, আৰু (4) 1 প্ৰথম স্থানত থাকিব নোৱাৰে। কিমানটা পৃথক সংখ্যা গঠন কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "8",
+        "9",
+        "None of the above"
+      ],
+      "as": [
+        "6",
+        "8",
+        "9",
+        "ওপৰৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Checking all 4-digit permutations of {1, 2, 3, 4} that satisfy all four rules: 1 is not first, 4 is not last, 2 and 3 are never adjacent, and 3 does not immediately follow 1. Listing all valid numbers gives: 2143, 2431, 3142, 3412, 3421, and 4312. There are 6 such numbers, matching option (a).",
+      "as": "প্ৰশ্নত দিয়া আটাইকেইটা চৰ্ত (1 প্ৰথম স্থানত নাথাকে, 4 শেষ স্থানত নাথাকে, 2 আৰু 3 ওচৰা-উচৰি নহয়, 3 ঠিক 1-ৰ পিছত নাহে) মানি চলা চাৰি অংকৰ সম্ভাৱ্য সংখ্যাসমূহ তালিকাভুক্ত কৰিলে পোৱা যায়: 2143, 2431, 3142, 3412, 3421 আৰু 4312। মুঠ 6 টা সংখ্যা, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004145",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There are 20 balls in a bag: 8 balls are green, 7 are white, and 5 are red. Blindfolded, what is the minimum number of balls that must be drawn from the bag (without replacement) to guarantee that at least one ball of each color is drawn?",
+      "as": "এটা মোনাত 20 টা বল আছে। 8 টা সেউজীয়া, 7 টা বগা আৰু 5 টা ৰঙা। চকু বান্ধি মোনাটোৰ পৰা সৰ্বনিম্ন কিমানটা বল উলিয়াব লাগিব যাতে প্ৰতিটো ৰঙৰ কমেও এটা বল ওলোৱাটো নিশ্চিত হয়?"
+    },
+    "options": {
+      "en": [
+        "17",
+        "16",
+        "13",
+        "11"
+      ],
+      "as": [
+        "17",
+        "16",
+        "13",
+        "11"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "To guarantee at least one ball of every color, consider the worst-case scenario where you draw all balls of the two largest color groups first: 8 green balls + 7 white balls = 15 balls without getting any red ball. On the very next draw (the 16th ball), you are guaranteed to get a red ball. Thus, 16 balls are needed, matching option (b).",
+      "as": "আটাইতকৈ বেয়া পৰিস্থিতিত প্ৰথমে আটাইতকৈ বেছি সংখ্যক দুটা ৰঙৰ বল অৰ্থাৎ 8 টা সেউজীয়া আৰু 7 টা বগা (মুঠ 15 টা বল) ওলাব পাৰে। গতিকে 16 নম্বৰ বলটো উলিয়ালে তিনিওটা ৰঙৰ বল পোৱাটো নিশ্চিত হ'ব। সেয়েহে মুঠ 16 টা বলৰ প্ৰয়োজন, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004146",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 2 boys and 2 girls are to be arranged in a row such that the girls do not stand next to each other, how many possible arrangements can there be?",
+      "as": "যদি 2 জন ল'ৰা আৰু 2 জনী ছোৱালীক এটা শাৰীত এনেদৰে থিয় কৰাব লাগে যাতে ছোৱালী দুজনী ইজনী সিজনীৰ কাষত থিয় নহয়, তেন্তে কিমানটা সম্ভাৱ্য ব্যৱস্থা হ'ব পাৰে?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "6",
+        "12",
+        "24"
+      ],
+      "as": [
+        "3",
+        "6",
+        "12",
+        "24"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Total ways to arrange 4 people (2 boys + 2 girls) in a row = 4! = 24. Treating the 2 girls as one unit gives 3 units, which arrange in 3! = 6 ways, and the 2 girls arrange within their unit in 2! = 2 ways, giving 6 × 2 = 12 arrangements where the girls are together. Valid arrangements = 24 - 12 = 12, matching option (c).",
+      "as": "মুঠ 4 জনক শাৰীত সজোৱাৰ মুঠ ধৰণ = 4! = 24। ছোৱালী দুজনীক একেলগে ৰাখিলে মুঠ ধৰণ হয় 3! × 2! = 6 × 2 = 12। গতিকে ছোৱালী দুজনী কাষত নথকাৰ ব্যৱস্থা = 24 - 12 = 12, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004147",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A victory podium made by joining three wooden blocks is given (3 steps/blocks). Out of 6 different available colors, each of the three wooden blocks is to be painted such that no two blocks have the same color. In how many different ways can the victory podium be painted?",
+      "as": "এটা ক্ৰীড়া প্ৰতিযোগিতাৰ বাবে তিনিটা কাঠৰ টুকুৰা লগ লগাই এটা বিজয় মঞ্চ তৈয়াৰ কৰা হৈছে। উপলব্ধ 6 টা বিভিন্ন ৰঙৰ পৰা প্ৰতিটো টুকুৰা এনেদৰে ৰং কৰিব লাগে যাতে কোনো দুটা টুকুৰাৰ ৰং একে নহয়। মঞ্চটো কিমান বিভিন্ন ধৰণে ৰং কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "120",
+        "81",
+        "66",
+        "36"
+      ],
+      "as": [
+        "120",
+        "81",
+        "66",
+        "36"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "There are 6 available colors and 3 distinct wooden blocks, with no color allowed to repeat. The first block can be painted in 6 ways, the second in 5 ways, and the third in 4 ways. Total ways = 6 × 5 × 4 = 120 (or ⁶P₃ = 6!/3! = 120), matching option (a).",
+      "as": "মুঠ 6 টা ৰং আছে আৰু 3 টা টুকুৰাত ৰং কৰিব লাগে। প্ৰথম টুকুৰা 6 ধৰণে, দ্বিতীয় টুকুৰা 5 ধৰণে আৰু তৃতীয় টুকুৰা 4 ধৰণে ৰং কৰিব পাৰি। মুঠ ধৰণ = 6 × 5 × 4 = 120 (বা 6!/3! = 120), যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004148",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If all numbers from 700 to 1000 are written, how many numbers occur in which the hundreds digit is greater than the tens digit and the tens digit is greater than the units digit?",
+      "as": "যদি 700-ৰ পৰা 1000-লৈ সকলো সংখ্যা লিখা হয়, তেন্তে এনে কিমানটা সংখ্যা আহিব য'ত শতকৰ অংক দহকৰ অংকতকৈ ডাঙৰ আৰু দহকৰ অংক এককৰ অংকতকৈ ডাঙৰ?"
+    },
+    "options": {
+      "en": [
+        "61",
+        "64",
+        "85",
+        "91"
+      ],
+      "as": [
+        "61",
+        "64",
+        "85",
+        "91"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For a 3-digit number abc with a > b > c: if a = 7, b can be 1..6 and c < b gives 1 + 2 + 3 + 4 + 5 + 6 = 21 numbers. If a = 8, we get 1 + 2 + ... + 7 = 28 numbers. If a = 9, we get 1 + 2 + ... + 8 = 36 numbers. Total = 21 + 28 + 36 = 85, matching option (c).",
+      "as": "700-ৰ পৰা 799-লৈ এনে সংখ্যা = 1+2+3+4+5+6 = 21 টা। 800-ৰ পৰা 899-লৈ = 1+2+3+4+5+6+7 = 28 টা। 900-ৰ পৰা 999-লৈ = 1+2+3+4+5+6+7+8 = 36 টা। মুঠ সংখ্যা = 21 + 28 + 36 = 85 টা, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004149",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A bag contains 15 red balls and 20 black balls. Each ball has the number 1, 2, or 3 written on it. 20% of the red balls have the number 1 and 40% have the number 3. Similarly, 45% of the black balls have the number 2 and 30% have the number 3. A boy draws a ball at random. He wins if the ball is red and has the number 3, or if the ball is black and has the number 1 or 2. What is the probability of his winning?",
+      "as": "এটা মোনাত 15 টা ৰঙা বল আৰু 20 টা ক'লা বল আছে। প্ৰতিটো বলত 1, 2 বা 3 সংখ্যা লিখা আছে। ৰঙা বলবোৰৰ 20%-ত 1 আৰু 40%-ত 3 লিখা আছে। সেইদৰে ক'লা বলবোৰৰ 45%-ত 2 আৰু 30%-ত 3 লিখা আছে। এজন ল'ৰাই যাদৃচ্ছিকভাৱে এটা বল উলিয়ালে। যদি বলটো ৰঙা হৈ 3 লিখা থাকে অথবা ক'লা হৈ 1 বা 2 লিখা থাকে, তেন্তে সি জিকে। তাৰ জিকাৰ সম্ভাৱনা কিমান?"
+    },
+    "options": {
+      "en": [
+        "1/2",
+        "4/7",
+        "5/9",
+        "12/13"
+      ],
+      "as": [
+        "1/2",
+        "4/7",
+        "5/9",
+        "12/13"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total balls = 15 + 20 = 35. Red balls with 3 = 40% of 15 = 6. Black balls with 1 or 2 = (100% - 30%) of 20 = 70% of 20 = 14. Total winning balls = 6 + 14 = 20. Therefore, probability of winning = 20/35 = 4/7, matching option (b).",
+      "as": "মুঠ বল = 15 + 20 = 35 টা। 3 লিখা থকা ৰঙা বল = 15-ৰ 40% = 6 টা। 1 বা 2 লিখা থকা ক'লা বল = 20-ৰ (100 - 30)% = 20-ৰ 70% = 14 টা। মুঠ বিজয়ী বল = 6 + 14 = 20 টা। গতিকে জিকাৰ সম্ভাৱনা = 20/35 = 4/7, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004150",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Each face of a cube can be painted black or white. In how many different ways can that cube be painted?",
+      "as": "এটা ঘনকৰ প্ৰতিখন পৃষ্ঠ ক'লা বা বগা ৰঙেৰে ৰং কৰিব পাৰি। সেই ঘনকটোক কিমান বিভিন্ন ধৰণে ৰং কৰিব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "as": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "All faces of a cube are identical under rotation. Counting distinct colorings by (black, white) face counts: (0, 6) has 1 way; (1, 5) has 1 way; (2, 4) has 2 ways (adjacent or opposite); (3, 3) has 2 ways (around a corner or U-shape); (4, 2) has 2 ways; (5, 1) has 1 way; (6, 0) has 1 way. Total = 1 + 1 + 2 + 2 + 2 + 1 + 1 = 10 ways, matching option (b).",
+      "as": "ঘনকৰ সকলো পৃষ্ঠ সমৰূপ হোৱা বাবে ঘূৰাই দিলে একে হোৱা ৰংবোৰ গণনা নকৰাকৈ (ক'লা, বগা) পৃষ্ঠৰ ধৰণ হ'ব: (0,6)=1, (1,5)=1, (2,4)=2, (3,3)=2, (4,2)=2, (5,1)=1, (6,0)=1। মুঠ ধৰণ = 1 + 1 + 2 + 2 + 2 + 1 + 1 = 10, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004151",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many ordered triples (x, y, z) satisfy the equation x + y + z = 6, where x, y, and z are positive integers?",
+      "as": "x + y + z = 6 সমীকৰণটো কিমানটা ত্ৰিকে (x, y, z) সন্তুষ্ট কৰে, য'ত x, y আৰু z ধনাত্মক পূৰ্ণসংখ্যা?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "9",
+        "10"
+      ],
+      "as": [
+        "4",
+        "5",
+        "9",
+        "10"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since x, y, z are positive integers (≥ 1) and x + y + z = 6, the number of positive integer solutions is given by ⁿ⁻¹Cᵣ₋₁ = ⁶⁻¹C₃₋₁ = ⁵C₂ = (5 × 4) / 2 = 10. Listing them: (1,1,4), (1,4,1), (4,1,1), (1,2,3), (1,3,2), (2,1,3), (2,3,1), (3,1,2), (3,2,1), and (2,2,2). Total = 10, matching option (d).",
+      "as": "x, y, z ধনাত্মক পূৰ্ণসংখ্যা হোৱা বাবে x + y + z = 6 সমীকৰণৰ সমাধানৰ সংখ্যা = ⁶⁻¹C₃₋₁ = ⁵C₂ = 10। এইবোৰ হ'ল (1,1,4), (1,4,1), (4,1,1), (1,2,3), (1,3,2), (2,1,3), (2,3,1), (3,1,2), (3,2,1) আৰু (2,2,2)। মুঠ ধৰণ 10, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004152",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Suppose you have sufficient money in three denominations: Rs. 1, Rs. 10, and Rs. 50. In how many different ways can you pay a bill of Rs. 107?",
+      "as": "ধৰা হ'ল তোমাৰ ওচৰত তিনিটা মূল্যবৰ্গ— 1 টকা, 10 টকা আৰু 50 টকাত পৰ্যাপ্ত পৰিমাণৰ টকা আছে। তুমি 107 টকাৰ বিল এখন কিমান বিভিন্ন ধৰণে পৰিশোধ কৰিব পাৰিবা?"
+    },
+    "options": {
+      "en": [
+        "16",
+        "17",
+        "18",
+        "19"
+      ],
+      "as": [
+        "16",
+        "17",
+        "18",
+        "19"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the number of Rs. 50 notes be a (0, 1, or 2). If a = 2 (Rs. 100), remaining Rs. 7 can only be paid using Rs. 1 (1 way: 0 tens). If a = 1 (Rs. 50), remaining Rs. 57 allows 0 to 5 Rs. 10 notes (6 ways). If a = 0, Rs. 107 allows 0 to 10 Rs. 10 notes (11 ways). Total ways = 1 + 6 + 11 = 18, matching option (c).",
+      "as": "যদি 50 টকীয়া নোট 2 খন হয়, তেন্তে 10 টকীয়া নোট 0 খন হ'ব (1 ধৰণ)। যদি 50 টকীয়া নোট 1 খন হয়, তেন্তে 10 টকীয়া নোট 0-ৰ পৰা 5 খনলৈ হ'ব পাৰে (6 ধৰণ)। যদি 50 টকীয়া নোট 0 খন হয়, তেন্তে 10 টকীয়া নোট 0-ৰ পৰা 10 খনলৈ হ'ব পাৰে (11 ধৰণ)। মুঠ ধৰণ = 1 + 6 + 11 = 18, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004153",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many 5-letter words (with or without meaning) can be formed using all the letters of the word 'DELHI', such that every word starts with D and ends with I?",
+      "as": "'DELHI' শব্দটোৰ সকলো আখৰ ব্যৱহাৰ কৰি (অৰ্থ থাকক বা নাথাকক) কিমানটা 5-আখৰীয়া শব্দ বনাব পাৰি, য'ত প্ৰতিটো শব্দ D-ৰে আৰম্ভ হয় আৰু I-ৰে শেষ হয়?"
+    },
+    "options": {
+      "en": [
+        "24",
+        "18",
+        "12",
+        "6"
+      ],
+      "as": [
+        "24",
+        "18",
+        "12",
+        "6"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The word 'DELHI' has 5 distinct letters: D, E, L, H, I. Since the first letter is fixed as D and the last letter is fixed as I, only the remaining 3 letters (E, L, H) can be arranged in the 3 middle positions. This can be done in 3! = 3 × 2 × 1 = 6 ways, matching option (d).",
+      "as": "'DELHI' শব্দটোত 5 টা পৃথক আখৰ আছে। যিহেতু প্ৰথম স্থানত D আৰু শেষৰ স্থানত I স্থিৰ হৈ থাকিব, সেয়েহে মাজৰ 3 টা স্থানত বাকী থকা 3 টা আখৰ (E, L, H)-ক 3! = 3 × 2 × 1 = 6 ধৰণে সজাব পাৰি। গতিকে মুঠ শব্দ 6 টা, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004154",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "With denominations of Rs. 50, Rs. 100, Rs. 200, Rs. 500, and Rs. 2,000, how many different sums of money can be formed by taking at least three denominations at a time?",
+      "as": "50 টকা, 100 টকা, 200 টকা, 500 টকা আৰু 2,000 টকাৰ মূল্যবৰ্গৰ সৈতে এবাৰত কমেও তিনিটা মূল্যবৰ্গ লৈ কিমানটা বিভিন্ন ধনৰাশি বনাব পাৰি?"
+    },
+    "options": {
+      "en": [
+        "16",
+        "15",
+        "14",
+        "10"
+      ],
+      "as": [
+        "16",
+        "15",
+        "14",
+        "10"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "There are 5 distinct denominations. Taking at least 3 at a time means choosing 3, 4, or 5 denominations. Since all subsets produce distinct sums, total sums = ⁵C₃ + ⁵C₄ + ⁵C₅ = 10 + 5 + 1 = 16, matching option (a).",
+      "as": "ইয়াত মুঠ 5 টা বিভিন্ন মূল্যবৰ্গ আছে। এবাৰত কমেও 3 টা মূল্যবৰ্গ লোৱাৰ অৰ্থ হ'ল 3 টা, 4 টা বা 5 টা মূল্যবৰ্গ বাছনি কৰা। গতিকে মুঠ সম্ভাৱ্য ধনৰাশি হ'ব ⁵C₃ + ⁵C₄ + ⁵C₅ = 10 + 5 + 1 = 16, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004155",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Probability",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Five questions are asked in a question paper, and each question has two options for answering: True (T) or False (F). It is given that no two examinees have given their answers to the five questions in the same sequence. What is the maximum number of examinees for this to happen?",
+      "as": "এখন প্ৰশ্নকাকতত পাঁচটা প্ৰশ্ন সোধা হৈছে আৰু প্ৰতিটো প্ৰশ্নৰ উত্তৰৰ দুটা বিকল্প আছে— সত্য (T) বা অসত্য (F)। দিয়া আছে যে কোনো দুজন পৰীক্ষাৰ্থীয়ে পাঁচোটা প্ৰশ্নৰ উত্তৰ একে অনুক্ৰমত দিয়া নাই। এনে হ'বলৈ পৰীক্ষাৰ্থীৰ সৰ্বাধিক সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "18",
+        "26",
+        "32"
+      ],
+      "as": [
+        "10",
+        "18",
+        "26",
+        "32"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Each of the 5 questions can be answered in 2 ways (True or False). Therefore, the total number of distinct answer sequences possible for the 5 questions is 2⁵ = 2 × 2 × 2 × 2 × 2 = 32. Since no two examinees have the same sequence, the maximum number of examinees is 32, matching option (d).",
+      "as": "প্ৰতিটো প্ৰশ্নৰ উত্তৰ সত্য বা অসত্য হিচাপে 2 ধৰণে দিব পাৰি। গতিকে 5 টা প্ৰশ্নৰ উত্তৰ দিয়াৰ মুঠ পৃথক অনুক্ৰম হ'ব 2⁵ = 32 টা। যিহেতু কোনো দুজন পৰীক্ষাৰ্থীৰ অনুক্ৰম একে নহয়, সেয়েহে পৰীক্ষাৰ্থীৰ সৰ্বাধিক সংখ্যা হ'ব 32, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Probability (probability_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

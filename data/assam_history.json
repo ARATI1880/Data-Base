@@ -105327,6 +105327,1602 @@
     "verified": true
   },
   {
+    "id": "MATH-002682",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train covers 50% of its journey at 30 km/hr, 25% of its journey at 25 km/hr, and the remaining part at 20 km/hr. Accordingly, what is the average speed (in km/hr) of that train for the entire journey?",
+      "as": "এখন ৰেলগাড়ীয়ে নিজৰ যাত্ৰাৰ 50% অংশ 30 কিমি/ঘণ্টা বেগত, 25% অংশ 25 কিমি/ঘণ্টা বেগত আৰু বাকী অংশ 20 কিমি/ঘণ্টা বেগত অতিক্ৰম কৰে। সম্পূৰ্ণ যাত্ৰাৰ বাবে ৰেলগাড়ীখনৰ গড় গতি (কিমি/ঘণ্টাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "25 25/47",
+        "25 47/25",
+        "25 52/74",
+        "25 27/74"
+      ],
+      "as": [
+        "25 25/47",
+        "25 47/25",
+        "25 52/74",
+        "25 27/74"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the total distance of the journey be 100 km. It covers 50 km at 30 km/hr (5/3 hours), 25 km at 25 km/hr (1 hour), and 25 km at 20 km/hr (5/4 hours). Total time = 5/3 + 1 + 5/4 = 47/12 hours. Average speed = 100 / (47/12) = 1200 / 47 = 25 25/47 km/hr.",
+      "as": "ধৰা হ'ল মুঠ দূৰত্ব 100 কিমি। তেন্তে 50 কিমি 30 বেগত (5/3 ঘণ্টা), 25 কিমি 25 বেগত (1 ঘণ্টা) আৰু বাকী 25 কিমি 20 বেগত (5/4 ঘণ্টা) যায়। মুঠ সময় = 5/3 + 1 + 5/4 = 47/12 ঘণ্টা। গতিকে গড় বেগ = 100 / (47/12) = 1200 / 47 = 25 25/47 কিমি/ঘণ্টা।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002683",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two trains of lengths 160 m and 140 m are running on parallel railway tracks in opposite directions at speeds of 77 km/hr and 67 km/hr respectively. How much time will they take to cross each other?",
+      "as": "160 মিটাৰ আৰু 140 মিটাৰ দীঘল দুখন ৰেলগাড়ী সমান্তৰাল ৰেলপথত বিপৰীত দিশত ক্ৰমে 77 কিমি/ঘণ্টা আৰু 67 কিমি/ঘণ্টা বেগত চলি আছে। ইখনে সিজনক পাৰ হ'বলৈ কিমান সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "7 seconds",
+        "7 1/2 seconds",
+        "6 seconds",
+        "10 seconds"
+      ],
+      "as": [
+        "7 ছেকেণ্ড",
+        "7 1/2 ছেকেণ্ড",
+        "6 ছেকেণ্ড",
+        "10 ছেকেণ্ড"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total length to be covered = 160 + 140 = 300 m. Since the trains run in opposite directions, their relative speed is 77 + 67 = 144 km/hr = 144 × (5/18) = 40 m/s. Therefore, the time taken to cross each other is 300 / 40 = 7 1/2 seconds.",
+      "as": "অতিক্ৰম কৰিবলগীয়া মুঠ দৈৰ্ঘ্য = 160 + 140 = 300 মিটাৰ। বিপৰীত দিশত চলাৰ বাবে আপেক্ষিক বেগ = 77 + 67 = 144 কিমি/ঘণ্টা = 144 × (5/18) = 40 মিটাৰ/ছেকেণ্ড। গতিকে পাৰ হ'বলৈ লগা সময় = 300 / 40 = 7 1/2 ছেকেণ্ড।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002684",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the speed of a train is 63 km/hr and the speed of a pedestrian walking in the same direction is 3 km/hr, how many seconds will the 500 m long train take to cross the pedestrian?",
+      "as": "যদি এখন ৰেলগাড়ীৰ বেগ 63 কিমি/ঘণ্টা হয় আৰু একে দিশত খোজ কাঢ়ি যোৱা এজন যাত্ৰীৰ বেগ 3 কিমি/ঘণ্টা হয়, তেন্তে 500 মিটাৰ দীঘল ৰেলগাড়ীখনে খোজ কঢ়া যাত্ৰীজনক পাৰ হ'বলৈ কিমান ছেকেণ্ড সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "25",
+        "30",
+        "40",
+        "45"
+      ],
+      "as": [
+        "25",
+        "30",
+        "40",
+        "45"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since both are moving in the same direction, the relative speed is 63 − 3 = 60 km/hr. Converting to m/s gives 60 × (5/18) = 50/3 m/s. Therefore, the time taken by the 500 m train to cross the pedestrian is 500 / (50/3) = 30 seconds.",
+      "as": "একে দিশত যোৱাৰ বাবে আপেক্ষিক বেগ = 63 − 3 = 60 কিমি/ঘণ্টা = 60 × (5/18) = 50/3 মিটাৰ/ছেকেণ্ড। গতিকে 500 মিটাৰ দীঘল ৰেলগাড়ীখনে যাত্ৰীজনক পাৰ হ'বলৈ লগা সময় = 500 / (50/3) = 30 ছেকেণ্ড।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002685",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two cities A and B are 500 km apart. One train starts from A towards B at 8 a.m. at a speed of 70 km/hr. At 10 a.m. another train starts from B towards A at a speed of 110 km/hr. When will the two trains meet each other?",
+      "as": "দুখন চহৰ A আৰু B 500 কিমি দূৰত্বত আছে। এখন গাড়ী পুৱা 8 বজাত A-ৰ পৰা B-লৈ 70 কিমি/ঘণ্টা বেগত চলে। পুৱা 10 বজাত আন এখন গাড়ী B-ৰ পৰা A-লৈ 110 কিমি/ঘণ্টা বেগত চলে। দুয়োখন গাড়ী কেইবজাত লগ পাব?"
+    },
+    "options": {
+      "en": [
+        "1:00 p.m.",
+        "12:30 p.m.",
+        "12:00 p.m.",
+        "1:30 p.m."
+      ],
+      "as": [
+        "আবেলি 1 বজাত",
+        "12:30 বজাত",
+        "দুপৰীয়া 12 বজাত",
+        "আবেলি 1:30 বজাত"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From 8 a.m. to 10 a.m. (2 hours), the first train covers 70 × 2 = 140 km, leaving 500 − 140 = 360 km between them at 10 a.m. Moving towards each other, their relative speed is 70 + 110 = 180 km/hr. Thus, they meet 360 / 180 = 2 hours after 10 a.m., i.e., at 12:00 p.m.",
+      "as": "পুৱা 8 বজাৰ পৰা 10 বজালৈ (2 ঘণ্টাত) প্ৰথম গাড়ীয়ে 70 × 2 = 140 কিমি অতিক্ৰম কৰে। 10 বজাত বাকী দূৰত্ব = 500 − 140 = 360 কিমি। আপেক্ষিক বেগ = 70 + 110 = 180 কিমি/ঘণ্টা। গতিকে 10 বজাৰ 360 / 180 = 2 ঘণ্টা পিছত অৰ্থাৎ দুপৰীয়া 12 বজাত লগ পাব।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002686",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A 120 m long train is running at a speed of 90 km/hr. How much time will it take to cross a 230 m long platform?",
+      "as": "120 মিটাৰ দীঘল এখন ৰেলগাড়ী 90 কিমি/ঘণ্টা বেগত চলি আছে। তেন্তে 230 মিটাৰ দীঘল প্লেটফৰ্ম এখন পাৰ হ'বলৈ ই কিমান সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "4 4/5 seconds",
+        "9 1/5 seconds",
+        "7 seconds",
+        "14 seconds"
+      ],
+      "as": [
+        "4 4/5 ছেকেণ্ড",
+        "9 1/5 ছেকেণ্ড",
+        "7 ছেকেণ্ড",
+        "14 ছেকেণ্ড"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The train's speed in m/s is 90 × (5/18) = 25 m/s. To cross the platform completely, the train must cover a total distance equal to its own length plus the platform's length: 120 + 230 = 350 m. Hence, time taken = 350 / 25 = 14 seconds.",
+      "as": "প্ৰথমে ৰেলগাড়ীখনৰ বেগ মিটাৰ/ছেকেণ্ডলৈ পৰিৱৰ্তন কৰিলে 90 × (5/18) = 25 মিটাৰ/ছেকেণ্ড পোৱা যায়। প্লেটফৰ্মখন পাৰ হ'বলৈ অতিক্ৰম কৰিবলগীয়া মুঠ দূৰত্ব = 120 + 230 = 350 মিটাৰ। গতিকে মুঠ সময় লাগিব = 350 / 25 = 14 ছেকেণ্ড।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002687",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Including stoppage time at stations, the speed of a train was found to be 28 km/hr, whereas excluding stoppage time, its speed was found to be 42 km/hr. On average, for how many minutes per hour did the train stop at stations?",
+      "as": "ষ্টেচনত ৰখাৰ সময় অন্তৰ্ভুক্ত কৰি এখন ৰেলগাড়ীৰ বেগ 28 কিমি/ঘণ্টা পোৱা গ'ল, আনহাতে ষ্টেচনত ৰখাৰ সময় বাদ দি বেগ 42 কিমি/ঘণ্টা পোৱা গ'ল। গড়ে প্ৰতি ঘণ্টাত ৰেলগাড়ীখন কিমান সময়ৰ বাবে ষ্টেচনত ৰৈছিল?"
+    },
+    "options": {
+      "en": [
+        "14 minutes",
+        "6 minutes",
+        "10 minutes",
+        "20 minutes"
+      ],
+      "as": [
+        "14 মিনিট",
+        "6 মিনিট",
+        "10 মিনিট",
+        "20 মিনিট"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Due to stoppages, the train covers 42 − 28 = 14 km less every hour. At its non-stop running speed of 42 km/hr, the time required to cover 14 km gives the average stoppage time per hour: (14 / 42) × 60 = (1/3) × 60 = 20 minutes.",
+      "as": "ৰখাৰ বাবে প্ৰতি ঘণ্টাত 42 − 28 = 14 কিমি কম দূৰত্ব অতিক্ৰম হয়। গতিকে গড়ে প্ৰতি ঘণ্টাত ষ্টেচনত ৰখাৰ সময় = [(42 − 28) / 42] × 60 = (14 / 42) × 60 = 20 মিনিট।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002688",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two trains of equal length running in opposite directions cross a pole in 18 seconds and 12 seconds respectively. How much time will the trains take to cross each other?",
+      "as": "সমান দৈৰ্ঘ্যৰ বিপৰীত দিশত চলি থকা দুখন ৰেলগাড়ীয়ে এটা খুঁটা ক্ৰমে 18 আৰু 12 ছেকেণ্ডত পাৰ হয়। ৰেলগাড়ী দুখনে ইখনে সিজনক পাৰ হ'বলৈ কিমান সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "14.4 seconds",
+        "15.5 seconds",
+        "18.8 seconds",
+        "20.2 seconds"
+      ],
+      "as": [
+        "14.4 ছেকেণ্ড",
+        "15.5 ছেকেণ্ড",
+        "18.8 ছেকেণ্ড",
+        "20.2 ছেকেণ্ড"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the length of each train be x metres. Their speeds are x/18 m/s and x/12 m/s. Since they move in opposite directions, relative speed = x/18 + x/12 = 5x/36 m/s. Total distance to cross each other is 2x, so time = 2x / (5x/36) = 72/5 = 14.4 seconds.",
+      "as": "ধৰা হ'ল প্ৰতিখন ৰেলগাড়ীৰ দৈৰ্ঘ্য x মিটাৰ। তেন্তে সিহঁতৰ বেগ ক্ৰমে x/18 আৰু x/12 মি./ছে.। বিপৰীত দিশত আপেক্ষিক বেগ = x/18 + x/12 = 5x/36 মি./ছে.। মুঠ দূৰত্ব 2x হোৱাত পাৰ হ'বলৈ লগা সময় = 2x / (5x/36) = 72/5 = 14.4 ছেকেণ্ড।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002689",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A moving train crosses a man standing on a platform and a 300 m long bridge in 10 seconds and 25 seconds respectively. How much time will it take to cross a 200 m long platform?",
+      "as": "চলি থকা এখন ৰেলগাড়ীয়ে প্লেটফৰ্মত থিয় হৈ থকা এজন মানুহ আৰু 300 মিটাৰ দীঘল দলং এখন ক্ৰমে 10 ছেকেণ্ড আৰু 25 ছেকেণ্ডত পাৰ হয়। 200 মিটাৰ দীঘল প্লেটফৰ্ম এখন পাৰ হ'বলৈ ই কিমান সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "16 seconds",
+        "18 seconds",
+        "20 seconds",
+        "22 seconds"
+      ],
+      "as": [
+        "16 ছেকেণ্ড",
+        "18 ছেকেণ্ড",
+        "20 ছেকেণ্ড",
+        "22 ছেকেণ্ড"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the train's speed be x m/s and its length be y metres. Crossing the man gives y = 10x, and crossing the 300 m bridge gives y + 300 = 25x. Substituting y = 10x yields 10x + 300 = 25x, so 15x = 300, x = 20 m/s, and y = 200 m. Time to cross a 200 m platform = (200 + 200) / 20 = 20 seconds.",
+      "as": "ধৰা হ'ল ৰেলৰ বেগ x মি./ছে. আৰু দৈৰ্ঘ্য y মিটাৰ। তেন্তে y = 10x আৰু y + 300 = 25x, যাৰ পৰা 15x = 300 অৰ্থাৎ x = 20 মি./ছে. আৰু দৈৰ্ঘ্য y = 200 মিটাৰ। গতিকে 200 মিটাৰ প্লেটফৰ্ম পাৰ হ'বলৈ লগা সময় = (200 + 200) / 20 = 20 ছেকেণ্ড।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002690",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train crosses a 50 m long platform in 14 seconds and a man standing on the platform in 10 seconds. What is the speed of the train?",
+      "as": "এখন ৰেলগাড়ীয়ে 50 মিটাৰ দীঘল প্লেটফৰ্ম এখন 14 ছেকেণ্ডত পাৰ হয় আৰু প্লেটফৰ্মত থিয় হৈ থকা মানুহ এজনক 10 ছেকেণ্ডত পাৰ হয়। ৰেলগাড়ীখনৰ বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "24 km/hr",
+        "36 km/hr",
+        "45 km/hr",
+        "42 km/hr"
+      ],
+      "as": [
+        "24 কিমি/ঘণ্টা",
+        "36 কিমি/ঘণ্টা",
+        "45 কিমি/ঘণ্টা",
+        "42 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The train covers its own length in 10 seconds and its own length plus 50 m in 14 seconds. Thus, it covers the 50 m platform length in 14 − 10 = 4 seconds. Its speed is 50 / 4 m/s = (50 / 4) × (18 / 5) = 45 km/hr.",
+      "as": "ৰেলগাড়ীখনে নিজৰ দৈৰ্ঘ্য 10 ছেকেণ্ডত আৰু প্লেটফৰ্মসহ দৈৰ্ঘ্য 14 ছেকেণ্ডত পাৰ হয়, অৰ্থাৎ 50 মিটাৰ দূৰত্ব 14 − 10 = 4 ছেকেণ্ডত অতিক্ৰম কৰে। গতিকে ৰেলৰ বেগ = (50 / 4) × (18 / 5) = 45 কিমি/ঘণ্টা।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002691",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A 120 m long train takes 10 seconds to cross a person standing on a platform. What is the speed of the train?",
+      "as": "120 মিটাৰ দীঘল এখন ৰেলগাড়ীয়ে প্লেটফৰ্মত থিয় হৈ থকা এজন ব্যক্তিক পাৰ হ'বলৈ 10 ছেকেণ্ড সময় লয়। ৰেলগাড়ীখনৰ বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "12 m/s",
+        "10 m/s",
+        "15 m/s",
+        "20 m/s"
+      ],
+      "as": [
+        "12 মি./ছে.",
+        "10 মি./ছে.",
+        "15 মি./ছে.",
+        "20 মি./ছে."
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "When a train crosses a stationary person, the distance covered is equal to the length of the train itself, which is 120 metres. Since it takes 10 seconds to cross the person, the speed of the train = 120 / 10 = 12 m/s.",
+      "as": "প্লেটফৰ্মত থিয় হৈ থকা এজন ব্যক্তিক পাৰ হওঁতে ৰেলগাড়ীয়ে নিজৰ দৈৰ্ঘ্যৰ সমান দূৰত্ব অৰ্থাৎ 120 মিটাৰ অতিক্ৰম কৰিব লাগে। যিহেতু ইয়াৰ বাবে 10 ছেকেণ্ড সময় লাগে, গতিকে ৰেলগাড়ীখনৰ বেগ = 120 / 10 = 12 মি./ছে.।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002692",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train covers a distance of 3584 km in 2 days 8 hours. If it covered 1440 km on the first day and 1608 km on the second day, by how much does the average speed for the remaining journey differ from the average speed for the entire journey?",
+      "as": "এখন ৰেলগাড়ীয়ে 3584 কিমি দূৰত্ব 2 দিন 8 ঘণ্টাত অতিক্ৰম কৰে। যদি ই প্ৰথম দিনা 1440 কিমি আৰু দ্বিতীয় দিনা 1608 কিমি অতিক্ৰম কৰে, তেন্তে বাকী যাত্ৰাৰ বাবে গড় বেগ আৰু সম্পূৰ্ণ যাত্ৰাৰ গড় বেগৰ মাজত কিমান পাৰ্থক্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3 km/hr more",
+        "6 km/hr more",
+        "4 km/hr more",
+        "5 km/hr less"
+      ],
+      "as": [
+        "3 কিমি/ঘণ্টা বেছি",
+        "6 কিমি/ঘণ্টা বেছি",
+        "4 কিমি/ঘণ্টা বেছি",
+        "5 কিমি/ঘণ্টা কম"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total time = 2 days 8 hours = 48 + 8 = 56 hours, so overall average speed = 3584 / 56 = 64 km/hr. Remaining distance = 3584 − (1440 + 1608) = 536 km, covered in the remaining 8 hours at an average speed of 536 / 8 = 67 km/hr. Thus, it is 67 − 64 = 3 km/hr more.",
+      "as": "মুঠ সময় = 2 দিন 8 ঘণ্টা = 56 ঘণ্টা, গতিকে সম্পূৰ্ণ যাত্ৰাৰ গড় বেগ = 3584 / 56 = 64 কিমি/ঘণ্টা। বাকী দূৰত্ব = 3584 − (1440 + 1608) = 536 কিমি, যাক 8 ঘণ্টাত 536 / 8 = 67 কিমি/ঘণ্টা বেগত অতিক্ৰম কৰে। সেয়েহে পাৰ্থক্য = 67 − 64 = 3 কিমি/ঘণ্টা বেছি।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002693",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The speeds of two trains are in the ratio 6 : 7. If the second train runs 364 km in 4 hours, then the speed of the first train is:?",
+      "as": "দুখন ৰেলগাড়ীৰ বেগৰ অনুপাত 6 : 7। যদি দ্বিতীয় ৰেলগাড়ীখনে 4 ঘণ্টাত 364 কিমি চলে, তেন্তে প্ৰথম ৰেলগাড়ীখনৰ বেগ হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "60 km/hr",
+        "72 km/hr",
+        "78 km/hr",
+        "84 km/hr"
+      ],
+      "as": [
+        "60 কিমি/ঘণ্টা",
+        "72 কিমি/ঘণ্টা",
+        "78 কিমি/ঘণ্টা",
+        "84 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The speed of the second train is 364 / 4 = 91 km/hr. Since the ratio of the speeds of the first train to the second train is 6 : 7, where 7 parts correspond to 91 km/hr (13 km/hr per part), the speed of the first train (6 parts) = 6 × 13 = 78 km/hr.",
+      "as": "দ্বিতীয় ৰেলগাড়ীখনৰ বেগ = 364 / 4 = 91 কিমি/ঘণ্টা। যিহেতু দুয়োখন ৰেলগাড়ীৰ বেগৰ অনুপাত 6 : 7, য'ত 7 অংশ = 91 কিমি/ঘণ্টা (প্ৰতি অংশ = 13), গতিকে প্ৰথম ৰেলগাড়ীৰ বেগ (6 অংশ) = 6 × 13 = 78 কিমি/ঘণ্টা।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002694",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train moving at a uniform speed crosses a 122 m long platform in 17 seconds and a 210 m long bridge in 25 seconds. What is the speed of the train?",
+      "as": "সমান বেগেৰে চলা এখন ৰেলগাড়ীয়ে 122 মিটাৰ দীঘল প্লেটফৰ্ম এখন 17 ছেকেণ্ডত আৰু 210 মিটাৰ দীঘল দলং এখন 25 ছেকেণ্ডত পাৰ হয়। ৰেলগাড়ীখনৰ বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "46.5 km/hr",
+        "37.5 km/hr",
+        "37.6 km/hr",
+        "39.6 km/hr"
+      ],
+      "as": [
+        "46.5 কিমি/ঘণ্টা",
+        "37.5 কিমি/ঘণ্টা",
+        "37.6 কিমি/ঘণ্টা",
+        "39.6 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The difference in distances is 210 − 122 = 88 m, and the difference in time is 25 − 17 = 8 seconds. Thus, the speed of the train = 88 / 8 = 11 m/s. Converting to km/hr gives 11 × (18 / 5) = 198 / 5 = 39.6 km/hr.",
+      "as": "দূৰত্বৰ পাৰ্থক্য = 210 − 122 = 88 মিটাৰ আৰু সময়ৰ পাৰ্থক্য = 25 − 17 = 8 ছেকেণ্ড। গতিকে ৰেলগাড়ীখনৰ বেগ = 88 / 8 = 11 মিটাৰ/ছেকেণ্ড। কিমি/ঘণ্টালৈ পৰিৱৰ্তন কৰিলে = 11 × (18 / 5) = 39.6 কিমি/ঘণ্টা।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002695",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two trains start at the same time, one from A to B and the other from B to A. If after crossing each other they reach B and A in 4 hours and 9 hours respectively, what was the ratio of the speeds of the trains?",
+      "as": "দুখন ৰেলগাড়ী একে সময়তে এখন A-ৰ পৰা B-লৈ আৰু আনখন B-ৰ পৰা A-লৈ ৰাওনা হ'ল। যদি লগ পোৱাৰ পিছত সিহঁতে B আৰু A-ত ক্ৰমে 4 ঘণ্টা আৰু 9 ঘণ্টাত উপস্থিত হয়, তেন্তে ৰেলগাড়ী দুখনৰ বেগৰ অনুপাত কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "2 : 1",
+        "3 : 2",
+        "4 : 3",
+        "5 : 4"
+      ],
+      "as": [
+        "2 : 1",
+        "3 : 2",
+        "4 : 3",
+        "5 : 4"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "When two trains start at the same time and reach their destinations in times t1 and t2 after crossing each other, the ratio of their speeds is √(t2 / t1). Substituting t1 = 4 hours and t2 = 9 hours gives √(9 / 4) = 3 / 2, or 3 : 2.",
+      "as": "যেতিয়া দুখন ৰেলগাড়ীয়ে একে সময়তে আৰম্ভ কৰি লগ পোৱাৰ পিছত ক্ৰমে t1 আৰু t2 সময়ত গন্তব্যস্থান পায়, তেতিয়া বেগৰ অনুপাত = √(t2 / t1) হয়। ইয়াত t1 = 4 আৰু t2 = 9 হোৱাত অনুপাত = √(9 / 4) = 3 : 2।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002696",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A 240 m long train crosses a man walking along the railway line in the opposite direction at a speed of 3 km/hr in 10 seconds. What will be the speed of the train?",
+      "as": "240 মিটাৰ দীঘল এখন ৰেলগাড়ীয়ে ৰেলপথৰ কাষেৰে বিপৰীত দিশত 3 কিমি/ঘণ্টা বেগেৰে খোজ কাঢ়ি অহা মানুহ এজনক 10 ছেকেণ্ডত পাৰ হয়। ৰেলগাড়ীখনৰ বেগ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "63 km/hr",
+        "75 km/hr",
+        "83.4 km/hr",
+        "86.4 km/hr"
+      ],
+      "as": [
+        "63 কিমি/ঘণ্টা",
+        "75 কিমি/ঘণ্টা",
+        "83.4 কিমি/ঘণ্টা",
+        "86.4 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The relative speed of the train with respect to the man is 240 / 10 = 24 m/s. Converting this to km/hr gives 24 × (18 / 5) = 86.4 km/hr. Since the man is walking in the opposite direction at 3 km/hr, the train's speed is 86.4 − 3 = 83.4 km/hr.",
+      "as": "আপেক্ষিক বেগ = 240 / 10 = 24 মি./ছে.। ইয়াক কিমি/ঘণ্টালৈ নিলে = 24 × (18 / 5) = 86.4 কিমি/ঘণ্টা। যিহেতু মানুহজন বিপৰীত দিশত 3 কিমি/ঘণ্টা বেগত আহিছে, গতিকে ৰেলগাড়ীখনৰ বেগ = 86.4 − 3 = 83.4 কিমি/ঘণ্টা।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002697",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A 150 m long train crosses a pole in 15 seconds and crosses another train of equal length coming from the opposite direction in 12 seconds. What is the speed of the second train?",
+      "as": "150 মিটাৰ দীঘল এখন ৰেলগাড়ীয়ে এটা খুঁটা 15 ছেকেণ্ডত পাৰ হয় আৰু বিপৰীত দিশৰ পৰা অহা সমান দৈৰ্ঘ্যৰ আন এখন ৰেলগাড়ীক 12 ছেকেণ্ডত পাৰ হয়। দ্বিতীয় ৰেলগাড়ীখনৰ বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "45 km/hr",
+        "48 km/hr",
+        "52 km/hr",
+        "54 km/hr"
+      ],
+      "as": [
+        "45 কিমি/ঘণ্টা",
+        "48 কিমি/ঘণ্টা",
+        "52 কিমি/ঘণ্টা",
+        "54 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Speed of the first train = (150 / 15) × (18 / 5) = 36 km/hr. When crossing the second train of equal length (total distance 150 + 150 = 300 m) in 12 seconds, the relative speed is (300 / 12) × (18 / 5) = 90 km/hr. Thus, the second train's speed = 90 − 36 = 54 km/hr.",
+      "as": "প্ৰথম ৰেলগাড়ীৰ বেগ = (150 / 15) × (18 / 5) = 36 কিমি/ঘণ্টা। দুয়োখনৰ মুঠ দৈৰ্ঘ্য 300 মিটাৰ 12 ছেকেণ্ডত পাৰ হোৱাত আপেক্ষিক বেগ = (300 / 12) × (18 / 5) = 90 কিমি/ঘণ্টা। গতিকে দ্বিতীয় ৰেলগাড়ীৰ বেগ = 90 − 36 = 54 কিমি/ঘণ্টা।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002698",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train goes from Delhi to Mumbai at a speed of 80 km/hr and returns from Mumbai to Delhi at a speed of 60 km/hr. What is the average speed for the entire journey?",
+      "as": "এখন ৰেলগাড়ী দিল্লীৰ পৰা মুম্বাইলৈ 80 কিমি/ঘণ্টা বেগত যায় আৰু মুম্বাইৰ পৰা দিল্লীলৈ 60 কিমি/ঘণ্টা বেগত উভতি আহে। সম্পূৰ্ণ যাত্ৰাৰ বাবে গড় বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "68 4/7 km/hr",
+        "65 km/hr",
+        "70 km/hr",
+        "71 3/7 km/hr"
+      ],
+      "as": [
+        "68 4/7 কিমি/ঘণ্টা",
+        "65 কিমি/ঘণ্টা",
+        "70 কিমি/ঘণ্টা",
+        "71 3/7 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since the distance covered in both directions is the same, the average speed is 2xy / (x + y), where x = 80 and y = 60. Substituting gives (2 × 80 × 60) / (80 + 60) = 9600 / 140 = 480 / 7 = 68 4/7 km/hr.",
+      "as": "যোৱা আৰু অহাৰ দূৰত্ব সমান হোৱাত গড় বেগৰ সূত্ৰ হ'ব 2xy / (x + y)। ইয়াত x = 80 আৰু y = 60 বহুৱালে = (2 × 80 × 60) / (80 + 60) = 9600 / 140 = 480 / 7 = 68 4/7 কিমি/ঘণ্টা।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002699",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train crosses a person standing on a platform in 8 seconds and crosses this 264 m long platform in 20 seconds. What is the length (in metres) of the train?",
+      "as": "এখন ৰেলগাড়ীয়ে প্লেটফৰ্মত থিয় হৈ থকা এজন ব্যক্তিক 8 ছেকেণ্ডত পাৰ হয় আৰু এই 264 মিটাৰ দীঘল প্লেটফৰ্মখন 20 ছেকেণ্ডত পাৰ হয়। ৰেলগাড়ীখনৰ দৈৰ্ঘ্য (মিটাৰত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "188",
+        "176",
+        "175",
+        "96"
+      ],
+      "as": [
+        "188",
+        "176",
+        "175",
+        "96"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the length of the train be x metres. Equating the speed of the train in both cases gives x / 8 = (x + 264) / 20. Cross-multiplying gives 20x = 8x + 2112, so 12x = 2112 and x = 2112 / 12 = 176 metres.",
+      "as": "ধৰা হ'ল ৰেলগাড়ীখনৰ দৈৰ্ঘ্য x মিটাৰ। দুয়োটা ক্ষেত্ৰত বেগ সমান হোৱাত x / 8 = (x + 264) / 20। বজ্ৰগুণন কৰিলে 20x = 8x + 264 × 8, অৰ্থাৎ 12x = 2112, গতিকে x = 2112 / 12 = 176 মিটাৰ।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002700",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train crosses two bridges of lengths 800 m and 400 m in 100 seconds and 60 seconds respectively. What is the length of the train?",
+      "as": "এখন ৰেলগাড়ীয়ে 800 মিটাৰ আৰু 400 মিটাৰ দীঘল দুখন দলং ক্ৰমে 100 ছেকেণ্ড আৰু 60 ছেকেণ্ডত পাৰ হয়। ৰেলগাড়ীখনৰ দৈৰ্ঘ্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "80 metres",
+        "90 metres",
+        "200 metres",
+        "150 metres"
+      ],
+      "as": [
+        "80 মিটাৰ",
+        "90 মিটাৰ",
+        "200 মিটাৰ",
+        "150 মিটাৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the length of the train be x metres. Since the train moves at constant speed, (800 + x) / 100 = (400 + x) / 60, which simplifies to (800 + x) / 5 = (400 + x) / 3. Cross-multiplying gives 2400 + 3x = 2000 + 5x, so 2x = 400 and x = 200 metres.",
+      "as": "ধৰা হ'ল ৰেলগাড়ীখনৰ দৈৰ্ঘ্য x মিটাৰ। বেগ সমান হোৱাত (800 + x) / 100 = (400 + x) / 60, অৰ্থাৎ (800 + x) / 5 = (400 + x) / 3। সমাধান কৰিলে 2400 + 3x = 2000 + 5x, গতিকে 2x = 400 অৰ্থাৎ x = 200 মিটাৰ।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002701",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train running at 48 km/hr crosses another train having half its length and running in the opposite direction at 42 km/hr in 12 seconds. If this train crosses a railway platform in 45 seconds, what will be the length of the platform?",
+      "as": "48 কিমি/ঘণ্টা বেগেৰে চলা এখন ৰেলগাড়ীয়ে নিজৰ আধা দৈৰ্ঘ্যৰ আৰু বিপৰীত দিশত 42 কিমি/ঘণ্টা বেগত চলা আন এখন ৰেলগাড়ীক 12 ছেকেণ্ডত পাৰ হয়। এই ৰেলগাড়ীখনে এখন প্লেটফৰ্ম 45 ছেকেণ্ডত পাৰ হ'লে প্লেটফৰ্মখনৰ দৈৰ্ঘ্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "200 m",
+        "300 m",
+        "350 m",
+        "400 m"
+      ],
+      "as": [
+        "200 মি.",
+        "300 মি.",
+        "350 মি.",
+        "400 মি."
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Relative speed = 48 + 42 = 90 km/hr = 25 m/s, so in 12 seconds the combined length covered is 25 × 12 = 300 m. Thus, the first train's length is (2/3) × 300 = 200 m. In 45 seconds at 48 × (5/18) = 40/3 m/s, it covers (40/3) × 45 = 600 m. Platform length = 600 − 200 = 400 m.",
+      "as": "আপেক্ষিক বেগ = 48 + 42 = 90 কিমি/ঘণ্টা = 25 মি./ছে., গতিকে 12 ছেকেণ্ডত মুঠ দৈৰ্ঘ্য = 25 × 12 = 300 মিটাৰ। ইয়াৰে প্ৰথম ৰেলৰ দৈৰ্ঘ্য = 200 মিটাৰ। 45 ছেকেণ্ডত 48 × (5/18) বেগত যোৱা দূৰত্ব = 600 মিটাৰ, গতিকে প্লেটফৰ্মৰ দৈৰ্ঘ্য = 600 − 200 = 400 মিটাৰ।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002702",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how much time will a 250 m long train running at a speed of 90 km/hr cross a person standing on a platform?",
+      "as": "90 কিমি/ঘণ্টা বেগেৰে গৈ থকা 250 মিটাৰ দীঘল ৰেলগাড়ী এখনে প্লেটফৰ্মত থিয় হৈ থকা এজন ব্যক্তিক কিমান সময়ত পাৰ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "2 7/9 seconds",
+        "10 seconds",
+        "8 seconds",
+        "25 seconds"
+      ],
+      "as": [
+        "2 7/9 ছেকেণ্ড",
+        "10 ছেকেণ্ড",
+        "8 ছেকেণ্ড",
+        "25 ছেকেণ্ড"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First, convert the speed of the train from km/hr to m/s by multiplying by 5/18: 90 × (5 / 18) = 25 m/s. To cross a standing person, the train covers its own length of 250 metres, so time = 250 / 25 = 10 seconds.",
+      "as": "প্ৰথমে ৰেলগাড়ীখনৰ বেগ মিটাৰ/ছেকেণ্ডলৈ নিলে 90 × (5 / 18) = 25 মিটাৰ/ছেকেণ্ড হয়। থিয় হৈ থকা ব্যক্তিক পাৰ হ'বলৈ ৰেলে নিজৰ দৈৰ্ঘ্য 250 মিটাৰ যাব লাগে, গতিকে সময় = 250 / 25 = 10 ছেকেণ্ড।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002703",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many seconds will a 105 m long train running at a speed of 108 km/hr cross a 165 m long tunnel?",
+      "as": "108 কিমি/ঘণ্টা বেগেৰে চলি থকা 105 মিটাৰ দীঘল ৰেলগাড়ী এখনে 165 মিটাৰ দীঘল সুৰংগ এটা কিমান ছেকেণ্ডত পাৰ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "10 seconds",
+        "30 seconds",
+        "12 seconds",
+        "9 seconds"
+      ],
+      "as": [
+        "10 ছেকেণ্ড",
+        "30 ছেকেণ্ড",
+        "12 ছেকেণ্ড",
+        "9 ছেকেণ্ড"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The train's speed in m/s is 108 × (5 / 18) = 30 m/s. To cross the tunnel completely, the train covers a total distance of 105 + 165 = 270 metres. Therefore, the time taken is 270 / 30 = 9 seconds.",
+      "as": "ৰেলগাড়ীখনৰ বেগ = 108 × (5 / 18) = 30 মিটাৰ/ছেকেণ্ড। সুৰংগটো পাৰ হ'বলৈ অতিক্ৰম কৰিবলগীয়া মুঠ দূৰত্ব = 105 + 165 = 270 মিটাৰ। গতিকে পাৰ হ'বলৈ লগা সময় = 270 / 30 = 9 ছেকেণ্ড।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002704",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A goods train moving at a speed of 72 km/hr crosses a 240 m long platform in 26 seconds. Find the length of the goods train?",
+      "as": "72 কিমি/ঘণ্টা বেগত গৈ থকা এখন মালগাড়ীয়ে 240 মিটাৰ দীঘল প্লেটফৰ্ম এখন 26 ছেকেণ্ডত পাৰ হয়। মালগাড়ীখনৰ দৈৰ্ঘ্য নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "280 metres",
+        "240 metres",
+        "270 metres",
+        "260 metres"
+      ],
+      "as": [
+        "280 মিটাৰ",
+        "240 মিটাৰ",
+        "270 মিটাৰ",
+        "260 মিটাৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The speed of the goods train in m/s is 72 × (5 / 18) = 20 m/s. In 26 seconds, it covers a total distance of 20 × 26 = 520 metres, which is the sum of the train's length and the platform's length. Hence, the goods train's length = 520 − 240 = 280 metres.",
+      "as": "মালগাড়ীখনৰ বেগ = 72 × (5 / 18) = 20 মিটাৰ/ছেকেণ্ড। 26 ছেকেণ্ডত ই অতিক্ৰম কৰা মুঠ দূৰত্ব = 20 × 26 = 520 মিটাৰ। ইয়াৰ পৰা প্লেটফৰ্মৰ দৈৰ্ঘ্য বিয়োগ কৰিলে মালগাড়ীখনৰ দৈৰ্ঘ্য = 520 − 240 = 280 মিটাৰ।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002705",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train crosses a 50 m long platform in 14 seconds and crosses a person standing on the platform in 10 seconds. Find the speed of the train?",
+      "as": "এখন ৰেলগাড়ীয়ে 50 মিটাৰ দীঘল প্লেটফৰ্ম এখন 14 ছেকেণ্ডত পাৰ হয় আৰু প্লেটফৰ্মত থিয় হৈ থকা এজন ব্যক্তিক 10 ছেকেণ্ডত পাৰ হয়। ৰেলগাড়ীখনৰ বেগ নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "50 km/hr",
+        "45 km/hr",
+        "36 km/hr",
+        "40 km/hr"
+      ],
+      "as": [
+        "50 কিমি/ঘণ্টা",
+        "45 কিমি/ঘণ্টা",
+        "36 কিমি/ঘণ্টা",
+        "40 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The train takes 10 seconds to cover its own length and 14 seconds to cover its own length plus the 50 m platform. Thus, it covers 50 m in 14 − 10 = 4 seconds. Speed = 50 / 4 m/s = (50 / 4) × (18 / 5) = 45 km/hr.",
+      "as": "ৰেলগাড়ীখনে 50 মিটাৰ দীঘল প্লেটফৰ্মটো 14 − 10 = 4 ছেকেণ্ডত অতিক্ৰম কৰে। গতিকে ৰেলগাড়ীখনৰ বেগ = 50 / 4 মিটাৰ/ছেকেণ্ড। কিমি/ঘণ্টালৈ পৰিৱৰ্তন কৰিলে = (50 / 4) × (18 / 5) = 45 কিমি/ঘণ্টা।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002706",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A man is running at 9 km/hr in the same direction as a 240 m long train running at 54 km/hr, and he is 120 m ahead of the engine. In how much time will the train cross that man?",
+      "as": "54 কিমি/ঘণ্টা বেগেৰে গৈ থকা 240 মিটাৰ দীঘল ৰেলগাড়ী এখনৰ ইঞ্জিনতকৈ 120 মিটাৰ আগত এজন ব্যক্তি 9 কিমি/ঘণ্টা বেগত একে দিশত দৌৰি আছে। ৰেলগাড়ীখনে ব্যক্তিজনক কিমান সময়ত পাৰ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "18 seconds",
+        "36 seconds",
+        "28 4/5 seconds",
+        "20 4/7 seconds"
+      ],
+      "as": [
+        "18 ছেকেণ্ড",
+        "36 ছেকেণ্ড",
+        "28 4/5 ছেকেণ্ড",
+        "20 4/7 ছেকেণ্ড"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Total distance to be covered = 240 + 120 = 360 m. Since both move in the same direction, relative speed = 54 − 9 = 45 km/hr = 45 × (5/18) = 12.5 m/s. Therefore, time taken = 360 / 12.5 = 720 / 25 = 144 / 5 = 28 4/5 seconds.",
+      "as": "অতিক্ৰম কৰিবলগীয়া মুঠ দূৰত্ব = 240 + 120 = 360 মিটাৰ। একে দিশত যোৱাত আপেক্ষিক বেগ = 54 − 9 = 45 কিমি/ঘণ্টা = 45 × (5/18) = 25/2 মি./ছে.। গতিকে লগা সময় = 360 / (25/2) = 720 / 25 = 28 4/5 ছেকেণ্ড।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002707",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A 125 m long train crosses a person coming from the opposite direction at a speed of 15 km/hr in 10 seconds. Find the speed of the train?",
+      "as": "125 মিটাৰ দীঘল এখন ৰেলগাড়ীয়ে বিপৰীত দিশৰ পৰা 15 কিমি/ঘণ্টা বেগেৰে অহা এজন ব্যক্তিক 10 ছেকেণ্ডত পাৰ হয়। ৰেলগাড়ীখনৰ বেগ নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "30 km/hr",
+        "60 km/hr",
+        "45 km/hr",
+        "50 km/hr"
+      ],
+      "as": [
+        "30 কিমি/ঘণ্টা",
+        "60 কিমি/ঘণ্টা",
+        "45 কিমি/ঘণ্টা",
+        "50 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The relative speed of the train with respect to the person is 125 / 10 m/s = (125 / 10) × (18 / 5) = 45 km/hr. Since they move in opposite directions and the person's speed is 15 km/hr, the train's speed is 45 − 15 = 30 km/hr.",
+      "as": "প্ৰথমে আপেক্ষিক বেগ নিৰ্ণয় কৰিলে = (125 / 10) × (18 / 5) = 45 কিমি/ঘণ্টা পোৱা যায়। যিহেতু ব্যক্তিজন বিপৰীত দিশৰ পৰা 15 কিমি/ঘণ্টা বেগেৰে আহিছে, গতিকে ৰেলগাড়ীখনৰ নিজা বেগ হ'ব = 45 − 15 = 30 কিমি/ঘণ্টা।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002708",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Train 'A' running at 120 km/hr crosses train 'B' running in the same direction on a parallel track in 2 minutes. If the lengths of these trains are 100 m and 200 m respectively, what will be the speed of train B?",
+      "as": "120 কিমি/ঘণ্টা বেগেৰে চলা ৰেল 'A'-ই একে দিশত সমান্তৰাল পথত চলি থকা ৰেল 'B'-ক 2 মিনিটত পাৰ হয়। যদি এই ৰেল দুখনৰ দৈৰ্ঘ্য ক্ৰমে 100 মিটাৰ আৰু 200 মিটাৰ হয়, তেন্তে ৰেল B-ৰ বেগ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "129 km/hr",
+        "120 km/hr",
+        "240 km/hr",
+        "111 km/hr"
+      ],
+      "as": [
+        "129 কিমি/ঘণ্টা",
+        "120 কিমি/ঘণ্টা",
+        "240 কিমি/ঘণ্টা",
+        "111 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let train B's speed be x km/hr. Total distance = 100 + 200 = 300 m, and time = 2 minutes = 120 seconds. Relative speed = 300 / 120 = 5/2 m/s = (5/2) × (18/5) = 9 km/hr. Thus, 120 − x = 9, giving x = 111 km/hr.",
+      "as": "ধৰা হ'ল ৰেল B-ৰ বেগ x কিমি/ঘণ্টা। মুঠ দৈৰ্ঘ্য = 100 + 200 = 300 মিটাৰ আৰু সময় = 2 × 60 = 120 ছেকেণ্ড। আপেক্ষিক বেগ = (300/120) × (18/5) = 9 কিমি/ঘণ্টা। গতিকে 120 − x = 9, অৰ্থাৎ x = 111 কিমি/ঘণ্টা।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002709",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Train A leaves Jaipur at 10 a.m. and reaches Sikar at 11 a.m., while another train B leaves Sikar at 10 a.m. and reaches Jaipur at 11:30 a.m. At what time will the two trains meet each other?",
+      "as": "এখন ৰেল A জয়পুৰৰ পৰা পুৱা 10 বজাত ওলাই 11 বজাত চিকাৰ পায়, আনহাতে দ্বিতীয় ৰেল B চিকাৰৰ পৰা পুৱা 10 বজাত ওলাই 11:30 বজাত জয়পুৰ পায়। দুয়োখন ৰেল কেইবজাত লগ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "10:45 a.m.",
+        "10:36 a.m.",
+        "10:30 a.m.",
+        "11:00 a.m."
+      ],
+      "as": [
+        "10:45 বজাত",
+        "10:36 বজাত",
+        "10:30 বজাত",
+        "11:00 বজাত"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Train A takes 1 hour and train B takes 1.5 hours to cover the same distance between Jaipur and Sikar. Starting at 10:00 a.m., the time taken to meet is (1 × 1.5) / (1 + 1.5) = 1.5 / 2.5 = 0.6 hours = 36 minutes. Thus, they meet at 10:36 a.m.",
+      "as": "ৰেল A-এ 1 ঘণ্টা আৰু ৰেল B-এ 1.5 ঘণ্টা সময় লয়। গতিকে পুৱা 10 বজাত আৰম্ভ কৰি লগ হ'বলৈ লগা সময় = [(1 × 1.5) / (1 + 1.5)] × 60 = (1.5 / 2.5) × 60 = 36 মিনিট। অৰ্থাৎ দুয়োখন ৰেল 10:36 বজাত লগ হ'ব।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002710",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person standing on a platform noticed that a train crossed him in 5 seconds and another train going in the opposite direction crossed him in 4 seconds. If the lengths of both trains are equal, how much time will they take to cross each other?",
+      "as": "প্লেটফৰ্মত থিয় হৈ থকা এজন ব্যক্তিয়ে অনুভৱ কৰিলে যে এখন ৰেলে তেওঁক 5 ছেকেণ্ডত পাৰ কৰিলে আৰু বিপৰীত দিশত যোৱা আন এখন ৰেলে তেওঁক 4 ছেকেণ্ডত পাৰ কৰিলে। যদি দুয়োখন ৰেলৰ দৈৰ্ঘ্য সমান হয়, তেন্তে ইখনে সিজনক পাৰ হ'বলৈ কিমান সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "4 4/9 seconds",
+        "5 seconds",
+        "4 5/9 seconds",
+        "6 seconds"
+      ],
+      "as": [
+        "4 4/9 ছেকেণ্ড",
+        "5 ছেকেণ্ড",
+        "4 5/9 ছেকেণ্ড",
+        "6 ছেকেণ্ড"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the length of each train be x metres. The speed of the first train is x/5 m/s and the second is x/4 m/s. Since they run in opposite directions, relative speed = x/5 + x/4 = 9x/20 m/s. Time to cross each other = 2x / (9x/20) = 40/9 = 4 4/9 seconds.",
+      "as": "ধৰা হ'ল প্ৰতিখন ৰেলৰ দৈৰ্ঘ্য x মিটাৰ। তেন্তে সিহঁতৰ বেগ ক্ৰমে x/5 আৰু x/4 মি./ছে.। বিপৰীত দিশত আপেক্ষিক বেগ = x/5 + x/4 = 9x/20 মি./ছে.। মুঠ দৈৰ্ঘ্য 2x পাৰ হ'বলৈ লগা সময় = 2x / (9x/20) = 40/9 = 4 4/9 ছেকেণ্ড।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002711",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A 180 m long train is running at a speed of 90 km/hr. How much time will it take to pass a post?",
+      "as": "এখন 180 মিটাৰ দীঘল ৰেলগাড়ী 90 কিমি/ঘণ্টা বেগত চলি আছে। এটা খুঁটা পাৰ হ'বলৈ ই কিমান সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "7.2 secs",
+        "8.2 secs",
+        "7.8 secs",
+        "8 secs"
+      ],
+      "as": [
+        "7.2 ছে.",
+        "8.2 ছে.",
+        "7.8 ছে.",
+        "8 ছে."
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Convert the train's speed from km/hr to m/s by multiplying by 5/18: 90 × (5 / 18) = 25 m/s. To pass a post, the train must travel its own length of 180 metres. Thus, time taken = 180 / 25 = 7.2 seconds.",
+      "as": "ৰেলগাড়ীখনৰ বেগ মিটাৰ/ছেকেণ্ডলৈ নিলে = 90 × (5 / 18) = 25 মিটাৰ/ছেকেণ্ড। এটা খুঁটা পাৰ হ'বলৈ ৰেলগাড়ীখনে নিজৰ দৈৰ্ঘ্য 180 মিটাৰ অতিক্ৰম কৰিব লাগিব, গতিকে লগা সময় = 180 / 25 = 7.2 ছেকেণ্ড।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002712",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train runs at an average speed of 75 km/hr. If it has to cover a distance of 1050 km, how much time will it take to cover this distance?",
+      "as": "এখন ৰেলগাড়ী 75 কিমি/ঘণ্টা গড় বেগত চলে। যদি ই 1050 কিমি দূৰত্ব অতিক্ৰম কৰিব লাগে, তেন্তে এই দূৰত্ব অতিক্ৰম কৰিবলৈ কিমান সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "14 hrs",
+        "12 hrs",
+        "13 hrs",
+        "15 hrs"
+      ],
+      "as": [
+        "14 ঘণ্টা",
+        "12 ঘণ্টা",
+        "13 ঘণ্টা",
+        "15 ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Time taken for a journey is equal to the total distance travelled divided by the average speed. Given that the total distance is 1050 km and the train's average speed is 75 km/hr, the time required is 1050 / 75 = 14 hours.",
+      "as": "আমি জানো যে কোনো যাত্ৰাৰ বাবে লগা মুঠ সময় = মুঠ দূৰত্ব / গড় বেগ। ইয়াত মুঠ দূৰত্ব 1050 কিমি আৰু ৰেলগাড়ীখনৰ গড় বেগ 75 কিমি/ঘণ্টা হোৱাত, এই দূৰত্বটো অতিক্ৰম কৰিবলৈ লগা সময় = 1050 / 75 = 14 ঘণ্টা।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002713",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Between 8:52 a.m. and 11:34 a.m., a train travels 101 1/4 miles. What is the average speed of the train?",
+      "as": "পুৱা 8:52 আৰু পুৱা 11:34-ৰ মাজত এখন ৰেলগাড়ীয়ে 101 1/4 মাইল যাত্ৰা কৰে। ৰেলগাড়ীখনৰ গড় বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "70 1/2 mph",
+        "50 mph",
+        "37 1/2 mph",
+        "40 1/2 mph"
+      ],
+      "as": [
+        "70 1/2 মাইল/ঘণ্টা",
+        "50 মাইল/ঘণ্টা",
+        "37 1/2 মাইল/ঘণ্টা",
+        "40 1/2 মাইল/ঘণ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The time duration from 8:52 a.m. to 11:34 a.m. is 2 hours 42 minutes = 2 + 42/60 = 2 7/10 = 27/10 hours. Distance = 101.25 miles. Average speed = 101.25 / (27/10) = 1012.5 / 27 = 37.5 = 37 1/2 miles per hour.",
+      "as": "পুৱা 8:52-ৰ পৰা 11:34-লৈ মুঠ সময় = 2 ঘণ্টা 42 মিনিট = 2 + 42/60 = 27/10 ঘণ্টা। দূৰত্ব = 101.25 মাইল। গতিকে গড় বেগ = 101.25 / (27/10) = 1012.5 / 27 = 37.5 = 37 1/2 মাইল প্ৰতি ঘণ্টা।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002714",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Train A running at 54 km/hr crosses a 298 m long platform in 30 seconds. Train B running at 72 km/hr crosses Train A moving in the same direction in 66 seconds. The length of Train B is approximately what percent more than the length of Train A?",
+      "as": "54 কিমি/ঘণ্টা বেগত চলা ৰেলগাড়ী A-এ 298 মিটাৰ দীঘল প্লেটফৰ্ম এখন 30 ছেকেণ্ডত পাৰ হয়। 72 কিমি/ঘণ্টা বেগত চলা ৰেলগাড়ী B-এ একে দিশত চলা ৰেলগাড়ী A-ক 66 ছেকেণ্ডত পাৰ হয়। ৰেলগাড়ী B-ৰ দৈৰ্ঘ্য A-তকৈ প্ৰায় কিমান শতাংশ বেছি?"
+    },
+    "options": {
+      "en": [
+        "28",
+        "11",
+        "17",
+        "7"
+      ],
+      "as": [
+        "28",
+        "11",
+        "17",
+        "7"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Speed of A = 54 × (5/18) = 15 m/s, so (length_A + 298)/30 = 15 gives length_A = 450 − 298 = 152 m. Speed of B = 72 × (5/18) = 20 m/s, so relative speed = 20 − 15 = 5 m/s. Crossing in 66 s gives 152 + length_B = 330, so length_B = 178 m. Percentage more = ((178 − 152) / 152) × 100 ≈ 17%.",
+      "as": "A-ৰ বেগ = 15 মি./ছে., গতিকে A-ৰ দৈৰ্ঘ্য = 15 × 30 − 298 = 152 মিটাৰ। B-ৰ বেগ = 20 মি./ছে., অৰ্থাৎ আপেক্ষিক বেগ = 5 মি./ছে.। 66 ছেকেণ্ডত B-ৰ দৈৰ্ঘ্য = 330 − 152 = 178 মিটাৰ। শতকৰা বৃদ্ধি = ((178 − 152) / 152) × 100 ≈ 17%।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002715",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train crosses a platform twice its own length in 45 seconds at 72 km/hr. In how much time (in seconds) will this train cross another 400 m long train moving in the opposite direction at 54 km/hr (after meeting)?",
+      "as": "এখন ৰেলগাড়ীয়ে নিজৰ দৈৰ্ঘ্যৰ দুগুণ দীঘল প্লেটফৰ্ম এখন 72 কিমি/ঘণ্টা বেগত 45 ছেকেণ্ডত পাৰ হয়। এই ৰেলগাড়ীখনে বিপৰীত দিশত 54 কিমি/ঘণ্টা বেগত অহা 400 মিটাৰ দীঘল আন এখন ৰেলগাড়ীক কিমান সময়ত (ছেকেণ্ডত) পাৰ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "12",
+        "20",
+        "15"
+      ],
+      "as": [
+        "10",
+        "12",
+        "20",
+        "15"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Speed of the first train = 72 × (5/18) = 20 m/s. Let its length be x m, so platform length is 2x m. Then (x + 2x)/20 = 45, giving 3x = 900 and x = 300 m. Speed of the second train = 54 × (5/18) = 15 m/s. Relative speed = 20 + 15 = 35 m/s, so crossing time = (400 + 300) / 35 = 20 seconds.",
+      "as": "প্ৰথম ৰেলৰ বেগ = 72 × (5/18) = 20 মি./ছে.। ধৰা হ'ল ৰেলৰ দৈৰ্ঘ্য x, গতিকে প্লেটফৰ্ম = 2x। 3x/20 = 45-ৰ পৰা x = 300 মিটাৰ। দ্বিতীয় ৰেলৰ বেগ = 15 মি./ছে., গতিকে আপেক্ষিক বেগ = 20 + 15 = 35 মি./ছে.। সেয়েহে পাৰ হ'বলৈ লগা সময় = (400 + 300) / 35 = 20 ছেকেণ্ড।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002716",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two stations A and B are 677 km apart. A train starts from station A at 2:00 p.m. towards station B at 59 km/hr. Another train starts from station B at 3:30 p.m. towards station A at 48 km/hr. At what distance (in km) from station B will the two trains meet each other?",
+      "as": "দুটা ষ্টেচন A আৰু B ইটো সিটোৰ পৰা 677 কিমি আঁতৰত। এখন ৰেল ষ্টেচন A-ৰ পৰা আবেলি 2 বজাত B-ৰ ফালে 59 কিমি/ঘণ্টা বেগত যাত্ৰা কৰে। আন এখন ৰেল ষ্টেচন B-ৰ পৰা আবেলি 3:30 বজাত A-ৰ ফালে 48 কিমি/ঘণ্টা বেগত যাত্ৰা কৰে। ষ্টেচন B-ৰ পৰা কিমান দূৰত্বত (কিমিত) দুয়োখন ৰেল লগ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "264",
+        "256",
+        "272",
+        "286"
+      ],
+      "as": [
+        "264",
+        "256",
+        "272",
+        "286"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let them meet t hours after 3:30 p.m., so the train from A travels for (t + 1.5) hours. Equating total distance: 59(t + 1.5) + 48t = 677, which gives 107t + 88.5 = 677, so 107t = 588.5 and t = 5.5 hours. Thus, distance from station B = 5.5 × 48 = 264 km.",
+      "as": "ধৰা হ'ল 3:30 বজাৰ t ঘণ্টা পিছত দুয়ো লগ হয়। তেন্তে 59(t + 3/2) + 48t = 677, অৰ্থাৎ 107t = 677 − 177/2 = 1177/2, গতিকে t = 5.5 ঘণ্টা। সেয়েহে ষ্টেচন B-ৰ পৰা দূৰত্ব = 5.5 × 48 = 264 কিমি।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002717",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Train A takes 80 seconds to cross a platform at a speed of 54 km/hr. Train B takes 48 seconds to cross the same platform at a speed of 72 km/hr. If the length of Train B is half the length of Train A, what is the length of Train A (in metres)?",
+      "as": "ৰেলগাড়ী A-এ 54 কিমি/ঘণ্টা বেগত এখন প্লেটফৰ্ম পাৰ হ'বলৈ 80 ছেকেণ্ড সময় লয়। ৰেলগাড়ী B-এ 72 কিমি/ঘণ্টা বেগত সেই একেখন প্লেটফৰ্ম পাৰ হ'বলৈ 48 ছেকেণ্ড সময় লয়। যদি B-ৰ দৈৰ্ঘ্য A-ৰ দৈৰ্ঘ্যৰ আধা হয়, তেন্তে ৰেলগাড়ী A-ৰ দৈৰ্ঘ্য (মিটাৰত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "480",
+        "540",
+        "420",
+        "360"
+      ],
+      "as": [
+        "480",
+        "540",
+        "420",
+        "360"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Speed of A = 15 m/s and speed of B = 20 m/s. Let platform length be x m and Train B's length be y m, so Train A's length is 2y m. Then 2y + x = 15 × 80 = 1200 and y + x = 20 × 48 = 960. Subtracting gives y = 240 m, so Train A's length = 2 × 240 = 480 m.",
+      "as": "A-ৰ বেগ = 15 মি./ছে. আৰু B-ৰ বেগ = 20 মি./ছে.। ধৰা হ'ল প্লেটফৰ্ম = x, B = y আৰু A = 2y মিটাৰ। তেন্তে 2y + x = 15 × 80 = 1200 আৰু y + x = 20 × 48 = 960। বিয়োগ কৰিলে y = 240, গতিকে ৰেলগাড়ী A-ৰ দৈৰ্ঘ্য = 2 × 240 = 480 মিটাৰ।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002718",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How much time will a 200 m long train running at a speed of 25 m/s take to cross a person moving in the same direction at a speed of 5 m/s?",
+      "as": "25 মিটাৰ/ছেকেণ্ড বেগত চলা 200 মিটাৰ দীঘল ৰেলগাড়ী এখনে একে দিশত 5 মিটাৰ/ছেকেণ্ড বেগত গতি কৰা এজন ব্যক্তিক পাৰ হ'বলৈ কিমান সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "18 seconds",
+        "8 seconds",
+        "10 seconds",
+        "12 seconds"
+      ],
+      "as": [
+        "18 ছেকেণ্ড",
+        "8 ছেকেণ্ড",
+        "10 ছেকেণ্ড",
+        "12 ছেকেণ্ড"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since the train and the person are moving in the same direction, the relative speed is 25 − 5 = 20 m/s. To cross the person, the train must cover its own length of 200 metres. Thus, the time required is 200 / 20 = 10 seconds.",
+      "as": "যিহেতু ৰেলগাড়ী আৰু ব্যক্তিজন একে দিশত গতি কৰি আছে, সেয়েহে আপেক্ষিক বেগ = 25 − 5 = 20 মিটাৰ/ছেকেণ্ড। ব্যক্তিক পাৰ হ'বলৈ ৰেলগাড়ীখনে নিজৰ দৈৰ্ঘ্য 200 মিটাৰ অতিক্ৰম কৰিব লাগিব, গতিকে সময় = 200 / 20 = 10 ছেকেণ্ড।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002719",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train travels a distance of 63 km at a certain average speed and then travels a distance of 72 km at an average speed of 6 km/hr more than its original speed. If it takes 3 hours to complete the total journey, what is the original speed (in km/hr) of the train?",
+      "as": "এখন ৰেলগাড়ীয়ে কোনো নিৰ্দিষ্ট গড় বেগেৰে 63 কিমি দূৰত্ব চলে আৰু তাৰ পিছত নিজৰ প্ৰাৰম্ভিক বেগতকৈ 6 কিমি/ঘণ্টা অধিক গড় বেগেৰে 72 কিমি দূৰত্ব অতিক্ৰম কৰে। যদি সম্পূৰ্ণ যাত্ৰা কৰিবলৈ 3 ঘণ্টা লাগে, তেন্তে ৰেলগাড়ীখনৰ প্ৰাৰম্ভিক বেগ (কিমি/ঘণ্টাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "24",
+        "33",
+        "42",
+        "66"
+      ],
+      "as": [
+        "24",
+        "33",
+        "42",
+        "66"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the original speed be x km/hr. Then 63/x + 72/(x + 6) = 3, which simplifies to 21/x + 24/(x + 6) = 1. Multiplying by x(x + 6) gives x² − 39x − 126 = 0, or (x − 42)(x + 3) = 0. Since speed is positive, x = 42 km/hr.",
+      "as": "ধৰা হ'ল প্ৰাৰম্ভিক বেগ x কিমি/ঘণ্টা। প্ৰশ্ন অনুসৰি 63/x + 72/(x + 6) = 3। সৰল কৰিলে x² − 39x − 126 = 0 পোৱা যায়, অৰ্থাৎ (x − 42)(x + 3) = 0। যিহেতু বেগ ধনাত্মক, গতিকে প্ৰাৰম্ভিক বেগ x = 42 কিমি/ঘণ্টা।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002720",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A daily train is to be started between station A and station B, departing from each station at 6 a.m., and the journey is to be completed in 42 hours. How many trains must be put into service so that the daily service continues?",
+      "as": "ষ্টেচন A আৰু ষ্টেচন B-ৰ মাজত প্ৰতিটো ষ্টেচনৰ পৰা পুৱা 6 বজাত এখন দৈনিক ৰেলগাড়ী আৰম্ভ কৰিব লাগে আৰু এই যাত্ৰা 42 ঘণ্টাত সম্পূৰ্ণ হ'ব লাগে। প্ৰতিদিনে সেৱা চলাই ৰাখিবলৈ কিমানখন ৰেলগাড়ী চলাব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "4",
+        "7"
+      ],
+      "as": [
+        "2",
+        "3",
+        "4",
+        "7"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "On Day 1 at 6 a.m., Train 1 leaves A and Train 2 leaves B. Because the journey takes 42 hours, neither train has reached its destination by Day 2 at 6 a.m. (only 24 hours have passed). Therefore, 2 additional trains are needed at Day 2 6 a.m., making 4 trains in total.",
+      "as": "প্ৰথম দিনা পুৱা 6 বজাত A আৰু B-ৰ পৰা 2 খন ৰেল ওলায়। যাত্ৰাটোত 42 ঘণ্টা লগাৰ বাবে দ্বিতীয় দিনা পুৱা 6 বজালৈ (24 ঘণ্টাত) সেই দুখন গন্তব্যস্থানত নাপায়। গতিকে দ্বিতীয় দিনা 2 খন নতুন ৰেলৰ প্ৰয়োজন হ'ব, অৰ্থাৎ মুঠ 4 খন ৰেল লাগিব।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002721",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A goods train leaves Delhi for Mumbai at an average speed of 40 km/hr. Two hours later, an express train leaves Delhi for Mumbai on a parallel track at an average speed of 60 km/hr. At what distance from Delhi will the express train meet the goods train?",
+      "as": "এখন মালগাড়ী দিল্লীৰ পৰা মুম্বাইলৈ 40 কিমি/ঘণ্টা গড় বেগেৰে ৰাওনা হয়। তাৰ দুঘণ্টা পিছত এখন এক্সপ্ৰেছ গাড়ী দিল্লীৰ পৰা মুম্বাইলৈ সমান্তৰাল পথত 60 কিমি/ঘণ্টা গড় বেগেৰে ৰাওনা হয়। দিল্লীৰ পৰা কিমান দূৰত্বত এক্সপ্ৰেছ গাড়ীখনে মালগাড়ীখনক লগ পাব?"
+    },
+    "options": {
+      "en": [
+        "480 km",
+        "260 km",
+        "240 km",
+        "120 km"
+      ],
+      "as": [
+        "480 কিমি",
+        "260 কিমি",
+        "240 কিমি",
+        "120 কিমি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In 2 hours, the goods train covers 2 × 40 = 80 km. When the express train starts, the relative speed in the same direction is 60 − 40 = 20 km/hr. Thus, the express train catches the goods train in 80 / 20 = 4 hours, at a distance of 4 × 60 = 240 km from Delhi.",
+      "as": "2 ঘণ্টাত মালগাড়ীয়ে 2 × 40 = 80 কিমি দূৰত্ব অতিক্ৰম কৰে। এক্সপ্ৰেছ গাড়ীৰ আপেক্ষিক বেগ = 60 − 40 = 20 কিমি/ঘণ্টা। গতিকে মালগাড়ীক লগ পাবলৈ সময় লাগিব = 80 / 20 = 4 ঘণ্টা, অৰ্থাৎ দিল্লীৰ পৰা দূৰত্ব = 4 × 60 = 240 কিমি।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002722",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A 200 m long train is running at a speed of 40 km/hr. In how many seconds will this train pass a person standing near the railway line?",
+      "as": "200 মিটাৰ দীঘল এখন ৰেলগাড়ী 40 কিমি/ঘণ্টা বেগত চলি আছে। ৰেলপথৰ কাষত থিয় হৈ থকা এজন ব্যক্তিক এই ৰেলগাড়ীখনে কিমান ছেকেণ্ডত পাৰ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "15",
+        "16",
+        "18"
+      ],
+      "as": [
+        "12",
+        "15",
+        "16",
+        "18"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Convert the train's speed from km/hr to m/s: 40 × (5 / 18) = 100 / 9 m/s. To pass a standing person, the train covers its own length of 200 metres. Thus, the required time is 200 / (100 / 9) = 2 × 9 = 18 seconds.",
+      "as": "ৰেলগাড়ীখনৰ বেগ মিটাৰ/ছেকেণ্ডত = 40 × (5 / 18) = 100 / 9 মি./ছে.। থিয় হৈ থকা ব্যক্তিক পাৰ হ'বলৈ ৰেলগাড়ীখনে নিজৰ দৈৰ্ঘ্য 200 মিটাৰ অতিক্ৰম কৰিব লাগিব। গতিকে লগা সময় = 200 / (100 / 9) = 2 × 9 = 18 ছেকেণ্ড।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002723",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Trains",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The speed of a train is 70 km/hr more than that of a moving car. The car starts moving rapidly and begins moving at a speed 10% more than its earlier speed. Both travel for 3 hours and the train covers a total distance of 750 km. How much distance does the car cover?",
+      "as": "এখন ৰেলৰ বেগ চলি থকা এখন গাড়ীৰ বেগতকৈ 70 কিমি/ঘণ্টা বেছি। গাড়ীখনে নিজৰ আগৰ বেগতকৈ 10% বেছি বেগেৰে চলিবলৈ আৰম্ভ কৰে। দুয়োটাই 3 ঘণ্টা যাত্ৰা কৰে আৰু ৰেলখনে মুঠ 750 কিমি দূৰত্ব অতিক্ৰম কৰে। গাড়ীখনে কিমান দূৰত্ব অতিক্ৰম কৰে?"
+    },
+    "options": {
+      "en": [
+        "540 km",
+        "594 km",
+        "680 km",
+        "700 km"
+      ],
+      "as": [
+        "540 কিমি",
+        "594 কিমি",
+        "680 কিমি",
+        "700 কিমি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The train covers 750 km in 3 hours, so its speed is 750 / 3 = 250 km/hr. Hence, the car's initial speed was 250 − 70 = 180 km/hr. After a 10% increase, the car's speed becomes 180 + 18 = 198 km/hr. In 3 hours, the car covers 198 × 3 = 594 km.",
+      "as": "ৰেলৰ বেগ = 750 / 3 = 250 কিমি/ঘণ্টা, গতিকে গাড়ীৰ প্ৰাৰম্ভিক বেগ = 250 − 70 = 180 কিমি/ঘণ্টা। 10% বৃদ্ধিৰ পিছত গাড়ীৰ নতুন বেগ = 180 + 18 = 198 কিমি/ঘণ্টা। সেয়েহে 3 ঘণ্টাত গাড়ীখনে অতিক্ৰম কৰা দূৰত্ব = 198 × 3 = 594 কিমি।"
+    },
+    "source": "Trains (trains_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

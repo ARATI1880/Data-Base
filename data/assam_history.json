@@ -110115,6 +110115,1982 @@
     "verified": true
   },
   {
+    "id": "MATH-002808",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of 5x + 3y + 4z and 7x + 2y + 6z?",
+      "as": "5x + 3y + 4z আৰু 7x + 2y + 6z-ৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "12x + 5y + 2z",
+        "12x + 5y + 10z",
+        "12x + 5y − 10z",
+        "12x + 5y + 24z"
+      ],
+      "as": [
+        "12x + 5y + 2z",
+        "12x + 5y + 10z",
+        "12x + 5y − 10z",
+        "12x + 5y + 24z"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "To add the two algebraic expressions, combine the coefficients of like terms (x with x, y with y, and z with z): (5x + 7x) + (3y + 2y) + (4z + 6z). Adding each group gives 12x + 5y + 10z.",
+      "as": "দুটা বীজগণিতীয় ৰাশি যোগ কৰিবলৈ সদৃশ পদসমূহ (x-ৰ সৈতে x, y-ৰ সৈতে y আৰু z-ৰ সৈতে z) একেলগে যোগ কৰিব লাগিব: (5x + 7x) + (3y + 2y) + (4z + 6z) = 12x + 5y + 10z।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002809",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of 7x + 4y − 5z and 2x − 3y + 7z?",
+      "as": "7x + 4y − 5z আৰু 2x − 3y + 7z-ৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "9x + 7y + 2z",
+        "9x − y + 2z",
+        "9x + y + 2z",
+        "9x + y + 12z"
+      ],
+      "as": [
+        "9x + 7y + 2z",
+        "9x − y + 2z",
+        "9x + y + 2z",
+        "9x + y + 12z"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Group the like terms from both algebraic expressions: (7x + 2x) + (4y − 3y) + (−5z + 7z). Simplifying each group gives 7 + 2 = 9 for x, 4 − 3 = 1 for y, and −5 + 7 = 2 for z, resulting in 9x + y + 2z.",
+      "as": "দুয়োটা বীজগণিতীয় ৰাশিৰ সদৃশ পদসমূহ একেলগে সজাই যোগ কৰিলে: (7x + 2x) + (4y − 3y) + (−5z + 7z)। প্ৰতিটো গোট সৰল কৰিলে 9x + 1y + 2z অৰ্থাৎ 9x + y + 2z পোৱা যায়।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002810",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the sum of 8x − 4y and −3x + 7y?",
+      "as": "8x − 4y আৰু −3x + 7y-ৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5x + 3y",
+        "5x − 3y",
+        "5x + 11y",
+        "11x + 3y"
+      ],
+      "as": [
+        "5x + 3y",
+        "5x − 3y",
+        "5x + 11y",
+        "11x + 3y"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "To find the sum of 8x − 4y and −3x + 7y, combine the like terms: (8x − 3x) + (−4y + 7y). Subtracting 3 from 8 gives 5x, and adding 7 to −4 gives +3y. Thus, the sum is 5x + 3y.",
+      "as": "8x − 4y আৰু −3x + 7y যোগ কৰিবলৈ সদৃশ পদসমূহ একেলগে ল'ব লাগিব: (8x − 3x) + (−4y + 7y)। ইয়াত 8 − 3 = 5 আৰু −4 + 7 = +3 পোৱা যায়, গতিকে যোগফল হ'ব 5x + 3y।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002811",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (7x + 5y) − (3x + 2y)?",
+      "as": "(7x + 5y) − (3x + 2y)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "4x + 7y",
+        "4x + 3y",
+        "4x − 3y",
+        "10x + 3y"
+      ],
+      "as": [
+        "4x + 7y",
+        "4x + 3y",
+        "4x − 3y",
+        "10x + 3y"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First, distribute the minus sign across the second bracket: 7x + 5y − 3x − 2y. Next, combine the like terms: (7x − 3x) + (5y − 2y). Subtracting the coefficients gives 4x + 3y as the final simplified value.",
+      "as": "প্ৰথমে দ্বিতীয় বন্ধনীৰ আগত থকা বিয়োগ চিহ্নটো ভিতৰলৈ নিলে 7x + 5y − 3x − 2y পোৱা যায়। এতিয়া সদৃশ পদসমূহ একেলগে ল'লে (7x − 3x) + (5y − 2y) = 4x + 3y পোৱা যায়।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002812",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (8x − 4y) − (3x + 2y)?",
+      "as": "(8x − 4y) − (3x + 2y)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "5x − 2y",
+        "5x + 6y",
+        "5x − 6y",
+        "11x − 6y"
+      ],
+      "as": [
+        "5x − 2y",
+        "5x + 6y",
+        "5x − 6y",
+        "11x − 6y"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Remove the parentheses by changing the signs of the terms inside the second bracket: 8x − 4y − 3x − 2y. Grouping like terms gives (8x − 3x) + (−4y − 2y). Simplifying both parts gives 5x − 6y.",
+      "as": "প্ৰথমে দ্বিতীয় বন্ধনীটো খুলি চিহ্নবোৰ সলনি কৰিলে 8x − 4y − 3x − 2y পোৱা যায়। এতিয়া x আৰু y-ৰ সদৃশ পদসমূহ একেলগে গোটাই সৰল কৰি ল'লে (8x − 3x) + (−4y − 2y) = 5x − 6y চূড়ান্ত উত্তৰ হিচাপে পোৱা যায়।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002813",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (9x + 4y + 5z) − (3x + 6y − 4z)?",
+      "as": "(9x + 4y + 5z) − (3x + 6y − 4z)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "6x − 2y + z",
+        "6x + 10y + 9z",
+        "6x − 2y − 9z",
+        "6x − 2y + 9z"
+      ],
+      "as": [
+        "6x − 2y + z",
+        "6x + 10y + 9z",
+        "6x − 2y − 9z",
+        "6x − 2y + 9z"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Distribute the negative sign to every term inside the second bracket: 9x + 4y + 5z − 3x − 6y + 4z. Combine the like terms: (9x − 3x) + (4y − 6y) + (5z + 4z). This simplifies directly to 6x − 2y + 9z.",
+      "as": "দ্বিতীয় বন্ধনীৰ আগৰ বিয়োগ চিহ্নটোৰে ভিতৰৰ প্ৰতিটো পদ পূৰণ কৰিলে 9x + 4y + 5z − 3x − 6y + 4z হয়। সদৃশ পদবোৰ সৰল কৰিলে (9 − 3)x + (4 − 6)y + (5 + 4)z = 6x − 2y + 9z।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002814",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (12x + 18y − 10z) − (7x − 10y + 9z)?",
+      "as": "(12x + 18y − 10z) − (7x − 10y + 9z)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5x + 28y − z",
+        "5x + 8y − 19z",
+        "5x + 28y − 19z",
+        "5x − 28y − 19z"
+      ],
+      "as": [
+        "5x + 28y − z",
+        "5x + 8y − 19z",
+        "5x + 28y − 19z",
+        "5x − 28y − 19z"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Opening the brackets by reversing the signs of the second expression gives 12x + 18y − 10z − 7x + 10y − 9z. Combining like terms gives (12x − 7x) + (18y + 10y) + (−10z − 9z), which equals 5x + 28y − 19z.",
+      "as": "দ্বিতীয় ৰাশিটোৰ চিহ্নবোৰ সলনি কৰি লিখিলে 12x + 18y − 10z − 7x + 10y − 9z পোৱা যায়। সদৃশ পদবোৰ যোগ-বিয়োগ কৰিলে (12 − 7)x + (18 + 10)y + (−10 − 9)z = 5x + 28y − 19z।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002815",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (16x − 14y − 11z) − (−5x + 4y − 3z)?",
+      "as": "(16x − 14y − 11z) − (−5x + 4y − 3z)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "11x − 18y − 8z",
+        "21x − 10y − 8z",
+        "21x − 18y − 14z",
+        "21x − 18y − 8z"
+      ],
+      "as": [
+        "11x − 18y − 8z",
+        "21x − 10y − 8z",
+        "21x − 18y − 14z",
+        "21x − 18y − 8z"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Reversing the signs of the second expression on subtraction gives 16x − 14y − 11z + 5x − 4y + 3z. Grouping like terms: (16x + 5x) + (−14y − 4y) + (−11z + 3z), which simplifies to 21x − 18y − 8z.",
+      "as": "বিয়োগ কৰিবলৈ দ্বিতীয় ৰাশিৰ চিহ্নবোৰ সলনি কৰিলে 16x − 14y − 11z + 5x − 4y + 3z পোৱা যায়। সদৃশ পদসমূহ একেলগে সৰল কৰিলে (16 + 5)x + (−14 − 4)y + (−11 + 3)z = 21x − 18y − 8z।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002816",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (5x + 3y) × (4x + 2y)?",
+      "as": "(5x + 3y) × (4x + 2y)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "20x² + 6y² + 22xy",
+        "20x² + 6y² + 10xy",
+        "20x² − 6y² + 22xy",
+        "20x² + 6y² + 12xy"
+      ],
+      "as": [
+        "20x² + 6y² + 22xy",
+        "20x² + 6y² + 10xy",
+        "20x² − 6y² + 22xy",
+        "20x² + 6y² + 12xy"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Multiply each term of the first binomial by the second binomial: 5x(4x + 2y) + 3y(4x + 2y) = 20x² + 10xy + 12xy + 6y². Combining the middle like terms (10xy + 12xy = 22xy) gives 20x² + 22xy + 6y² (or 20x² + 6y² + 22xy).",
+      "as": "প্ৰথম দ্বিপদৰ প্ৰতিটো পদেৰে দ্বিতীয় দ্বিপদটোক পূৰণ কৰিলে: 5x(4x + 2y) + 3y(4x + 2y) = 20x² + 10xy + 12xy + 6y²। মাজৰ সদৃশ পদ দুটা যোগ কৰিলে 20x² + 22xy + 6y² বা 20x² + 6y² + 22xy পোৱা যায়।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002817",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (7x − 3y) × (5x + 4y)?",
+      "as": "(7x − 3y) × (5x + 4y)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "35x² − 12y² − 13xy",
+        "35x² − 12y² + 43xy",
+        "35x² + 12y² + 13xy",
+        "35x² − 12y² + 13xy"
+      ],
+      "as": [
+        "35x² − 12y² − 13xy",
+        "35x² − 12y² + 43xy",
+        "35x² + 12y² + 13xy",
+        "35x² − 12y² + 13xy"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Expand the product using the distributive property: 7x(5x + 4y) − 3y(5x + 4y) = 35x² + 28xy − 15xy − 12y². Combining the like terms (+28xy − 15xy = +13xy) gives 35x² + 13xy − 12y² (or 35x² − 12y² + 13xy).",
+      "as": "পূৰণফল উলিয়াবলৈ প্ৰতিটো পদ বিস্তাৰ কৰিলে: 7x(5x + 4y) − 3y(5x + 4y) = 35x² + 28xy − 15xy − 12y²। সদৃশ পদ 28xy − 15xy = 13xy সৰল কৰিলে 35x² − 12y² + 13xy পোৱা যায়।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002818",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (16x + 12y) × (15x − 8y)?",
+      "as": "(16x + 12y) × (15x − 8y)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "240x² − 96y² − 52xy",
+        "240x² − 96y² + 52xy",
+        "240x² − 96y² + 308xy",
+        "240x² + 96y² + 52xy"
+      ],
+      "as": [
+        "240x² − 96y² − 52xy",
+        "240x² − 96y² + 52xy",
+        "240x² − 96y² + 308xy",
+        "240x² + 96y² + 52xy"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Multiply term by term: 16x(15x − 8y) + 12y(15x − 8y) = 240x² − 128xy + 180xy − 96y². Combining the xy terms (180xy − 128xy = +52xy) gives the final expression 240x² + 52xy − 96y² (or 240x² − 96y² + 52xy).",
+      "as": "পদে পদে পূৰণ কৰিলে: 16x(15x − 8y) + 12y(15x − 8y) = 240x² − 128xy + 180xy − 96y²। মাজৰ xy পদ দুটা সৰল কৰিলে 180xy − 128xy = 52xy, গতিকে উত্তৰ হ'ব 240x² − 96y² + 52xy।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002819",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (10x − 12y) × (5x − 6y)?",
+      "as": "(10x − 12y) × (5x − 6y)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "50x² + 72y² − 60xy",
+        "50x² + 72y² + 120xy",
+        "50x² + 72y² − 120xy",
+        "50x² − 72y² − 120xy"
+      ],
+      "as": [
+        "50x² + 72y² − 60xy",
+        "50x² + 72y² + 120xy",
+        "50x² + 72y² − 120xy",
+        "50x² − 72y² − 120xy"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Expand the product using the distributive law: 10x(5x − 6y) − 12y(5x − 6y) = 50x² − 60xy − 60xy + 72y². Combining the two −60xy terms gives −120xy, so the result is 50x² − 120xy + 72y² (or 50x² + 72y² − 120xy).",
+      "as": "বিস্তাৰ কৰি পূৰণ কৰিলে: 10x(5x − 6y) − 12y(5x − 6y) = 50x² − 60xy − 60xy + 72y²। ইয়াত দুটা −60xy পদ যোগ কৰিলে −120xy হয়, গতিকে নিৰ্ণেয় মান হ'ব 50x² + 72y² − 120xy।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002820",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (8x + 3y + 2z) × (7x + 4y + 5z)?",
+      "as": "(8x + 3y + 2z) × (7x + 4y + 5z)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "56x² + 12y² + 10z² + 53xy + 54xz + 23yz",
+        "56x² + 12y² + 10z² + 53xy + 40xz + 23yz",
+        "56x² + 12y² + 10z² + 35xy + 54xz + 23yz",
+        "56x² + 12y² + 10z² + 53xy + 54xz + 15yz"
+      ],
+      "as": [
+        "56x² + 12y² + 10z² + 53xy + 54xz + 23yz",
+        "56x² + 12y² + 10z² + 53xy + 40xz + 23yz",
+        "56x² + 12y² + 10z² + 35xy + 54xz + 23yz",
+        "56x² + 12y² + 10z² + 53xy + 54xz + 15yz"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "To find the product, multiply each term of the first trinomial by every term of the second trinomial: 8x(7x+4y+5z) = 56x²+32xy+40xz; 3y(7x+4y+5z) = 21xy+12y²+15yz; and 2z(7x+4y+5z) = 14xz+8yz+10z². Finally, combining all like terms gives 56x² + 12y² + 10z² + 53xy + 54xz + 23yz.",
+      "as": "প্ৰথম ৰাশিৰ প্ৰতিটো পদেৰে দ্বিতীয় ৰাশিক পূৰণ কৰিলে: 56x² + 32xy + 40xz + 21xy + 12y² + 15yz + 14xz + 8yz + 10z²। সদৃশ পদসমূহ যোগ কৰিলে 56x² + 12y² + 10z² + 53xy + 54xz + 23yz পোৱা যায়।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002821",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (2x + 3y + 4z) × (5x − 4y − 3z)?",
+      "as": "(2x + 3y + 4z) × (5x − 4y − 3z)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "10x² − 12y² − 12z² + 7xy + 14xz − 25yz",
+        "10x² − 12y² − 12z² − 7xy + 14xz − 25yz",
+        "10x² − 12y² − 12z² + 7xy − 14xz − 25yz",
+        "10x² − 12y² − 12z² + 7xy + 14xz + 25yz"
+      ],
+      "as": [
+        "10x² − 12y² − 12z² + 7xy + 14xz − 25yz",
+        "10x² − 12y² − 12z² − 7xy + 14xz − 25yz",
+        "10x² − 12y² − 12z² + 7xy − 14xz − 25yz",
+        "10x² − 12y² − 12z² + 7xy + 14xz + 25yz"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "To expand the product of these two trinomials, multiply term by term carefully: 2x(5x−4y−3z) = 10x²−8xy−6xz; 3y(5x−4y−3z) = 15xy−12y²−9yz; and 4z(5x−4y−3z) = 20xz−16yz−12z². Grouping and combining all like terms yields the simplified result 10x² − 12y² − 12z² + 7xy + 14xz − 25yz.",
+      "as": "প্ৰতিটো পদেৰে পূৰণ কৰিলে: 10x² − 8xy − 6xz + 15xy − 12y² − 9yz + 20xz − 16yz − 12z²। সদৃশ পদসমূহ যোগ-বিয়োগ কৰি সৰল কৰিলে 10x² − 12y² − 12z² + 7xy + 14xz − 25yz পোৱা যায়।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002822",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 2x² + 3x + 1 is divided by (x + 2), what will be the remainder and quotient?",
+      "as": "যদি 2x² + 3x + 1-ক (x + 2)-এৰে হৰণ কৰা হয়, তেন্তে ভাগশেষ আৰু ভাগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "Quotient = 2x + 1, Remainder = 3",
+        "Quotient = 2x − 1, Remainder = 3",
+        "Quotient = 2x − 1, Remainder = −3",
+        "Quotient = 2x + 7, Remainder = 1"
+      ],
+      "as": [
+        "ভাগফল = 2x + 1, ভাগশেষ = 3",
+        "ভাগফল = 2x − 1, ভাগশেষ = 3",
+        "ভাগফল = 2x − 1, ভাগশেষ = −3",
+        "ভাগফল = 2x + 7, ভাগশেষ = 1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Dividing 2x² + 3x + 1 by (x + 2): first term is 2x, giving 2x(x + 2) = 2x² + 4x. Subtracting leaves −x + 1. Next term is −1, giving −1(x + 2) = −x − 2. Subtracting leaves remainder 1 − (−2) = 3. Thus, quotient = 2x − 1 and remainder = 3.",
+      "as": "2x² + 3x + 1-ক (x + 2)-এৰে হৰণ কৰিলে প্ৰথমতে 2x-এৰে পূৰণ কৰিলে 2x² + 4x হয়, বিয়োগ কৰিলে −x + 1 থাকে। তাৰ পিছত −1-এৰে পূৰণ কৰিলে −x − 2 হয়, বিয়োগ কৰিলে ভাগশেষ 3 থাকে। গতিকে ভাগফল = 2x − 1 আৰু ভাগশেষ = 3।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002823",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (8x³ − 6x² − 11x − 231) is divided by (2x − 7), find the quotient and remainder?",
+      "as": "(8x³ − 6x² − 11x − 231)-ক (2x − 7)-এৰে হৰণ কৰিলে ভাগফল আৰু ভাগশেষ নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "Quotient = 4x² − 11x + 33, Remainder = 0",
+        "Quotient = 4x² + 11x − 33, Remainder = 0",
+        "Quotient = 4x² + 11x + 33, Remainder = 7",
+        "Quotient = 4x² + 11x + 33, Remainder = 0"
+      ],
+      "as": [
+        "ভাগফল = 4x² − 11x + 33, ভাগশেষ = 0",
+        "ভাগফল = 4x² + 11x − 33, ভাগশেষ = 0",
+        "ভাগফল = 4x² + 11x + 33, ভাগশেষ = 7",
+        "ভাগফল = 4x² + 11x + 33, ভাগশেষ = 0"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using polynomial long division: 4x²(2x − 7) = 8x³ − 28x², leaving 22x² − 11x. Next, 11x(2x − 7) = 22x² − 77x, leaving 66x − 231. Finally, 33(2x − 7) = 66x − 231, leaving remainder 0. Thus, quotient = 4x² + 11x + 33 and remainder = 0.",
+      "as": "বহুপদ হৰণ পদ্ধতিৰে: প্ৰথমে 4x²-এৰে (2x − 7)-ক পূৰণ কৰিলে 8x³ − 28x², বিয়োগত 22x² − 11x থাকে। তাৰ পিছত +11x-এৰে পূৰণ কৰিলে 66x − 231 থাকে, যিটো +33-এৰে সম্পূৰ্ণকৈ বিভাজ্য হয়। গতিকে ভাগফল = 4x² + 11x + 33 আৰু ভাগশেষ = 0।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002824",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 5x² + 8x + 10 is divided by (x + 3), find the quotient and remainder?",
+      "as": "5x² + 8x + 10-ক (x + 3)-এৰে হৰণ কৰিলে ভাগফল আৰু ভাগশেষ নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "Quotient = 5x + 7, Remainder = 31",
+        "Quotient = 5x − 7, Remainder = −31",
+        "Quotient = 5x − 7, Remainder = 21",
+        "Quotient = 5x − 7, Remainder = 31"
+      ],
+      "as": [
+        "ভাগফল = 5x + 7, ভাগশেষ = 31",
+        "ভাগফল = 5x − 7, ভাগশেষ = −31",
+        "ভাগফল = 5x − 7, ভাগশেষ = 21",
+        "ভাগফল = 5x − 7, ভাগশেষ = 31"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using polynomial long division of 5x² + 8x + 10 by (x + 3): first term is 5x, giving 5x² + 15x, which upon subtraction leaves −7x + 10. Next term is −7, giving −7x − 21, which upon subtraction leaves remainder 10 − (−21) = 31. Thus, quotient = 5x − 7 and remainder = 31.",
+      "as": "5x² + 8x + 10-ক (x + 3)-এৰে হৰণ কৰিলে প্ৰথমে 5x-এৰে পূৰণ কৰিলে 5x² + 15x হয়, বিয়োগ কৰিলে −7x + 10 থাকে। তাৰ পিছত −7-এৰে পূৰণ কৰিলে −7x − 21 হয়, বিয়োগ কৰিলে ভাগশেষ 10 + 21 = 31 থাকে। গতিকে ভাগফল = 5x − 7, ভাগশেষ = 31।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002825",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 4x² + 5x − 8 is divided by (x − 2), find the remainder?",
+      "as": "4x² + 5x − 8-ক (x − 2)-এৰে হৰণ কৰিলে ভাগশেষ নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "26",
+        "−2",
+        "18",
+        "34"
+      ],
+      "as": [
+        "26",
+        "−2",
+        "18",
+        "34"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "By the Remainder Theorem, when a polynomial p(x) is divided by (x − 2), the remainder is p(2). Substituting x = 2 into 4x² + 5x − 8 gives 4(2)² + 5(2) − 8 = 4(4) + 10 − 8 = 16 + 10 − 8 = 18.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি x − 2 = 0 অৰ্থাৎ x = 2 বহুৱালে ভাগশেষ পোৱা যাব। গতিকে 4x² + 5x − 8-ত x = 2 বহুৱালে = 4(2)² + 5(2) − 8 = 16 + 10 − 8 = 18। গতিকে নিৰ্ণেয় ভাগশেষ = 18।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002826",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 6x² + 8x + 10 is divided by (2x + 4), find the quotient and remainder?",
+      "as": "6x² + 8x + 10-ক (2x + 4)-এৰে হৰণ কৰিলে ভাগফল আৰু ভাগশেষ নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "Quotient = 3x + 2, Remainder = 18",
+        "Quotient = 3x − 2, Remainder = −18",
+        "Quotient = 3x − 2, Remainder = 2",
+        "Quotient = 3x − 2, Remainder = 18"
+      ],
+      "as": [
+        "ভাগফল = 3x + 2, ভাগশেষ = 18",
+        "ভাগফল = 3x − 2, ভাগশেষ = −18",
+        "ভাগফল = 3x − 2, ভাগশেষ = 2",
+        "ভাগফল = 3x − 2, ভাগশেষ = 18"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Dividing 6x² + 8x + 10 by (2x + 4): first term is 3x, giving 3x(2x + 4) = 6x² + 12x. Subtracting leaves −4x + 10. Next term is −2, giving −2(2x + 4) = −4x − 8. Subtracting leaves remainder 10 − (−8) = 18. Thus, quotient = 3x − 2 and remainder = 18.",
+      "as": "6x² + 8x + 10-ক (2x + 4)-এৰে হৰণ কৰিলে প্ৰথমে 3x-এৰে পূৰণ কৰিলে 6x² + 12x হয়, বিয়োগ কৰিলে −4x + 10 থাকে। তাৰ পিছত −2-এৰে পূৰণ কৰিলে −4x − 8 হয়, বিয়োগ কৰিলে ভাগশেষ 10 + 8 = 18 থাকে। গতিকে ভাগফল = 3x − 2 আৰু ভাগশেষ = 18।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002827",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 5x² + 4x − 28 is divided by (x − 2), find the remainder?",
+      "as": "5x² + 4x − 28-ক (x − 2)-এৰে হৰণ কৰিলে ভাগশেষ নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "28",
+        "−16",
+        "56"
+      ],
+      "as": [
+        "0",
+        "28",
+        "−16",
+        "56"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "By the Remainder Theorem, setting the divisor x − 2 = 0 gives x = 2. Substituting x = 2 into the polynomial 5x² + 4x − 28 gives 5(2)² + 4(2) − 28 = 5(4) + 8 − 28 = 20 + 8 − 28 = 0. Hence, the remainder is 0.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি ভাজক x − 2 = 0 অৰ্থাৎ x = 2 বহুৱালে ভাগশেষ পোৱা যাব। গতিকে 5x² + 4x − 28-ত x = 2 বহুৱালে = 5(2)² + 4(2) − 28 = 20 + 8 − 28 = 0। সেয়েহে ভাগশেষ = 0।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002828",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What should be added to 2x² + 3 so that it becomes completely divisible by (x + 1)?",
+      "as": "2x² + 3-ত কি যোগ কৰিলে ই (x + 1)-ৰ দ্বাৰা সম্পূৰ্ণকৈ বিভাজ্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "−5",
+        "−2",
+        "2"
+      ],
+      "as": [
+        "5",
+        "−5",
+        "−2",
+        "2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Setting x + 1 = 0 gives x = −1. Substituting x = −1 into 2x² + 3 gives the remainder: 2(−1)² + 3 = 2(1) + 3 = 5. To make the remainder 0 (completely divisible), we must add −5 to the expression.",
+      "as": "x + 1 = 0 অৰ্থাৎ x = −1 বহুৱালে পোৱা ভাগশেষ = 2(−1)² + 3 = 2 + 3 = 5। যিহেতু সম্পূৰ্ণ বিভাজ্য হ'বলৈ ভাগশেষ 0 হ'ব লাগে, গতিকে এই ৰাশিটোত −5 যোগ কৰিলে ই সম্পূৰ্ণৰূপে বিভাজ্য হ'ব।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002829",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What should be added to 3x³ − 2x + 1 so that it becomes completely divisible by (x + 2)?",
+      "as": "3x³ − 2x + 1-ত কি যোগ কৰিলে ই (x + 2)-ৰ দ্বাৰা সম্পূৰ্ণকৈ বিভাজ্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "−19",
+        "5",
+        "19",
+        "−5"
+      ],
+      "as": [
+        "−19",
+        "5",
+        "19",
+        "−5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Setting x + 2 = 0 gives x = −2. Substituting x = −2 into 3x³ − 2x + 1 gives the remainder: 3(−2)³ − 2(−2) + 1 = 3(−8) + 4 + 1 = −24 + 5 = −19. To make the remainder 0, we must add 19.",
+      "as": "x + 2 = 0 অৰ্থাৎ x = −2 বহুৱালে পোৱা ভাগশেষ = 3(−2)³ − 2(−2) + 1 = −24 + 4 + 1 = −19। যিহেতু সম্পূৰ্ণ বিভাজ্য হ'বলৈ ভাগশেষ 0 হ'ব লাগে, সেয়েহে ৰাশিটোত 19 যোগ কৰিলে ই সম্পূৰ্ণ বিভাজ্য হ'ব।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002830",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a polynomial?",
+      "as": "তলৰ কোনটো এটা বহুপদ (Polynomial)?"
+    },
+    "options": {
+      "en": [
+        "x + 1/x",
+        "2x² + √x",
+        "2x + √2",
+        "x^(2/3) + 3"
+      ],
+      "as": [
+        "x + 1/x",
+        "2x² + √x",
+        "2x + √2",
+        "x^(2/3) + 3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A polynomial in one variable must have only non-negative integer powers of the variable. Options (a), (b), and (d) have powers −1, 1/2, and 2/3 respectively, so they are not polynomials. Only 2x + √2 has whole-number exponents (1 and 0), making option (c) a polynomial.",
+      "as": "এটা বহুপদত চলকৰ ঘাত সদায় অ-ঋণাত্মক পূৰ্ণ সংখ্যা (0, 1, 2, ...) হ'ব লাগে। বিকল্প (a), (b) আৰু (d)-ত চলক x-ৰ ঘাত ক্ৰমে −1, 1/2 আৰু 2/3 আছে, যিবোৰ পূৰ্ণ সংখ্যা নহয়। কেৱল 2x + √2-ত x-ৰ ঘাত 1, গতিকে (c) এটা বহুপদ।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002831",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is NOT a polynomial?",
+      "as": "তলৰ কোনটো বহুপদ নহয়?"
+    },
+    "options": {
+      "en": [
+        "x² + 2",
+        "2x² + 3x + 5",
+        "3",
+        "x + 1/x"
+      ],
+      "as": [
+        "x² + 2",
+        "2x² + 3x + 5",
+        "3",
+        "x + 1/x"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In a polynomial, the exponent of every variable term must be a whole number (0, 1, 2, ...). In x + 1/x = x + x⁻¹, the second term has a negative exponent (−1), so it is not a polynomial. Hence, option (d) is correct.",
+      "as": "এটা বহুপদত চলক ৰাশিৰ ঘাত সদায় অ-ঋণাত্মক পূৰ্ণ সংখ্যা হ'ব লাগে। কিন্তু x + 1/x-ত থকা 1/x পদটোক x⁻¹ হিচাপে লিখা হয়, য'ত চলকৰ ঘাত −1 (ঋণাত্মক)। গতিকে x + 1/x বহুপদ নহয়, অৰ্থাৎ বিকল্প (d) সঠিক।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002832",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a constant polynomial?",
+      "as": "তলৰ কোনটো এটা অচৰ (ধ্ৰুৱক) বহুপদ?"
+    },
+    "options": {
+      "en": [
+        "x² + 2",
+        "3",
+        "2x + √x",
+        "x³ − 1"
+      ],
+      "as": [
+        "x² + 2",
+        "3",
+        "2x + √x",
+        "x³ − 1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A constant polynomial is a polynomial that contains only a constant number with no variable terms (or variable raised to power 0), such as 3 = 3x⁰. Among the given choices, only 3 is a constant polynomial, so option (b) is correct.",
+      "as": "যি বহুপদত কোনো চলক নাথাকে বা চলকৰ ঘাত 0 হয়, কেৱল এটা ধ্ৰুৱক সংখ্যা থাকে, তাক অচৰ বহুপদ বোলে (যেনে 3 = 3x⁰)। দিয়া বিকল্পসমূহৰ ভিতৰত কেৱল 3-য়েই এটা অচৰ বহুপদ, গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002833",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a polynomial in one variable?",
+      "as": "তলৰ কোনটো এটা চলকযুক্ত বহুপদ?"
+    },
+    "options": {
+      "en": [
+        "x² + 2x + 1",
+        "2x² + y²",
+        "x² + 2y + 1",
+        "x² + 2√y"
+      ],
+      "as": [
+        "x² + 2x + 1",
+        "2x² + y²",
+        "x² + 2y + 1",
+        "x² + 2√y"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A polynomial in one variable contains only a single variable (such as x) with whole-number exponents. Options (b), (c), and (d) involve two variables (x and y), and (d) even has √y. Only x² + 2x + 1 is a polynomial in one variable x.",
+      "as": "এটা চলকযুক্ত বহুপদত কেৱল এটাই চলক ৰাশি (যেনে কেৱল x) থাকিব লাগে। বিকল্প (b), (c) আৰু (d)-ত x আৰু y দুটা চলক আছে। কেৱল বিকল্প (a) x² + 2x + 1-ত এটাই চলক x আছে, গতিকে ই এটা চলকযুক্ত বহুপদ।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002834",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a monomial?",
+      "as": "তলৰ কোনটো এটা একপদী বহুপদ?"
+    },
+    "options": {
+      "en": [
+        "2x + 5",
+        "3x² − 2x",
+        "3x",
+        "5x − 5"
+      ],
+      "as": [
+        "2x + 5",
+        "3x² − 2x",
+        "3x",
+        "5x − 5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A monomial is a polynomial that consists of only one non-zero term. Options (a), (b), and (d) each have two terms (binomials), whereas 3x consists of a single term. Therefore, option (c) 3x is a monomial.",
+      "as": "বীজগণিতত কেৱল এটা অশূন্য পদ থকা বহুপদক একপদী বহুপদ (Monomial) বোলে। ইয়াত বিকল্প (a), (b) আৰু (d)-ত দুটাকৈ পদ আছে বাবে সেইবোৰ দ্বিপদ, কিন্তু বিকল্প (c) 3x-ত কেৱল এটাই পদ আছে। গতিকে 3x এটা একপদী বহুপদ।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002835",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a linear polynomial?",
+      "as": "তলৰ কোনটো এটা ৰৈখিক বহুপদ?"
+    },
+    "options": {
+      "en": [
+        "2x² + 3",
+        "3x² − 5",
+        "2x + 3",
+        "2x⁴ + 3x²"
+      ],
+      "as": [
+        "2x² + 3",
+        "3x² − 5",
+        "2x + 3",
+        "2x⁴ + 3x²"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A linear polynomial is a polynomial of degree 1 (the highest power of the variable is 1). Options (a) and (b) have degree 2, and option (d) has degree 4. Only 2x + 3 has degree 1, making option (c) a linear polynomial.",
+      "as": "যি বহুপদত চলক ৰাশিৰ সৰ্বোচ্চ ঘাত 1 হয়, তাক ৰৈখিক বহুপদ বোলে। ইয়াত বিকল্প (a) আৰু (b)-ৰ ঘাত 2 আৰু বিকল্প (d)-ৰ ঘাত 4। কেৱল 2x + 3-ৰ সৰ্বোচ্চ ঘাত 1 হোৱাৰ বাবে বিকল্প (c) এটা ৰৈখিক বহুপদ।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002836",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the degree of a linear polynomial?",
+      "as": "ৰৈখিক বহুপদৰ ঘাত কিমান হয়?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "By definition, a linear polynomial is of the form ax + b (where a ≠ 0), in which the highest power of the variable x is 1. Therefore, the degree of any linear polynomial is always 1, which is option (b).",
+      "as": "সংজ্ঞা অনুসৰি যিকোনো ৰৈখিক বহুপদৰ সাধাৰণ মানক ৰূপ হ'ল ax + b (য'ত a ≠ 0), আৰু ইয়াত চলক x-ৰ সৰ্বোচ্চ ঘাত সদায় 1 হয়। গতিকে যিকোনো ৰৈখিক বহুপদৰ ঘাত 1 হয়, অৰ্থাৎ ইয়াত বিকল্প (b) সম্পূৰ্ণৰূপে সঠিক।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002837",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the degree of the polynomial 5x⁷ + 7x⁵ + 3x² + 2?",
+      "as": "5x⁷ + 7x⁵ + 3x² + 2 বহুপদটোৰ ঘাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "3",
+        "2",
+        "1"
+      ],
+      "as": [
+        "7",
+        "3",
+        "2",
+        "1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The degree of a polynomial in one variable is the highest power of the variable appearing with a non-zero coefficient. In 5x⁷ + 7x⁵ + 3x² + 2, the powers of x are 7, 5, 2, and 0, and the highest is 7. Hence, option (a) is correct.",
+      "as": "এটা বহুপদ ৰাশিত থকা চলকৰ সৰ্বোচ্চ ঘাতকেই সেই বহুপদটোৰ ঘাত বুলি কোৱা হয়। ইয়াত প্ৰদত্ত 5x⁷ + 7x⁵ + 3x² + 2 বহুপদটোত চলক x-ৰ সৰ্বোচ্চ ঘাত হ'ল 7। গতিকে প্ৰদত্ত বহুপদটোৰ ঘাত 7, অৰ্থাৎ বিকল্প (a) সঠিক।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002838",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a quadratic polynomial?",
+      "as": "তলৰ কোনটো এটা দ্বিঘাত বহুপদ?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3x + 5",
+        "3x³ + 2x² + 1",
+        "3x² + 5x − 1"
+      ],
+      "as": [
+        "2",
+        "3x + 5",
+        "3x³ + 2x² + 1",
+        "3x² + 5x − 1"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "A quadratic polynomial is a polynomial of degree 2 (highest exponent of the variable is 2). Here, 2 has degree 0, 3x + 5 has degree 1, 3x³ + 2x² + 1 has degree 3, and only 3x² + 5x − 1 has degree 2. Thus, option (d) is correct.",
+      "as": "যি বহুপদৰ ঘাত 2 হয়, তাক দ্বিঘাত বহুপদ বোলে। ইয়াত 2-ৰ ঘাত 0, 3x + 5-ৰ ঘাত 1 আৰু 3x³ + 2x² + 1-ৰ ঘাত 3। কেৱল 3x² + 5x − 1-ৰ সৰ্বোচ্চ ঘাত 2 হোৱাত বিকল্প (d) এটা দ্বিঘাত বহুপদ।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002839",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the degree of the polynomial 6x⁵ + 3x² + 2x − 2?",
+      "as": "6x⁵ + 3x² + 2x − 2 বহুপদটোৰ ঘাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "as": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The degree of a polynomial is the greatest exponent of the variable with a non-zero coefficient. In the polynomial 6x⁵ + 3x² + 2x − 2, the exponents of x are 5, 2, 1, and 0, so the highest power is 5. Hence, option (d) is correct.",
+      "as": "বহুপদ এটাৰ চলক ৰাশিৰ সৰ্বোচ্চ ঘাতকেই তাৰ ঘাত বুলি কোৱা হয়। 6x⁵ + 3x² + 2x − 2 বহুপদটোত x-ৰ সৰ্বোচ্চ ঘাত 5 হোৱাৰ বাবে এই বহুপদটোৰ ঘাত হ'ব 5। গতিকে সঠিক উত্তৰ বিকল্প (d)।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002840",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the degree of a non-zero constant polynomial?",
+      "as": "অচৰ (ধ্ৰুৱক) বহুপদৰ ঘাত কিমান হয়?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A non-zero constant polynomial c can be written as c × x⁰, since x⁰ = 1. Because the exponent of the variable is 0, the degree of any non-zero constant polynomial is always 0. Hence, option (a) is correct.",
+      "as": "যিকোনো অশূন্য অচৰ বহুপদ c-ক আমি c × x⁰ হিচাপে লিখিব পাৰোঁ, য'ত x⁰ = 1 হয়। ইয়াত চলক x-ৰ ঘাত 0 হোৱাৰ বাবে প্ৰতিটো অশূন্য অচৰ বহুপদৰ ঘাত সদায় 0 হয়। গতিকে ইয়াত সঠিক উত্তৰ হ'ল বিকল্প (a) 0।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002841",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A polynomial of degree zero is called:?",
+      "as": "শূন্য ঘাতৰ বহুপদক কি বোলা হয়?"
+    },
+    "options": {
+      "en": [
+        "Quadratic polynomial",
+        "Constant polynomial",
+        "Linear polynomial",
+        "Cubic polynomial"
+      ],
+      "as": [
+        "দ্বিঘাত বহুপদ",
+        "অচৰ বহুপদ",
+        "ৰৈখিক বহুপদ",
+        "ত্ৰিঘাত বহুপদ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A polynomial whose degree is 0 contains only a non-zero constant term (such as 5 = 5x⁰) and is called a constant polynomial. Linear, quadratic, and cubic polynomials have degrees 1, 2, and 3 respectively. Hence, option (b) is correct.",
+      "as": "যি বহুপদৰ ঘাত শূন্য হয় (যেনে 5 = 5x⁰), তাক অচৰ বহুপদ (Constant polynomial) বোলা হয়। আনহাতে ৰৈখিক, দ্বিঘাত আৰু ত্ৰিঘাত বহুপদৰ ঘাত ক্ৰমে 1, 2 আৰু 3 হয়। গতিকে ইয়াত সঠিক উত্তৰ হ'ব বিকল্প (b)।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002842",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the number of zeroes in the polynomial p(x) = 3x² + 2x − 1?",
+      "as": "p(x) = 3x² + 2x − 1 বহুপদটোত শূন্যকৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "as": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The polynomial p(x) = 3x² + 2x − 1 is a quadratic polynomial of degree 2. A polynomial of degree n has at most n zeroes (and exactly n zeroes counting multiplicity/complex roots). Here, 3x² + 2x − 1 = (3x − 1)(x + 1) has 2 zeroes: 1/3 and −1.",
+      "as": "p(x) = 3x² + 2x − 1 হৈছে এটা 2 ঘাতৰ দ্বিঘাত বহুপদ। যিকোনো বহুপদৰ ঘাত যিমান হয়, তাৰ সৰ্বোচ্চ সিমানটা শূন্যক থাকে। ইয়াক উৎপাদক কৰিলে (3x − 1)(x + 1) পোৱা যায়, অৰ্থাৎ ইয়াৰ 2 টা শূন্যক (1/3 আৰু −1) আছে।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002843",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One zero of the polynomial x² + 5x + 6 is:?",
+      "as": "x² + 5x + 6 বহুপদটোৰ এটা শূন্যক হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "−2",
+        "−4"
+      ],
+      "as": [
+        "2",
+        "3",
+        "−2",
+        "−4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Factoring the quadratic polynomial x² + 5x + 6 gives x² + 3x + 2x + 6 = x(x + 3) + 2(x + 3) = (x + 3)(x + 2). Setting this to zero gives x = −3 and x = −2. Among the given options, −2 is a zero, so option (c) is correct.",
+      "as": "x² + 5x + 6 বহুপদটোক উৎপাদক কৰিলে x² + 3x + 2x + 6 = (x + 3)(x + 2) পোৱা যায়। শূন্যকৰ বাবে (x + 3)(x + 2) = 0 হ'লে x = −3 আৰু x = −2। গতিকে দিয়া বিকল্পসমূহৰ ভিতৰত −2 এটা শূন্যক, অৰ্থাৎ বিকল্প (c) সঠিক।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002844",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the zero of the linear polynomial 3x − 2?",
+      "as": "ৰৈখিক বহুপদ 3x − 2-ৰ শূন্যক কিমান?"
+    },
+    "options": {
+      "en": [
+        "−3/2",
+        "3/2",
+        "−2/3",
+        "2/3"
+      ],
+      "as": [
+        "−3/2",
+        "3/2",
+        "−2/3",
+        "2/3"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "To find the zero of the linear polynomial p(x) = 3x − 2, set p(x) = 0: 3x − 2 = 0. Adding 2 to both sides gives 3x = 2, and dividing by 3 gives x = 2/3. Hence, option (d) is correct.",
+      "as": "ৰৈখিক বহুপদ 3x − 2-ৰ শূন্যক উলিয়াবলৈ ইয়াৰ মান শূন্যৰ সমান ধৰিব লাগিব: 3x − 2 = 0। ইয়াৰ পৰা 3x = 2, গতিকে x = 2/3 পোৱা যায়। সেয়েহে সঠিক উত্তৰ হ'ব বিকল্প (d) 2/3।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002845",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The zeroes of the polynomial x² + 7x + 10 are:?",
+      "as": "x² + 7x + 10 বহুপদটোৰ শূন্যকসমূহ হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "−2, −5",
+        "−2, 5",
+        "−2, 4",
+        "2, −5"
+      ],
+      "as": [
+        "−2, −5",
+        "−2, 5",
+        "−2, 4",
+        "2, −5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Factoring x² + 7x + 10 gives x² + 5x + 2x + 10 = x(x + 5) + 2(x + 5) = (x + 5)(x + 2). Setting each factor to zero gives x + 5 = 0 (so x = −5) and x + 2 = 0 (so x = −2). Thus, the zeroes are −2, −5.",
+      "as": "x² + 7x + 10 = x² + 5x + 2x + 10 = (x + 5)(x + 2)। শূন্যকৰ বাবে (x + 5)(x + 2) = 0 হ'লে x = −5 আৰু x = −2 পোৱা যায়। গতিকে বহুপদটোৰ শূন্যকসমূহ হ'ল −2, −5, অৰ্থাৎ বিকল্প (a) সঠিক।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002846",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The zeroes of the polynomial p(x) = x² − 2x − 8 are:?",
+      "as": "p(x) = x² − 2x − 8 বহুপদটোৰ শূন্যকসমূহ হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "2, 4",
+        "−2, −4",
+        "−2, 4",
+        "2, −4"
+      ],
+      "as": [
+        "2, 4",
+        "−2, −4",
+        "−2, 4",
+        "2, −4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Factoring x² − 2x − 8 gives x² − 4x + 2x − 8 = x(x − 4) + 2(x − 4) = (x − 4)(x + 2). Setting each factor to zero gives x = 4 and x = −2. Therefore, the zeroes are −2, 4, which corresponds to option (c).",
+      "as": "x² − 2x − 8-ক উৎপাদক কৰিলে x² − 4x + 2x − 8 = (x − 4)(x + 2) পোৱা যায়। শূন্যকৰ বাবে (x − 4)(x + 2) = 0 হ'লে x = 4 আৰু x = −2। গতিকে শূন্যকসমূহ হ'ল −2, 4, অৰ্থাৎ বিকল্প (c)।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002847",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The zeroes of the polynomial p(x) = x² + 2x are:?",
+      "as": "p(x) = x² + 2x বহুপদটোৰ শূন্যকসমূহ হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "0, 2",
+        "0, −2",
+        "2, 2",
+        "2, −2"
+      ],
+      "as": [
+        "0, 2",
+        "0, −2",
+        "2, 2",
+        "2, −2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Factoring out the common variable x from p(x) = x² + 2x gives x(x + 2). Setting p(x) = 0 gives x(x + 2) = 0, so either x = 0 or x + 2 = 0 (which gives x = −2). Hence, the zeroes are 0, −2.",
+      "as": "p(x) = x² + 2x-ৰ পৰা x কমন ল'লে x(x + 2) পোৱা যায়। শূন্যকৰ বাবে x(x + 2) = 0 হ'লে x = 0 অথবা x + 2 = 0 অৰ্থাৎ x = −2 হ'ব। গতিকে শূন্যকসমূহ হ'ল 0, −2, অৰ্থাৎ বিকল্প (b)।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002848",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the zeroes of a quadratic polynomial are 4/3 and −1, then that polynomial will be:?",
+      "as": "কোনো দ্বিঘাত বহুপদৰ শূন্যক 4/3 আৰু −1 হ'লে, সেই বহুপদটো হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "3x² + x + 4",
+        "3x² − x + 4",
+        "3x² + x − 4",
+        "3x² − x − 4"
+      ],
+      "as": [
+        "3x² + x + 4",
+        "3x² − x + 4",
+        "3x² + x − 4",
+        "3x² − x − 4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Sum of zeroes (α + β) = 4/3 + (−1) = 1/3, and product of zeroes (αβ) = (4/3)(−1) = −4/3. The quadratic polynomial is k[x² − (α + β)x + αβ] = k[x² − (1/3)x − 4/3]. Taking k = 3 gives 3x² − x − 4, which is option (d).",
+      "as": "শূন্যক দুটাৰ যোগফল = 4/3 − 1 = 1/3 আৰু পূৰণফল = (4/3)(−1) = −4/3। গতিকে দ্বিঘাত বহুপদটো হ'ব x² − (1/3)x − 4/3। সম্পূৰ্ণ ৰাশিটোক 3-এৰে পূৰণ কৰিলে 3x² − x − 4 পোৱা যায়, অৰ্থাৎ বিকল্প (d)।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002849",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the remainder obtained on dividing the polynomial p(x) = x³ − x + 3 by (x − 3)?",
+      "as": "p(x) = x³ − x + 3 বহুপদটোক (x − 3)-এৰে হৰণ কৰিলে পোৱা ভাগশেষ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "27",
+        "33",
+        "21",
+        "9"
+      ],
+      "as": [
+        "27",
+        "33",
+        "21",
+        "9"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "By the Remainder Theorem, when p(x) is divided by (x − 3), the remainder is p(3). Substituting x = 3 into p(x) = x³ − x + 3 gives p(3) = (3)³ − 3 + 3 = 27 − 3 + 3 = 27. Hence, option (a) is correct.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি x − 3 = 0 অৰ্থাৎ x = 3 বহুৱালে ভাগশেষ পোৱা যাব। গতিকে p(3) = (3)³ − 3 + 3 = 27 − 3 + 3 = 27। সেয়েহে নিৰ্ণেয় ভাগশেষ হ'ব 27, অৰ্থাৎ বিকল্প (a) সঠিক।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002850",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the remainder obtained on dividing the polynomial p(x) = 6x³ − 7x − 3 by (x + 1)?",
+      "as": "p(x) = 6x³ − 7x − 3 বহুপদটোক (x + 1)-এৰে হৰণ কৰিলে পোৱা ভাগশেষ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "−2",
+        "0",
+        "2",
+        "4"
+      ],
+      "as": [
+        "−2",
+        "0",
+        "2",
+        "4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "By the Remainder Theorem, setting x + 1 = 0 gives x = −1. Substituting x = −1 into p(x) = 6x³ − 7x − 3 gives p(−1) = 6(−1)³ − 7(−1) − 3 = −6 + 7 − 3 = −2. Hence, option (a) is correct.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি x + 1 = 0 অৰ্থাৎ x = −1 বহুৱালে ভাগশেষ পোৱা যাব। গতিকে p(−1) = 6(−1)³ − 7(−1) − 3 = −6 + 7 − 3 = −2। সেয়েহে নিৰ্ণেয় ভাগশেষ −2, অৰ্থাৎ বিকল্প (a)।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002851",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the graph of y = p(x), the curve intersects the x-axis at 3 distinct points. Tell the number of zeroes for y = p(x)?",
+      "as": "y = p(x) বহুপদৰ আলেখ্যত বক্ৰৰেখাই x-অক্ষক 3 টা পৃথক বিন্দুত ছেদ কৰিছে। y = p(x)-ৰ বাবে শূন্যকৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The number of real zeroes of a polynomial y = p(x) equals the number of distinct points at which its graph intersects or touches the x-axis. Since the given curve intersects the x-axis at 3 points, the number of zeroes is 3.",
+      "as": "কোনো বহুপদ y = p(x)-ৰ আলেখ্যই x-অক্ষক যিমানটা পৃথক বিন্দুত ছেদ বা স্পৰ্শ কৰে, তাৰ বাস্তৱ শূন্যকৰ সংখ্যাও সিমানটাই হয়। যিহেতু ইয়াত বক্ৰৰেখাডালে x-অক্ষক 3 টা বিন্দুত ছেদ কৰিছে, গতিকে বহুপদটোৰ শূন্যকৰ সংখ্যা হ'ব 3, অৰ্থাৎ বিকল্প (c)।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002852",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the graph of y = p(x), the curve intersects the x-axis at 2 distinct points. Tell the number of zeroes for y = p(x)?",
+      "as": "y = p(x) বহুপদৰ আলেখ্যত বক্ৰৰেখাই x-অক্ষক 2 টা পৃথক বিন্দুত ছেদ কৰিছে। y = p(x)-ৰ বাবে শূন্যকৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Geometrically, each intersection of the graph y = p(x) with the x-axis corresponds to a point where p(x) = 0, i.e., a zero of the polynomial. Because the graph intersects the x-axis at 2 points, the number of zeroes is 2.",
+      "as": "y = p(x) বহুপদৰ আলেখ্যই x-অক্ষক যিমানটা বিন্দুত কাটে বা স্পৰ্শ কৰে, বহুপদটোৰ ঠিক সিমানটা বাস্তৱ শূন্যক থাকে। যিহেতু প্ৰদত্ত আলেখ্যই x-অক্ষক মুঠ 2 টা বিন্দুত ছেদ কৰিছে, গতিকে শূন্যকৰ সংখ্যা হ'ব 2, অৰ্থাৎ বিকল্প (b)।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002853",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the graph of y = p(x), a straight line intersects the x-axis at 1 point. Tell the number of zeroes for y = p(x)?",
+      "as": "y = p(x) বহুপদৰ আলেখ্যত এডাল সৰলৰেখাই x-অক্ষক 1 টা বিন্দুত ছেদ কৰিছে। y = p(x)-ৰ বাবে শূন্যকৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The number of zeroes of y = p(x) is the number of points where its graph crosses or touches the x-axis. Since the straight line intersects the x-axis at only 1 point, the polynomial has 1 zero, which is option (b).",
+      "as": "কোনো বহুপদ y = p(x)-ৰ আলেখ্যই x-অক্ষক যিমানটা পৃথক বিন্দুত ছেদ কৰে, বহুপদটোৰ বাস্তৱ শূন্যকৰ সংখ্যাও সিমান হয়। ইয়াত প্ৰদত্ত সৰলৰেখাডালে x-অক্ষক কেৱল 1 টা বিন্দুত ছেদ কৰাৰ বাবে বহুপদটোৰ শূন্যকৰ সংখ্যা হ'ব 1, অৰ্থাৎ বিকল্প (b) সঠিক।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002854",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When x⁴ − y⁴ is divided by x − y, the quotient and remainder respectively are:?",
+      "as": "যেতিয়া x⁴ − y⁴-ক x − y-এৰে হৰণ কৰা হয়, তেতিয়া ভাগফল আৰু ভাগশেষ ক্ৰমে হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "x³ + x²y + xy² + y³, 0",
+        "x³ − x²y + xy² + y³, 0",
+        "x³ + y³, x²y + xy²",
+        "x³ − y³, x²y − xy²"
+      ],
+      "as": [
+        "x³ + x²y + xy² + y³, 0",
+        "x³ − x²y + xy² + y³, 0",
+        "x³ + y³, x²y + xy²",
+        "x³ − y³, x²y − xy²"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Factoring x⁴ − y⁴ = (x² − y²)(x² + y²) = (x − y)(x + y)(x² + y²) = (x − y)(x³ + x²y + xy² + y³). Therefore, dividing by (x − y) gives the quotient x³ + x²y + xy² + y³ and remainder 0.",
+      "as": "x⁴ − y⁴-ক উৎপাদক কৰিলে (x − y)(x + y)(x² + y²) = (x − y)(x³ + x²y + xy² + y³) পোৱা যায়। গতিকে ইয়াক (x − y)-এৰে হৰণ কৰিলে ভাগফল x³ + x²y + xy² + y³ আৰু ভাগশেষ 0 হ'ব।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002855",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What should be added to (x² + 1) so that it becomes completely divisible by (x + 1)?",
+      "as": "(x² + 1)-ত কি যোগ কৰিলে ই (x + 1)-ৰ দ্বাৰা সম্পূৰ্ণকৈ বিভাজ্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "−2",
+        "2",
+        "−1",
+        "1"
+      ],
+      "as": [
+        "−2",
+        "2",
+        "−1",
+        "1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Setting the divisor x + 1 = 0 gives x = −1. Substituting x = −1 into x² + 1 (or x⁴ + 1) gives (−1)² + 1 = 1 + 1 = 2 as the remainder. To make the remainder 0, we must add −2, which is option (a).",
+      "as": "ভাজক x + 1 = 0 অৰ্থাৎ x = −1 বহুৱালে পোৱা ভাগশেষ = (−1)² + 1 = 1 + 1 = 2। সম্পূৰ্ণকৈ বিভাজ্য হ'বলৈ ভাগশেষ 0 হ'ব লাগিব, গতিকে ইয়াত −2 যোগ কৰিব লাগিব। সেয়েহে বিকল্প (a) সঠিক।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002856",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the remainder is 150 when the polynomial (2x⁴ + ax³ − 75a) is divided by x, then the value of 'a' will be:?",
+      "as": "যদি বহুপদ (2x⁴ + ax³ − 75a)-ক x-এৰে হৰণ কৰাত ভাগশেষ 150 হয়, তেন্তে 'a'-ৰ মান হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "−1",
+        "−2",
+        "+1",
+        "+2"
+      ],
+      "as": [
+        "−1",
+        "−2",
+        "+1",
+        "+2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "By the Remainder Theorem, dividing the polynomial p(x) = 2x⁴ + ax³ − 75a by x leaves the remainder p(0). Substituting x = 0 gives p(0) = −75a. Setting −75a = 150 gives a = 150 / (−75) = −2, which is option (b).",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি x-এৰে হৰণ কৰিলে x = 0 বহুৱাব লাগিব। গতিকে p(0) = 2(0)⁴ + a(0)³ − 75a = −75a। প্ৰশ্ন অনুসৰি −75a = 150, যাৰ পৰা a = 150 / (−75) = −2, অৰ্থাৎ বিকল্প (b)।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002857",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For what value of a do the polynomials 4x³ − ax² + 2x − 1 and 3x³ + 7x² − 8x + a leave the same remainder when divided by (x − 1)?",
+      "as": "a-ৰ কোনটো মানৰ বাবে 4x³ − ax² + 2x − 1 আৰু 3x³ + 7x² − 8x + a বহুপদ দুটাক (x − 1)-এৰে হৰণ কৰিলে একে ভাগশেষ পোৱা যায়?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "3/2",
+        "5/2",
+        "7/2"
+      ],
+      "as": [
+        "1",
+        "3/2",
+        "5/2",
+        "7/2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "By the Remainder Theorem, substitute x = 1 into both polynomials. First remainder = 4(1)³ − a(1)² + 2(1) − 1 = 5 − a. Second remainder = 3(1)³ + 7(1)² − 8(1) + a = 2 + a. Equating them gives 5 − a = 2 + a, so 2a = 3 and a = 3/2.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি x = 1 বহুৱালে প্ৰথম ভাগশেষ = 4 − a + 2 − 1 = 5 − a আৰু দ্বিতীয় ভাগশেষ = 3 + 7 − 8 + a = 2 + a। দুয়োটা সমান হোৱাত 5 − a = 2 + a, অৰ্থাৎ 2a = 3, গতিকে a = 3/2।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002858",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which statement is true regarding the roots (solutions) of (x − 1)² = −1?",
+      "as": "(x − 1)² = −1-ৰ মূল (সমাধান)-ৰ বিষয়ে কোনটো উক্তি সত্য?"
+    },
+    "options": {
+      "en": [
+        "The roots are real and unequal",
+        "The roots are real and equal",
+        "The roots are imaginary and equal",
+        "The roots are imaginary and unequal"
+      ],
+      "as": [
+        "মূলসমূহ বাস্তৱ আৰু অসমান",
+        "মূলসমূহ বাস্তৱ আৰু সমান",
+        "মূলসমূহ কাল্পনিক আৰু সমান",
+        "মূলসমূহ কাল্পনিক আৰু অসমান"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Taking the square root of both sides of (x − 1)² = −1 gives x − 1 = ±√(−1) = ±i, so x = 1 + i and x = 1 − i. Both roots have a non-zero imaginary part and are distinct complex conjugates (1 + i ≠ 1 − i), so they are imaginary and unequal.",
+      "as": "(x − 1)² = −1 সমীকৰণটোৰ দুয়োফালে বৰ্গমূল ল'লে x − 1 = ±√(−1) = ±i, অৰ্থাৎ x = 1 + i আৰু x = 1 − i পোৱা যায়। যিহেতু দুয়োটা মূল কাল্পনিক আৰু পৰস্পৰ অসমান (1 + i ≠ 1 − i), গতিকে বিকল্প (d) সত্য।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002859",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Algebraic expressions and polynomials",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the number of zeroes of the polynomial p(x) = (x − 2)² + 4?",
+      "as": "p(x) = (x − 2)² + 4 বহুপদটোৰ শূন্যকৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "as": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Expanding p(x) = (x − 2)² + 4 gives x² − 4x + 8, which is a quadratic polynomial of degree 2. Since the number of zeroes (counting complex zeroes) of a polynomial equals its degree, p(x) has 2 zeroes (specifically, 2 ± 2i).",
+      "as": "p(x) = (x − 2)² + 4 বহুপদটো বিস্তাৰ কৰিলে x² − 4x + 8 পোৱা যায়, যাৰ সৰ্বোচ্চ ঘাত 2। যিহেতু যিকোনো বহুপদত চলক ৰাশিৰ ঘাত যিমান হয় সিমানটাই তাৰ শূন্যক থাকে, গতিকে ইয়াৰ 2 টা শূন্যক (2 ± 2i) আছে।"
+    },
+    "source": "Algebraic expressions and polynomials (algebraic_expressions_and_polynomials_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

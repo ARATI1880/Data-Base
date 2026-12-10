@@ -99855,6 +99855,462 @@
     "verified": true
   },
   {
+    "id": "MATH-002538",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Work and wages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Pramod finishes a work in 10 days and Deepak finishes the same work in 12 days. Both work together to complete it, and Pramod receives ₹600 as wages. What will Deepak receive as wages?",
+      "as": "প্ৰমোদে এটা কাম 10 দিনত আৰু দীপকে সেই একেটা কাম 12 দিনত সম্পূৰ্ণ কৰে। দুয়োজনে একেলগে কামটো কৰে আৰু প্ৰমোদে মজুৰি হিচাপে 600 টকা পায়। তেন্তে দীপকে মজুৰি হিচাপে কিমান পাব?"
+    },
+    "options": {
+      "en": [
+        "200",
+        "300",
+        "400",
+        "500"
+      ],
+      "as": [
+        "200",
+        "300",
+        "400",
+        "500"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since Pramod and Deepak work together for the entire duration, their wages are divided in the ratio of their 1-day work efficiencies: 1/10 : 1/12 = 6 : 5. Given that Pramod's share (6 parts) equals ₹600, each part equals ₹100, so Deepak's wage (5 parts) = (600 / 6) × 5 = ₹500.",
+      "as": "যিহেতু প্ৰমোদ আৰু দীপকে একেলগে সম্পূৰ্ণ কামটো কৰে, সেয়েহে তেওঁলোকৰ মজুৰি এদিনৰ কামৰ অনুপাতত ভাগ হ'ব: 1/10 : 1/12 = 6 : 5। প্ৰমোদৰ মজুৰি (6 অংশ) = 600 টকা হোৱাত প্ৰতি অংশ 100 টকা হ'ব, গতিকে দীপকৰ মজুৰি (5 অংশ) = (600 / 6) × 5 = 500 টকা।"
+    },
+    "source": "Work and wages (work_and_wages_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002539",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Work and wages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Sudhir can do a piece of work in 8 days, and Prakash can finish the same work in 6 days. Both work together to finish the task. If the total wage is ₹700, find Prakash's wage?",
+      "as": "সুধীৰে এটা কাম 8 দিনত কৰিব পাৰে আৰু প্ৰকাশে সেই কামটো 6 দিনত সম্পূৰ্ণ কৰিব পাৰে। দুয়োজনে একেলগে কামটো শেষ কৰে। যদি মুঠ মজুৰি 700 টকা হয়, তেন্তে প্ৰকাশৰ মজুৰি নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "200",
+        "300",
+        "400",
+        "500"
+      ],
+      "as": [
+        "200",
+        "300",
+        "400",
+        "500"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since Sudhir and Prakash complete the work together, their wages are distributed in the ratio of their daily work rates: 1/8 : 1/6 = 3 : 4. The sum of the ratio parts is 3 + 4 = 7. Therefore, Prakash's share out of the total wage of ₹700 is (4 / 7) × 700 = ₹400.",
+      "as": "যিহেতু সুধীৰ আৰু প্ৰকাশে একেলগে কামটো সম্পূৰ্ণ কৰে, সেয়েহে তেওঁলোকৰ মজুৰি এদিনৰ কামৰ অনুপাতত ভাগ হ'ব: 1/8 : 1/6 = 3 : 4। অনুপাতৰ মুঠ যোগফল 3 + 4 = 7 হোৱাত, মুঠ 700 টকা মজুৰিৰ পৰা প্ৰকাশৰ অংশ হ'ব (4 / 7) × 700 = 400 টকা।"
+    },
+    "source": "Work and wages (work_and_wages_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002540",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Work and wages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Saroj and Ramesh can complete a work in 10 days and 16 days respectively. Together they receive ₹1040 as wages. What will be Ramesh's share?",
+      "as": "সৰোজ আৰু ৰমেশে এটা কাম ক্ৰমে 10 আৰু 16 দিনত সম্পূৰ্ণ কৰিব পাৰে। দুয়োজনে মজুৰি হিচাপে মুঠ 1040 টকা পায়। তেন্তে ৰমেশৰ অংশ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "400",
+        "640",
+        "500",
+        "540"
+      ],
+      "as": [
+        "400",
+        "640",
+        "500",
+        "540"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Working together from start to finish, Saroj and Ramesh share the total wage in the ratio of their 1-day efficiencies: 1/10 : 1/16 = 8 : 5. The total number of parts is 8 + 5 = 13. Hence, Ramesh's share of the total ₹1040 wage is (5 / 13) × 1040 = 5 × 80 = ₹400.",
+      "as": "আৰম্ভণিৰ পৰা শেষলৈকে একেলগে কাম কৰাৰ বাবে সৰোজ আৰু ৰমেশৰ মজুৰিৰ অনুপাত হ'ব তেওঁলোকৰ এদিনৰ কামৰ অনুপাত: 1/10 : 1/16 = 8 : 5। অনুপাতৰ মুঠ অংশ = 8 + 5 = 13। গতিকে মুঠ 1040 টকাৰ মাজত ৰমেশৰ অংশ হ'ব (5 / 13) × 1040 = 5 × 80 = 400 টকা।"
+    },
+    "source": "Work and wages (work_and_wages_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002541",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Work and wages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Daleep and Ratan finish a work together in 12 days, whereas Ratan alone finishes it in 30 days. If the total wage for both is ₹3250, find Daleep's wage?",
+      "as": "দলীপ আৰু ৰতনে একেলগে এটা কাম 12 দিনত সম্পূৰ্ণ কৰে, আনহাতে ৰতনে অকলে কামটো 30 দিনত সম্পূৰ্ণ কৰে। যদি দুয়োৰে মুঠ মজুৰি 3250 টকা হয়, তেন্তে দলীপৰ মজুৰি নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "1300",
+        "1950",
+        "1250",
+        "2000"
+      ],
+      "as": [
+        "1300",
+        "1950",
+        "1250",
+        "2000"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Time taken by Daleep alone to complete the work = (12 × 30) / (30 − 12) = 360 / 18 = 20 days. Therefore, the ratio of Daleep's and Ratan's wages is 1/20 : 1/30 = 3 : 2. Out of the total wage of ₹3250, Daleep's share is (3 / 5) × 3250 = 3 × 650 = ₹1950.",
+      "as": "দলীপে অকলে কামটো কৰিবলৈ লোৱা সময় = (12 × 30) / (30 − 12) = 360 / 18 = 20 দিন। গতিকে দলীপ আৰু ৰতনৰ মজুৰিৰ অনুপাত = 1/20 : 1/30 = 3 : 2। সেয়েহে মুঠ 3250 টকা মজুৰিৰ পৰা দলীপৰ অংশ হ'ব (3 / 5) × 3250 = 3 × 650 = 1950 টকা।"
+    },
+    "source": "Work and wages (work_and_wages_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002542",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Work and wages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Renu and Rani finish a work together in 20 days, while Renu alone finishes it in 30 days. If Renu's wage is ₹3200, find Rani's wage?",
+      "as": "ৰেণু আৰু ৰাণীয়ে একেলগে এটা কাম 20 দিনত সম্পূৰ্ণ কৰে, আনহাতে ৰেণুৱে অকলে কামটো 30 দিনত সম্পূৰ্ণ কৰে। যদি ৰেণুৰ মজুৰি 3200 টকা হয়, তেন্তে ৰাণীৰ মজুৰি নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "1600",
+        "6400",
+        "3200",
+        "2400"
+      ],
+      "as": [
+        "1600",
+        "6400",
+        "3200",
+        "2400"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Time taken by Rani alone to complete the work = (20 × 30) / (30 − 20) = 600 / 10 = 60 days. Thus, the ratio of Renu's wage to Rani's wage is 1/30 : 1/60 = 2 : 1. Since Renu's share (2 parts) is ₹3200, Rani's wage (1 part) is 3200 / 2 = ₹1600.",
+      "as": "ৰাণীয়ে অকলে কামটো সম্পূৰ্ণ কৰিবলৈ লোৱা সময় = (20 × 30) / (30 − 20) = 600 / 10 = 60 দিন। গতিকে ৰেণু আৰু ৰাণীৰ মজুৰিৰ অনুপাত হ'ব 1/30 : 1/60 = 2 : 1। যিহেতু ৰেণুৰ মজুৰি (2 অংশ) 3200 টকা, সেয়েহে ৰাণীৰ মজুৰি (1 অংশ) = 3200 / 2 = 1600 টকা।"
+    },
+    "source": "Work and wages (work_and_wages_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002543",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Work and wages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Jitendra, with the help of Sunita who finishes the work alone in 35 days, completes the work in 28 days. If both receive ₹365 as total wages, what will be Sunita's wage?",
+      "as": "জিতেন্দ্ৰই, অকলে 35 দিনত কামটো শেষ কৰা সুনীতাৰ সহযোগত কামটো 28 দিনত সম্পূৰ্ণ কৰে। যদি দুয়োজনে মজুৰি হিচাপে মুঠ 365 টকা পায়, তেন্তে সুনীতাৰ মজুৰি কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "73",
+        "146",
+        "292",
+        "365"
+      ],
+      "as": [
+        "73",
+        "146",
+        "292",
+        "365"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Time taken by Jitendra alone to finish the work = (28 × 35) / (35 − 28) = 980 / 7 = 140 days. Thus, the ratio of Jitendra's wage to Sunita's wage is 1/140 : 1/35 = 1 : 4. Out of the total ₹365 wage, Sunita's share = (4 / 5) × 365 = 4 × 73 = ₹292.",
+      "as": "জিতেন্দ্ৰই অকলে কামটো কৰিবলৈ লোৱা সময় = (28 × 35) / (35 − 28) = 980 / 7 = 140 দিন। গতিকে জিতেন্দ্ৰ আৰু সুনীতাৰ মজুৰিৰ অনুপাত = 1/140 : 1/35 = 1 : 4। সেয়েহে মুঠ 365 টকা মজুৰিৰ পৰা সুনীতাৰ অংশ হ'ব (4 / 5) × 365 = 4 × 73 = 292 টকা।"
+    },
+    "source": "Work and wages (work_and_wages_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002544",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Work and wages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Pramod, Sonu, and Monu complete a work in 18, 24, and 36 days respectively. All three work together to finish it. If they receive a total wage of ₹720, what will be Pramod's wage?",
+      "as": "প্ৰমোদ, চনু আৰু মনুৱে এটা কাম ক্ৰমে 18, 24 আৰু 36 দিনত সম্পূৰ্ণ কৰে। তিনিওজনে একেলগে কামটো শেষ কৰে। যদি তেওঁলোকে মুঠ 720 টকা মজুৰি পায়, তেন্তে প্ৰমোদৰ মজুৰি কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "160",
+        "240",
+        "280",
+        "320"
+      ],
+      "as": [
+        "160",
+        "240",
+        "280",
+        "320"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since all three work together for the entire work, their wages are divided in the ratio of their 1-day efficiencies: 1/18 : 1/24 : 1/36. Multiplying through by 72 gives the ratio 4 : 3 : 2 (total 9 parts). Therefore, Pramod's wage = (4 / 9) × 720 = ₹320.",
+      "as": "তিনিওজনে একেলগে কাম কৰাত মজুৰি তেওঁলোকৰ এদিনৰ কামৰ অনুপাতত ভাগ হ'ব: 1/18 : 1/24 : 1/36। ল.সা.গু. 72-এৰে পূৰণ কৰিলে অনুপাত 4 : 3 : 2 পোৱা যায় (মুঠ 9 অংশ)। গতিকে প্ৰমোদৰ মজুৰি = (4 / 9) × 720 = 320 টকা।"
+    },
+    "source": "Work and wages (work_and_wages_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002545",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Work and wages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Anu and Manish undertook a contract to do a piece of work for ₹6300. Anu does 2/7 of the work and the remaining work is done by Manish. How much amount will Manish get?",
+      "as": "অনু আৰু মনীষে একেলগে এটা কাম কৰিবলৈ 6300 টকাত ঠিকা ল'লে। অনুৱে কামটোৰ 2/7 অংশ কৰে আৰু বাকী কাম মনীষে কৰে। তেন্তে মনীষে কিমান টকা পাব?"
+    },
+    "options": {
+      "en": [
+        "4500",
+        "12600",
+        "1800",
+        "2700"
+      ],
+      "as": [
+        "4500",
+        "12600",
+        "1800",
+        "2700"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since Anu completes 2/7 of the total work, the remaining fraction of work completed by Manish is 1 − 2/7 = 5/7. Wages are proportional to the work done, so the ratio of Anu's wage to Manish's wage is 2/7 : 5/7 = 2 : 5. Therefore, Manish receives (5 / 7) × 6300 = ₹4500.",
+      "as": "অনুৱে মুঠ কামৰ 2/7 অংশ কৰাত, মনীষে কৰা বাকী কাম = 1 − 2/7 = 5/7 অংশ। যিহেতু মজুৰি কৰা কামৰ অনুপাতত পোৱা যায়, সেয়েহে অনু আৰু মনীষৰ মজুৰিৰ অনুপাত = 2/7 : 5/7 = 2 : 5। গতিকে মনীষে পাব = (5 / 7) × 6300 = 4500 টকা।"
+    },
+    "source": "Work and wages (work_and_wages_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002546",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Work and wages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two women can do a work in 12 days and 16 days respectively. With the help of a man, they finished the work in 3 days. If the total wage is ₹1600, what will be the man's wage?",
+      "as": "দুই গৰাকী মহিলাই এটা কাম ক্ৰমে 12 দিন আৰু 16 দিনত কৰিব পাৰে। এজন পুৰুষৰ সহায়ত তেওঁলোকে কামটো 3 দিনত শেষ কৰিলে। যদি মুঠ মজুৰি 1600 টকা হয়, তেন্তে পুৰুষজনৰ মজুৰি কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "300",
+        "700",
+        "900",
+        "1000"
+      ],
+      "as": [
+        "300",
+        "700",
+        "900",
+        "1000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Working together, the two women take (12 × 16) / (12 + 16) = 48/7 days, so their combined 1-day work is 7/48. Since all three finish in 3 days, the man's 1-day work is 1/3 − 7/48 = 9/48. Thus, the ratio of the man's share to the women's share is 9/48 : 7/48 = 9 : 7, giving the man (9 / 16) × 1600 = ₹900.",
+      "as": "দুয়োগৰাকী মহিলাই মিলি কামটো (12 × 16)/(12 + 16) = 48/7 দিনত কৰে, অৰ্থাৎ তেওঁলোকৰ এদিনৰ কাম = 7/48। তিনিওজনে 3 দিনত শেষ কৰাত পুৰুষজনৰ এদিনৰ কাম = 1/3 − 7/48 = 9/48। গতিকে পুৰুষ আৰু মহিলাৰ মজুৰিৰ অনুপাত = 9 : 7, অৰ্থাৎ পুৰুষৰ মজুৰি = (9/16) × 1600 = 900 টকা।"
+    },
+    "source": "Work and wages (work_and_wages_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002547",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Work and wages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B together took a contract to do a work for ₹1200. A's working efficiency is twice that of B. Find A's wage?",
+      "as": "A আৰু B-এ একেলগে এটা কাম 1200 টকাত কৰিবলৈ ঠিকা ল'লে। A-ৰ কৰ্মদক্ষতা B-তকৈ দুগুণ হ'লে A-ৰ মজুৰি নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "400",
+        "800",
+        "600",
+        "500"
+      ],
+      "as": [
+        "400",
+        "800",
+        "600",
+        "500"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since A's working efficiency is twice that of B, the ratio of work done (and hence wages received) by A and B is 2 : 1. The total number of ratio parts is 2 + 1 = 3. Therefore, out of the total contract amount of ₹1200, A's wage is (2 / 3) × 1200 = ₹800.",
+      "as": "যিহেতু A-ৰ কৰ্মদক্ষতা B-ৰ দুগুণ, সেয়েহে A আৰু B-ৰ কামৰ অনুপাত তথা মজুৰিৰ অনুপাত হ'ব 2 : 1। অনুপাতৰ মুঠ অংশ = 2 + 1 = 3। গতিকে মুঠ 1200 টকাৰ ভিতৰত A-ৰ মজুৰি হ'ব (2 / 3) × 1200 = 800 টকা।"
+    },
+    "source": "Work and wages (work_and_wages_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002548",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Work and wages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A, B, and C earn ₹2700 in 18 days. A and B earn ₹450 in 5 days. What is C's daily wage?",
+      "as": "A, B আৰু C-এ 18 দিনত 2700 টকা উপাৰ্জন কৰে। A আৰু B-এ 5 দিনত 450 টকা উপাৰ্জন কৰে। তেন্তে C-ৰ দৈনিক মজুৰি কিমান?"
+    },
+    "options": {
+      "en": [
+        "60",
+        "90",
+        "30",
+        "45"
+      ],
+      "as": [
+        "60",
+        "90",
+        "30",
+        "45"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The combined daily wage of A, B, and C together = 2700 / 18 = ₹150 per day. The combined daily wage of A and B together = 450 / 5 = ₹90 per day. Subtracting A and B's daily wage from the total gives C's daily wage = 150 − 90 = ₹60.",
+      "as": "A, B আৰু C-ৰ একেলগে মুঠ দৈনিক মজুৰি = 2700 / 18 = 150 টকা। আনহাতে A আৰু B-ৰ একেলগে দৈনিক মজুৰি = 450 / 5 = 90 টকা। গতিকে মুঠ দৈনিক মজুৰিৰ পৰা A আৰু B-ৰ মজুৰি বিয়োগ কৰিলে C-ৰ দৈনিক মজুৰি = 150 − 90 = 60 টকা।"
+    },
+    "source": "Work and wages (work_and_wages_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002549",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Work and wages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A contract on construction work specifies a penalty for delay of completion beyond a certain date as follows: ₹200 for the first day, ₹250 for the second day, ₹300 for the third day, etc., the penalty for each succeeding day being ₹50 more than for the preceding day. How much money does the contractor have to pay as penalty if he delays the work by 10 days?",
+      "as": "এটা নিৰ্মাণ কাৰ্যৰ চুক্তিত এটা নিৰ্দিষ্ট তাৰিখৰ পিছত কাম সমাপ্ত হোৱাত হোৱা বিলম্বৰ বাবে এনেদৰে জৰিমনা নিৰ্ধাৰণ কৰা হৈছে: প্ৰথম দিনাৰ বাবে ₹200, দ্বিতীয় দিনাৰ বাবে ₹250, তৃতীয় দিনাৰ বাবে ₹300 ইত্যাদি। প্ৰতিটো পৰৱৰ্তী দিনৰ জৰিমনা আগদিনাতকৈ ₹50 বেছি। যদি কামটো শেষ হ'বলৈ 10 দিন বেছি লাগে, তেন্তে ঠিকাদাৰজনে কিমান জৰিমনা ভৰিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "₹4950",
+        "₹4250",
+        "₹3600",
+        "₹650"
+      ],
+      "as": [
+        "₹4950",
+        "₹4250",
+        "₹3600",
+        "₹650"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The daily penalties form an arithmetic progression: 200, 250, 300, ... with first term a = 200, common difference d = 50, and number of days n = 10. Using the AP sum formula S = (n / 2)[2a + (n − 1)d], we get S = (10 / 2)[2(200) + 9(50)] = 5 × (400 + 450) = 5 × 850 = ₹4250.",
+      "as": "প্ৰতিদিনৰ জৰিমনাই এটা সমান্তৰ প্ৰগতি গঠন কৰে: 200, 250, 300, ..., য'ত প্ৰথম পদ a = 200, সাধাৰণ অন্তৰ d = 50 আৰু দিনৰ সংখ্যা n = 10। সমান্তৰ প্ৰগতিৰ যোগফলৰ সূত্ৰ S = (n / 2)[2a + (n − 1)d] অনুসৰি S = (10 / 2)[2(200) + 9(50)] = 5 × (400 + 450) = 5 × 850 = ₹4250।"
+    },
+    "source": "Work and wages (work_and_wages_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

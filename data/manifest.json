@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-10T11:20:23.512060+00:00",
-  "total": 3147,
-  "verified": 3147,
+  "updated": "2026-12-10T11:25:00.283804+00:00",
+  "total": 3206,
+  "verified": 3206,
   "chunk_size": 500,
   "total_pages": 7,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 3062,
+      "medium": 3121,
       "hard": 2
     },
     "language": {
-      "as": 3147,
-      "en": 3147
+      "as": 3206,
+      "en": 3206
     },
     "period": {
       "Medieval": 6,
-      "General": 3141
+      "General": 3200
     }
   },
   "health": {
@@ -31,10 +31,10 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 45.3,
+  "avg_words": 45.4,
   "subjects_count": 4,
   "topics": 10,
-  "subtopics": 24,
+  "subtopics": 25,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,8 +183,8 @@
     },
     {
       "name": "Mathematics",
-      "count": 2173,
-      "verified": 2173,
+      "count": 2232,
+      "verified": 2232,
       "first_page": 0,
       "first_index": 93,
       "topics": [
@@ -207,8 +207,8 @@
         },
         {
           "name": "Arithmetic",
-          "count": 2081,
-          "verified": 2081,
+          "count": 2140,
+          "verified": 2140,
           "first_page": 0,
           "first_index": 185,
           "subtopics": [
@@ -245,11 +245,19 @@
               "subsubtopics": []
             },
             {
+              "name": "Mixture and alligation",
+              "count": 59,
+              "verified": 59,
+              "first_page": 1,
+              "first_index": 823,
+              "subsubtopics": []
+            },
+            {
               "name": "Number series",
               "count": 77,
               "verified": 77,
               "first_page": 1,
-              "first_index": 823,
+              "first_index": 882,
               "subsubtopics": []
             },
             {
@@ -257,15 +265,15 @@
               "count": 559,
               "verified": 559,
               "first_page": 1,
-              "first_index": 900,
+              "first_index": 959,
               "subsubtopics": []
             },
             {
               "name": "Partnership",
               "count": 50,
               "verified": 50,
-              "first_page": 2,
-              "first_index": 1459,
+              "first_page": 3,
+              "first_index": 1518,
               "subsubtopics": []
             },
             {
@@ -273,7 +281,7 @@
               "count": 169,
               "verified": 169,
               "first_page": 3,
-              "first_index": 1509,
+              "first_index": 1568,
               "subsubtopics": []
             },
             {
@@ -281,7 +289,7 @@
               "count": 38,
               "verified": 38,
               "first_page": 3,
-              "first_index": 1678,
+              "first_index": 1737,
               "subsubtopics": []
             },
             {
@@ -289,7 +297,7 @@
               "count": 183,
               "verified": 183,
               "first_page": 3,
-              "first_index": 1716,
+              "first_index": 1775,
               "subsubtopics": []
             },
             {
@@ -297,7 +305,7 @@
               "count": 132,
               "verified": 132,
               "first_page": 3,
-              "first_index": 1899,
+              "first_index": 1958,
               "subsubtopics": []
             },
             {
@@ -305,7 +313,7 @@
               "count": 160,
               "verified": 160,
               "first_page": 4,
-              "first_index": 2031,
+              "first_index": 2090,
               "subsubtopics": []
             },
             {
@@ -313,7 +321,7 @@
               "count": 75,
               "verified": 75,
               "first_page": 4,
-              "first_index": 2191,
+              "first_index": 2250,
               "subsubtopics": []
             }
           ]
@@ -325,21 +333,21 @@
       "count": 881,
       "verified": 881,
       "first_page": 4,
-      "first_index": 2266,
+      "first_index": 2325,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
           "first_page": 4,
-          "first_index": 2266,
+          "first_index": 2325,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
               "first_page": 4,
-              "first_index": 2266,
+              "first_index": 2325,
               "subsubtopics": []
             },
             {
@@ -347,7 +355,7 @@
               "count": 541,
               "verified": 541,
               "first_page": 5,
-              "first_index": 2606,
+              "first_index": 2665,
               "subsubtopics": []
             }
           ]

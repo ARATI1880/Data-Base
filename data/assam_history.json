@@ -88265,6 +88265,3692 @@
     "verified": true
   },
   {
+    "id": "MATH-002233",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum lent on simple interest becomes ₹720 after 2 years and ₹1020 after another 5 years. Find the principal?",
+      "as": "সৰল সুতত ধাৰে দিয়া এটা ধনৰাশি 2 বছৰ পিছত ₹720 আৰু তাৰ পিছৰ 5 বছৰ পিছত ₹1020 হয়। মূলধন নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "₹1740",
+        "₹120",
+        "₹6000",
+        "₹600"
+      ],
+      "as": [
+        "₹1740",
+        "₹120",
+        "₹6000",
+        "₹600"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The amount increases from ₹720 after 2 years to ₹1020 after 2 + 5 = 7 years, so the simple interest for 5 years is 1020 − 720 = ₹300. Thus, 1 year's interest = 300 / 5 = ₹60, and 2 years' interest = 2 × 60 = ₹120. Therefore, principal = 720 − 120 = ₹600.",
+      "as": "2 বছৰৰ পৰা 7 বছৰ অৰ্থাৎ 5 বছৰত ধনৰাশি ₹720-ৰ পৰা ₹1020 হয়, গতিকে 5 বছৰৰ সৰল সুত = 1020 − 720 = ₹300। এতেকে 1 বছৰৰ সুত = ₹60 আৰু 2 বছৰৰ সুত = ₹120। গতিকে মূলধন = 720 − 120 = ₹600।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002234",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "At what annual percentage rate will the simple interest on a sum for 10 years be 2/5 of the amount?",
+      "as": "কিমান বাৰ্ষিক শতাংশ হাৰত কোনো ধনৰাশিৰ 10 বছৰৰ সৰল সুত মিশ্ৰধনৰ 2/5 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4%",
+        "6",
+        "5 2/3",
+        "6 2/3%"
+      ],
+      "as": [
+        "4%",
+        "6",
+        "5 2/3",
+        "6 2/3%"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since the simple interest is 2/5 of the amount, let the amount be ₹5 and the simple interest be ₹2. Then the principal = Amount − Interest = 5 − 2 = ₹3. For time = 10 years, rate = (Interest × 100) / (Principal × Time) = (2 × 100) / (3 × 10) = 20/3 = 6 2/3%.",
+      "as": "যিহেতু সৰল সুত মিশ্ৰধনৰ 2/5 গুণ, সেয়েহে ধৰা হ'ল মিশ্ৰধন ₹5 আৰু সুত ₹2। তেন্তে মূলধন = 5 − 2 = ₹3। সময় = 10 বছৰ হোৱাত হাৰ = (সুত × 100) / (মূলধন × সময়) = (2 × 100) / (3 × 10) = 20/3 = 6 2/3%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002235",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On simple interest, a sum becomes ₹720 after 2 years and ₹1020 after the next 5 years. That sum is?",
+      "as": "সৰল সুতত কোনো ধনৰাশি 2 বছৰ পিছত ₹720 আৰু তাৰ পিছৰ 5 বছৰ পিছত ₹1020 হয়। সেই ধনৰাশি হ'ল?"
+    },
+    "options": {
+      "en": [
+        "500",
+        "600",
+        "700",
+        "710"
+      ],
+      "as": [
+        "500",
+        "600",
+        "700",
+        "710"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The difference between the amounts after 7 years and 2 years gives the simple interest for 5 years: 1020 − 720 = ₹300. Hence, simple interest for 2 years = (300 / 5) × 2 = ₹120. Subtracting 2 years' interest from the 2-year amount gives the principal = 720 − 120 = ₹600.",
+      "as": "7 বছৰ আৰু 2 বছৰৰ মিশ্ৰধনৰ পাৰ্থক্যই 5 বছৰৰ সৰল সুত দিয়ে: 1020 − 720 = ₹300। গতিকে 2 বছৰৰ সৰল সুত = (300 / 5) × 2 = ₹120। সেয়েহে মূলধন = 720 − 120 = ₹600।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002236",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Mohan lent some money at 9% annual simple interest and an equal amount at 10% for 2 years. From this he received a total interest of ₹380. What was the sum given for each loan?",
+      "as": "মোহনে কিছু ধনৰাশি 9% বাৰ্ষিক সৰল সুতৰ হাৰত আৰু তাৰ সমান ধনৰাশি 10% হাৰত 2 বছৰৰ বাবে ধাৰে দিলে। ইয়াৰ পৰা তেওঁ মুঠ ₹380 সুত পালে। প্ৰতিটো ঋণৰ বাবে দিয়া ধনৰাশি কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "1700",
+        "1800",
+        "1900",
+        "1000"
+      ],
+      "as": [
+        "1700",
+        "1800",
+        "1900",
+        "1000"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let each sum be P. For 2 years the interest is P × 9 × 2 / 100 + P × 10 × 2 / 100 = 0.18P + 0.20P = 0.38P. Given 0.38P = 380, P = 380 / 0.38 = ₹1000. Hence, (d) ₹1000 is correct.",
+      "as": "প্ৰতিটো ধনৰাশি P ধৰা হ'ল। 2 বছৰৰ সুত = P × 9 × 2 / 100 + P × 10 × 2 / 100 = 0.18P + 0.20P = 0.38P। 0.38P = 380 দিয়া আছে, গতিকে P = 380 / 0.38 = ₹1000। সেয়ে সঠিক উত্তৰ (d) ₹1000।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002237",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When the annual rate of simple interest increases from 10% to 12½%, a person's annual income increases by ₹1250. What is his principal?",
+      "as": "সৰল সুতৰ বাৰ্ষিক হাৰ 10%-ৰ পৰা 12½% হোৱাত এজন ব্যক্তিৰ আয় ₹1250 বৃদ্ধি পায়। তেওঁৰ মূলধন কিমান?"
+    },
+    "options": {
+      "en": [
+        "50,000",
+        "45,000",
+        "60,000",
+        "65,000"
+      ],
+      "as": [
+        "50,000",
+        "45,000",
+        "60,000",
+        "65,000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The increase in the annual rate of interest is 12.5% − 10% = 2.5%. Since this 2.5% increase on the principal for 1 year yields ₹1250 more income, Principal = (1250 × 100) / (1 × 2.5) = 125000 / 2.5 = ₹50,000.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, সুতৰ বাৰ্ষিক হাৰৰ বৃদ্ধি = 12.5% − 10% = 2.5%। যিহেতু এই 2.5% বৃদ্ধিৰ বাবে আয় ₹1250 বাঢ়িছে, সেয়েহে মূলধন = (1250 × 100) / (1 × 2.5) = ₹50,000।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002238",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The simple interest on a sum of money at a certain annual rate is 25/16 of the principal. If the numbers representing the rate percent and the time are equal, then the rate of interest is?",
+      "as": "কোনো ধনৰাশিৰ ওপৰত এক নিৰ্দিষ্ট বাৰ্ষিক সুতৰ হাৰত পোৱা সৰল সুত মূলধনৰ 25/16। যদি সুতৰ শতাংশ হাৰ আৰু সময় বুজোৱা সংখ্যা দুটা সমান হয়, তেন্তে সুতৰ হাৰ হ'ল?"
+    },
+    "options": {
+      "en": [
+        "8%",
+        "11%",
+        "12.5%",
+        "12%"
+      ],
+      "as": [
+        "8%",
+        "11%",
+        "12.5%",
+        "12%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let both the rate R% and time T years be equal to x. Using SI = (P × R × T) / 100, we have (25/16)P = (P × x × x) / 100. Thus, x^2 = (25/16) × 100, taking the square root gives x = (5/4) × 10 = 12.5%.",
+      "as": "ধৰা হ'ল সুতৰ হাৰ আৰু সময় দুয়োটাই x। তেন্তে (25/16)P = (P × x × x) / 100 হ'ব। ইয়াৰ পৰা x^2 = (25/16) × 100, অৰ্থাৎ বৰ্গমূল ল'লে x = (5/4) × 10 = 12.5%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002239",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the sum on which simple interest at 5% per annum gives ₹1 per day?",
+      "as": "সেই ধনৰাশি কিমান য'ত 5% বাৰ্ষিক সৰল সুতৰ হাৰত প্ৰতিদিনে ₹1 সুত পোৱা যায়?"
+    },
+    "options": {
+      "en": [
+        "3650",
+        "36500",
+        "730",
+        "7300"
+      ],
+      "as": [
+        "3650",
+        "36500",
+        "730",
+        "7300"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "At ₹1 per day, the simple interest for 1 year (365 days) is ₹365. Given the annual rate is 5% and time is 1 year, Principal = (Interest × 100) / (Rate × Time) = (365 × 100) / (5 × 1) = 73 × 100 = ₹7300.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, প্ৰতিদিনে ₹1 সুত হ'লে 1 বছৰ (365 দিন)-ৰ সুত = ₹365। বাৰ্ষিক হাৰ 5% হোৱাত মূলধন = (সুত × 100) / (হাৰ × সময়) = (365 × 100) / (5 × 1) = ₹7300।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002240",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many years will the simple interest at 8% per annum be 2/5 of the principal?",
+      "as": "কিমান বছৰত 8% বাৰ্ষিক সুতৰ হাৰত সৰল সুত মূলধনৰ 2/5 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8 years",
+        "7 years",
+        "5 years",
+        "6 years"
+      ],
+      "as": [
+        "8 বছৰ",
+        "7 বছৰ",
+        "5 বছৰ",
+        "6 বছৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Given SI = (2/5) × Principal and Rate = 8%. Using Time = (SI × 100) / (Principal × Rate), we substitute SI/P = 2/5 to get Time = (2/5) × (100 / 8) = 200 / 40 = 5 years.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, দিয়া আছে সৰল সুত = (2/5) × মূলধন আৰু হাৰ = 8%। গতিকে সময় = (2/5) × (100 / 8) = 200 / 40 = 5 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002241",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many years will a sum of money double itself at 6 1/4% per annum simple interest?",
+      "as": "কিমান বছৰত এটা ধনৰাশি 6 1/4% বাৰ্ষিক সৰল সুতত দুগুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "12 1/2 years",
+        "8 years",
+        "10 2/3 years",
+        "16 years"
+      ],
+      "as": [
+        "12 1/2 বছৰ",
+        "8 বছৰ",
+        "10 2/3 বছৰ",
+        "16 বছৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "When a sum doubles itself, the simple interest earned equals the principal (100% of principal). At a rate of 6 1/4% = 6.25% per annum, Time = 100 / 6.25 = 10000 / 625 = 16 years.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, কোনো ধনৰাশি দুগুণ হ'লে সৰল সুত মূলধনৰ সমান (100%) হয়। বাৰ্ষিক হাৰ 6 1/4% = 6.25% হোৱাত সময় = 100 / 6.25 = 16 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002242",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference between the simple interest and compound interest on a sum at 4% per annum for 2 years is 1 rupee. What is that sum?",
+      "as": "কোনো ধনৰাশিৰ 4% বাৰ্ষিক সুতৰ হাৰত 2 বছৰৰ সৰল সুত আৰু চক্ৰবৃদ্ধি সুতৰ পাৰ্থক্য 1 টকা। সেই ধনৰাশিটো কিমান?"
+    },
+    "options": {
+      "en": [
+        "650",
+        "630",
+        "625",
+        "640"
+      ],
+      "as": [
+        "650",
+        "630",
+        "625",
+        "640"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For 2 years, the difference between compound interest and simple interest is given by Difference = P × (R / 100)^2. Substituting Difference = 1 and R = 4 gives 1 = P × (4 / 100)^2 = P / 625, so P = ₹625.",
+      "as": "2 বছৰৰ বাবে চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য = P × (R / 100)^2। ইয়াত পাৰ্থক্য = 1 আৰু R = 4 বহুৱালে 1 = P × (4 / 100)^2 = P / 625, গতিকে P = ₹625।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002243",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of ₹500 was invested at 12% per annum and another sum at 10% per annum. If after 4 years the total interest received from both sums is ₹480, what is the other sum?",
+      "as": "₹500-ৰ এটা ধনৰাশি 12% হাৰত আৰু আন এটা ধনৰাশি 10% হাৰত বিনিয়োগ কৰা হ'ল। যদি 4 বছৰ পিছত দুয়োটাৰ পৰা মুঠ ₹480 সুত পোৱা যায়, তেন্তে আনটো ধনৰাশি কিমান?"
+    },
+    "options": {
+      "en": [
+        "450",
+        "750",
+        "600",
+        "550"
+      ],
+      "as": [
+        "450",
+        "750",
+        "600",
+        "550"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Interest on ₹500 at 12% for 4 years = (500 × 12 × 4) / 100 = ₹240. Remaining interest from the other sum = 480 − 240 = ₹240. At 10% for 4 years, the other principal = (240 × 100) / (10 × 4) = ₹600.",
+      "as": "₹500-ৰ 12% হাৰত 4 বছৰৰ সুত = (500 × 12 × 4) / 100 = ₹240। বাকী সুত = 480 − 240 = ₹240। 10% হাৰত 4 বছৰৰ বাবে আনটো মূলধন = (240 × 100) / (10 × 4) = ₹600।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002244",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A moneylender finds that due to the annual interest rate falling from 8% to 7 3/4%, his annual income has decreased by ₹61.50. What is his capital?",
+      "as": "এজন মহাজনে গম পালে যে বাৰ্ষিক সুতৰ হাৰ 8%-ৰ পৰা 7 3/4%-লৈ কমি যোৱাত তেওঁৰ বাৰ্ষিক আয় ₹61.50 হ্ৰাস পাইছে। তেওঁৰ মূলধন কিমান?"
+    },
+    "options": {
+      "en": [
+        "22400",
+        "23800",
+        "24600",
+        "26000"
+      ],
+      "as": [
+        "22400",
+        "23800",
+        "24600",
+        "26000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The decrease in the annual rate of interest is 8% − 7.75% = 0.25%. Since a 0.25% drop in annual interest reduces his income by ₹61.50, his capital = (61.50 × 100) / 0.25 = 6150 × 4 = ₹24,600.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, সুতৰ বাৰ্ষিক হাৰৰ হ্ৰাস = 8% − 7.75% = 0.25%। যিহেতু এই 0.25% হ্ৰাসৰ বাবে আয় ₹61.50 কমিছে, সেয়েহে তেওঁৰ মূলধন = (61.50 × 100) / 0.25 = ₹24,600।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002245",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The simple interest on a sum at 4% per annum for 8 months is ₹129 less than the simple interest on the same sum at 5% per annum for 15 months. What is that sum?",
+      "as": "কোনো ধনৰাশিৰ ওপৰত 4% বাৰ্ষিক সুতৰ হাৰত 8 মাহৰ সৰল সুত একে ধনৰাশিৰ ওপৰত 5% বাৰ্ষিক সুতৰ হাৰত 15 মাহৰ সৰল সুততকৈ ₹129 কম। সেই ধনৰাশি কিমান?"
+    },
+    "options": {
+      "en": [
+        "2580",
+        "2400",
+        "2529",
+        "3600"
+      ],
+      "as": [
+        "2580",
+        "2400",
+        "2529",
+        "3600"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the sum be P. Interest for 15 months at 5% = P × 5 × (15/12) / 100 = 75P/1200. Interest for 8 months at 4% = P × 4 × (8/12) / 100 = 32P/1200. Difference = (43P/1200) = 129, giving P = (129 × 1200) / 43 = 3 × 1200 = ₹3600.",
+      "as": "ধৰা হ'ল ধনৰাশি P। 5% হাৰত 15 মাহৰ সুত = 75P/1200 আৰু 4% হাৰত 8 মাহৰ সুত = 32P/1200। পাৰ্থক্য = 43P/1200 = 129, যাৰ পৰা P = (129 × 1200) / 43 = ₹3600।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002246",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When the bank rate increases from 4% to 5% per annum, a person has to withdraw ₹2000 from his deposit so that he gets the same interest every year as before. Tell what was the original amount?",
+      "as": "বেংকৰ হাৰ বাৰ্ষিক 4%-ৰ পৰা 5% হোৱাত এজন ব্যক্তিয়ে নিজৰ জমা ধনৰ পৰা ₹2000 উলিয়াব লগা হয় যাতে প্ৰতিবছৰে আগৰ দৰে সমান সুত পায়। পূৰ্বৰ জমা ধন কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "13000",
+        "10000",
+        "9000",
+        "8000"
+      ],
+      "as": [
+        "13000",
+        "10000",
+        "9000",
+        "8000"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the original deposit be ₹x. Previously, annual interest was (x × 4 × 1)/100. After withdrawing ₹2000 at 5%, the annual interest is ((x − 2000) × 5 × 1)/100. Equating both gives 4x = 5x − 10000, so x = ₹10,000.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, ধৰা হ'ল মূলধন ₹x। প্ৰশ্ন অনুসৰি (x × 4 × 1)/100 = ((x − 2000) × 5 × 1)/100। ইয়াৰ পৰা 4x = 5x − 10000, গতিকে মূলধন x = ₹10,000।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002247",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A debt of ₹770 is to be paid in 5 annual installments. What will be the amount of each installment if the rate of interest is 5% per annum?",
+      "as": "₹770-ৰ ঋণ 5 বছৰত বাৰ্ষিক কিস্তিত পৰিশোধ কৰিব লাগে। যদি সুতৰ হাৰ বাৰ্ষিক 5% হয়, তেন্তে প্ৰতিটো কিস্তিৰ পৰিমাণ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "140",
+        "120",
+        "160",
+        "400"
+      ],
+      "as": [
+        "140",
+        "120",
+        "160",
+        "400"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let each annual installment be ₹x. Over 5 years at 5% simple interest, the installments plus interest equal: x(1 + 20/100) + x(1 + 15/100) + x(1 + 10/100) + x(1 + 5/100) + x = 5x + 0.5x = 5.5x = 770. Thus, x = 770 / 5.5 = ₹140.",
+      "as": "ধৰা হ'ল প্ৰতিটো কিস্তি ₹x। 5% হাৰত 5 বছৰৰ বাবে x + (x + 5x/100) + (x + 10x/100) + (x + 15x/100) + (x + 20x/100) = 5.5x = 770। গতিকে x = 770 / 5.5 = ₹140।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002248",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "At a certain rate of simple interest, a sum becomes 41/40 of itself in 1/4 year. What is the rate of interest?",
+      "as": "কোনো ধনৰাশি সৰল সুতৰ এক নিৰ্দিষ্ট হাৰত 1/4 বছৰত নিজৰ 41/40 গুণ হয়। সুতৰ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "10%",
+        "1%",
+        "2.5%",
+        "5%"
+      ],
+      "as": [
+        "10%",
+        "1%",
+        "2.5%",
+        "5%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the principal be ₹40, so the amount after 1/4 year is ₹41, giving simple interest = 41 − 40 = ₹1. Using SI = (P × R × T) / 100, we have (40 × R × 1/4) / 100 = 1, which simplifies to 10R / 100 = 1, so R = 10%.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, ধৰা হ'ল মূলধন ₹40, তেন্তে মিশ্ৰধন ₹41 আৰু সুত ₹1। সূত্ৰ মতে (40 × R × 1/4) / 100 = 1, অৰ্থাৎ 10R / 100 = 1, গতিকে সুতৰ হাৰ R = 10%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002249",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person lends a part of ₹5000 at 4% per annum and the remaining part at 5% per annum simple interest. After 2 years, the total interest is ₹440. To find the sum lent at each of the above rates, ₹5000 should be divided in the following ratio?",
+      "as": "এজন ব্যক্তিয়ে ₹5000-ৰ কিছু অংশ 4% আৰু বাকী অংশ 5% বাৰ্ষিক সৰল সুতত ধাৰে দিয়ে। 2 বছৰ পিছত মুঠ সুত ₹440 হয়। প্ৰতিটো হাৰত লগোৱা ধন উলিয়াবলৈ ₹5000-ক তলৰ কোনটো অনুপাতত ভাগ কৰিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "4:5",
+        "3:2",
+        "5:4",
+        "2:3"
+      ],
+      "as": [
+        "4:5",
+        "3:2",
+        "5:4",
+        "2:3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "If all ₹5000 were lent at 4% for 2 years, interest = 5000×4×2/100 = ₹400; if at 5%, interest = ₹500. Actual 2-year interest = ₹440. By alligation, the ratio of the 4% part to the 5% part is (500 − 440) : (440 − 400) = 60 : 40 = 3 : 2.",
+      "as": "4% হাৰত 2 বছৰৰ সুত = ₹400 আৰু 5% হাৰত = ₹500। মুঠ সুত ₹440 হোৱাত মিশ্ৰণৰ নিয়ম অনুসৰি অনুপাত = (500 − 440) : (440 − 400) = 60 : 40 = 3 : 2।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002250",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The simple interest on a sum is 4/9 of the principal. If the number of years for which the principal is lent on interest is equal to the annual rate of interest, what will be the rate of interest?",
+      "as": "কোনো ধনৰাশিৰ সৰল সুত মূলধনৰ 4/9। যদি সুতত দিয়া মূলধনৰ সময়ৰ বছৰৰ সংখ্যা বাৰ্ষিক সুতৰ হাৰৰ সমান হয়, তেন্তে সুতৰ হাৰ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5%",
+        "6 2/3%",
+        "6%",
+        "7 1/5%"
+      ],
+      "as": [
+        "5%",
+        "6 2/3%",
+        "6%",
+        "7 1/5%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the annual rate and the number of years both be x. Since SI = (4/9)P, we have (P × x × x) / 100 = (4/9)P, which gives x^2 = (4/9) × 100. Taking the square root gives x = (2/3) × 10 = 20/3 = 6 2/3%.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, ধৰা হ'ল সুতৰ হাৰ আৰু সময় দুয়োটাই x। তেন্তে x^2 = (4/9) × 100 হ'ব। বৰ্গমূল ল'লে x = (2/3) × 10 = 20/3 = 6 2/3%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002251",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The simple interest on a sum for 6 years is 9/25 of that sum. Accordingly, what is that rate of interest?",
+      "as": "কোনো ধনৰাশিৰ ওপৰত 6 বছৰৰ সৰল সুত সেই ধনৰাশিৰ 9/25 অংশ। তেন্তে সেই সুতৰ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "6%",
+        "6.5%",
+        "8%",
+        "8.5%"
+      ],
+      "as": [
+        "6%",
+        "6.5%",
+        "8%",
+        "8.5%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the principal be P. Simple interest for 6 years is (9/25)P. Using Rate = (SI × 100) / (P × T), we get Rate = ((9/25)P × 100) / (P × 6) = (9 × 4) / 6 = 36 / 6 = 6%.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, ধৰা হ'ল ধনৰাশি P, গতিকে 6 বছৰৰ সৰল সুত = (9/25)P। এতেকে সুতৰ হাৰ = (9 × 100) / (25 × 6) = 36 / 6 = 6%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002252",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference between the simple interests received from two sources on ₹1500 after 3 years is ₹13.50. The difference between their rates of interest will be?",
+      "as": "দুটা উৎসৰ পৰা ₹1500-ৰ ওপৰত 3 বছৰৰ পিছত পোৱা সৰল সুতৰ পাৰ্থক্য ₹13.50 হ'লে সিহঁতৰ সুতৰ হাৰৰ পাৰ্থক্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0.1%",
+        "0.2%",
+        "0.3%",
+        "0.4%"
+      ],
+      "as": [
+        "0.1%",
+        "0.2%",
+        "0.3%",
+        "0.4%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the two interest rates be r1 and r2. The difference in simple interest on ₹1500 for 3 years is 1500 × 3 × (r1 − r2) / 100 = 13.50. Solving gives r1 − r2 = (13.50 × 100) / (1500 × 3) = 1350 / 4500 = 0.3%.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, ধৰা হ'ল সুতৰ হাৰ r1 আৰু r2। তেন্তে 1500 × 3 × (r1 − r2) / 100 = 13.50। ইয়াৰ পৰা r1 − r2 = (13.50 × 100) / (1500 × 3) = 0.3%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002253",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which sum of money at simple interest will become ₹520 in 5 years and ₹568 in 7 years?",
+      "as": "কোনটো ধনৰাশি সৰল সুতত 5 বছৰত ₹520 আৰু 7 বছৰত ₹568 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹400",
+        "₹120",
+        "₹510",
+        "₹220"
+      ],
+      "as": [
+        "₹400",
+        "₹120",
+        "₹510",
+        "₹220"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The amount grows from ₹520 in 5 years to ₹568 in 7 years, so 2 years' simple interest = 568 − 520 = ₹48. Thus, 1 year's interest = ₹24, and 5 years' interest = 5 × 24 = ₹120. Hence, principal = 520 − 120 = ₹400.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 2 বছৰৰ সৰল সুত = 568 − 520 = ₹48, অৰ্থাৎ 1 বছৰৰ সুত = ₹24। গতিকে 5 বছৰৰ সুত = 5 × 24 = ₹120। সেয়েহে মূলধন = 520 − 120 = ₹400।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002254",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The simple interest on a sum of money is 1/9 of the principal, and the duration of interest is equal to its annual rate percent. Accordingly, what is that annual rate?",
+      "as": "এটা ধনৰাশিৰ ওপৰত সৰল সুত মূলধনৰ 1/9 আৰু সুতৰ সময়সীমা ইয়াৰ বাৰ্ষিক সুতৰ হাৰৰ সমান। তেন্তে সেই বাৰ্ষিক হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "3%",
+        "1/3%",
+        "3 1/3%",
+        "3/10%"
+      ],
+      "as": [
+        "3%",
+        "1/3%",
+        "3 1/3%",
+        "3/10%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the annual rate and time both be R. Since SI = (1/9)P, we have (P × R × R) / 100 = (1/9)P, so R^2 = 100 / 9. Taking the square root gives R = 10 / 3 = 3 1/3%.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, ধৰা হ'ল সুতৰ হাৰ আৰু সময় দুয়োটাই R। তেন্তে R^2 = (1/9) × 100 = 100 / 9। বৰ্গমূল ল'লে R = 10 / 3 = 3 1/3%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002255",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Equal sums were lent to X and Y at 7.5% per annum for 4 years and 5 years respectively. If the difference between the interests paid by them was ₹150, what was the sum lent to each?",
+      "as": "X আৰু Y-ক সমান ধনৰাশি 7.5% বাৰ্ষিক সুতৰ হাৰত ক্ৰমে 4 বছৰ আৰু 5 বছৰৰ বাবে ধাৰে দিয়া হ'ল। যদি তেওঁলোকে দিয়া সুতৰ পাৰ্থক্য ₹150 আছিল, তেন্তে প্ৰত্যেককে দিয়া ধনৰাশি কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹500",
+        "₹1,000",
+        "₹2,000",
+        "₹3,000"
+      ],
+      "as": [
+        "₹500",
+        "₹1,000",
+        "₹2,000",
+        "₹3,000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the sum lent to each be ₹x. The difference in time is 5 − 4 = 1 year, so the difference in interest is (x × 7.5 × 1) / 100 = 150. Solving gives x = (150 × 100) / 7.5 = ₹2,000.",
+      "as": "ধৰা হ'ল প্ৰত্যেককে দিয়া ধনৰাশি ₹x। সময়ৰ পাৰ্থক্য 5 − 4 = 1 বছৰ হোৱাত সুতৰ পাৰ্থক্য = (x × 7.5 × 1) / 100 = 150। গতিকে x = (150 × 100) / 7.5 = ₹2,000।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002256",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of money was lent on simple interest at a certain rate for 3 years. Had it been lent at 2.5% higher annual rate, ₹540 more interest would have been obtained. What was the sum lent?",
+      "as": "কোনো ধনৰাশি সৰল সুতৰ এক নিৰ্দিষ্ট হাৰত 3 বছৰৰ বাবে ধাৰে দিয়া হৈছিল। যদি ইয়াক 2.5% অধিক বাৰ্ষিক হাৰত ধাৰে দিয়া হ'লহেঁতেন তেন্তে ₹540 অধিক সুত পোৱা গ'লহেঁতেন। ধাৰে দিয়া ধনৰাশি আছিল?"
+    },
+    "options": {
+      "en": [
+        "₹6400",
+        "₹6472",
+        "₹6840",
+        "₹7200"
+      ],
+      "as": [
+        "₹6400",
+        "₹6472",
+        "₹6840",
+        "₹7200"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "An increase of 2.5% per annum over 3 years results in a total extra interest of 2.5 × 3 = 7.5% of the principal. Since 7.5% of the principal equals ₹540, the principal = (540 × 100) / 7.5 = ₹7200.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 3 বছৰত 2.5% অধিক হাৰত অতিৰিক্ত সুত = 2.5 × 3 = 7.5%। যিহেতু মূলধনৰ 7.5% = ₹540, সেয়েহে মূলধন = (540 × 100) / 7.5 = ₹7200।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002257",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What annual payment will discharge a debt of ₹6450 due in 4 years at 5% per annum simple interest?",
+      "as": "4 বছৰত 5% বাৰ্ষিক সৰল সুতৰ হাৰত দেয় ₹6450-ৰ ঋণ পৰিশোধ কৰিবলৈ কিমান বাৰ্ষিক কিস্তি দিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "₹1,400",
+        "₹1,500",
+        "₹1,550",
+        "₹1,600"
+      ],
+      "as": [
+        "₹1,400",
+        "₹1,500",
+        "₹1,550",
+        "₹1,600"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using the installment formula, each annual payment = (Debt × 100) / (100 × T + R × T(T − 1)/2). For Debt = ₹6450, T = 4, and R = 5%, payment = (6450 × 100) / (400 + 5 × 6) = 645000 / 430 = ₹1,500.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, প্ৰতিটো বাৰ্ষিক কিস্তি = (6450 × 100) / (100 × 4 + 5 × 4 × 3 / 2) = 645000 / (400 + 30) = 645000 / 430 = ₹1,500।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002258",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of money was invested at a certain rate of simple interest for 2 years. Had it been invested at a 1% higher rate, ₹24 more interest would have been obtained. What is that sum?",
+      "as": "সৰল সুতৰ কোনো হাৰত এটা ধনৰাশি 2 বছৰৰ বাবে বিনিয়োগ কৰা হ'ল। যদি ইয়াক 1% অধিক হাৰত বিনিয়োগ কৰা হ'লহেঁতেন তেন্তে ₹24 অধিক সুত পোৱা গ'লহেঁতেন। সেই ধনৰাশি হ'ল?"
+    },
+    "options": {
+      "en": [
+        "₹1200",
+        "₹1050",
+        "₹1000",
+        "₹9600"
+      ],
+      "as": [
+        "₹1200",
+        "₹1050",
+        "₹1000",
+        "₹9600"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "At a 1% higher annual rate over 2 years, the extra interest earned is 1 × 2 = 2% of the principal. Since 2% of the principal equals ₹24, the principal = (24 × 100) / 2 = ₹1200.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 1% অধিক হাৰত 2 বছৰত অতিৰিক্ত সুত = 1 × 2 = 2%। যিহেতু মূলধনৰ 2% = ₹24, সেয়েহে মূলধন = (24 × 100) / 2 = ₹1200।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002259",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many years will the simple interest on a sum at 16 2/3% per annum be equal to that sum?",
+      "as": "16 2/3% বাৰ্ষিক হাৰত কিমান বছৰত কোনো ধনৰাশিৰ সৰল সুত সেই ধনৰাশিৰ সমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "as": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the sum be x, so the simple interest is also x. With rate = 16 2/3% = 50/3%, we have (x × (50/3) × t) / 100 = x. Solving gives t = (100 × 3) / 50 = 6 years.",
+      "as": "ধৰা হ'ল ধনৰাশি x আৰু সৰল সুতো x। হাৰ 16 2/3% = 50/3% হোৱাত (x × 50/3 × t) / 100 = x, যাৰ পৰা সময় t = (100 × 3) / 50 = 6 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002260",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the simple interest on a sum for 6 years is equal to 30% of the principal, after how long will it become equal to the principal?",
+      "as": "যদি কোনো ধনৰাশিৰ ওপৰত 6 বছৰৰ সৰল সুত মূলধনৰ 30%-ৰ সমান হয়, তেন্তে এইটো কিমান সময় পিছত মূলধনৰ সমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "20 years",
+        "30 years",
+        "10 years",
+        "22 years"
+      ],
+      "as": [
+        "20 বছৰ",
+        "30 বছৰ",
+        "10 বছৰ",
+        "22 বছৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since simple interest is 30% of the principal in 6 years, the annual rate is 30 / 6 = 5%. To make the simple interest equal to 100% of the principal at 5% per annum, the time required is 100 / 5 = 20 years.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 6 বছৰত সুত মূলধনৰ 30% হোৱাত বাৰ্ষিক হাৰ = 30 / 6 = 5%। সুত মূলধনৰ 100% সমান হ'বলৈ লগা সময় = 100 / 5 = 20 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002261",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many years will the simple interest on ₹3,000 at 12% per annum be ₹1,080?",
+      "as": "কিমান বছৰত 12% বাৰ্ষিক হাৰত ₹3,000-ৰ সৰল সুত ₹1,080 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3 years",
+        "2½ years",
+        "2 years",
+        "3½ years"
+      ],
+      "as": [
+        "3 বছৰ",
+        "2½ বছৰ",
+        "2 বছৰ",
+        "3½ বছৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Given Principal = ₹3,000, Rate = 12%, and Simple Interest = ₹1,080. Using Time = (SI × 100) / (Principal × Rate), we get Time = (1080 × 100) / (3000 × 12) = 108 / 36 = 3 years.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, দিয়া আছে মূলধন = ₹3,000, হাৰ = 12% আৰু সৰল সুত = ₹1,080। গতিকে সময় = (1080 × 100) / (3000 × 12) = 108 / 36 = 3 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002262",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how much time will a sum double itself at 15% annual simple interest?",
+      "as": "কিমান সময়ত কোনো ধনৰাশি সৰল সুতৰ 15% বাৰ্ষিক হাৰত নিজৰ দুগুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6 1/4 years",
+        "6 1/2 years",
+        "6 1/3 years",
+        "6 2/3 years"
+      ],
+      "as": [
+        "6 1/4 বছৰ",
+        "6 1/2 বছৰ",
+        "6 1/3 বছৰ",
+        "6 2/3 বছৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "When a sum of money doubles itself at simple interest, the simple interest earned becomes equal to the principal (100% of the principal). At an annual simple interest rate of 15%, the required time is 100 / 15 = 20 / 3 = 6 2/3 years.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, কোনো ধনৰাশি নিজৰ দুগুণ হ'লে সৰল সুত মূলধনৰ সমান (100%) হয়। বাৰ্ষিক 15% হাৰত সময় = 100 / 15 = 20 / 3 = 6 2/3 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002263",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person has ₹10,000 to invest. Out of this, he invests ₹4,000 at 5% per annum simple interest and ₹3,500 at 4% per annum. At what rate should he invest the remaining sum so that his annual income becomes ₹500?",
+      "as": "এজন ব্যক্তিৰ ওচৰত ₹10,000 বিনিয়োগ কৰিবলৈ আছে। ইয়াৰে তেওঁ ₹4,000-ক 5% হাৰত আৰু ₹3,500-ক 4% হাৰত বিনিয়োগ কৰে। বাকী ধনৰাশি কি হাৰত বিনিয়োগ কৰিলে তেওঁৰ বাৰ্ষিক আয় ₹500 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6% per annum",
+        "6.1% per annum",
+        "6.4% per annum",
+        "6.3% per annum"
+      ],
+      "as": [
+        "6% বাৰ্ষিক",
+        "6.1% বাৰ্ষিক",
+        "6.4% বাৰ্ষিক",
+        "6.3% বাৰ্ষিক"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Remaining sum = 10000 − (4000 + 3500) = ₹2,500. Interest from ₹4000 at 5% = ₹200; interest from ₹3500 at 4% = ₹140. Remaining interest needed = 500 − (200 + 140) = ₹160. Thus, required rate = (160 × 100) / (2500 × 1) = 160 / 25 = 6.4%.",
+      "as": "বাকী ধনৰাশি = 10000 − 7500 = ₹2,500। ₹4000-ৰ 5%-ত সুত = ₹200 আৰু ₹3500-ৰ 4%-ত সুত = ₹140। বাকী সুত = 500 − 340 = ₹160। গতিকে হাৰ = (160 × 100) / 2500 = 6.4% বাৰ্ষিক।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002264",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "At a certain rate of simple interest, A lent ₹6,000 to B for 2 years and ₹1,500 to C for 4 years, receiving ₹900 in total as interest from both. What was the annual rate of interest?",
+      "as": "সৰল সুতৰ এক নিৰ্দিষ্ট হাৰত A-এ B-ক ₹6,000 দুবছৰৰ বাবে আৰু C-ক ₹1,500 চাৰি বছৰৰ বাবে ধাৰে দি দুয়োৰে পৰা মুঠ ₹900 সুত পালে। বাৰ্ষিক সুতৰ হাৰ আছিল?"
+    },
+    "options": {
+      "en": [
+        "5%",
+        "6%",
+        "8%",
+        "10%"
+      ],
+      "as": [
+        "5%",
+        "6%",
+        "8%",
+        "10%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the annual rate of interest be r%. Total interest = (6000 × 2 × r) / 100 + (1500 × 4 × r) / 100 = 120r + 60r = 180r. Given 180r = 900, we get r = 900 / 180 = 5%.",
+      "as": "ধৰা হ'ল বাৰ্ষিক সুতৰ হাৰ r%। মুঠ সুত = (6000 × 2 × r)/100 + (1500 × 4 × r)/100 = 120r + 60r = 180r। প্ৰশ্ন মতে 180r = 900, গতিকে r = 5%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002265",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A bank gives double the original investment to an investor in 5 years at simple interest rate. Accordingly, what is that rate of interest?",
+      "as": "এটা বেংকে এজন বিনিয়োগকাৰীক সৰল সুতৰ হাৰত 5 বছৰত মূল বিনিয়োগৰ দুগুণ ধন দিয়ে। তেন্তে সেই সুতৰ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "15",
+        "16",
+        "18",
+        "20"
+      ],
+      "as": [
+        "15",
+        "16",
+        "18",
+        "20"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "If the original investment x doubles in 5 years, the simple interest earned is 2x − x = x (100% of the principal). Using Rate = (SI × 100) / (P × T), we get Rate = (x × 100) / (x × 5) = 20%.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 5 বছৰত মূল বিনিয়োগ x দুগুণ হ'লে সৰল সুত = 2x − x = x হয়। গতিকে সুতৰ হাৰ = (x × 100) / (x × 5) = 20%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002266",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B borrowed ₹3000 and ₹3200 respectively at the same rate of interest for 2½ years. If B paid ₹40 more interest than A, find the rate of interest?",
+      "as": "A আৰু B-এ 2½ বছৰৰ বাবে সমান সুতৰ হাৰত ক্ৰমে ₹3000 আৰু ₹3200 ধাৰে ল'লে। যদি B-এ A-তকৈ ₹40 অধিক সুত দিলে তেন্তে সুতৰ হাৰ নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "6%",
+        "7%",
+        "8%",
+        "5%"
+      ],
+      "as": [
+        "6%",
+        "7%",
+        "8%",
+        "5%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The difference in principal borrowed by B and A is 3200 − 3000 = ₹200. Over 2.5 years at R% per annum, the extra interest is (200 × R × 2.5) / 100 = 5R. Given 5R = 40, we get R = 8%.",
+      "as": "B আৰু A-ৰ মূলধনৰ পাৰ্থক্য = 3200 − 3000 = ₹200। 2.5 বছৰত R% হাৰত অতিৰিক্ত সুত = (200 × R × 2.5) / 100 = 5R। যিহেতু 5R = 40, সেয়েহে সুতৰ হাৰ R = 8%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002267",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a sum doubles in 10 years at a special rate of simple interest, in how much time will that sum triple at the same rate?",
+      "as": "সৰল সুতৰ এক বিশেষ হাৰত কোনো ধন 10 বছৰত দুগুণ হ'লে, একে হাৰত সেই ধন কিমান সময়ত তিনিগুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "16 years",
+        "18 years",
+        "20 years",
+        "22 years"
+      ],
+      "as": [
+        "16 বছৰ",
+        "18 বছৰ",
+        "20 বছৰ",
+        "22 বছৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "To double (amount = 2P), simple interest equals 1P, which takes 10 years. To triple (amount = 3P), simple interest must be 2P. Since simple interest is directly proportional to time, earning 2P takes 2 × 10 = 20 years.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 10 বছৰত ধন দুগুণ হ'লে সুত মূলধনৰ সমান (1 গুণ) হয়। ধন তিনিগুণ হ'বলৈ সুত মূলধনৰ 2 গুণ হ'ব লাগিব, গতিকে লগা সময় = 2 × 10 = 20 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002268",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When the rate of simple interest is changed from 10% per annum to 12½% per annum, a person's income increases by ₹1500. How much money has this person lent on interest?",
+      "as": "সৰল সুতৰ হাৰ 10% বাৰ্ষিকৰ পৰা 12½% বাৰ্ষিক কৰাত এজন ব্যক্তিৰ আয়ত ₹1500 বৃদ্ধি হয়। এই ব্যক্তিজনে কিমান ধন সুতত লগাইছে?"
+    },
+    "options": {
+      "en": [
+        "45000",
+        "50000",
+        "60000",
+        "65000"
+      ],
+      "as": [
+        "45000",
+        "50000",
+        "60000",
+        "65000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The increase in the annual interest rate is 12.5% − 10% = 2.5%. Since this 2.5% increase on the lent sum yields ₹1500 extra annual income, the principal lent = (1500 × 100) / 2.5 = ₹60,000.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, সুতৰ হাৰৰ বৃদ্ধি = 12.5% − 10% = 2.5%। যিহেতু মূলধনৰ 2.5% = ₹1500, সেয়েহে লগোৱা ধন = (1500 × 100) / 2.5 = ₹60,000।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002269",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person lent ₹5000 to his friend at 10% per annum simple interest for 3 years and lent the same amount to another friend at 10% per annum compound interest for 3 years. What will be the difference between the two?",
+      "as": "এজন ব্যক্তিয়ে ₹5000 নিজৰ এজন বন্ধুক 10% বাৰ্ষিক হাৰত সৰল সুতত 3 বছৰৰ বাবে আৰু আন এজন বন্ধুক 10% বাৰ্ষিক হাৰত চক্ৰবৃদ্ধি সুতত 3 বছৰৰ বাবে দিলে। দুয়োটাৰ কিমান পাৰ্থক্য হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹145",
+        "₹155",
+        "₹165",
+        "₹175"
+      ],
+      "as": [
+        "₹145",
+        "₹155",
+        "₹165",
+        "₹175"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For 3 years, the difference between compound interest and simple interest is D = P × (R/100)^2 × (300 + R)/100. Substituting P = 5000 and R = 10 gives D = 5000 × (1/10)^2 × (310/100) = 50 × 3.1 = ₹155.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 3 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য D = P × (R/100)^2 × (300 + R)/100 = 5000 × (10/100)^2 × (310/100) = 50 × 3.1 = ₹155।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002270",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Hari lends 1/3 of his total money at 7%, 1/4 at 8% per annum, and the remaining at 10% per annum simple interest. If his annual income is ₹1683, how much money did he have?",
+      "as": "হৰিয়ে নিজৰ মুঠ ধনৰ 1/3 অংশ 7% হাৰত, 1/4 অংশ 8% বাৰ্ষিক হাৰত আৰু বাকী অংশ 10% বাৰ্ষিক হাৰত সৰল সুতত দিয়ে। তেওঁৰ বাৰ্ষিক আয় ₹1683 হ'লে, তেওঁৰ ওচৰত কিমান ধন আছিল?"
+    },
+    "options": {
+      "en": [
+        "18800",
+        "19800",
+        "20800",
+        "21800"
+      ],
+      "as": [
+        "18800",
+        "19800",
+        "20800",
+        "21800"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let total money be x. Remaining fraction = 1 − 1/3 − 1/4 = 5/12. Annual income = (x/3)×7/100 + (x/4)×8/100 + (5x/12)×10/100 = (28x + 24x + 50x) / 1200 = 102x / 1200 = 1683. Thus, x = (1683 × 1200) / 102 = ₹19,800.",
+      "as": "বাকী অংশ = 1 − 1/3 − 1/4 = 5/12। মুঠ বাৰ্ষিক সুত = (7x/300) + (8x/400) + (50x/1200) = 102x / 1200 = 1683। গতিকে মুঠ ধন x = (1683 × 1200) / 102 = ₹19,800।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002271",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum doubles in 10 years at simple interest. In how many years will the same sum triple at the same rate of interest?",
+      "as": "এটা ধনৰাশি সৰল সুতত 10 বছৰত দুগুণ হয়। কিমান বছৰত এই সমান সুতৰ হাৰত তিনিগুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "25 years",
+        "22 years",
+        "20 years",
+        "15 years"
+      ],
+      "as": [
+        "25 বছৰ",
+        "22 বছৰ",
+        "20 বছৰ",
+        "15 বছৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "When a sum doubles in 10 years, the simple interest earned equals the principal P, so the rate is 10% per annum. To triple, the interest earned must be 2P, which at the same rate takes 2 × 10 = 20 years.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 10 বছৰত ধন দুগুণ হ'লে সুত মূলধনৰ 1 গুণ হয় (সুতৰ হাৰ 10%)। ধন তিনিগুণ হ'বলৈ সুত মূলধনৰ 2 গুণ হ'ব লাগিব, অৰ্থাৎ লগা সময় = 2 × 10 = 20 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002272",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of money becomes 41/40 of the principal in 3 months at a particular rate of simple interest. What will be the annual rate of interest?",
+      "as": "কোনো ধন সৰল সুতৰ এক বিশেষ হাৰত 3 মাহত মূলধনৰ 41/40 হৈ যায়। সুতৰ বাৰ্ষিক হাৰ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1%",
+        "2.5%",
+        "5%",
+        "10%"
+      ],
+      "as": [
+        "1%",
+        "2.5%",
+        "5%",
+        "10%"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the principal be ₹40, so the amount after 3 months (3/12 = 1/4 year) is ₹41, giving simple interest = 41 − 40 = ₹1. Using SI = (P × R × T) / 100, (40 × R × 1/4) / 100 = 1 gives 10R = 100, so R = 10%.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, ধৰা হ'ল মূলধন ₹40, তেন্তে মিশ্ৰধন ₹41 আৰু সুত ₹1। সময় 3 মাহ = 1/4 বছৰ হোৱাত (40 × R × 1/4) / 100 = 1, অৰ্থাৎ বাৰ্ষিক সুতৰ হাৰ R = 10%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002273",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many years will a sum double itself at 18.75% per annum simple interest?",
+      "as": "কিমান বছৰত 18.75% বাৰ্ষিক সৰল সুতৰ হাৰত কোনো ধন দুগুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4 years 5 months",
+        "5 years 4 months",
+        "6 years 2 months",
+        "6 years 5 months"
+      ],
+      "as": [
+        "4 বছৰ 5 মাহ",
+        "5 বছৰ 4 মাহ",
+        "6 বছৰ 2 মাহ",
+        "6 বছৰ 5 মাহ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For a sum to double, simple interest must equal the principal (100% of principal). At 18.75% per annum, Time = 100 / 18.75 = 10000 / 1875 = 16 / 3 = 5 1/3 years. Since 1/3 year = 4 months, Time = 5 years 4 months.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, ধন দুগুণ হ'বলৈ সৰল সুত 100% হ'ব লাগিব। সেয়েহে সময় = 100 / 18.75 = 16 / 3 = 5 1/3 বছৰ, অৰ্থাৎ 5 বছৰ 4 মাহ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002274",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The amount of a certain sum in 2 years 4 months at 6% per annum is ₹4047. Find the principal (at simple interest)?",
+      "as": "কোনো ধনৰ 2 বছৰ 4 মাহৰ 6% বাৰ্ষিক সুতৰ হাৰত মিশ্ৰধন ₹4047 হয়, তেন্তে মূলধন নিৰ্ণয় কৰক (সৰল সুত)?"
+    },
+    "options": {
+      "en": [
+        "₹3500",
+        "₹3550",
+        "₹3600",
+        "₹3650"
+      ],
+      "as": [
+        "₹3500",
+        "₹3550",
+        "₹3600",
+        "₹3650"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Time = 2 years 4 months = 2 1/3 = 7/3 years. At 6% per annum, simple interest = P × 6 × (7/3) / 100 = 14P / 100. Total amount = P + 14P/100 = 114P/100 = 4047. Thus, P = (4047 × 100) / 114 = ₹3550.",
+      "as": "সময় = 2 বছৰ 4 মাহ = 7/3 বছৰ। 6% হাৰত সৰল সুত = P × 6 × (7/3) / 100 = 14P / 100। মিশ্ৰধন = 114P / 100 = 4047 হোৱাত মূলধন P = 404700 / 114 = ₹3550।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002275",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "At what annual rate of simple interest will the 10-year interest on any sum be 2/5 times that sum?",
+      "as": "সৰল সুতৰ কি বাৰ্ষিক হাৰত কোনো ধনৰ 10 বছৰৰ সুত সেই ধনৰ 2/5 গুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4%",
+        "5 2/3%",
+        "6%",
+        "6 2/3%"
+      ],
+      "as": [
+        "4%",
+        "5 2/3%",
+        "6%",
+        "6 2/3%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Given Simple Interest = (2/5)P and Time = 10 years. Using SI = (P × R × T) / 100, we have (P × 10 × R) / 100 = (2/5)P. Simplifying gives R / 10 = 2 / 5, so R = 4%.",
+      "as": "দিয়া আছে সুত = (2/5)P আৰু সময় = 10 বছৰ। গতিকে (P × 10 × R) / 100 = (2/5)P, যাৰ পৰা R / 10 = 2 / 5 অৰ্থাৎ সুতৰ হাৰ R = 4%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002276",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of money becomes 3 times in 5 years at simple interest. In how many years will the same sum become 6 times at the same rate of simple interest?",
+      "as": "5 বছৰত সৰল সুতত কোনো ধনৰাশি 3 গুণ হয়। সৰল সুতৰ একে হাৰত সেই ধনৰাশি কিমান বছৰত 6 গুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "10 years",
+        "12 years",
+        "12.5 years",
+        "10.5 years"
+      ],
+      "as": [
+        "10 বছৰ",
+        "12 বছৰ",
+        "12.5 বছৰ",
+        "10.5 বছৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using (n1 − 1) / t1 = (n2 − 1) / t2, where n1 = 3, t1 = 5, and n2 = 6: (3 − 1) / 5 = (6 − 1) / t2, which gives 2 / 5 = 5 / t2. Solving gives t2 = 25 / 2 = 12.5 years.",
+      "as": "সূত্ৰ (n1 − 1) / t1 = (n2 − 1) / t2 অনুসৰি (3 − 1) / 5 = (6 − 1) / t2 হ'ব। অৰ্থাৎ 2 / 5 = 5 / t2, গতিকে t2 = 25 / 2 = 12.5 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002277",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The simple interest on ₹1650 at 4% per annum is ₹30 less than the simple interest on ₹1800 at the same rate. What is the time period of the sums lent?",
+      "as": "₹1650-ৰ ওপৰত 4% বাৰ্ষিক হাৰত পোৱা সৰল সুত সমান হাৰত ₹1800-ৰ ওপৰত পোৱা সৰল সুততকৈ ₹30 কম। ধাৰে দিয়া ধনৰ সময়সীমা কিমান?"
+    },
+    "options": {
+      "en": [
+        "6 years",
+        "5 years",
+        "4 years",
+        "3 years"
+      ],
+      "as": [
+        "6 বছৰ",
+        "5 বছৰ",
+        "4 বছৰ",
+        "3 বছৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The difference in principal is 1800 − 1650 = ₹150. At 4% per annum for T years, the difference in simple interest is (150 × 4 × T) / 100 = 30. Solving gives 6T = 30, so T = 5 years.",
+      "as": "মূলধনৰ পাৰ্থক্য = 1800 − 1650 = ₹150। 4% হাৰত T বছৰৰ সুতৰ পাৰ্থক্য = (150 × 4 × T) / 100 = 30। ইয়াৰ পৰা 6T = 30, গতিকে সময় T = 5 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002278",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a sum doubles itself in 8 years at simple interest, find the rate of interest?",
+      "as": "যদি 8 বছৰত কোনো ধন সৰল সুতৰ হাৰত দুগুণ হয়, তেন্তে সুতৰ হাৰ নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "12 1/2%",
+        "12%",
+        "12 2/3%",
+        "8 2/3%"
+      ],
+      "as": [
+        "12 1/2%",
+        "12%",
+        "12 2/3%",
+        "8 2/3%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "When a sum doubles in t = 8 years, the simple interest equals the principal. Using the formula r = ((n − 1) / t) × 100 with n = 2 and t = 8, we get r = ((2 − 1) / 8) × 100 = 100 / 8 = 12 1/2%.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 8 বছৰত কোনো ধন দুগুণ হ'লে সুতৰ হাৰ r = ((n − 1) / t) × 100 = ((2 − 1) / 8) × 100 = 100 / 8 = 12 1/2%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002279",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a sum doubles itself in 15 years at a rate of simple interest, tell what will be the rate of interest?",
+      "as": "যদি কোনো ৰাশি 15 বছৰত সৰল সুতৰ হাৰত দুগুণ হয়, তেন্তে সুতৰ হাৰ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6 2/3%",
+        "5 1/2%",
+        "6%",
+        "25"
+      ],
+      "as": [
+        "6 2/3%",
+        "5 1/2%",
+        "6%",
+        "25"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since the sum doubles in t = 15 years, the simple interest equals the principal. Using r = ((n − 1) / t) × 100 with n = 2 and t = 15, we get r = (1 / 15) × 100 = 20 / 3 = 6 2/3%.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 15 বছৰত কোনো ৰাশি দুগুণ হ'লে সুতৰ হাৰ r = ((2 − 1) / 15) × 100 = 100 / 15 = 20 / 3 = 6 2/3%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002280",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how much time will a sum double itself at 12.5% per annum simple interest?",
+      "as": "কিমান সময়ত কোনো ধন 12.5% বাৰ্ষিক সৰল সুতৰ হাৰত দুগুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "10 years",
+        "4 years",
+        "6 years",
+        "8 years"
+      ],
+      "as": [
+        "10 বছৰ",
+        "4 বছৰ",
+        "6 বছৰ",
+        "8 বছৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "When a sum doubles at simple interest, the interest earned is 100% of the principal. Using t = ((n − 1) / r) × 100 with n = 2 and r = 12.5%, we get t = (1 / 12.5) × 100 = 8 years.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 12.5% বাৰ্ষিক হাৰত কোনো ধন দুগুণ হ'বলৈ লগা সময় t = ((2 − 1) / 12.5) × 100 = 100 / 12.5 = 8 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002281",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the annual rate of simple interest at which the interest for 3½ years on ₹13000 is ₹6370?",
+      "as": "সৰল সুতৰ হাৰ কিমান য'ত ₹13000-ৰ 3½ বছৰৰ বাবে সুত ₹6370 হয়?"
+    },
+    "options": {
+      "en": [
+        "14%",
+        "5%",
+        "10%",
+        "12%"
+      ],
+      "as": [
+        "14%",
+        "5%",
+        "10%",
+        "12%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Given Principal = ₹13,000, Time = 3½ = 7/2 years, and Simple Interest = ₹6,370. Using Rate = (SI × 100) / (Principal × Time), we get Rate = (6370 × 100 × 2) / (13000 × 7) = 1274 / 91 = 14%.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, দিয়া আছে মূলধন = ₹13000, সময় = 7/2 বছৰ আৰু সুত = ₹6370। গতিকে হাৰ = (6370 × 100 × 2) / (13000 × 7) = 14%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002282",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "₹2600 was lent on interest in two parts. If the simple interest on the first part at 5% per annum for 3 years is equal to the simple interest on the second part at 4% per annum for 6 years, what is the second part?",
+      "as": "₹2600 দুটা ভাগত সুতত দিয়া হ'ল। যদি 5% বাৰ্ষিক হাৰত 3 বছৰৰ বাবে প্ৰথম ভাগৰ সৰল সুত, 4% বাৰ্ষিক হাৰত 6 বছৰৰ বাবে দ্বিতীয় ভাগৰ সৰল সুতৰ সমান হয়, তেন্তে দ্বিতীয় ভাগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹1000",
+        "₹1600",
+        "₹1300",
+        "₹900"
+      ],
+      "as": [
+        "₹1000",
+        "₹1600",
+        "₹1300",
+        "₹900"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the first part be x and the second part be (2600 − x). Equating their simple interests: (x × 5 × 3) / 100 = ((2600 − x) × 4 × 6) / 100, which gives 15x = 24(2600 − x), or 5x = 8(2600 − x). Thus 13x = 8 × 2600, so x = 1600, and the second part = 2600 − 1600 = ₹1000.",
+      "as": "প্ৰথম ভাগ x হ'লে দ্বিতীয় ভাগ = 2600 − x। প্ৰশ্ন মতে (x × 5 × 3)/100 = ((2600 − x) × 4 × 6)/100, যাৰ পৰা 13x = 2600 × 8, অৰ্থাৎ x = 1600। গতিকে দ্বিতীয় ভাগ = 2600 − 1600 = ₹1000।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002283",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many years will a sum become four times itself at 20% per annum simple interest?",
+      "as": "কিমান বছৰত এটা ধনৰাশি 20% বাৰ্ষিক সৰল সুতৰ হাৰত চাৰিগুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "15",
+        "20",
+        "8",
+        "12"
+      ],
+      "as": [
+        "15",
+        "20",
+        "8",
+        "12"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For a sum to become 4 times itself, the simple interest earned must be 4 − 1 = 3 times the principal (300% of principal). Using t = ((n − 1) / r) × 100 = ((4 − 1) / 20) × 100 = (3 / 20) × 100 = 15 years.",
+      "as": "কোনো ধনৰাশি 4 গুণ হ'লে সৰল সুত মূলধনৰ 4 − 1 = 3 গুণ হয়। গতিকে সময় t = ((4 − 1) / 20) × 100 = (3 / 20) × 100 = 15 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002284",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The simple interest on a sum for 4 years is 1/5 of the principal. What will be the annual rate of interest?",
+      "as": "কোনো ধনৰ 4 বছৰৰ সৰল সুত মূলধনৰ 1/5। সুতৰ বাৰ্ষিক হাৰ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4%",
+        "5%",
+        "6%",
+        "None of these"
+      ],
+      "as": [
+        "4%",
+        "5%",
+        "6%",
+        "ইয়াৰ কোনো এটা নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the principal be ₹5, so the simple interest for 4 years is (1/5) × 5 = ₹1. Using Rate = (SI × 100) / (Principal × Time), we get Rate = (1 × 100) / (5 × 4) = 100 / 20 = 5%.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, ধৰা হ'ল মূলধন ₹5, তেন্তে 4 বছৰৰ সুত = ₹1। গতিকে সুতৰ বাৰ্ষিক হাৰ = (1 × 100) / (5 × 4) = 100 / 20 = 5%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002285",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "₹4000 was divided into two parts such that the first part is invested at 3% and the second part at 5% annual interest. If the simple interest for one full year on the entire investment is ₹144, what is the amount of the first part?",
+      "as": "₹4000-ক দুটা ভাগত এনেদৰে ভাগ কৰা হ'ল যাতে প্ৰথম ভাগ 3% আৰু দ্বিতীয় ভাগ 5% বাৰ্ষিক সুতত বিনিয়োগ কৰা হয়। যদি গোটেই বিনিয়োগত এবছৰৰ সৰল সুত ₹144 হয়, তেন্তে প্ৰথম ভাগৰ পৰিমাণ কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹2500",
+        "₹2400",
+        "₹2700",
+        "₹2800"
+      ],
+      "as": [
+        "₹2500",
+        "₹2400",
+        "₹2700",
+        "₹2800"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the first part be x and the second part be (4000 − x). Total 1-year interest is (x × 3 × 1)/100 + ((4000 − x) × 5 × 1)/100 = 144. Multiplying by 100 gives 3x + 20000 − 5x = 14400, so 2x = 5600 and x = ₹2800.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, ধৰা হ'ল প্ৰথম ভাগ x আৰু দ্বিতীয় ভাগ y। তেন্তে x + y = 4000 আৰু (3x + 5y)/100 = 144। সমাধান কৰিলে 2x = 5600 অৰ্থাৎ প্ৰথম ভাগ x = ₹2800।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002286",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of simple interest rates in two banks A and B is 5:4. A person wants to deposit his total savings in these two banks in such a way that he receives equal half-yearly interest from both banks. In what ratio should he deposit his savings in banks A and B?",
+      "as": "দুটা বেংক A আৰু B-ত সৰল সুতৰ হাৰৰ অনুপাত 5:4। এজন ব্যক্তিয়ে দুয়োটা বেংকত নিজৰ মুঠ সঞ্চয় এনেদৰে জমা কৰিব বিচাৰে যাতে দুয়োটাৰ পৰা সমান অৰ্ধ-বাৰ্ষিক সুত পায়। তেওঁ বেংক A আৰু B-ত কি অনুপাতত ধন জমা কৰিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "5 : 2",
+        "2 : 5",
+        "4 : 5",
+        "5 : 4"
+      ],
+      "as": [
+        "5 : 2",
+        "2 : 5",
+        "4 : 5",
+        "5 : 4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let his deposits in banks A and B be x and y respectively, and the interest rates be 5r and 4r. For equal half-yearly interest (T = 1/2 year), (x × 5r × 1/2)/100 = (y × 4r × 1/2)/100, which gives 5x = 4y, so x / y = 4 / 5, or 4 : 5.",
+      "as": "ধৰা হ'ল সঞ্চয় x আৰু y। দুয়োটাৰ পৰা সমান সুত পোৱাত (x × 5 × T)/100 = (y × 4 × T)/100, অৰ্থাৎ 5x = 4y। গতিকে অনুপাত x / y = 4 / 5 অৰ্থাৎ 4 : 5।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002287",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a sum doubles in 7 years at a certain rate of simple interest, in how many years will it become four times?",
+      "as": "কোনো ধন এক নিৰ্দিষ্ট সৰল সুতৰ হাৰত 7 বছৰত দুগুণ হ'লে, কিমান বছৰত ই চাৰিগুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "14",
+        "16",
+        "18",
+        "21"
+      ],
+      "as": [
+        "14",
+        "16",
+        "18",
+        "21"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the formula (n1 − 1) / t1 = (n2 − 1) / t2, where n1 = 2, t1 = 7, and n2 = 4: (2 − 1) / 7 = (4 − 1) / t2, which gives 1 / 7 = 3 / t2, so t2 = 21 years.",
+      "as": "সূত্ৰ (n1 − 1) / t1 = (n2 − 1) / t2 অনুসৰি (2 − 1) / 7 = (4 − 1) / t2 হ'ব। ইয়াৰ পৰা 1 / 7 = 3 / t2, গতিকে t2 = 21 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002288",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The simple interest on a sum of money is 1/16 of that sum. If the number of years is equal to the number of annual percentage rate, what is the annual percentage rate?",
+      "as": "এটা ধনৰাশিৰ ওপৰত সৰল সুত সেই ধনৰাশিৰ 1/16। যদি বছৰৰ সংখ্যা বাৰ্ষিক শতাংশ হাৰৰ সংখ্যাৰ সমান হয়, তেন্তে বাৰ্ষিক শতাংশ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "2 1/2",
+        "3 1/3",
+        "6 2/3",
+        "3 1/2"
+      ],
+      "as": [
+        "2 1/2",
+        "3 1/3",
+        "6 2/3",
+        "3 1/2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let both the rate R and time T be equal to x. Since SI = (1/16)P, we have (P × x × x) / 100 = (1/16)P, which gives x^2 = 100 / 16. Taking the square root gives x = 10 / 4 = 2.5 = 2 1/2%.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, ধৰা হ'ল সুতৰ হাৰ আৰু সময় দুয়োটাই x। তেন্তে x^2 = (1/16) × 100 = 100/16। বৰ্গমূল ল'লে x = 10/4 = 2.5 অৰ্থাৎ 2 1/2%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002289",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the amount of interest on ₹4800 at 5% per annum simple interest for 2 1/2 years?",
+      "as": "₹4800 ৰাশিৰ 5% বাৰ্ষিক সৰল সুতৰ হাৰত 2 1/2 বছৰৰ সুতৰ পৰিমাণ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹400",
+        "₹450",
+        "₹500",
+        "₹600"
+      ],
+      "as": [
+        "₹400",
+        "₹450",
+        "₹500",
+        "₹600"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Given Principal = ₹4800, Rate = 5%, and Time = 2 1/2 = 5/2 years. Using Simple Interest = (P × R × T) / 100, we get SI = (4800 × 5 × 5) / (2 × 100) = 24 × 25 = ₹600.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, দিয়া আছে মূলধন = ₹4800, হাৰ = 5% আৰু সময় = 5/2 বছৰ। গতিকে সৰল সুত = (4800 × 5 × 5) / (2 × 100) = ₹600।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002290",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Kamal invests 1/5 of his money at 6%, 1/2 at 5%, and the remaining part at 10% simple interest. If his annual income is ₹234.5, what is his money?",
+      "as": "কমলে নিজৰ ধনৰ 1/5 অংশ 6%, 1/2 অংশ 5% আৰু বাকী অংশ 10% সৰল সুতত বিনিয়োগ কৰে। যদি তেওঁৰ বাৰ্ষিক আয় ₹234.5 হয়, তেন্তে তেওঁৰ ধন কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹2345",
+        "₹3200",
+        "₹3500",
+        "₹3750"
+      ],
+      "as": [
+        "₹2345",
+        "₹3200",
+        "₹3500",
+        "₹3750"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the total money be x. Remaining fraction = 1 − (1/5 + 1/2) = 3/10. Annual interest = (x/5)×6/100 + (x/2)×5/100 + (3x/10)×10/100 = (12x + 25x + 30x) / 1000 = 67x / 1000 = 234.5. Solving gives x = 234500 / 67 = ₹3500.",
+      "as": "বাকী অংশ = 1 − (1/5 + 1/2) = 3/10। মুঠ বাৰ্ষিক সুত = (6x/500) + (5x/200) + (30x/1000) = 67x / 1000 = 234.5। গতিকে মুঠ ধন x = 234500 / 67 = ₹3500।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002291",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a sum of money doubles in 12 years, in how many years will that sum triple?",
+      "as": "যদি এটা ধনৰাশি 12 বছৰত দুগুণ হয়, তেন্তে সেই ৰাশি কিমান বছৰত তিনিগুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "in 36 years",
+        "in 18 years",
+        "in 24 years",
+        "in 15 years"
+      ],
+      "as": [
+        "36 বছৰত",
+        "18 বছৰত",
+        "24 বছৰত",
+        "15 বছৰত"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the simple interest multiple formula (n1 − 1) / t1 = (n2 − 1) / t2 with n1 = 2, t1 = 12, and n2 = 3: (2 − 1) / 12 = (3 − 1) / t2, which gives 1 / 12 = 2 / t2, so t2 = 24 years.",
+      "as": "সূত্ৰ (n1 − 1) / t1 = (n2 − 1) / t2 অনুসৰি (2 − 1) / 12 = (3 − 1) / t2 হ'ব। ইয়াৰ পৰা 1 / 12 = 2 / t2, গতিকে t2 = 24 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002292",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A certain sum of money doubles in 3 years at a certain rate of compound interest. In 9 years, this sum becomes k times the original sum. What is the value of k?",
+      "as": "এটা নিৰ্দিষ্ট ৰাশি নিৰ্দিষ্ট চক্ৰবৃদ্ধি সুতৰ হাৰত 3 বছৰত দুগুণ হয়। 9 বছৰত এই ৰাশি মূল ৰাশিৰ k গুণ হ'ব। k-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "8",
+        "9",
+        "6"
+      ],
+      "as": [
+        "10",
+        "8",
+        "9",
+        "6"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In compound interest, if a sum becomes 2 times in 3 years, then in every subsequent 3-year period it multiplies by 2. Over 9 years (= 3 × 3 years), it becomes 2^3 = 8 times the original sum, so k = 8.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ ক্ষেত্ৰত প্ৰতিটো সমান সময়ৰ ব্যৱধানত মূলধন একে গুণিতকত বৃদ্ধি পায়। চক্ৰবৃদ্ধি সুতত ৰাশি 3 বছৰত 2 গুণ হ'লে 6 বছৰত 4 গুণ আৰু 9 বছৰত 2^3 = 8 গুণ হ'ব। গতিকে k-ৰ মান 8। সেয়েহে সঠিক মান 8 হ'ব।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002293",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A certain sum becomes three times itself in 8 years at a certain annual rate of simple interest. In how many years will it become five times?",
+      "as": "এক নিৰ্দিষ্ট ধন 8 বছৰত সৰল সুতৰ বাৰ্ষিক হাৰত নিজৰ তিনিগুণ হয়। কিমান বছৰত ই পাঁচগুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "16 years",
+        "18 years",
+        "20 years",
+        "None of these"
+      ],
+      "as": [
+        "16 বছৰ",
+        "18 বছৰ",
+        "20 বছৰ",
+        "ইয়াৰ কোনো এটা নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using (n1 − 1) / t1 = (n2 − 1) / t2 with n1 = 3, t1 = 8, and n2 = 5: (3 − 1) / 8 = (5 − 1) / t2, which simplifies to 2 / 8 = 4 / t2, giving t2 = 16 years.",
+      "as": "সূত্ৰ (n1 − 1) / t1 = (n2 − 1) / t2 অনুসৰি (3 − 1) / 8 = (5 − 1) / t2, অৰ্থাৎ 2 / 8 = 4 / t2। গতিকে t2 = 16 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002294",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The 3-year interest on ₹3000 is ₹1000. What is the percentage rate of interest?",
+      "as": "₹3000-ৰ 3 বছৰৰ সুত ₹1000 পোৱা যায়। শতাংশ সুতৰ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "10 1/3%",
+        "11%",
+        "11 1/3%",
+        "11 1/9%"
+      ],
+      "as": [
+        "10 1/3%",
+        "11%",
+        "11 1/3%",
+        "11 1/9%"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Given Principal = ₹3000, Time = 3 years, and Interest = ₹1000. Using Rate = (Interest × 100) / (Principal × Time), we get Rate = (1000 × 100) / (3000 × 3) = 100 / 9 = 11 1/9%.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, দিয়া আছে মূলধন = ₹3000, সময় = 3 বছৰ আৰু সুত = ₹1000। গতিকে সুতৰ হাৰ = (1000 × 100) / (3000 × 3) = 100 / 9 = 11 1/9%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002295",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Suresh borrows some money at 8% annual simple interest and lends it back at 12% annual simple interest for 5 years. If he receives ₹1000 more interest from this, what was that money?",
+      "as": "সুৰেশে 8% বাৰ্ষিক সৰল সুতৰ হাৰত কিছু ধন ধাৰে লৈ 12% বাৰ্ষিক সৰল সুতৰ হাৰত 5 বছৰৰ বাবে ওভতাই দিয়ে। ইয়াৰ পৰা যদি তেওঁ ₹1000 বেছি সুত পায়, তেন্তে সেই ধন কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "₹4000",
+        "₹4500",
+        "₹5000",
+        "₹20000"
+      ],
+      "as": [
+        "₹4000",
+        "₹4500",
+        "₹5000",
+        "₹20000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The net gain in annual interest rate is 12% − 8% = 4%. Over 5 years, the total extra interest earned is 4% × 5 = 20% of the principal. Since 20% of the principal equals ₹1000, the principal = (1000 × 100) / 20 = ₹5000.",
+      "as": "সুতৰ হাৰৰ পাৰ্থক্য = 12% − 8% = 4%। 5 বছৰত মুঠ অতিৰিক্ত সুত = 4 × 5 = 20%। যিহেতু মূলধনৰ 20% = ₹1000, সেয়েহে মূলধন = (1000 × 100) / 20 = ₹5000।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002296",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Narendra lends some part of ₹20,000 at 8% simple annual interest and the remaining part at 4/3% simple interest. At the end of the year, he earns an income of ₹800. What is the sum lent at 8% interest rate?",
+      "as": "নৰেন্দ্ৰই ₹20,000-ৰ কিছু অংশ 8% বাৰ্ষিক সৰল সুতৰ হাৰত আৰু বাকী অংশ 4/3% সৰল সুতৰ হাৰত ধাৰে দিয়ে। বছৰৰ শেষত তেওঁ ₹800 আয় অৰ্জন কৰে। 8% সুতৰ হাৰত ধাৰে দিয়া ধন কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹10000",
+        "₹6000",
+        "₹8000",
+        "₹12000"
+      ],
+      "as": [
+        "₹10000",
+        "₹6000",
+        "₹8000",
+        "₹12000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the sum lent at 8% be x, so the sum lent at 4/3% is (20000 − x). Total 1-year interest: (x × 8)/100 + ((20000 − x) × 4/3)/100 = 800. Multiplying by 300 gives 24x + 80000 − 4x = 240000, so 20x = 160000 and x = ₹8000.",
+      "as": "ধৰা হ'ল 8% হাৰত দিয়া ৰাশি x, তেন্তে 4/3% হাৰত দিয়া ৰাশি = 20000 − x। প্ৰশ্ন মতে (8x)/100 + ((20000 − x) × 4/3)/100 = 800। ইয়াৰ পৰা 20x = 160000, গতিকে x = ₹8000।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002297",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the simple interest on ₹24,000 at 8½% per annum for 8 months?",
+      "as": "₹24,000-ৰ 8½% বাৰ্ষিক সুতৰ হাৰত 8 মাহৰ সৰল সুত কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹1360",
+        "₹1480",
+        "₹1620",
+        "₹1560"
+      ],
+      "as": [
+        "₹1360",
+        "₹1480",
+        "₹1620",
+        "₹1560"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Given Principal = ₹24,000, Rate = 8½% = 17/2%, and Time = 8 months = 8/12 = 2/3 year. Simple Interest = (24000 × 17 × 8) / (100 × 2 × 12) = 10 × 17 × 8 = ₹1360.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, মূলধন = ₹24,000, হাৰ = 17/2% আৰু সময় = 8/12 বছৰ। গতিকে সৰল সুত = (24000 × 17 × 8) / (100 × 2 × 12) = 10 × 17 × 8 = ₹1360।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002298",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a sum becomes ₹2600 in 6 years at 5% annual simple interest, then the sum is?",
+      "as": "যদি কোনো ৰাশি 5% বাৰ্ষিক সৰল সুতৰ হাৰত 6 বছৰত ₹2600 হয়, তেন্তে ৰাশিটো হ'ল?"
+    },
+    "options": {
+      "en": [
+        "₹1800",
+        "₹1500",
+        "₹2000",
+        "₹2200"
+      ],
+      "as": [
+        "₹1800",
+        "₹1500",
+        "₹2000",
+        "₹2200"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "At 5% per annum for 6 years, total simple interest = 5 × 6 = 30% of the principal, so the amount is 130% of the principal. Using P = (Amount × 100) / (100 + R × T), we get P = (2600 × 100) / 130 = ₹2000.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 5% হাৰত 6 বছৰৰ সুত = 30%, অৰ্থাৎ মিশ্ৰধন = 130%। গতিকে মূলধন P = (2600 × 100) / (100 + 5 × 6) = 260000 / 130 = ₹2000।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002299",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of money at simple interest becomes ₹500 in 2 years and ₹900 in 4 years. That sum will be?",
+      "as": "কোনো ধন সৰল সুতৰ হাৰত 2 বছৰত ₹500 আৰু 4 বছৰত ₹900 হয়। সেই ধন হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹100",
+        "₹200",
+        "₹300",
+        "₹400"
+      ],
+      "as": [
+        "₹100",
+        "₹200",
+        "₹300",
+        "₹400"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The amount grows from ₹500 in 2 years to ₹900 in 4 years, so the simple interest for 4 − 2 = 2 years is 900 − 500 = ₹400. Subtracting 2 years' interest from the 2-year amount gives the principal = 500 − 400 = ₹100.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 2 বছৰৰ পৰা 4 বছৰ অৰ্থাৎ 2 বছৰৰ সুত = 900 − 500 = ₹400। 2 বছৰৰ মিশ্ৰধন ₹500-ৰ পৰা 2 বছৰৰ সুত বাদ দিলে মূলধন = 500 − 400 = ₹100।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002300",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of money doubles in 8 years at simple interest; how much time will it take to become 4 times?",
+      "as": "কোনো ধন সৰল সুতৰ হাৰত 8 বছৰত দুগুণ হয়, 4 গুণ হ'বলৈ ইয়াক কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "24 years",
+        "16 years",
+        "32 years",
+        "12 years"
+      ],
+      "as": [
+        "24 বছৰ",
+        "16 বছৰ",
+        "32 বছৰ",
+        "12 বছৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using (n1 − 1) / t1 = (n2 − 1) / t2 with n1 = 2, t1 = 8, and n2 = 4: (2 − 1) / 8 = (4 − 1) / t2, which gives 1 / 8 = 3 / t2, so t2 = 8 × 3 = 24 years.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, সূত্ৰ (n1 − 1) / t1 = (n2 − 1) / t2 অনুসৰি (2 − 1) / 8 = (4 − 1) / t2 হ'ব। গতিকে t2 = 8 × 3 = 24 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002301",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "At what rate of simple interest will the 10-year interest on a sum be 2/5 of that sum?",
+      "as": "সৰল সুতৰ কি হাৰত কোনো ধনৰ 10 বছৰৰ সুত সেই ধনৰ 2/5 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4%",
+        "5 2/3%",
+        "6%",
+        "6 2/3%"
+      ],
+      "as": [
+        "4%",
+        "5 2/3%",
+        "6%",
+        "6 2/3%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Given Simple Interest = (2/5) × Principal and Time = 10 years. Using Rate = (SI × 100) / (Principal × Time), we substitute SI/P = 2/5 to get Rate = (2/5) × (100 / 10) = 4%.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, দিয়া আছে সুত = (2/5) × মূলধন আৰু সময় = 10 বছৰ। গতিকে সুতৰ হাৰ = (2/5) × (100 / 10) = 4%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002302",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A farmer deposited ₹200 in a mini bank at the simple interest rate of 10 paise per rupee every six months. What will be the total amount returned to him by the bank after 1½ years?",
+      "as": "এজন খেতিয়কে মিনি বেংকত ₹1-ত ছমাহত 10 পইচাকৈ সৰল সুতৰ হাৰত ₹200 জমা ৰাখিলে। 1½ বছৰ পিছত বেংকে তেওঁক ঘূৰাই দিয়া মুঠ ধনৰাশি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹240",
+        "₹260",
+        "₹275",
+        "₹300"
+      ],
+      "as": [
+        "₹240",
+        "₹260",
+        "₹275",
+        "₹300"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Ten paise per rupee per six months is 10% for each half year, so ₹200 earns ₹20 in every six months. In 1½ years, that is three six-month periods, the interest is 20 × 3 = ₹60, and the amount returned is 200 + 60 = ₹260. Hence, (b) ₹260 is correct.",
+      "as": "প্ৰতি ছমাহত ₹1-ত 10 পইচা অৰ্থাৎ প্ৰতি ছমাহত 10% সুত, গতিকে ₹200-ত 6 মাহৰ সুত = ₹20। 1½ বছৰ (3টা ছমাহী) বাবে মুঠ সুত = 20 × 3 = ₹60, আৰু ঘূৰাই দিয়া মুঠ ধন = 200 + 60 = ₹260। সেয়ে সঠিক উত্তৰ (b) ₹260।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002303",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A earns an interest of ₹2880 on a certain sum when that sum is invested for 3 years at R% per annum simple interest. B earns an interest of ₹4000 on a certain sum when that sum is invested for 5 years at R% per annum simple interest. By what percentage is the sum invested by A more than the sum invested by B?",
+      "as": "A-এ এটা নিৰ্দিষ্ট ধনৰাশি R% বাৰ্ষিক সৰল সুতত 3 বছৰৰ বাবে বিনিয়োগ কৰি ₹2880 সুত পায়। B-এ এটা নিৰ্দিষ্ট ধনৰাশি R% বাৰ্ষিক সৰল সুতত 5 বছৰৰ বাবে বিনিয়োগ কৰি ₹4000 সুত পায়। A-এ বিনিয়োগ কৰা ধনৰাশি B-তকৈ কিমান শতাংশ অধিক?"
+    },
+    "options": {
+      "en": [
+        "33 1/3%",
+        "30%",
+        "40%",
+        "20%"
+      ],
+      "as": [
+        "33 1/3%",
+        "30%",
+        "40%",
+        "20%"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For A, P1 = (2880 × 100) / (3 × R) = 96000 / R. For B, P2 = (4000 × 100) / (5 × R) = 80000 / R. Therefore, percentage by which P1 exceeds P2 = ((96000/R − 80000/R) / (80000/R)) × 100 = (16000 / 80000) × 100 = 20%.",
+      "as": "A-ৰ মূলধন P1 = (2880 × 100)/(3R) = 96000/R আৰু B-ৰ মূলধন P2 = (4000 × 100)/(5R) = 80000/R। গতিকে শতকৰা অধিক = ((96000 − 80000) / 80000) × 100 = (16000 / 80000) × 100 = 20%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002304",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many years will a sum of money triple at 5% per annum interest rate?",
+      "as": "কিমান বছৰত এটা ধনৰাশি 5% বাৰ্ষিক সুতৰ হাৰত তিনিগুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "30 years",
+        "40 years",
+        "20 years",
+        "25 years"
+      ],
+      "as": [
+        "30 বছৰ",
+        "40 বছৰ",
+        "20 বছৰ",
+        "25 বছৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For a sum to triple (amount = 3P), the simple interest earned must be 3P − P = 2P (200% of principal). At an annual rate of 5%, Time = (200 / 5) = 40 years.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, ধনৰাশি তিনিগুণ হ'লে সৰল সুত মূলধনৰ 2 গুণ (200%) হয়। বাৰ্ষিক 5% সুতৰ হাৰত সময় = (2 × 100) / 5 = 40 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002305",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A lent ₹6500 to B for 2 years and ₹8000 to C for 4 years at the same rate of interest on simple interest, and received a total of ₹4500 as interest from both. What is the annual rate of interest?",
+      "as": "A-এ B-ক 2 বছৰৰ বাবে ₹6500 আৰু C-ক 4 বছৰৰ বাবে ₹8000 সমান সুতৰ হাৰত সৰল সুতত দিলে আৰু দুয়োৰে পৰা মুঠ ₹4500 সুত পালে। বাৰ্ষিক সুতৰ হাৰ হ'ল?"
+    },
+    "options": {
+      "en": [
+        "10%",
+        "7%",
+        "8%",
+        "5%"
+      ],
+      "as": [
+        "10%",
+        "7%",
+        "8%",
+        "5%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the annual rate of interest be r%. Total interest = (6500 × 2 × r) / 100 + (8000 × 4 × r) / 100 = 130r + 320r = 450r. Since 450r = 4500, we get r = 4500 / 450 = 10%.",
+      "as": "ধৰা হ'ল সুতৰ হাৰ r%। মুঠ সুত = (6500 × 2 × r)/100 + (8000 × 4 × r)/100 = 130r + 320r = 450r = 4500। গতিকে হাৰ r = 4500 / 450 = 10%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002306",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the simple interest on ₹10640 for x years at 5% rate is ₹3724, find the value of x?",
+      "as": "₹10640-ৰ x বছৰত 5% হাৰত সৰল সুত ₹3724 হ'লে x-ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "9 years",
+        "6 years",
+        "8 years",
+        "7 years"
+      ],
+      "as": [
+        "9 বছৰ",
+        "6 বছৰ",
+        "8 বছৰ",
+        "7 বছৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Given Principal = ₹10640, Rate = 5%, and Simple Interest = ₹3724. Using SI = (P × R × T) / 100, we get (10640 × 5 × x) / 100 = 3724, so x = (3724 × 100) / (10640 × 5) = 372400 / 53200 = 7 years.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, দিয়া আছে মূলধন = ₹10640, হাৰ = 5% আৰু সুত = ₹3724। গতিকে x = (3724 × 100) / (10640 × 5) = 7 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002307",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The simple interest on a sum of money is 11 1/9% of that sum, and the number of years is equal to the percentage annual rate of interest. What will be the simple interest on a sum of ₹12600 for 2 4/5 years at the same rate?",
+      "as": "কোনো ধনৰাশিৰ ওপৰত সৰল সুত সেই ধনৰাশিৰ 11 1/9% আৰু বছৰৰ সংখ্যা বাৰ্ষিক সুতৰ হাৰৰ সমান। একে হাৰত ₹12600 ধনৰাশিৰ 2 4/5 বছৰৰ সৰল সুত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1216",
+        "1176",
+        "1164",
+        "1224"
+      ],
+      "as": [
+        "1216",
+        "1176",
+        "1164",
+        "1224"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 11 1/9% = 1/9, let rate = time = r. Then r^2 / 100 = 1 / 9, giving r = 10/3%. Now for Principal = ₹12600, Time = 2 4/5 = 14/5 years, and Rate = 10/3%, SI = (12600 × 14 × 10) / (100 × 5 × 3) = ₹1176.",
+      "as": "11 1/9% = 1/9 হোৱাত r^2 / 100 = 1/9, অৰ্থাৎ r = 10/3%। এতিয়া মূলধন ₹12600-ৰ বাবে 14/5 বছৰত সৰল সুত = (12600 × 14 × 10) / (100 × 5 × 3) = ₹1176।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002308",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "At 9% per annum simple interest, a certain sum amounts to ₹11760 in 2 1/2 years. What will be the simple interest on the same sum at 15% per annum for 4 2/5 years?",
+      "as": "9% বাৰ্ষিক সৰল সুতত, 2 1/2 বছৰত এটা নিৰ্দিষ্ট ধনৰাশি ₹11760 হয়। 15% বাৰ্ষিক হাৰত 4 2/5 বছৰৰ বাবে একে ধনৰাশিৰ সৰল সুত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹6336",
+        "₹6433",
+        "₹6436",
+        "₹6363"
+      ],
+      "as": [
+        "₹6336",
+        "₹6433",
+        "₹6436",
+        "₹6363"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "First, P = (11760 × 100) / (100 + 9 × 2.5) = 1176000 / 122.5 = ₹9600. Now, for ₹9600 at 15% per annum for 4 2/5 = 22/5 years, Simple Interest = (9600 × 15 × 22) / (100 × 5) = 96 × 3 × 22 = ₹6336.",
+      "as": "মূলধন P = (11760 × 100) / (100 + 9 × 2.5) = 1176000 / 122.5 = ₹9600। এতিয়া 15% হাৰত 22/5 বছৰত সৰল সুত = (9600 × 15 × 22) / (100 × 5) = ₹6336।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002309",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The simple interest on a certain sum at 6% annual interest for 5 1/2 years is ₹2541. What will be the amount of the same sum in 5 2/3 years at 8 1/7% annual interest?",
+      "as": "এটা নিৰ্দিষ্ট ধনৰাশিৰ 6% বাৰ্ষিক সুতৰ হাৰত 5 1/2 বছৰৰ সৰল সুত ₹2541। সেই একে ৰাশিৰ 5 2/3 বছৰত 8 1/7% বাৰ্ষিক সুতৰ হাৰত মিশ্ৰধন কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹11253",
+        "₹12153",
+        "₹11235",
+        "₹13125"
+      ],
+      "as": [
+        "₹11253",
+        "₹12153",
+        "₹11235",
+        "₹13125"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the sum be x. Since (x × 6 × 11/2) / 100 = 2541, 33x = 254100, giving x = ₹7700. Next, at 8 1/7% = 57/7% for 5 2/3 = 17/3 years, SI = (7700 × 17 × 57) / (3 × 100 × 7) = 11 × 17 × 19 = ₹3553. Total amount = 7700 + 3553 = ₹11253.",
+      "as": "(x × 6 × 11/2)/100 = 2541 হোৱাত মূলধন x = ₹7700। 57/7% হাৰত 17/3 বছৰৰ সৰল সুত = (7700 × 17 × 57) / (300 × 7) = ₹3553। গতিকে মুঠ মিশ্ৰধন = 7700 + 3553 = ₹11253।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002310",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Amit borrowed ₹8000 from a moneylender at simple interest for as many years as the rate of interest. If he paid ₹2000 as interest at the end of the loan period, what was the rate of interest?",
+      "as": "অমিতে সুতৰ হাৰৰ সমান বছৰৰ বাবে এজন মহাজনৰ পৰা সৰল সুতত ₹8000 ধাৰে ল'লে। যদি ঋণৰ ম্যাদৰ শেষত তেওঁ ₹2000 সুত দিলে, তেন্তে সুতৰ হাৰ কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "5%",
+        "8%",
+        "6%",
+        "7%"
+      ],
+      "as": [
+        "5%",
+        "8%",
+        "6%",
+        "7%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the rate of interest and the time period both be r. Using SI = (P × R × T) / 100, we have (8000 × r × r) / 100 = 2000, which simplifies to 80r^2 = 2000, so r^2 = 25 and r = 5%.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, ধৰা হ'ল সুতৰ হাৰ আৰু সময় দুয়োটাই r। তেন্তে (8000 × r × r) / 100 = 2000, অৰ্থাৎ 80r^2 = 2000। ইয়াৰ পৰা r^2 = 25, গতিকে সুতৰ হাৰ r = 5%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002311",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If under simple interest, a sum of ₹3000 becomes ₹3600 in two years, what is the rate of interest?",
+      "as": "যদি সৰল সুতৰ অধীনত ₹3000 ধনৰাশি দুবছৰত ₹3600 হয়, তেন্তে সুতৰ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "20% per annum",
+        "15% per annum",
+        "25% per annum",
+        "10% per annum"
+      ],
+      "as": [
+        "20% বাৰ্ষিক",
+        "15% বাৰ্ষিক",
+        "25% বাৰ্ষিক",
+        "10% বাৰ্ষিক"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The simple interest earned in 2 years = 3600 − 3000 = ₹600. Using Rate = (SI × 100) / (Principal × Time), we get Rate = (600 × 100) / (3000 × 2) = 60000 / 6000 = 10% per annum.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 2 বছৰৰ সৰল সুত = 3600 − 3000 = ₹600। গতিকে সুতৰ বাৰ্ষিক হাৰ = (600 × 100) / (3000 × 2) = 10% বাৰ্ষিক।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002312",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many years will a sum of money become sixteen times at 30% per annum simple interest?",
+      "as": "30% বাৰ্ষিক সৰল সুতৰ হাৰত এটা ধনৰাশি কিমান বছৰত ষোল্লগুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "25",
+        "50",
+        "30",
+        "40"
+      ],
+      "as": [
+        "25",
+        "50",
+        "30",
+        "40"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For a sum to become 16 times itself, the simple interest earned must be 16 − 1 = 15 times the principal (1500% of principal). At 30% per annum, Time = 1500 / 30 = 50 years.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, ধনৰাশি 16 গুণ হ'লে সৰল সুত = 16 − 1 = 15 গুণ (1500%) হয়। বাৰ্ষিক 30% হাৰত সময় = 1500 / 30 = 50 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002313",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the number of years in which an invested sum doubles at 8% per annum simple interest?",
+      "as": "সেই বছৰৰ সংখ্যা নিৰ্ণয় কৰক য'ত 8% বাৰ্ষিক সৰল সুতত বিনিয়োগ কৰা ধনৰাশি দুগুণ হয়?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "12½",
+        "8",
+        "12"
+      ],
+      "as": [
+        "10",
+        "12½",
+        "8",
+        "12"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "When an invested sum doubles itself at simple interest, the simple interest earned equals 100% of the original principal. At an annual interest rate of 8%, the time required is 100 / 8 = 12.5 = 12½ years.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, বিনিয়োগ কৰা ধন দুগুণ হ'লে সুত মূলধনৰ 100% সমান হয়। 8% বাৰ্ষিক হাৰত সময় = 100 / 8 = 12½ বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002314",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On a certain sum, the annual interest rate is 4% for the first two years, 6% for the next four years, and 8% for the next three years. If the total simple interest earned at the end of 9 years is ₹1120, what is that sum?",
+      "as": "এটা নিৰ্দিষ্ট ধনৰাশিত প্ৰথম দুবছৰ 4%, পিছৰ চাৰি বছৰ 6% আৰু তাৰ পিছৰ তিনি বছৰ 8% বাৰ্ষিক সুতৰ হাৰ। যদি 9 বছৰৰ শেষত মুঠ সৰল সুত ₹1120 হয়, তেন্তে ধনৰাশি কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹1800",
+        "₹2240",
+        "₹2000",
+        "₹1600"
+      ],
+      "as": [
+        "₹1800",
+        "₹2240",
+        "₹2000",
+        "₹1600"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Total interest percentage over 9 years = (4% × 2) + (6% × 4) + (8% × 3) = 8% + 24% + 24% = 56%. Since 56% of the principal equals ₹1120, the principal = (1120 × 100) / 56 = ₹2000.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 9 বছৰত মুঠ সুতৰ শতাংশ = (4×2) + (6×4) + (8×3) = 8 + 24 + 24 = 56%। যিহেতু মূলধনৰ 56% = ₹1120, সেয়েহে মূলধন = (1120 × 100) / 56 = ₹2000।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002315",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On 31 December 2015, A borrowed ₹1000 from his friend B on the condition that he would return it after one year with simple interest at 12%. However, A becomes able to return the money on 1 May 2016. How much money does A have to return to B?",
+      "as": "A-এ 31 ডিচেম্বৰ 2015-ত বন্ধু B-ৰ পৰা ₹1000 এই চৰ্তত ধাৰে ল'লে যে এবছৰ পিছত 12% সৰল সুতসহ ঘূৰাই দিব। কিন্তু A-এ 1 মে' 2016-তে ধন ঘূৰাই দিয়ে। B-ক কিমান ধন ঘূৰাই দিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "₹1040",
+        "₹1331.5",
+        "₹1120",
+        "₹1045"
+      ],
+      "as": [
+        "₹1040",
+        "₹1331.5",
+        "₹1120",
+        "₹1045"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The duration from 31 December 2015 to 1 May 2016 covers January, February, March, and April, which is 4 months = 4/12 = 1/3 year. Simple interest for 4 months = (1000 × 12 × 4) / (100 × 12) = ₹40. Total amount returned = 1000 + 40 = ₹1040.",
+      "as": "31 ডিচেম্বৰ 2015-ৰ পৰা 1 মে' 2016-লৈ মুঠ সময় = 4 মাহ। 4 মাহৰ সৰল সুত = (1000 × 12 × 4) / (100 × 12) = ₹40। গতিকে ঘূৰাই দিয়া মুঠ ধন = 1000 + 40 = ₹1040।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002316",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A certain sum was invested on simple interest. The amount received after five years was 1 1/4 times the amount received after three years. What was the percentage rate of interest?",
+      "as": "এটা নিৰ্দিষ্ট ধনৰাশি সৰল সুতত বিনিয়োগ কৰা হৈছিল। পাঁচ বছৰৰ পিছত পোৱা মিশ্ৰধন তিনি বছৰৰ পিছত পোৱা মিশ্ৰধনৰ 1 1/4 গুণ আছিল। সুতৰ শতাংশ হাৰ আছিল?"
+    },
+    "options": {
+      "en": [
+        "25%",
+        "10%",
+        "15%",
+        "20%"
+      ],
+      "as": [
+        "25%",
+        "10%",
+        "15%",
+        "20%"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the amount after 3 years be ₹x, so the amount after 5 years is (5/4)x. Thus, 2 years' simple interest = (5/4)x − x = x/4, meaning 1 year's interest = x/8 and 3 years' interest = 3x/8. Principal = x − 3x/8 = 5x/8. Rate = ((3x/8) × 100) / ((5x/8) × 3) = 20%.",
+      "as": "3 বছৰৰ মিশ্ৰধন x হ'লে 5 বছৰৰ মিশ্ৰধন 5x/4। এতেকে 2 বছৰৰ সুত = x/4 আৰু 3 বছৰৰ সুত = 3x/8। মূলধন = x − 3x/8 = 5x/8। গতিকে সুতৰ হাৰ = ((3x/8) × 100) / ((5x/8) × 3) = 20%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002317",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "₹2,64,000 is invested for 3 years at 8.25% annual simple interest. What will be the amount of interest?",
+      "as": "8.25% বাৰ্ষিক সৰল সুতত 3 বছৰৰ বাবে ₹2,64,000 বিনিয়োগ কৰা হয়। সুতৰ ৰাশি কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹21780",
+        "₹65340",
+        "₹87120",
+        "₹43560"
+      ],
+      "as": [
+        "₹21780",
+        "₹65340",
+        "₹87120",
+        "₹43560"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Given Principal = ₹2,64,000, Rate = 8.25%, and Time = 3 years. Using Simple Interest = (Principal × Rate × Time) / 100, we get SI = (264000 × 8.25 × 3) / 100 = 2640 × 24.75 = ₹65,340.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, মূলধন = ₹2,64,000, হাৰ = 8.25% আৰু সময় = 3 বছৰ। গতিকে সৰল সুত = (264000 × 3 × 8.25) / 100 = ₹65,340।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002318",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of ₹15600 is invested partially at 7% per annum and the remaining sum at 9% per annum simple interest. If the total interest at the end of 3 years is ₹3738, how much sum was invested at 7% per annum?",
+      "as": "₹15600-ৰ ধনৰাশি আংশিকভাৱে 7% আৰু বাকী 9% বাৰ্ষিক সৰল সুতৰ হাৰত বিনিয়োগ কৰা হয়। যদি 3 বছৰৰ শেষত মুঠ সুত ₹3738 হয়, তেন্তে কিমান ধন 7% বাৰ্ষিক হাৰত বিনিয়োগ কৰা হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "7700",
+        "7600",
+        "7900",
+        "7800"
+      ],
+      "as": [
+        "7700",
+        "7600",
+        "7900",
+        "7800"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let x be invested at 7% and (15600 − x) at 9% for 3 years. Total interest = (x × 7 × 3)/100 + ((15600 − x) × 9 × 3)/100 = 3738. Simplifying gives 21x + 421200 − 27x = 373800, so 6x = 47400 and x = ₹7900.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, ধৰা হ'ল ₹x 7% হাৰত আৰু (15600 − x) 9% হাৰত লগোৱা হ'ল। তেন্তে 21x + 27(15600 − x) = 373800, যাৰ পৰা 6x = 47400 অৰ্থাৎ x = ₹7900।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002319",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how much time will a sum double itself at 8% simple interest?",
+      "as": "8% সৰল সুতত কোনো ধনৰাশি কিমান সময়ত দুগুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "12.5 years",
+        "6 years",
+        "5 years",
+        "8 years"
+      ],
+      "as": [
+        "12.5 বছৰ",
+        "6 বছৰ",
+        "5 বছৰ",
+        "8 বছৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "When a sum P doubles to 2P, the simple interest earned is 2P − P = P. Using P = (P × 8 × Time) / 100, we get Time = 100 / 8 = 12.5 years.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, মূলধন P দুগুণ অৰ্থাৎ 2P হ'লে সৰল সুত P হয়। গতিকে সময় = 100 / 8 = 12.5 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002320",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of money at simple interest becomes ₹1020 in 5 years and ₹1200 in 8 years. What is the value of the principal?",
+      "as": "কোনো ধনৰাশি সৰল সুতত 5 বছৰত ₹1020 আৰু 8 বছৰত ₹1200 হয়। মূলধনৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹820",
+        "₹780",
+        "₹700",
+        "₹720"
+      ],
+      "as": [
+        "₹820",
+        "₹780",
+        "₹700",
+        "₹720"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The amount increases from ₹1020 in 5 years to ₹1200 in 8 years, so the simple interest for 8 − 5 = 3 years is 1200 − 1020 = ₹180. Thus, 1 year's interest = ₹60, and 5 years' interest = 5 × 60 = ₹300. Principal = 1020 − 300 = ₹720.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 3 বছৰৰ সৰল সুত = 1200 − 1020 = ₹180, অৰ্থাৎ 1 বছৰৰ সুত = ₹60। গতিকে 5 বছৰৰ সুত = ₹300। সেয়েহে মূলধন = 1020 − 300 = ₹720।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002321",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a sum of money invested at simple interest becomes 7 times in 8 years, in how many years will it become 19 times?",
+      "as": "যদি সৰল সুতত লগোৱা কোনো ধনৰাশি 8 বছৰত 7 গুণ হয়, তেন্তে কিমান বছৰত ই 19 গুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "15",
+        "18",
+        "28",
+        "24"
+      ],
+      "as": [
+        "15",
+        "18",
+        "28",
+        "24"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using (n1 − 1) / t1 = (n2 − 1) / t2 with n1 = 7, t1 = 8, and n2 = 19: (7 − 1) / 8 = (19 − 1) / t2, which gives 6 / 8 = 18 / t2, so t2 = (18 × 8) / 6 = 24 years.",
+      "as": "সূত্ৰ (n1 − 1) / t1 = (n2 − 1) / t2 অনুসৰি (7 − 1) / 8 = (19 − 1) / t2 হ'ব। ইয়াৰ পৰা 6 / 8 = 18 / t2, গতিকে t2 = (18 × 8) / 6 = 24 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002322",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "An investor invested his savings in the stock market. The value of his investment increased by 12% in the first year and by 9% in the second year. If after two years the value of his investment is ₹97,664, how much money (in ₹) had he invested?",
+      "as": "এজন বিনিয়োগকাৰীয়ে শ্বেয়াৰ বজাৰত নিজৰ সঞ্চয় বিনিয়োগ কৰিলে। তেওঁৰ বিনিয়োগৰ মূল্য প্ৰথম বছৰত 12% আৰু দ্বিতীয় বছৰত 9% বৃদ্ধি পালে। দুবছৰ পিছত বিনিয়োগৰ মূল্য ₹97,664 হ'লে তেওঁ কিমান বিনিয়োগ (₹-ত) কৰিছিল?"
+    },
+    "options": {
+      "en": [
+        "81000",
+        "80000",
+        "75000",
+        "72000"
+      ],
+      "as": [
+        "81000",
+        "80000",
+        "75000",
+        "72000"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the initial investment be ₹x. After consecutive increases of 12% and 9%, x × (112/100) × (109/100) = 97664. Solving gives x = (97664 × 100 × 100) / (112 × 109) = 976640000 / 12208 = ₹80,000.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, ধৰা হ'ল বিনিয়োগ ₹x। প্ৰশ্ন মতে x × (112/100) × (109/100) = 97664। গতিকে x = (97664 × 100 × 100) / (112 × 109) = ₹80,000।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002323",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of ₹8000 is divided into two parts. The simple interest earned on the first part at 21% per annum is equal to the simple interest earned on the second part at 35% per annum. What is the interest (in ₹) on each part?",
+      "as": "₹8000-ৰ এটা ধনৰাশিক দুটা ভাগত ভাগ কৰা হয়। প্ৰথম ভাগত 21% বাৰ্ষিক হাৰত পোৱা সৰল সুত দ্বিতীয় ভাগত 35% বাৰ্ষিক হাৰত পোৱা সৰল সুতৰ সমান। প্ৰতিটো ভাগৰ সুত (₹-ত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "1050",
+        "840",
+        "1400",
+        "1220"
+      ],
+      "as": [
+        "1050",
+        "840",
+        "1400",
+        "1220"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since the annual interests are equal, the ratio of the first part to the second part is the inverse ratio of their rates: 35 : 21 = 5 : 3 (sum = 8). Thus, the first part = (5/8) × 8000 = ₹5000, and its interest = 21% of 5000 = ₹1050.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, সুত সমান হোৱাত দুয়োটা ভাগৰ অনুপাত = 35 : 21 = 5 : 3 (মুঠ 8)। ডাঙৰ ভাগ = (5/8) × 8000 = ₹5000। গতিকে প্ৰতিটো ভাগৰ সুত = 5000 × 21/100 = ₹1050।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002324",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The simple interest on a sum of money for 8 years is ₹47500. The interest rate is 10% per annum for the first 5 years and 15% per annum for the next 3 years. What is the value of the sum (in ₹)?",
+      "as": "এটা ধনৰাশিৰ 8 বছৰৰ সৰল সুত ₹47500। প্ৰথম 5 বছৰৰ বাবে সুতৰ হাৰ 10% বাৰ্ষিক আৰু পিছৰ 3 বছৰৰ বাবে 15% বাৰ্ষিক। ধনৰাশিৰ মান (₹-ত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "50000",
+        "60000",
+        "45000",
+        "62500"
+      ],
+      "as": [
+        "50000",
+        "60000",
+        "45000",
+        "62500"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total interest percentage over 8 years = (10% × 5) + (15% × 3) = 50% + 45% = 95% of the principal. Since 95% of the principal equals ₹47500, the principal = (47500 × 100) / 95 = ₹50,000.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 8 বছৰৰ মুঠ সুতৰ শতাংশ = (10 × 5) + (15 × 3) = 50 + 45 = 95%। যিহেতু মূলধনৰ 95% = ₹47500, সেয়েহে মূলধন = (47500 × 100) / 95 = ₹50,000।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002325",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of money is invested at a certain annual rate of simple interest for 2 years. If the rate of interest is increased by 4%, the interest increases by ₹160. What is the sum invested (in ₹)?",
+      "as": "এটা ধনৰাশি কোনো বাৰ্ষিক হাৰত 2 বছৰৰ বাবে সৰল সুতত বিনিয়োগ কৰা হয়। যদি সুতৰ হাৰ 4% বঢ়োৱা হয়, তেন্তে সুত ₹160 বাঢ়ে। বিনিয়োগ কৰা ধনৰাশি (₹-ত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "2000",
+        "3000",
+        "3500",
+        "4000"
+      ],
+      "as": [
+        "2000",
+        "3000",
+        "3500",
+        "4000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Increasing the interest rate by 4% per annum for 2 years increases the total interest by 4 × 2 = 8% of the principal. Since 8% of the principal equals ₹160, the principal invested = (160 × 100) / 8 = ₹2000.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, 4% হাৰ বঢ়োৱাত 2 বছৰত মুঠ 4 × 2 = 8% সুত বাঢ়ে। যিহেতু মূলধনৰ 8% = ₹160, সেয়েহে বিনিয়োগ কৰা মূলধন = (160 × 100) / 8 = ₹2000।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002326",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "₹2300 was invested for 3 years in a simple interest scheme at an interest rate of 12% per annum. What will be the amount (in ₹) received after 3 years?",
+      "as": "₹2300-ক 3 বছৰৰ বাবে 12% বাৰ্ষিক সুতৰ হাৰত সৰল সুতৰ আঁচনিত বিনিয়োগ কৰা হ'ল। 3 বছৰ পিছত কিমান মিশ্ৰধন (₹-ত) পোৱা যাব?"
+    },
+    "options": {
+      "en": [
+        "3128",
+        "3456",
+        "3724",
+        "2950"
+      ],
+      "as": [
+        "3128",
+        "3456",
+        "3724",
+        "2950"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Given Principal = ₹2300, Rate = 12% per annum, and Time = 3 years. Simple interest = (2300 × 12 × 3) / 100 = 23 × 36 = ₹828. Therefore, total amount received after 3 years = 2300 + 828 = ₹3128.",
+      "as": "মূলধন = ₹2300, হাৰ = 12% আৰু সময় = 3 বছৰ। সৰল সুত = (2300 × 12 × 3) / 100 = ₹828। গতিকে 3 বছৰ পিছত পোৱা মিশ্ৰধন = 2300 + 828 = ₹3128।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002327",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum doubles at 12 1/2% annual simple interest. How much time did it take for that sum to double?",
+      "as": "কোনো ধনৰাশি 12 1/2% বাৰ্ষিক সৰল সুতত দুগুণ হয়। সেই ধনৰাশি দুগুণ হ'বলৈ কিমান সময় লাগিছিল?"
+    },
+    "options": {
+      "en": [
+        "8 1/2 years",
+        "8 years",
+        "10 years",
+        "12 1/2 years"
+      ],
+      "as": [
+        "8 1/2 বছৰ",
+        "8 বছৰ",
+        "10 বছৰ",
+        "12 1/2 বছৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "When a sum doubles at simple interest, the interest earned equals 100% of the principal. With an annual rate of 12 1/2% = 25/2%, Time = ((2 − 1) × 100) / (25/2) = 200 / 25 = 8 years.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, কোনো ধনৰাশি দুগুণ হ'লে সুত 100% হয়। বাৰ্ষিক হাৰ 12 1/2% = 25/2% হোৱাত সময় = 100 / (25/2) = 200 / 25 = 8 বছৰ।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002328",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The simple interest on a sum for 5 years is 3/5 of that sum. Tell the annual rate of interest?",
+      "as": "কোনো ধনৰাশিৰ ওপৰত 5 বছৰৰ বাবে সৰল সুত সেই ধনৰাশিৰ 3/5। বাৰ্ষিক সুতৰ হাৰ জনাওক?"
+    },
+    "options": {
+      "en": [
+        "10%",
+        "12%",
+        "8%",
+        "12 1/2%"
+      ],
+      "as": [
+        "10%",
+        "12%",
+        "8%",
+        "12 1/2%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Given Simple Interest / Principal = 3 / 5 and Time = 5 years. Using Rate = (SI / Principal) × (100 / Time), we get Rate = (3 / 5) × (100 / 5) = 300 / 25 = 12% per annum.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, দিয়া আছে সৰল সুত / মূলধন = 3/5 আৰু সময় = 5 বছৰ। গতিকে বাৰ্ষিক সুতৰ হাৰ = (3/5) × (100 / 5) = 300 / 25 = 12%।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002329",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Simple interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Agrim has a certain sum of money. He deposited some amount in a bank at 10% interest and the remaining amount at 12% interest. One-fourth of the first sum is equal to one-fifth of the second sum. If the total interest after two years is ₹25,000, find the total sum deposited in the bank?",
+      "as": "অগ্ৰিমৰ ওচৰত এটা নিৰ্দিষ্ট ধনৰাশি আছে। তেওঁ কিছু ধন 10% আৰু বাকী ধন 12% সুতৰ হাৰত বেংকত জমা কৰিলে। প্ৰথম ৰাশিৰ এক-চতুৰ্থাংশ দ্বিতীয় ৰাশিৰ পঞ্চমাংশৰ সমান। যদি দুবছৰৰ মুঠ সুত ₹25,000 হয়, তেন্তে বেংকত জমা কৰা মুঠ ধন নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "12500",
+        "125000",
+        "112500",
+        "11250"
+      ],
+      "as": [
+        "12500",
+        "125000",
+        "112500",
+        "11250"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since 1/4 of the first sum equals 1/5 of the second sum, their ratio is 4 : 5, so let them be 4x and 5x (total 9x). Total 2-year interest = (4x × 10 × 2)/100 + (5x × 12 × 2)/100 = 0.8x + 1.2x = 2x = 25000, giving x = 12500. Total sum = 9 × 12500 = ₹112,500.",
+      "as": "সৰল সুতৰ মৌলিক সূত্ৰ অনুসৰি, মুঠ সুত = (মূলধন × হাৰ × সময়) / 100। ইয়াত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰিলে, প্ৰথম ৰাশি 4x হ'লে দ্বিতীয় ৰাশি 5x (মুঠ 9x)। দুবছৰৰ মুঠ সুত = (4x×10×2)/100 + (5x×12×2)/100 = 2x = 25000, যাৰ পৰা x = 12500। গতিকে মুঠ ধনৰাশি = 9 × 12500 = ₹112,500।"
+    },
+    "source": "Simple interest (simple_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

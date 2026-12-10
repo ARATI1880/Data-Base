@@ -91951,6 +91951,3540 @@
     "verified": true
   },
   {
+    "id": "MATH-002330",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the compound interest on ₹48,000 for 1½ years at 10% per annum, if the interest is compounded half-yearly?",
+      "as": "যদি সুত ছমাহী হিচাপত গণনা কৰা হয়, তেন্তে ₹48,000-ৰ ওপৰত 1½ বছৰৰ বাবে 10% বাৰ্ষিক হাৰত চক্ৰবৃদ্ধি সুত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹6566",
+        "₹7566",
+        "₹8566",
+        "₹7577"
+      ],
+      "as": [
+        "₹6566",
+        "₹7566",
+        "₹8566",
+        "₹7577"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since the interest is compounded half-yearly, the rate per half-year is 10% / 2 = 5% and the number of half-year periods in 1½ years is 3. Amount = 48000 × (1 + 5/100)^3 = 48000 × (21/20)^3 = 6 × 21 × 21 × 21 = ₹55,566. Thus, compound interest = 55,566 − 48,000 = ₹7566.",
+      "as": "যিহেতু সুত ছমাহী হিচাপত গণনা কৰা হৈছে, সেয়েহে সুতৰ হাৰ = 10/2 = 5% আৰু সময় = 3 ছমাহী। মিশ্ৰধন = 48000 × (1 + 5/100)^3 = 48000 × (21/20)^3 = ₹55,566। গতিকে চক্ৰবৃদ্ধি সুত = 55,566 − 48,000 = ₹7566।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002331",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a sum of money doubles in 5 years when given on compound interest, in how many years will it become eight times?",
+      "as": "যদি কোনো ধনৰাশি চক্ৰবৃদ্ধি সুতত দিলে 5 বছৰত দুগুণ হয়, তেন্তে ই কিমান বছৰত আঠগুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "15 years",
+        "20 years",
+        "12 years",
+        "10 years"
+      ],
+      "as": [
+        "15 বছৰ",
+        "20 বছৰ",
+        "12 বছৰ",
+        "10 বছৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In compound interest, a sum multiplies by the same factor in equal intervals of time. Since it becomes 2 times in 5 years, to become 8 = 2^3 times, it will take 3 intervals of 5 years each, which equals 3 × 5 = 15 years.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: চক্ৰবৃদ্ধি সুতত প্ৰতিটো সমান সময়ত ধনৰাশি একে গুণিতকত বাঢ়ে। যিহেতু 5 বছৰত 2 গুণ হয়, সেয়েহে 8 গুণ অৰ্থাৎ 2^3 গুণ হ'বলৈ 3 × 5 = 15 বছৰ সময় লাগিব।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002332",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which sum of money will become ₹1352 in 2 years at 4% per annum compound interest?",
+      "as": "কোনটো ধনৰাশি 2 বছৰত 4% বাৰ্ষিক চক্ৰবৃদ্ধি সুতৰ হাৰত ₹1352 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹1200",
+        "₹1225",
+        "₹1250",
+        "₹1300"
+      ],
+      "as": [
+        "₹1200",
+        "₹1225",
+        "₹1250",
+        "₹1300"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the principal be ₹x. Using A = P(1 + R/100)^T, we have x × (1 + 4/100)^2 = 1352, which gives x × (26/25)^2 = 1352. Solving for x: x = (1352 × 25 × 25) / (26 × 26) = 2 × 625 = ₹1250.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: ধৰা হ'ল ধনৰাশি ₹x। সূত্ৰ অনুসৰি x × (1 + 4/100)^2 = 1352, অৰ্থাৎ x × (26/25)^2 = 1352। গতিকে x = (1352 × 25 × 25) / (26 × 26) = ₹1250।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002333",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference between simple and compound interests on ₹15,000 for two years is ₹96. Tell the annual rate of interest?",
+      "as": "₹15,000-ৰ ওপৰত দুবছৰৰ সৰল আৰু চক্ৰবৃদ্ধি সুতৰ পাৰ্থক্য ₹96। সুতৰ বাৰ্ষিক হাৰ জনাওক?"
+    },
+    "options": {
+      "en": [
+        "8%",
+        "10%",
+        "12%",
+        "14%"
+      ],
+      "as": [
+        "8%",
+        "10%",
+        "12%",
+        "14%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For 2 years, the difference between compound interest and simple interest is D = P × (R / 100)^2. Substituting D = 96 and P = 15000 gives 96 = 15000 × (R / 100)^2, so R^2 = (96 × 10000) / 15000 = 64, and R = 8%.",
+      "as": "2 বছৰৰ চক্ৰবৃদ্ধি আৰু সৰল সুতৰ পাৰ্থক্য D = P × (R / 100)^2। ইয়াত D = 96 আৰু P = 15000 বহুৱালে R^2 = (96 × 10000) / 15000 = 64, গতিকে সুতৰ হাৰ R = 8%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002334",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many years will ₹2000 become ₹2,420 at 10% per annum compound interest?",
+      "as": "10% বাৰ্ষিক চক্ৰবৃদ্ধি সুতত ₹2000 কিমান বছৰত ₹2,420 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3 years",
+        "2½ years",
+        "2 years",
+        "1½ years"
+      ],
+      "as": [
+        "3 বছৰ",
+        "2½ বছৰ",
+        "2 বছৰ",
+        "1½ বছৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using Amount = Principal × (1 + R/100)^T, we have 2420 = 2000 × (1 + 10/100)^T, which simplifies to 2420 / 2000 = (11 / 10)^T. Since 2420 / 2000 = 121 / 100 = (11 / 10)^2, equating powers gives T = 2 years.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: মিশ্ৰধন = মূলধন × (1 + হাৰ/100)^সময় অনুসৰি 2420 / 2000 = (11/10)^T হ'ব। যিহেতু 2420 / 2000 = 121 / 100 = (11/10)^2, সেয়েহে সময় T = 2 বছৰ।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002335",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If after 2 years at compound interest (compounded annually) the amount becomes 2.25 times the principal, then the annual rate of interest is?",
+      "as": "যদি চক্ৰবৃদ্ধি সুতত (প্ৰতি বছৰে সংযোজিত) 2 বছৰৰ পিছত মিশ্ৰধন মূলধনৰ 2.25 গুণ হয়, তেন্তে বাৰ্ষিক সুতৰ হাৰ হ'ল?"
+    },
+    "options": {
+      "en": [
+        "25%",
+        "30%",
+        "45%",
+        "50%"
+      ],
+      "as": [
+        "25%",
+        "30%",
+        "45%",
+        "50%"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the principal be ₹x, so the amount after 2 years is 2.25x. Using x(1 + r/100)^2 = 2.25x gives (1 + r/100)^2 = 2.25. Taking the square root gives 1 + r/100 = 1.5, so r/100 = 0.5 and r = 50%.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: ধৰা হ'ল মূলধন ₹x, তেন্তে মিশ্ৰধন = 2.25x। সূত্ৰ অনুসৰি (1 + r/100)^2 = 2.25 হ'ব। দুয়োফালে বৰ্গমূল ল'লে 1 + r/100 = 1.5, গতিকে r = 50%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002336",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of money at compound interest becomes ₹2400 in 3 years and ₹2520 in 4 years. What is the annual rate of interest?",
+      "as": "কোনো ধনৰাশি চক্ৰবৃদ্ধি সুতত 3 বছৰত ₹2400 আৰু 4 বছৰত ₹2520 হয়। বাৰ্ষিক সুতৰ হাৰ হ'ল?"
+    },
+    "options": {
+      "en": [
+        "5%",
+        "6%",
+        "10%",
+        "12%"
+      ],
+      "as": [
+        "5%",
+        "6%",
+        "10%",
+        "12%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The amount after 3 years (₹2400) acts as the principal for the 4th year. The interest earned in the 4th year = 2520 − 2400 = ₹120. Therefore, the annual rate of interest = (120 × 100) / (2400 × 1) = 5%.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 3 বছৰৰ মিশ্ৰধন (₹2400) চতুৰ্থ বছৰৰ বাবে মূলধন হয়। চতুৰ্থ বছৰৰ সুত = 2520 − 2400 = ₹120। গতিকে বাৰ্ষিক সুতৰ হাৰ = (120 × 100) / (2400 × 1) = 5%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002337",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On ₹10,000 at 4% per annum compound interest, if the interest is added every six months, how much interest will be there after 2 years?",
+      "as": "₹10,000-ৰ 4% বাৰ্ষিক চক্ৰবৃদ্ধি সুতৰ হাৰত, যদি সুত প্ৰতি ছমাহৰ পিছত যোগ কৰা হয়, তেন্তে 2 বছৰ পিছত কিমান সুত হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹636.80",
+        "₹824.32",
+        "₹912.86",
+        "₹828.82"
+      ],
+      "as": [
+        "₹636.80",
+        "₹824.32",
+        "₹912.86",
+        "₹828.82"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "When compounded half-yearly, the rate becomes 4% / 2 = 2% per half-year and 2 years equals 4 half-year periods. Compound interest = 10000 × [(1 + 2/100)^4 − 1] = 10000 × [(51/50)^4 − 1] = 10000 × (6765201 − 6250000) / 6250000 = ₹824.32.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: ছমাহী হিচাপত হাৰ = 2% আৰু সময় = 4 ছমাহী। চক্ৰবৃদ্ধি সুত = 10000 × [(1 + 2/100)^4 − 1] = 10000 × (6765201 − 6250000) / 6250000 = ₹824.32।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002338",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of money at compound interest becomes ₹650 at the end of the first year and ₹676 at the end of the second year. That sum is?",
+      "as": "কোনো ধনৰাশি চক্ৰবৃদ্ধি সুতত প্ৰথম বছৰৰ শেষত ₹650 আৰু দ্বিতীয় বছৰৰ শেষত ₹676 হয়, সেই ধনৰাশি হ'ল?"
+    },
+    "options": {
+      "en": [
+        "₹600",
+        "₹540",
+        "₹625",
+        "₹560"
+      ],
+      "as": [
+        "₹600",
+        "₹540",
+        "₹625",
+        "₹560"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the principal be P and rate be R%. Then P(1 + R/100) = 650 and P(1 + R/100)^2 = 676. Squaring the first equation and dividing by the second gives P = (650 × 650) / 676 = 25 × 25 = ₹625.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: প্ৰথম বছৰৰ মিশ্ৰধন = ₹650 আৰু দ্বিতীয় বছৰৰ মিশ্ৰধন = ₹676। গতিকে মূলধন P = (650 × 650) / 676 = 25 × 25 = ₹625।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002339",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum is lent at 12% compound interest and is calculated on a half-yearly basis. To get the equivalent interest, at what percentage compound interest per annum will the same sum have to be lent on an annual basis?",
+      "as": "12% চক্ৰবৃদ্ধি সুতত কোনো ধনৰাশি ধাৰে দিয়া হয় আৰু ইয়াৰ গণনা অৰ্ধ-বাৰ্ষিক ভিত্তিত কৰা হয়। সমতুল্য সুত পাবলৈ একে ৰাশি বাৰ্ষিক ভিত্তিত কিমান শতাংশ চক্ৰবৃদ্ধি সুতত দিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "12.5%",
+        "12.4%",
+        "12.36%",
+        "12.8%"
+      ],
+      "as": [
+        "12.5%",
+        "12.4%",
+        "12.36%",
+        "12.8%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "At 12% per annum compounded half-yearly, the rate per half-year is 6%. Using the successive percentage formula for two half-years in a year, effective annual rate = 6 + 6 + (6 × 6) / 100 = 12 + 0.36 = 12.36%.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: অৰ্ধ-বাৰ্ষিক ভিত্তিত ছমাহৰ হাৰ = 12 / 2 = 6%। গতিকে এবছৰৰ বাবে কাৰ্যকৰী বাৰ্ষিক হাৰ = 6 + 6 + (6 × 6) / 100 = 12 + 0.36 = 12.36%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002340",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Investing ₹8,000 at compound interest rate gives ₹1,261 as compound interest after 3 years. What is the annual rate of interest?",
+      "as": "₹8,000-ক চক্ৰবৃদ্ধি সুতৰ হাৰত বিনিয়োগ কৰিলে 3 বছৰ পিছত ₹1,261 চক্ৰবৃদ্ধি সুত পোৱা যায়। সুতৰ বাৰ্ষিক হাৰ হ'ল?"
+    },
+    "options": {
+      "en": [
+        "25%",
+        "17.5%",
+        "10%",
+        "5%"
+      ],
+      "as": [
+        "25%",
+        "17.5%",
+        "10%",
+        "5%"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Total amount after 3 years = 8000 + 1261 = ₹9261. Using A = P(1 + r/100)^3, we get (1 + r/100)^3 = 9261 / 8000 = (21 / 20)^3. Taking the cube root gives 1 + r/100 = 21/20, so r/100 = 1/20 and r = 5%.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 3 বছৰ পিছত মুঠ মিশ্ৰধন = 8000 + 1261 = ₹9261। গতিকে (1 + r/100)^3 = 9261 / 8000 = (21/20)^3, অৰ্থাৎ 1 + r/100 = 21/20। সেয়েহে সুতৰ হাৰ r = 5%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002341",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of a property decreases every year at the rate of 5%. If its present value is ₹4,11,540, what was its value 3 years ago?",
+      "as": "এটা সম্পত্তিৰ মূল্য প্ৰতিবছৰে 5% হাৰত হ্ৰাস পায়। যদি ইয়াৰ বৰ্তমান মূল্য ₹4,11,540 হয়, তেন্তে 3 বছৰ আগতে ইয়াৰ মূল্য কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "₹4,50,000",
+        "₹4,60,000",
+        "₹4,75,000",
+        "₹4,80,000"
+      ],
+      "as": [
+        "₹4,50,000",
+        "₹4,60,000",
+        "₹4,75,000",
+        "₹4,80,000"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the value 3 years ago be P. With an annual depreciation of 5%, P × (1 − 5/100)^3 = 411540, so P × (95/100)^3 = 411540. Solving gives P = (411540 × 100 × 100 × 100) / (95 × 95 × 95) = ₹4,80,000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: ধৰা হ'ল 3 বছৰ আগৰ মূল্য P। প্ৰতিবছৰে 5% হ্ৰাস পোৱাত P × (95/100)^3 = 411540। গতিকে P = (411540 × 100 × 100 × 100) / (95 × 95 × 95) = ₹4,80,000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002342",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On what sum of money is ₹1261 received as compound interest in 3 years at 5% per annum?",
+      "as": "কোনটো ধনৰাশিৰ ওপৰত 5% বাৰ্ষিক সুতৰ হাৰত 3 বছৰত ₹1261 চক্ৰবৃদ্ধি সুত হিচাপে পোৱা যায়?"
+    },
+    "options": {
+      "en": [
+        "₹9000",
+        "₹8400",
+        "₹7500",
+        "₹8000"
+      ],
+      "as": [
+        "₹9000",
+        "₹8400",
+        "₹7500",
+        "₹8000"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the principal be ₹x. Using CI = P[(1 + R/100)^T − 1], we have x[(21/20)^3 − 1] = 1261, which gives x(9261/8000 − 1) = 1261, or x(1261/8000) = 1261. Therefore, x = ₹8000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: ধৰা হ'ল ধনৰাশি ₹x। তেন্তে x[(21/20)^3 − 1] = 1261, অৰ্থাৎ x(1261 / 8000) = 1261। গতিকে মূলধন x = ₹8000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002343",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the annual rate of interest is 4% for the first year, 5% for the second year, and 6% for the third year, what will be the compound interest on ₹10,000 for 3 years?",
+      "as": "যদি প্ৰথম বছৰৰ বাৰ্ষিক সুতৰ হাৰ 4%, দ্বিতীয় বছৰৰ বাবে 5% আৰু তৃতীয় বছৰৰ বাবে 6% হয়, তেন্তে ₹10,000-ৰ 3 বছৰৰ চক্ৰবৃদ্ধি সুত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹1,600",
+        "₹1,625.80",
+        "₹1,575.20",
+        "₹2,000"
+      ],
+      "as": [
+        "₹1,600",
+        "₹1,625.80",
+        "₹1,575.20",
+        "₹2,000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "With varying annual interest rates of 4%, 5%, and 6% over three consecutive years on ₹10,000, the amount after 3 years = 10000 × (104/100) × (105/100) × (106/100) = ₹11,575.20. Subtracting the principal gives the compound interest = 11,575.20 − 10,000 = ₹1,575.20.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: তিনি বছৰৰ পিছত মিশ্ৰধন = 10000 × (104/100) × (105/100) × (106/100) = ₹11,575.20। গতিকে 3 বছৰৰ চক্ৰবৃদ্ধি সুত = 11,575.20 − 10,000 = ₹1,575.20।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002344",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "At what annual rate of compound interest will a sum of ₹2304 increase to ₹2500 in 2 years?",
+      "as": "চক্ৰবৃদ্ধি সুতৰ কি বাৰ্ষিক হাৰত ₹2304 ধনৰাশি 2 বছৰত বাঢ়ি ₹2500 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5 1/2%",
+        "5%",
+        "4 1/2%",
+        "4 1/6%"
+      ],
+      "as": [
+        "5 1/2%",
+        "5%",
+        "4 1/2%",
+        "4 1/6%"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using A = P(1 + r/100)^2, we have 2304(1 + r/100)^2 = 2500, so (1 + r/100)^2 = 2500 / 2304. Taking the square root gives 1 + r/100 = 50 / 48, so r/100 = 2 / 48 = 1 / 24, giving r = 100 / 24 = 4 1/6%.",
+      "as": "সূত্ৰ অনুসৰি (1 + r/100)^2 = 2500 / 2304। দুয়োফালে বৰ্গমূল ল'লে 1 + r/100 = 50 / 48, অৰ্থাৎ r/100 = 2 / 48। গতিকে সুতৰ হাৰ r = 100 / 24 = 4 1/6%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002345",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how much time will a sum of ₹2,000 become ₹2,420 at 10% per annum compound interest, when the interest is compounded annually?",
+      "as": "কিমান সময়ত ₹2,000 ধনৰাশি 10% বাৰ্ষিক চক্ৰবৃদ্ধি সুতৰ হাৰত ₹2,420 হ'ব, যেতিয়া সুত বাৰ্ষিকভাৱে সংযোজিত হয়?"
+    },
+    "options": {
+      "en": [
+        "5 years",
+        "2 years",
+        "3 years",
+        "4 years"
+      ],
+      "as": [
+        "5 বছৰ",
+        "2 বছৰ",
+        "3 বছৰ",
+        "4 বছৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using A = P(1 + R/100)^n, we have 2420 = 2000(1 + 10/100)^n, which simplifies to (11/10)^n = 2420 / 2000 = 121 / 100 = (11/10)^2. Equating the exponents gives n = 2 years.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: সূত্ৰ অনুসৰি (1 + 10/100)^n = 2420 / 2000, অৰ্থাৎ (11/10)^n = 121 / 100 = (11/10)^2। গতিকে সময় n = 2 বছৰ।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002346",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of ₹12,000 deposited at compound interest doubles in 5 years. How much will it become after 20 years?",
+      "as": "চক্ৰবৃদ্ধি সুতত জমা কৰা ₹12,000 ধনৰাশি 5 বছৰত দুগুণ হয়। 20 বছৰৰ পিছত ই কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "144000",
+        "120000",
+        "150000",
+        "192000"
+      ],
+      "as": [
+        "144000",
+        "120000",
+        "150000",
+        "192000"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since the sum doubles every 5 years under compound interest, in 20 years (= 4 periods of 5 years), it becomes 2^4 = 16 times the initial sum. Therefore, the amount after 20 years = 12000 × 16 = ₹192,000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: চক্ৰবৃদ্ধি সুতত প্ৰতি 5 বছৰত দুগুণ হোৱাত 20 বছৰত (4টা 5-বছৰীয়া সময়ত) ধনৰাশি 2^4 = 16 গুণ হ'ব। গতিকে নিৰ্ণেয় ধনৰাশি = 12000 × 16 = ₹192,000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002347",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of money becomes eight times itself in 3 years at a certain annual rate of compound interest. Then in how many years will the same sum become 16 times itself at the same rate of compound interest?",
+      "as": "কোনো ধনৰাশি চক্ৰবৃদ্ধি সুতৰ এক নিৰ্দিষ্ট বাৰ্ষিক হাৰত 3 বছৰত আঠগুণ হয়। তেন্তে সেই একে ধনৰাশি চক্ৰবৃদ্ধি সুতৰ সেই হাৰত কিমান বছৰত 16 গুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6 years",
+        "4 years",
+        "8 years",
+        "5 years"
+      ],
+      "as": [
+        "6 বছৰ",
+        "4 বছৰ",
+        "8 বছৰ",
+        "5 বছৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since (1 + R/100)^3 = 8 = 2^3, we get 1 + R/100 = 2 (meaning the sum doubles every 1 year). To become 16 = 2^4 times itself, we set (1 + R/100)^n = 2^4, so n = 4 years.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: প্ৰশ্ন অনুসৰি (1 + R/100)^3 = 8 = 2^3, অৰ্থাৎ 1 + R/100 = 2। 16 গুণ (2^4) হ'বলৈ (1 + R/100)^n = 2^4 হ'ব লাগিব, গতিকে n = 4 বছৰ।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002348",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The compound interest on a sum of money for 2 years at 5% per annum is ₹246. What will be the simple interest on the same sum for 3 years at 6% per annum?",
+      "as": "কোনো ধনৰাশিৰ 5% বাৰ্ষিক সুতৰ হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত ₹246। একে ধনৰাশিৰ 6% বাৰ্ষিক সুতৰ হাৰত 3 বছৰৰ সৰল সুত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹435",
+        "₹450",
+        "₹430",
+        "₹432"
+      ],
+      "as": [
+        "₹435",
+        "₹450",
+        "₹430",
+        "₹432"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the principal be P. At 5% for 2 years, CI = P[(1 + 5/100)^2 − 1] = P(441/400 − 1) = (41/400)P = 246, giving P = (246 × 400) / 41 = ₹2400. Now, SI on ₹2400 at 6% for 3 years = (2400 × 6 × 3) / 100 = ₹432.",
+      "as": "ধৰা হ'ল মূলধন P। 5% হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত = (41/400)P = 246, যাৰ পৰা P = ₹2400। এতিয়া 6% হাৰত 3 বছৰৰ সৰল সুত = (2400 × 6 × 3) / 100 = ₹432।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002349",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The compound interest on a sum of money for 2 years is ₹282.15 and the simple interest for the same time is ₹270. What is the annual rate of interest?",
+      "as": "কোনো ধনৰাশিৰ 2 বছৰৰ চক্ৰবৃদ্ধি সুত ₹282.15 আৰু সমান সময়ৰ সৰল সুত ₹270। সুতৰ বাৰ্ষিক হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "6.07%",
+        "10%",
+        "9%",
+        "12.15%"
+      ],
+      "as": [
+        "6.07%",
+        "10%",
+        "9%",
+        "12.15%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For 2 years, the difference between CI and SI is 282.15 − 270 = ₹12.15, which is the interest for 1 year on the 1st year's SI (= 270 / 2 = ₹135). Thus, annual rate = (12.15 × 100) / 135 = 9%.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 2 বছৰৰ চক্ৰবৃদ্ধি আৰু সৰল সুতৰ পাৰ্থক্য = 282.15 − 270 = ₹12.15, যি 1 বছৰৰ সৰল সুত ₹135-ৰ ওপৰত 1 বছৰৰ সুত। গতিকে সুতৰ হাৰ = (12.15 × 100) / 135 = 9%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002350",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On a sum of money at a given rate, the simple interest and compound interest (compounded annually) for 2 years are ₹900 and ₹954 respectively. That sum is?",
+      "as": "কোনো ধনৰাশিৰ দিয়া হাৰত 2 বছৰৰ সৰল সুত আৰু চক্ৰবৃদ্ধি সুত (বাৰ্ষিক সংযোজিত) ক্ৰমে ₹900 আৰু ₹954। সেই ধনৰাশি হ'ল?"
+    },
+    "options": {
+      "en": [
+        "₹3700",
+        "₹3650",
+        "₹3850",
+        "₹3750"
+      ],
+      "as": [
+        "₹3700",
+        "₹3650",
+        "₹3850",
+        "₹3750"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Difference between CI and SI for 2 years = 954 − 900 = ₹54. One year's SI = 900 / 2 = ₹450, so rate = (54 × 100) / 450 = 12%. Thus, principal = (900 × 100) / (2 × 12) = ₹3750.",
+      "as": "2 বছৰৰ সুতৰ পাৰ্থক্য = 954 − 900 = ₹54। গতিকে সুতৰ হাৰ = (54 × 2 × 100) / 900 = 12%। সেয়েহে মূলধন = (900 × 100) / (2 × 12) = ₹3750।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002351",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The simple interest on a sum of money at 4% per annum for 2 years is ₹80. The compound interest on the same sum for the same period will be?",
+      "as": "কোনো ধনৰাশিৰ 4% বাৰ্ষিক হাৰত 2 বছৰৰ সৰল সুত ₹80। একে ধনৰাশিৰ সমান সময়ৰ চক্ৰবৃদ্ধি সুত হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹82.60",
+        "₹82.20",
+        "₹81.80",
+        "₹81.60"
+      ],
+      "as": [
+        "₹82.60",
+        "₹82.20",
+        "₹81.80",
+        "₹81.60"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "At 4% per annum, total SI for 2 years is 4 + 4 = 8% of the principal, whereas total CI for 2 years is 4 + 4 + (4 × 4)/100 = 8.16% of the principal. Since 8% equals ₹80, CI = (80 / 8) × 8.16 = ₹81.60.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 2 বছৰৰ বাবে সৰল সুত = 8% আৰু চক্ৰবৃদ্ধি সুত = 4 + 4 + (4×4)/100 = 8.16%। যিহেতু 8% = ₹80, সেয়েহে চক্ৰবৃদ্ধি সুত = (80 / 8) × 8.16 = ₹81.60।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002352",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the difference between the compound and simple interests on ₹1000 for 2 years at 5% per annum?",
+      "as": "₹1000-ৰ ধনৰাশিৰ ওপৰত 5% বাৰ্ষিক সুতৰ হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি আৰু সৰল সুতৰ পাৰ্থক্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹5",
+        "₹2.50",
+        "₹3",
+        "₹3.50"
+      ],
+      "as": [
+        "₹5",
+        "₹2.50",
+        "₹3",
+        "₹3.50"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For 2 years, the difference between compound interest and simple interest is given by Principal × (R / 100)^2. Substituting P = 1000 and R = 5 gives Difference = 1000 × (5 / 100)^2 = 1000 × (25 / 10000) = ₹2.50.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 2 বছৰৰ চক্ৰবৃদ্ধি আৰু সৰল সুতৰ পাৰ্থক্য = মূলধন × (r / 100)^2 = 1000 × (5 / 100)^2 = 1000 × (25 / 10000) = ₹2.50।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002353",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the difference between the compound interest compounded every six months at 12% per annum and the simple interest for one year on a sum is ₹36, what is that sum?",
+      "as": "যদি কোনো ধনৰাশিৰ 12% বাৰ্ষিক হাৰত প্ৰতি ছমাহে সংযোজিত চক্ৰবৃদ্ধি সুত আৰু এবছৰৰ সৰল সুতৰ পাৰ্থক্য ₹36 হয়, তেন্তে সেই ধনৰাশি কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹10,000",
+        "₹12,000",
+        "₹15,000",
+        "₹9,000"
+      ],
+      "as": [
+        "₹10,000",
+        "₹12,000",
+        "₹15,000",
+        "₹9,000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For 1 year, SI = 12%. When compounded half-yearly at 12% p.a. (6% per half-year), effective CI = 6 + 6 + (6 × 6)/100 = 12.36%. The difference is 12.36% − 12% = 0.36% of principal = ₹36. Hence, principal = (36 / 0.36) × 100 = ₹10,000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: এবছৰত সৰল সুত = 12% আৰু ছমাহী চক্ৰবৃদ্ধি সুত = 6 + 6 + (6×6)/100 = 12.36%। পাৰ্থক্য 0.36% = ₹36 হোৱাত মূলধন = (36 / 0.36) × 100 = ₹10,000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002354",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the compound interest on a sum of money for 2 years at 12½% per annum is ₹510, what will be the simple interest on the same sum at the same rate for the same period?",
+      "as": "যদি কোনো ধনৰাশিৰ 12½% বাৰ্ষিক হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত ₹510 হয়, তেন্তে একে ধনৰাশিৰ একে হাৰত সমান সময়ৰ সৰল সুত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹400",
+        "₹480",
+        "₹450",
+        "₹460"
+      ],
+      "as": [
+        "₹400",
+        "₹480",
+        "₹450",
+        "₹460"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 12½% = 1/8, let the principal be P. For 2 years, CI = P[(1 + 1/8)^2 − 1] = P(81/64 − 1) = (17/64)P = 510, giving P = (510 × 64) / 17 = ₹1920. Thus, simple interest for 2 years at 12.5% = (1920 × 12.5 × 2) / 100 = ₹480.",
+      "as": "12½% = 1/8 হোৱাত P[(1 + 1/8)^2 − 1] = 510, অৰ্থাৎ (17/64)P = 510, গতিকে মূলধন P = ₹1920। সেয়েহে 2 বছৰৰ সৰল সুত = (1920 × 12.5 × 2) / 100 = ₹480।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002355",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference between the simple and compound interests on a sum of money for 2 years at 4% per annum is ₹8. What will be the sum?",
+      "as": "কোনো ধনৰাশিৰ 4% বাৰ্ষিক সুতৰ হাৰত 2 বছৰৰ সৰল আৰু চক্ৰবৃদ্ধি সুতৰ পাৰ্থক্য ₹8। ধনৰাশি কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹400",
+        "₹800",
+        "₹4000",
+        "₹5000"
+      ],
+      "as": [
+        "₹400",
+        "₹800",
+        "₹4000",
+        "₹5000"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For 2 years, the difference between CI and SI is D = P × (r / 100)^2. Substituting D = 8 and r = 4 gives 8 = P × (4 / 100)^2 = P / 625, so P = 8 × 625 = ₹5000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 2 বছৰৰ চক্ৰবৃদ্ধি আৰু সৰল সুতৰ পাৰ্থক্য D = P × (r / 100)^2। ইয়াত D = 8 আৰু r = 4 বহুৱালে P = 8 × 25 × 25 = ₹5000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002356",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of money at compound interest becomes ₹2400 in three years and ₹2520 in four years. Tell the rate of interest?",
+      "as": "এটা ধনৰাশি চক্ৰবৃদ্ধি সুতত তিনি বছৰত ₹2400 আৰু চাৰি বছৰত ₹2520 হয়। সুতৰ হাৰ জনাওক?"
+    },
+    "options": {
+      "en": [
+        "10%",
+        "3%",
+        "8%",
+        "5%"
+      ],
+      "as": [
+        "10%",
+        "3%",
+        "8%",
+        "5%"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Note: this question is misnumbered as 55 at the top of the second column on page 2 in the printed PDF, corresponding to Q28 in the answer key. The 3-year amount (₹2400) earns 2520 − 2400 = ₹120 in the 4th year, so rate = (120 × 100) / 2400 = 5%.",
+      "as": "টোকা: ছপা কিতাপখনত এই প্ৰশ্নটো ভুলতে 55 নম্বৰত দিয়া হৈছে কিন্তু উত্তৰমালাত ই 28 নম্বৰ প্ৰশ্ন। চতুৰ্থ বছৰৰ সুত = 2520 − 2400 = ₹120 হোৱাত হাৰ = (120 × 100) / 2400 = 5%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002357",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference between the simple interest and compound interest on a sum for two years at 20% per annum is ₹48. Accordingly, what is that sum?",
+      "as": "কোনো ধনৰাশিৰ 20% বাৰ্ষিক হাৰত দুবছৰৰ সৰল সুত আৰু চক্ৰবৃদ্ধি সুতৰ পাৰ্থক্য ₹48। তেন্তে সেই ধনৰাশি কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹1,000",
+        "₹1,200",
+        "₹1,500",
+        "₹2,000"
+      ],
+      "as": [
+        "₹1,000",
+        "₹1,200",
+        "₹1,500",
+        "₹2,000"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For 2 years, the difference between CI and SI is D = P × (R / 100)^2. Substituting D = 48 and R = 20 gives 48 = P × (20 / 100)^2 = P × (1 / 25), so P = 48 × 25 = ₹1,200.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 2 বছৰৰ সুতৰ পাৰ্থক্য D = P × (R / 100)^2। ইয়াত 48 = P × (20/100)^2 = P / 25 হোৱাত মূলধন P = 48 × 25 = ₹1,200।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002358",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference between the compound interest payable half-yearly and the simple interest for one year on a sum was ₹180. If the rate of interest in both cases was 10%, how much was the principal?",
+      "as": "কোনো ধনৰাশিৰ অৰ্ধ-বাৰ্ষিকভাৱে দেয় চক্ৰবৃদ্ধি সুত আৰু একে ৰাশিৰ এবছৰৰ সৰল সুতৰ পাৰ্থক্য ₹180 আছিল। যদি দুয়োটাতে সুতৰ হাৰ 10% আছিল, তেন্তে মূল ৰাশি কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "₹60,000",
+        "₹72,000",
+        "₹62,000",
+        "₹54,000"
+      ],
+      "as": [
+        "₹60,000",
+        "₹72,000",
+        "₹62,000",
+        "₹54,000"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Compound interest payable half-yearly for 1 year at 10% p.a. is equivalent to compounding twice at 5%. Thus, the difference from 1 year's SI is P × (5 / 100)^2 = P / 400 = 180, which gives P = 180 × 400 = ₹72,000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: অৰ্ধ-বাৰ্ষিক ভিত্তিত হাৰ = 5% আৰু 2 ছমাহীৰ বাবে পাৰ্থক্য = P × (5 / 100)^2 = P / 400 = 180। গতিকে মূল ৰাশি P = 180 × 400 = ₹72,000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002359",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference between compound interest and simple interest on ₹5,000 for 2 years is ₹32. Accordingly, what is the rate of interest?",
+      "as": "₹5,000-ৰ ওপৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য ₹32। তেন্তে সুতৰ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "5%",
+        "8%",
+        "10%",
+        "12%"
+      ],
+      "as": [
+        "5%",
+        "8%",
+        "10%",
+        "12%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using the 2-year difference formula D = P × (R / 100)^2 with D = 32 and P = 5000, we get (R / 100)^2 = 32 / 5000 = 16 / 2500. Taking the square root gives R / 100 = 4 / 50, so R = 8%.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 2 বছৰৰ পাৰ্থক্যৰ সূত্ৰ মতে (R / 100)^2 = 32 / 5000 = 16 / 2500। বৰ্গমূল ল'লে R / 100 = 4 / 50, গতিকে সুতৰ হাৰ R = 8%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002360",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference between simple interest and compound interest on a sum of money for 2 years at 5% per annum is ₹15. Then that sum is?",
+      "as": "কোনো ধনৰাশিৰ 5% বাৰ্ষিক সুতৰ হাৰত 2 বছৰৰ সৰল সুত আৰু চক্ৰবৃদ্ধি সুতৰ পাৰ্থক্য ₹15। তেন্তে সেই ধনৰাশি হ'ল?"
+    },
+    "options": {
+      "en": [
+        "6500",
+        "5500",
+        "6000",
+        "7000"
+      ],
+      "as": [
+        "6500",
+        "5500",
+        "6000",
+        "7000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the 2-year difference formula D = P × (R / 100)^2, we have P = D × (100 / R)^2. Substituting D = 15 and R = 5 gives P = 15 × (100 × 100) / (5 × 5) = 15 × 400 = ₹6000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 2 বছৰৰ পাৰ্থক্যৰ সূত্ৰ অনুসৰি P = D × (100 / R)^2 = 15 × (100 × 100) / (5 × 5) = 15 × 400 = ₹6000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002361",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum borrowed under compound interest doubles in 10 years. In how much time will that sum become four times itself at the same rate?",
+      "as": "চক্ৰবৃদ্ধি সুতৰ অধীনত লোৱা এটা ধনৰাশি 10 বছৰত দুগুণ হয়। সেই ধনৰাশি একে হাৰত কিমান সময়ত চাৰিগুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "15",
+        "20",
+        "24",
+        "40"
+      ],
+      "as": [
+        "15",
+        "20",
+        "24",
+        "40"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In compound interest, a sum multiplies by the same factor over equal intervals of time. If it doubles (becomes 2^1 times) in 10 years, then to become 4 times (2^2 times) at the same rate, it will take 2 × 10 = 20 years.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: চক্ৰবৃদ্ধি সুতত ধনৰাশি 10 বছৰত 2 গুণ হ'লে 4 গুণ অৰ্থাৎ 2^2 গুণ হ'বলৈ 10 × 2 = 20 বছৰ সময় লাগিব।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002362",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the principal that will become ₹270.40 in 2 years at 4% per annum interest rate?",
+      "as": "সেই মূলধন কিমান যি 2 বছৰত 4% বাৰ্ষিক সুতৰ হাৰত ₹270.40 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "200",
+        "225",
+        "250",
+        "220"
+      ],
+      "as": [
+        "200",
+        "225",
+        "250",
+        "220"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using P = A / (1 + R/100)^T with A = 270.40, R = 4%, and T = 2, we get P = 270.40 / (104/100)^2 = (270.40 × 100 × 100) / (104 × 104) = 2704000 / 10816 = ₹250.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: সূত্ৰ P = A / (1 + R/100)^T অনুসৰি P = (270.40 × 100 × 100) / (104 × 104) = ₹250।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002363",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum whose interest is compounded annually becomes ₹12,100 in 2 years at 10% per annum compound interest. That sum is?",
+      "as": "এটা ধনৰাশি যাৰ সুত বাৰ্ষিকভাৱে যোগ কৰা হয়, 10% প্ৰতি বছৰ চক্ৰবৃদ্ধি সুতত 2 বছৰত ₹12,100 হয়। সেই ধনৰাশি হ'ল?"
+    },
+    "options": {
+      "en": [
+        "₹6000",
+        "₹12,000",
+        "₹10,000",
+        "₹8,000"
+      ],
+      "as": [
+        "₹6000",
+        "₹12,000",
+        "₹10,000",
+        "₹8,000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the original principal be P. Using the compound interest amount formula P(1 + 10/100)^2 = 12100, we obtain P × (11/10)^2 = 12100, or P × (121/100) = 12100. Therefore, P = (12100 × 100) / 121 = ₹10,000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: সূত্ৰ অনুসৰি P × (110/100)^2 = 12100, অৰ্থাৎ P × (121/100) = 12100। গতিকে মূলধন P = ₹10,000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002364",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On a certain sum at a certain rate, the compound interest for 2 years is ₹40.80 and the simple interest on the same sum at the same rate for the same period is ₹40. What is the rate of interest?",
+      "as": "কোনো ধনৰাশিৰ এক নিৰ্দিষ্ট হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত ₹40.80 আৰু একে ধনৰাশিৰ একে হাৰত সমান সময়ৰ সৰল সুত ₹40। সুতৰ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "2%",
+        "3%",
+        "4%",
+        "5%"
+      ],
+      "as": [
+        "2%",
+        "3%",
+        "4%",
+        "5%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For 2 years, the difference between CI and SI is 40.80 − 40 = ₹0.80, which is 1 year's interest on the 1st year's SI (= 40 / 2 = ₹20). Thus, Rate = (0.80 × 100) / 20 = 4%.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 2 বছৰৰ পাৰ্থক্য = 40.80 − 40 = ₹0.80। গতিকে সুতৰ হাৰ R = (2 × (CI − SI) / SI) × 100 = (2 × 0.80 / 40) × 100 = 4%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002365",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how much time will ₹1000 become ₹1331 at 10% per annum interest rate, when the interest is compounded annually?",
+      "as": "কিমান সময়ত ₹1000-ৰ ধনৰাশি 10% বাৰ্ষিক সুতৰ হাৰত ₹1331 হ'ব, যেতিয়া সুত প্ৰতি বছৰে সংযোজিত হয়?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "2½",
+        "2",
+        "3½"
+      ],
+      "as": [
+        "3",
+        "2½",
+        "2",
+        "3½"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the required time be T years. Using the annual compound interest formula A = P(1 + R/100)^T, we have 1331 = 1000(110/100)^T, which gives (11/10)^T = 1331 / 1000 = (11/10)^3. Equating exponents gives T = 3 years.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: সূত্ৰ অনুসৰি (11/10)^T = 1331 / 1000 = (11/10)^3। গতিকে সময় T = 3 বছৰ।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002366",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference between simple interest and compound interest on ₹1000 for 2 years is ₹10. What will be the annual rate of interest?",
+      "as": "₹1000-ৰ ধনৰাশিৰ ওপৰত 2 বছৰৰ সৰল সুত আৰু চক্ৰবৃদ্ধি সুতৰ পাৰ্থক্য ₹10। বাৰ্ষিক সুতৰ হাৰ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "6",
+        "10",
+        "12"
+      ],
+      "as": [
+        "5",
+        "6",
+        "10",
+        "12"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the 2-year difference formula D = P × (R / 100)^2 with D = 10 and P = 1000, we get 10 = 1000 × R^2 / 10000, which simplifies to R^2 = 100, so R = 10%.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 2 বছৰৰ পাৰ্থক্যৰ সূত্ৰ মতে 10 = 1000 × R^2 / (100 × 100), অৰ্থাৎ R^2 = 100। গতিকে বাৰ্ষিক সুতৰ হাৰ R = 10%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002367",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which sum of money will become ₹7000 in 5 years at 3 1/3% annual interest rate?",
+      "as": "কোনটো ধনৰাশি 5 বছৰত 3 1/3% বাৰ্ষিক সুতৰ হাৰত ₹7000 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6300",
+        "6500",
+        "6000",
+        "5000"
+      ],
+      "as": [
+        "6300",
+        "6500",
+        "6000",
+        "5000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "At simple interest, let the principal be P. With rate 3 1/3% = 10/3% for 5 years, Amount = P + (P × (10/3) × 5) / 100 = P + P/6 = 7P/6 = 7000. Solving gives P = (7000 × 6) / 7 = ₹6000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: ধৰা হ'ল মূলধন P। সৰল সুতৰ হাৰ 10/3% আৰু সময় 5 বছৰ হোৱাত P + P/6 = 7000, অৰ্থাৎ 7P = 42000। গতিকে মূলধন P = ₹6000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002368",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the compound interest on a sum for 3 years at 5% per annum is ₹252.20, what will be the simple interest on the same sum at the same rate for the same period?",
+      "as": "যদি কোনো ধনৰাশিৰ 3 বছৰৰ 5% বাৰ্ষিক সুতৰ হাৰত চক্ৰবৃদ্ধি সুত ₹252.20 হয়, তেন্তে একে ধনৰাশিৰ একে হাৰত সমান সময়ৰ সৰল সুত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "220",
+        "240",
+        "245",
+        "250"
+      ],
+      "as": [
+        "220",
+        "240",
+        "245",
+        "250"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "At 5% for 3 years, CI factor is (21/20)^3 − 1 = 9261/8000 − 1 = 1261/8000, whereas SI factor is (5 × 3)/100 = 15/100. Thus, SI = (15/100) × (8000/1261) × 252.20 = (15 × 252.20 × 80) / 1261 = ₹240.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: সূত্ৰ অনুসৰি SI = (5 × 3 × 252.20) / (100 × [(105/100)^3 − 1]) = (15 × 252.20 × 8000) / (1261 × 100) = ₹240।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002369",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the simple interest on a sum at 6% rate for 2 years is ₹100, what will be the compound interest on the same sum at the same rate for the same period?",
+      "as": "যদি কোনো ধনৰ 6% হাৰত 2 বছৰৰ সৰল সুত ₹100 হয়, তেন্তে একে ধনৰ একে হাৰত আৰু সমান সময়ৰ চক্ৰবৃদ্ধি সুত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "103",
+        "106",
+        "104",
+        "110"
+      ],
+      "as": [
+        "103",
+        "106",
+        "104",
+        "110"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For 2 years, SI = (200 / (200 + R)) × CI. Substituting SI = 100 and R = 6 gives 100 = (200 / 206) × CI, so CI = (100 × 206) / 200 = ₹103.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 2 বছৰৰ বাবে SI = (200 / (200 + R)) × CI। ইয়াত SI = 100 আৰু R = 6 বহুৱালে CI = (100 × 206) / 200 = ₹103।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002370",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a sum becomes 3 times in 6 years at compound interest, in how many years will it become 9 times at the same rate?",
+      "as": "যদি কোনো ধন চক্ৰবৃদ্ধি সুতত 6 বছৰত 3 গুণ হয়, তেন্তে সেই একে হাৰত কিমান সময়ত 9 গুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "12",
+        "16",
+        "9"
+      ],
+      "as": [
+        "8",
+        "12",
+        "16",
+        "9"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Under compound interest, if a sum becomes 3 times in 6 years, then to become 9 = 3^2 times at the same rate, it requires 2 periods of 6 years each, which is 6 × 2 = 12 years.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: চক্ৰবৃদ্ধি সুতত ধন 6 বছৰত 3 গুণ হ'লে 9 গুণ অৰ্থাৎ 3^2 গুণ হ'বলৈ 6 × 2 = 12 বছৰ সময় লাগিব।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002371",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Shyam borrowed some rupees at 25% compound interest. If he pays ₹2500 at the end of three years, how many rupees did he borrow?",
+      "as": "শ্যামে কিছু টকা 25% চক্ৰবৃদ্ধি সুতত ধাৰে ল'লে। যদি তিনি বছৰৰ শেষত তেওঁ ₹2500 দিয়ে, তেন্তে তেওঁ কিমান টকা ধাৰে লৈছিল?"
+    },
+    "options": {
+      "en": [
+        "2000",
+        "3080",
+        "1280",
+        "2780"
+      ],
+      "as": [
+        "2000",
+        "3080",
+        "1280",
+        "2780"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using P = A / (1 + R/100)^T with A = 2500, R = 25%, and T = 3, we have P = 2500 / (125/100)^3 = 2500 / (5/4)^3 = (2500 × 64) / 125 = 20 × 64 = ₹1280.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: সূত্ৰ P = A / (1 + R/100)^T অনুসৰি P = 2500 / (125/100)^3 = (2500 × 64) / 125 = ₹1280।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002372",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a sum doubles in 16 years at a rate of compound interest, in how many years will it become four times?",
+      "as": "কোনো ধন চক্ৰবৃদ্ধি সুতৰ হাৰত 16 বছৰত দুগুণ হ'লে কিমান বছৰত চাৰিগুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "64",
+        "32",
+        "40",
+        "24"
+      ],
+      "as": [
+        "64",
+        "32",
+        "40",
+        "24"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Under compound interest, a sum multiplies by the same factor in equal time intervals. If a sum becomes 2 times (2^1) in 16 years, then to become 4 times (2^2) at the same rate, it will take 2 × 16 = 32 years.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: চক্ৰবৃদ্ধি সুতত ধন 16 বছৰত 2 গুণ হ'লে 4 গুণ অৰ্থাৎ 2^2 গুণ হ'বলৈ 16 × 2 = 32 বছৰ লাগিব।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002373",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how much time will a sum of ₹64,000 become ₹68,921 at 5% per annum compound interest compounded half-yearly?",
+      "as": "ছমাহী 5% বাৰ্ষিক চক্ৰবৃদ্ধি সুতত ₹64,000-ৰ ধনৰাশি কিমান সময়ত ₹68,921 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3 years",
+        "2 years",
+        "1½ years",
+        "2½ years"
+      ],
+      "as": [
+        "3 বছৰ",
+        "2 বছৰ",
+        "1½ বছৰ",
+        "2½ বছৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For half-yearly compounding, rate per half-year = 5/2 = 2.5% and number of periods = 2t. Thus, 64000(102.5/100)^(2t) = 68921, giving (41/40)^(2t) = 68921 / 64000 = (41/40)^3. Therefore, 2t = 3, so t = 1½ years.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: ছমাহী গণনাত হাৰ = 2.5% আৰু সময় = 2t। তেন্তে (41/40)^(2t) = 68921 / 64000 = (41/40)^3। গতিকে 2t = 3, অৰ্থাৎ t = 1½ বছৰ।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002374",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a sum of ₹2,000 becomes ₹2315.25 in one and a half years at half-yearly compound interest, tell the annual rate of interest?",
+      "as": "যদি ডেৰ বছৰত ছমাহী চক্ৰবৃদ্ধি সুতত ₹2,000 ধনৰাশি ₹2315.25 হয়, তেন্তে সুতৰ বাৰ্ষিক হাৰ জনাওক?"
+    },
+    "options": {
+      "en": [
+        "5%",
+        "10%",
+        "20%",
+        "11.5%"
+      ],
+      "as": [
+        "5%",
+        "10%",
+        "20%",
+        "11.5%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In 1½ years, there are 3 half-year periods. Let the half-yearly rate be x%. Then 2000(1 + x/100)^3 = 2315.25, giving (1 + x/100)^3 = 231525 / 200000 = 9261 / 8000 = (21/20)^3. Thus x = 5%, so the annual rate is 2 × 5 = 10%.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: ডেৰ বছৰত 3টা ছমাহী আছে। ধৰা হ'ল ছমাহী হাৰ x%, তেন্তে (1 + x/100)^3 = 9261 / 8000 = (21/20)^3। ইয়াৰ পৰা x = 5%, গতিকে বাৰ্ষিক হাৰ R = 10%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002375",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is not equal to the compound interest on ₹48,000 for 3 years calculated annually at 5% per annum?",
+      "as": "তলৰ কোনটো ₹48,000-ৰ ওপৰত 3 বছৰৰ বাবে 5% বাৰ্ষিক হাৰত গণনা কৰা চক্ৰবৃদ্ধি সুতৰ সমান নহয়?"
+    },
+    "options": {
+      "en": [
+        "Compound interest on ₹48,000 for 1½ years at 10% compounded every 6 months",
+        "Compound interest on ₹48,000 for 1 year at 15% compounded every 4 months",
+        "Compound interest on ₹48,000 for 9 months at 20% compounded every 3 months",
+        "Compound interest on ₹48,000 for 1 year at 15% compounded every 6 months"
+      ],
+      "as": [
+        "₹48,000-ৰ ওপৰত 1½ বছৰৰ বাবে 10% হাৰত প্ৰতি 6 মাহে চক্ৰবৃদ্ধি সুত",
+        "₹48,000-ৰ ওপৰত 1 বছৰৰ বাবে 15% হাৰত প্ৰতি 4 মাহে চক্ৰবৃদ্ধি সুত",
+        "₹48,000-ৰ ওপৰত 9 মাহৰ বাবে 20% হাৰত প্ৰতি 3 মাহে চক্ৰবৃদ্ধি সুত",
+        "₹48,000-ৰ ওপৰত 1 বছৰৰ বাবে 15% হাৰত প্ৰতি 6 মাহে চক্ৰবৃদ্ধি সুত"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "At 5% p.a. for 3 years, there are 3 periods at 5%. Options (a), (b), and (c) also have 3 periods at 5% per period (1.5 yr @ 10% half-yearly = 3 × 5%; 1 yr @ 15% every 4 mo = 3 × 5%; 9 mo @ 20% quarterly = 3 × 5%). Option (d) has 2 periods at 7.5%, which yields ₹7470 instead of ₹7566.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: মূল প্ৰশ্নত 5% হাৰত 3টা পৰ্যায় (সুত ₹7566) আছে। বিকল্প (a), (b) আৰু (c)-তো 5% হাৰত 3টা পৰ্যায় আছে, কিন্তু বিকল্প (d)-ত 7.5% হাৰত 2টা পৰ্যায় হোৱাত সুত ₹7470 হয়, যি সমান নহয়।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002376",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "At what annual rate of compound interest will a principal of ₹20,000 become a compound amount of ₹24,200 in 2 years?",
+      "as": "কি হাৰত ₹20,000-ৰ মূলধন 2 বছৰত বাৰ্ষিক চক্ৰবৃদ্ধি সুতৰ হাৰত ₹24,200 মিশ্ৰধন হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8%",
+        "10%",
+        "12.5%",
+        "15%"
+      ],
+      "as": [
+        "8%",
+        "10%",
+        "12.5%",
+        "15%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using A = P(1 + R/100)^2, we have 20000(1 + R/100)^2 = 24200, so (1 + R/100)^2 = 24200 / 20000 = 121 / 100. Taking the square root gives 1 + R/100 = 11 / 10, so R/100 = 1/10 and R = 10%.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: সূত্ৰ অনুসৰি (1 + R/100)^2 = 24200 / 20000 = 121 / 100। বৰ্গমূল ল'লে 1 + R/100 = 11 / 10, গতিকে সুতৰ হাৰ R = 10%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002377",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the compound interest on ₹16,000 at 5% per annum for 1 year, when the interest is compounded half-yearly?",
+      "as": "₹16,000-ৰ 5% বাৰ্ষিক হাৰত 1 বছৰৰ চক্ৰবৃদ্ধি সুত নিৰ্ণয় কৰক, যেতিয়া সুত প্ৰতি ছমাহে সংযোজিত হয়?"
+    },
+    "options": {
+      "en": [
+        "₹810",
+        "₹820",
+        "₹780",
+        "₹750"
+      ],
+      "as": [
+        "₹810",
+        "₹820",
+        "₹780",
+        "₹750"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For half-yearly compounding, the rate per half-year is 5% / 2 = 2.5% and there are 2 half-years in 1 year. Amount = 16000 × (102.5/100)^2 = 16000 × (41/40)^2 = 16000 × (1681/1600) = ₹16,810. Thus, CI = 16,810 − 16,000 = ₹810.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: ছমাহী গণনাত হাৰ = 2.5% আৰু সময় = 2 ছমাহী। মিশ্ৰধন = 16000 × (102.5/100)^2 = ₹16,810। গতিকে চক্ৰবৃদ্ধি সুত = 16,810 − 16,000 = ₹810।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002378",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference between the compound interest and simple interest on a sum for 3 years at 5% per annum is ₹15.25. What is that sum?",
+      "as": "কোনো ধনৰ 5% বাৰ্ষিক হাৰত 3 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য ₹15.25। সেই ধনৰাশি কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹2000",
+        "₹1000",
+        "₹1500",
+        "₹2500"
+      ],
+      "as": [
+        "₹2000",
+        "₹1000",
+        "₹1500",
+        "₹2500"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For 3 years, the difference between CI and SI is D = P × (R/100)^2 × (300 + R)/100. Substituting D = 15.25 and R = 5 gives 15.25 = P × (1/400) × (305/100), so P = (15.25 × 400 × 100) / 305 = ₹2000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 3 বছৰৰ পাৰ্থক্যৰ সূত্ৰ মতে 15.25 = P × (5/100)^2 × (305/100)। ইয়াৰ পৰা P = (15.25 × 400 × 100) / 305 = ₹2000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002379",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The compound interest on a sum for 2 years at 5% per annum is ₹328. What will be the simple interest on this sum at the same rate for the same time?",
+      "as": "কোনো ধনৰাশিৰ 5% বাৰ্ষিক হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত ₹328। এই ধনৰ একে হাৰত সমান সময়ৰ সৰল সুত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹550",
+        "₹320",
+        "₹326",
+        "₹522"
+      ],
+      "as": [
+        "₹550",
+        "₹320",
+        "₹326",
+        "₹522"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For 2 years at 5%, total SI = 5 + 5 = 10% and total CI = 5 + 5 + (5 × 5)/100 = 10.25%. Since 10.25% of the principal equals ₹328, simple interest = (328 / 10.25) × 10 = 32 × 10 = ₹320.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 2 বছৰত 5% হাৰত সৰল সুত = 10% আৰু চক্ৰবৃদ্ধি সুত = 10.25%। যিহেতু 10.25% = ₹328, সেয়েহে সৰল সুত = (328 / 10.25) × 10 = ₹320।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002380",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the compound interest on ₹5000 for 1½ years at 4% per annum, when the interest is payable half-yearly?",
+      "as": "₹5000-ৰ 1½ বছৰত 4% বাৰ্ষিক হাৰত চক্ৰবৃদ্ধি সুত কিমান হ'ব, যেতিয়া সুত বাৰ্ষিকভাৱে দেয় হয়?"
+    },
+    "options": {
+      "en": [
+        "₹306",
+        "₹308",
+        "₹312",
+        "₹316"
+      ],
+      "as": [
+        "₹306",
+        "₹308",
+        "₹312",
+        "₹316"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Interest is payable half-yearly at 4% per annum, so the rate per half-year is 2% and 1½ years holds three half-year periods. Amount = 5000 × (1.02)^3 = 5000 × 1.061208 = ₹5306.04, so the compound interest is 5306.04 − 5000 = ₹306. Hence, (a) ₹306 is correct.",
+      "as": "সুত ছমাহী হিচাপে 4% বাৰ্ষিক, গতিকে প্ৰতি ছমাহত হাৰ 2% আৰু 1½ বছৰত তিনি ছমাহী কাল। মুঠ ধন = 5000 × (1.02)^3 = 5000 × 1.061208 = ₹5306.04, গতিকে চক্ৰবৃদ্ধি সুত = 5306.04 − 5000 = ₹306। সেয়ে সঠিক উত্তৰ (a) ₹306।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002381",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of money at compound interest becomes ₹4818 after 3 years and ₹7227 after 6 years. That sum is?",
+      "as": "এটা ধনৰাশি চক্ৰবৃদ্ধি সুতত 3 বছৰ পিছত ₹4818 আৰু 6 বছৰ পিছত ₹7227 হয়। সেই ধনৰাশি হ'ল?"
+    },
+    "options": {
+      "en": [
+        "₹2490",
+        "₹3122",
+        "₹3212",
+        "₹2409"
+      ],
+      "as": [
+        "₹2490",
+        "₹3122",
+        "₹3212",
+        "₹2409"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In compound interest, the ratio of amount after 3 years to principal equals the ratio of amount after 6 years to amount after 3 years. Since 4818 : 7227 = 2 : 3, we have P / 4818 = 2 / 3, giving P = (2/3) × 4818 = ₹3212.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: চক্ৰবৃদ্ধি সুতত 3 বছৰৰ অনুপাত সমান হয়: 4818 : 7227 = 2 : 3। গতিকে মূলধন P = (2 / 3) × 4818 = ₹3212।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002382",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A builder borrowed ₹2550 and repaid it in two equal annual installments at 4% per annum compound interest. How much was each installment?",
+      "as": "এজন নিৰ্মাতাই ₹2550 ধাৰে লৈছিল আৰু 4% বাৰ্ষিক চক্ৰবৃদ্ধি সুতৰ হাৰত দুটা সমান বাৰ্ষিক কিস্তিত ঘূৰাই দিলে। প্ৰতিটো কিস্তি কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "₹1352",
+        "₹1377",
+        "₹1275",
+        "₹1283"
+      ],
+      "as": [
+        "₹1352",
+        "₹1377",
+        "₹1275",
+        "₹1283"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let each annual installment be ₹x. Using P = x / (1 + R/100) + x / (1 + R/100)^2 with P = 2550 and R = 4%, we get 2550 = x(25/26 + 625/676) = x(1275/676). Solving gives x = (2550 × 676) / 1275 = 2 × 676 = ₹1352.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: ধৰা হ'ল প্ৰতিটো কিস্তি x। সূত্ৰ অনুসৰি 2550 = x / (104/100) + x / (104/100)^2 = x(1275 / 676)। গতিকে x = (2550 × 676) / 1275 = ₹1352।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002383",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum borrowed at 5% per annum compound interest was repaid in two annual installments of ₹1,764 each. Accordingly, how much was the original sum?",
+      "as": "5% বাৰ্ষিক চক্ৰবৃদ্ধি সুতত ধাৰে লোৱা কিছু ধনৰাশি দুটা বাৰ্ষিক কিস্তিত প্ৰতিটো ₹1,764 হিচাপত পৰিশোধ কৰা হ'ল। তেন্তে মূল ধনৰাশি কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "₹2,660",
+        "₹2,600",
+        "₹3,280",
+        "₹3,860"
+      ],
+      "as": [
+        "₹2,660",
+        "₹2,600",
+        "₹3,280",
+        "₹3,860"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Present value P = 1764 / (1 + 5/100) + 1764 / (1 + 5/100)^2 = 1764 × (20/21) + 1764 × (400/441) = 84 × 20 + 4 × 400 = 1680 + 1600 = ₹3,280.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: মূলধন P = 1764 / (105/100) + 1764 / (105/100)^2 = (1764 × 20/21) + (1764 × 400/441) = 1680 + 1600 = ₹3,280।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002384",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of ₹x was invested in Scheme A for two years, which gives simple interest at 10% per annum. The amount received from this scheme was invested in Scheme B, which gives 20% per annum compound interest compounded annually, for 2 years. If the amount received from Scheme B is ₹5356.80, what is the value of x?",
+      "as": "₹x ধনৰাশি আঁচনি A-ত দুই বছৰৰ বাবে বিনিয়োগ কৰা হ'ল যিয়ে 10% বাৰ্ষিক হাৰত সৰল সুত দিয়ে। ইয়াৰ পৰা পোৱা মিশ্ৰধন আঁচনি B-ত 20% বাৰ্ষিক চক্ৰবৃদ্ধি সুতত 2 বছৰৰ বাবে লগোৱা হ'ল। যদি আঁচনি B-ৰ পৰা পোৱা মিশ্ৰধন ₹5356.80 হয়, তেন্তে x-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "3100",
+        "2700",
+        "2800",
+        "3700"
+      ],
+      "as": [
+        "3100",
+        "2700",
+        "2800",
+        "3700"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In Scheme A (10% SI for 2 years), amount becomes x + (x × 2 × 10)/100 = 6x/5. In Scheme B (20% CI for 2 years), amount becomes (6x/5) × (6/5)^2 = (6x/5) × (36/25) = 5356.80. Thus, x = (5356.80 × 5 × 25) / (6 × 36) = ₹3100.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: আঁচনি A-ৰ পৰা পোৱা মিশ্ৰধন = 6x/5। আঁচনি B-ৰ পৰা 2 বছৰত পোৱা মিশ্ৰধন = (6x/5) × (36/25) = 5356.80। গতিকে x = (5356.80 × 5 × 25) / (6 × 36) = ₹3100।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002385",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Mukesh invested a certain sum in Scheme A for two years, which gives compound interest at 20% per annum and earned ₹3520 as interest. He invested the amount received from Scheme A in Scheme B for 4 years at 18% per annum simple interest. What is the interest earned from Scheme B?",
+      "as": "মুকেশে আঁচনি A-ত দুই বছৰৰ বাবে 20% বাৰ্ষিক চক্ৰবৃদ্ধি সুতত এটা নিৰ্দিষ্ট ধনৰাশি বিনিয়োগ কৰি ₹3520 সুত পালে। আঁচনি A-ৰ পৰা পোৱা মিশ্ৰধন তেওঁ আঁচনি B-ত 4 বছৰৰ বাবে 18% সৰল সুতত লগালে। আঁচনি B-ৰ পৰা অৰ্জিত সুত কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹9748.40",
+        "₹8254.80",
+        "₹9382.60",
+        "₹8294.40"
+      ],
+      "as": [
+        "₹9748.40",
+        "₹8254.80",
+        "₹9382.60",
+        "₹8294.40"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In Scheme A (20% CI for 2 years), CI = P[(6/5)^2 − 1] = (11/25)P = 3520, giving P = (3520 × 25) / 11 = ₹8000. Amount from Scheme A = 8000 + 3520 = ₹11,520. Interest from Scheme B (18% SI for 4 years) = (11520 × 4 × 18) / 100 = ₹8294.40.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: আঁচনি A-ত (11/25)P = 3520 হোৱাত P = ₹8000 আৰু মিশ্ৰধন = ₹11,520। আঁচনি B-ত 4 বছৰৰ 18% সৰল সুত = (11520 × 4 × 18) / 100 = ₹8294.40।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002386",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Based on the following interest table (Scheme A: SI, Y2=6 2/3%, Y3=3 2/3%; Scheme B: CI, Y3=6 1/4%; Scheme C: SI, Y1=8 3/4%, Y3=5 1/4%; Scheme D: CI, Y1=7 1/2%, Y3=4 3/4%; Scheme E: SI, Y2=5 4/5%, Y3=4 3/5%): If two persons borrow equal sums of ₹12,000 under Scheme B and Scheme E respectively, and the interest rates in the first year under Scheme B and Scheme D are the same, what is the difference between the interest paid by each in the second year only?",
+      "as": "তলৰ তালিকা অনুসৰি (আঁচনি B: চক্ৰবৃদ্ধি, ৩য় বছৰ=6 1/4%; আঁচনি D: চক্ৰবৃদ্ধি, ১ম বছৰ=7 1/2%; আঁচনি E: সৰল, ২য় বছৰ=5 4/5%, ৩য় বছৰ=4 3/5%): যদি দুজন ব্যক্তিয়ে আঁচনি B আৰু E-ত ₹12,000-কৈ ধাৰে লয় আৰু B আৰু D-ৰ প্ৰথম বছৰৰ হাৰ সমান হয়, তেন্তে কেৱল দ্বিতীয় বছৰত দিয়া সুতৰ পাৰ্থক্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹110.25",
+        "₹115.25",
+        "₹120.25",
+        "Cannot be determined"
+      ],
+      "as": [
+        "₹110.25",
+        "₹115.25",
+        "₹120.25",
+        "নিৰ্ণয় কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "To find the interest paid in the second year under Scheme E, we need the first-year interest rate of Scheme E (or know how it relates to the other schemes), which is missing from the table. Therefore, the difference cannot be determined.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: আঁচনি E-ৰ দ্বিতীয় বছৰৰ বাবে প্ৰয়োজনীয় তথ্য বা আঁচনি B-ৰ দ্বিতীয় বছৰৰ হাৰ তালিকাত দিয়া হোৱা নাই। সেইবাবেই কেৱল দ্বিতীয় বছৰৰ সুতৰ পাৰ্থক্য নিৰ্ণয় কৰিব নোৱাৰি।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002387",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person borrows ₹20,480 under Scheme C, where simple interest is charged at 8¾%, 5¼% and 4¾% for the three successive years, and the third-year rate equals the third-year rate of Scheme D. After completing the 3-year loan period he invests the whole amount under Scheme D for 2 years, where compound interest is charged at 7½% in the first year. If he clears the loan by paying ₹27,778, what is the interest rate for the second year under Scheme D?",
+      "as": "এজন ব্যক্তিয়ে আঁচনি C-ত ₹20,480 ধাৰ লয়, য'ত তিনি বছৰৰ বাবে ক্ৰমে 8¾%, 5¼% আৰু 4¾% সৰল সুত লগা হয় আৰু তৃতীয় বছৰৰ হাৰ আঁচনি D-ৰ তৃতীয় বছৰৰ হাৰৰ সমান। 3 বছৰৰ পিছত তেওঁ মুঠ ধন আঁচনি D-ত 2 বছৰৰ বাবে বিনিয়োগ কৰে, য'ত প্ৰথম বছৰত 7½% চক্ৰবৃদ্ধি সুত লগা হয়। যদি তেওঁ ₹27,778 পৰিশোধ কৰি ঋণ মোচন কৰে, তেন্তে আঁচনি D-ৰ দ্বিতীয় বছৰৰ সুতৰ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "5 3/4%",
+        "5 1/4%",
+        "6 1/4%",
+        "4 3/4%"
+      ],
+      "as": [
+        "5 3/4%",
+        "5 1/4%",
+        "6 1/4%",
+        "4 3/4%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Under Scheme C the simple interest for three years is 20480 × (8.75 + 5.25 + 4.75) / 100 = 20480 × 18.75 / 100 = ₹3840, so the amount is ₹24,320. Under Scheme D the first-year interest is 24320 × 7.5 / 100 = ₹1,824, making the principal for the second year ₹26,144. Since the final payment is ₹27,778, the second-year interest is 27778 − 26144 = ₹1,634, so the rate is (1634 / 26144) × 100 = 6.25% = 6 1/4%. Hence, (c) 6 1/4% is correct.",
+      "as": "আঁচনি C-ত তিনি বছৰৰ সৰল সুত = 20480 × (8.75 + 5.25 + 4.75) / 100 = 20480 × 18.75 / 100 = ₹3,840, গতিকে মুঠ ধন ₹24,320। আঁচনি D-ত প্ৰথম বছৰৰ সুত = 24320 × 7.5 / 100 = ₹1,824, গতিকে দ্বিতীয় বছৰৰ মূলধন ₹26,144। মুঠ পৰিশোধ ₹27,778, গতিকে দ্বিতীয় বছৰৰ সুত = 27778 − 26144 = ₹1,634, আৰু হাৰ = (1634 / 26144) × 100 = 6.25% = 6 1/4%। সেয়ে সঠিক উত্তৰ (c) 6 1/4%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002388",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Based on the interest table (Scheme B: CI, Y3=6 1/4%; Scheme C: SI, Y1=8 3/4%, Y3=5 1/4%; Scheme D: CI, Y1=7 1/2%): If the ratio of sums borrowed by a person under Scheme B and Scheme C is 16 : 13, and the interest rates in the first year under Scheme B and Scheme D are equal, what is the corresponding ratio of interest payable at the end of the second year under both schemes?",
+      "as": "তালিকা অনুসৰি (আঁচনি B: চক্ৰবৃদ্ধি, ৩য়=6 1/4%; আঁচনি C: সৰল, ১ম=8 3/4%, ৩য়=5 1/4%; আঁচনি D: চক্ৰবৃদ্ধি, ১ম=7 1/2%): B আৰু C-ত ধাৰে লোৱা ধনৰ অনুপাত 16 : 13 আৰু B ও D-ৰ ১ম বছৰৰ হাৰ সমান হ'লে, ২য় বছৰৰ শেষত দুয়োটা আঁচনিত দেয় সুতৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "5 : 6",
+        "3 : 5",
+        "3 : 4",
+        "5 : 4"
+      ],
+      "as": [
+        "5 : 6",
+        "3 : 5",
+        "3 : 4",
+        "5 : 4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For Scheme B (principal 16, Y1 rate = 7.5%, Y2 rate = 6.25%): Y1 interest = 16 × 7.5% = 1.2, amount = 17.2; Y2 interest = 17.2 × 6.25% = 1.075, total = 2.275. For Scheme C (principal 13, Y1=8.75%, Y2=5.25%): total interest = 13 × (8.75 + 5.25)% = 1.82. Ratio = 2.275 : 1.82 = 5 : 4.",
+      "as": "আঁচনি B-ত (মূলধন 16) মুঠ সুত = 1.2 + 1.075 = 2.275 টকা। আঁচনি C-ত (মূলধন 13) মুঠ সুত = 13 × 14% = 1.82 টকা। গতিকে অনুপাত = 2.275 : 1.82 = 5 : 4।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002389",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Based on the interest table (Scheme C: SI, Y1=8 3/4%, Y3=5 1/4%; Scheme D: CI, Y3=4 3/4%): The lender decides that he will charge a fixed interest rate of 6 2/3% per annum under Scheme C. By what percentage is the interest payable under the new Scheme C more than the interest payable in three years under the old Scheme C, if the interest rates for the third year under the old Scheme C and Scheme D are equal?",
+      "as": "তালিকা অনুসৰি (আঁচনি C: সৰল, ১ম=8 3/4%, ৩য়=5 1/4%; আঁচনি D: চক্ৰবৃদ্ধি, ৩য়=4 3/4%): ঋণদাতাই আঁচনি C-ত স্থিৰ 6 2/3% বাৰ্ষিক হাৰ লগোৱাৰ সিদ্ধান্ত ল'লে। পুৰণি C-ত ৩ বছৰৰ সুততকৈ নতুন C-ত দেয় সুত কিমান শতাংশ অধিক হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6 1/3%",
+        "6 1/4%",
+        "6 2/3%",
+        "6 2/5%"
+      ],
+      "as": [
+        "6 1/3%",
+        "6 1/4%",
+        "6 2/3%",
+        "6 2/5%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Under old Scheme C (using rates 8 3/4%, 5 1/4%, and 4 3/4% for ₹100), total 3-year SI = 35/4 + 21/4 + 19/4 = 75/4 = ₹18.75. Under new Scheme C at 6 2/3% for 3 years, total SI = (20/3) × 3 = ₹20. Increase = 20 − 75/4 = 5/4, so percentage increase = ((5/4) / (75/4)) × 100 = 20/3 = 6 2/3%.",
+      "as": "পুৰণি আঁচনি C-ত ₹100-ৰ 3 বছৰৰ মুঠ সুত = 35/4 + 21/4 + 19/4 = 75/4 টকা। নতুন আঁচনি C-ত সুত = (20/3) × 3 = 20 টকা। বৃদ্ধি = 5/4 টকা, গতিকে শতাংশ বৃদ্ধি = ((5/4)/(75/4)) × 100 = 6 2/3%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002390",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Based on the interest table (Scheme A: SI, Y2=6 2/3%, Y3=3 2/3%; Scheme E: SI, Y2=5 4/5%, Y3=4 3/5%): The interest rates for the first year under Scheme A and Scheme E are 8 2/3% and 7 3/5% respectively. A person borrows a total sum of ₹30,000 partially from Scheme A and Scheme E and pays a total interest of ₹5540 at the end of the third year. How much sum did he borrow under Scheme A?",
+      "as": "তালিকা অনুসৰি (আঁচনি A: সৰল, ২য়=6 2/3%, ৩য়=3 2/3%; আঁচনি E: সৰল, ২য়=5 4/5%, ৩য়=4 3/5%): A আৰু E-ৰ ১ম বছৰৰ হাৰ ক্ৰমে 8 2/3% আৰু 7 3/5%। এজন ব্যক্তিয়ে মুঠ ₹30,000 আঁচনি A আৰু E-ৰ পৰা ধাৰে লৈ ৩য় বছৰৰ শেষত মুঠ ₹5540 সুত দিয়ে। আঁচনি A-ৰ পৰা কিমান ধন ধাৰে লৈছিল?"
+    },
+    "options": {
+      "en": [
+        "₹14000",
+        "₹18000",
+        "₹16000",
+        "₹12000"
+      ],
+      "as": [
+        "₹14000",
+        "₹18000",
+        "₹16000",
+        "₹12000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total 3-year rate in Scheme A = 8 2/3 + 6 2/3 + 3 2/3 = 57/3 = 19%. Total 3-year rate in Scheme E = 7 3/5 + 5 4/5 + 4 3/5 = 90/5 = 18%. Let sum under Scheme A be x, then 0.19x + 0.18(30000 − x) = 5540, giving 0.01x + 5400 = 5540, so x = ₹14,000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: আঁচনি A-ত 3 বছৰৰ মুঠ হাৰ = 19% আৰু আঁচনি E-ত = 18%। ধৰা হ'ল আঁচনি A-ত x টকা ধাৰে লৈছিল, তেন্তে 19x + 18(30000 − x) = 554000। গতিকে x = ₹14,000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002391",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of ₹50,000 was invested in Scheme A for 3 years at 12% per annum simple interest. A sum of ₹40,000 was invested in Scheme B for 2 years at 10% per annum compound interest compounded annually. What is the difference between the amounts received from Scheme A and Scheme B?",
+      "as": "₹50,000-ৰ ধনৰাশি আঁচনি A-ত 12% বাৰ্ষিক সৰল সুতত 3 বছৰৰ বাবে বিনিয়োগ কৰা হ'ল। ₹40,000-ৰ ধনৰাশি আঁচনি B-ত 10% বাৰ্ষিক চক্ৰবৃদ্ধি সুতত 2 বছৰৰ বাবে বিনিয়োগ কৰা হ'ল। আঁচনি A আৰু B-ৰ পৰা পোৱা মিশ্ৰধনৰ পাৰ্থক্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹19600",
+        "₹20200",
+        "₹19000",
+        "₹19200"
+      ],
+      "as": [
+        "₹19600",
+        "₹20200",
+        "₹19000",
+        "₹19200"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From Scheme A, SI = (50000 × 3 × 12) / 100 = ₹18,000, so amount = 50000 + 18000 = ₹68,000. From Scheme B, amount = 40000 × (1 + 10/100)^2 = 40000 × (121/100) = ₹48,400. Required difference = 68,000 − 48,400 = ₹19,600.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: আঁচনি A-ৰ পৰা পোৱা মিশ্ৰধন = 50000 + (50000 × 3 × 12)/100 = ₹68,000। আঁচনি B-ৰ পৰা পোৱা মিশ্ৰধন = 40000 × (11/10)^2 = ₹48,400। গতিকে পাৰ্থক্য = 68,000 − 48,400 = ₹19,600।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002392",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The compound interest (compounded annually) on ₹2300 for 2 years at R% per annum is ₹1012. If ₹3100 is invested in Scheme B which gives simple interest at (R − 8)% per annum for (2 + y) years, an amount of ₹4960 is obtained from Scheme B. What is the value of y?",
+      "as": "₹2300-ৰ ওপৰত R% বাৰ্ষিক হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি সুত ₹1012। যদি ₹3100-ক আঁচনি B-ত (R − 8)% সৰল সুতত (2 + y) বছৰৰ বাবে বিনিয়োগ কৰি ₹4960 মিশ্ৰধন পোৱা যায়, তেন্তে y-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "5",
+        "2",
+        "1"
+      ],
+      "as": [
+        "3",
+        "5",
+        "2",
+        "1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For Scheme A, 2300(1 + R/100)^2 = 2300 + 1012 = 3312, so (1 + R/100)^2 = 3312 / 2300 = 144 / 100 = (12/10)^2, giving R = 20%. In Scheme B, rate = 20 − 8 = 12% and SI = 4960 − 3100 = ₹1860. Thus, 1860 = (3100 × (2 + y) × 12) / 100, giving 2 + y = 5, so y = 3.",
+      "as": "(1 + R/100)^2 = 3312 / 2300 = 144 / 100 হোৱাত R = 20%। আঁচনি B-ত হাৰ = 12% আৰু সুত = 4960 − 3100 = ₹1860। গতিকে 1860 = (3100 × (2 + y) × 12)/100, যাৰ পৰা 2 + y = 5 অৰ্থাৎ y = 3।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002393",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A bank pays compound interest at 5% per annum calculated on a half-yearly basis. A customer deposits ₹1600 each on 1st January and 1st July of a year. At the end of the year, what will be the amount of interest received by that person?",
+      "as": "এটা বেংকে অৰ্ধ-বাৰ্ষিক ভিত্তিত 5% বাৰ্ষিক হাৰত চক্ৰবৃদ্ধি সুত দিয়ে। এজন গ্ৰাহকে বছৰটোৰ 1 জানুৱাৰী আৰু 1 জুলাইত ₹1600-কৈ জমা কৰে। বছৰৰ শেষত সেই ব্যক্তিজনে পোৱা সুতৰ পৰিমাণ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹120",
+        "₹121",
+        "₹123",
+        "₹122"
+      ],
+      "as": [
+        "₹120",
+        "₹121",
+        "₹123",
+        "₹122"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Half-yearly interest rate = 5% / 2 = 2.5%. For the ₹1600 deposited on 1st January: 1st half-year interest = 2.5% of 1600 = ₹40, and 2nd half-year interest = 2.5% of 1640 = ₹41. For the ₹1600 deposited on 1st July: interest for 1 half-year = ₹40. Total interest = 40 + 41 + 40 = ₹121.",
+      "as": "ছমাহী হাৰ = 2.5%। 1 জানুৱাৰীত জমা কৰা ₹1600-ত প্ৰথম ছমাহৰ সুত ₹40 আৰু দ্বিতীয় ছমাহত ₹1640-ৰ ওপৰত ₹41। 1 জুলাইত জমা কৰা ₹1600-ৰ সুত = ₹40। মুঠ চক্ৰবৃদ্ধি সুত = 40 + 41 + 40 = ₹121।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002394",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person invested a certain sum in Scheme A at 15% per annum for 2 years and received ₹1950 as simple interest. He increased his sum by ₹x and invested it in a second Scheme B at 10% per annum compound interest for 2 years and received ₹1680 as compound interest. Find the value of x?",
+      "as": "এজন ব্যক্তিয়ে আঁচনি A-ত 15% বাৰ্ষিক হাৰত 2 বছৰৰ বাবে এটা ধনৰাশি বিনিয়োগ কৰি ₹1950 সৰল সুত পালে। তেওঁ নিজৰ ধনত ₹x বৃদ্ধি কৰি আঁচনি B-ত 10% চক্ৰবৃদ্ধি সুতত 2 বছৰৰ বাবে লগাই ₹1680 সুত পালে। x-ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "₹1750",
+        "₹1500",
+        "₹1250",
+        "None of the above"
+      ],
+      "as": [
+        "₹1750",
+        "₹1500",
+        "₹1250",
+        "ওপৰৰ কোনো এটা নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "From Scheme A, Principal = (1950 × 100) / (2 × 15) = ₹6500. In Scheme B, effective CI for 2 years at 10% is 21%, so 21% of the new principal = 1680, giving new principal = (1680 × 100) / 21 = ₹8000. Therefore, x = 8000 − 6500 = ₹1500.",
+      "as": "আঁচনি A-ৰ মূলধন = (1950 × 100) / (2 × 15) = ₹6500। আঁচনি B-ত 10% হাৰত 2 বছৰৰ সুত = 21%, গতিকে নতুন মূলধন = (1680 × 100) / 21 = ₹8000। সেয়েহে x = 8000 − 6500 = ₹1500।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002395",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Annie invested a total sum of ₹10,000 partly in Scheme A (at 10% per annum compounded annually) and partly in Scheme B at 15% per annum simple interest. After two years, the interest received from Scheme B is ₹960 more than the interest received from Scheme A. How much sum (in ₹) did Annie invest in Scheme A?",
+      "as": "এনীয়ে ₹10,000-ৰ মুঠ ধনৰাশি আংশিকভাৱে আঁচনি A-ত (10% বাৰ্ষিক চক্ৰবৃদ্ধি সুতত) আৰু আংশিকভাৱে আঁচনি B-ত 15% সৰল সুতত বিনিয়োগ কৰিলে। দুবছৰ পিছত আঁচনি B-ৰ সুত আঁচনি A-তকৈ ₹960 অধিক হ'লে এনীয়ে আঁচনি A-ত কিমান ধন (₹-ত) বিনিয়োগ কৰিছিল?"
+    },
+    "options": {
+      "en": [
+        "5000",
+        "4500",
+        "4800",
+        "4000"
+      ],
+      "as": [
+        "5000",
+        "4500",
+        "4800",
+        "4000"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let investment in Scheme A be x and in Scheme B be (10000 − x). Over 2 years, CI from Scheme A = 21x / 100, and SI from Scheme B = (10000 − x) × 30 / 100. Given (300000 − 30x)/100 − 21x/100 = 960, we get 300000 − 51x = 96000, so 51x = 204000 and x = ₹4000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: আঁচনি A-ত বিনিয়োগ x হ'লে আঁচনি B-ত 10000 − x। 2 বছৰত A-ৰ সুত = 21x/100 আৰু B-ৰ সুত = (300000 − 30x)/100। পাৰ্থক্য 960 হোৱাত 51x = 204000, গতিকে x = ₹4000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002396",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Rumi invested a certain sum in Scheme X for 2 years at 20% per annum compound interest compounded annually. He invested the same sum in Scheme Y for 2 years at 15% per annum simple interest. If the difference between the interests earned from Scheme X and Y is ₹350, what was that sum?",
+      "as": "ৰুমীয়ে এটা নিৰ্দিষ্ট ধনৰাশি আঁচনি X-ত 20% বাৰ্ষিক চক্ৰবৃদ্ধি সুতত 2 বছৰৰ বাবে আৰু সমান ধনৰাশি আঁচনি Y-ত 15% সৰল সুতত 2 বছৰৰ বাবে বিনিয়োগ কৰিলে। যদি X আৰু Y-ৰ পৰা পোৱা সুতৰ পাৰ্থক্য ₹350 হয়, তেন্তে ধনৰাশিটো কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "₹2000",
+        "₹1200",
+        "₹2500",
+        "₹4000"
+      ],
+      "as": [
+        "₹2000",
+        "₹1200",
+        "₹2500",
+        "₹4000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the sum invested in each scheme be P. CI from Scheme X (20% for 2 years) = P[(6/5)^2 − 1] = 11P/25 = 44P/100. SI from Scheme Y (15% for 2 years) = 30P/100. Their difference is 14P/100 = 350, so P = (350 × 100) / 14 = ₹2500.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: ধৰা হ'ল মূলধন P। আঁচনি X-ৰ সুত = 11P/25 = 44P/100 আৰু আঁচনি Y-ৰ সুত = 30P/100। পাৰ্থক্য 14P/100 = 350 হোৱাত P = (350 × 100) / 14 = ₹2500।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002397",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "At what annual rate of compound interest will a sum of ₹1800 become ₹2178 in two years?",
+      "as": "বাৰ্ষিক চক্ৰবৃদ্ধি সুতৰ কি হাৰত ₹1800 ধনৰাশি দুবছৰত ₹2178 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "12%",
+        "10%",
+        "13%",
+        "11%"
+      ],
+      "as": [
+        "12%",
+        "10%",
+        "13%",
+        "11%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using 1800(1 + R/100)^2 = 2178, we get (1 + R/100)^2 = 2178 / 1800 = 121 / 100 = (11/10)^2. Taking the square root gives 1 + R/100 = 11/10, so R/100 = 1/10 and R = 10%.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: সূত্ৰ অনুসৰি (1 + R/100)^2 = 2178 / 1800 = 121 / 100 = (11/10)^2। গতিকে R/100 = 1/10 অৰ্থাৎ সুতৰ হাৰ R = 10%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002398",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What should be the rate of compound interest for a sum to become 9 times in 2 years?",
+      "as": "কোনো ধনৰাশি 2 বছৰত 9 গুণ হ'বলৈ চক্ৰবৃদ্ধি সুতৰ হাৰ কিমান শতাংশ হ'ব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "20%",
+        "200%",
+        "10%",
+        "100%"
+      ],
+      "as": [
+        "20%",
+        "200%",
+        "10%",
+        "100%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the principal be P, so the amount after 2 years is 9P. Using P(1 + R/100)^2 = 9P gives (1 + R/100)^2 = 9 = 3^2. Taking the square root gives 1 + R/100 = 3, so R/100 = 2 and R = 200%.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: ধৰা হ'ল মূলধন P, তেন্তে P(1 + R/100)^2 = 9P অৰ্থাৎ (1 + R/100)^2 = 3^2। ইয়াৰ পৰা R/100 = 3 − 1 = 2, গতিকে সুতৰ হাৰ R = 200%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002399",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A certain sum at compound interest becomes ₹650 at the end of one year and ₹676 at the end of the second year. What is the sum?",
+      "as": "চক্ৰবৃদ্ধি সুতত এটা নিৰ্দিষ্ট ধনৰাশি এবছৰৰ শেষত ₹650 আৰু দ্বিতীয় বছৰৰ শেষত ₹676 হয়। ধনৰাশিটো কিমান?"
+    },
+    "options": {
+      "en": [
+        "625",
+        "600",
+        "540",
+        "560"
+      ],
+      "as": [
+        "625",
+        "600",
+        "540",
+        "560"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The interest earned in the second year is 676 − 650 = ₹26 on ₹650, so rate = (26 × 100) / 650 = 4%. Since the 1-year amount is ₹650, P × (1 + 4/100) = 650 gives P = (650 × 25) / 26 = ₹625.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: এবছৰৰ সুত = 676 − 650 = ₹26, গতিকে সুতৰ হাৰ = (26 × 100) / 650 = 4%। এতেকে P × (26/25) = 650 হোৱাত মূলধন P = ₹625।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002400",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The compound interest on a sum for 2 years at 5% per annum is ₹205. Find the simple interest?",
+      "as": "কোনো ধনৰাশিৰ ওপৰত 2 বছৰত 5% বাৰ্ষিক হাৰত চক্ৰবৃদ্ধি সুত ₹205। সৰল সুত নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "220",
+        "210",
+        "200",
+        "250"
+      ],
+      "as": [
+        "220",
+        "210",
+        "200",
+        "250"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For 2 years at 5% per annum, simple interest = 5 + 5 = 10% and compound interest = 5 + 5 + (5 × 5)/100 = 10.25%. Since 10.25% equals ₹205, simple interest = (205 / 10.25) × 10 = ₹200.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 2 বছৰত 5% হাৰত সৰল সুত = 10% আৰু চক্ৰবৃদ্ধি সুত = 10.25%। যিহেতু 10.25% = ₹205, সেয়েহে সৰল সুত = (205 / 10.25) × 10 = ₹200।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002401",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum becomes 6 times in 4 years at compound interest (interest is compounded annually). In how many years will the sum become 216 times?",
+      "as": "এটা ধনৰাশি চক্ৰবৃদ্ধি সুতত 4 বছৰত 6 গুণ হয় (সুত বাৰ্ষিক ভিত্তিত চক্ৰবৃদ্ধি কৰা হয়)। কিমান বছৰত ধনৰাশিটো 216 গুণ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "12",
+        "20",
+        "16"
+      ],
+      "as": [
+        "8",
+        "12",
+        "20",
+        "16"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Under compound interest, if a sum becomes 6 times in 4 years, then to become 216 = 6^3 times at the same annual rate, it will take 3 periods of 4 years each, which equals 4 × 3 = 12 years.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: চক্ৰবৃদ্ধি সুতত 4 বছৰত 6 গুণ হ'লে 216 গুণ অৰ্থাৎ 6^3 গুণ হ'বলৈ 4 × 3 = 12 বছৰ সময় লাগিব।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002402",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the compound interest on a sum of ₹24500 for 12/5 years at 10% per annum compound interest, when interest is compounded annually?",
+      "as": "₹24500 ধনৰাশিৰ ওপৰত 10% বাৰ্ষিক চক্ৰবৃদ্ধি সুতৰ হাৰত 12/5 বছৰৰ চক্ৰবৃদ্ধি সুত কিমান হ'ব, যেতিয়া সুত বাৰ্ষিকভাৱে গণনা কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "₹6330.8",
+        "₹6338.40",
+        "₹6342",
+        "₹6340"
+      ],
+      "as": [
+        "₹6330.8",
+        "₹6338.40",
+        "₹6342",
+        "₹6340"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Time = 12/5 = 2 2/5 years. For 2 full years, rate = 10%; for the remaining 2/5 year, rate = 10 × (2/5) = 4%. Amount = 24500 × (11/10)^2 × (26/25) = ₹30,830.8. Thus, CI = 30,830.8 − 24,500 = ₹6330.8.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: সময় = 2 2/5 বছৰ। 2 বছৰৰ বাবে 10% আৰু 2/5 বছৰৰ বাবে 4% হাৰত মিশ্ৰধন = 24500 × (11/10)^2 × (26/25) = ₹30,830.8। গতিকে চক্ৰবৃদ্ধি সুত = 30,830.8 − 24,500 = ₹6330.8।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002403",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the compound interest on a sum of ₹7500 for 2 3/4 years at 8% per annum compound interest, when interest is compounded annually?",
+      "as": "₹7500 ধনৰাশিৰ ওপৰত 8% বাৰ্ষিক চক্ৰবৃদ্ধি সুতৰ হাৰত 2 3/4 বছৰৰ চক্ৰবৃদ্ধি সুত কিমান হ'ব, যেতিয়া সুত বাৰ্ষিকভাৱে গণনা কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "₹1348",
+        "₹1248",
+        "₹1783",
+        "₹1773"
+      ],
+      "as": [
+        "₹1348",
+        "₹1248",
+        "₹1783",
+        "₹1773"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Time = 2 3/4 years. Rate is 8% for each of the first 2 years and 8 × (3/4) = 6% for the remaining 3/4 year. Amount = 7500 × (27/25)^2 × (53/50) = ₹9272.88. Thus, CI = 9272.88 − 7500 = ₹1772.88 ≈ ₹1773.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: প্ৰথম 2 বছৰ 8% আৰু বাকী 3/4 বছৰ 6% হাৰত মিশ্ৰধন = 7500 × (27/25)^2 × (53/50) = ₹9272.88। গতিকে চক্ৰবৃদ্ধি সুত = 9272.88 − 7500 = ₹1772.88 ≈ ₹1773।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002404",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Raju invested ₹52,000 in ABC Bank. If the interest rate for the first year was 12% and the interest rate for the second year was 3% more than the first year's interest rate, how much compound interest will he get in two years?",
+      "as": "ৰাজুৱে ABC বেংকত ₹52,000 বিনিয়োগ কৰিলে। যদি প্ৰথম বছৰৰ সুতৰ হাৰ 12% আৰু দ্বিতীয় বছৰৰ হাৰ প্ৰথম বছৰতকৈ 3% বেছি আছিল, তেন্তে দুবছৰত তেওঁ কিমান চক্ৰবৃদ্ধি সুত পাব?"
+    },
+    "options": {
+      "en": [
+        "₹19,764",
+        "₹41,967",
+        "₹14,976",
+        "₹17,964"
+      ],
+      "as": [
+        "₹19,764",
+        "₹41,967",
+        "₹14,976",
+        "₹17,964"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The interest rate for the 1st year is 12% and for the 2nd year is 12 + 3 = 15%. Amount after 2 years = 52000 × (112/100) × (115/100) = 52000 × (28/25) × (23/20) = ₹66,976. Compound interest = 66,976 − 52,000 = ₹14,976.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: প্ৰথম বছৰ 12% আৰু দ্বিতীয় বছৰ 15% হাৰত মিশ্ৰধন = 52000 × (112/100) × (115/100) = ₹66,976। গতিকে চক্ৰবৃদ্ধি সুত = 66,976 − 52,000 = ₹14,976।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002405",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sum of ₹12,000 is invested for 15 months at 10% per annum compound interest compounded half-yearly. Find the percentage profit after 15 months (correct to one decimal place)?",
+      "as": "₹12,000-ৰ ধনৰাশি 15 মাহৰ বাবে 10% বাৰ্ষিক হাৰত অৰ্ধ-বাৰ্ষিক সংযোজিত চক্ৰবৃদ্ধি সুতত বিনিয়োগ কৰা হয়। 15 মাহৰ পিছত শতাংশ লাভ (এটা দশমিক স্থানলৈকে) নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "12.9%",
+        "13.0%",
+        "12.7%",
+        "12.8%"
+      ],
+      "as": [
+        "12.9%",
+        "13.0%",
+        "12.7%",
+        "12.8%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "At 10% per annum compounded half-yearly the rate per half-year is 5%, and 15 months holds two full half-years plus three months. Amount = 12000 × (1.05)^2 × (1 + 0.05 × 1/2) = 12000 × 1.1025 × 1.025 = ₹13,560.75. The profit percentage is (13560.75 − 12000) × 100 / 12000 = 13.0%. Hence, (b) 13.0% is correct.",
+      "as": "10% বাৰ্ষিক ছমাহী চক্ৰবৃদ্ধিত প্ৰতি ছমাহত হাৰ 5%, আৰু 15 মাহত দুটা পূৰ্ণ ছমাহী আৰু তিনিমাহ থাকে। মুঠ ধন = 12000 × (1.05)^2 × (1 + 0.05 × 1/2) = 12000 × 1.1025 × 1.025 = ₹13,560.75। লাভৰ শতাংশ = (13560.75 − 12000) × 100 / 12000 = 13.0%। সেয়ে সঠিক উত্তৰ (b) 13.0%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002406",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a principal at compound interest becomes ₹1460 in two years and ₹1606 in three years, what is the annual interest rate?",
+      "as": "যদি চক্ৰবৃদ্ধি সুতৰ বাবে কোনো মূলধন দুবছৰত ₹1460 আৰু তিনি বছৰত ₹1606 হয়, তেন্তে বাৰ্ষিক সুতৰ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "9%",
+        "10%",
+        "11%",
+        "8%"
+      ],
+      "as": [
+        "9%",
+        "10%",
+        "11%",
+        "8%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Under annual compound interest, the amount at the end of 2 years (₹1460) acts as the principal for the 3rd year. The interest earned in the 3rd year is 1606 − 1460 = ₹146, so the annual interest rate = (146 / 1460) × 100 = 10%.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: তৃতীয় বছৰৰ সুত = 1606 − 1460 = ₹146, যি ₹1460-ৰ ওপৰত পোৱা যায়। গতিকে বাৰ্ষিক সুতৰ হাৰ = (146 / 1460) × 100 = 10%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002407",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On what sum will the compound interest compounded half-yearly for one year at 12% per annum be ₹1545?",
+      "as": "কোনটো ধনৰাশিৰ ওপৰত এক বছৰৰ বাবে 12% বাৰ্ষিক হাৰত অৰ্ধ-বাৰ্ষিক সংযোজিত চক্ৰবৃদ্ধি সুত ₹1545 হয়?"
+    },
+    "options": {
+      "en": [
+        "₹12500",
+        "₹25750",
+        "₹24300",
+        "₹12875"
+      ],
+      "as": [
+        "₹12500",
+        "₹25750",
+        "₹24300",
+        "₹12875"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since interest is compounded half-yearly, the rate per half-year is 12% / 2 = 6% for 2 half-years. Effective compound interest rate = 6 + 6 + (6 × 6)/100 = 12.36%. Thus, Principal = (1545 / 12.36) × 100 = ₹12,500.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: অৰ্ধ-বাৰ্ষিক হাৰ = 6% আৰু সময় = 2 ছমাহী। 2 ছমাহীৰ মুঠ সুতৰ শতাংশ = 6 + 6 + (6×6)/100 = 12.36%। গতিকে মূলধন = (1545 / 12.36) × 100 = ₹12,500।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002408",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the compound interest compounded half-yearly at 10% per annum for 1½ years is ₹2522, what is the principal sum?",
+      "as": "যদি 10% বাৰ্ষিক অৰ্ধ-বাৰ্ষিক সংযোজিত 1½ বছৰৰ চক্ৰবৃদ্ধি সুত ₹2522 হয়, তেন্তে মূলধন ৰাশি কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹20000",
+        "₹18000",
+        "₹16000",
+        "₹15400"
+      ],
+      "as": [
+        "₹20000",
+        "₹18000",
+        "₹16000",
+        "₹15400"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since interest is compounded half-yearly, rate = 5% per half-year and 1½ years = 3 half-years. Effective CI rate for 3 periods at 5% = 15.7625% (or (21/20)^3 − 1 = 1261/8000). Thus, Principal = (2522 × 8000) / 1261 = ₹16,000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: ছমাহী হাৰ = 5% আৰু সময় = 3 ছমাহী। 3টা পৰ্যায়ত মুঠ সুতৰ হাৰ = 15.7625%। গতিকে মূলধন = (2522 / 15.7625) × 100 = ₹16,000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002409",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference between compound interest and simple interest on ₹x for 2 years at 15% per annum is ₹9. What is the value of x?",
+      "as": "15% বাৰ্ষিক হাৰত 2 বছৰৰ বাবে ₹x-ৰ ওপৰত চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য ₹9। x-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "600",
+        "₹450",
+        "₹400",
+        "₹700"
+      ],
+      "as": [
+        "600",
+        "₹450",
+        "₹400",
+        "₹700"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For 2 years, the difference between CI and SI is D = P × (R / 100)^2. Substituting D = 9, P = x, and R = 15 gives 9 = x × (15 / 100)^2, so x = (9 × 100 × 100) / (15 × 15) = ₹400.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 2 বছৰৰ পাৰ্থক্যৰ সূত্ৰ মতে 9 = x × (15 / 100)^2। গতিকে x = (9 × 100 × 100) / (15 × 15) = ₹400।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002410",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "At 11% per annum for 2 years, the difference between compound interest and simple interest on ₹x is ₹60.50, so what will be the value of x?",
+      "as": "11% বাৰ্ষিক হাৰত 2 বছৰৰ বাবে ₹x-ৰ ওপৰত চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য ₹60.50, তেন্তে x-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4500",
+        "4000",
+        "4800",
+        "5000"
+      ],
+      "as": [
+        "4500",
+        "4000",
+        "4800",
+        "5000"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the 2-year difference formula D = P × (R / 100)^2 with D = 60.50, P = x, and R = 11, we get 60.50 = x × (11 / 100)^2, so x = (60.50 × 100 × 100) / (11 × 11) = 605000 / 121 = ₹5000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 2 বছৰৰ পাৰ্থক্যৰ সূত্ৰ মতে 60.50 = x × (11 / 100)^2। গতিকে x = (60.50 × 100 × 100) / (11 × 11) = ₹5000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002411",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference between compound interest and simple interest on ₹x for 2 years at 8% per annum is ₹48. What is the value of x?",
+      "as": "2 বছৰৰ বাবে 8% বাৰ্ষিক হাৰত ₹x-ৰ ওপৰত চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য ₹48। x-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹7500",
+        "₹7800",
+        "₹7400",
+        "₹8000"
+      ],
+      "as": [
+        "₹7500",
+        "₹7800",
+        "₹7400",
+        "₹8000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using the 2-year difference formula D = P × (R / 100)^2 with D = 48, P = x, and R = 8, we get 48 = x × (8 / 100)^2, so x = (48 × 100 × 100) / (8 × 8) = 6 × 1250 = ₹7500.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 2 বছৰৰ পাৰ্থক্যৰ সূত্ৰ মতে 48 = x × (8 / 100)^2। গতিকে x = (48 × 100 × 100) / (8 × 8) = ₹7500।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002412",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Kaviraj invested a sum of ₹10,000 for 3 years at 10% compound interest rate, then find how much amount he will receive after 3 years?",
+      "as": "কবিৰাজে ₹10,000-ৰ ধনৰাশি 10% চক্ৰবৃদ্ধি সুতৰ হাৰত 3 বছৰৰ বাবে বিনিয়োগ কৰিলে, তেন্তে 3 বছৰ পিছত তেওঁ কিমান ধন পাব?"
+    },
+    "options": {
+      "en": [
+        "₹12340",
+        "₹13219",
+        "₹13320",
+        "₹13310"
+      ],
+      "as": [
+        "₹12340",
+        "₹13219",
+        "₹13320",
+        "₹13310"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using Amount = Principal × (1 + R/100)^T with P = 10000, R = 10%, and T = 3, we get Amount = 10000 × (1 + 10/100)^3 = 10000 × (11/10)^3 = 10 × 1331 = ₹13,310.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: মিশ্ৰধন = 10000 × (1 + 10/100)^3 = 10000 × (11/10)^3 = 10 × 1331 = ₹13,310।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002413",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the compound interest on a principal of ₹8000 at 5% per annum interest rate for 3 months, if the interest is compounded quarterly?",
+      "as": "₹8000-ৰ মূলধনত 5% বাৰ্ষিক সুতৰ হাৰত 3 মাহৰ চক্ৰবৃদ্ধি সুত নিৰ্ণয় কৰক, যদি সুত ত্ৰৈমাসিকভাৱে সংযোজিত হয়?"
+    },
+    "options": {
+      "en": [
+        "250",
+        "200",
+        "150",
+        "100"
+      ],
+      "as": [
+        "250",
+        "200",
+        "150",
+        "100"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since interest is compounded quarterly, the rate per quarter is 5% / 4 = 1.25% and 3 months equals 1 quarter. Thus, compound interest for 1 quarter = (8000 × 1 × 5) / (100 × 4) = ₹100.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: ত্ৰৈমাসিক গণনাত হাৰ = 5/4% আৰু 3 মাহ = 1 ত্ৰৈমাসিক। গতিকে চক্ৰবৃদ্ধি সুত = (8000 × 1 × 5) / (100 × 4) = ₹100।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002414",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the rate of interest (in %) if simple interest earned on a certain sum in the third year is ₹2000 and compound interest earned in 2 years is ₹4160?",
+      "as": "সুতৰ হাৰ (%-ত) কিমান হ'ব যদি কোনো নিৰ্দিষ্ট ধনৰাশিৰ তৃতীয় বছৰত পোৱা সৰল সুত ₹2000 আৰু 2 বছৰৰ পিছত পোৱা চক্ৰবৃদ্ধি সুত ₹4160 হয়?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "10",
+        "12",
+        "6"
+      ],
+      "as": [
+        "8",
+        "10",
+        "12",
+        "6"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since SI for the 3rd year alone is ₹2000, SI for each year is ₹2000, so SI for 2 years = 2 × 2000 = ₹4000. Difference between 2-year CI and SI = 4160 − 4000 = ₹160, which is 1 year's interest on ₹2000. Thus, Rate = (160 / 2000) × 100 = 8%.",
+      "as": "তৃতীয় বছৰৰ সৰল সুত ₹2000 হোৱাত 2 বছৰৰ সৰল সুত = ₹4000। 2 বছৰৰ চক্ৰবৃদ্ধি আৰু সৰল সুতৰ পাৰ্থক্য = 4160 − 4000 = ₹160। গতিকে হাৰ R = (160 / 2000) × 100 = 8%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002415",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the rate of interest (in %), if the simple interest earned on a certain sum for 3 years is ₹6000 and the compound interest earned for 2 years is ₹4,160?",
+      "as": "সুতৰ হাৰ (%-ত) কিমান, যদি এটা নিৰ্দিষ্ট ধনৰাশিৰ 3 বছৰৰ বাবে সৰল সুত ₹6000 আৰু 2 বছৰৰ বাবে চক্ৰবৃদ্ধি সুত ₹4,160 হয়?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "8",
+        "12",
+        "6"
+      ],
+      "as": [
+        "9",
+        "8",
+        "12",
+        "6"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Simple interest for 3 years is ₹6000, so 1 year's SI = 6000 / 3 = ₹2000, and 2 years' SI = ₹4000. The difference between 2-year CI and SI = 4160 − 4000 = ₹160. Therefore, Rate = (160 / 2000) × 100 = 8%.",
+      "as": "3 বছৰৰ সৰল সুত ₹6000 হোৱাত 1 বছৰৰ সৰল সুত ₹2000 আৰু 2 বছৰৰ ₹4000। চক্ৰবৃদ্ধি আৰু সৰল সুতৰ পাৰ্থক্য = 4160 − 4000 = ₹160। গতিকে সুতৰ হাৰ = (160 / 2000) × 100 = 8%।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002416",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The amount earned after 3 years at 10% per annum interest rate is ₹1,19,790. What was the principal (in rupees)?",
+      "as": "10% বাৰ্ষিক সুতৰ হাৰত 3 বছৰৰ পিছত অৰ্জিত ধনৰাশি ₹1,19,790। মূলধন (টকাত) কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "90,000",
+        "1,00,000",
+        "80,000",
+        "75,000"
+      ],
+      "as": [
+        "90,000",
+        "1,00,000",
+        "80,000",
+        "75,000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using A = P(1 + R/100)^T with A = 119790, R = 10%, and T = 3, we have 119790 = P(11/10)^3 = 1331P / 1000. Solving gives P = (119790 × 1000) / 1331 = 90 × 1000 = ₹90,000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: সূত্ৰ অনুসৰি 119790 = P × (11/10)^3 = 1331P / 1000। গতিকে মূলধন P = 119790000 / 1331 = ₹90,000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002417",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In how many months will ₹2,648 be received as half-yearly compound interest on ₹8,000 at 20% per annum interest rate?",
+      "as": "কিমান মাহত ₹8,000-ৰ ওপৰত বাৰ্ষিক 20% হাৰত ₹2,648 অৰ্ধ-বাৰ্ষিক চক্ৰবৃদ্ধি সুত পোৱা যাব?"
+    },
+    "options": {
+      "en": [
+        "18",
+        "24",
+        "12",
+        "30"
+      ],
+      "as": [
+        "18",
+        "24",
+        "12",
+        "30"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For half-yearly compounding, rate = 20% / 2 = 10% per half-year. Amount = 8000 + 2648 = ₹10,648. Using 10648 = 8000(11/10)^t, we get (11/10)^t = 1331 / 1000 = (11/10)^3, so t = 3 half-years = 3 × 6 = 18 months.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: ছমাহী হাৰ = 10% আৰু মিশ্ৰধন = 8000 + 2648 = ₹10,648। গতিকে (11/10)^t = 10648 / 8000 = 1331 / 1000 = (11/10)^3, অৰ্থাৎ t = 3 ছমাহী = 18 মাহ।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002418",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Calculated at annual compound interest, in how many years will ₹662 be received as compound interest from ₹2,000 at 10% per annum?",
+      "as": "বাৰ্ষিক চক্ৰবৃদ্ধি হিচাপত গণনা কৰিলে 10% বাৰ্ষিক চক্ৰবৃদ্ধি সুতত ₹2,000-ৰ পৰা কিমান বছৰত ₹662 সুত পোৱা যাব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "as": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total amount = 2000 + 662 = ₹2662. Using A = P(1 + R/100)^t, we have 2662 = 2000(1 + 10/100)^t, which simplifies to (11/10)^t = 2662 / 2000 = 1331 / 1000 = (11/10)^3. Therefore, t = 3 years.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: মিশ্ৰধন = 2000 + 662 = ₹2662। সূত্ৰ মতে (11/10)^t = 2662 / 2000 = 1331 / 1000 = (11/10)^3, গতিকে সময় t = 3 বছৰ।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002419",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On a quarterly basis, what will be the compound interest earned on ₹80,000 in 1 year at 40% per annum?",
+      "as": "তিনিমহীয়া ভিত্তিত 1 বছৰত 40% বাৰ্ষিক সুতৰ হাৰত ₹80,000-ত অৰ্জিত চক্ৰবৃদ্ধি সুত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "28317",
+        "37128",
+        "18732",
+        "21387"
+      ],
+      "as": [
+        "28317",
+        "37128",
+        "18732",
+        "21387"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "When compounded quarterly, the rate per quarter is 40% / 4 = 10% and 1 year equals 4 quarters. Compound interest = 80000 × [(1 + 10/100)^4 − 1] = 80000 × [(1.1)^4 − 1] = 80000 × (1.4641 − 1) = 80000 × 0.4641 = ₹37,128.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: তিনিমহীয়া গণনাত হাৰ = 40 / 4 = 10% আৰু সময় = 4 তিনিমাহী। গতিকে চক্ৰবৃদ্ধি সুত = 80000 × [(1 + 10/100)^4 − 1] = 80000 × 0.4641 = ₹37,128।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002420",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person bought a refrigerator priced at ₹22,800 at 12.5% compound interest (annual). At the end of the first year he paid ₹8,650 and at the end of the second year he paid ₹9,125. How many rupees will he have to pay at the end of the third year to clear the entire loan?",
+      "as": "এজন ব্যক্তিয়ে ₹22,800 দামৰ এটা ৰেফ্ৰিজাৰেটৰ 12.5% বাৰ্ষিক চক্ৰবৃদ্ধি সুতত কিনিলে। প্ৰথম বছৰৰ শেষত ₹8,650 আৰু দ্বিতীয় বছৰৰ শেষত ₹9,125 পৰিশোধ কৰিলে। সম্পূৰ্ণ ঋণ পৰিশোধ কৰিবলৈ তৃতীয় বছৰৰ শেষত কিমান টকা দিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "₹9,990",
+        "₹10,000",
+        "₹10,500",
+        "₹11,250"
+      ],
+      "as": [
+        "₹9,990",
+        "₹10,000",
+        "₹10,500",
+        "₹11,250"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "At 12.5% (= 1/8) interest: after year 1, amount = 22800 × 9/8 = 25650; after paying 8650, balance = ₹17,000. After year 2, amount = 17000 × 9/8 = 19125; after paying 9125, balance = ₹10,000. At the end of year 3, amount due = 10000 × 9/8 = ₹11,250.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: প্ৰথম বছৰৰ পিছত বাকী = 25650 − 8650 = ₹17,000। দ্বিতীয় বছৰৰ পিছত বাকী = (17000 + 2125) − 9125 = ₹10,000। গতিকে তৃতীয় বছৰৰ শেষত দিবলগীয়া ধন = 10000 + 1250 = ₹11,250।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002421",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the second-year compound interest on a principal at 5% per annum is ₹420, what will be the principal?",
+      "as": "যদি মূলধনৰ ওপৰত 5% বাৰ্ষিক হাৰত দ্বিতীয় বছৰৰ চক্ৰবৃদ্ধি সুত ₹420 হয়, তেন্তে মূলধন কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹6000",
+        "₹7000",
+        "₹8000",
+        "₹5000"
+      ],
+      "as": [
+        "₹6000",
+        "₹7000",
+        "₹8000",
+        "₹5000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "At 5% per annum compound interest, the 1st year interest is 5% of the principal, and the 2nd year interest is 5% + (5 × 5)/100% = 5.25% of the principal. Since 5.25% of the principal equals ₹420, Principal = (420 / 5.25) × 100 = ₹8000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: 5% হাৰত দ্বিতীয় বছৰৰ সুত = 5 + 0.25 = 5.25%। যিহেতু মূলধনৰ 5.25% = ₹420, সেয়েহে মূলধন = (420 / 5.25) × 100 = ₹8000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002422",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Compound interest",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A moneylender lent some money to a farmer at compound interest on the condition that the loan can be settled by paying ₹6480 after one year or ₹6998.40 after 2 years. At what rate did the moneylender lend how much money?",
+      "as": "এজন মহাজনে এজন খেতিয়কক চক্ৰবৃদ্ধি সুতত কিছু ধন ধাৰে দিলে আৰু চৰ্ত ৰাখিলে যে এবছৰ পিছত ₹6480 বা 2 বছৰ পিছত ₹6998.40 দি ঋণ পৰিশোধ কৰিব পাৰিব। মহাজনে কি হাৰত কিমান ধন ধাৰে দিছিল?"
+    },
+    "options": {
+      "en": [
+        "8%, ₹6000",
+        "7%, ₹7000",
+        "8%, ₹6500",
+        "6%, ₹6400"
+      ],
+      "as": [
+        "8%, ₹6000",
+        "7%, ₹7000",
+        "8%, ₹6500",
+        "6%, ₹6400"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Interest earned in the 2nd year on ₹6480 = 6998.40 − 6480 = ₹518.40, so annual rate = (518.40 / 6480) × 100 = 8%. Since the 1-year amount is ₹6480, Principal = (6480 × 100) / 108 = ₹6000.",
+      "as": "চক্ৰবৃদ্ধি সুতৰ মৌলিক সূত্ৰ A = P(1 + R/100)^T আৰু প্ৰশ্নত দিয়া তথ্যসমূহ ব্যৱহাৰ কৰি আমি এইদৰে সমাধান কৰিব পাৰোঁ: দ্বিতীয় বছৰৰ সুত = 6998.40 − 6480 = ₹518.40, গতিকে হাৰ = (518.40 / 6480) × 100 = 8%। এবছৰৰ মিশ্ৰধন ₹6480 হোৱাত মূলধন = (6480 × 100) / 108 = ₹6000।"
+    },
+    "source": "Compound interest (compound_interest_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

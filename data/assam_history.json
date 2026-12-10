@@ -101983,6 +101983,3350 @@
     "verified": true
   },
   {
+    "id": "MATH-002594",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A runner completes a 200-metre race in 24 seconds. What is his speed?",
+      "as": "এজন দৌৰবিদে 200 মিটাৰৰ দৌৰ 24 ছেকেণ্ডত সম্পূৰ্ণ কৰে। তেওঁৰ বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "20 km/hr",
+        "30 km/hr",
+        "24 km/hr",
+        "28 km/hr"
+      ],
+      "as": [
+        "20 কিমি/ঘণ্টা",
+        "30 কিমি/ঘণ্টা",
+        "24 কিমি/ঘণ্টা",
+        "28 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Speed is equal to distance divided by time, which gives 200 / 24 metres per second. To convert speed from metres per second to kilometres per hour, we multiply by 18/5: (200 / 24) × (18 / 5) = 30 km/hr.",
+      "as": "বেগ সদায় দূৰত্ব আৰু সময়ৰ অনুপাত, অৰ্থাৎ বেগ = দূৰত্ব / সময় = 200 / 24 মিটাৰ/ছেকেণ্ড। মিটাৰ/ছেকেণ্ডৰ পৰা কিলোমিটাৰ/ঘণ্টালৈ পৰিৱৰ্তন কৰিবলৈ 18/5-এৰে পূৰণ কৰিব লাগিব: (200 / 24) × (18 / 5) = 30 কিমি/ঘণ্টা। গতিকে দৌৰবিদজনৰ বেগ 30 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002595",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A cyclist covers a distance of 750 metres in 1 minute 15 seconds. Find his speed in km/hr?",
+      "as": "এজন চাইকেল আৰোহীয়ে 1 মিনিট 15 ছেকেণ্ডত 750 মিটাৰ দূৰত্ব অতিক্ৰম কৰে। তেওঁৰ বেগ কিমি/ঘণ্টাত নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "18 km/hr",
+        "30 km/hr",
+        "24 km/hr",
+        "36 km/hr"
+      ],
+      "as": [
+        "18 কিমি/ঘণ্টা",
+        "30 কিমি/ঘণ্টা",
+        "24 কিমি/ঘণ্টা",
+        "36 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "First, convert the total time into seconds: 1 minute 15 seconds = 60 + 15 = 75 seconds. His speed in m/s is 750 / 75 = 10 m/s. Multiplying by 18/5 converts this to km/hr: 10 × (18 / 5) = 36 km/hr.",
+      "as": "প্ৰথমে মুঠ সময় ছেকেণ্ডলৈ নিলে: 1 মিনিট 15 ছেকেণ্ড = 60 + 15 = 75 ছেকেণ্ড। গতিকে বেগ = 750 / 75 = 10 মিটাৰ/ছেকেণ্ড। কিমি/ঘণ্টালৈ নিবলৈ 18/5-এৰে পূৰণ কৰিলে 10 × (18 / 5) = 36 কিমি/ঘণ্টা পোৱা যায়।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002596",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Walking at a speed of 5 km/hr, a person crosses a bridge in 15 minutes. What will be the length of the bridge?",
+      "as": "5 কিমি/ঘণ্টা বেগেৰে খোজ কাঢ়ি এজন ব্যক্তিয়ে এখন দলং 15 মিনিটত পাৰ হয়। দলংখনৰ দৈৰ্ঘ্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1250 metres",
+        "1000 metres",
+        "750 metres",
+        "500 metres"
+      ],
+      "as": [
+        "1250 মিটাৰ",
+        "1000 মিটাৰ",
+        "750 মিটাৰ",
+        "500 মিটাৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Distance equals speed multiplied by time. Converting 15 minutes into hours gives 15 / 60 = 1/4 hour. Thus, the length of the bridge = 5 × (1/4) = 5/4 km. Converting to metres gives (5/4) × 1000 = 1250 metres.",
+      "as": "দূৰত্ব = বেগ × সময়। 15 মিনিটক ঘণ্টালৈ নিলে 15 / 60 = 1/4 ঘণ্টা হয়। গতিকে দলংখনৰ দৈৰ্ঘ্য = 5 × (1/4) = 5/4 কিমি। মিটাৰলৈ পৰিৱৰ্তন কৰিলে (5/4) × 1000 = 1250 মিটাৰ পোৱা যায়।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002597",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How much time will a bus travelling at a speed of 90 km/hr take to cover a distance of 500 metres?",
+      "as": "90 কিমি/ঘণ্টা বেগেৰে যোৱা এখন বাছে 500 মিটাৰ দূৰত্ব অতিক্ৰম কৰিবলৈ কিমান সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "25 sec",
+        "45 sec",
+        "20 sec",
+        "30 sec"
+      ],
+      "as": [
+        "25 ছে.",
+        "45 ছে.",
+        "20 ছে.",
+        "30 ছে."
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "First, convert the speed of the bus from km/hr to m/s by multiplying by 5/18: 90 × (5 / 18) = 25 m/s. Now, time = distance / speed = 500 / 25 = 20 seconds to cover 500 metres.",
+      "as": "প্ৰথমে বাছখনৰ বেগ মিটাৰ/ছেকেণ্ডলৈ পৰিৱৰ্তন কৰিলে 90 × (5 / 18) = 25 মিটাৰ/ছেকেণ্ড হয়। এতিয়া সময় = দূৰত্ব / বেগ = 500 / 25 = 20 ছেকেণ্ড। গতিকে বাছখনে 500 মিটাৰ দূৰত্ব 20 ছেকেণ্ডত অতিক্ৰম কৰিব।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002598",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a person walks at a speed of 19 km/hr instead of 15 km/hr, he covers 20 km more distance. How much distance does he actually cover?",
+      "as": "এজন ব্যক্তিয়ে যদি 15 কিমি/ঘণ্টাৰ সলনি 19 কিমি/ঘণ্টা বেগেৰে চলে, তেন্তে তেওঁ 20 কিমি অধিক দূৰত্ব অতিক্ৰম কৰে। তেন্তে তেওঁ প্ৰকৃততে কিমান দূৰত্ব অতিক্ৰম কৰে?"
+    },
+    "options": {
+      "en": [
+        "60 km",
+        "75 km",
+        "95 km",
+        "80 km"
+      ],
+      "as": [
+        "60 কিমি",
+        "75 কিমি",
+        "95 কিমি",
+        "80 কিমি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The increase in speed is 19 − 15 = 4 km/hr, which results in 20 km of extra distance in the same time. Therefore, the time travelled is 20 / 4 = 5 hours. Hence, the actual distance covered at 15 km/hr is 15 × 5 = 75 km.",
+      "as": "বেগৰ পাৰ্থক্য = 19 − 15 = 4 কিমি/ঘণ্টা, যাৰ বাবে একে সময়ত 20 কিমি বেছি দূৰত্ব অতিক্ৰম কৰে। গতিকে যাত্ৰাৰ মুঠ সময় = 20 / 4 = 5 ঘণ্টা। সেয়েহে 15 কিমি/ঘণ্টা বেগেৰে প্ৰকৃত অতিক্ৰম কৰা দূৰত্ব = 15 × 5 = 75 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002599",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A farmer covered a distance of 61 km in 9 hours. He covered part of the distance on foot at 4 km/hr and the remaining distance on a bicycle at 9 km/hr. How much distance did he cover on foot?",
+      "as": "এজন খেতিয়কে 61 কিমি দূৰত্ব 9 ঘণ্টাত অতিক্ৰম কৰিলে। তেওঁ কিছু দূৰত্ব খোজ কাঢ়ি 4 কিমি/ঘণ্টা বেগত আৰু বাকী দূৰত্ব চাইকেলেৰে 9 কিমি/ঘণ্টা বেগত গ'ল। তেওঁ খোজ কাঢ়ি কিমান দূৰ গ'ল?"
+    },
+    "options": {
+      "en": [
+        "16 km",
+        "45 km",
+        "36 km",
+        "20 km"
+      ],
+      "as": [
+        "16 কিমি",
+        "45 কিমি",
+        "36 কিমি",
+        "20 কিমি"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using alligation, if he walked all 9 hours he would cover 36 km, and if he cycled all 9 hours he would cover 81 km, while actual distance is 61 km. The time ratio (foot : bicycle) is (81 − 61) : (61 − 36) = 20 : 25 = 4 : 5. Thus, he walked for 4 hours, covering 4 × 4 = 16 km.",
+      "as": "মিশ্ৰণৰ নিয়ম অনুসৰি সম্পূৰ্ণ 9 ঘণ্টা খোজ কাঢ়িলে 36 কিমি আৰু চাইকেলেৰে গ'লে 81 কিমি হ'লহেঁতেন, কিন্তু প্ৰকৃত দূৰত্ব 61 কিমি। গতিকে সময়ৰ অনুপাত = (81 − 61) : (61 − 36) = 20 : 25 = 4 : 5। অৰ্থাৎ তেওঁ 4 ঘণ্টা খোজ কাঢ়ি 4 × 4 = 16 কিমি অতিক্ৰম কৰিলে।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002600",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person covered a total distance on foot. He covered half the distance at 4 km/hr and the remaining half at 5 km/hr in a total of 9 hours. What was the total distance covered?",
+      "as": "এজন ব্যক্তিয়ে মুঠ দূৰত্ব খোজ কাঢ়ি অতিক্ৰম কৰিলে। তেওঁ আধা দূৰত্ব 4 কিমি/ঘণ্টা আৰু বাকী আধা দূৰত্ব 5 কিমি/ঘণ্টা বেগেৰে মুঠ 9 ঘণ্টাত অতিক্ৰম কৰিলে মুঠ দূৰত্ব কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "20 km",
+        "25 km",
+        "30 km",
+        "40 km"
+      ],
+      "as": [
+        "20 কিমি",
+        "25 কিমি",
+        "30 কিমি",
+        "40 কিমি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the total distance be x km, so each half is x/2 km. Total time = (x/2)/4 + (x/2)/5 = x/8 + x/10 = 9. Taking 40 as the common denominator gives (5x + 4x)/40 = 9, so 9x = 360 and x = 40 km.",
+      "as": "ধৰা হ'ল মুঠ দূৰত্ব x কিমি, গতিকে প্ৰতি আধা অংশ x/2 কিমি। প্ৰশ্ন অনুসৰি (x/2)/4 + (x/2)/5 = 9, অৰ্থাৎ x/8 + x/10 = 9। ল.সা.গু. 40 ল'লে (5x + 4x)/40 = 9, যাৰ পৰা 9x = 360 অৰ্থাৎ x = 40 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002601",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Sanjay walks from his house to the railway station. If he walks at 5 km/hr, the train leaves 2 minutes before he reaches the station, and if he walks at 6 km/hr, he reaches 3 minutes before the train departs. Find the distance from his house to the station?",
+      "as": "সঞ্জয়ে ঘৰৰ পৰা ৰেলৱে ষ্টেচনলৈ খোজ কাঢ়ি যায়। যদি তেওঁ 5 কিমি/ঘণ্টা বেগেৰে যায় তেন্তে ষ্টেচন পোৱাৰ 2 মিনিট আগতেই ৰেলখন গুচি যায়, আৰু যদি 6 কিমি/ঘণ্টা বেগেৰে যায় তেন্তে ৰেল এৰাৰ 3 মিনিট আগতে পায়। ঘৰৰ পৰা ষ্টেচনৰ দূৰত্ব নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "2 km",
+        "1 km",
+        "2.5 km",
+        "0.5 km"
+      ],
+      "as": [
+        "2 কিমি",
+        "1 কিমি",
+        "2.5 কিমি",
+        "0.5 কিমি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The difference in arrival times between the two speeds is 2 + 3 = 5 minutes = 5/60 hour. Using the formula Distance = [(S1 × S2) / (S2 − S1)] × Δt, we get [(5 × 6) / (6 − 5)] × (5 / 60) = 30 × (5 / 60) = 2.5 km.",
+      "as": "দুয়োটা বেগত লগা সময়ৰ পাৰ্থক্য = 2 + 3 = 5 মিনিট = 5/60 ঘণ্টা। সূত্ৰ অনুসৰি দূৰত্ব = [(বেগৰ পূৰণফল) / (বেগৰ অন্তৰ)] × সময়ৰ অন্তৰ = [(5 × 6) / (6 − 5)] × (5 / 60) = 30 × (5 / 60) = 2.5 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002602",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Rakesh goes from his house to the office at a speed of 20 km/hr and returns home at a speed of 30 km/hr. What will be his average speed?",
+      "as": "ৰাকেশে ঘৰৰ পৰা অফিচলৈ 20 কিমি/ঘণ্টা বেগত যায় আৰু 30 কিমি/ঘণ্টা বেগত ঘৰলৈ উভতি আহে। তেওঁৰ গড় বেগ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "25 km/hr",
+        "24 km/hr",
+        "20 km/hr",
+        "30 km/hr"
+      ],
+      "as": [
+        "25 কিমি/ঘণ্টা",
+        "24 কিমি/ঘণ্টা",
+        "20 কিমি/ঘণ্টা",
+        "30 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "When equal distances are covered at two different speeds x and y, the average speed is given by the harmonic mean formula 2xy / (x + y). Substituting x = 20 and y = 30 gives (2 × 20 × 30) / (20 + 30) = 1200 / 50 = 24 km/hr.",
+      "as": "সমান দূৰত্ব দুটা বেলেগ বেগ x আৰু y-ত অতিক্ৰম কৰিলে গড় বেগৰ সূত্ৰ হ'ল 2xy / (x + y)। ইয়াত x = 20 আৰু y = 30 বহুৱালে গড় বেগ = (2 × 20 × 30) / (20 + 30) = 1200 / 50 = 24 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002603",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A thief stole a Bolero from Jaipur at 4 a.m. and headed towards Agra on the road at a speed of 110 km/hr. At 4:45 a.m. the police received information about the theft, and 15 minutes after the information, the police chased the thief at a speed of 140 km/hr. At what time will the thief be caught?",
+      "as": "এজন চোৰে পুৱা 4 বজাত জয়পুৰৰ পৰা এখন বলেৰো চুৰি কৰি 110 কিমি/ঘণ্টা বেগত আগ্ৰা ৰোডেৰে ৰাওনা হ'ল। পুৱা 4:45 বজাত আৰক্ষীয়ে চুৰিৰ খবৰ পালে আৰু খবৰ পোৱাৰ 15 মিনিট পিছত আৰক্ষীয়ে 140 কিমি/ঘণ্টা বেগেৰে চোৰৰ পিছে পিছে খেদি গ'ল। চোৰজন কেইবজাত ধৰা পৰিব?"
+    },
+    "options": {
+      "en": [
+        "8:40",
+        "8:25",
+        "8:00",
+        "7:40"
+      ],
+      "as": [
+        "8 বাজি 40 মিনিট",
+        "8 বাজি 25 মিনিট",
+        "8 বজাত",
+        "7 বাজি 40 মিনিট"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The police started chasing at 4:45 + 15 min = 5:00 a.m., which is 1 hour after the thief left. In 1 hour, the thief covered 110 km. Relative speed = 140 − 110 = 30 km/hr. Time to catch = 110 / 30 = 3 2/3 hours = 3 hours 40 minutes after 5:00 a.m., i.e., 8:40 a.m.",
+      "as": "আৰক্ষীয়ে 5:00 বজাত (1 ঘণ্টা পিছত) খেদিবলৈ আৰম্ভ কৰে, তেতিয়ালৈ চোৰে 110 কিমি আগুৱাই গৈছিল। আপেক্ষিক বেগ = 140 − 110 = 30 কিমি/ঘণ্টা। গতিকে ধৰিবলৈ লগা সময় = 110 / 30 = 3 ঘণ্টা 40 মিনিট, অৰ্থাৎ 5:00 + 3:40 = 8 বাজি 40 মিনিট।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002604",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person covered 3/5 of his journey by rail, 7/20 by bus, and the remaining 6.5 km on foot. What was the total distance he covered?",
+      "as": "এজন ব্যক্তিয়ে নিজৰ যাত্ৰাৰ 3/5 অংশ ৰেলেৰে, 7/20 অংশ বাছেৰে আৰু বাকী 6.5 কিমি খোজ কাঢ়ি অতিক্ৰম কৰিলে। তেওঁ মুঠ কিমান দূৰত্ব অতিক্ৰম কৰিলে?"
+    },
+    "options": {
+      "en": [
+        "100 km",
+        "65 km",
+        "130 km",
+        "120 km"
+      ],
+      "as": [
+        "100 কিমি",
+        "65 কিমি",
+        "130 কিমি",
+        "120 কিমি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the total distance be x km. The fraction covered by rail and bus together is 3/5 + 7/20 = (12 + 7)/20 = 19/20. The remaining fraction covered on foot is 1 − 19/20 = 1/20. Since (1/20)x = 6.5 km, the total distance x = 6.5 × 20 = 130 km.",
+      "as": "ধৰা হ'ল মুঠ দূৰত্ব x কিমি। ৰেল আৰু বাছেৰে যোৱা মুঠ অংশ = 3/5 + 7/20 = (12 + 7)/20 = 19/20। বাকী খোজ কাঢ়ি যোৱা অংশ = 1 − 19/20 = 1/20। প্ৰশ্ন অনুসৰি (1/20)x = 6.5, গতিকে মুঠ দূৰত্ব x = 6.5 × 20 = 130 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002605",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the speeds of two persons in covering the same distance is 4 : 5. If the first person takes 20 minutes more than the second, how much total time did he take?",
+      "as": "একেটা দূৰত্ব অতিক্ৰম কৰিবলৈ দুজন ব্যক্তিৰ বেগৰ অনুপাত 4 : 5। যদি প্ৰথম ব্যক্তিজনে দ্বিতীয়জনতকৈ 20 মিনিট বেছি সময় লয়, তেন্তে তেওঁ মুঠ কিমান সময় লৈছিল?"
+    },
+    "options": {
+      "en": [
+        "80 minutes",
+        "100 minutes",
+        "60 minutes",
+        "75 minutes"
+      ],
+      "as": [
+        "80 মিনিট",
+        "100 মিনিট",
+        "60 মিনিট",
+        "75 মিনিট"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For a fixed distance, time is inversely proportional to speed. Since the speed ratio is 4 : 5, the time ratio is 5 : 4. The difference in ratio parts is 5 − 4 = 1 part, which corresponds to 20 minutes. Therefore, the first person's time (5 parts) = 5 × 20 = 100 minutes.",
+      "as": "নিৰ্দিষ্ট দূৰত্বৰ বাবে সময় বেগৰ ব্যস্তানুপাতিক। বেগৰ অনুপাত 4 : 5 হোৱাত সময়ৰ অনুপাত হ'ব 5 : 4। অনুপাতৰ পাৰ্থক্য = 5 − 4 = 1 অংশ, যি 20 মিনিটৰ সমান। গতিকে প্ৰথম ব্যক্তিয়ে লোৱা মুঠ সময় (5 অংশ) = 5 × 20 = 100 মিনিট।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002606",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train leaves Jaipur at 6 a.m. and reaches Delhi at 10 a.m. A second train leaves Delhi at 8 a.m. and reaches Jaipur at 11:30 a.m. At what time will the two trains cross each other?",
+      "as": "এখন ৰেলে পুৱা 6 বজাত জয়পুৰৰ পৰা যাত্ৰা কৰি 10 বজাত দিল্লী পায়। আন এখন ৰেলে পুৱা 8 বজাত দিল্লীৰ পৰা যাত্ৰা কৰি 11:30 বজাত জয়পুৰ পায়। কেইবজাত ৰেল দুখনে ইখনে সিজনক পাৰ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8:56",
+        "9:00",
+        "9:15",
+        "8:45"
+      ],
+      "as": [
+        "8:56 বজাত",
+        "9 বজাত",
+        "9:15 বজাত",
+        "8:45 বজাত"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The first train takes 4 hours (6 a.m. to 10 a.m.) and the second takes 3.5 hours (8 a.m. to 11:30 a.m.). By 8 a.m., the first train has covered 2/4 = 1/2 of the distance. For the remaining 1/2 distance, the first train takes 2 hours and the second takes 7/4 hours. Time to meet after 8 a.m. = (2 × 7/4) / (2 + 7/4) = (7/2) / (15/4) = 14/15 hour = 56 minutes, i.e., 8:56 a.m.",
+      "as": "প্ৰথম ৰেলখনে 4 ঘণ্টা আৰু দ্বিতীয় ৰেলখনে 3.5 ঘণ্টা সময় লয়। পুৱা 8 বজালৈ প্ৰথম ৰেলে 1/2 অংশ দূৰত্ব অতিক্ৰম কৰে। বাকী 1/2 অংশ দুয়ো বিপৰীত দিশত অতিক্ৰম কৰিবলৈ লগা সময় = (2 × 7/4)/(2 + 7/4) = 14/15 ঘণ্টা = 56 মিনিট, অৰ্থাৎ 8:56 বজাত লগ পাব।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002607",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Pramod walks from his house to college at 6/7 of his usual speed and reaches 12 minutes late. If he walks at his usual speed, in how much time will he reach?",
+      "as": "প্ৰমোদে ঘৰৰ পৰা কলেজলৈ নিজৰ প্ৰকৃত বেগৰ 6/7 বেগেৰে গ'লে 12 মিনিট পলমকৈ পায়। যদি তেওঁ প্ৰকৃত বেগেৰে যায়, তেন্তে কিমান সময়ত পাব?"
+    },
+    "options": {
+      "en": [
+        "80 minutes",
+        "60 minutes",
+        "12 minutes",
+        "72 minutes"
+      ],
+      "as": [
+        "80 মিনিট",
+        "60 মিনিট",
+        "12 মিনিট",
+        "72 মিনিট"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since speed becomes 6/7 of the usual speed, the time taken becomes 7/6 of the usual time. The extra time taken is (7/6 − 1) = 1/6 of the usual time, which equals 12 minutes. Therefore, his usual time = 12 × 6 = 72 minutes.",
+      "as": "বেগ প্ৰকৃত বেগৰ 6/7 হোৱাত লগা সময় প্ৰকৃত সময়ৰ 7/6 হ'ব। গতিকে অতিৰিক্ত সময় = (7/6 − 1) = 1/6 অংশ, যি 12 মিনিটৰ সমান। সেয়েহে তেওঁৰ প্ৰকৃত সময় হ'ব = 6 × 12 = 72 মিনিট।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002608",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Excluding stoppages, the speed of a bus is 54 km/hr, and including stoppages, its speed becomes 45 km/hr. For how many minutes does the bus stop per hour?",
+      "as": "এখন বাছৰ নৰখাকৈ বেগ 54 কিমি/ঘণ্টা, কিন্তু বাৰে বাৰে ৰখাৰ বাবে ইয়াৰ বেগ 45 কিমি/ঘণ্টা হয়। বাছখন প্ৰতি ঘণ্টাত কিমান মিনিটৰ বাবে ৰয়?"
+    },
+    "options": {
+      "en": [
+        "9 minutes",
+        "10 minutes",
+        "12 minutes",
+        "11 minutes"
+      ],
+      "as": [
+        "9 মিনিট",
+        "10 মিনিট",
+        "12 মিনিট",
+        "11 মিনিট"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Due to stoppages, the bus covers 54 − 45 = 9 km less per hour. The time taken to cover this 9 km at the non-stop speed of 54 km/hr gives the stoppage time per hour: (9 / 54) × 60 = (1 / 6) × 60 = 10 minutes.",
+      "as": "ৰখাৰ বাবে বাছখনে প্ৰতি ঘণ্টাত 54 − 45 = 9 কিমি কম দূৰত্ব অতিক্ৰম কৰে। নৰখা বেগ 54 কিমি/ঘণ্টাৰে 9 কিমি যাবলৈ লগা সময়েই হ'ল প্ৰতি ঘণ্টাত ৰখাৰ সময় = (9 / 54) × 60 = (1 / 6) × 60 = 10 মিনিট।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002609",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The speed of a train is 50% more than that of a car. Both start from point A at the same time and reach another point B, 75 km away, at the same time because the train stops for 12 minutes on the way. What is the speed of the car?",
+      "as": "এখন ৰেলৰ বেগ এখন গাড়ীৰ বেগতকৈ 50% বেছি। দুয়ো একে সময়তে স্থান A-ৰ পৰা যাত্ৰা কৰি 75 কিমি দূৰত থকা স্থান B-ত একেলগে উপস্থিত হয়, কাৰণ ৰেলখন বাটত 12 মিনিট ৰয়। গাড়ীখনৰ বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "125 km/hr",
+        "75 km/hr",
+        "100 km/hr",
+        "150 km/hr"
+      ],
+      "as": [
+        "125 কিমি/ঘণ্টা",
+        "75 কিমি/ঘণ্টা",
+        "100 কিমি/ঘণ্টা",
+        "150 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the speed of the car be x km/hr, so the train's speed is 1.5x = 3x/2 km/hr. The difference in running time for 75 km equals 12 minutes = 1/5 hour: 75/x − 75/(3x/2) = 1/5. Simplifying gives 75/x − 50/x = 1/5, so 25/x = 1/5 and x = 125 km/hr.",
+      "as": "ধৰা হ'ল গাড়ীৰ বেগ x কিমি/ঘণ্টা, গতিকে ৰেলৰ বেগ = 3x/2 কিমি/ঘণ্টা। প্ৰশ্ন অনুসৰি 75/x − 75/(3x/2) = 12/60, অৰ্থাৎ 75/x − 50/x = 1/5। ইয়াৰ পৰা 25/x = 1/5, গতিকে গাড়ীৰ বেগ x = 125 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002610",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On a 5 km long circular path, A, B, and C start walking from a point in the same direction at the same time at speeds of 2 1/2 km/hr, 3 km/hr, and 2 km/hr respectively. After how many hours will they meet again at the starting point?",
+      "as": "5 কিমি দীঘল এটা বৃত্তাকাৰ পথত এটা বিন্দুৰ পৰা A, B আৰু C-এ একে দিশত, একে সময়তে ক্ৰমে 2 1/2 কিমি/ঘণ্টা, 3 কিমি/ঘণ্টা আৰু 2 কিমি/ঘণ্টা বেগেৰে খোজ কাঢ়িবলৈ আৰম্ভ কৰে। আৰম্ভণি বিন্দুত তেওঁলোক পুনৰ কিমান ঘণ্টাৰ পিছত লগ পাব?"
+    },
+    "options": {
+      "en": [
+        "30 hours",
+        "6 hours",
+        "10 hours",
+        "15 hours"
+      ],
+      "as": [
+        "30 ঘণ্টা",
+        "6 ঘণ্টা",
+        "10 ঘণ্টা",
+        "15 ঘণ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Times taken to complete one round of 5 km are: A = 5 / 2.5 = 2 hours, B = 5 / 3 hours, and C = 5 / 2 hours. They will meet again at the starting point after LCM(2, 5/3, 5/2) = LCM(2, 5, 5) / HCF(1, 3, 2) = 10 / 1 = 10 hours.",
+      "as": "এটা পূৰ্ণ চক্ৰ অতিক্ৰম কৰিবলৈ লগা সময় ক্ৰমে A = 5/2.5 = 2 ঘণ্টা, B = 5/3 ঘণ্টা আৰু C = 5/2 ঘণ্টা। আৰম্ভণি বিন্দুত পুনৰ লগ পোৱাৰ সময় হ'ব ল.সা.গু.(2, 5/3, 5/2) = ল.সা.গু.(2, 5, 5) / গ.সা.উ.(1, 3, 2) = 10 / 1 = 10 ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002611",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A jeep is chasing a car which is 5 km ahead of the jeep. Their speeds are 90 km/hr and 75 km/hr respectively. After how many minutes will the jeep catch the car?",
+      "as": "এখন জীপে এখন গাড়ীক খেদি গৈছে যিখন জীপতকৈ 5 কিমি আগত আছে। সিহঁতৰ বেগ ক্ৰমে 90 কিমি/ঘণ্টা আৰু 75 কিমি/ঘণ্টা। জীপখনে গাড়ীখনক কিমান মিনিটৰ পিছত ধৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "18",
+        "20",
+        "24",
+        "22"
+      ],
+      "as": [
+        "18",
+        "20",
+        "24",
+        "22"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since both vehicles are moving in the same direction, their relative speed is 90 − 75 = 15 km/hr. To cover the initial gap of 5 km, the time required is 5 / 15 = 1/3 hour. Converting into minutes gives (1/3) × 60 = 20 minutes.",
+      "as": "দুয়োখন একে দিশত যোৱাত আপেক্ষিক বেগ = 90 − 75 = 15 কিমি/ঘণ্টা। 5 কিমি দূৰত্ব অতিক্ৰম কৰিবলৈ লগা সময় = 5 / 15 = 1/3 ঘণ্টা। মিনিটলৈ নিলে (1/3) × 60 = 20 মিনিট হ'ব।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002612",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A man takes 4 hours 30 minutes in walking to a certain place and riding back on horseback. If he rides both ways on horseback, it takes him 3 hours. How much time will he take if he walks both ways?",
+      "as": "এজন ব্যক্তিয়ে কোনো এটা দূৰত্ব খোজ কাঢ়ি গৈ ঘোঁৰাত উঠি উভতি আহোঁতে 4 ঘণ্টা 30 মিনিট সময় লয়। যদি তেওঁ যোৱা আৰু অহা দুয়োটা ঘোঁৰাত উঠি কৰে, তেন্তে 3 ঘণ্টা লাগে। যদি তেওঁ দুয়োফালে খোজ কাঢ়ি আহে তেন্তে কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "4 hours 30 minutes",
+        "4 hours 45 minutes",
+        "5 hours",
+        "6 hours"
+      ],
+      "as": [
+        "4 ঘণ্টা 30 মিনিট",
+        "4 ঘণ্টা 45 মিনিট",
+        "5 ঘণ্টা",
+        "6 ঘণ্টা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let walking one way take x hours and riding one way take y hours. Given x + y = 4.5 hours and 2y = 3 hours, so y = 1.5 hours. Thus, walking one way takes x = 4.5 − 1.5 = 3 hours. Walking both ways takes 2x = 6 hours.",
+      "as": "ধৰা হ'ল এফালে খোজ কাঢ়ি গ'লে x ঘণ্টা আৰু ঘোঁৰাত গ'লে y ঘণ্টা লাগে। প্ৰশ্ন অনুসৰি x + y = 4.5 ঘণ্টা আৰু 2y = 3 ঘণ্টা, অৰ্থাৎ y = 1.5 ঘণ্টা। গতিকে x = 4.5 − 1.5 = 3 ঘণ্টা, অৰ্থাৎ দুয়োফালে খোজ কাঢ়িলে 2 × 3 = 6 ঘণ্টা লাগিব।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002613",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two men start walking simultaneously from the same place in the same direction around a circular track. If one takes 10 minutes and the other takes 15 minutes to complete one full round, after how much time will they meet again?",
+      "as": "দুজন মানুহে একে স্থানৰ পৰা একেলগে একে দিশত এটা বৃত্তাকাৰ পথত চক্ৰ অতিক্ৰম কৰিবলৈ যাত্ৰা আৰম্ভ কৰে। যদি এটা পূৰ্ণ চক্ৰ লগাবলৈ এজনে 10 মিনিট আৰু আনজনে 15 মিনিট লয়, তেন্তে তেওঁলোক কিমান সময়ৰ পিছত পুনৰ লগ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "30 minutes",
+        "33 minutes",
+        "40 minutes",
+        "45 minutes"
+      ],
+      "as": [
+        "30 মিনিট",
+        "33 মিনিট",
+        "40 মিনিট",
+        "45 মিনিট"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since they start together from the same point in the same direction, they will meet again at the starting point after a time equal to the LCM of their individual lap times. LCM(10, 15) = 30 minutes.",
+      "as": "যিহেতু দুয়োজন ব্যক্তিয়ে একে স্থানৰ পৰা একে দিশত একেলগে খোজ কাঢ়িবলৈ আৰম্ভ কৰিছে, গতিকে দুয়োজন পুনৰ আৰম্ভণি বিন্দুত লগ পোৱাৰ সময় হ'ব সিহঁতৰ একোটা সম্পূৰ্ণ চক্ৰৰ সময়ৰ ল.সা.গু.। ইয়াত 10 আৰু 15 মিনিটৰ ল.সা.গু. = 30 মিনিট।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002614",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B start from the same place for a certain destination. Walking at 5/6 of A's speed, B reaches the destination 1 hour 15 minutes after A. How much time did B take to reach the destination?",
+      "as": "A আৰু B একে স্থানৰ পৰা কোনো গন্তব্যস্থানলৈ ৰাওনা হ'ল। A-ৰ বেগৰ 5/6 বেগেৰে চলি B গন্তব্যস্থানত A-তকৈ 1 ঘণ্টা 15 মিনিট পিছত পালে। B-এ গন্তব্যস্থান পাবলৈ কিমান সময় ল'লে?"
+    },
+    "options": {
+      "en": [
+        "6 hours 45 minutes",
+        "7 hours 15 minutes",
+        "7 hours 30 minutes",
+        "8 hours 15 minutes"
+      ],
+      "as": [
+        "6 ঘণ্টা 45 মিনিট",
+        "7 ঘণ্টা 15 মিনিট",
+        "7 ঘণ্টা 30 মিনিট",
+        "8 ঘণ্টা 15 মিনিট"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since B's speed is 5/6 of A's speed, B's time is 6/5 of A's time. The extra time taken by B is (6/5 − 1) = 1/5 of A's time, which equals 1 hour 15 minutes = 75 minutes. Thus A's time = 5 × 75 = 375 minutes = 6 hours 15 minutes, and B's time = 6 hours 15 minutes + 1 hour 15 minutes = 7 hours 30 minutes.",
+      "as": "B-ৰ বেগ A-ৰ 5/6 হোৱাত B-ৰ সময় A-ৰ সময়ৰ 6/5 হ'ব। সময়ৰ পাৰ্থক্য (6/5 − 1) = 1/5 অংশ = 1 ঘণ্টা 15 মিনিট = 75 মিনিট। গতিকে A-ৰ সময় = 5 × 75 = 6 ঘণ্টা 15 মিনিট, আৰু B-ৰ সময় = 6 ঘণ্টা 15 মিনিট + 1 ঘণ্টা 15 মিনিট = 7 ঘণ্টা 30 মিনিট।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002615",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B run 1 km and A wins by 25 seconds. A and C run 1 km and A wins by 275 m. When B and C run the same distance, B wins by 30 seconds. How much time does A take to run 1 km?",
+      "as": "A আৰু B-এ 1 কিমি দৌৰে আৰু A-এ 25 ছেকেণ্ডত জিকে। A আৰু C-এ 1 কিমি দৌৰে আৰু A-এ 275 মিটাৰত জিকে। যেতিয়া B আৰু C-এ সেই একে দূৰত্ব দৌৰে, B-এ 30 ছেকেণ্ডত জিকে। 1 কিমি দৌৰিবলৈ A-ক কিমান সময় লাগে?"
+    },
+    "options": {
+      "en": [
+        "2 minutes 25 seconds",
+        "2 minutes 50 seconds",
+        "30 min 20 sec",
+        "3 min 30 sec"
+      ],
+      "as": [
+        "2 মিনিট 25 ছেকেণ্ড",
+        "2 মিনিট 50 ছেকেণ্ড",
+        "30 মি. 20 ছে.",
+        "3 মি. 30 ছে."
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let A take x seconds for 1000 m. Then B takes (x + 25) seconds and C takes (x + 25 + 30) = (x + 55) seconds. When A runs 1000 m, C runs 1000 − 275 = 725 m. Equating speeds of C: 1000 / (x + 55) = 725 / x, so 1000x = 725x + 725 × 55, giving 275x = 725 × 55 and x = 145 seconds = 2 minutes 25 seconds.",
+      "as": "ধৰা হ'ল 1000 মিটাৰ দৌৰিবলৈ A-ক x ছেকেণ্ড লাগে, তেন্তে B-ক (x + 25) আৰু C-ক (x + 55) ছেকেণ্ড লাগিব। যেতিয়া A-এ 1000 মিটাৰ দৌৰে, C-এ 1000 − 275 = 725 মিটাৰ দৌৰে। গতিকে 1000x = 725(x + 55), যাৰ পৰা 275x = 725 × 55 অৰ্থাৎ x = 145 ছেকেণ্ড = 2 মিনিট 25 ছেকেণ্ড।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002616",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A runs twice as fast as B, and B runs thrice as fast as C. How much time will A take to cover a distance covered by C in 72 minutes?",
+      "as": "A-এ B-তকৈ দুগুণ বেগত দৌৰে আৰু B-এ C-তকৈ তিনিগুণ বেগত দৌৰে। C-এ 72 মিনিটত অতিক্ৰম কৰা দূৰত্ব অতিক্ৰম কৰিবলৈ A-ক কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "18 minutes",
+        "12 minutes",
+        "15 minutes",
+        "20 minutes"
+      ],
+      "as": [
+        "18 মিনিট",
+        "12 মিনিট",
+        "15 মিনিট",
+        "20 মিনিট"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since B runs 3 times as fast as C, B takes 1/3 of C's time for the same distance: 72 / 3 = 24 minutes. Since A runs twice as fast as B, A takes 1/2 of B's time: 24 / 2 = 12 minutes.",
+      "as": "যিহেতু B-এ C-তকৈ তিনিগুণ বেগেৰে দৌৰে, গতিকে C-এ 72 মিনিটত যোৱা দূৰত্ব B-এ 72 / 3 = 24 মিনিটত যাব। আকৌ A-এ B-তকৈ দুগুণ বেগত দৌৰাত A-ক লগা সময় = 24 / 2 = 12 মিনিট।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002617",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a 1 km race, A gives B a start of 100 m and still wins by 20 seconds. However, if A gives B a start of 25 seconds, B wins by 50 metres. The time taken by A to run 1 km is:?",
+      "as": "1 কিমিৰ এটা দৌৰত A-এ B-ক 100 মিটাৰ আগত এৰি দিও 20 ছেকেণ্ডত জিকে। কিন্তু যদি A-এ B-ক 25 ছেকেণ্ড আগতে দৌৰিবলৈ দিয়ে, তেন্তে B-এ 50 মিটাৰত জিকে। A-ক 1 কিমি দৌৰিবলৈ লগা সময় হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "17 seconds",
+        "500/29 seconds",
+        "1200/29 seconds",
+        "700/29 seconds"
+      ],
+      "as": [
+        "17 ছেকেণ্ড",
+        "500/29 ছেকেণ্ড",
+        "1200/29 ছেকেণ্ড",
+        "700/29 ছেকেণ্ড"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let A take x seconds to run 1000 m. From the first condition, B runs 900 m in (x + 20) seconds. From the second condition, A runs 950 m in (19/20)x seconds while B runs 1000 m in (19/20)x + 25 seconds. Equating B's speed: 900 / (x + 20) = 1000 / ((19/20)x + 25), which gives 171x/2 + 2250 = 100x + 2000, so 14.5x = 250 and x = 500/29 seconds.",
+      "as": "ধৰা হ'ল 1000 মিটাৰ দৌৰিবলৈ A-ক x ছেকেণ্ড লাগে। প্ৰথম চৰ্ত অনুসৰি B-এ 900 মিটাৰ দৌৰে (x + 20) ছেকেণ্ডত। দ্বিতীয় চৰ্তত A-এ 950 মিটাৰ দৌৰে (19/20)x ছেকেণ্ডত আৰু B-এ 1000 মিটাৰ দৌৰে (19/20)x + 25 ছেকেণ্ডত। গতিকে 900/(x + 20) = 1000/((19/20)x + 25) সমাধান কৰিলে x = 500/29 ছেকেণ্ড পোৱা যায়।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002618",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Walking at 3/4 of his usual speed, a person reaches 1 1/2 hours late. Accordingly, how many hours is the usual time for that person to cover the same distance?",
+      "as": "এজন ব্যক্তিয়ে নিজৰ সাধাৰণ বেগৰ 3/4 বেগত গ'লে 1 1/2 ঘণ্টা পলমকৈ পায়। তেন্তে সেই ব্যক্তিজনৰ সেই দূৰত্ব অতিক্ৰম কৰিবলৈ সাধাৰণ সময় কিমান ঘণ্টা?"
+    },
+    "options": {
+      "en": [
+        "4 1/2",
+        "4",
+        "5 1/2",
+        "5"
+      ],
+      "as": [
+        "4 1/2",
+        "4",
+        "5 1/2",
+        "5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since speed becomes 3/4 of the usual speed, the time taken becomes 4/3 of the usual time. The extra time is (4/3 − 1) = 1/3 of the usual time, which is given as 1 1/2 = 3/2 hours. Therefore, usual time = 3 × (3/2) = 9/2 = 4 1/2 hours.",
+      "as": "বেগ সাধাৰণ বেগৰ 3/4 হোৱাত লগা সময় সাধাৰণ সময়ৰ 4/3 হ'ব। অতিৰিক্ত সময় (4/3 − 1) = 1/3 অংশ = 1 1/2 = 3/2 ঘণ্টা। গতিকে সাধাৰণ সময় হ'ব = 3 × (3/2) = 9/2 = 4 1/2 ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002619",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Walking at 6/7 of his usual speed, a person reaches 25 minutes late. What is his usual time to cover that distance?",
+      "as": "নিজৰ সাধাৰণ বেগৰ 6/7 বেগত চলি এজন ব্যক্তিয়ে 25 মিনিট পলমকৈ পায়। সেই দূৰত্ব অতিক্ৰম কৰিবলৈ তেওঁৰ সাধাৰণ সময় কিমান?"
+    },
+    "options": {
+      "en": [
+        "2 hours 30 minutes",
+        "2 hours 15 minutes",
+        "2 hours 25 minutes",
+        "2 hours 10 minutes"
+      ],
+      "as": [
+        "2 ঘণ্টা 30 মিনিট",
+        "2 ঘণ্টা 15 মিনিট",
+        "2 ঘণ্টা 25 মিনিট",
+        "2 ঘণ্টা 10 মিনিট"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since speed becomes 6/7 of the usual speed, the time taken becomes 7/6 of the usual time. The extra time taken is (7/6 − 1) = 1/6 of the usual time, which equals 25 minutes. Therefore, usual time = 6 × 25 = 150 minutes = 2 hours 30 minutes.",
+      "as": "বেগ সাধাৰণ বেগৰ 6/7 হোৱাত লগা সময় সাধাৰণ সময়ৰ 7/6 হ'ব। গতিকে অতিৰিক্ত সময় = (7/6 − 1) = 1/6 অংশ, যি 25 মিনিটৰ সমান। সেয়েহে সাধাৰণ সময় = 6 × 25 = 150 মিনিট = 2 ঘণ্টা 30 মিনিট।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002620",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person covers a distance of 600 km by train at 80 km/hr, 800 km by ship at 40 km/hr, 500 km by aeroplane at 400 km/hr, and 100 km by car at 50 km/hr. What is his average speed for the entire journey?",
+      "as": "এজন ব্যক্তিয়ে 600 কিমি দূৰত্ব ৰেলেৰে 80 কিমি/ঘণ্টা বেগত, 800 কিমি জাহাজেৰে 40 কিমি/ঘণ্টা বেগত, 500 কিমি উৰাজাহাজেৰে 400 কিমি/ঘণ্টা বেগত আৰু 100 কিমি গাড়ীৰে 50 কিমি/ঘণ্টা বেগত অতিক্ৰম কৰে। সম্পূৰ্ণ যাত্ৰাত তেওঁৰ গড় বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "65 5/123 km/hr",
+        "60 km/hr",
+        "60 5/125 km/hr",
+        "62 km/hr"
+      ],
+      "as": [
+        "65 5/123 কিমি/ঘণ্টা",
+        "60 কিমি/ঘণ্টা",
+        "60 5/125 কিমি/ঘণ্টা",
+        "62 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total distance = 600 + 800 + 500 + 100 = 2000 km. Total time = 600/80 + 800/40 + 500/400 + 100/50 = 7.5 + 20 + 1.25 + 2 = 30.75 hours = 123/4 hours. Average speed = 2000 / (123/4) = 8000 / 123 = 65 5/123 km/hr.",
+      "as": "মুঠ দূৰত্ব = 600 + 800 + 500 + 100 = 2000 কিমি। মুঠ সময় = 600/80 + 800/40 + 500/400 + 100/50 = 7.5 + 20 + 1.25 + 2 = 30.75 = 123/4 ঘণ্টা। গতিকে গড় বেগ = 2000 / (123/4) = 8000 / 123 = 65 5/123 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002621",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In an 800-metre race, A defeated B by 15 seconds. If A's speed was 8 km/hr, what was B's speed?",
+      "as": "800 মিটাৰৰ এটা দৌৰত A-এ B-ক 15 ছেকেণ্ডত পৰাস্ত কৰিলে। যদি A-ৰ বেগ 8 কিমি/ঘণ্টা আছিল, তেন্তে B-ৰ বেগ কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "7 17/25 km/hr",
+        "8 17/25 km/hr",
+        "16/17 km/hr",
+        "27/16 km/hr"
+      ],
+      "as": [
+        "7 17/25 কিমি/ঘণ্টা",
+        "8 17/25 কিমি/ঘণ্টা",
+        "16/17 কিমি/ঘণ্টা",
+        "27/16 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A's speed in m/s = 8 × (5/18) = 20/9 m/s. Time taken by A to run 800 m = 800 / (20/9) = 360 seconds. Since A beats B by 15 seconds, B takes 360 + 15 = 375 seconds. Thus B's speed = (800 / 375) × (18 / 5) = 192 / 25 = 7 17/25 km/hr.",
+      "as": "A-ৰ বেগ = 8 × (5/18) = 20/9 মিটাৰ/ছেকেণ্ড। 800 মিটাৰ দৌৰিবলৈ A-ক লগা সময় = 800 / (20/9) = 360 ছেকেণ্ড। গতিকে B-ক লগা সময় = 360 + 15 = 375 ছেকেণ্ড। সেয়েহে B-ৰ বেগ = (800 / 375) × (18 / 5) = 192 / 25 = 7 17/25 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002622",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Buses start from a bus terminal at an interval of 10 minutes at a speed of 20 km/hr. What will be the speed of a man coming towards the bus terminal from the opposite direction if he meets the buses at an interval of 8 minutes?",
+      "as": "এটা বাছ টাৰ্মিনেলৰ পৰা বাছসমূহ 10 মিনিটৰ অন্তৰালত 20 কিমি/ঘণ্টা বেগত চলে। বিপৰীত দিশৰ পৰা বাছ টাৰ্মিনেলৰ ফালে অহা এজন মানুহৰ বেগ কিমান হ'ব যদি তেওঁ বাছসমূহক 8 মিনিটৰ অন্তৰালত লগ পায়?"
+    },
+    "options": {
+      "en": [
+        "3 km/hr",
+        "4 km/hr",
+        "5 km/hr",
+        "7 km/hr"
+      ],
+      "as": [
+        "3 কিমি/ঘণ্টা",
+        "4 কিমি/ঘণ্টা",
+        "5 কিমি/ঘণ্টা",
+        "7 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The distance between two consecutive buses is covered by a bus in 10 minutes, but together (bus + man) they cover it in 8 minutes. Thus, in 8 minutes the man covers the distance that the bus covers in 10 − 8 = 2 minutes. So man's speed x × 8 = 20 × 2, giving x = 40 / 8 = 5 km/hr.",
+      "as": "বাছখনে যি দূৰত্ব 10 − 8 = 2 মিনিটত অতিক্ৰম কৰে, সেই একে দূৰত্ব মানুহজনে 8 মিনিটত অতিক্ৰম কৰে। ধৰা হ'ল মানুহজনৰ বেগ x কিমি/ঘণ্টা। তেন্তে x × (8/60) = 20 × (2/60), যাৰ পৰা x = (20 × 2) / 8 = 5 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002623",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A car can cover a certain distance in 4 1/2 hours. If the speed is increased by 5 km/hr, it takes half an hour less to cover the same distance. What is the slower speed of the car?",
+      "as": "এখন গাড়ীয়ে কোনো নিৰ্দিষ্ট দূৰত্ব 4 1/2 ঘণ্টাত অতিক্ৰম কৰিব পাৰে। যদি বেগ 5 কিমি/ঘণ্টা বঢ়াই দিয়া হয়, তেন্তে সেই একে দূৰত্ব অতিক্ৰম কৰিবলৈ আধা ঘণ্টা কম সময় লাগে। গাড়ীখনৰ কম বেগটো কিমান?"
+    },
+    "options": {
+      "en": [
+        "50 km/hr",
+        "40 km/hr",
+        "45 km/hr",
+        "60 km/hr"
+      ],
+      "as": [
+        "50 কিমি/ঘণ্টা",
+        "40 কিমি/ঘণ্টা",
+        "45 কিমি/ঘণ্টা",
+        "60 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the initial (slower) speed of the car be x km/hr. With the original time 9/2 hours and the new time 9/2 − 1/2 = 4 hours at speed (x + 5), equating distances gives (9/2)x = 4(x + 5). Multiplying by 2 gives 9x = 8x + 40, so x = 40 km/hr.",
+      "as": "ধৰা হ'ল গাড়ীৰ প্ৰাৰম্ভিক বেগ x কিমি/ঘণ্টা। নতুন সময় = 4.5 − 0.5 = 4 ঘণ্টা। যিহেতু দূৰত্ব সমান, গতিকে (9/2)x = 4(x + 5)। ইয়াক সৰল কৰিলে 9x = 8x + 40, অৰ্থাৎ গাড়ীখনৰ কম বেগ x = 40 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002624",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A bus moving at a speed of 45 km/hr overtakes a truck 150 m ahead going in the same direction in 30 seconds. What is the speed of the truck?",
+      "as": "45 কিমি/ঘণ্টা বেগেৰে চলি থকা এখন বাছে একে দিশত 150 মিটাৰ আগত গৈ থকা এখন ট্ৰাকক 30 ছেকেণ্ডত ধৰি পেলায়। ট্ৰাকখনৰ বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "27 km/hr",
+        "24 km/hr",
+        "25 km/hr",
+        "28 km/hr"
+      ],
+      "as": [
+        "27 কিমি/ঘণ্টা",
+        "24 কিমি/ঘণ্টা",
+        "25 কিমি/ঘণ্টা",
+        "28 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the speed of the truck be x km/hr, so the relative speed is (45 − x) km/hr. Covering 150 m = 0.15 km in 30 seconds = 30/3600 hour gives 45 − x = 0.15 / (30/3600) = 0.15 × 120 = 18 km/hr. Thus, x = 45 − 18 = 27 km/hr.",
+      "as": "ধৰা হ'ল ট্ৰাকখনৰ বেগ x কিমি/ঘণ্টা, গতিকে আপেক্ষিক বেগ = (45 − x) কিমি/ঘণ্টা। 150 মিটাৰ = 0.15 কিমি দূৰত্ব 30 ছেকেণ্ডত অতিক্ৰম কৰাত 0.15 / (45 − x) = 30 / 3600। ইয়াৰ পৰা 45 − x = 0.15 × 120 = 18, গতিকে x = 45 − 18 = 27 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002625",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "From two places A and B, 60 km apart, two persons start moving towards each other at the same time and meet after 6 hours. If A had walked at 2/3 of his speed and B at twice his speed, they would have met after 5 hours. What is A's speed?",
+      "as": "60 কিমি দূৰত্বত থকা দুটা স্থান A আৰু B-ৰ পৰা দুজন ব্যক্তি একে সময়তে ইজনে সিজনৰ ফালে ৰাওনা হয় আৰু 6 ঘণ্টাৰ পিছত লগ হয়। যদি A-এ নিজৰ বেগৰ 2/3 আৰু B-এ দুগুণ বেগত চলিলহেঁতেন তেন্তে 5 ঘণ্টাৰ পিছত লগ হ'লহেঁতেন। A-ৰ বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "4 km/hr",
+        "6 km/hr",
+        "10 km/hr",
+        "12 km/hr"
+      ],
+      "as": [
+        "4 কিমি/ঘণ্টা",
+        "6 কিমি/ঘণ্টা",
+        "10 কিমি/ঘণ্টা",
+        "12 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let A's and B's speeds be x and y km/hr. First condition: 6x + 6y = 60, so x + y = 10. Second condition: 5(2x/3) + 5(2y) = 60, which simplifies to 10x + 30y = 180, or x + 3y = 18. Subtracting the first from the second gives 2y = 8, so y = 4 and x = 10 − 4 = 6 km/hr.",
+      "as": "ধৰা হ'ল A আৰু B-ৰ বেগ ক্ৰমে x আৰু y কিমি/ঘণ্টা। প্ৰথম চৰ্ত অনুসৰি 6x + 6y = 60 অৰ্থাৎ x + y = 10। দ্বিতীয় চৰ্ত অনুসৰি 5(2x/3) + 5(2y) = 60 অৰ্থাৎ x + 3y = 18। বিয়োগ কৰিলে 2y = 8 বা y = 4, গতিকে A-ৰ বেগ x = 10 − 4 = 6 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002626",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ravi and Ajay start simultaneously from place A towards place B, 60 km away. Ravi's speed is 4 km/hr less than Ajay's speed. After reaching B, Ajay turns back and meets Ravi at a place 12 km away from B. What is Ravi's speed?",
+      "as": "ৰবি আৰু অজয়ে একেলগে এটা স্থান A-ৰ পৰা 60 কিমি দূৰৰ স্থান B-লৈ ৰাওনা হয়। ৰবিৰ বেগ অজয়ৰ বেগতকৈ 4 কিমি/ঘণ্টা কম। অজয়ে B পোৱাৰ পিছত উভতি আহে আৰু B-ৰ পৰা 12 কিমি দূৰত্বত ৰবিক লগ পায়। ৰবিৰ বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "12 km/hr",
+        "10 km/hr",
+        "8 km/hr",
+        "6 km/hr"
+      ],
+      "as": [
+        "12 কিমি/ঘণ্টা",
+        "10 কিমি/ঘণ্টা",
+        "8 কিমি/ঘণ্টা",
+        "6 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let Ravi's speed be x km/hr, so Ajay's speed is (x + 4) km/hr. When they meet, Ajay has travelled 60 + 12 = 72 km, while Ravi has travelled 60 − 12 = 48 km in the same time. Equating times: 72 / (x + 4) = 48 / x, so 72x = 48x + 192, giving 24x = 192 and x = 8 km/hr.",
+      "as": "ধৰা হ'ল ৰবিৰ বেগ x কিমি/ঘণ্টা আৰু অজয়ৰ বেগ (x + 4) কিমি/ঘণ্টা। লগ পোৱালৈ অজয়ে 60 + 12 = 72 কিমি আৰু ৰবিয়ে 60 − 12 = 48 কিমি অতিক্ৰম কৰে। গতিকে 72 / (x + 4) = 48 / x, যাৰ পৰা 24x = 192 অৰ্থাৎ ৰবিৰ বেগ x = 8 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002627",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person completed a journey by car. If he covered 30% of the distance at 20 km/hr, 60% of the distance at 40 km/hr, and the remaining distance at 10 km/hr, what was his average speed for the entire journey?",
+      "as": "এজন ব্যক্তিয়ে এটা যাত্ৰা গাড়ীৰে সম্পূৰ্ণ কৰিলে। যদি তেওঁ 30% দূৰত্ব 20 কিমি/ঘণ্টা বেগত, 60% দূৰত্ব 40 কিমি/ঘণ্টা বেগত আৰু বাকী দূৰত্ব 10 কিমি/ঘণ্টা বেগত অতিক্ৰম কৰে, তেন্তে সম্পূৰ্ণ যাত্ৰাৰ বাবে তেওঁৰ গড় বেগ কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "25 km/hr",
+        "28 km/hr",
+        "30 km/hr",
+        "33 km/hr"
+      ],
+      "as": [
+        "25 কিমি/ঘণ্টা",
+        "28 কিমি/ঘণ্টা",
+        "30 কিমি/ঘণ্টা",
+        "33 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the total distance be 100 km. The three segments are 30 km at 20 km/hr (1.5 hours), 60 km at 40 km/hr (1.5 hours), and 10 km at 10 km/hr (1 hour). Total time = 1.5 + 1.5 + 1 = 4 hours. Therefore, average speed = 100 / 4 = 25 km/hr.",
+      "as": "ধৰা হ'ল মুঠ দূৰত্ব 100 কিমি। তেন্তে মুঠ সময় = 30/20 + 60/40 + 10/10 = 1.5 + 1.5 + 1 = 4 ঘণ্টা। গতিকে সম্পূৰ্ণ যাত্ৰাৰ গড় বেগ = মুঠ দূৰত্ব / মুঠ সময় = 100 / 4 = 25 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002628",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boy goes from his house to school at 3 km/hr and returns at 2 km/hr. If he takes a total of 5 hours in going and coming back, what is the distance between the school and his house?",
+      "as": "এটা ল'ৰা ঘৰৰ পৰা স্কুললৈ 3 কিমি/ঘণ্টা বেগেৰে যায় আৰু 2 কিমি/ঘণ্টা বেগেৰে ঘৰলৈ উভতি আহে। যদি যোৱা আৰু অহাত মুঠ 5 ঘণ্টা সময় লাগে, তেন্তে স্কুল আৰু ঘৰৰ মাজৰ দূৰত্ব কিমান?"
+    },
+    "options": {
+      "en": [
+        "6 km",
+        "5 km",
+        "5.5 km",
+        "6.5 km"
+      ],
+      "as": [
+        "6 কিমি",
+        "5 কিমি",
+        "5.5 কিমি",
+        "6.5 কিমি"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the distance between the house and the school be x km. Total time for the round trip is x/3 + x/2 = 5. Taking 6 as the common denominator gives (2x + 3x)/6 = 5, so 5x = 30 and x = 6 km.",
+      "as": "ধৰা হ'ল ল'ৰাটোৰ ঘৰ আৰু স্কুলৰ মাজৰ দূৰত্ব x কিমি। প্ৰশ্ন অনুসৰি x/3 + x/2 = 5। ল.সা.গু. 6 লৈ যোগ কৰিলে (2x + 3x)/6 = 5, অৰ্থাৎ 5x = 30, গতিকে স্কুল আৰু ঘৰৰ মাজৰ দূৰত্ব x = 6 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002629",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a 200 m race, B can give A a start of 10 m and C can give B a start of 20 m. In the same race, how much start can C give to A?",
+      "as": "200 মিটাৰৰ এটা দৌৰত B-এ A-ক 10 মিটাৰ আগত এৰি দিব পাৰে আৰু C-এ B-ক 20 মিটাৰ আগত এৰি দিব পাৰে। সেই একে দৌৰত C-এ A-ক কিমান মিটাৰ আগত এৰি দিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "30 metres",
+        "25 metres",
+        "29 metres",
+        "27 metres"
+      ],
+      "as": [
+        "30 মিটাৰ",
+        "25 মিটাৰ",
+        "29 মিটাৰ",
+        "27 মিটাৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "When B runs 200 m, A runs 190 m. When C runs 200 m, B runs 180 m. In the time B runs 180 m, A runs (190 / 200) × 180 = 171 m. Therefore, in a 200 m race, C can give A a start of 200 − 171 = 29 metres.",
+      "as": "যেতিয়া B-এ 200 মিটাৰ দৌৰে, A-এ 190 মিটাৰ দৌৰে। আকৌ C-এ 200 মিটাৰ দৌৰিলে B-এ 180 মিটাৰ দৌৰে। গতিকে B-এ 180 মিটাৰ দৌৰা সময়ত A-এ (190 / 200) × 180 = 171 মিটাৰ দৌৰিব। সেয়েহে C-এ A-ক 200 − 171 = 29 মিটাৰ আগত এৰি দিব পাৰিব।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002630",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In an 800 m race, A can beat B by 40 m. In a 500 m race, B can beat C by 5 m. In a 200 m race, by what distance will A beat C?",
+      "as": "800 মিটাৰৰ এটা দৌৰত A-এ B-ক 40 মিটাৰত পৰাস্ত কৰিব পাৰে। 500 মিটাৰৰ এটা দৌৰত B-এ C-ক 5 মিটাৰত পৰাস্ত কৰিব পাৰে। 200 মিটাৰৰ দৌৰত A-এ C-ক কিমান দূৰত্বত পৰাস্ত কৰিব?"
+    },
+    "options": {
+      "en": [
+        "11.9 metres",
+        "1.19 metres",
+        "12.7 metres",
+        "1.27 metres"
+      ],
+      "as": [
+        "11.9 মিটাৰ",
+        "1.19 মিটাৰ",
+        "12.7 মিটাৰ",
+        "1.27 মিটাৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "When A runs 800 m, B runs 760 m, so when A runs 200 m, B runs (760/800) × 200 = 190 m. When B runs 500 m, C runs 495 m, so when B runs 190 m, C runs (495/500) × 190 = 188.1 m. Thus, in a 200 m race, A beats C by 200 − 188.1 = 11.9 metres.",
+      "as": "A-এ 800 মিটাৰ দৌৰিলে B-এ 760 মিটাৰ দৌৰে, অৰ্থাৎ A-এ 200 মিটাৰ দৌৰিলে B-এ (760/800)×200 = 190 মিটাৰ দৌৰে। আকৌ B-এ 500 মিটাৰত C-ক 5 মিটাৰত হৰুৱায়, গতিকে B-এ 190 মিটাৰ দৌৰিলে C-এ (495/500)×190 = 188.1 মিটাৰ দৌৰিব। সেয়েহে A-এ C-ক 200 − 188.1 = 11.9 মিটাৰত পৰাস্ত কৰিব।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002631",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Walking at 5 km/hr, a student reaches his school 15 minutes early, and walking at 3 km/hr, he reaches 9 minutes late. Accordingly, what is the distance between that student's house and school?",
+      "as": "5 কিমি/ঘণ্টা বেগেৰে খোজ কাঢ়ি এজন ছাত্ৰ নিজৰ বিদ্যালয়ত 15 মিনিট আগতে পায় আৰু 3 কিমি/ঘণ্টা বেগেৰে গ'লে 9 মিনিট পলমকৈ পায়। ছাত্ৰজনৰ ঘৰ আৰু বিদ্যালয়ৰ মাজৰ দূৰত্ব কিমান?"
+    },
+    "options": {
+      "en": [
+        "5 km",
+        "8 km",
+        "3 km",
+        "2 km"
+      ],
+      "as": [
+        "5 কিমি",
+        "8 কিমি",
+        "3 কিমি",
+        "2 কিমি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The time difference between arriving 15 minutes early and 9 minutes late is 15 + 9 = 24 minutes = 24/60 hour. Using Distance = [(S1 × S2) / (S1 − S2)] × Δt, we get [(5 × 3) / (5 − 3)] × (24 / 60) = (15 / 2) × (2 / 5) = 3 km.",
+      "as": "দুয়োটা বেগত লগা সময়ৰ পাৰ্থক্য = 15 + 9 = 24 মিনিট = 24/60 ঘণ্টা। সূত্ৰ অনুসৰি দূৰত্ব = [(5 × 3) / (5 − 3)] × (24 / 60) = (15 / 2) × (2 / 5) = 3 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002632",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Mr. X reaches his office 6 minutes early if he drives his scooter at 30 km/hr, and reaches 5 minutes late if he drives at 24 km/hr. Accordingly, what is the distance to his office?",
+      "as": "শ্ৰীমান X-এ নিজৰ কাৰ্যালয়লৈ স্কুটাৰেৰে 30 কিমি/ঘণ্টা বেগত গ'লে 6 মিনিট আগতে পায়, আৰু যদি তেওঁ 24 কিমি/ঘণ্টা বেগত চলায় তেন্তে 5 মিনিট পলমকৈ পায়। তেওঁৰ কাৰ্যালয়ৰ দূৰত্ব কিমান?"
+    },
+    "options": {
+      "en": [
+        "20 km",
+        "21 km",
+        "22 km",
+        "24 km"
+      ],
+      "as": [
+        "20 কিমি",
+        "21 কিমি",
+        "22 কিমি",
+        "24 কিমি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the distance to the office be x km. The time difference between the two speeds is 6 + 5 = 11 minutes = 11/60 hour. Setting up the equation: x/24 − x/30 = 11/60, which gives x/120 = 11/60, so x = (11 × 120) / 60 = 22 km.",
+      "as": "ধৰা হ'ল ঘৰৰ পৰা কাৰ্যালয়ৰ দূৰত্ব x কিমি। সময়ৰ পাৰ্থক্য = 6 + 5 = 11 মিনিট = 11/60 ঘণ্টা। গতিকে x/24 − x/30 = 11/60, অৰ্থাৎ x/120 = 11/60। সেয়েহে দূৰত্ব x = (11 × 120) / 60 = 22 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002633",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person riding a bicycle at 10 km/hr reached his office 6 minutes late. When he increased his speed by 2 km/hr, he reached 6 minutes early. Accordingly, what is the distance between that person's office and his starting point?",
+      "as": "এজন ব্যক্তিয়ে 10 কিমি/ঘণ্টা বেগেৰে চাইকেল চলাই কাৰ্যালয়ত 6 মিনিট পলমকৈ পালে। যেতিয়া তেওঁ নিজৰ বেগ 2 কিমি/ঘণ্টা বঢ়ালে, তেতিয়া তেওঁ 6 মিনিট আগতে পালে। ব্যক্তিজনৰ কাৰ্যালয় আৰু আৰম্ভণি স্থানৰ মাজৰ দূৰত্ব কিমান?"
+    },
+    "options": {
+      "en": [
+        "6 km",
+        "7 km",
+        "12 km",
+        "16 km"
+      ],
+      "as": [
+        "6 কিমি",
+        "7 কিমি",
+        "12 কিমি",
+        "16 কিমি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "His increased speed is 10 + 2 = 12 km/hr. The total time difference between 6 minutes late and 6 minutes early is 6 + 6 = 12 minutes = 12/60 hour. Thus, x/10 − x/12 = 12/60, which gives x/60 = 12/60, so x = 12 km.",
+      "as": "নতুন বেগ = 10 + 2 = 12 কিমি/ঘণ্টা। সময়ৰ মুঠ পাৰ্থক্য = 6 + 6 = 12 মিনিট = 12/60 ঘণ্টা। ধৰা হ'ল দূৰত্ব x কিমি। তেন্তে x/10 − x/12 = 12/60, অৰ্থাৎ x/60 = 12/60, গতিকে দূৰত্ব x = 12 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002634",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a person walks at 3 km/hr, he reaches his office 20 minutes late. If he increases his speed to 6 km/hr, he reaches 30 minutes early. Find the distance of his office from the starting point?",
+      "as": "যদি কোনো ব্যক্তিয়ে 3 কিমি/ঘণ্টা বেগেৰে চলে, তেন্তে তেওঁ কাৰ্যালয়ত 20 মিনিট পলমকৈ পায়। যদি তেওঁ বেগ 6 কিমি/ঘণ্টালৈ বৃদ্ধি কৰে, তেন্তে 30 মিনিট আগতে পায়। আৰম্ভণি স্থানৰ পৰা কাৰ্যালয়ৰ দূৰত্ব নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "6 km",
+        "5 km",
+        "5.5 km",
+        "4 km"
+      ],
+      "as": [
+        "6 কিমি",
+        "5 কিমি",
+        "5.5 কিমি",
+        "4 কিমি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the distance be x km. The difference in time between 20 minutes late and 30 minutes early is 20 + 30 = 50 minutes = 50/60 hour. Setting up the equation: x/3 − x/6 = 50/60, which gives x/6 = 50/60, so x = 5 km.",
+      "as": "ধৰা হ'ল আৰম্ভণি স্থানৰ পৰা কাৰ্যালয়ৰ দূৰত্ব x কিমি। সময়ৰ মুঠ পাৰ্থক্য = 20 + 30 = 50 মিনিট = 50/60 ঘণ্টা। প্ৰশ্ন অনুসৰি x/3 − x/6 = 50/60, অৰ্থাৎ x/6 = 50/60, গতিকে দূৰত্ব x = 5 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002635",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Walking from his home at 5 km/hr, Hari reaches his office 3 minutes late. The next day he increases his speed by 1 km/hr and reaches 3 minutes early. Accordingly, what is the distance of his office from his home?",
+      "as": "হৰিয়ে ঘৰৰ পৰা 5 কিমি/ঘণ্টা বেগত খোজ কাঢ়ি কাৰ্যালয়ত 3 মিনিট পলমকৈ পায়। পিছদিনা তেওঁ বেগ 1 কিমি/ঘণ্টা বঢ়ায় আৰু 3 মিনিট আগতে পায়। ঘৰৰ পৰা কাৰ্যালয়ৰ দূৰত্ব কিমান?"
+    },
+    "options": {
+      "en": [
+        "1 km",
+        "2 km",
+        "3 km",
+        "3 1/2 km"
+      ],
+      "as": [
+        "1 কিমি",
+        "2 কিমি",
+        "3 কিমি",
+        "3 1/2 কিমি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "His speed on the second day is 5 + 1 = 6 km/hr, and the time difference between 3 minutes late and 3 minutes early is 3 + 3 = 6 minutes = 6/60 hour. Using Distance = [(5 × 6) / (6 − 5)] × (6 / 60) = 30 × (1 / 10) = 3 km.",
+      "as": "দ্বিতীয় দিনা বেগ = 5 + 1 = 6 কিমি/ঘণ্টা আৰু সময়ৰ পাৰ্থক্য = 3 + 3 = 6 মিনিট = 6/60 ঘণ্টা। সূত্ৰ অনুসৰি দূৰত্ব = [(5 × 6) / (6 − 5)] × (6 / 60) = 30 × (1 / 10) = 3 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002636",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "An aeroplane travels 2500 km, 1200 km, and 500 km at speeds of 500 km/hr, 400 km/hr, and 250 km/hr respectively. Accordingly, what will be the average speed of that aeroplane?",
+      "as": "এখন উৰাজাহাজে 2500 কিমি, 1200 কিমি আৰু 500 কিমি যাত্ৰা ক্ৰমে 500 কিমি/ঘণ্টা, 400 কিমি/ঘণ্টা আৰু 250 কিমি/ঘণ্টা বেগত কৰে। উৰাজাহাজখনৰ গড় বেগ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "420 km/hr",
+        "410 km/hr",
+        "405 km/hr",
+        "575 km/hr"
+      ],
+      "as": [
+        "420 কিমি/ঘণ্টা",
+        "410 কিমি/ঘণ্টা",
+        "405 কিমি/ঘণ্টা",
+        "575 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total distance travelled by the aeroplane = 2500 + 1200 + 500 = 4200 km. Total time taken = 2500/500 + 1200/400 + 500/250 = 5 + 3 + 2 = 10 hours. Therefore, the average speed = 4200 / 10 = 420 km/hr.",
+      "as": "উৰাজাহাজখনে অতিক্ৰম কৰা মুঠ দূৰত্ব = 2500 + 1200 + 500 = 4200 কিমি। মুঠ সময় = 2500/500 + 1200/400 + 500/250 = 5 + 3 + 2 = 10 ঘণ্টা। গতিকে গড় বেগ = 4200 / 10 = 420 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002637",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One-third of a journey was covered at a rate of 25 km/hr, one-fourth at 30 km/hr, and the rest at 50 km/hr. What is the average speed of the entire journey?",
+      "as": "কোনো যাত্ৰাৰ এক-তৃতীয়াংশ 25 কিমি/ঘণ্টা বেগত, এক-চতুৰ্থাংশ 30 কিমি/ঘণ্টা বেগত আৰু বাকী অংশ 50 কিমি/ঘণ্টা বেগত অতিক্ৰম কৰা হ'ল। সম্পূৰ্ণ যাত্ৰাৰ গড় বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "35 km/hr",
+        "33 1/3 km/hr",
+        "30 km/hr",
+        "37 1/12 km/hr"
+      ],
+      "as": [
+        "35 কিমি/ঘণ্টা",
+        "33 1/3 কিমি/ঘণ্টা",
+        "30 কিমি/ঘণ্টা",
+        "37 1/12 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The remaining fraction of the journey is 1 − 1/3 − 1/4 = 5/12. Let the total distance be 1200 km: 400 km at 25 km/hr takes 16 hours, 300 km at 30 km/hr takes 10 hours, and 500 km at 50 km/hr takes 10 hours. Total time = 36 hours, so average speed = 1200 / 36 = 33 1/3 km/hr.",
+      "as": "বাকী থকা অংশ = 1 − 1/3 − 1/4 = 5/12। ধৰা হ'ল মুঠ দূৰত্ব 1200 কিমি। তেন্তে 400 কিমি 25 বেগত 16 ঘণ্টা, 300 কিমি 30 বেগত 10 ঘণ্টা আৰু 500 কিমি 50 বেগত 10 ঘণ্টাত যাব। মুঠ সময় = 36 ঘণ্টা, গতিকে গড় বেগ = 1200 / 36 = 33 1/3 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002638",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a train runs at 40 km/hr, it reaches its destination 11 minutes late. If it runs at 50 km/hr, it is only 5 minutes late. The correct time (in minutes) for the train to complete the journey is:?",
+      "as": "যদি এখন ৰেলগাড়ী 40 কিমি/ঘণ্টা বেগত চলে তেন্তে গন্তব্যস্থানত 11 মিনিট পলমকৈ পায়। যদি ই 50 কিমি/ঘণ্টা বেগত চলে তেন্তে কেৱল 5 মিনিট পলমকৈ পায়। যাত্ৰা সম্পূৰ্ণ কৰিবলৈ ৰেলগাড়ীখনৰ সঠিক সময় (মিনিটত) হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "13",
+        "15",
+        "19",
+        "21"
+      ],
+      "as": [
+        "13",
+        "15",
+        "19",
+        "21"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the total distance be x km. Since both cases are late, the time difference is 11 − 5 = 6 minutes = 6/60 hour. Setting up x/40 − x/50 = 6/60 gives x/200 = 1/10, so x = 20 km. At 40 km/hr, the train takes 20/40 = 0.5 hour = 30 minutes, so the correct time is 30 − 11 = 19 minutes.",
+      "as": "ধৰা হ'ল মুঠ দূৰত্ব x কিমি। সময়ৰ পাৰ্থক্য = 11 − 5 = 6 মিনিট = 6/60 ঘণ্টা। গতিকে x/40 − x/50 = 6/60 অৰ্থাৎ x/200 = 1/10, যাৰ পৰা x = 20 কিমি। 40 কিমি/ঘণ্টা বেগেৰে 20 কিমি যাবলৈ 30 মিনিট লাগে, গতিকে সঠিক সময় = 30 − 11 = 19 মিনিট।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002639",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a person travels 12 km east from point L and then travels 5 km north to reach point M, what is the shortest distance from L to M?",
+      "as": "যদি এজন ব্যক্তিয়ে বিন্দু L-ৰ পৰা পূব দিশত 12 কিমি আৰু তাৰ পিছত উত্তৰ দিশত 5 কিমি যাত্ৰা কৰি বিন্দু M পায়, তেন্তে L-ৰ পৰা M-লৈ ন্যূনতম দূৰত্ব কিমান?"
+    },
+    "options": {
+      "en": [
+        "14 km",
+        "17 km",
+        "12 km",
+        "13 km"
+      ],
+      "as": [
+        "14 কিমি",
+        "17 কিমি",
+        "12 কিমি",
+        "13 কিমি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Moving 12 km east and then 5 km north forms a right-angled triangle with legs 12 km and 5 km. By the Pythagorean theorem, the shortest (straight-line) distance from L to M is √(12² + 5²) = √(144 + 25) = √169 = 13 km.",
+      "as": "পূব দিশত 12 কিমি আৰু উত্তৰ দিশত 5 কিমি যোৱাত এটা সমকোণী ত্ৰিভুজ গঠন হয় যাৰ বাহু দুটা 12 কিমি আৰু 5 কিমি। পাইথাগোৰাছৰ উপপাদ্য অনুসৰি L-ৰ পৰা M-লৈ ন্যূনতম দূৰত্ব = √(12² + 5²) = √(144 + 25) = √169 = 13 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002640",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Raj and Prem are walking in opposite directions at speeds of 3 km/hr and 2 km/hr respectively. How far apart will they be from each other after 2 hours?",
+      "as": "ৰাজ আৰু প্ৰেম ক্ৰমে 3 কিমি/ঘণ্টা আৰু 2 কিমি/ঘণ্টা বেগেৰে বিপৰীত দিশত খোজ কাঢ়ি আছে। 2 ঘণ্টাৰ পিছত সিহঁত ইজনে সিজনৰ পৰা কিমান দূৰত থাকিব?"
+    },
+    "options": {
+      "en": [
+        "2 km",
+        "6 km",
+        "8 km",
+        "10 km"
+      ],
+      "as": [
+        "2 কিমি",
+        "6 কিমি",
+        "8 কিমি",
+        "10 কিমি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since Raj and Prem are walking in opposite directions, their relative speed is the sum of their individual speeds: 3 + 2 = 5 km/hr. Therefore, after 2 hours, the distance between them will be 5 × 2 = 10 km.",
+      "as": "যিহেতু ৰাজ আৰু প্ৰেম বিপৰীত দিশত গৈ আছে, সেয়েহে সিহঁতৰ আপেক্ষিক বেগ হ'ব দুয়োৰে বেগৰ যোগফল = 3 + 2 = 5 কিমি/ঘণ্টা। গতিকে 2 ঘণ্টাৰ পিছত সিহঁতৰ মাজৰ দূৰত্ব হ'ব = 5 × 2 = 10 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002641",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Walking at 4 km/hr, a person covers a certain distance in 2 hours 45 minutes. In how many minutes will that person cover the same distance while running at a speed of 16.5 km/hr?",
+      "as": "4 কিমি/ঘণ্টা বেগেৰে খোজ কাঢ়ি এজন ব্যক্তিয়ে এটা নিৰ্দিষ্ট দূৰত্ব 2 ঘণ্টা 45 মিনিটত অতিক্ৰম কৰে। 16.5 কিমি/ঘণ্টা বেগেৰে দৌৰি সেই ব্যক্তিজনৰ সেই দূৰত্ব অতিক্ৰম কৰিবলৈ কিমান মিনিট লাগিব?"
+    },
+    "options": {
+      "en": [
+        "35 minutes",
+        "40 minutes",
+        "45 minutes",
+        "50 minutes"
+      ],
+      "as": [
+        "35 মিনিট",
+        "40 মিনিট",
+        "45 মিনিট",
+        "50 মিনিট"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First, find the distance: 2 hours 45 minutes = 2 3/4 = 11/4 hours, so distance = 4 × (11/4) = 11 km. Running at 16.5 km/hr, the time taken is 11 / 16.5 hours = (110 / 165) × 60 = (2 / 3) × 60 = 40 minutes.",
+      "as": "2 ঘণ্টা 45 মিনিট = 11/4 ঘণ্টা, গতিকে মুঠ দূৰত্ব = 4 × (11/4) = 11 কিমি। 16.5 কিমি/ঘণ্টা বেগেৰে দৌৰিলে লগা সময় = (11 / 16.5) ঘণ্টা = (110 / 165) × 60 = (2 / 3) × 60 = 40 মিনিট।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002642",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a 500 m race, the ratio of speeds of two runners P and Q is 3 : 5. P has a start of 200 m. What is the distance between P and Q when the race finishes?",
+      "as": "500 মিটাৰৰ দৌৰত দুজন দৌৰবিদ P আৰু Q-ৰ বেগৰ অনুপাত 3 : 5। P-য়ে 200 মিটাৰ আগত আৰম্ভ কৰে, তেন্তে দৌৰ শেষ হোৱাৰ সময়ত P আৰু Q-ৰ মাজৰ দূৰত্ব কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "P wins by 100 m",
+        "Q wins by 100 m",
+        "Both reach together",
+        "Q wins by 50 m"
+      ],
+      "as": [
+        "P-এ 100 মি.ত জিকে",
+        "Q-এ 100 মি.ত জিকে",
+        "দুয়োজনে একেলগে পায়",
+        "Q-এ 50 মি.ত জিকে"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since P has a 200 m start in a 500 m race, P needs to run 500 − 200 = 300 m, while Q needs to run 500 m. Their required distances are in the ratio 300 : 500 = 3 : 5, which matches their speed ratio 3 : 5. Hence, both reach the finish line together.",
+      "as": "P-এ 200 মিটাৰ আগত আৰম্ভ কৰাত P-এ দৌৰিব লাগিব 500 − 200 = 300 মিটাৰ আৰু Q-এ দৌৰিব লাগিব 500 মিটাৰ। যিহেতু P আৰু Q-ৰ বেগৰ অনুপাত 3 : 5, সেয়েহে P-এ 300 মিটাৰ যাওঁতে Q-এ 500 মিটাৰ যাব। গতিকে দুয়োজনে একেলগে লক্ষ্যস্থান পাব।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002643",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A car covers 36 km less distance than a bus in T hours. The speed of the car is 12 km/hr less than the speed of the bus. If the speed of the car is 52 km/hr, how much distance would be covered by the car in (T − 1/2) hours?",
+      "as": "এখন গাড়ীয়ে T ঘণ্টাত এখন বাছেৰে অতিক্ৰম কৰা দূৰত্বতকৈ 36 কিমি কম দূৰত্ব অতিক্ৰম কৰে। গাড়ীখনৰ বেগ বাছখনৰ বেগতকৈ 12 কিমি/ঘণ্টা কম। যদি গাড়ীৰ বেগ 52 কিমি/ঘণ্টা হয়, তেন্তে গাড়ীখনে (T − 1/2) ঘণ্টাত কিমান দূৰত্ব অতিক্ৰম কৰিব?"
+    },
+    "options": {
+      "en": [
+        "260 km",
+        "120 km",
+        "390 km",
+        "130 km"
+      ],
+      "as": [
+        "260 কিমি",
+        "120 কিমি",
+        "390 কিমি",
+        "130 কিমি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since the bus is 12 km/hr faster than the car and covers 36 km more in T hours, we have T = 36 / 12 = 3 hours. Therefore, (T − 1/2) = 3 − 0.5 = 2.5 hours. At 52 km/hr, the car covers 52 × 2.5 = 130 km.",
+      "as": "বাছ আৰু গাড়ীৰ বেগৰ পাৰ্থক্য 12 কিমি/ঘণ্টা আৰু T ঘণ্টাত দূৰত্বৰ পাৰ্থক্য 36 কিমি হোৱাত T = 36 / 12 = 3 ঘণ্টা। গতিকে (T − 1/2) = 3 − 1/2 = 5/2 ঘণ্টা। সেয়েহে 52 কিমি/ঘণ্টা বেগত গাড়ীখনে অতিক্ৰম কৰা দূৰত্ব = 52 × (5/2) = 130 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002644",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a 600 km long flight, an aircraft was slowed down due to bad weather. Its average speed for the trip was reduced by 200 km/hr and the time of flight increased by 30 minutes. What is the duration of the flight?",
+      "as": "600 কিমি দীঘল এটা উৰণত বেয়া বতৰৰ বাবে এখন উৰাজাহাজৰ বেগ কমোৱা হ'ল। যাত্ৰাৰ সময়ত ইয়াৰ গড় বেগ 200 কিমি/ঘণ্টা কমোৱা হ'ল যাৰ ফলত উৰণৰ সময় 30 মিনিট বাঢ়িল। উৰণটোৰ প্ৰকৃত সময় কিমান?"
+    },
+    "options": {
+      "en": [
+        "2 hours",
+        "1 1/2 hours",
+        "1/2 hour",
+        "1 hour"
+      ],
+      "as": [
+        "2 ঘণ্টা",
+        "1 1/2 ঘণ্টা",
+        "1/2 ঘণ্টা",
+        "1 ঘণ্টা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the original speed be x km/hr. Then 600/(x − 200) − 600/x = 1/2, which simplifies to x(x − 200) = 240,000, giving x = 600 km/hr. Hence, the original duration of the flight is 600 / 600 = 1 hour.",
+      "as": "ধৰা হ'ল উৰাজাহাজৰ প্ৰাৰম্ভিক বেগ x কিমি/ঘণ্টা। প্ৰশ্ন অনুসৰি 600/(x − 200) − 600/x = 1/2। ইয়াক সৰল কৰিলে x(x − 200) = 600 × 400, গতিকে x = 600 কিমি/ঘণ্টা। সেয়েহে উৰণৰ সময় = 600 / 600 = 1 ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002645",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person travels from place P to Q at 90 km/hr and from place Q to R at 60 km/hr. The distance between P and R is 200 km. If the average speed is 75 km/hr, find the distance between place P and Q?",
+      "as": "এজন ব্যক্তিয়ে স্থান P-ৰ পৰা Q-লৈ 90 কিমি/ঘণ্টা বেগত আৰু স্থান Q-ৰ পৰা R-লৈ 60 কিমি/ঘণ্টা বেগত যাত্ৰা কৰে। P আৰু R-ৰ মাজৰ দূৰত্ব 200 কিমি। যদি গড় বেগ 75 কিমি/ঘণ্টা হয়, তেন্তে P আৰু Q-ৰ মাজৰ দূৰত্ব কিমান?"
+    },
+    "options": {
+      "en": [
+        "80 km",
+        "120 km",
+        "100 km",
+        "150 km"
+      ],
+      "as": [
+        "80 কিমি",
+        "120 কিমি",
+        "100 কিমি",
+        "150 কিমি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let PQ = x km, so QR = (200 − x) km. Total time = x/90 + (200 − x)/60 = (2x + 600 − 3x)/180 = (600 − x)/180 hours. Given average speed = 75 km/hr, we have 200 / ((600 − x)/180) = 75, so 36,000 / 75 = 600 − x, giving 480 = 600 − x and x = 120 km.",
+      "as": "ধৰা হ'ল PQ = x কিমি, গতিকে QR = (200 − x) কিমি। মুঠ সময় = x/90 + (200 − x)/60 = (600 − x)/180 ঘণ্টা। গড় বেগ 75 হোৱাত 200 / ((600 − x)/180) = 75, অৰ্থাৎ 600 − x = 480, গতিকে PQ = 120 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002646",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Shiva took an auto charging ₹25/km for the remaining distance of his journey. He had already covered a certain distance on foot at 5 km/hr. He spent 10 hours for the whole journey. The average speed for the whole journey is 17 km/hr. What is the distance travelled by auto?",
+      "as": "শিৱাই নিজৰ যাত্ৰাৰ বাকী দূৰত্বৰ বাবে 25 টকা/কিমি দৰৰ অটো ল'লে। তেওঁ ইতিমধ্যে এটা নিৰ্দিষ্ট দূৰত্ব 5 কিমি/ঘণ্টা বেগত খোজ কাঢ়ি অতিক্ৰম কৰিছিল। সম্পূৰ্ণ যাত্ৰাত 10 ঘণ্টা সময় লাগিল আৰু গড় বেগ 17 কিমি/ঘণ্টা হ'ল। অটোৰে অতিক্ৰম কৰা দূৰত্ব কিমান?"
+    },
+    "options": {
+      "en": [
+        "90 km",
+        "105 km",
+        "135 km",
+        "150 km"
+      ],
+      "as": [
+        "90 কিমি",
+        "105 কিমি",
+        "135 কিমি",
+        "150 কিমি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Total distance = 17 × 10 = 170 km. Let the time travelled by auto be A hours, so time on foot is (10 − A) hours. Equating total distance: 25A + 5(10 − A) = 170, which gives 20A + 50 = 170, so 20A = 120 and A = 6 hours. Thus, distance by auto = 6 × 25 = 150 km.",
+      "as": "মুঠ দূৰত্ব = 17 × 10 = 170 কিমি। ধৰা হ'ল অটোৰে যাত্ৰা কৰা সময় A ঘণ্টা, গতিকে খোজ কঢ়া সময় (10 − A) ঘণ্টা। প্ৰশ্ন অনুসৰি 25A + 5(10 − A) = 170, অৰ্থাৎ 20A = 120, গতিকে A = 6 ঘণ্টা। সেয়েহে অটোৰে যোৱা দূৰত্ব = 6 × 25 = 150 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002647",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The hiring charge of an SUV is directly proportional to the distance travelled in addition to a fixed charge of ₹1000. The charge starts at ₹15 per km and decreases by ₹1 after every 10 km travelled. A consumer had to pay ₹1606 as fare on hiring an SUV. What is the distance travelled by him (in km)?",
+      "as": "এখন এছ.ইউ.ভি. গাড়ীৰ ভাড়া 1000 টকাৰ নিৰ্দিষ্ট মাচুলৰ উপৰি অতিক্ৰম কৰা দূৰত্বৰ সমানুপাতিক। ভাড়া প্ৰতি কিমিত 15 টকাৰে আৰম্ভ হয় আৰু প্ৰতি 10 কিমি যোৱাৰ পিছত 1 টকাকৈ কমে। এজন গ্ৰাহকে মুঠ 1606 টকা ভাড়া দিলে তেওঁ কিমান দূৰত্ব (কিমিত) যাত্ৰা কৰিলে?"
+    },
+    "options": {
+      "en": [
+        "38",
+        "36",
+        "48",
+        "46"
+      ],
+      "as": [
+        "38",
+        "36",
+        "48",
+        "46"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Variable fare paid = 1606 − 1000 = ₹606. Charges for the first four 10-km slabs are: 10×15 + 10×14 + 10×13 + 10×12 = 150 + 140 + 130 + 120 = ₹540 for 40 km. Remaining fare = 606 − 540 = ₹66, which at ₹11/km covers 66 / 11 = 6 km. Total distance = 40 + 6 = 46 km.",
+      "as": "দূৰত্ব অনুযায়ী ভাড়া = 1606 − 1000 = 606 টকা। প্ৰথম 40 কিমিৰ ভাড়া = 10×15 + 10×14 + 10×13 + 10×12 = 540 টকা। বাকী ভাড়া = 606 − 540 = 66 টকা, যি 11 টকা/কিমি দৰত 66 / 11 = 6 কিমি হ'ব। মুঠ দূৰত্ব = 40 + 6 = 46 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002648",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train covers a certain distance in 45 minutes. If its speed is reduced by 5 km/hr, it takes 3 minutes more to cover the same distance. The distance (in km) is:?",
+      "as": "এখন ৰেলগাড়ীয়ে 45 মিনিটত এটা নিৰ্দিষ্ট দূৰত্ব অতিক্ৰম কৰে। যদি ইয়াৰ বেগ 5 কিমি/ঘণ্টা কমাই দিয়া হয়, তেন্তে সেই একে দূৰত্ব অতিক্ৰম কৰিবলৈ 3 মিনিট বেছি সময় লাগে। দূৰত্ব (কিমিত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "64",
+        "80",
+        "60",
+        "54"
+      ],
+      "as": [
+        "64",
+        "80",
+        "60",
+        "54"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the distance be D km. The original time is 45/60 = 3/4 hour and the increased time is 48/60 = 4/5 hour. Since the difference in speeds is 5 km/hr: D/(3/4) − D/(4/5) = 5, which gives 4D/3 − 5D/4 = 5, so (16D − 15D)/12 = 5 and D = 60 km.",
+      "as": "ধৰা হ'ল দূৰত্ব D কিমি। আগৰ সময় 45/60 = 3/4 ঘণ্টা আৰু নতুন সময় 48/60 = 4/5 ঘণ্টা। বেগৰ পাৰ্থক্য 5 কিমি/ঘণ্টা হোৱাত 4D/3 − 5D/4 = 5, অৰ্থাৎ (16D − 15D)/12 = 5। গতিকে মুঠ দূৰত্ব D = 60 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002649",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train covers a distance of 360 km at a uniform speed. If the speed of the train had been 10 km/hr more, it would have taken 3 hours less for the same journey. What is the speed (km/hr) of the train?",
+      "as": "এখন ৰেলগাড়ীয়ে সমান বেগেৰে 360 কিমি দূৰত্ব অতিক্ৰম কৰে। যদি ৰেলগাড়ীখনৰ বেগ 10 কিমি/ঘণ্টা বেছি হ'লহেঁতেন, তেন্তে সেই যাত্ৰাটো 3 ঘণ্টা কম সময়ত সম্পূৰ্ণ কৰিলেহেঁতেন। ৰেলগাড়ীখনৰ বেগ (কিমি/ঘণ্টাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "30",
+        "50",
+        "25",
+        "40"
+      ],
+      "as": [
+        "30",
+        "50",
+        "25",
+        "40"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the original speed be x km/hr. According to the problem, 360/x − 360/(x + 10) = 3, which simplifies to x(x + 10) = 1200. Since 30 × 40 = 1200, we get x = 30 km/hr.",
+      "as": "ধৰা হ'ল ৰেলগাড়ীখনৰ বেগ x কিমি/ঘণ্টা। প্ৰশ্ন অনুসৰি 360/x − 360/(x + 10) = 3, ইয়াক সৰল কৰিলে x(x + 10) = 1200 পোৱা যায়। যিহেতু 30 × 40 = 1200, গতিকে ৰেলগাড়ীখনৰ বেগ x = 30 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002650",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A 400 m long platform of a station starts right where a 1.2 km long bridge ends. How much time will a 200 m long train running at 72 km/hr take to cover the distance from the starting point of the bridge to the last end of the platform?",
+      "as": "এটা ষ্টেচনৰ 400 মিটাৰ দীঘল প্লেটফৰ্ম ঠিক তাতেই আৰম্ভ হয় য'ত এখন 1.2 কিমি দীঘল দলং শেষ হয়। 72 কিমি/ঘণ্টা বেগেৰে চলা 200 মিটাৰ দীঘল ৰেলগাড়ী এখনে দলংখনৰ আৰম্ভণি বিন্দুৰ পৰা প্লেটফৰ্মৰ শেষ মূৰলৈকে অতিক্ৰম কৰিবলৈ কিমান সময় ল'ব?"
+    },
+    "options": {
+      "en": [
+        "1.5 minutes",
+        "1.6 minutes",
+        "1.2 minutes",
+        "1.8 minutes"
+      ],
+      "as": [
+        "1.5 মিনিট",
+        "1.6 মিনিট",
+        "1.2 মিনিট",
+        "1.8 মিনিট"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total distance to be covered by the train = length of bridge + length of platform + length of train = 1200 + 400 + 200 = 1800 m = 1.8 km. At 72 km/hr, time taken = 1.8 / 72 hour = (1.8 × 60) / 72 = 1.5 minutes.",
+      "as": "ৰেলখনে অতিক্ৰম কৰিবলগীয়া মুঠ দূৰত্ব = দলং + প্লেটফৰ্ম + ৰেলৰ দৈৰ্ঘ্য = 1200 + 400 + 200 = 1800 মিটাৰ = 1.8 কিমি। 72 কিমি/ঘণ্টা বেগেৰে লগা সময় = (1.8 / 72) × 60 = 1.5 মিনিট।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002651",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train travels at an average speed of 80 km/hr without stoppages and at an average speed of 64 km/hr with stoppages. On an average, how many minutes per hour does the train stop?",
+      "as": "এখন ৰেলগাড়ী নৰখাকৈ 80 কিমি/ঘণ্টা গড় বেগত আৰু ৰখি ৰখি 64 কিমি/ঘণ্টা গড় বেগত চলে। ৰেলগাড়ীখন গড়ে প্ৰতি ঘণ্টাত কিমান মিনিট ৰয়?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "12",
+        "14",
+        "10"
+      ],
+      "as": [
+        "8",
+        "12",
+        "14",
+        "10"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Stoppage time per hour is given by [(non-stop speed − speed with stoppages) / non-stop speed] × 60 minutes. Substituting the given values: [(80 − 64) / 80] × 60 = (16 / 80) × 60 = (1 / 5) × 60 = 12 minutes.",
+      "as": "প্ৰতি ঘণ্টাত ৰখাৰ সময় = [(নৰখা বেগ − ৰখা বেগ) / নৰখা বেগ] × 60 মিনিট। মান বহুৱালে = [(80 − 64) / 80] × 60 = (16 / 80) × 60 = 12 মিনিট। গতিকে ৰেলখন গড়ে প্ৰতি ঘণ্টাত 12 মিনিট ৰয়।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002652",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A fast train A takes 1 hour less than a slow train B to cover a distance of 96 km. If the average speed of B is 16 km/hr less than that of A, what is the average speed of A (in km/hr)?",
+      "as": "দ্রুতগতিৰ ৰেল A-এ কম গতিৰ ৰেল B-তকৈ 96 কিমি দূৰত্ব অতিক্ৰম কৰিবলৈ 1 ঘণ্টা কম সময় লয়। যদি B-ৰ গড় বেগ A-তকৈ 16 কিমি/ঘণ্টা কম হয়, তেন্তে A-ৰ গড় বেগ (কিমি/ঘণ্টাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "60",
+        "64",
+        "54",
+        "48"
+      ],
+      "as": [
+        "60",
+        "64",
+        "54",
+        "48"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the speed of train A be x km/hr, so the speed of train B is (x − 16) km/hr. Since the time difference for 96 km is 1 hour, 96/(x − 16) − 96/x = 1, which gives x(x − 16) = 96 × 16 = 48 × 32. Hence, x = 48 km/hr.",
+      "as": "ধৰা হ'ল A-ৰ বেগ x কিমি/ঘণ্টা, গতিকে B-ৰ বেগ (x − 16) কিমি/ঘণ্টা। প্ৰশ্ন অনুসৰি 96/(x − 16) − 96/x = 1, যাৰ পৰা x(x − 16) = 96 × 16 = 48 × 32। গতিকে A-ৰ গড় বেগ x = 48 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002653",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The speed of train A is 25 km/hr more than that of train B. Train A takes 4 hours less to cover 300 km than train B takes to cover 250 km. What is the speed of train A (in km/hr)?",
+      "as": "ৰেল A-ৰ বেগ ৰেল B-তকৈ 25 কিমি/ঘণ্টা বেছি। ৰেল B-এ 250 কিমি যাবলৈ যিমান সময় লয়, ৰেল A-এ 300 কিমি যাবলৈ তাতকৈ 4 ঘণ্টা কম লয়, তেন্তে ৰেল A-ৰ বেগ (কিমি/ঘণ্টাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "65",
+        "50",
+        "60",
+        "55"
+      ],
+      "as": [
+        "65",
+        "50",
+        "60",
+        "55"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the speed of train A be x km/hr, so train B's speed is (x − 25) km/hr. Checking x = 50 km/hr: B's speed is 25 km/hr, A takes 300 / 50 = 6 hours, and B takes 250 / 25 = 10 hours. The difference is 10 − 6 = 4 hours, which satisfies the condition.",
+      "as": "বিকল্প (b) অনুসৰি A-ৰ বেগ = 50 কিমি/ঘণ্টা ল'লে B-ৰ বেগ = 50 − 25 = 25 কিমি/ঘণ্টা হ'ব। তেতিয়া A-ৰ সময় = 300 / 50 = 6 ঘণ্টা আৰু B-ৰ সময় = 250 / 25 = 10 ঘণ্টা। সময়ৰ পাৰ্থক্য = 10 − 6 = 4 ঘণ্টা, যি চৰ্তটো পূৰ কৰে।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002654",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boy walks from his home at 5 km/hr and reaches his school 3 minutes late. The next day he starts at the same time, increases his speed by 4 km/hr, and reaches 3 minutes early. What is the distance (in km) between the school and his home?",
+      "as": "এটা ল'ৰা ঘৰৰ পৰা 5 কিমি/ঘণ্টা বেগত খোজ কাঢ়ি বিদ্যালয়ত 3 মিনিট পলমকৈ পায়। পিছদিনা একে সময়তে ওলাই বেগ 4 কিমি/ঘণ্টা বঢ়ায় আৰু 3 মিনিট আগতে পায়। বিদ্যালয় আৰু ঘৰৰ মাজৰ দূৰত্ব (কিমিত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "1.25",
+        "1.125",
+        "1.5"
+      ],
+      "as": [
+        "1",
+        "1.25",
+        "1.125",
+        "1.5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "His speed on the next day is 5 + 4 = 9 km/hr, and the time difference between 3 minutes late and 3 minutes early is 3 + 3 = 6 minutes = 6/60 hour. Thus, distance = [(5 × 9) / (9 − 5)] × (6 / 60) = (45 / 4) × (1 / 10) = 9 / 8 = 1.125 km.",
+      "as": "পিছদিনা বেগ = 5 + 4 = 9 কিমি/ঘণ্টা আৰু সময়ৰ পাৰ্থক্য = 3 + 3 = 6 মিনিট = 6/60 ঘণ্টা। গতিকে দূৰত্ব = [(5 × 9) / (9 − 5)] × (6 / 60) = (45 / 4) × (1 / 10) = 9 / 8 = 1.125 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002655",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train is running at a speed of 54 km/hr. How many seconds will it take to cover a distance of 450 metres?",
+      "as": "এখন ৰেলগাড়ী 54 কিমি/ঘণ্টা বেগত চলি আছে। 450 মিটাৰ দূৰত্ব অতিক্ৰম কৰিবলৈ ৰেলগাড়ীখনে কিমান ছেকেণ্ড ল'ব?"
+    },
+    "options": {
+      "en": [
+        "60",
+        "30",
+        "45",
+        "36"
+      ],
+      "as": [
+        "60",
+        "30",
+        "45",
+        "36"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert the train's speed from km/hr to m/s by multiplying by 5/18: 54 × (5 / 18) = 15 m/s. Therefore, the time required to cover 450 metres is 450 / 15 = 30 seconds.",
+      "as": "ৰেলগাড়ীখনৰ বেগ 54 কিমি/ঘণ্টাক প্ৰথমে মিটাৰ/ছেকেণ্ডলৈ পৰিৱৰ্তন কৰিলে 54 × (5 / 18) = 15 মিটাৰ/ছেকেণ্ড পোৱা যায়। গতিকে 450 মিটাৰ দূৰত্ব অতিক্ৰম কৰিবলৈ ৰেলগাড়ীখনক লগা মুঠ সময় = দূৰত্ব / বেগ = 450 / 15 = 30 ছেকেণ্ড।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002656",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Flight A usually takes 1 hour more than flight B to cover a distance of 7200 km. Due to an engine trouble, the speed of flight B falls by a factor of 1/6. So it takes 36 minutes more than flight A to complete the same journey. What is the speed of flight A (in km/hr)?",
+      "as": "উৰণ A-এ সাধাৰণতে 7200 কিমি দূৰত্ব অতিক্ৰম কৰিবলৈ উৰণ B-তকৈ 1 ঘণ্টা বেছি সময় লয়। ইঞ্জিনৰ বিজুতিৰ বাবে উৰণ B-ৰ বেগ 1/6 অংশ হ্ৰাস পায়, সেয়েহে সেই যাত্ৰা সম্পূৰ্ণ কৰিবলৈ B-ক A-তকৈ 36 মিনিট বেছি লাগে। উৰণ A-ৰ বেগ (কিমি/ঘণ্টাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "800",
+        "900",
+        "750",
+        "720"
+      ],
+      "as": [
+        "800",
+        "900",
+        "750",
+        "720"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let flight B's usual time be t hours, so flight A's usual time is (t + 1) hours. When B's speed falls by 1/6 (becoming 5/6 of its usual speed), its new time becomes 6t/5. The total extra time is 1 hour + 36 minutes = 8/5 hours, so 6t/5 − t = 8/5, giving t = 8 hours. Hence A takes 8 + 1 = 9 hours, and A's speed = 7200 / 9 = 800 km/hr.",
+      "as": "ধৰা হ'ল B-ৰ সাধাৰণ সময় t ঘণ্টা, গতিকে A-ৰ সময় (t + 1) ঘণ্টা। বেগ 1/6 হ্ৰাস পোৱাত B-ৰ নতুন সময় = 6t/5। সময়ৰ মুঠ পাৰ্থক্য = 1 + 36/60 = 8/5 ঘণ্টা, গতিকে 6t/5 − t = 8/5 অৰ্থাৎ t = 8 ঘণ্টা। সেয়েহে A-ৰ সময় = 8 + 1 = 9 ঘণ্টা আৰু বেগ = 7200/9 = 800 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002657",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For a place 7 miles away from the starting point, B starts walking from the same point 4 minutes after A started. After reaching the destination, A turns back and meets B after walking 1 mile. If A walks 1 mile in 8 minutes, B's speed will be 1 mile in ____ minutes?",
+      "as": "আৰম্ভণি বিন্দুৰ পৰা 7 মাইল দূৰত থকা কোনো ঠাইলৈ, A-এ খোজ কাঢ়িবলৈ আৰম্ভ কৰাৰ 4 মিনিট পিছত B-এ সেই একে বিন্দুৰ পৰা খোজ কাঢ়িবলৈ আৰম্ভ কৰে। গন্তব্যস্থান পোৱাৰ পিছত A উভতি আহে আৰু 1 মাইল খোজ কঢ়াৰ পিছত B-ক লগ পায়। যদি A-এ 8 মিনিটত 1 মাইল চলে, তেন্তে B-ৰ বেগ ____ মিনিটত 1 মাইল হ'ব?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "12",
+        "10",
+        "8"
+      ],
+      "as": [
+        "9",
+        "12",
+        "10",
+        "8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "By the time they meet, A has walked 7 + 1 = 8 miles and B has walked 7 − 1 = 6 miles. Since A walks 1 mile in 8 minutes, A takes 8 × 8 = 64 minutes. Since B started 4 minutes later, B takes 64 − 4 = 60 minutes to walk 6 miles, so B walks 1 mile in 60 / 6 = 10 minutes.",
+      "as": "লগ পোৱালৈ A-এ মুঠ 7 + 1 = 8 মাইল আৰু B-এ 7 − 1 = 6 মাইল খোজ কাঢ়ে। A-এ 1 মাইল 8 মিনিটত যোৱাত 8 মাইল যাবলৈ 8 × 8 = 64 মিনিট লয়। B-এ 4 মিনিট পিছত আৰম্ভ কৰাত 6 মাইল যাবলৈ 64 − 4 = 60 মিনিট লয়, অৰ্থাৎ B-এ 10 মিনিটত 1 মাইল যায়।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002658",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two runners A and B started running towards each other at speeds of 12 km/hr and 16 km/hr respectively. They met after 1 hour and 30 minutes. How far apart (in km) were they from each other when they started?",
+      "as": "দুজন দৌৰবিদ A আৰু B-এ ক্ৰমে 12 কিমি/ঘণ্টা আৰু 16 কিমি/ঘণ্টা বেগেৰে ইজনে সিজনৰ ফালে দৌৰিবলৈ আৰম্ভ কৰিলে। তেওঁলোক 1 ঘণ্টা 30 মিনিটৰ পিছত লগ হ'ল। আৰম্ভণিতে তেওঁলোক ইজনে সিজনৰ পৰা কিমান দূৰত্বত (কিমিত) আছিল?"
+    },
+    "options": {
+      "en": [
+        "42",
+        "36",
+        "40",
+        "45"
+      ],
+      "as": [
+        "42",
+        "36",
+        "40",
+        "45"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since A and B are running towards each other, their relative speed is 12 + 16 = 28 km/hr. They meet after 1 hour 30 minutes = 1.5 = 3/2 hours. Therefore, the initial distance between them was 28 × (3/2) = 14 × 3 = 42 km.",
+      "as": "ইজনে সিজনৰ ফালে অহাৰ বাবে আপেক্ষিক বেগ = 12 + 16 = 28 কিমি/ঘণ্টা। লগ পাবলৈ লগা সময় = 1 ঘণ্টা 30 মিনিট = 3/2 ঘণ্টা। গতিকে আৰম্ভণিতে সিহঁতৰ মাজৰ দূৰত্ব আছিল = 28 × (3/2) = 14 × 3 = 42 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002659",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A bus covers a distance of 720 km in 20 hours. Calculate its average speed in metres/second?",
+      "as": "এখন বাছে 20 ঘণ্টাত 720 কিমি দূৰত্ব অতিক্ৰম কৰে। মিটাৰ/ছেকেণ্ডত ইয়াৰ গড় বেগ গণনা কৰা?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "15",
+        "18",
+        "10"
+      ],
+      "as": [
+        "12",
+        "15",
+        "18",
+        "10"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "First, find the average speed of the bus in km/hr: 720 / 20 = 36 km/hr. To convert speed from km/hr to metres per second, multiply by 5/18: 36 × (5 / 18) = 10 metres/second.",
+      "as": "প্ৰথমে বাছখনৰ গড় বেগ কিমি/ঘণ্টাত নিৰ্ণয় কৰিলে আমি পাওঁ: গড় বেগ = 720 / 20 = 36 কিমি/ঘণ্টা। এতিয়া কিমি/ঘণ্টাৰ পৰা মিটাৰ/ছেকেণ্ডলৈ পৰিৱৰ্তন কৰিবলৈ 5/18-এৰে পূৰণ কৰিলে = 36 × (5 / 18) = 10 মিটাৰ/ছেকেণ্ড পোৱা যায়।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002660",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two cars A and B start from one city to another at speeds of 72 km/hr and 90 km/hr respectively. If car B takes 1 hour less than car A for the journey, what is the distance (in km) between the two cities?",
+      "as": "দুখন গাড়ী A আৰু B-এ এখন চহৰৰ পৰা আন এখন চহৰলৈ ক্ৰমে 72 কিমি/ঘণ্টা আৰু 90 কিমি/ঘণ্টা বেগেৰে যাত্ৰা আৰম্ভ কৰে। যদি গাড়ী B-এ গাড়ী A-তকৈ 1 ঘণ্টা কম সময় লয়, তেন্তে দুয়োখন চহৰৰ মাজৰ দূৰত্ব (কিমিত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "270",
+        "360",
+        "240",
+        "400"
+      ],
+      "as": [
+        "270",
+        "360",
+        "240",
+        "400"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the distance between the two cities be x km. According to the problem, x/72 − x/90 = 1. Taking 360 as the common denominator gives (5x − 4x) / 360 = 1, which yields x = 360 km.",
+      "as": "ধৰা হ'ল দুয়োখন চহৰৰ মাজৰ মুঠ দূৰত্ব x কিমি। যিহেতু গাড়ী B-এ 1 ঘণ্টা কম সময় লয়, গতিকে x/72 − x/90 = 1। ল.সা.গু. 360 লৈ সৰল কৰিলে (5x − 4x) / 360 = 1, অৰ্থাৎ x = 360 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002661",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A racing car takes 15 minutes to complete one lap on a racing track at an average speed of 108 km/hr. By how much should it increase its speed (in km/hr) to complete one lap in 12 minutes?",
+      "as": "এখন ৰেচিং কাৰে ৰেচিং ট্ৰেকত 108 কিমি/ঘণ্টা গড় বেগেৰে এটা চক্ৰ সম্পূৰ্ণ কৰিবলৈ 15 মিনিট সময় লয়। এটা চক্ৰ 12 মিনিটত সম্পূৰ্ণ কৰিবলৈ ইয়াৰ বেগ (কিমি/ঘণ্টাত) কিমান বঢ়াব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "24",
+        "21",
+        "27",
+        "30"
+      ],
+      "as": [
+        "24",
+        "21",
+        "27",
+        "30"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For a fixed lap distance, speed × time is constant: s1 × t1 = s2 × t2. Thus, 108 × 15 = s2 × 12, which gives s2 = (108 × 15) / 12 = 9 × 15 = 135 km/hr. The required increase in speed is 135 − 108 = 27 km/hr.",
+      "as": "নিৰ্দিষ্ট দূৰত্বৰ বাবে s1 × t1 = s2 × t2 হয়। গতিকে 108 × 15 = s2 × 12, যাৰ পৰা s2 = (108 × 15) / 12 = 135 কিমি/ঘণ্টা। সেয়েহে বেগ বঢ়াব লাগিব = 135 − 108 = 27 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002662",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A man completes a 434 km journey partly by train and partly by ship. He spends 8 hours more on the ship. If the speed of the ship is 25 km/hr and the speed of the train is 65 km/hr, how much distance does he travel by ship?",
+      "as": "এজন মানুহে 434 কিমিৰ যাত্ৰা আংশিকভাৱে ৰেলেৰে আৰু আংশিকভাৱে জাহাজেৰে সম্পূৰ্ণ কৰে। তেওঁ জাহাজত 8 ঘণ্টা বেছি সময় কটায়। যদি জাহাজৰ বেগ 25 কিমি/ঘণ্টা আৰু ৰেলৰ বেগ 65 কিমি/ঘণ্টা হয়, তেন্তে তেওঁ জাহাজেৰে কিমান দূৰত্ব অতিক্ৰম কৰে?"
+    },
+    "options": {
+      "en": [
+        "318 km",
+        "398 km",
+        "265 km",
+        "477 km"
+      ],
+      "as": [
+        "318 কিমি",
+        "398 কিমি",
+        "265 কিমি",
+        "477 কিমি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In the extra 8 hours on the ship, the man covers 25 × 8 = 200 km. The remaining distance is 434 − 200 = 234 km, covered in equal time by ship and train. In the ratio of speeds 25 : 65 = 5 : 13, the ship covers (5 / 18) × 234 = 65 km. Total distance by ship = 200 + 65 = 265 km.",
+      "as": "অতিৰিক্ত 8 ঘণ্টাত জাহাজেৰে যোৱা দূৰত্ব = 25 × 8 = 200 কিমি। বাকী দূৰত্ব = 434 − 200 = 234 কিমি, যাক দুয়োটা যানে সমান সময়ত অতিক্ৰম কৰে। বেগৰ অনুপাত 25 : 65 = 5 : 13 হোৱাত জাহাজেৰে যোৱা অংশ = (5 / 18) × 234 = 65 কিমি। মুঠ জাহাজৰ দূৰত্ব = 200 + 65 = 265 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002663",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The diameter of a bicycle wheel is 21 cm. A cyclist takes 45 minutes to reach a destination at a speed of 16.5 km/hr. How many revolutions will the wheel make during the journey?",
+      "as": "এখন চাইকেলৰ চকাৰ ব্যাস 21 চেমি। এজন চাইকেল আৰোহীয়ে 16.5 কিমি/ঘণ্টা বেগত কোনো গন্তব্যস্থান পাবলৈ 45 মিনিট সময় লয়। যাত্ৰাৰ সময়ত চকাটোৱে কিমান বাৰ ঘূৰিব?"
+    },
+    "options": {
+      "en": [
+        "12325",
+        "18750",
+        "21000",
+        "24350"
+      ],
+      "as": [
+        "12325",
+        "18750",
+        "21000",
+        "24350"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Speed = (16.5 × 1000) / 60 = 275 m/min, so total distance in 45 minutes = 275 × 45 = 12,375 m = 1,237,500 cm. Circumference of the wheel = πd = (22/7) × 21 = 66 cm. Number of revolutions = 1,237,500 / 66 = 18,750.",
+      "as": "চাইকেলৰ বেগ = (16.5 × 1000) / 60 = 275 মিটাৰ/মিনিট। গতিকে 45 মিনিটত অতিক্ৰম কৰা মুঠ দূৰত্ব = 275 × 45 = 12375 মিটাৰ = 1237500 চেমি। চকাৰ পৰিধি = (22/7) × 21 = 66 চেমি। সেয়েহে মুঠ ঘূৰ্ণন = 1237500 / 66 = 18750 বাৰ।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002664",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two persons A and B are 260 km apart at 9:00 a.m. A immediately starts moving towards B at a speed of 25 km/hr, and B starts moving towards A at 11:00 a.m. at a speed of 10 km/hr. At what time (p.m.) will they meet each other?",
+      "as": "দুজন ব্যক্তি A আৰু B পুৱা 9:00 বজাত ইজনে সিজনৰ পৰা 260 কিমি দূৰত্বত আছে। A-এ লগে লগে 25 কিমি/ঘণ্টা বেগত B-ৰ ফালে চলিবলৈ আৰম্ভ কৰে আৰু B-এ পুৱা 11:00 বজাত 10 কিমি/ঘণ্টা বেগত A-ৰ ফালে চলিবলৈ আৰম্ভ কৰে। তেওঁলোক কেইবজাত (আবেলি) লগ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5:00",
+        "6:00",
+        "6:30",
+        "7:00"
+      ],
+      "as": [
+        "5:00",
+        "6:00",
+        "6:30",
+        "7:00"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From 9:00 a.m. to 11:00 a.m. (2 hours), A alone covers 2 × 25 = 50 km. The remaining distance at 11:00 a.m. is 260 − 50 = 210 km. Their combined relative speed is 25 + 10 = 35 km/hr, so they meet after 210 / 35 = 6 hours from 11:00 a.m., which is 5:00 p.m.",
+      "as": "পুৱা 9:00 বজাৰ পৰা 11:00 বজালৈ (2 ঘণ্টাত) A-এ 2 × 25 = 50 কিমি দূৰত্ব অতিক্ৰম কৰে। 11:00 বজাত বাকী দূৰত্ব = 260 − 50 = 210 কিমি। আপেক্ষিক বেগ = 25 + 10 = 35 কিমি/ঘণ্টা। গতিকে 11:00 বজাৰ 210 / 35 = 6 ঘণ্টা পিছত অৰ্থাৎ আবেলি 5:00 বজাত লগ হ'ব।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002665",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ruby goes to a multiplex to watch a movie at a speed of 3 km/hr and reaches 5 minutes late. If she travels at a speed of 4 km/hr, she reaches 5 minutes early. Find the distance from her starting point to the multiplex?",
+      "as": "ৰুবীয়ে 3 কিমি/ঘণ্টা বেগত মাল্টিপ্লেক্সত চিনেমা চাবলৈ যায় আৰু 5 মিনিট পলমকৈ পায়। যদি তাই 4 কিমি/ঘণ্টা বেগেৰে যায় তেন্তে 5 মিনিট আগতে পায়। তাইৰ আৰম্ভণি স্থানৰ পৰা মাল্টিপ্লেক্সৰ দূৰত্ব নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "2 km",
+        "5 km",
+        "2 metres",
+        "5 metres"
+      ],
+      "as": [
+        "2 কিমি",
+        "5 কিমি",
+        "2 মিটাৰ",
+        "5 মিটাৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The difference in arrival times between 5 minutes late and 5 minutes early is 5 + 5 = 10 minutes = 10/60 hour. Using Distance = [(S1 × S2) / (S2 − S1)] × Δt, we get [(3 × 4) / (4 − 3)] × (10 / 60) = 12 × (1 / 6) = 2 km.",
+      "as": "দুয়োটা বেগত লগা সময়ৰ পাৰ্থক্য = 5 + 5 = 10 মিনিট = 10/60 ঘণ্টা। সূত্ৰ অনুসৰি দূৰত্ব = [(3 × 4) / (4 − 3)] × (10 / 60) = 12 × (1 / 6) = 2 কিমি। গতিকে মাল্টিপ্লেক্সৰ দূৰত্ব 2 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002666",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Moving at a uniform speed, a bus covers a distance of 160 km in 4 hours and a train covers a distance of 320 km in 5 hours. What is the ratio of the distances covered by them in one hour?",
+      "as": "সমান বেগেৰে চলা এখন বাছে 4 ঘণ্টাত 160 কিমি দূৰত্ব অতিক্ৰম কৰে আৰু এখন ৰেলগাড়ীয়ে 5 ঘণ্টাত 320 কিমি দূৰত্ব অতিক্ৰম কৰে। তেন্তে এঘণ্টাত সিহঁতে অতিক্ৰম কৰা দূৰত্বৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "8 : 5",
+        "5 : 8",
+        "4 : 5",
+        "1 : 2"
+      ],
+      "as": [
+        "8 : 5",
+        "5 : 8",
+        "4 : 5",
+        "1 : 2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The distance covered by the bus in 1 hour is 160 / 4 = 40 km. The distance covered by the train in 1 hour is 320 / 5 = 64 km. Therefore, the ratio of the distances covered by them in one hour is 40 : 64 = 5 : 8.",
+      "as": "বাছখনে 1 ঘণ্টাত অতিক্ৰম কৰা দূৰত্ব = 160 / 4 = 40 কিমি। ৰেলগাড়ীখনে 1 ঘণ্টাত অতিক্ৰম কৰা দূৰত্ব = 320 / 5 = 64 কিমি। গতিকে এঘণ্টাত অতিক্ৰম কৰা দূৰত্বৰ অনুপাত হ'ব = 40 : 64 = 5 : 8।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002667",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Mr. Kumar drives to his office at an average speed of 48 km/hr. The time taken to cover the first 60% of the distance is 10 minutes more than the time taken to cover the remaining distance. How far is his office?",
+      "as": "শ্ৰী কুমাৰে 48 কিমি/ঘণ্টা গড় বেগেৰে গাড়ী চলাই নিজৰ কাৰ্যালয়লৈ যায়। প্ৰথম 60% দূৰত্ব অতিক্ৰম কৰিবলৈ লগা সময় বাকী দূৰত্ব অতিক্ৰম কৰিবলৈ লগা সময়তকৈ 10 মিনিট বেছি। তেওঁৰ কাৰ্যালয় কিমান দূৰত?"
+    },
+    "options": {
+      "en": [
+        "30 km",
+        "40 km",
+        "45 km",
+        "48 km"
+      ],
+      "as": [
+        "30 কিমি",
+        "40 কিমি",
+        "45 কিমি",
+        "48 কিমি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the total distance be x km. The difference between 60% and 40% of the distance is 20% of x, which takes 10 minutes at 48 km/hr. Therefore, the total 100% distance takes 10 × 5 = 50 minutes. At 48 km/hr, distance = 48 × (50 / 60) = 40 km.",
+      "as": "মুঠ দূৰত্বৰ 60% আৰু বাকী 40% দূৰত্বৰ পাৰ্থক্য হ'ল 20%, যিটো অতিক্ৰম কৰিবলৈ 10 মিনিট লাগে। গতিকে 100% দূৰত্ব অতিক্ৰম কৰিবলৈ 10 × 5 = 50 মিনিট লাগিব। সেয়েহে 48 কিমি/ঘণ্টা বেগত মুঠ দূৰত্ব = 48 × (50 / 60) = 40 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002668",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person can cover a certain distance in 6 hours by walking one way and returning by vehicle. He can cover the same distance by walking both ways in 10 hours. How much time will he take to cover that distance by driving both ways?",
+      "as": "এজন ব্যক্তিয়ে কোনো দূৰত্ব এফালে খোজ কাঢ়ি আৰু আনফালে গাড়ীৰে উভতি আহি 6 ঘণ্টাত অতিক্ৰম কৰিব পাৰে। তেওঁ দুয়োফালে খোজ কাঢ়ি সেই দূৰত্ব 10 ঘণ্টাত অতিক্ৰম কৰিব পাৰে। দুয়োফালে গাড়ী চলাই সেই দূৰত্ব অতিক্ৰম কৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "Two hours",
+        "Two and a half hours",
+        "Five and a half hours",
+        "Four hours"
+      ],
+      "as": [
+        "দুই ঘণ্টা",
+        "আঢ়ৈ ঘণ্টা",
+        "চাৰে পাঁচ ঘণ্টা",
+        "চাৰি ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Walking both ways takes 10 hours, so walking one way takes 10 / 2 = 5 hours. Since walking one way + driving one way takes 6 hours, driving one way takes 6 − 5 = 1 hour. Therefore, driving both ways takes 2 × 1 = 2 hours.",
+      "as": "দুয়োফালে খোজ কাঢ়িবলৈ 10 ঘণ্টা লাগিলে এফালে খোজ কাঢ়িবলৈ 10 / 2 = 5 ঘণ্টা লাগে। এফালে খোজ কঢ়া + এফালে গাড়ী = 6 ঘণ্টা হোৱাত এফালে গাড়ীৰে 6 − 5 = 1 ঘণ্টা লাগিব। গতিকে দুয়োফালে গাড়ীৰে 2 × 1 = 2 ঘণ্টা লাগিব।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002669",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Four cars were hired at ₹6 per km plus diesel cost of ₹40 per litre. Car A runs 8 km/L for 20 hours (total payment ₹2120); Car B runs 10 km/L for 25 hours (₹1950); Car C runs 9 km/L for 24 hours (₹2064); Car D runs 11 km/L for 22 hours (₹1812). Which car maintained the maximum average speed?",
+      "as": "প্ৰতি কিমিত 6 টকা আৰু প্ৰতি লিটাৰ ডিজেল 40 টকা খৰচত চাৰিখন গাড়ী ভাড়াত লোৱা হ'ল: A (8 কিমি/লি, 20 ঘণ্টা, 2120 টকা), B (10 কিমি/লি, 25 ঘণ্টা, 1950 টকা), C (9 কিমি/লি, 24 ঘণ্টা, 2064 টকা), D (11 কিমি/লি, 22 ঘণ্টা, 1812 টকা)। কোনখন গাড়ীৰ গড় বেগ সৰ্বাধিক আছিল?"
+    },
+    "options": {
+      "en": [
+        "Car A",
+        "Car B",
+        "Car C",
+        "Car D"
+      ],
+      "as": [
+        "গাড়ী A",
+        "গাড়ী B",
+        "গাড়ী C",
+        "গাড়ী D"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Cost per km for each car is 6 + 40/mileage. For Car A: 6 + 40/8 = ₹11/km, so distance = 2120/11 = 192.7 km and speed = 192.7/20 = 9.64 km/hr. Speeds of Cars B, C, and D are 195/25 = 7.8, 8.23, and 8.30 km/hr respectively. Thus Car A had the maximum average speed.",
+      "as": "প্ৰতি কিমিৰ খৰচ = 6 + 40/মাইলেজ। গাড়ী A-ৰ বাবে 6 + 40/8 = 11 টকা/কিমি, অৰ্থাৎ গড় বেগ = 2120 / (11 × 20) = 9.64 কিমি/ঘণ্টা। আনহাতে B, C আৰু D-ৰ গড় বেগ ক্ৰমে 7.8, 8.23 আৰু 8.30 কিমি/ঘণ্টা। গতিকে গাড়ী A-ৰ গড় বেগ সৰ্বাধিক।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002670",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A policeman running at 10 km/hr is chasing a thief running at 8 km/hr. If the thief is 100 m ahead of the policeman, how much time will the policeman take to catch the thief?",
+      "as": "8 কিমি/ঘণ্টা বেগত দৌৰি থকা চোৰ এজনক 10 কিমি/ঘণ্টা বেগত দৌৰি থকা পুলিচ এজনে খেদি গৈছে। যদি চোৰজন পুলিচজনতকৈ 100 মিটাৰ আগত আছে, তেন্তে চোৰজনক ধৰিবলৈ পুলিচজনক কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "2 minutes",
+        "3 minutes",
+        "4 minutes",
+        "6 minutes"
+      ],
+      "as": [
+        "2 মিনিট",
+        "3 মিনিট",
+        "4 মিনিট",
+        "6 মিনিট"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since both are running in the same direction, the relative speed of the policeman with respect to the thief is 10 − 8 = 2 km/hr = 2000 metres per 60 minutes. To cover the 100-metre lead, the time taken is (100 × 60) / 2000 = 3 minutes.",
+      "as": "দুয়ো একে দিশত দৌৰাৰ বাবে আপেক্ষিক বেগ = 10 − 8 = 2 কিমি/ঘণ্টা = 2000 মিটাৰ / 60 মিনিট। 100 মিটাৰ দূৰত্ব অতিক্ৰম কৰিবলৈ পুলিচজনক লগা সময় = (100 × 60) / 2000 = 3 মিনিট।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002671",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The position of B is to the north of A and the position of C is to the east of A. Distances AB and AC are 5 km and 12 km respectively. What is the shortest distance (in km) between points B and C?",
+      "as": "B-ৰ অৱস্থান A-ৰ উত্তৰ দিশত আৰু C-ৰ অৱস্থান A-ৰ পূব দিশত। AB আৰু AC দূৰত্ব ক্ৰমে 5 কিমি আৰু 12 কিমি। B আৰু C বিন্দুৰ মাজৰ ন্যূনতম দূৰত্ব (কিমিত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "60",
+        "13",
+        "12",
+        "7"
+      ],
+      "as": [
+        "60",
+        "13",
+        "12",
+        "7"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since B is due north of A and C is due east of A, angle BAC is 90°, forming a right-angled triangle ABC with legs AB = 5 km and AC = 12 km. By the Pythagorean theorem, the shortest distance BC = √(5² + 12²) = √(25 + 144) = √169 = 13 km.",
+      "as": "B, A-ৰ উত্তৰত আৰু C, A-ৰ পূবত থকাৰ বাবে ABC এটা সমকোণী ত্ৰিভুজ হয় যাৰ বাহু AB = 5 কিমি আৰু AC = 12 কিমি। পাইথাগোৰাছৰ উপপাদ্য অনুসৰি B আৰু C-ৰ মাজৰ ন্যূনতম দূৰত্ব BC = √(5² + 12²) = √169 = 13 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002672",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two cars start towards each other from two places A and B, 160 km apart. Both cars depart at the same time, 8:10 a.m. If the speeds of the cars are 50 km/hr and 30 km/hr respectively, at what time will the cars meet each other?",
+      "as": "160 কিমি দূৰত্বত থকা A আৰু B দুটা স্থানৰ পৰা দুখন গাড়ী ইখন সিখনৰ ফালে ৰাওনা হয়। দুয়োখন গাড়ী একে সময়তে পুৱা 8:10 বজাত যাত্ৰা আৰম্ভ কৰে। যদি গাড়ী দুখনৰ বেগ ক্ৰমে 50 কিমি/ঘণ্টা আৰু 30 কিমি/ঘণ্টা হয়, তেন্তে গাড়ী দুখন কেইবজাত লগ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "10:10 a.m.",
+        "10:30 a.m.",
+        "11:10 a.m.",
+        "11:20 a.m."
+      ],
+      "as": [
+        "পুৱা 10:10",
+        "পুৱা 10:30",
+        "পুৱা 11:10",
+        "পুৱা 11:20"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since the two cars are moving towards each other, their relative speed is 50 + 30 = 80 km/hr. The time required to cover the 160 km distance between them is 160 / 80 = 2 hours. Adding 2 hours to 8:10 a.m. gives 10:10 a.m.",
+      "as": "দুয়োখন গাড়ী ইখন সিজনৰ ফালে অহাৰ বাবে আপেক্ষিক বেগ = 50 + 30 = 80 কিমি/ঘণ্টা। 160 কিমি দূৰত্ব অতিক্ৰম কৰিবলৈ লগা সময় = 160 / 80 = 2 ঘণ্টা। গতিকে পুৱা 8:10 বজাৰ 2 ঘণ্টা পিছত অৰ্থাৎ পুৱা 10:10 বজাত লগ হ'ব।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002673",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Walking from his house to the factory at a speed of 5 km/hr, a worker reaches his factory 3 minutes late. If he walks at a speed of 6 km/hr, he reaches the factory 7 minutes early. What is the distance of his house from the factory?",
+      "as": "এজন শ্ৰমিকে ঘৰৰ পৰা কাৰখানালৈ 5 কিমি/ঘণ্টা বেগেৰে খোজ কাঢ়ি গৈ 3 মিনিট পলমকৈ পায়। যদি তেওঁ 6 কিমি/ঘণ্টা বেগেৰে যায়, তেন্তে 7 মিনিট আগতে পায়। কাৰখানাৰ পৰা তেওঁৰ ঘৰৰ দূৰত্ব কিমান?"
+    },
+    "options": {
+      "en": [
+        "3 km",
+        "4 km",
+        "5 km",
+        "6 km"
+      ],
+      "as": [
+        "3 কিমি",
+        "4 কিমি",
+        "5 কিমি",
+        "6 কিমি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The time difference between 3 minutes late and 7 minutes early is 3 + 7 = 10 minutes = 10/60 hour. Using Distance = [(S1 × S2) / (S2 − S1)] × Δt, we get [(5 × 6) / (6 − 5)] × (10 / 60) = 30 × (1 / 6) = 5 km.",
+      "as": "দুয়োটা বেগত লগা সময়ৰ পাৰ্থক্য = 3 + 7 = 10 মিনিট = 10/60 ঘণ্টা। সূত্ৰ অনুসৰি দূৰত্ব = [(5 × 6) / (6 − 5)] × (10 / 60) = 30 × (1 / 6) = 5 কিমি। গতিকে কাৰখানাৰ পৰা ঘৰৰ দূৰত্ব 5 কিমি।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002674",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a 500-metre race, B starts 45 metres ahead of A, yet A wins the race while B is still 35 metres behind. Assuming both start running at the same time, what is the ratio of A's speed to B's speed?",
+      "as": "500 মিটাৰৰ দৌৰত B-এ A-তকৈ 45 মিটাৰ আগত আৰম্ভ কৰে, কিন্তু A দৌৰত জিকে আনহাতে B তেতিয়াও 35 মিটাৰ পিছত থাকে। দুয়োজনে একে সময়তে দৌৰ আৰম্ভ কৰিলে A-ৰ বেগ আৰু B-ৰ বেগৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "25 : 21",
+        "25 : 20",
+        "5 : 3",
+        "5 : 7"
+      ],
+      "as": [
+        "25 : 21",
+        "25 : 20",
+        "5 : 3",
+        "5 : 7"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In the same duration of time, A runs the full 500 metres, while B (who started 45 m ahead and finished 35 m behind) runs 500 − 45 − 35 = 420 metres. Since time is the same, the ratio of their speeds equals the ratio of distances covered: 500 : 420 = 25 : 21.",
+      "as": "একে সময়তে A-এ সম্পূৰ্ণ 500 মিটাৰ দৌৰে, আনহাতে B-এ 45 মিটাৰ আগত আৰম্ভ কৰি 35 মিটাৰ পিছত থকাত মুঠ 500 − 45 − 35 = 420 মিটাৰ দৌৰে। যিহেতু সময় সমান, গতিকে বেগৰ অনুপাত = 500 : 420 = 25 : 21।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002675",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two cities A and B are 360 km apart. A car goes from A to B at a speed of 40 km/hr and returns from B to A at a speed of 60 km/hr. What is the average speed of the car?",
+      "as": "দুখন চহৰ A আৰু B ইখন সিখনৰ পৰা 360 কিমি দূৰত্বত আছে। এখন গাড়ী A-ৰ পৰা B-লৈ 40 কিমি/ঘণ্টা বেগত যায় আৰু 60 কিমি/ঘণ্টা বেগত B-ৰ পৰা A-লৈ উভতি আহে। গাড়ীখনৰ গড় বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "45 km/hr",
+        "48 km/hr",
+        "50 km/hr",
+        "55 km/hr"
+      ],
+      "as": [
+        "45 কিমি/ঘণ্টা",
+        "48 কিমি/ঘণ্টা",
+        "50 কিমি/ঘণ্টা",
+        "55 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since the car covers the exact same distance (360 km) in both directions, the average speed is 2xy / (x + y), where x = 40 km/hr and y = 60 km/hr. Substituting these values gives (2 × 40 × 60) / (40 + 60) = 4800 / 100 = 48 km/hr.",
+      "as": "যিহেতু গাড়ীখনে যোৱা আৰু অহা দুয়োটাতে সমান দূৰত্ব (360 কিমি) অতিক্ৰম কৰিছে, সেয়েহে গড় বেগ = 2xy / (x + y)। মান বহুৱালে = (2 × 40 × 60) / (40 + 60) = 4800 / 100 = 48 কিমি/ঘণ্টা।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002676",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B walk around a circular park. They start at 8 a.m. from the same point in opposite directions. The speeds of A and B are 2 rounds per hour and 3 rounds per hour respectively. How many times will they cross each other after 8 a.m. and before 9:30 a.m.?",
+      "as": "A আৰু B-এ খোজ কাঢ়ি এটা বৃত্তাকাৰ পাৰ্কত চক্ৰ লগায়। তেওঁলোকে পুৱা 8 বজাত একে বিন্দুৰ পৰা বিপৰীত দিশত চলিবলৈ আৰম্ভ কৰে। A আৰু B-ৰ বেগ ক্ৰমে প্ৰতি ঘণ্টাত 2 চক্ৰ আৰু 3 চক্ৰ। পুৱা 8 বজাৰ পিছত আৰু পুৱা 9:30 বজাৰ আগতে তেওঁলোক কিমান বাৰ ইজনে সিজনৰ সন্মুখীন হ'ব?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "6",
+        "5",
+        "8"
+      ],
+      "as": [
+        "7",
+        "6",
+        "5",
+        "8"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since A and B move in opposite directions, their relative speed is 2 + 3 = 5 rounds per hour, meaning they cross each other 5 times every hour. From 8:00 a.m. to 9:30 a.m. is 1.5 hours, so they cross 5 × 1.5 = 7.5, i.e., 7 times before 9:30 a.m.",
+      "as": "A আৰু B বিপৰীত দিশত ঘূৰাৰ বাবে আপেক্ষিক বেগ = 2 + 3 = 5 চক্ৰ/ঘণ্টা, অৰ্থাৎ তেওঁলোকে প্ৰতি ঘণ্টাত 5 বাৰ পাৰ হয়। পুৱা 8:00 বজাৰ পৰা 9:30 বজালৈ 1.5 ঘণ্টাত তেওঁলোকে 5 × 1.5 = 7.5 অৰ্থাৎ 7 বাৰ ইজনে সিজনক পাৰ হ'ব।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002677",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Figure A and Figure B show the average hourly earnings (E) of workers in a firm from 2013 to 2017: Figure A rises linearly from 20 in 2013 to 40 in 2017 (+5 per year), while Figure B rises linearly from 10 in 2013 to 30 in 2017 (+5 per year). From the figures it can be seen that:?",
+      "as": "চিত্ৰ A আৰু চিত্ৰ B-ত এটা ফাৰ্মৰ শ্ৰমিকসকলৰ প্ৰতি বছৰৰ গড় ঘণ্টা আয় (E) দেখুওৱা হৈছে: চিত্ৰ A-ত 2013 চনৰ 20-ৰ পৰা 2017 চনত 40-লৈ (+5/বছৰ) আৰু চিত্ৰ B-ত 2013 চনৰ 10-ৰ পৰা 2017 চনত 30-লৈ (+5/বছৰ) বাঢ়িছে। চিত্ৰ দুটাৰ পৰা দেখা যায় যে:?"
+    },
+    "options": {
+      "en": [
+        "The values of E are different",
+        "The ranges (maximum minus minimum) of E are different",
+        "The slopes of the graphs are the same",
+        "The rates of growth of E are different"
+      ],
+      "as": [
+        "E-ৰ মানসমূহ বেলেগ বেলেগ",
+        "E-ৰ পৰিসৰ (সৰ্বোচ্চ আৰু সৰ্বনিম্নৰ অন্তৰ) বেলেগ",
+        "আলেখ্য (গ্ৰাফ) দুটাৰ প্ৰৱণতা সমান",
+        "E-ৰ বৃদ্ধিৰ হাৰ বেলেগ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In Figure A, E increases by (40 − 20) / (2017 − 2013) = 20 / 4 = 5 units per year. In Figure B, E increases by (30 − 10) / (2017 − 2013) = 20 / 4 = 5 units per year. Because the rate of change per year is identical, the slopes of both graphs are the same.",
+      "as": "চিত্ৰ A-ত প্ৰতি বছৰে E-ৰ বৃদ্ধি = (40 − 20)/4 = 5, আৰু চিত্ৰ B-তো প্ৰতি বছৰে বৃদ্ধি = (30 − 10)/4 = 5। দুয়োটা গ্ৰাফতে প্ৰতি বছৰৰ পৰিৱৰ্তনৰ হাৰ একে হোৱাৰ বাবে দুয়োটা আলেখ্যৰ প্ৰৱণতা (slope) সমান।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002678",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the velocity-time graphs for vehicles A and B over time interval OL, line OKP represents the velocity of vehicle A (starting from O and reaching P at time L), while horizontal line CKD represents the constant velocity of vehicle B (height LD at time L). Point D is such that PD = (1/2)LD. What is the ratio between the distances covered by vehicle A and vehicle B during time interval OL?",
+      "as": "সময় অন্তৰাল OL-ত বাহন A আৰু B-ৰ বেগ-সময় আলেখ্যত ৰেখা OKP-য়ে বাহন A-ৰ বেগ (O-ৰ পৰা L সময়ত P-লৈ) আৰু অনুভূমিক ৰেখা CKD-য়ে বাহন B-ৰ ধ্ৰুৱক বেগ (উচ্চতা LD) দৰ্শায়, য'ত PD = (1/2)LD। সময় অন্তৰাল OL-ত বাহন A আৰু বাহন B-এ অতিক্ৰম কৰা দূৰত্বৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "1 : 2",
+        "2 : 3",
+        "3 : 4",
+        "1 : 1"
+      ],
+      "as": [
+        "1 : 2",
+        "2 : 3",
+        "3 : 4",
+        "1 : 1"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Distance covered equals the area under the velocity-time graph. Since PD = (1/2)LD, we have PL = PD + LD = (3/2)LD, or LD = (2/3)PL. Distance by A (triangle OPL) = (1/2)(PL)(OL). Distance by B (rectangle OCDL) = (LD)(OL) = (2/3)(PL)(OL). Their ratio is (1/2) : (2/3) = 3 : 4.",
+      "as": "বেগ-সময় আলেখ্যৰ তলৰ কালিয়েই অতিক্ৰম কৰা দূৰত্ব। যিহেতু PD = (1/2)LD, গতিকে PL = (3/2)LD বা LD = (2/3)PL। বাহন A-ৰ দূৰত্ব = (1/2)(PL)(OL) আৰু বাহন B-ৰ দূৰত্ব = (LD)(OL) = (2/3)(PL)(OL)। সেয়েহে অনুপাত = (1/2) : (2/3) = 3 : 4।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002679",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two persons A and B are running on a circular track. Initially B is ahead of A and their positions make an angle of 30° at the centre of the circle. When A reaches the point diametrically opposite to his starting point, he meets B. What is the ratio of the speeds of A and B, if they are running with uniform speeds?",
+      "as": "দুজন ব্যক্তি A আৰু B এটা বৃত্তাকাৰ পথত দৌৰি আছে। আৰম্ভণিতে B, A-তকৈ আগত আছে আৰু তেওঁলোকৰ অৱস্থানে বৃত্তটোৰ কেন্দ্ৰত 30° কোণ উৎপন্ন কৰে। যেতিয়া A নিজৰ আৰম্ভণি বিন্দুৰ ব্যাসগতভাৱে বিপৰীত বিন্দুত উপস্থিত হয়, তেতিয়া B-ক লগ পায়। A আৰু B-ৰ বেগৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "6 : 5",
+        "4 : 3",
+        "6 : 1",
+        "4 : 2"
+      ],
+      "as": [
+        "6 : 5",
+        "4 : 3",
+        "6 : 1",
+        "4 : 2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Initially, B is 30° ahead of A. When A reaches the diametrically opposite point, A has covered an angular distance of 180°. In the same time, B (who was 30° ahead) has covered 180° − 30° = 150°. Since time is the same, the ratio of A's speed to B's speed is 180° : 150° = 6 : 5.",
+      "as": "আৰম্ভণিতে B, A-তকৈ 30° আগত আছিল। যেতিয়া A ব্যাসগতভাৱে বিপৰীত বিন্দুত পায়, তেতিয়া A-এ মুঠ 180° কোণ অতিক্ৰম কৰে। সেই একে সময়তে B-এ 180° − 30° = 150° অতিক্ৰম কৰে। গতিকে A আৰু B-ৰ বেগৰ অনুপাত = 180° : 150° = 6 : 5।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002680",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When a runner was crossing the 12 km mark in a race, she was informed that she had completed only 80% of the race. How many kilometres was the runner supposed to run in this event?",
+      "as": "যেতিয়া এগৰাকী দৌৰবিদে এটা দৌৰত 12 কিমি বুজোৱা চিহ্ন পাৰ হৈছিল, তেতিয়া তাইক কোৱা হ'ল যে তাই দৌৰৰ কেৱল 80% অংশহে সম্পূৰ্ণ কৰিছে। এই প্ৰতিযোগিতাত দৌৰবিদগৰাকীয়ে মুঠ কিমান কিলোমিটাৰ দৌৰিব লাগিছিল?"
+    },
+    "options": {
+      "en": [
+        "14",
+        "15",
+        "16",
+        "16.5"
+      ],
+      "as": [
+        "14",
+        "15",
+        "16",
+        "16.5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the total distance of the race be n km. According to the problem, 80% of n equals 12 km, which gives (80 / 100) × n = 12. Solving for n gives n = (12 × 100) / 80 = 15 km.",
+      "as": "ধৰা হ'ল দৌৰটোৰ মুঠ দূৰত্ব n কিমি। প্ৰশ্ন অনুসৰি n-ৰ 80% = 12 কিমি, অৰ্থাৎ (80 / 100) × n = 12। ইয়াক সমাধান কৰিলে n = (12 × 100) / 80 = 15 কিমি পোৱা যায়।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002681",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Time, speed and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "X, Y, and Z are three contestants in a 1000-metre race. Suppose all of them run at different uniform speeds. Y starts 40 m ahead of X and Z starts 64 m ahead of X. If Y and Z compete in a 1000 m race, by how many metres ahead of Y will Z start?",
+      "as": "এক হাজাৰ (1000) মিটাৰৰ এটা দৌৰত X, Y আৰু Z তিনিজন প্ৰতিযোগী। Y-য়ে X-তকৈ 40 মিটাৰ আগত আৰু Z-য়ে X-তকৈ 64 মিটাৰ আগত দৌৰিবলৈ আৰম্ভ কৰে। যদি Y আৰু Z-য়ে 1000 মিটাৰৰ দৌৰত প্ৰতিদ্বন্দ্বিতা কৰে, তেন্তে Z-য়ে Y-তকৈ কিমান মিটাৰ আগত দৌৰিবলৈ আৰম্ভ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "25",
+        "30",
+        "35"
+      ],
+      "as": [
+        "20",
+        "25",
+        "30",
+        "35"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In a 1000 m race, X runs 1000 m, Y runs 1000 − 40 = 960 m, and Z runs 1000 − 64 = 936 m. When Y runs 1000 m, Z runs (936 / 960) × 1000 = 975 m. Therefore, in a 1000 m race between Y and Z, Z will start 1000 − 975 = 25 metres ahead of Y.",
+      "as": "1000 মিটাৰৰ দৌৰত X-এ 1000 মিটাৰ, Y-এ 960 মিটাৰ আৰু Z-এ 936 মিটাৰ দৌৰে। যেতিয়া Y-এ 1000 মিটাৰ দৌৰিব, তেতিয়া Z-এ (936 / 960) × 1000 = 975 মিটাৰ দৌৰিব। গতিকে Y আৰু Z-ৰ মাজত Z-য়ে 1000 − 975 = 25 মিটাৰ আগত আৰম্ভ কৰিব।"
+    },
+    "source": "Time, speed and distance (time_speed_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

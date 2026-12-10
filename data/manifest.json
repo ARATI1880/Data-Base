@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-10T10:56:45.837978+00:00",
-  "total": 2846,
-  "verified": 2846,
+  "updated": "2026-12-10T11:01:28.034117+00:00",
+  "total": 2931,
+  "verified": 2931,
   "chunk_size": 500,
   "total_pages": 6,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 2761,
+      "medium": 2846,
       "hard": 2
     },
     "language": {
-      "as": 2846,
-      "en": 2846
+      "as": 2931,
+      "en": 2931
     },
     "period": {
       "Medieval": 6,
-      "General": 2840
+      "General": 2925
     }
   },
   "health": {
@@ -34,7 +34,7 @@
   "avg_words": 44.8,
   "subjects_count": 4,
   "topics": 10,
-  "subtopics": 21,
+  "subtopics": 22,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,8 +183,8 @@
     },
     {
       "name": "Mathematics",
-      "count": 1872,
-      "verified": 1872,
+      "count": 1957,
+      "verified": 1957,
       "first_page": 0,
       "first_index": 93,
       "topics": [
@@ -207,8 +207,8 @@
         },
         {
           "name": "Arithmetic",
-          "count": 1780,
-          "verified": 1780,
+          "count": 1865,
+          "verified": 1865,
           "first_page": 0,
           "first_index": 185,
           "subtopics": [
@@ -221,11 +221,19 @@
               "subsubtopics": []
             },
             {
+              "name": "Discount",
+              "count": 85,
+              "verified": 85,
+              "first_page": 0,
+              "first_index": 340,
+              "subsubtopics": []
+            },
+            {
               "name": "Fractions and decimals",
               "count": 285,
               "verified": 285,
               "first_page": 0,
-              "first_index": 340,
+              "first_index": 425,
               "subsubtopics": []
             },
             {
@@ -233,7 +241,7 @@
               "count": 113,
               "verified": 113,
               "first_page": 1,
-              "first_index": 625,
+              "first_index": 710,
               "subsubtopics": []
             },
             {
@@ -241,7 +249,7 @@
               "count": 77,
               "verified": 77,
               "first_page": 1,
-              "first_index": 738,
+              "first_index": 823,
               "subsubtopics": []
             },
             {
@@ -249,7 +257,7 @@
               "count": 559,
               "verified": 559,
               "first_page": 1,
-              "first_index": 815,
+              "first_index": 900,
               "subsubtopics": []
             },
             {
@@ -257,7 +265,7 @@
               "count": 169,
               "verified": 169,
               "first_page": 2,
-              "first_index": 1374,
+              "first_index": 1459,
               "subsubtopics": []
             },
             {
@@ -265,7 +273,7 @@
               "count": 183,
               "verified": 183,
               "first_page": 3,
-              "first_index": 1543,
+              "first_index": 1628,
               "subsubtopics": []
             },
             {
@@ -273,7 +281,7 @@
               "count": 4,
               "verified": 4,
               "first_page": 3,
-              "first_index": 1726,
+              "first_index": 1811,
               "subsubtopics": []
             },
             {
@@ -281,7 +289,7 @@
               "count": 160,
               "verified": 160,
               "first_page": 3,
-              "first_index": 1730,
+              "first_index": 1815,
               "subsubtopics": []
             },
             {
@@ -289,7 +297,7 @@
               "count": 75,
               "verified": 75,
               "first_page": 3,
-              "first_index": 1890,
+              "first_index": 1975,
               "subsubtopics": []
             }
           ]
@@ -300,22 +308,22 @@
       "name": "Reasoning",
       "count": 881,
       "verified": 881,
-      "first_page": 3,
-      "first_index": 1965,
+      "first_page": 4,
+      "first_index": 2050,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
-          "first_page": 3,
-          "first_index": 1965,
+          "first_page": 4,
+          "first_index": 2050,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
-              "first_page": 3,
-              "first_index": 1965,
+              "first_page": 4,
+              "first_index": 2050,
               "subsubtopics": []
             },
             {
@@ -323,7 +331,7 @@
               "count": 541,
               "verified": 541,
               "first_page": 4,
-              "first_index": 2305,
+              "first_index": 2390,
               "subsubtopics": []
             }
           ]

@@ -67,3 +67,13 @@ unique.
 The environment `GITHUB_TOKEN` may be read-only for this repo. Pushing and
 merging need the owner's token with write access; never commit a token or write
 it into a tracked file.
+
+## Data interpretation figures (added 2026-12-08, PR #73)
+
+- `figure` objects live on the record (`figure` + `figure_id`); SVG is NOT stored per record.
+- `data/figures.json` holds the rendered SVG once per figure (`{count, figures:{FIG-x:{type,title,alt,svg}}}`).
+- `index.html` loads it once via `loadFigures()` and injects `S.figures[r.figure_id].svg` in the modal.
+- Render: `python scripts/figure_svg.py data/assam_history.json --write data/figures.json`
+- Check: `python scripts/figure_svg.py data/assam_history.json --check data/figures.json` (missing/extra/stale must be 0).
+- Subtopic convention for this topic: Tables / Bar charts / Line graphs / Pie charts under topic "Data interpretation".
+- Source stems are prefixed "In the table/bar chart/..." and all end with "?" — keep that shape.

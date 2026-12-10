@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-10T11:11:25.306096+00:00",
-  "total": 3059,
-  "verified": 3059,
+  "updated": "2026-12-10T11:15:24.934613+00:00",
+  "total": 3097,
+  "verified": 3097,
   "chunk_size": 500,
   "total_pages": 7,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 2974,
+      "medium": 3012,
       "hard": 2
     },
     "language": {
-      "as": 3059,
-      "en": 3059
+      "as": 3097,
+      "en": 3097
     },
     "period": {
       "Medieval": 6,
-      "General": 3053
+      "General": 3091
     }
   },
   "health": {
@@ -31,10 +31,10 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 45.0,
+  "avg_words": 45.1,
   "subjects_count": 4,
   "topics": 10,
-  "subtopics": 22,
+  "subtopics": 23,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,8 +183,8 @@
     },
     {
       "name": "Mathematics",
-      "count": 2085,
-      "verified": 2085,
+      "count": 2123,
+      "verified": 2123,
       "first_page": 0,
       "first_index": 93,
       "topics": [
@@ -207,8 +207,8 @@
         },
         {
           "name": "Arithmetic",
-          "count": 1993,
-          "verified": 1993,
+          "count": 2031,
+          "verified": 2031,
           "first_page": 0,
           "first_index": 185,
           "subtopics": [
@@ -269,11 +269,19 @@
               "subsubtopics": []
             },
             {
+              "name": "Problems on ages",
+              "count": 38,
+              "verified": 38,
+              "first_page": 3,
+              "first_index": 1628,
+              "subsubtopics": []
+            },
+            {
               "name": "Profit and loss",
               "count": 183,
               "verified": 183,
               "first_page": 3,
-              "first_index": 1628,
+              "first_index": 1666,
               "subsubtopics": []
             },
             {
@@ -281,7 +289,7 @@
               "count": 132,
               "verified": 132,
               "first_page": 3,
-              "first_index": 1811,
+              "first_index": 1849,
               "subsubtopics": []
             },
             {
@@ -289,7 +297,7 @@
               "count": 160,
               "verified": 160,
               "first_page": 3,
-              "first_index": 1943,
+              "first_index": 1981,
               "subsubtopics": []
             },
             {
@@ -297,7 +305,7 @@
               "count": 75,
               "verified": 75,
               "first_page": 4,
-              "first_index": 2103,
+              "first_index": 2141,
               "subsubtopics": []
             }
           ]
@@ -309,21 +317,21 @@
       "count": 881,
       "verified": 881,
       "first_page": 4,
-      "first_index": 2178,
+      "first_index": 2216,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
           "first_page": 4,
-          "first_index": 2178,
+          "first_index": 2216,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
               "first_page": 4,
-              "first_index": 2178,
+              "first_index": 2216,
               "subsubtopics": []
             },
             {
@@ -331,7 +339,7 @@
               "count": 541,
               "verified": 541,
               "first_page": 5,
-              "first_index": 2518,
+              "first_index": 2556,
               "subsubtopics": []
             }
           ]

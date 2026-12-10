@@ -32,6 +32,8 @@
   button,input,select{font:inherit;color:inherit}
   h1,h2,h3{margin:0}
   .muted{color:var(--muted)}
+  .fig{margin:0 0 14px;background:#fff;border:1px solid var(--border);border-radius:12px;padding:10px;overflow:auto}
+  .fig svg{width:100%;height:auto;display:block}
   .hidden{display:none !important}
   .app{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
   body{overflow-x:hidden}
@@ -623,6 +625,7 @@ function recordText(r){
 /* data loading */
 async function boot(){
   try{const c=await fetchJSON('data/config.json');if(c)Object.assign(CONFIG,c);}catch{}
+  loadFigures();
   try{const m=await fetchJSON('data/manifest.json');
     if(m&&typeof m.total==='number'){S.mode='remote';S.manifest=m;afterManifest();return;}}catch{}
   for(const url of ['data/assam_history.json','data/sample.json']){
@@ -633,6 +636,12 @@ async function boot(){
 function useMemory(records){
   const {manifest,chunks,searchIndex}=buildMemoryIndex(records);
   S.mode='memory';S.manifest=manifest;S.chunks=chunks;S.searchIndex=searchIndex;afterManifest();
+}
+S.figures=null;
+async function loadFigures(){
+  if(S.figures)return S.figures;
+  try{const f=await fetchJSON('data/figures.json');if(f&&f.figures){S.figures=f.figures;}}catch{}
+  return S.figures;
 }
 function afterManifest(){
   const m=S.manifest;
@@ -1035,6 +1044,7 @@ function renderResults(){
             <span class="badge ${esc(r.difficulty)}">${esc(r.difficulty)}</span>
             ${r.verified?'<span class="badge ok">✓ verified</span>':'<span class="badge warn">unverified</span>'}
             ${Object.keys(r.question).map(l=>`<span class="badge">${l.toUpperCase()}</span>`).join('')}
+            ${r.figure?`<span class="badge">${esc(r.figure.type)}</span>`:''}
             ${S.local.flagged.has(r.id)?'<span class="badge flag">⚑ flagged</span>':''}
             ${S.local.bookmarked.has(r.id)?'<span class="badge book">★</span>':''}
           </div>
@@ -1095,6 +1105,7 @@ function openModal(id,rec){
         ${r.period?`<span class="badge">${esc(r.period)}</span>`:''}
       </div></div>
       <button class="icon-btn modal-close" id="modalClose">✕</button></div>
+    ${(()=>{const f=r.diagram_svg||(r.figure_id&&S.figures&&S.figures[r.figure_id]?S.figures[r.figure_id].svg:null);return f?`<div class="fig">${f}</div>`:'';})()}
     ${S.viewLang==='both'?block('en','English')+block('as','অসমীয়া'):S.viewLang==='as'?block('as','অসমীয়া'):block('en','English')}
     <div class="kv"><span class="badge">Answer index: ${r.answer_index}</span>${r.source?`<span class="badge">Source: ${esc(r.source)}</span>`:''}</div>
     <div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap">

@@ -171,6 +171,9 @@
     "diagram_alt": {
       "type": "string",
       "description": "Short text description of the diagram for accessibility/search."
+    },
+    "figure": {
+      "$ref": "#/$defs/figure"
     }
   },
   "$defs": {
@@ -181,6 +184,189 @@
       "items": {
         "type": "string",
         "minLength": 1
+      }
+    },
+    "figure": {
+      "type": "object",
+      "description": "Structured data figure for data-interpretation questions. Render with scripts/figure_svg.py.",
+      "required": [
+        "id",
+        "type",
+        "title",
+        "alt"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^FIG-[0-9A-Za-z-]+$"
+        },
+        "type": {
+          "enum": [
+            "table",
+            "pie",
+            "bar",
+            "line"
+          ]
+        },
+        "title": {
+          "$ref": "#/$defs/i18n"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "alt": {
+          "$ref": "#/$defs/i18n"
+        },
+        "table": {
+          "type": "object",
+          "required": [
+            "columns",
+            "rows"
+          ],
+          "properties": {
+            "columns": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "object",
+                "required": [
+                  "key",
+                  "label"
+                ],
+                "properties": {
+                  "key": {
+                    "type": "string"
+                  },
+                  "label": {
+                    "$ref": "#/$defs/i18n"
+                  }
+                }
+              }
+            },
+            "rows": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": [
+                    "string",
+                    "number"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "pie": {
+          "type": "object",
+          "required": [
+            "total",
+            "slices"
+          ],
+          "properties": {
+            "total": {
+              "type": "number"
+            },
+            "slices": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "object",
+                "required": [
+                  "label",
+                  "value"
+                ],
+                "properties": {
+                  "label": {
+                    "$ref": "#/$defs/i18n"
+                  },
+                  "value": {
+                    "type": "number"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "bar": {
+          "$ref": "#/$defs/axisSeries"
+        },
+        "line": {
+          "$ref": "#/$defs/axisSeries"
+        }
+      }
+    },
+    "axisSeries": {
+      "type": "object",
+      "required": [
+        "series"
+      ],
+      "properties": {
+        "categories": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": [
+              "string",
+              "number"
+            ]
+          }
+        },
+        "x": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": [
+              "string",
+              "number"
+            ]
+          }
+        },
+        "series": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "values"
+            ],
+            "properties": {
+              "name": {
+                "$ref": "#/$defs/i18n"
+              },
+              "values": {
+                "type": "array",
+                "minItems": 2,
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "i18n": {
+      "type": "object",
+      "required": [
+        "en"
+      ],
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "as": {
+          "type": "string"
+        },
+        "hi": {
+          "type": "string"
+        },
+        "bn": {
+          "type": "string"
+        }
       }
     }
   }

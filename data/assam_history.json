@@ -113535,6 +113535,3084 @@
     "verified": true
   },
   {
+    "id": "MATH-002898",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x = 3 in the equation 2x + 3y = 15, then what will be the value of y?",
+      "as": "যদি 2x + 3y = 15 সমীকৰণত x = 3 হয়, তেন্তে y-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "1",
+        "−1",
+        "2"
+      ],
+      "as": [
+        "3",
+        "1",
+        "−1",
+        "2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Substitute x = 3 into the linear equation 2x + 3y = 15. This gives 2(3) + 3y = 15, so 6 + 3y = 15. Subtracting 6 from both sides yields 3y = 9, and dividing by 3 gives y = 3, which is option (a).",
+      "as": "প্ৰদত্ত 2x + 3y = 15 সমীকৰণটোত x = 3 বহুৱালে আমি পাওঁ 2(3) + 3y = 15, অৰ্থাৎ 6 + 3y = 15। দুয়োফালে 6 বিয়োগ কৰিলে 3y = 9 হয়, আৰু 3-ৰে ভাগ কৰিলে y = 3 পোৱা যায়। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002899",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If y = 4 in the equation 3x + 4y = 22, then what will be the value of x?",
+      "as": "যদি 3x + 4y = 22 সমীকৰণত y = 4 হয়, তেন্তে x-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "−2",
+        "4",
+        "−4"
+      ],
+      "as": [
+        "2",
+        "−2",
+        "4",
+        "−4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Substitute y = 4 into the equation 3x + 4y = 22. We get 3x + 4(4) = 22, which simplifies to 3x + 16 = 22. Subtracting 16 from both sides gives 3x = 6, so x = 2, matching option (a).",
+      "as": "3x + 4y = 22 সমীকৰণটোত y = 4 বহুৱালে আমি পাওঁ 3x + 4(4) = 22, অৰ্থাৎ 3x + 16 = 22। দুয়োফালৰ পৰা 16 বিয়োগ কৰিলে 3x = 6 হয়, যাৰ পৰা x = 2 পোৱা যায়। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002900",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the cost of 1 pencil is ₹x and the cost of 1 pen is ₹y, then the total cost of 3 pencils and 5 pens will be?",
+      "as": "যদি 1 ডাল পেঞ্চিলৰ মূল্য x টকা আৰু 1 টা কলমৰ মূল্য y টকা হয়, তেন্তে 3 ডাল পেঞ্চিল আৰু 5 টা কলমৰ মুঠ মূল্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2x − 5y",
+        "2x + 3y",
+        "2x + 2y",
+        "3x + 5y"
+      ],
+      "as": [
+        "2x − 5y",
+        "2x + 3y",
+        "2x + 2y",
+        "3x + 5y"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 1 pencil costs ₹x, the cost of 3 pencils is 3x. Similarly, since 1 pen costs ₹y, the cost of 5 pens is 5y. Adding these two amounts gives the total cost as ₹(3x + 5y), which corresponds to option (d).",
+      "as": "যিহেতু 1 ডাল পেঞ্চিলৰ মূল্য x টকা, গতিকে 3 ডাল পেঞ্চিলৰ মূল্য 3x টকা হ'ব। একেদৰে 1 টা কলমৰ মূল্য y টকা হ'লে 5 টা কলমৰ মূল্য 5y টকা হ'ব। দুয়োটা যোগ কৰিলে মুঠ মূল্য 3x + 5y টকা হ'ব, অৰ্থাৎ বিকল্প (d)।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002901",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a solution of the equation x + 3y = 5?",
+      "as": "x + 3y = 5 সমীকৰণটোৰ এটা সমাধান হ'ল?"
+    },
+    "options": {
+      "en": [
+        "(3, 1)",
+        "(2, 1)",
+        "(2, 2)",
+        "(2, 0)"
+      ],
+      "as": [
+        "(3, 1)",
+        "(2, 1)",
+        "(2, 2)",
+        "(2, 0)"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Check each ordered pair (x, y) in x + 3y = 5. Testing option (b) (2, 1) gives 2 + 3(1) = 2 + 3 = 5, which satisfies the equation. All other pairs give values other than 5. Thus, option (b) is correct.",
+      "as": "প্ৰদত্ত বিকল্পবোৰৰ (x, y) মান x + 3y = 5 সমীকৰণত বহুৱাই চালে দেখা যায় যে বিকল্প (b) (2, 1)-ৰ বাবে 2 + 3(1) = 2 + 3 = 5 হয়, যিয়ে সমীকৰণটো সিদ্ধ কৰে। গতিকে বিকল্প (b) সঠিক সমাধান।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002902",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a solution of the equation 2x − y = 2?",
+      "as": "2x − y = 2 সমীকৰণটোৰ এটা সমাধান হ'ল?"
+    },
+    "options": {
+      "en": [
+        "(2, 3)",
+        "(0, 2)",
+        "(2, 2)",
+        "(2, 0)"
+      ],
+      "as": [
+        "(2, 3)",
+        "(0, 2)",
+        "(2, 2)",
+        "(2, 0)"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Test the given coordinate pairs in 2x − y = 2. For option (c) (2, 2), substituting x = 2 and y = 2 gives 2(2) − 2 = 4 − 2 = 2, which matches the right-hand side. None of the other pairs satisfy the equation.",
+      "as": "প্ৰদত্ত স্থানাংক যোৰবোৰ 2x − y = 2 সমীকৰণত বহুৱাই পৰীক্ষা কৰিলে বিকল্প (c) (2, 2)-ৰ বাবে x = 2 আৰু y = 2 হ'লে 2(2) − 2 = 4 − 2 = 2 পোৱা যায়। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002903",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the cost of 1 pencil and 1 eraser is ₹x and ₹y respectively, and the total cost of 6 pencils and 8 erasers is ₹60, then the equation representing this is?",
+      "as": "যদি 1 ডাল পেঞ্চিল আৰু 1 ডাল ৰবৰৰ মূল্য ক্ৰমে x টকা আৰু y টকা হয়, আৰু 6 ডাল পেঞ্চিল ও 8 ডাল ৰবৰৰ মুঠ মূল্য 60 টকা হয়, তেন্তে ইয়াক প্ৰকাশ কৰা সমীকৰণটো হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6x − 8y = 60",
+        "6x + 6y = 60",
+        "x + y = 60",
+        "6x + 8y = 60"
+      ],
+      "as": [
+        "6x − 8y = 60",
+        "6x + 6y = 60",
+        "x + y = 60",
+        "6x + 8y = 60"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The cost of 6 pencils at ₹x each is 6x, and the cost of 8 erasers at ₹y each is 8y. Since their combined cost is ₹60, the linear equation representing this condition is 6x + 8y = 60, matching option (d).",
+      "as": "প্ৰতিডাল x টকা দৰত 6 ডাল পেঞ্চিলৰ মূল্য 6x টকা আৰু প্ৰতিডাল y টকা দৰত 8 ডাল ৰবৰৰ মূল্য 8y টকা। যিহেতু দুয়োটাৰ মুঠ মূল্য 60 টকা, সেয়েহে সমীকৰণটো হ'ব 6x + 8y = 60, অৰ্থাৎ বিকল্প (d)।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002904",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The solutions of 5x − 4y + 8 = 0 and 7x + 6y − 9 = 0 are?",
+      "as": "5x − 4y + 8 = 0 আৰু 7x + 6y − 9 = 0 সমীকৰণ দুটাৰ সমাধান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "Unique",
+        "No solution",
+        "Infinitely many",
+        "None of these"
+      ],
+      "as": [
+        "অদ্বিতীয়",
+        "কোনো সমাধান নাই",
+        "অসীম",
+        "এইবোৰৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Compare the coefficient ratios a₁/a₂ and b₁/b₂: here a₁/a₂ = 5/7 and b₁/b₂ = −4/6 = −2/3. Since a₁/a₂ ≠ b₁/b₂, the two lines intersect at a single point, meaning the system has a unique solution, which is option (a).",
+      "as": "সহগসমূহৰ অনুপাত তুলনা কৰিলে ইয়াত a₁/a₂ = 5/7 আৰু b₁/b₂ = −4/6 = −2/3 পোৱা যায়। যিহেতু a₁/a₂ ≠ b₁/b₂, গতিকে সমীকৰণ দুটাই প্ৰতিচ্ছেদী ৰেখা বুজায় আৰু ইহঁতৰ এটা অদ্বিতীয় সমাধান থাকিব, অৰ্থাৎ বিকল্প (a)।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002905",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The lines represented by the equations 3x + 3y = 15 and 2x + 2y = 10 are?",
+      "as": "3x + 3y = 15 আৰু 2x + 2y = 10 সমীকৰণ দুটাৰ দ্বাৰা প্ৰকাশিত ৰেখাদ্বয় হ'ল?"
+    },
+    "options": {
+      "en": [
+        "Intersecting",
+        "Coincident",
+        "Parallel",
+        "None of these"
+      ],
+      "as": [
+        "প্ৰতিচ্ছেদী",
+        "সংপাতী",
+        "সমান্তৰাল",
+        "এইবোৰৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Check the ratios of coefficients: a₁/a₂ = 3/2, b₁/b₂ = 3/2, and c₁/c₂ = 15/10 = 3/2. Because a₁/a₂ = b₁/b₂ = c₁/c₂, the two equations represent the exact same line, so the lines are coincident, matching option (b).",
+      "as": "সহগৰ অনুপাতবোৰ পৰীক্ষা কৰিলে a₁/a₂ = 3/2, b₁/b₂ = 3/2 আৰু c₁/c₂ = 15/10 = 3/2 পোৱা যায়। যিহেতু a₁/a₂ = b₁/b₂ = c₁/c₂, গতিকে ৰেখা দুডাল এটাৰ ওপৰত আনটো থকা অৰ্থাৎ সংপাতী ৰেখা হ'ব। সেয়েহে বিকল্প (b) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002906",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The lines represented by the equations 2x − 2y = 8 and 3x − 3y = 16 are?",
+      "as": "2x − 2y = 8 আৰু 3x − 3y = 16 সমীকৰণ দুটাৰ দ্বাৰা প্ৰকাশিত ৰেখাদ্বয় হ'ল?"
+    },
+    "options": {
+      "en": [
+        "Intersecting",
+        "Coincident",
+        "Parallel",
+        "None of these"
+      ],
+      "as": [
+        "প্ৰতিচ্ছেদী",
+        "সংপাতী",
+        "সমান্তৰাল",
+        "এইবোৰৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Compare the ratios: a₁/a₂ = 2/3, b₁/b₂ = −2/(−3) = 2/3, and c₁/c₂ = 8/16 = 1/2. Since a₁/a₂ = b₁/b₂ ≠ c₁/c₂, the lines have the same slope but different intercepts, so they are parallel lines, matching option (c).",
+      "as": "ইয়াত সহগৰ অনুপাতবোৰ তুলনা কৰিলে a₁/a₂ = 2/3, b₁/b₂ = −2/(−3) = 2/3, আৰু c₁/c₂ = 8/16 = 1/2 পোৱা যায়। যিহেতু a₁/a₂ = b₁/b₂ ≠ c₁/c₂, গতিকে ৰেখা দুডাল সমান্তৰাল হ'ব। সেয়েহে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002907",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The lines represented by the equations 3x + 2y = 5 and 2x − 3y = 16 are?",
+      "as": "3x + 2y = 5 আৰু 2x − 3y = 16 সমীকৰণ দুটাৰ দ্বাৰা প্ৰকাশিত ৰেখাদ্বয় হ'ল?"
+    },
+    "options": {
+      "en": [
+        "Intersecting",
+        "Coincident",
+        "Parallel",
+        "None of these"
+      ],
+      "as": [
+        "প্ৰতিচ্ছেদী",
+        "সংপাতী",
+        "সমান্তৰাল",
+        "এইবোৰৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Calculate the ratios a₁/a₂ = 3/2 and b₁/b₂ = 2/(−3) = −2/3. Because a₁/a₂ ≠ b₁/b₂, the lines have different slopes and must intersect at a single unique point. Therefore, option (a) Intersecting is correct.",
+      "as": "ইয়াত সহগৰ অনুপাতবোৰ হ'ল a₁/a₂ = 3/2 আৰু b₁/b₂ = 2/(−3) = −2/3। যিহেতু a₁/a₂ ≠ b₁/b₂, গতিকে ৰেখা দুডালৰ নতি বেলেগ আৰু ইহঁত এটা বিন্দুত কটাকটি কৰিব অৰ্থাৎ প্ৰতিচ্ছেদী হ'ব। সেয়েহে বিকল্প (a) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002908",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The lines represented by the equations 4x − 2y = 4 and 2y − 3x = 8 are?",
+      "as": "4x − 2y = 4 আৰু 2y − 3x = 8 সমীকৰণ দুটাৰ দ্বাৰা প্ৰকাশিত ৰেখাদ্বয় হ'ল?"
+    },
+    "options": {
+      "en": [
+        "Intersecting",
+        "Coincident",
+        "Parallel",
+        "None of these"
+      ],
+      "as": [
+        "প্ৰতিচ্ছেদী",
+        "সংপাতী",
+        "সমান্তৰাল",
+        "এইবোৰৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rewrite the second equation in standard ax + by = c form: −3x + 2y = 8. Now compare ratios: a₁/a₂ = 4/(−3) and b₁/b₂ = −2/2 = −1. Since a₁/a₂ ≠ b₁/b₂, the lines are intersecting, which is option (a).",
+      "as": "দ্বিতীয় সমীকৰণটোক মানক ৰূপত লিখিলে −3x + 2y = 8 হয়। এতিয়া অনুপাত তুলনা কৰিলে a₁/a₂ = 4/(−3) আৰু b₁/b₂ = −2/2 = −1 পোৱা যায়। যিহেতু a₁/a₂ ≠ b₁/b₂, গতিকে ৰেখা দুডাল প্ৰতিচ্ছেদী হ'ব, অৰ্থাৎ বিকল্প (a)।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002909",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The lines represented by 4x − 6y = 9 and 2y − 3x = 8 are?",
+      "as": "4x − 6y = 9 আৰু 2y − 3x = 8-ৰ দ্বাৰা প্ৰকাশিত ৰেখাদ্বয় হ'ল?"
+    },
+    "options": {
+      "en": [
+        "Intersecting",
+        "Coincident",
+        "Parallel",
+        "None of these"
+      ],
+      "as": [
+        "প্ৰতিচ্ছেদী",
+        "সংপাতী",
+        "সমান্তৰাল",
+        "এইবোৰৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rewrite 2y − 3x = 8 as −3x + 2y = 8 so both equations align in x and y. Comparing coefficient ratios gives a₁/a₂ = 4/(−3) and b₁/b₂ = −6/2 = −3. Since −4/3 ≠ −3, the lines are intersecting, matching option (a).",
+      "as": "দ্বিতীয় সমীকৰণটোক −3x + 2y = 8 হিচাপে লিখি ল'লে সহগৰ অনুপাত হ'ব a₁/a₂ = 4/(−3) আৰু b₁/b₂ = −6/2 = −3। যিহেতু −4/3 ≠ −3, গতিকে ৰেখা দুডাল প্ৰতিচ্ছেদী হ'ব। সেয়েহে বিকল্প (a) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002910",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The lines represented by the equations 5x − 3y = 11 and 10x − 6y = 22 are?",
+      "as": "5x − 3y = 11 আৰু 10x − 6y = 22 সমীকৰণ দুটাৰ দ্বাৰা প্ৰকাশিত ৰেখাদ্বয় হ'ল?"
+    },
+    "options": {
+      "en": [
+        "Intersecting",
+        "Coincident",
+        "Parallel",
+        "None of these"
+      ],
+      "as": [
+        "প্ৰতিচ্ছেদী",
+        "সংপাতী",
+        "সমান্তৰাল",
+        "এইবোৰৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Compare the ratios of coefficients: a₁/a₂ = 5/10 = 1/2, b₁/b₂ = −3/(−6) = 1/2, and c₁/c₂ = 11/22 = 1/2. Since all three ratios are equal to 1/2, the two equations represent coincident lines, which is option (b).",
+      "as": "ইয়াত সহগসমূহৰ অনুপাত গণনা কৰিলে a₁/a₂ = 5/10 = 1/2, b₁/b₂ = −3/(−6) = 1/2, আৰু c₁/c₂ = 11/22 = 1/2 পোৱা যায়। যিহেতু তিনিওটা অনুপাত সমান, গতিকে সমীকৰণ দুটাই সংপাতী ৰেখা বুজায়, অৰ্থাৎ বিকল্প (b) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002911",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the equation 2x − 3y = 8, if y = 2, then the value of x will be?",
+      "as": "2x − 3y = 8 সমীকৰণত যদি y = 2 হয়, তেন্তে x-ৰ মান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "5",
+        "7"
+      ],
+      "as": [
+        "2",
+        "3",
+        "5",
+        "7"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Substitute y = 2 into 2x − 3y = 8: 2x − 3(2) = 8, which gives 2x − 6 = 8. Adding 6 to both sides gives 2x = 14, and dividing by 2 yields x = 7. Thus, option (d) is correct.",
+      "as": "2x − 3y = 8 সমীকৰণত y = 2 বহুৱালে আমি পাওঁ 2x − 3(2) = 8, অৰ্থাৎ 2x − 6 = 8। দুয়োফালে 6 যোগ কৰিলে 2x = 14 হয়, আৰু 2-ৰে ভাগ কৰিলে x = 7 পোৱা যায়। গতিকে বিকল্প (d) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002912",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the equation 2x − y + 9 = 0, if x = −6, then the value of y will be?",
+      "as": "2x − y + 9 = 0 সমীকৰণত যদি x = −6 হয়, তেন্তে y-ৰ মান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "−1",
+        "−2",
+        "2",
+        "−3"
+      ],
+      "as": [
+        "−1",
+        "−2",
+        "2",
+        "−3"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Plug x = −6 into 2x − y + 9 = 0: 2(−6) − y + 9 = 0, which gives −12 − y + 9 = 0, or −3 − y = 0. Solving for y gives y = −3, which corresponds to option (d).",
+      "as": "2x − y + 9 = 0 সমীকৰণত x = −6 বহুৱালে 2(−6) − y + 9 = 0 পোৱা যায়। ইয়াক সৰল কৰিলে −12 − y + 9 = 0 অৰ্থাৎ −3 = y বা y = −3 পোৱা যায়। গতিকে বিকল্প (d) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002913",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the pair of equations 2x + 4y = 9 and 3x + 4y = 16, the value of x will be?",
+      "as": "2x + 4y = 9 আৰু 3x + 4y = 16 সমীকৰণ যোৰত x-ৰ মান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "21",
+        "7",
+        "−21",
+        "−17"
+      ],
+      "as": [
+        "21",
+        "7",
+        "−21",
+        "−17"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Subtract the first equation (2x + 4y = 9) from the second equation (3x + 4y = 16) to eliminate y: (3x − 2x) + (4y − 4y) = 16 − 9, which immediately gives x = 7. Therefore, option (b) is correct.",
+      "as": "দ্বিতীয় সমীকৰণ (3x + 4y = 16)-ৰ পৰা প্ৰথম সমীকৰণ (2x + 4y = 9) বিয়োগ কৰিলে y অপসাৰিত হয়: (3x − 2x) + (4y − 4y) = 16 − 9, যাৰ পৰা পোনপটীয়াকৈ x = 7 পোৱা যায়। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002914",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the pair of equations x + 2y + 1 = 0 and 2x − 3y = 12, the value of y will be?",
+      "as": "x + 2y + 1 = 0 আৰু 2x − 3y = 12 সমীকৰণ যোৰত y-ৰ মান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "−2",
+        "2",
+        "0"
+      ],
+      "as": [
+        "1",
+        "−2",
+        "2",
+        "0"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rewrite the first equation as x + 2y = −1 and multiply it by 2 to get 2x + 4y = −2. Subtracting 2x − 3y = 12 from 2x + 4y = −2 gives 7y = −14, so y = −2, matching option (b).",
+      "as": "প্ৰথম সমীকৰণটোক x + 2y = −1 হিচাপে লিখি 2-ৰে পূৰণ কৰিলে 2x + 4y = −2 পোৱা যায়। এতিয়া ইয়াৰ পৰা দ্বিতীয় সমীকৰণ 2x − 3y = 12 বিয়োগ কৰিলে 7y = −14 হয়, যাৰ পৰা y = −2 পোৱা যায়। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002915",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The solution of the pair of equations 3x + 2y = 11 and 2x + 3y = 4 is?",
+      "as": "3x + 2y = 11 আৰু 2x + 3y = 4 সমীকৰণ যোৰৰ সমাধান হ'ল?"
+    },
+    "options": {
+      "en": [
+        "x = 5, y = 2",
+        "x = −5, y = −2",
+        "x = 5, y = −2",
+        "x = −5, y = 2"
+      ],
+      "as": [
+        "x = 5, y = 2",
+        "x = −5, y = −2",
+        "x = 5, y = −2",
+        "x = −5, y = 2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Multiply the first equation by 3 (9x + 6y = 33) and the second by 2 (4x + 6y = 8). Subtracting gives 5x = 25, so x = 5. Substituting x = 5 into 2(5) + 3y = 4 gives 3y = −6, so y = −2, matching option (c).",
+      "as": "প্ৰথম সমীকৰণটোক 3-ৰে (9x + 6y = 33) আৰু দ্বিতীয়টোক 2-ৰে (4x + 6y = 8) পূৰণ কৰি বিয়োগ কৰিলে 5x = 25 অৰ্থাৎ x = 5 পোৱা যায়। এতিয়া 2(5) + 3y = 4-ৰ পৰা 3y = −6 অৰ্থাৎ y = −2 পোৱা যায়। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002916",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the pair of equations 4x + 6y = 14 and 9x − 6y = 12, the value of x will be?",
+      "as": "4x + 6y = 14 আৰু 9x − 6y = 12 সমীকৰণ যোৰত x-ৰ মান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "−2",
+        "3",
+        "−3"
+      ],
+      "as": [
+        "2",
+        "−2",
+        "3",
+        "−3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Add the two equations directly to eliminate y: (4x + 6y) + (9x − 6y) = 14 + 12. This simplifies to 13x = 26, and dividing both sides by 13 yields x = 2, which is option (a).",
+      "as": "সমীকৰণ দুটা পোনপটীয়াকৈ যোগ কৰিলে y পদটো কাট খায়: (4x + 6y) + (9x − 6y) = 14 + 12। ইয়াৰ পৰা 13x = 26 পোৱা যায়, আৰু 13-ৰে ভাগ কৰিলে x = 2 পোৱা যায়। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002917",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the pair of equations 0.4x + 0.3y = 1.7 and 0.7x − 0.2y = 0.8, what is the value of y?",
+      "as": "0.4x + 0.3y = 1.7 আৰু 0.7x − 0.2y = 0.8 সমীকৰণ যোৰত y-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "−2",
+        "2",
+        "−3",
+        "3"
+      ],
+      "as": [
+        "−2",
+        "2",
+        "−3",
+        "3"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Multiply both equations by 10 to clear decimals: 4x + 3y = 17 and 7x − 2y = 8. Multiply the first by 7 (28x + 21y = 119) and the second by 4 (28x − 8y = 32). Subtracting gives 29y = 87, so y = 3, matching option (d).",
+      "as": "দশমিক আঁতৰাবলৈ সমীকৰণ দুটাক 10-ৰে পূৰণ কৰিলে 4x + 3y = 17 আৰু 7x − 2y = 8 হয়। প্ৰথমটোক 7-ৰে (28x + 21y = 119) আৰু দ্বিতীয়টোক 4-ৰে (28x − 8y = 32) পূৰণ কৰি বিয়োগ কৰিলে 29y = 87 অৰ্থাৎ y = 3 পোৱা যায়। গতিকে বিকল্প (d) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002918",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For what value of k will the system of equations 2x − 3y = 1 and kx + 5y = 7 have a unique solution?",
+      "as": "k-ৰ কি মানৰ বাবে 2x − 3y = 1 আৰু kx + 5y = 7 সমীকৰণ প্ৰণালীৰ এটা অদ্বিতীয় সমাধান থাকিব?"
+    },
+    "options": {
+      "en": [
+        "k ≠ −10/3",
+        "k = −10/3",
+        "k = −5/7",
+        "k ≠ −4"
+      ],
+      "as": [
+        "k ≠ −10/3",
+        "k = −10/3",
+        "k = −5/7",
+        "k ≠ −4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A linear system a₁x + b₁y = c₁ and a₂x + b₂y = c₂ has a unique solution when a₁/a₂ ≠ b₁/b₂. Substituting the coefficients gives 2/k ≠ −3/5. Cross-multiplying yields −3k ≠ 10, which simplifies to k ≠ −10/3, matching option (a).",
+      "as": "ৰৈখিক সমীকৰণ প্ৰণালী এটাৰ অদ্বিতীয় সমাধান থাকিবলৈ হ'লে a₁/a₂ ≠ b₁/b₂ চৰ্ত পূৰণ হ'ব লাগিব। ইয়াত 2/k ≠ −3/5 বহুৱাই বজ্ৰগুণন কৰিলে −3k ≠ 10 অৰ্থাৎ k ≠ −10/3 পোৱা যায়। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002919",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For what value of k will the system of equations 2x + 3y = 5 and kx − 6y = 8 have a unique solution?",
+      "as": "k-ৰ কি মানৰ বাবে 2x + 3y = 5 আৰু kx − 6y = 8 সমীকৰণ প্ৰণালীৰ এটা অদ্বিতীয় সমাধান থাকিব?"
+    },
+    "options": {
+      "en": [
+        "k = −4",
+        "k = 5",
+        "k ≠ 5",
+        "k ≠ −4"
+      ],
+      "as": [
+        "k = −4",
+        "k = 5",
+        "k ≠ 5",
+        "k ≠ −4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For a pair of linear equations to have a unique solution, the coefficient ratios must satisfy a₁/a₂ ≠ b₁/b₂. Substituting the given values yields 2/k ≠ 3/(−6), or 2/k ≠ −1/2. Cross-multiplying gives k ≠ −4, which matches option (d).",
+      "as": "ৰৈখিক সমীকৰণ যোৰ এটাৰ অদ্বিতীয় সমাধানৰ বাবে a₁/a₂ ≠ b₁/b₂ চৰ্ত মানিব লাগে। ইয়াত মান বহুৱালে 2/k ≠ 3/(−6) অৰ্থাৎ 2/k ≠ −1/2 পোৱা যায়। বজ্ৰগুণন কৰিলে k ≠ −4 পোৱা যায়। গতিকে বিকল্প (d) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002920",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For what value of k will the system of equations 5x + 2y = k and 10x + 4y = 3 have infinitely many solutions?",
+      "as": "k-ৰ কি মানৰ বাবে 5x + 2y = k আৰু 10x + 4y = 3 সমীকৰণ প্ৰণালীৰ অসীম সংখ্যক সমাধান থাকিব?"
+    },
+    "options": {
+      "en": [
+        "1/2",
+        "3/2",
+        "5/2",
+        "7/2"
+      ],
+      "as": [
+        "1/2",
+        "3/2",
+        "5/2",
+        "7/2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For infinitely many solutions the ratios a₁/a₂, b₁/b₂ and c₁/c₂ must all be equal. Comparing 5x + 2y = k with 10x + 4y = 3 gives 5/10 = 2/4 = k/3, so k/3 = 1/2 and k = 3/2. Hence option (b) is correct.",
+      "as": "অসীম সংখ্যক সমাধানৰ বাবে a₁/a₂ = b₁/b₂ = c₁/c₂ হ'ব লাগে। 5x + 2y = k আৰু 10x + 4y = 3 তুলনা কৰিলে 5/10 = 2/4 = k/3 পোৱা যায়, অৰ্থাৎ k/3 = 1/2, গতিকে k = 3/2। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002921",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For what value of k does the system of equations 3x − 4y + 7 = 0 and kx + 3y − 5 = 0 have no solution?",
+      "as": "k-ৰ কি মানৰ বাবে 3x − 4y + 7 = 0 আৰু kx + 3y − 5 = 0 সমীকৰণ প্ৰণালীৰ কোনো সমাধান নাথাকিব?"
+    },
+    "options": {
+      "en": [
+        "−4/9",
+        "4/9",
+        "−9/4",
+        "9/4"
+      ],
+      "as": [
+        "−4/9",
+        "4/9",
+        "−9/4",
+        "9/4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A linear system has no solution when a₁/a₂ = b₁/b₂ ≠ c₁/c₂. Setting 3/k = −4/3 gives −4k = 9, so k = −9/4. Also 3/(−9/4) = −4/3 ≠ 7/(−5), confirming option (c) is correct.",
+      "as": "কোনো সমাধান নথকাৰ চৰ্ত হ'ল a₁/a₂ = b₁/b₂ ≠ c₁/c₂। ইয়াত 3/k = −4/3 ল'লে −4k = 9 অৰ্থাৎ k = −9/4 পোৱা যায়, আৰু −4/3 ≠ 7/(−5) চৰ্তও সিদ্ধ হয়। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002922",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For what value of k does the system of equations kx − y = 2 and 6x − 2y = 3 have no solution?",
+      "as": "k-ৰ কি মানৰ বাবে kx − y = 2 আৰু 6x − 2y = 3 সমীকৰণ প্ৰণালীৰ কোনো সমাধান নাথাকিব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "2",
+        "−4",
+        "−3"
+      ],
+      "as": [
+        "3",
+        "2",
+        "−4",
+        "−3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For no solution, we need a₁/a₂ = b₁/b₂ ≠ c₁/c₂. Here, k/6 = (−1)/(−2) ≠ 2/3. Solving k/6 = 1/2 gives 2k = 6, so k = 3, and 1/2 ≠ 2/3 holds. Thus, option (a) is correct.",
+      "as": "কোনো সমাধান নথকাৰ গাণিতিক চৰ্ত অনুসৰি a₁/a₂ = b₁/b₂ ≠ c₁/c₂ হ'ব লাগে। ইয়াত k/6 = (−1)/(−2) = 1/2 ≠ 2/3। গতিকে k/6 = 1/2 সমীকৰণৰ পৰা k = 3 পোৱা যায়। সেয়েহে বিকল্প (a) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002923",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of x in x/4 + x/6 = x/2 + 3/4?",
+      "as": "x/4 + x/6 = x/2 + 3/4 সমীকৰণত x-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "7",
+        "−9",
+        "16"
+      ],
+      "as": [
+        "9",
+        "7",
+        "−9",
+        "16"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Multiply the entire equation by 12, the LCM of 4, 6, and 2: 3x + 2x = 6x + 9, which simplifies to 5x = 6x + 9. Subtracting 6x from both sides gives −x = 9, so x = −9, matching option (c).",
+      "as": "4, 6 আৰু 2-ৰ ল.সা.গু. 12-ৰে সমীকৰণটোৰ দুয়োফালে পূৰণ কৰিলে 3x + 2x = 6x + 9 অৰ্থাৎ 5x = 6x + 9 পোৱা যায়। পক্ষান্তৰ কৰিলে −x = 9 বা x = −9 পোৱা যায়। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002924",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of x in 2(x + 1)(x + 3) + 8 = (2x + 1)(x + 5)?",
+      "as": "2(x + 1)(x + 3) + 8 = (2x + 1)(x + 5) সমীকৰণত x-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "19",
+        "8",
+        "3"
+      ],
+      "as": [
+        "6",
+        "19",
+        "8",
+        "3"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Expand both sides: the left side is 2(x² + 4x + 3) + 8 = 2x² + 8x + 14, and the right side is 2x² + 11x + 5. Subtracting 2x² gives 8x + 14 = 11x + 5, so 3x = 9 and x = 3, which is option (d).",
+      "as": "দুয়োফাল বিস্তাৰ কৰিলে বাওঁফালে 2(x² + 4x + 3) + 8 = 2x² + 8x + 14 আৰু সোঁফালে 2x² + 11x + 5 পোৱা যায়। দুয়োফালৰ পৰা 2x² বাদ দিলে 8x + 14 = 11x + 5 হয়, যাৰ পৰা 3x = 9 অৰ্থাৎ x = 3 পোৱা যায়। গতিকে বিকল্প (d) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002925",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of x in x/3 + 1 = 7/15?",
+      "as": "x/3 + 1 = 7/15-ত x-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "−8/5",
+        "−5/4",
+        "8/3",
+        "3/8"
+      ],
+      "as": [
+        "−8/5",
+        "−5/4",
+        "8/3",
+        "3/8"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Subtract 1 from both sides of x/3 + 1 = 7/15: x/3 = 7/15 − 1 = 7/15 − 15/15 = −8/15. Multiply both sides by 3 to isolate x: x = 3 × (−8/15) = −8/5, matching option (a).",
+      "as": "x/3 + 1 = 7/15-ৰ দুয়োফালৰ পৰা 1 বিয়োগ কৰিলে x/3 = 7/15 − 1 = −8/15 পোৱা যায়। এতিয়া দুয়োফালে 3-ৰে পূৰণ কৰিলে x = 3 × (−8/15) = −8/5 পোৱা যায়। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002926",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of t in 8t + 4 = 3(t − 1) + 7?",
+      "as": "8t + 4 = 3(t − 1) + 7-ত t-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "−4",
+        "0",
+        "All"
+      ],
+      "as": [
+        "6",
+        "−4",
+        "0",
+        "সকলো"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Expand the right side of 8t + 4 = 3(t − 1) + 7 to get 8t + 4 = 3t − 3 + 7 = 3t + 4. Subtracting 3t + 4 from both sides yields 5t = 0, which gives t = 0, matching option (c).",
+      "as": "8t + 4 = 3(t − 1) + 7 সমীকৰণৰ সোঁফাল বিস্তাৰ কৰিলে 8t + 4 = 3t − 3 + 7 = 3t + 4 পোৱা যায়। পক্ষান্তৰ কৰিলে 8t − 3t = 4 − 4 অৰ্থাৎ 5t = 0 হয়, যাৰ পৰা t = 0 পোৱা যায়। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002927",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of x in x = (4/5)(x + 10)?",
+      "as": "x = (4/5)(x + 10)-ত x-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "9",
+        "38",
+        "40"
+      ],
+      "as": [
+        "4",
+        "9",
+        "38",
+        "40"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Multiply both sides of x = (4/5)(x + 10) by 5 to eliminate the fraction: 5x = 4(x + 10), which expands to 5x = 4x + 40. Subtracting 4x from both sides gives x = 40, matching option (d).",
+      "as": "ভগ্নাংশ আঁতৰাবলৈ x = (4/5)(x + 10)-ৰ দুয়োফালে 5-ৰে পূৰণ কৰিলে 5x = 4(x + 10) অৰ্থাৎ 5x = 4x + 40 পোৱা যায়। দুয়োফালৰ পৰা 4x বিয়োগ কৰিলে x = 40 পোৱা যায়। গতিকে বিকল্প (d) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002928",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of x in 2x/3 + 1 = 7x/15 + 3?",
+      "as": "2x/3 + 1 = 7x/15 + 3-ত x-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "8",
+        "11",
+        "12"
+      ],
+      "as": [
+        "10",
+        "8",
+        "11",
+        "12"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Multiply the entire equation by 15, the LCM of 3 and 15: 10x + 15 = 7x + 45. Subtracting 7x and 15 from both sides gives 3x = 30, and dividing by 3 yields x = 10, which is option (a).",
+      "as": "3 আৰু 15-ৰ ল.সা.গু. 15-ৰে সমীকৰণটোৰ দুয়োফালে পূৰণ কৰিলে 10x + 15 = 7x + 45 পোৱা যায়। পক্ষান্তৰ কৰিলে 10x − 7x = 45 − 15 অৰ্থাৎ 3x = 30 হয়, যাৰ পৰা x = 10 পোৱা যায়। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002929",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of x in (4/5)x + (5/4)x = 33 + (2/5)x?",
+      "as": "(4/5)x + (5/4)x = 33 + (2/5)x-ত x-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "13",
+        "20",
+        "33",
+        "23"
+      ],
+      "as": [
+        "13",
+        "20",
+        "33",
+        "23"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Bring all x-terms to the left side: (4/5 + 5/4 − 2/5)x = 33. Using the common denominator 20 gives ((16 + 25 − 8)/20)x = 33, so (33/20)x = 33. Dividing by 33 and multiplying by 20 gives x = 20, matching option (b).",
+      "as": "x থকা পদবোৰ বাওঁফালে আনিলে (4/5 + 5/4 − 2/5)x = 33 পোৱা যায়। হৰ 20 লৈ যোগ-বিয়োগ কৰিলে (33/20)x = 33 হয়। দুয়োফালে 33-ৰে ভাগ কৰি 20-ৰে পূৰণ কৰিলে x = 20 পোৱা যায়। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002930",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of y in 2y + 5/3 = 26/3 − y?",
+      "as": "2y + 5/3 = 26/3 − y-ত y-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "7/3",
+        "7",
+        "5",
+        "26"
+      ],
+      "as": [
+        "7/3",
+        "7",
+        "5",
+        "26"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Move y terms to the left and constants to the right: 2y + y = 26/3 − 5/3. This simplifies to 3y = 21/3 = 7. Dividing both sides by 3 gives y = 7/3, which corresponds to option (a).",
+      "as": "চলক y-বোৰ বাওঁফালে আৰু ধ্ৰুৱকবোৰ সোঁফালে নিলে 2y + y = 26/3 − 5/3 হয়। ইয়াক সৰল কৰিলে 3y = 21/3 = 7 পোৱা যায়। দুয়োফালে 3-ৰে ভাগ কৰিলে y = 7/3 পোৱা যায়, অৰ্থাৎ বিকল্প (a) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002931",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of x in 5x − 2(2x − 7) = 2(3x − 1) + 7/2?",
+      "as": "5x − 2(2x − 7) = 2(3x − 1) + 7/2-ত x-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "7/2",
+        "5",
+        "5/2",
+        "2/15"
+      ],
+      "as": [
+        "7/2",
+        "5",
+        "5/2",
+        "2/15"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Expand both sides: 5x − 4x + 14 = 6x − 2 + 7/2, which simplifies to x + 14 = 6x + 3/2. Rearranging gives 5x = 14 − 3/2 = 25/2. Dividing by 5 yields x = 5/2, matching option (c).",
+      "as": "দুয়োফালৰ বন্ধনী খুলিলে 5x − 4x + 14 = 6x − 2 + 7/2 অৰ্থাৎ x + 14 = 6x + 3/2 পোৱা যায়। পক্ষান্তৰ কৰিলে 5x = 14 − 3/2 = 25/2 হয়। দুয়োফালে 5-ৰে ভাগ কৰিলে x = 5/2 পোৱা যায়। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002932",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of x in x + 7 − 8x/3 = 17/6 − 5x/2?",
+      "as": "x + 7 − 8x/3 = 17/6 − 5x/2-ত x-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "17",
+        "−8",
+        "−17",
+        "−5"
+      ],
+      "as": [
+        "17",
+        "−8",
+        "−17",
+        "−5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Multiply the entire equation by 6, the LCM of 3, 6, and 2: 6x + 42 − 16x = 17 − 15x. This simplifies to −10x + 42 = 17 − 15x. Adding 15x and subtracting 42 gives 5x = −25, so x = −5, matching option (d).",
+      "as": "3, 6 আৰু 2-ৰ ল.সা.গু. 6-ৰে দুয়োফালে পূৰণ কৰিলে 6x + 42 − 16x = 17 − 15x পোৱা যায়। ইয়াক সৰল কৰিলে −10x + 42 = 17 − 15x হয়, যাৰ পৰা 5x = −25 অৰ্থাৎ x = −5 পোৱা যায়। গতিকে বিকল্প (d) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002933",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of t in (3t − 2)/4 − (2t + 3)/3 = 2/3 − t?",
+      "as": "(3t − 2)/4 − (2t + 3)/3 = 2/3 − t-ত t-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "2/3",
+        "4",
+        "−1"
+      ],
+      "as": [
+        "2",
+        "2/3",
+        "4",
+        "−1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Multiply both sides by 12: 3(3t − 2) − 4(2t + 3) = 8 − 12t. Expanding gives 9t − 6 − 8t − 12 = 8 − 12t, which simplifies to t − 18 = 8 − 12t. Adding 12t + 18 to both sides yields 13t = 26, so t = 2, matching option (a).",
+      "as": "দুয়োফালে 12-ৰে পূৰণ কৰিলে 3(3t − 2) − 4(2t + 3) = 8 − 12t পোৱা যায়। বন্ধনী খুলি সৰল কৰিলে t − 18 = 8 − 12t হয়। পক্ষান্তৰ কৰিলে 13t = 26 অৰ্থাৎ t = 2 পোৱা যায়। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002934",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of m in m − (m − 1)/2 = 1 − (m − 2)/3?",
+      "as": "m − (m − 1)/2 = 1 − (m − 2)/3-ত m-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "7/2",
+        "7/5",
+        "−5",
+        "−3"
+      ],
+      "as": [
+        "7/2",
+        "7/5",
+        "−5",
+        "−3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Multiply the entire equation by 6: 6m − 3(m − 1) = 6 − 2(m − 2). Expanding gives 6m − 3m + 3 = 6 − 2m + 4, which simplifies to 3m + 3 = 10 − 2m. Adding 2m − 3 gives 5m = 7, so m = 7/5, matching option (b).",
+      "as": "সমীকৰণটোৰ দুয়োফালে 6-ৰে পূৰণ কৰিলে 6m − 3(m − 1) = 6 − 2(m − 2) পোৱা যায়। বন্ধনী খুলিলে 3m + 3 = 10 − 2m হয়। পক্ষান্তৰ কৰিলে 5m = 7 অৰ্থাৎ m = 7/5 পোৱা যায়। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002935",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of x in (5x + 11)/(9x + 13) = 11/13?",
+      "as": "(5x + 11)/(9x + 13) = 11/13-ত x-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "13",
+        "11",
+        "0",
+        "5"
+      ],
+      "as": [
+        "13",
+        "11",
+        "0",
+        "5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Cross-multiply the given proportion: 13(5x + 11) = 11(9x + 13). Expanding both sides gives 65x + 143 = 99x + 143. Subtracting 65x and 143 from both sides gives 34x = 0, so x = 0, which is option (c).",
+      "as": "বজ্ৰগুণন কৰিলে 13(5x + 11) = 11(9x + 13) পোৱা যায়। দুয়োফাল বিস্তাৰ কৰিলে 65x + 143 = 99x + 143 হয়। পক্ষান্তৰ কৰিলে 34x = 0 অৰ্থাৎ x = 0 পোৱা যায়। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002936",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of n in n/2 − 3n/4 + 5n/6 = 21?",
+      "as": "n/2 − 3n/4 + 5n/6 = 21-ত n-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "36",
+        "3/4",
+        "63"
+      ],
+      "as": [
+        "5",
+        "36",
+        "3/4",
+        "63"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Take the LCM of 2, 4, and 6, which is 12: (6n − 9n + 10n)/12 = 21. This simplifies to 7n/12 = 21. Dividing both sides by 7 gives n/12 = 3, and multiplying by 12 yields n = 36, matching option (b).",
+      "as": "2, 4 আৰু 6-ৰ ল.সা.গু. 12 লৈ বাওঁফাল সৰল কৰিলে (6n − 9n + 10n)/12 = 21 অৰ্থাৎ 7n/12 = 21 পোৱা যায়। দুয়োফালে 7-ৰে ভাগ কৰি 12-ৰে পূৰণ কৰিলে n = 36 পোৱা যায়। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002937",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of x in (8x + 7)/7 = (2x + 1)/2?",
+      "as": "(8x + 7)/7 = (2x + 1)/2-ত x-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "−7/2",
+        "2",
+        "2/7"
+      ],
+      "as": [
+        "7",
+        "−7/2",
+        "2",
+        "2/7"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Cross-multiply the equation: 2(8x + 7) = 7(2x + 1). Expanding both sides gives 16x + 14 = 14x + 7. Subtracting 14x and 14 from both sides yields 2x = −7, so x = −7/2, which is option (b).",
+      "as": "বজ্ৰগুণন কৰিলে 2(8x + 7) = 7(2x + 1) পোৱা যায়। দুয়োফাল বিস্তাৰ কৰিলে 16x + 14 = 14x + 7 হয়। পক্ষান্তৰ কৰিলে 2x = −7 অৰ্থাৎ x = −7/2 পোৱা যায়। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002938",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 2x + 3y = 5 and x = −2, then y equals?",
+      "as": "যদি 2x + 3y = 5 আৰু x = −2 হয়, তেন্তে y-ৰ মান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "−3",
+        "−1/3",
+        "−2/3",
+        "3"
+      ],
+      "as": [
+        "−3",
+        "−1/3",
+        "−2/3",
+        "3"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Substitute x = −2 into 2x + 3y = 5: 2(−2) + 3y = 5, which gives −4 + 3y = 5. Adding 4 to both sides gives 3y = 9, and dividing by 3 yields y = 3, matching option (d).",
+      "as": "2x + 3y = 5 সমীকৰণত x = −2 বহুৱালে 2(−2) + 3y = 5 অৰ্থাৎ −4 + 3y = 5 পোৱা যায়। দুয়োফালে 4 যোগ কৰিলে 3y = 9 হয়, আৰু 3-ৰে ভাগ কৰিলে y = 3 পোৱা যায়। গতিকে বিকল্প (d) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002939",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the equation 4/x + 3/y = 5, if x = 1, then y equals?",
+      "as": "4/x + 3/y = 5 সমীকৰণত যদি x = 1 হয়, তেন্তে y-ৰ মান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "1/3",
+        "3",
+        "−3"
+      ],
+      "as": [
+        "1",
+        "1/3",
+        "3",
+        "−3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Substitute x = 1 into 4/x + 3/y = 5: 4/1 + 3/y = 5, which gives 4 + 3/y = 5. Subtracting 4 from both sides gives 3/y = 1, so y = 3, matching option (c).",
+      "as": "4/x + 3/y = 5 সমীকৰণত x = 1 বহুৱালে 4/1 + 3/y = 5 অৰ্থাৎ 4 + 3/y = 5 পোৱা যায়। দুয়োফালৰ পৰা 4 বিয়োগ কৰিলে 3/y = 1 হয়, যাৰ পৰা y = 3 পোৱা যায়। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002940",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If twice the son's age is added to the father's age (in years), the sum is 70; and if twice the father's age is added to the son's age, the sum is 95. What are the ages of the father and the son?",
+      "as": "যদি পিতৃৰ বয়সত (বছৰত) পুত্ৰৰ বয়সৰ দুগুণ যোগ কৰা হয় তেন্তে যোগফল 70 হয়, আৰু যদি পুত্ৰৰ বয়সত পিতৃৰ বয়সৰ দুগুণ যোগ কৰা হয় তেন্তে যোগফল 95 হয়। পিতৃ আৰু পুত্ৰৰ বয়স কিমান?"
+    },
+    "options": {
+      "en": [
+        "40, 25",
+        "40, 5",
+        "40, 15",
+        "40, 35"
+      ],
+      "as": [
+        "40, 25",
+        "40, 5",
+        "40, 15",
+        "40, 35"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the father's age be x and the son's age be y. Then x + 2y = 70 and 2x + y = 95. Multiply the first equation by 2 to get 2x + 4y = 140, and subtract 2x + y = 95 to obtain 3y = 45, so y = 15. Substituting y = 15 gives x = 40, matching option (c).",
+      "as": "ধৰা হ'ল পিতৃৰ বয়স x আৰু পুত্ৰৰ বয়স y। প্ৰশ্নমতে x + 2y = 70 আৰু 2x + y = 95। প্ৰথম সমীকৰণটোক 2-ৰে পূৰণ কৰি (2x + 4y = 140) তাৰ পৰা দ্বিতীয় সমীকৰণ বিয়োগ কৰিলে 3y = 45 অৰ্থাৎ y = 15 পোৱা যায়। সেয়েহে x = 40, অৰ্থাৎ বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002941",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Seven times a two-digit number is equal to four times the number obtained by reversing its digits, and the sum of the digits is 3. What is the number?",
+      "as": "দুটা অংকযুক্ত এটা সংখ্যাৰ 7 গুণ অংক দুটা ওলোটা কৰি পোৱা সংখ্যাটোৰ চাৰি গুণৰ সমান আৰু অংক দুটাৰ যোগফল 3। সংখ্যাটো কিমান?"
+    },
+    "options": {
+      "en": [
+        "21",
+        "12",
+        "30",
+        "27"
+      ],
+      "as": [
+        "21",
+        "12",
+        "30",
+        "27"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the tens digit be x and the units digit be y, so the number is 10x + y and the reversed number is 10y + x. Given 7(10x + y) = 4(10y + x), we get 66x = 33y, or y = 2x. Since x + y = 3, we have x = 1 and y = 2, making the number 12, which is option (b).",
+      "as": "ধৰা হ'ল দহকৰ অংক x আৰু এককৰ অংক y, গতিকে সংখ্যাটো 10x + y। প্ৰশ্নমতে 7(10x + y) = 4(10y + x), যাৰ পৰা 66x = 33y অৰ্থাৎ y = 2x পোৱা যায়। যিহেতু x + y = 3, সেয়েহে x = 1 আৰু y = 2 হয়, অৰ্থাৎ সংখ্যাটো 12। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002942",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 2 is subtracted from the numerator and 3 is added to the denominator of a fraction, it becomes 1/4; and if 6 is added to the numerator and the denominator is multiplied by 3, it becomes 2/3. What is the fraction?",
+      "as": "যদি কোনো ভগ্নাংশৰ লবৰ পৰা 2 বিয়োগ আৰু হৰত 3 যোগ কৰা হয়, তেন্তে ই 1/4 হয়; আৰু যদি লবত 6 যোগ কৰা হয় ও হৰক 3-ৰে পূৰণ কৰা হয়, তেন্তে ই 2/3 হয়। ভগ্নাংশটো কিমান?"
+    },
+    "options": {
+      "en": [
+        "8/9",
+        "4/5",
+        "3/7",
+        "8/13"
+      ],
+      "as": [
+        "8/9",
+        "4/5",
+        "3/7",
+        "8/13"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the fraction be x/y. From (x − 2)/(y + 3) = 1/4, we get 4x − y = 11. From (x + 6)/(3y) = 2/3, we get 3x − 6y = −18, or x − 2y = −6. Solving these two equations gives x = 4 and y = 5, so the fraction is 4/5, matching option (b).",
+      "as": "ধৰা হ'ল ভগ্নাংশটো x/y। প্ৰশ্নমতে (x − 2)/(y + 3) = 1/4-ৰ পৰা 4x − y = 11 আৰু (x + 6)/(3y) = 2/3-ৰ পৰা 3x − 6y = −18 পোৱা যায়। সমীকৰণ দুটা সমাধান কৰিলে x = 4 আৰু y = 5 পোৱা যায়। গতিকে ভগ্নাংশটো 4/5, অৰ্থাৎ বিকল্প (b) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002943",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ram's age is 2x years and Mohan's age is 3y years. What will be the sum of their ages after 5 years?",
+      "as": "ৰামৰ বয়স 2x বছৰ আৰু মোহনৰ বয়স 3y বছৰ; 5 বছৰ পাছত তেওঁলোকৰ বয়সৰ যোগফল কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2x + 3y + 5",
+        "2x + 3y + 20",
+        "2x + 3y + 10",
+        "2x + 3y"
+      ],
+      "as": [
+        "2x + 3y + 5",
+        "2x + 3y + 20",
+        "2x + 3y + 10",
+        "2x + 3y"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "After 5 years, Ram's age will be (2x + 5) years and Mohan's age will be (3y + 5) years. Adding their future ages gives (2x + 5) + (3y + 5) = 2x + 3y + 10 years, which corresponds to option (c).",
+      "as": "5 বছৰ পাছত ৰামৰ বয়স (2x + 5) বছৰ আৰু মোহনৰ বয়স (3y + 5) বছৰ হ'ব। দুয়োটা বয়স যোগ কৰিলে (2x + 5) + (3y + 5) = 2x + 3y + 10 বছৰ পোৱা যায়। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002944",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the system 2x + y = 4 and x + 2y = 5, the value of x will be?",
+      "as": "2x + y = 4 আৰু x + 2y = 5 সমীকৰণত x-ৰ মান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "as": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Multiply the first equation 2x + y = 4 by 2 to get 4x + 2y = 8. Subtracting the second equation x + 2y = 5 from 4x + 2y = 8 eliminates y and gives 3x = 3, so x = 1, matching option (a).",
+      "as": "প্ৰথম সমীকৰণ 2x + y = 4-ক 2-ৰে পূৰণ কৰিলে 4x + 2y = 8 পোৱা যায়। ইয়াৰ পৰা দ্বিতীয় সমীকৰণ x + 2y = 5 বিয়োগ কৰিলে y অপসাৰিত হৈ 3x = 3 পোৱা যায়, যাৰ পৰা x = 1 হয়। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002945",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x = 2, then in the equation x + (y + 2)/5 = 8, y equals?",
+      "as": "যদি x = 2 হয়, তেন্তে x + (y + 2)/5 = 8 সমীকৰণত y-ৰ মান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "36",
+        "40",
+        "28",
+        "26"
+      ],
+      "as": [
+        "36",
+        "40",
+        "28",
+        "26"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Substitute x = 2 into x + (y + 2)/5 = 8: 2 + (y + 2)/5 = 8. Subtracting 2 from both sides gives (y + 2)/5 = 6. Multiplying by 5 yields y + 2 = 30, so y = 28, matching option (c).",
+      "as": "x + (y + 2)/5 = 8 সমীকৰণত x = 2 বহুৱালে 2 + (y + 2)/5 = 8 পোৱা যায়। দুয়োফালৰ পৰা 2 বিয়োগ কৰিলে (y + 2)/5 = 6 হয়। ইয়াৰ পৰা y + 2 = 30 অৰ্থাৎ y = 28 পোৱা যায়। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002946",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a two-digit number, the units digit is x and the tens digit is y, then the number is?",
+      "as": "দুটা অংকৰ সংখ্যা এটাত এককৰ অংক x আৰু দহকৰ অংক y হ'লে, সংখ্যাটো হ'ব?"
+    },
+    "options": {
+      "en": [
+        "10x + y",
+        "10x + 2y",
+        "10y − x",
+        "x + 10y"
+      ],
+      "as": [
+        "10x + y",
+        "10x + 2y",
+        "10y − x",
+        "x + 10y"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In a two-digit number, the tens digit has a place value of 10 times its face value and the units digit has a place value of 1 times its face value. Thus, with tens digit y and units digit x, the number is 10y + x = x + 10y, matching option (d).",
+      "as": "দুটা অংকৰ সংখ্যাত দহকৰ অংকৰ স্থানীয় মান 10 গুণ আৰু এককৰ অংকৰ স্থানীয় মান 1 গুণ হয়। যিহেতু দহকৰ অংক y আৰু এককৰ অংক x, গতিকে সংখ্যাটো হ'ব 10y + x বা x + 10y, অৰ্থাৎ বিকল্প (d) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002947",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The solutions of 4x + 3y = 25 and 5x − 2y = 14 are?",
+      "as": "4x + 3y = 25 আৰু 5x − 2y = 14 সমীকৰণ দুটাৰ সমাধান হ'ল?"
+    },
+    "options": {
+      "en": [
+        "x = 3, y = 4",
+        "x = −3, y = 4",
+        "x = 4, y = 3",
+        "x = 3, y = −4"
+      ],
+      "as": [
+        "x = 3, y = 4",
+        "x = −3, y = 4",
+        "x = 4, y = 3",
+        "x = 3, y = −4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Multiply 4x + 3y = 25 by 5 (20x + 15y = 125) and 5x − 2y = 14 by 4 (20x − 8y = 56). Subtracting gives 23y = 69, so y = 3. Substituting y = 3 into 4x + 3(3) = 25 gives 4x = 16, so x = 4, matching option (c).",
+      "as": "প্ৰথম সমীকৰণক 5-ৰে (20x + 15y = 125) আৰু দ্বিতীয়টোক 4-ৰে (20x − 8y = 56) পূৰণ কৰি বিয়োগ কৰিলে 23y = 69 অৰ্থাৎ y = 3 পোৱা যায়। এতিয়া 4x + 3(3) = 25-ৰ পৰা 4x = 16 অৰ্থাৎ x = 4 পোৱা যায়। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002948",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The numerator of a fraction is 4 less than its denominator. If 2 is subtracted from the numerator and 1 is added to the denominator, the denominator becomes 8 times the numerator. The fraction will be?",
+      "as": "কোনো ভগ্নাংশৰ লব হৰতকৈ 4 কম। যদি লবৰ পৰা 2 বিয়োগ আৰু হৰত 1 যোগ কৰা হয়, তেন্তে হৰ লবৰ 8 গুণ হয়। ভগ্নাংশটো হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/7",
+        "2/7",
+        "3/7",
+        "−4/7"
+      ],
+      "as": [
+        "1/7",
+        "2/7",
+        "3/7",
+        "−4/7"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the denominator be x, so the numerator is x − 4. According to the condition, x + 1 = 8(x − 4 − 2) = 8(x − 6) = 8x − 48. Solving gives 7x = 49, so x = 7. Thus, the numerator is 7 − 4 = 3 and the fraction is 3/7, matching option (c).",
+      "as": "ধৰা হ'ল হৰ x, গতিকে লব হ'ব x − 4। প্ৰশ্নমতে x + 1 = 8(x − 4 − 2) = 8(x − 6) = 8x − 48। ইয়াক সমাধান কৰিলে 7x = 49 অৰ্থাৎ x = 7 পোৱা যায়। সেয়েহে লব 7 − 4 = 3 আৰু ভগ্নাংশটো 3/7 হ'ব, অৰ্থাৎ বিকল্প (c)।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002949",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the system x − 2y = 2 and x − 3y + 3 = 0, the value of y is?",
+      "as": "x − 2y = 2 আৰু x − 3y + 3 = 0-ত y-ৰ মান হ'ল?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "4",
+        "3",
+        "12"
+      ],
+      "as": [
+        "5",
+        "4",
+        "3",
+        "12"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rewrite the second equation as x − 3y = −3. Subtracting x − 3y = −3 from the first equation x − 2y = 2 eliminates x: (−2y) − (−3y) = 2 − (−3), which gives y = 5, matching option (a).",
+      "as": "দ্বিতীয় সমীকৰণটোক x − 3y = −3 হিচাপে লিখি প্ৰথম সমীকৰণ x − 2y = 2-ৰ পৰা বিয়োগ কৰিলে x অপসাৰিত হয়: (−2y) − (−3y) = 2 − (−3), যাৰ পৰা পোনপটীয়াকৈ y = 5 পোৱা যায়। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002950",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For what value of p do the equations 2x + 3y = 5 and 4x + py = 10 have infinitely many solutions?",
+      "as": "p-ৰ কি মানৰ বাবে 2x + 3y = 5 আৰু 4x + py = 10-ৰ অসীম সমাধান থাকিব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "3",
+        "6",
+        "0"
+      ],
+      "as": [
+        "1",
+        "3",
+        "6",
+        "0"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A linear system has infinitely many solutions when all three coefficient ratios are equal: a₁/a₂ = b₁/b₂ = c₁/c₂. Here, 2/4 = 3/p = 5/10, which simplifies to 1/2 = 3/p. Cross-multiplying gives p = 6, matching option (c).",
+      "as": "ৰৈখিক সমীকৰণ যোৰ এটাৰ অসীম সমাধান থাকিবলৈ হ'লে a₁/a₂ = b₁/b₂ = c₁/c₂ হ'ব লাগে। ইয়াত 2/4 = 3/p = 5/10 অৰ্থাৎ 1/2 = 3/p পোৱা যায়। বজ্ৰগুণন কৰিলে p = 6 পোৱা যায়। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002951",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference between two numbers is 26 and one number is three times the other. The larger number will be?",
+      "as": "দুটা সংখ্যাৰ পাৰ্থক্য 26 আৰু এটা সংখ্যা আনটোৰ তিনিগুণ। ডাঙৰ সংখ্যাটো হ'ব?"
+    },
+    "options": {
+      "en": [
+        "13",
+        "26",
+        "39",
+        "52"
+      ],
+      "as": [
+        "13",
+        "26",
+        "39",
+        "52"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the smaller number be x; then the larger number is 3x. Since their difference is 26, we have 3x − x = 26, so 2x = 26 and x = 13. Therefore, the larger number is 3 × 13 = 39, which is option (c).",
+      "as": "ধৰা হ'ল সৰু সংখ্যাটো x; তেন্তে ডাঙৰ সংখ্যাটো 3x হ'ব। প্ৰশ্নমতে 3x − x = 26 অৰ্থাৎ 2x = 26, যাৰ পৰা x = 13 পোৱা যায়। গতিকে ডাঙৰ সংখ্যাটো 3 × 13 = 39 হ'ব, অৰ্থাৎ বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002952",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A's age is 10 times B's age. If A is 54 years older than B, what is A's age?",
+      "as": "A-ৰ বয়স B-তকৈ 10 গুণ। যদি A, B-তকৈ 54 বছৰ ডাঙৰ হয়, তেন্তে A-ৰ বয়স কিমান?"
+    },
+    "options": {
+      "en": [
+        "6 years",
+        "60 years",
+        "10 years",
+        "16 years"
+      ],
+      "as": [
+        "6 বছৰ",
+        "60 বছৰ",
+        "10 বছৰ",
+        "16 বছৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let B's age be B; then A's age is 10B. Since A is 54 years older than B, we write 10B − B = 54, which gives 9B = 54 and B = 6 years. Therefore, A's age is 10 × 6 = 60 years, matching option (b).",
+      "as": "ধৰা হ'ল B-ৰ বয়স x বছৰ, তেন্তে A-ৰ বয়স 10x হ'ব। প্ৰশ্নমতে 10x − x = 54 অৰ্থাৎ 9x = 54, যাৰ পৰা x = 6 বছৰ পোৱা যায়। গতিকে A-ৰ বয়স 10 × 6 = 60 বছৰ হ'ব, অৰ্থাৎ বিকল্প (b)।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002953",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The organizer of an essay competition announced that every winner will be given a prize of ₹100 and every participant other than the winners will be given ₹25. If a total of ₹3000 was given to 63 people, what is the number of winners?",
+      "as": "এটা ৰচনা প্ৰতিযোগিতাৰ আয়োজকে ঘোষণা কৰিলে যে প্ৰতিজন বিজয়ীক 100 টকাৰ পুৰস্কাৰ আৰু বিজয়ীৰ বাহিৰে প্ৰতিজন অংশগ্ৰহণকাৰীক 25 টকা দিয়া হ'ব। যদি মুঠ 63 জন ব্যক্তিক 3000 টকা দিয়া হয়, তেন্তে বিজয়ীৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "15",
+        "17",
+        "18",
+        "19"
+      ],
+      "as": [
+        "15",
+        "17",
+        "18",
+        "19"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the number of winners be x and non-winners be y. Then x + y = 63 and 100x + 25y = 3000. Dividing the second equation by 25 gives 4x + y = 120. Subtracting x + y = 63 gives 3x = 57, so x = 19, matching option (d).",
+      "as": "ধৰা হ'ল বিজয়ীৰ সংখ্যা x আৰু বাকী অংশগ্ৰহণকাৰী y। তেন্তে x + y = 63 আৰু 100x + 25y = 3000 (বা 4x + y = 120)। দ্বিতীয় সমীকৰণৰ পৰা প্ৰথমটো বিয়োগ কৰিলে 3x = 57 অৰ্থাৎ x = 19 পোৱা যায়। গতিকে বিকল্প (d) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002954",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Divide ₹840 among Sanjay, Dharmendra, and Vijay such that Sanjay gets twice as much as Dharmendra and Dharmendra gets twice as much as Vijay. How much money did Sanjay get?",
+      "as": "840 টকা সঞ্জয়, ধৰ্মেন্দ্ৰ আৰু বিজয়ৰ মাজত এনেদৰে ভগাই দিয়া যাতে সঞ্জয়ে ধৰ্মেন্দ্ৰৰ দুগুণ আৰু ধৰ্মেন্দ্ৰই বিজয়ৰ দুগুণ ধন পায়। তেন্তে সঞ্জয়ে কিমান ধন পালে?"
+    },
+    "options": {
+      "en": [
+        "500",
+        "480",
+        "390",
+        "450"
+      ],
+      "as": [
+        "500",
+        "480",
+        "390",
+        "450"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let Vijay receive ₹x. Then Dharmendra receives ₹2x and Sanjay receives ₹4x. Their total share is x + 2x + 4x = 7x = 840, which gives x = 120. Therefore, Sanjay's share is 4 × 120 = ₹480, matching option (b).",
+      "as": "ধৰা হ'ল বিজয়ে x টকা পালে, তেন্তে ধৰ্মেন্দ্ৰই 2x আৰু সঞ্জয়ে 4x টকা পাব। তিনিওজনৰ মুঠ ধন x + 2x + 4x = 7x = 840, যাৰ পৰা x = 120 পোৱা যায়। গতিকে সঞ্জয়ৰ ধন 4 × 120 = 480 টকা, অৰ্থাৎ বিকল্প (b)।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002955",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Rakesh's age is three times Narendra's age. After 13 years, Rakesh's age will be twice Narendra's age. What will be Rakesh's present age?",
+      "as": "ৰাকেশৰ বয়স নৰেন্দ্ৰৰ বয়সৰ তিনিগুণ। 13 বছৰ পাছত ৰাকেশৰ বয়স নৰেন্দ্ৰৰ বয়সৰ দুগুণ হ'ব। ৰাকেশৰ বৰ্তমান বয়স কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "26 years",
+        "19 years",
+        "39 years",
+        "13 years"
+      ],
+      "as": [
+        "26 বছৰ",
+        "19 বছৰ",
+        "39 বছৰ",
+        "13 বছৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let Narendra's present age be x years; then Rakesh's present age is 3x years. After 13 years, 3x + 13 = 2(x + 13), which gives 3x + 13 = 2x + 26, so x = 13. Hence, Rakesh's present age is 3 × 13 = 39 years, matching option (c).",
+      "as": "ধৰা হ'ল নৰেন্দ্ৰৰ বৰ্তমান বয়স x বছৰ, গতিকে ৰাকেশৰ বয়স 3x বছৰ। 13 বছৰ পাছত 3x + 13 = 2(x + 13) অৰ্থাৎ 3x + 13 = 2x + 26, যাৰ পৰা x = 13 পোৱা যায়। গতিকে ৰাকেশৰ বয়স 3 × 13 = 39 বছৰ, অৰ্থাৎ বিকল্প (c)।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002956",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Raju's age is 6 years less than Ashok's age. If after 8 years Ashok's age becomes 48 years, what is Raju's present age?",
+      "as": "ৰাজুৰ বয়স অশোকৰ বয়সতকৈ 6 বছৰ কম। যদি 8 বছৰ পাছত অশোকৰ বয়স 48 বছৰ হয়, তেন্তে ৰাজুৰ বৰ্তমান বয়স কিমান?"
+    },
+    "options": {
+      "en": [
+        "14",
+        "40",
+        "63",
+        "34"
+      ],
+      "as": [
+        "14",
+        "40",
+        "63",
+        "34"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since Ashok will be 48 years old after 8 years, Ashok's present age is 48 − 8 = 40 years. Raju is 6 years younger than Ashok, so Raju's present age is 40 − 6 = 34 years, matching option (d).",
+      "as": "যিহেতু 8 বছৰ পাছত অশোকৰ বয়স 48 বছৰ হ'ব, গতিকে অশোকৰ বৰ্তমান বয়স = 48 − 8 = 40 বছৰ। ৰাজু অশোকতকৈ 6 বছৰ সৰু হোৱা বাবে ৰাজুৰ বৰ্তমান বয়স = 40 − 6 = 34 বছৰ হ'ব। গতিকে বিকল্প (d) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002957",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Vijay thought of a number, subtracted 5/2 from it, and multiplied the resulting number by 8. The result Vijay obtained was 3 times the original number. What is the original number?",
+      "as": "বিজয়ে এটা সংখ্যা ভাবি তাৰ পৰা 5/2 বিয়োগ কৰিলে আৰু পোৱা ফলটোক 8-ৰে পূৰণ কৰিলে। বিজয়ে পোৱা ফলটো মূল সংখ্যাটোৰ 3 গুণ হ'ল। মূল সংখ্যাটো কিমান?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "8",
+        "4",
+        "6"
+      ],
+      "as": [
+        "10",
+        "8",
+        "4",
+        "6"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the original number be x. According to the problem, 8(x − 5/2) = 3x. Expanding the left side gives 8x − 20 = 3x. Subtracting 3x and adding 20 gives 5x = 20, so x = 4, which corresponds to option (c).",
+      "as": "ধৰা হ'ল মূল সংখ্যাটো x। প্ৰশ্নমতে 8(x − 5/2) = 3x। বন্ধনী খুলিলে 8x − 20 = 3x পোৱা যায়। পক্ষান্তৰ কৰিলে 5x = 20 অৰ্থাৎ x = 4 পোৱা যায়। গতিকে মূল সংখ্যাটো 4, অৰ্থাৎ বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002958",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Half of the students in a class like playing football, and 3/4 of the remaining like playing cricket. The remaining 9 students like playing badminton. How many total students are in the class?",
+      "as": "এটা শ্ৰেণীৰ আধা সংখ্যক ছাত্ৰ-ছাত্ৰীয়ে ফুটবল খেলিবলৈ ভাল পায় আৰু বাকী থকাৰ 3/4 অংশই ক্ৰিকেট খেলিবলৈ ভাল পায়। বাকী 9 জন ছাত্ৰ-ছাত্ৰীয়ে বেডমিণ্টন খেলিবলৈ ভাল পায়। শ্ৰেণীটোত মুঠ কিমানজন ছাত্ৰ-ছাত্ৰী আছে?"
+    },
+    "options": {
+      "en": [
+        "96",
+        "80",
+        "64",
+        "72"
+      ],
+      "as": [
+        "96",
+        "80",
+        "64",
+        "72"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the total number of students be x. Football players = x/2, leaving x/2 students. Cricket players = (3/4)(x/2) = 3x/8. The remaining badminton players are x − x/2 − 3x/8 = x/8. Since x/8 = 9, total students x = 72, matching option (d).",
+      "as": "ধৰা হ'ল মুঠ ছাত্ৰ-ছাত্ৰী x। ফুটবল খেলা = x/2, ক্ৰিকেট খেলা = (3/4)(x/2) = 3x/8। বাকী থকা বেডমিণ্টন খেলা ছাত্ৰ-ছাত্ৰী = x − x/2 − 3x/8 = x/8। প্ৰশ্নমতে x/8 = 9, গতিকে x = 72, অৰ্থাৎ বিকল্প (d) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002959",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For what value of K do the equations x − Ky = 2 and 3x + 2y = 5 have a unique solution?",
+      "as": "K-ৰ কোনটো মানৰ বাবে x − Ky = 2 আৰু 3x + 2y = 5 সমীকৰণ দুটাৰ এটা অদ্বিতীয় সমাধান থাকিব?"
+    },
+    "options": {
+      "en": [
+        "K ≠ 2/3",
+        "K ≠ −2/3",
+        "K = 2/3",
+        "K = −2/3"
+      ],
+      "as": [
+        "K ≠ 2/3",
+        "K ≠ −2/3",
+        "K = 2/3",
+        "K = −2/3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For a pair of linear equations to have a unique solution, their coefficient ratios must satisfy a₁/a₂ ≠ b₁/b₂. Substituting the coefficients here gives 1/3 ≠ −K/2. Cross-multiplying gives 2 ≠ −3K, so K ≠ −2/3, matching option (b).",
+      "as": "ৰৈখিক সমীকৰণ দুটাৰ এটা অদ্বিতীয় সমাধান থাকিবলৈ হ'লে সহগৰ অনুপাত a₁/a₂ ≠ b₁/b₂ হ'ব লাগে। ইয়াত মান বহুৱালে 1/3 ≠ −K/2 হয়, যাৰ পৰা বজ্ৰগুণন কৰিলে −3K ≠ 2 অৰ্থাৎ K ≠ −2/3 পোৱা যায়। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002960",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 3^(2x+1) − 3^x = 3^(x+3) − 3^2, then the values of x are?",
+      "as": "যদি 3^(2x+1) − 3^x = 3^(x+3) − 3^2 হয়, তেন্তে x-ৰ মানসমূহ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0, 1",
+        "1, −2",
+        "−1, −2",
+        "2, −1"
+      ],
+      "as": [
+        "0, 1",
+        "1, −2",
+        "−1, −2",
+        "2, −1"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let y = 3^x. The equation becomes 3y² − y = 27y − 9, or 3y² − 28y + 9 = 0. Factoring gives (3y − 1)(y − 9) = 0, so y = 1/3 or y = 9. Thus, 3^x = 3^(−1) gives x = −1 and 3^x = 3^2 gives x = 2, matching option (d).",
+      "as": "ধৰা হ'ল 3^x = y। তেতিয়া সমীকৰণটো 3y² − y = 27y − 9 অৰ্থাৎ 3y² − 28y + 9 = 0 হয়। উৎপাদক কৰিলে (3y − 1)(y − 9) = 0 অৰ্থাৎ y = 1/3 বা y = 9 পোৱা যায়। সেয়েহে 3^x = 3^(−1) ⇒ x = −1 আৰু 3^x = 3^2 ⇒ x = 2, অৰ্থাৎ বিকল্প (d) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002961",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (3x − 2)/3 + (2x + 3)/2 = x + 7/6, then the value of (5x − 2)/4 is?",
+      "as": "যদি (3x − 2)/3 + (2x + 3)/2 = x + 7/6 হয়, তেন্তে (5x − 2)/4-ৰ মান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "−1/3",
+        "1/4",
+        "−1/12",
+        "1/12"
+      ],
+      "as": [
+        "−1/3",
+        "1/4",
+        "−1/12",
+        "1/12"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Multiply the equation by 6: 2(3x − 2) + 3(2x + 3) = 6x + 7, which gives 12x + 5 = 6x + 7, so 6x = 2 and x = 1/3. Now substitute x = 1/3 into (5x − 2)/4: (5/3 − 2)/4 = (−1/3)/4 = −1/12, matching option (c).",
+      "as": "সমীকৰণটোক 6-ৰে পূৰণ কৰিলে 2(3x − 2) + 3(2x + 3) = 6x + 7 অৰ্থাৎ 12x + 5 = 6x + 7 পোৱা যায়, যাৰ পৰা 6x = 2 ⇒ x = 1/3। এতিয়া (5(1/3) − 2)/4 = (−1/3)/4 = −1/12 পোৱা যায়। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002962",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a three-digit number, the hundreds digit is 7 more than the units digit. The number obtained by reversing the digits is subtracted from the original three-digit number. What is the units digit of the resulting number?",
+      "as": "তিনিটা অংকযুক্ত এটা সংখ্যাত শতকৰ অংকটো এককৰ অংকতকৈ 7 বেছি। এই সংখ্যাটোৰ অংকবোৰ ওলোটা কৰি পোৱা সংখ্যাটো মূল তিনিটা অংকযুক্ত সংখ্যাটোৰ পৰা বিয়োগ কৰা হ'ল। এইদৰে পোৱা সংখ্যাটোৰ এককৰ অংকটো কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "as": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the units digit be x, tens digit be y, and hundreds digit be x + 7. The original number is 100(x + 7) + 10y + x, and the reversed number is 100x + 10y + (x + 7). Their difference is 99(x + 7) − 99x = 693, whose units digit is 3, matching option (c).",
+      "as": "ধৰা হ'ল এককৰ অংক x, দহকৰ অংক y আৰু শতকৰ অংক x + 7। তেন্তে মূল সংখ্যাটো 100(x + 7) + 10y + x আৰু ওলোটা সংখ্যাটো 100x + 10y + (x + 7)। দুয়োটাৰ পাৰ্থক্য = 693, যাৰ এককৰ অংক 3। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002963",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Rani, who is currently y years old, is x years older than Hamid. Fifteen years ago, Hamid's age was 1/4 of Rani's age. Which of the following is true?",
+      "as": "ৰাণী, যাৰ বৰ্তমান বয়স y বছৰ, হামিদতকৈ x বছৰ ডাঙৰ। পোন্ধৰ বছৰ আগতে হামিদৰ বয়স ৰাণীৰ বয়সৰ 1/4 অংশ আছিল। তলৰ কোনটো সত্য?"
+    },
+    "options": {
+      "en": [
+        "2y − x = 15",
+        "y/x − 15 = 1/4",
+        "3x − 4y = 45",
+        "3y − 4x = 45"
+      ],
+      "as": [
+        "2y − x = 15",
+        "y/x − 15 = 1/4",
+        "3x − 4y = 45",
+        "3y − 4x = 45"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Rani's current age is y, so Hamid's current age is y − x. Fifteen years ago, Hamid's age was y − x − 15 and Rani's age was y − 15. Given y − x − 15 = (1/4)(y − 15), multiplying by 4 gives 4y − 4x − 60 = y − 15, so 3y − 4x = 45, matching option (d).",
+      "as": "ৰাণীৰ বয়স y হ'লে হামিদৰ বয়স y − x। 15 বছৰ আগতে y − x − 15 = (1/4)(y − 15) আছিল। দুয়োফালে 4-ৰে পূৰণ কৰিলে 4y − 4x − 60 = y − 15 অৰ্থাৎ 3y − 4x = 45 পোৱা যায়। গতিকে বিকল্প (d) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002964",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A number n is doubled and y is added to it. Then this result is divided by 2, and the original number n is subtracted from it. The final result is?",
+      "as": "সংখ্যা n-ক দুগুণ কৰি তাত y যোগ কৰা হয়। এই ফলাফলটোক 2-ৰে ভাগ কৰি তাৰ পৰা মূল সংখ্যা n বিয়োগ কৰা হয়। অন্তিম ফলাফলটো হ'ব?"
+    },
+    "options": {
+      "en": [
+        "y",
+        "y/2",
+        "n + y",
+        "(n + y)/2"
+      ],
+      "as": [
+        "y",
+        "y/2",
+        "n + y",
+        "(n + y)/2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Doubling n and adding y gives 2n + y. Dividing this result by 2 gives (2n + y)/2 = n + y/2. Finally, subtracting the original number n yields (n + y/2) − n = y/2, which corresponds to option (b).",
+      "as": "n-ক দুগুণ কৰি y যোগ কৰিলে 2n + y হয়। ইয়াক 2-ৰে ভাগ কৰিলে (2n + y)/2 = n + y/2 পোৱা যায়। অৱশেষত ইয়াৰ পৰা মূল সংখ্যা n বিয়োগ কৰিলে (n + y/2) − n = y/2 পোৱা যায়। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002965",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The sum of two positive numbers is 63. If one of them, x, is twice the other number, then the equation is?",
+      "as": "দুটা ধনাত্মক সংখ্যাৰ যোগফল 63। যদি তাৰে এটা সংখ্যা x আনটো সংখ্যাৰ দুগুণ হয়, তেন্তে সমীকৰণটো হ'ব?"
+    },
+    "options": {
+      "en": [
+        "(x − 63)/x = 2",
+        "x/(63 − x) = 2",
+        "x/(x − 63) = 2",
+        "(63 − x)/x = 2"
+      ],
+      "as": [
+        "(x − 63)/x = 2",
+        "x/(63 − x) = 2",
+        "x/(x − 63) = 2",
+        "(63 − x)/x = 2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since the sum of the two positive numbers is 63 and one number is x, the other number must be 63 − x. Given that x is twice the other number, we have x = 2(63 − x), which rearranges to x/(63 − x) = 2, matching option (b).",
+      "as": "যিহেতু দুটা ধনাত্মক সংখ্যাৰ যোগফল 63 আৰু এটা সংখ্যা x, গতিকে আনটো সংখ্যা হ'ব 63 − x। প্ৰশ্নমতে x = 2(63 − x), যাৰ পৰা x/(63 − x) = 2 সমীকৰণটো পোৱা যায়। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002966",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 1/x + 1/y = u and xy = 1/v, then the value of 1/x² + 1/y² is?",
+      "as": "যদি 1/x + 1/y = u আৰু xy = 1/v হয়, তেন্তে 1/x² + 1/y²-ৰ মান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/u² − 2/v",
+        "u² − 2/v",
+        "u² − 2v",
+        "1/u² − 2v"
+      ],
+      "as": [
+        "1/u² − 2/v",
+        "u² − 2/v",
+        "u² − 2v",
+        "1/u² − 2v"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Square both sides of 1/x + 1/y = u to get 1/x² + 1/y² + 2/(xy) = u². Since xy = 1/v, we have 1/(xy) = v, so 2/(xy) = 2v. Substituting this gives 1/x² + 1/y² = u² − 2v, matching option (c).",
+      "as": "1/x + 1/y = u-ৰ দুয়োফালে বৰ্গ কৰিলে 1/x² + 1/y² + 2/(xy) = u² পোৱা যায়। যিহেতু xy = 1/v, সেয়েহে 2/(xy) = 2v হ'ব। গতিকে 1/x² + 1/y² = u² − 2v পোৱা যায়, অৰ্থাৎ বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002967",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When a number is multiplied by 3 and 15 is subtracted from it, the result obtained is 120. What is the number?",
+      "as": "যেতিয়া কোনো সংখ্যাক 3-ৰে পূৰণ কৰি 15 বিয়োগ কৰা হয়, তেতিয়া উত্তৰ 120 পোৱা যায়। সংখ্যাটো কিমান?"
+    },
+    "options": {
+      "en": [
+        "45",
+        "40",
+        "42",
+        "50"
+      ],
+      "as": [
+        "45",
+        "40",
+        "42",
+        "50"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the number be x. According to the problem, 3x − 15 = 120. Adding 15 to both sides gives 3x = 135, and dividing by 3 yields x = 45. Therefore, option (a) is the correct number.",
+      "as": "ধৰা হ'ল সংখ্যাটো x। প্ৰশ্নমতে 3x − 15 = 120। দুয়োফালে 15 যোগ কৰিলে 3x = 135 হয়, আৰু 3-ৰে ভাগ কৰিলে x = 45 পোৱা যায়। গতিকে নিৰ্ণেয় সংখ্যাটো 45, অৰ্থাৎ বিকল্প (a) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002968",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There are some hens and goats on a farm. If the total number of heads is 77 and the total number of legs is 248, then the total number of hens is?",
+      "as": "এখন ফাৰ্মত কিছুমান কুকুৰা আৰু ছাগলী আছে। যদি মুঠ মূৰৰ সংখ্যা 77 আৰু মুঠ ভৰিৰ সংখ্যা 248 হয়, তেন্তে মুঠ কুকুৰাৰ সংখ্যা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "25",
+        "30",
+        "40",
+        "47"
+      ],
+      "as": [
+        "25",
+        "30",
+        "40",
+        "47"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the number of hens be x and goats be y. Then x + y = 77 and 2x + 4y = 248 (which simplifies to x + 2y = 124). Subtracting x + y = 77 from x + 2y = 124 gives y = 47 goats. Hence, hens x = 77 − 47 = 30, matching option (b).",
+      "as": "ধৰা হ'ল কুকুৰা x টা আৰু ছাগলী y টা। তেন্তে x + y = 77 আৰু 2x + 4y = 248 অৰ্থাৎ x + 2y = 124। বিয়োগ কৰিলে y = 47 (ছাগলী) পোৱা যায়। গতিকে কুকুৰাৰ সংখ্যা x = 77 − 47 = 30, অৰ্থাৎ বিকল্প (b)।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002969",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A number becomes 1/3 of itself when 48 is subtracted from it. What will be two-thirds of the number?",
+      "as": "এটা সংখ্যাৰ পৰা 48 বিয়োগ কৰিলে সংখ্যাটো নিজৰ 1/3 অংশ হয়। সংখ্যাটোৰ দুই-তৃতীয়াংশ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "24",
+        "72",
+        "96",
+        "None of these"
+      ],
+      "as": [
+        "24",
+        "72",
+        "96",
+        "এইবোৰৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the number be x. According to the condition, x − 48 = x/3, which rearranges to x − x/3 = 48, giving 2x/3 = 48. Thus, two-thirds of the number is directly 48, which is not among (a), (b), or (c), so option (d) is correct.",
+      "as": "ধৰা হ'ল সংখ্যাটো x। প্ৰশ্নমতে x − 48 = x/3, যাৰ পৰা x − x/3 = 48 অৰ্থাৎ 2x/3 = 48 পোৱা যায়। গতিকে সংখ্যাটোৰ দুই-তৃতীয়াংশ হ'ল 48, যি বিকল্প (a), (b) বা (c)-ত নাই। সেয়েহে বিকল্প (d) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002970",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following has the solution x ≤ 12?",
+      "as": "তলৰ কোনটোৰ মান x ≤ 12 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3x + 3 ≥ 12",
+        "6x ≥ 2x + 8",
+        "4x − 12 ≤ 3x",
+        "(1/2)x + 6 ≥ 24x"
+      ],
+      "as": [
+        "3x + 3 ≥ 12",
+        "6x ≥ 2x + 8",
+        "4x − 12 ≤ 3x",
+        "(1/2)x + 6 ≥ 24x"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Solve each inequality: in option (c), 4x − 12 ≤ 3x. Subtracting 3x from both sides and adding 12 gives 4x − 3x ≤ 12, which simplifies directly to x ≤ 12. None of the other options yield x ≤ 12.",
+      "as": "বিকল্প (c)-ত থকা অসমতা 4x − 12 ≤ 3x সমাধান কৰিলে বাওঁফালে 3x আনি আৰু সোঁফালে 12 নিলে 4x − 3x ≤ 12 অৰ্থাৎ x ≤ 12 পোৱা যায়। বাকী কোনো বিকল্পই x ≤ 12 নিদিয়ে। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002971",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following options represents the statement as an algebraic expression: 'The sum of 10 times a number and 16 is greater than 4/5 of that number'?",
+      "as": "তলৰ কোনটো বিকল্পই বিবৃতিটোক ৰাশি ৰূপত প্ৰকাশ কৰে: 'এটা সংখ্যাৰ 10 গুণ আৰু 16-ৰ যোগফল সেই সংখ্যাটোৰ 4/5 অংশতকৈ ডাঙৰ'?"
+    },
+    "options": {
+      "en": [
+        "10(n + 16) > 4n − 5",
+        "10(n + 16) ≤ 4(n/5)",
+        "10n + 16 > 4(n − 5)",
+        "10n + 16 > (4/5)n"
+      ],
+      "as": [
+        "10(n + 16) > 4n − 5",
+        "10(n + 16) ≤ 4(n/5)",
+        "10n + 16 > 4(n − 5)",
+        "10n + 16 > (4/5)n"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the number be n. Ten times the number is 10n, and adding 16 gives 10n + 16. Four-fifths of the number is (4/5)n. Since the sum is greater than (4/5)n, the inequality is 10n + 16 > (4/5)n, matching option (d).",
+      "as": "ধৰা হ'ল নিৰ্ণেয় সংখ্যাটো n। সংখ্যাটোৰ 10 গুণ আৰু 16-ৰ যোগফল হ'ব 10n + 16, আৰু সংখ্যাটোৰ 4/5 অংশ হ'ব (4/5)n। যিহেতু যোগফলটো ডাঙৰ, সেয়েহে অসমতাটো হ'ব 10n + 16 > (4/5)n, অৰ্থাৎ বিকল্প (d)।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002972",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which expression has (3x + 4) as its simplest form?",
+      "as": "কোনটো ৰাশিৰ সৰলতম ৰূপ (3x + 4) হ'ব?"
+    },
+    "options": {
+      "en": [
+        "[3(x + 4) + 4(3x + 2)] / 5",
+        "[2(5x + 6) + 4(x + 5)] / 5",
+        "[3(x + 4) + 4(3x + 7)] / 5",
+        "[(5x + 15) + 4(3 − 4x)] / 5"
+      ],
+      "as": [
+        "[3(x + 4) + 4(3x + 2)] / 5",
+        "[2(5x + 6) + 4(x + 5)] / 5",
+        "[3(x + 4) + 4(3x + 7)] / 5",
+        "[(5x + 15) + 4(3 − 4x)] / 5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Simplify option (a): [3(x + 4) + 4(3x + 2)] / 5 = (3x + 12 + 12x + 8) / 5 = (15x + 20) / 5 = 3x + 4. None of the other options simplify to 3x + 4. Hence, option (a) is correct.",
+      "as": "বিকল্প (a) সৰল কৰিলে আমি পাওঁ [3(x + 4) + 4(3x + 2)] / 5 = (3x + 12 + 12x + 8) / 5 = (15x + 20) / 5 = 3x + 4। আন কোনো বিকল্পৰ মান 3x + 4 নহয়। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002973",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A group of boys and girls planted 148 trees. Each boy planted 7 trees and each girl planted 5 trees. The number of boys in the group is 4 more than the number of girls. What is the number of girls in the group?",
+      "as": "ল'ৰা আৰু ছোৱালীৰ এটা দলে মুঠ 148 টা গছপুলি ৰুলে। প্ৰতিজন ল'ৰাই 7 টা আৰু প্ৰতিজনী ছোৱালীয়ে 5 টা গছপুলি ৰুলে। দলটোত ল'ৰাৰ সংখ্যা ছোৱালীতকৈ 4 বেছি। দলটোত ছোৱালীৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "14",
+        "8",
+        "12"
+      ],
+      "as": [
+        "10",
+        "14",
+        "8",
+        "12"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the number of girls be y; then the number of boys is y + 4. Total trees planted: 7(y + 4) + 5y = 148, which gives 7y + 28 + 5y = 148, so 12y = 120 and y = 10. Thus, there are 10 girls, matching option (a).",
+      "as": "ধৰা হ'ল ছোৱালীৰ সংখ্যা y, গতিকে ল'ৰাৰ সংখ্যা y + 4। প্ৰশ্নমতে 7(y + 4) + 5y = 148 অৰ্থাৎ 12y + 28 = 148, যাৰ পৰা 12y = 120 ⇒ y = 10 পোৱা যায়। গতিকে বিকল্প (a) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002974",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The cost of one shirt and one skirt is ₹1380. The cost of three shirts and two skirts is ₹3310. What is the cost of one shirt?",
+      "as": "এটা চাৰ্ট আৰু এটা স্কাৰ্টৰ মূল্য 1380 টকা। তিনিটা চাৰ্ট আৰু দুটা স্কাৰ্টৰ মূল্য 3310 টকা। এটা চাৰ্টৰ মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹1930",
+        "₹550",
+        "₹830",
+        "₹1020"
+      ],
+      "as": [
+        "₹1930",
+        "₹550",
+        "₹830",
+        "₹1020"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the cost of one shirt be x and one skirt be y. Then x + y = 1380 and 3x + 2y = 3310. Multiply the first equation by 2 to get 2x + 2y = 2760, and subtract from 3x + 2y = 3310 to get x = ₹550, matching option (b).",
+      "as": "ধৰা হ'ল এটা চাৰ্টৰ মূল্য x আৰু স্কাৰ্টৰ মূল্য y। তেন্তে x + y = 1380 আৰু 3x + 2y = 3310। প্ৰথম সমীকৰণটোক 2-ৰে পূৰণ কৰি (2x + 2y = 2760) দ্বিতীয় সমীকৰণৰ পৰা বিয়োগ কৰিলে x = 550 টকা পোৱা যায়। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002975",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For what value of 'k' will the pair of equations kx + 2y = 5 and 3x + y = 1 have a unique solution?",
+      "as": "'k'-ৰ কি মানৰ বাবে kx + 2y = 5 আৰু 3x + y = 1 সমীকৰণ যোৰৰ এটা অদ্বিতীয় সমাধান থাকিব?"
+    },
+    "options": {
+      "en": [
+        "k = 6",
+        "k ≥ 6",
+        "k ≤ 6",
+        "None of these"
+      ],
+      "as": [
+        "k = 6",
+        "k ≥ 6",
+        "k ≤ 6",
+        "এইবোৰৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For a unique solution, the coefficient ratios must satisfy a₁/a₂ ≠ b₁/b₂. Here, k/3 ≠ 2/1, which gives k ≠ 6. Since k ≠ 6 is not listed among options (a), (b), or (c), option (d) None of these is correct.",
+      "as": "দুটা ৰৈখিক সমীকৰণৰ অদ্বিতীয় সমাধান থাকিবলৈ হ'লে a₁/a₂ ≠ b₁/b₂ হ'ব লাগে। ইয়াত k/3 ≠ 2/1 অৰ্থাৎ k ≠ 6 পোৱা যায়। যিহেতু k ≠ 6 বিকল্প (a), (b) বা (c)-ত নাই, সেয়েহে বিকল্প (d) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002976",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For what value of K does the system 2x − Ky + 7 = 0 and 6x − 12y + 150 = 0 have no solution?",
+      "as": "K-ৰ কি মানৰ বাবে 2x − Ky + 7 = 0 আৰু 6x − 12y + 150 = 0 সমীকৰণৰ কোনো সমাধান নাথাকে?"
+    },
+    "options": {
+      "en": [
+        "K = −4",
+        "K = 4",
+        "1",
+        "−1"
+      ],
+      "as": [
+        "K = −4",
+        "K = 4",
+        "1",
+        "−1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A linear system has no solution when a₁/a₂ = b₁/b₂ ≠ c₁/c₂. Here, 2/6 = (−K)/(−12) ≠ 7/150. Simplifying 2/6 = K/12 gives 1/3 = K/12, so K = 4, and 1/3 ≠ 7/150 holds. Thus, option (b) is correct.",
+      "as": "সমীকৰণ প্ৰণালী এটাৰ কোনো সমাধান নথকাৰ চৰ্ত হ'ল a₁/a₂ = b₁/b₂ ≠ c₁/c₂। ইয়াত 2/6 = (−K)/(−12) ≠ 7/150, অৰ্থাৎ 1/3 = K/12 পোৱা যায়, যাৰ পৰা K = 4 পোৱা যায়। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002977",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Sarvesh and Rajesh together bought 10 balls and 10 rackets. Rajesh spent ₹1300 and Sarvesh (or the other) spent ₹1500. If the cost of each racket is three times the cost of a ball, what is the cost of one racket?",
+      "as": "সৰ্বেশ আৰু ৰাজেশে একেলগে 10 টা বল আৰু 10 টা ৰেকেট কিনিলে। এজনে 1300 টকা আৰু আনজনে 1500 টকা খৰচ কৰিলে। যদি প্ৰতিটো ৰেকেটৰ মূল্য এটা বলৰ মূল্যৰ তিনিগুণ হয়, তেন্তে এটা ৰেকেটৰ মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹70",
+        "₹90",
+        "₹210",
+        "₹240"
+      ],
+      "as": [
+        "₹70",
+        "₹90",
+        "₹210",
+        "₹240"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Total cost of 10 balls and 10 rackets = 1300 + 1500 = ₹2800, so 1 ball + 1 racket = ₹280. Since 1 racket = 3 balls, 4 balls = ₹280, giving 1 ball = ₹70. Therefore, 1 racket = 3 × 70 = ₹210, matching option (c).",
+      "as": "10 টা বল আৰু 10 টা ৰেকেটৰ মুঠ মূল্য = 1300 + 1500 = 2800 টকা, অৰ্থাৎ 1 টা বল + 1 টা ৰেকেট = 280 টকা। যিহেতু 1 টা ৰেকেট = 3 টা বল, গতিকে 4 টা বল = 280 টকা বা 1 টা বল = 70 টকা। সেয়েহে 1 টা ৰেকেট = 3 × 70 = 210 টকা, অৰ্থাৎ বিকল্প (c)।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002978",
+    "subject": "Mathematics",
+    "topic": "Algebra",
+    "subtopic": "Linear equations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a parking area, the total number of wheels of all cars (four-wheelers) and scooters/motorcycles (two-wheelers) is 100 more than twice the total number of vehicles parked. What is the number of parked cars?",
+      "as": "এটা পাৰ্কিং এলেকাত থকা সকলো গাড়ী (চাৰিচকীয়া বাহন) আৰু স্কুটাৰ/মটৰচাইকেলৰ (দুচকীয়া বাহন) চকাৰ মুঠ সংখ্যা পাৰ্ক কৰা মুঠ বাহনৰ সংখ্যাৰ দুগুণতকৈ 100 বেছি। পাৰ্ক কৰা গাড়ীৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "35",
+        "45",
+        "50",
+        "55"
+      ],
+      "as": [
+        "35",
+        "45",
+        "50",
+        "55"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the number of cars be x and two-wheelers be y. Total wheels = 4x + 2y and total vehicles = x + y. Given 4x + 2y = 2(x + y) + 100, we get 4x + 2y = 2x + 2y + 100, so 2x = 100 and x = 50 cars, matching option (c).",
+      "as": "ধৰা হ'ল গাড়ীৰ সংখ্যা x আৰু দুচকীয়া বাহন y। প্ৰশ্নমতে 4x + 2y = 2(x + y) + 100। ইয়াক সৰল কৰিলে 4x + 2y = 2x + 2y + 100 অৰ্থাৎ 2x = 100, যাৰ পৰা x = 50 পোৱা যায়। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Linear equations (linear_equations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

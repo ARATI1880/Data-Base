@@ -82679,6 +82679,1450 @@
     "verified": true
   },
   {
+    "id": "MATH-002086",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a factory, 60% of the workers are over 30 years of age, and 75% of them are males while the rest are females. If the number of male workers over 30 years of age is 1350, what is the total number of workers in the factory?",
+      "as": "এটা কাৰখানাত 60% শ্ৰমিক 30 বছৰতকৈ অধিক বয়সৰ আৰু তেওঁলোকৰ 75% পুৰুষ তথা বাকীসকল মহিলা। যদি 30 বছৰতকৈ অধিক বয়সৰ পুৰুষ শ্ৰমিকৰ সংখ্যা 1350 হয়, তেন্তে কাৰখানাটোত মুঠ শ্ৰমিকৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "3000",
+        "2000",
+        "1800",
+        "1500"
+      ],
+      "as": [
+        "3000",
+        "2000",
+        "1800",
+        "1500"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the total number of workers in the factory be x. Workers over 30 years old = 60% of x = 0.60x. Males among them = 75% of 0.60x = 0.45x. Given 0.45x = 1350, we get x = 1350 / 0.45 = 3000.",
+      "as": "ধৰা হ'ল কাৰখানাটোত মুঠ শ্ৰমিকৰ সংখ্যা x। 30 বছৰতকৈ অধিক বয়সৰ শ্ৰমিক = x-ৰ 60% = 0.60x। ইয়াৰ 75% পুৰুষ হোৱাত পুৰুষ শ্ৰমিক = 0.60x × 0.75 = 0.45x। প্ৰশ্ন অনুসৰি 0.45x = 1350, গতিকে মুঠ শ্ৰমিক x = 1350 / 0.45 = 3000।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002087",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Harsh's age is 40 years and Rith's age is 60 years. How many years ago was the ratio of their ages 3 : 5?",
+      "as": "হৰ্ষৰ বয়স 40 বছৰ আৰু ৰিথৰ বয়স 60 বছৰ। কিমান বছৰ আগতে তেওঁলোকৰ বয়সৰ অনুপাত 3 : 5 আছিল?"
+    },
+    "options": {
+      "en": [
+        "10 years",
+        "20 years",
+        "37 years",
+        "5 years"
+      ],
+      "as": [
+        "10 বছৰ",
+        "20 বছৰ",
+        "37 বছৰ",
+        "5 বছৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the ratio of their ages be 3 : 5 x years ago. Then (40 − x) / (60 − x) = 3 / 5. Cross-multiplying gives 200 − 5x = 180 − 3x, which simplifies to 2x = 20, so x = 10 years.",
+      "as": "ধৰা হ'ল x বছৰ আগতে তেওঁলোকৰ বয়সৰ অনুপাত 3 : 5 আছিল। তেন্তে (40 − x) / (60 − x) = 3 / 5। বজ্ৰগুণন কৰিলে পোৱা যায় 200 − 5x = 180 − 3x, অৰ্থাৎ 2x = 20, গতিকে x = 10 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002088",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the present ages of two brothers is 1 : 2 and 5 years ago this ratio was 1 : 3. What will be the ratio of their ages after 5 years?",
+      "as": "দুজন ভাতৃৰ বৰ্তমান বয়সৰ অনুপাত 1 : 2 আৰু 5 বছৰ আগতে এই অনুপাত 1 : 3 আছিল। 5 বছৰ পিছত তেওঁলোকৰ বয়সৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1:4",
+        "2:3",
+        "3:5",
+        "5:6"
+      ],
+      "as": [
+        "1:4",
+        "2:3",
+        "3:5",
+        "5:6"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let their present ages be x and 2x. Five years ago, (x − 5) / (2x − 5) = 1 / 3, which gives 3x − 15 = 2x − 5, so x = 10. Their present ages are 10 and 20 years. After 5 years, the ratio will be (10 + 5) : (20 + 5) = 15 : 25 = 3 : 5.",
+      "as": "ধৰা হ'ল বৰ্তমান বয়স x আৰু 2x। 5 বছৰ আগতে (x − 5) / (2x − 5) = 1 / 3 সমাধান কৰিলে x = 10 পোৱা যায়। গতিকে বৰ্তমান বয়স 10 আৰু 20 বছৰ। 5 বছৰ পিছত অনুপাত হ'ব (10 + 5) : (20 + 5) = 15 : 25 = 3 : 5।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002089",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the ages of two students is 3 : 2. One of them is 5 years older than the other. What is the age of the younger student?",
+      "as": "দুজন ছাত্ৰৰ বয়সৰ অনুপাত 3 : 2। ইয়াৰে এজন আনজনতকৈ 5 বছৰ ডাঙৰ। সৰু ছাত্ৰজনৰ বয়স কিমান?"
+    },
+    "options": {
+      "en": [
+        "2 years",
+        "10 years",
+        "2 1/2 years",
+        "15 years"
+      ],
+      "as": [
+        "2 বছৰ",
+        "10 বছৰ",
+        "2 1/2 বছৰ",
+        "15 বছৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the ages of the older and younger students be 3x and 2x respectively. The difference between their ages is 3x − 2x = x = 5 years. Therefore, the age of the younger student is 2x = 2 × 5 = 10 years.",
+      "as": "ধৰা হ'ল ডাঙৰ আৰু সৰু ছাত্ৰজনৰ বয়স ক্ৰমে 3x আৰু 2x। তেওঁলোকৰ বয়সৰ পাৰ্থক্য 3x − 2x = x = 5 বছৰ। সেয়েহে সৰু ছাত্ৰজনৰ বয়স হ'ব 2x = 2 × 5 = 10 বছৰ। গতিকে সঠিক উত্তৰ বিকল্প (b)।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002090",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "16 years ago, my grandfather's age was 8 times more than my age at that time. 8 years from now, his age will be three times my age. What was the ratio of my age to my grandfather's age 8 years ago?",
+      "as": "16 বছৰ আগতে মোৰ ককাৰ বয়স সেই সময়ৰ মোৰ বয়সতকৈ 8 গুণ বেছি আছিল। এতিয়াৰ পৰা 8 বছৰ পিছত তেওঁৰ বয়স মোৰ বয়সৰ তিনিগুণ হ'ব। 8 বছৰ আগতে মোৰ বয়স আৰু মোৰ ককাৰ বয়সৰ অনুপাত কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "3:8",
+        "1:5",
+        "1:2",
+        "None of these"
+      ],
+      "as": [
+        "3:8",
+        "1:5",
+        "1:2",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "16 years ago, let my age be x, so grandfather's age ('8 times more' = 1 + 8 = 9 times) was 9x. 8 years from now (which is 24 years after '16 years ago'), 9x + 24 = 3(x + 24), giving 6x = 48, so x = 8. 8 years ago (8 years after '16 years ago'), my age was 8 + 8 = 16 and his was 72 + 8 = 80, giving a ratio of 16 : 80 = 1 : 5.",
+      "as": "16 বছৰ আগতে মোৰ বয়স x হ'লে ককাৰ বয়স আছিল 9x। 8 বছৰ পিছত অৰ্থাৎ 24 বছৰ ব্যৱধানত 9x + 24 = 3(x + 24) সমাধান কৰিলে x = 8 পোৱা যায়। গতিকে 8 বছৰ আগতে মোৰ বয়স আছিল 8 + 8 = 16 আৰু ককাৰ বয়স আছিল 72 + 8 = 80, অৰ্থাৎ অনুপাত 16 : 80 = 1 : 5।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002091",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "I am three times as old as my son. After 15 years, I will be twice as old as my son. Accordingly, what is the sum of the ages of both of us?",
+      "as": "মই মোৰ পুত্ৰতকৈ তিনিগুণ বয়সৰ। 15 বছৰ পিছত মই মোৰ পুত্ৰৰ দুগুণ বয়সৰ হ'ম। সেই অনুসৰি আমাৰ দুয়োজনৰ বয়সৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "48 years",
+        "60 years",
+        "64 years",
+        "72 years"
+      ],
+      "as": [
+        "48 বছৰ",
+        "60 বছৰ",
+        "64 বছৰ",
+        "72 বছৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the son's present age be x, so the father's present age is 3x. After 15 years, 3x + 15 = 2(x + 15), which gives 3x + 15 = 2x + 30, so x = 15. Thus, the sum of their present ages is x + 3x = 4x = 4 × 15 = 60 years.",
+      "as": "ধৰা হ'ল পুত্ৰৰ বৰ্তমান বয়স x, গতিকে পিতৃৰ বৰ্তমান বয়স 3x। 15 বছৰ পিছত 3x + 15 = 2(x + 15) সমাধান কৰিলে x = 15 পোৱা যায়। গতিকে দুয়োজনৰ বৰ্তমান বয়সৰ যোগফল = x + 3x = 4x = 4 × 15 = 60 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002092",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A father's present age is 3 years more than three times his son's age. After three years, the father's age will be 10 years more than twice the son's age. The father's present age is—?",
+      "as": "পিতৃৰ বৰ্তমান বয়স তেওঁৰ পুত্ৰৰ বয়সৰ তিনিগুণতকৈ 3 বছৰ বেছি। তিনি বছৰ পিছত পিতৃৰ বয়স পুত্ৰৰ বয়সৰ দুগুণতকৈ 10 বছৰ বেছি হ'ব। পিতৃৰ বৰ্তমান বয়স হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "33 years",
+        "39 years",
+        "45 years",
+        "40 years"
+      ],
+      "as": [
+        "33 বছৰ",
+        "39 বছৰ",
+        "45 বছৰ",
+        "40 বছৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the son's present age be x, so the father's present age is 3x + 3. After 3 years, (3x + 3) + 3 = 2(x + 3) + 10, which simplifies to 3x + 6 = 2x + 16, giving x = 10. Therefore, the father's present age is 3(10) + 3 = 33 years.",
+      "as": "ধৰা হ'ল পুত্ৰৰ বৰ্তমান বয়স x, গতিকে পিতৃৰ বৰ্তমান বয়স 3x + 3। তিনি বছৰ পিছত 3x + 6 = 2(x + 3) + 10 সমাধান কৰিলে x = 10 পোৱা যায়। সেয়েহে পিতৃৰ বৰ্তমান বয়স = 3(10) + 3 = 33 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002093",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Naresh's age is 4 years less than twice his brother's age. Which of the following equations correctly represents finding his age?",
+      "as": "নৰেশৰ বয়স তেওঁৰ ভায়েকৰ বয়সৰ দুগুণতকৈ 4 বছৰ কম। তেওঁৰ বয়স নিৰ্ণয় কৰিবলৈ তলৰ কোনটো সমীকৰণে সঠিকভাৱে প্ৰতিনিধিত্ব কৰে?"
+    },
+    "options": {
+      "en": [
+        "2x + 4",
+        "4x + 2",
+        "x - 4",
+        "2x - 4"
+      ],
+      "as": [
+        "2x + 4",
+        "4x + 2",
+        "x - 4",
+        "2x - 4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the age of Naresh's brother be x years. Twice the brother's age is 2x. Since Naresh's age is 4 years less than twice his brother's age, Naresh's age is represented by the expression 2x − 4, which matches option (d).",
+      "as": "ধৰা হ'ল নৰেশৰ ভায়েকৰ বৰ্তমান বয়স x বছৰ। এতিয়া ভায়েকৰ বয়সৰ দুগুণ হ'ব 2 × x = 2x বছৰ। প্ৰশ্ন মতে, যিহেতু নৰেশৰ বয়স তেওঁৰ ভায়েকৰ বয়সৰ দুগুণতকৈ 4 বছৰ কম, সেয়েহে নৰেশৰ বয়স সঠিকভাৱে 2x − 4 ৰাশিটোৰে বুজোৱা হয়, যিটো বিকল্প (d)-ৰ সৈতে সম্পূৰ্ণৰূপে মিলে।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002094",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "18 years ago, the ratio of the ages of A and B was 8 : 13. The ratio of their present ages is 5 : 7. What is the present age of A?",
+      "as": "18 বছৰ আগতে A আৰু B-ৰ বয়সৰ অনুপাত 8 : 13 আছিল। তেওঁলোকৰ বৰ্তমান বয়সৰ অনুপাত 5 : 7। A-ৰ বৰ্তমান বয়স কিমান?"
+    },
+    "options": {
+      "en": [
+        "70 years",
+        "50 years",
+        "40 years",
+        "60 years"
+      ],
+      "as": [
+        "70 বছৰ",
+        "50 বছৰ",
+        "40 বছৰ",
+        "60 বছৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the ages of A and B 18 years ago be 8x and 13x. Their present ages are 8x + 18 and 13x + 18. Given (8x + 18) / (13x + 18) = 5 / 7, cross-multiplying gives 56x + 126 = 65x + 90, so 9x = 36 and x = 4. Thus, A's present age is 8(4) + 18 = 50 years.",
+      "as": "ধৰা হ'ল 18 বছৰ আগতে A আৰু B-ৰ বয়স আছিল 8x আৰু 13x। গতিকে বৰ্তমান বয়স (8x + 18) / (13x + 18) = 5 / 7 সমাধান কৰিলে 9x = 36 অৰ্থাৎ x = 4 পোৱা যায়। সেয়েহে A-ৰ বৰ্তমান বয়স = 8(4) + 18 = 50 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002095",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The present ages of A and B are in the ratio 4 : 5, and 5 years later they will be in the ratio 5 : 6. The present age of A is—?",
+      "as": "A আৰু B-ৰ বৰ্তমান বয়স 4 : 5 অনুপাতত আছে আৰু 5 বছৰ পিছত 5 : 6 অনুপাতত হ'ব। A-ৰ বৰ্তমান বয়স হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "10 years",
+        "20 years",
+        "25 years",
+        "40 years"
+      ],
+      "as": [
+        "10 বছৰ",
+        "20 বছৰ",
+        "25 বছৰ",
+        "40 বছৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the present ages of A and B be 4x and 5x. After 5 years, (4x + 5) / (5x + 5) = 5 / 6. Cross-multiplying gives 24x + 30 = 25x + 25, so x = 5. Therefore, the present age of A is 4 × 5 = 20 years.",
+      "as": "ধৰা হ'ল A আৰু B-ৰ বৰ্তমান বয়স ক্ৰমে 4x আৰু 5x। 5 বছৰ পিছত (4x + 5) / (5x + 5) = 5 / 6। বজ্ৰগুণন কৰিলে পোৱা যায় 24x + 30 = 25x + 25, অৰ্থাৎ x = 5। গতিকে A-ৰ বৰ্তমান বয়স = 4 × 5 = 20 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002096",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "At present, the ratio of the ages of Maya and Chhaya is 6 : 5. However, after 15 years, the ratio of their ages will become 9 : 8. Accordingly, what is the present age of Maya?",
+      "as": "বৰ্তমান সময়ত মায়া আৰু ছায়াৰ বয়সৰ অনুপাত 6 : 5। কিন্তু 15 বছৰ পিছত তেওঁলোকৰ বয়সৰ অনুপাত 9 : 8 হৈ যাব। সেই অনুসৰি মায়াৰ বৰ্তমান বয়স কিমান?"
+    },
+    "options": {
+      "en": [
+        "21 years",
+        "24 years",
+        "30 years",
+        "40 years"
+      ],
+      "as": [
+        "21 বছৰ",
+        "24 বছৰ",
+        "30 বছৰ",
+        "40 বছৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the present ages of Maya and Chhaya be 6x and 5x. After 15 years, (6x + 15) / (5x + 15) = 9 / 8. Cross-multiplying gives 48x + 120 = 45x + 135, so 3x = 15 and x = 5. Thus, Maya's present age is 6 × 5 = 30 years.",
+      "as": "ধৰা হ'ল মায়া আৰু ছায়াৰ বৰ্তমান বয়স 6x আৰু 5x। 15 বছৰ পিছত (6x + 15) / (5x + 15) = 9 / 8 সমাধান কৰিলে 48x + 120 = 45x + 135, অৰ্থাৎ 3x = 15 বা x = 5। গতিকে মায়াৰ বৰ্তমান বয়স = 6 × 5 = 30 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002097",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the ages of two boys is 5 : 6. After two years, the ratio of their ages will be 7 : 8. What will be the ratio of their ages after 10 years?",
+      "as": "দুজন ল'ৰাৰ বয়সৰ অনুপাত 5 : 6। দুবছৰ পিছত তেওঁলোকৰ বয়সৰ অনুপাত 7 : 8 হ'ব। 10 বছৰ পিছত তেওঁলোকৰ বয়সৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "15:16",
+        "17:18",
+        "11:12",
+        "22:24"
+      ],
+      "as": [
+        "15:16",
+        "17:18",
+        "11:12",
+        "22:24"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the present ages of the two boys be 5x and 6x. After 2 years, (5x + 2) / (6x + 2) = 7 / 8, giving 40x + 16 = 42x + 14, so 2x = 2 and x = 1. Their present ages are 5 and 6 years. After 10 years, the ratio will be (5 + 10) : (6 + 10) = 15 : 16.",
+      "as": "ধৰা হ'ল ল'ৰা দুজনৰ বৰ্তমান বয়স 5x আৰু 6x। 2 বছৰ পিছত (5x + 2) / (6x + 2) = 7 / 8 সমাধান কৰিলে x = 1 পোৱা যায়। গতিকে বৰ্তমান বয়স 5 আৰু 6 বছৰ। 10 বছৰ পিছত অনুপাত হ'ব (5 + 10) : (6 + 10) = 15 : 16।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002098",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The average age of three girls is 20 years and their ages are in the ratio 3 : 5 : 7. The age of the youngest girl is—?",
+      "as": "তিনিজনী ছোৱালীৰ গড় বয়স 20 বছৰ আৰু তেওঁলোকৰ বয়স 3 : 5 : 7 অনুপাতত আছে। আটাইতকৈ সৰু ছোৱালীজনীৰ বয়স হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "4 years",
+        "8 years",
+        "12 years",
+        "5 years"
+      ],
+      "as": [
+        "4 বছৰ",
+        "8 বছৰ",
+        "12 বছৰ",
+        "5 বছৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since the average age of the three girls is 20 years, the sum of their ages is 20 × 3 = 60 years. Let their ages be 3x, 5x, and 7x. Then 3x + 5x + 7x = 15x = 60, so x = 4. Thus, the youngest girl's age is 3 × 4 = 12 years.",
+      "as": "তিনিজনী ছোৱালীৰ গড় বয়স 20 বছৰ হোৱাত মুঠ বয়স হ'ব 20 × 3 = 60 বছৰ। ধৰা হ'ল বয়সসমূহ 3x, 5x আৰু 7x, গতিকে 15x = 60 অৰ্থাৎ x = 4। সেয়েহে আটাইতকৈ সৰু ছোৱালীজনীৰ বয়স = 3 × 4 = 12 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002099",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "4 years ago, the ratio of the ages of A and B was 2 : 3, and 4 years from now this ratio will become 5 : 7. Their present ages are—?",
+      "as": "4 বছৰ আগতে A আৰু B-ৰ বয়সৰ অনুপাত 2 : 3 আছিল আৰু এতিয়াৰ পৰা 4 বছৰ পিছত এই অনুপাত 5 : 7 হ'ব। তেওঁলোকৰ বৰ্তমান বয়স হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "36 years and 40 years",
+        "32 years and 48 years",
+        "40 years and 55 years",
+        "36 years and 52 years"
+      ],
+      "as": [
+        "36 বছৰ আৰু 40 বছৰ",
+        "32 বছৰ আৰু 48 বছৰ",
+        "40 বছৰ আৰু 55 বছৰ",
+        "36 বছৰ আৰু 52 বছৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the present ages of A and B be x and y. Four years ago: (x − 4) / (y − 4) = 2 / 3 => 3x − 2y = 4. Four years hence: (x + 4) / (y + 4) = 5 / 7 => 7x − 5y = −8. Solving these two linear equations gives x = 36 years and y = 52 years.",
+      "as": "ধৰা হ'ল A আৰু B-ৰ বৰ্তমান বয়স x আৰু y। 4 বছৰ আগতে (x − 4) / (y − 4) = 2 / 3 অৰ্থাৎ 3x − 2y = 4, আৰু 4 বছৰ পিছত (x + 4) / (y + 4) = 5 / 7 অৰ্থাৎ 7x − 5y = −8। সমাধান কৰিলে x = 36 বছৰ আৰু y = 52 বছৰ পোৱা যায়।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002100",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The average age of 4 boys is 20 years. When a new boy joins them, their new average age becomes 21 years. Accordingly, what is the age of that new boy?",
+      "as": "4 জন ল'ৰাৰ গড় বয়স 20 বছৰ। তেওঁলোকৰ মাজত এজন নতুন ল'ৰা অন্তৰ্ভুক্ত হ'লে তেওঁলোকৰ নতুন গড় বয়স 21 বছৰ হয়। সেই অনুসৰি সেই নতুন ল'ৰাজনৰ বয়স কিমান?"
+    },
+    "options": {
+      "en": [
+        "25 years",
+        "20 years",
+        "21 years",
+        "23 years"
+      ],
+      "as": [
+        "25 বছৰ",
+        "20 বছৰ",
+        "21 বছৰ",
+        "23 বছৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The total age of the 4 boys is 4 × 20 = 80 years. After a new boy joins, there are 5 boys with an average age of 21 years, so their total age is 5 × 21 = 105 years. Thus, the age of the new boy is 105 − 80 = 25 years.",
+      "as": "4 জন ল'ৰাৰ মুঠ বয়স = 4 × 20 = 80 বছৰ। এজন নতুন ল'ৰা অহাৰ পিছত মুঠ 5 জন ল'ৰাৰ গড় বয়স 21 বছৰ হোৱাত মুঠ বয়স হ'ব 5 × 21 = 105 বছৰ। সেয়েহে নতুন ল'ৰাজনৰ বয়স = 105 − 80 = 25 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002101",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The average age of twelve children is 20 years. If the age of one more child is added, the average decreases by 1 year. What is the age of the child added later?",
+      "as": "বাৰটা শিশুৰ গড় বয়স 20 বছৰ। যদি আৰু এটা শিশুৰ বয়স যোগ কৰা হয়, তেন্তে গড় 1 বছৰ কমি যায়। পিছত যোগ কৰা শিশুটিৰ বয়স কিমান?"
+    },
+    "options": {
+      "en": [
+        "5 years",
+        "19 years",
+        "7 years",
+        "Cannot be determined"
+      ],
+      "as": [
+        "5 বছৰ",
+        "19 বছৰ",
+        "7 বছৰ",
+        "নিৰ্ণয় কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The total age of 12 children is 12 × 20 = 240 years. When 1 more child is added, the total becomes 13 children with an average age of 20 − 1 = 19 years, giving a total age of 13 × 19 = 247 years. Thus, the added child's age is 247 − 240 = 7 years.",
+      "as": "12 টা শিশুৰ মুঠ বয়স = 12 × 20 = 240 বছৰ। আন এটা শিশু যোগ কৰাত মুঠ 13 টা শিশুৰ গড় বয়স হয় 20 − 1 = 19 বছৰ, অৰ্থাৎ মুঠ বয়স = 13 × 19 = 247 বছৰ। গতিকে নতুন শিশুটিৰ বয়স = 247 − 240 = 7 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002102",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The average age of 34 boys in a class is 14 years. If the age of the teacher is also included, the average age of the boys and the teacher becomes 15 years. What will be the age of the teacher?",
+      "as": "এটা শ্ৰেণীৰ 34 জন ল'ৰাৰ গড় বয়স 14 বছৰ। যদি শিক্ষকৰ বয়সো যোগ কৰা হয়, তেন্তে ল'ৰা আৰু শিক্ষকৰ গড় বয়স 15 বছৰ হৈ যায়। শিক্ষকৰ বয়স কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "48 years",
+        "46 years",
+        "49 years",
+        "45 years"
+      ],
+      "as": [
+        "48 বছৰ",
+        "46 বছৰ",
+        "49 বছৰ",
+        "45 বছৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The total age of the 34 boys is 34 × 14 = 476 years. When the teacher is included, there are 35 people with an average age of 15 years, making the total age 35 × 15 = 525 years. Therefore, the teacher's age is 525 − 476 = 49 years.",
+      "as": "34 জন ল'ৰাৰ মুঠ বয়স = 34 × 14 = 476 বছৰ। শিক্ষকক অন্তৰ্ভুক্ত কৰিলে মুঠ 35 জনৰ গড় বয়স হয় 15 বছৰ, অৰ্থাৎ মুঠ বয়স = 35 × 15 = 525 বছৰ। গতিকে শিক্ষকৰ বয়স = 525 − 476 = 49 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002103",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The sum of the ages of a father and son is four times the son's age. If the average age of the father and son is 28 years, what will be the son's age?",
+      "as": "পিতৃ আৰু পুত্ৰৰ বয়সৰ যোগফল পুত্ৰৰ বয়সৰ চাৰিগুণ। যদি পিতৃ আৰু পুত্ৰৰ গড় বয়স 28 বছৰ হয়, তেন্তে পুত্ৰৰ বয়স কিমান হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "14 years",
+        "16 years",
+        "12 years",
+        "Data inadequate"
+      ],
+      "as": [
+        "14 বছৰ",
+        "16 বছৰ",
+        "12 বছৰ",
+        "তথ্য অপৰ্যাপ্ত"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since the average age of the father and son is 28 years, the sum of their ages is 28 × 2 = 56 years. We are given that this sum equals 4 times the son's age, so 4 × (son's age) = 56, giving the son's age = 56 / 4 = 14 years.",
+      "as": "পিতৃ আৰু পুত্ৰৰ গড় বয়স 28 বছৰ হোৱাত তেওঁলোকৰ বয়সৰ যোগফল হ'ব 28 × 2 = 56 বছৰ। দিয়া আছে যে পিতৃ + পুত্ৰ = 4 × পুত্ৰ। সেয়েহে 4 × পুত্ৰ = 56, গতিকে পুত্ৰৰ বয়স = 56 / 4 = 14 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002104",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The product of the ages of Harish and Seema is 240 years. If twice Seema's age is 4 years more than Harish's age, what is Seema's age in years?",
+      "as": "হৰিশ আৰু সীমাৰ বয়সৰ পূৰণফল 240 বছৰ। যদি সীমাৰ বয়সৰ দুগুণ হৰিশৰ বয়সতকৈ 4 বছৰ বেছি হয়, তেন্তে সীমাৰ বয়স বছৰত কিমান—?"
+    },
+    "options": {
+      "en": [
+        "12 years",
+        "20 years",
+        "10 years",
+        "14 years"
+      ],
+      "as": [
+        "12 বছৰ",
+        "20 বছৰ",
+        "10 বছৰ",
+        "14 বছৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let Seema's age be s and Harish's age be h. Given 2s = h + 4, we have h = 2s − 4. Also, h × s = 240, so (2s − 4)s = 240, which simplifies to s^2 − 2s − 120 = 0. Factoring gives (s − 12)(s + 10) = 0, so Seema's age s = 12 years.",
+      "as": "ধৰা হ'ল সীমাৰ বয়স s আৰু হৰিশৰ বয়স h = 2s − 4। প্ৰশ্ন অনুসৰি (2s − 4)s = 240, অৰ্থাৎ s^2 − 2s − 120 = 0। উৎপাদক বিশ্লেষণ কৰিলে (s − 12)(s + 10) = 0 পোৱা যায়, গতিকে সীমাৰ বয়স = 12 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002105",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Rekha got married 6 years ago. Her present age is three times her son's age. Her son's age is 1/10 of her husband's present age. What is her son's age?",
+      "as": "ৰেখাৰ বিয়া 6 বছৰ আগতে হৈছিল। তাইৰ বৰ্তমান বয়স তাইৰ পুত্ৰৰ বয়সৰ তিনিগুণ। তাইৰ পুত্ৰ তাইৰ স্বামীৰ বৰ্তমান বয়সৰ 1/10 অংশ হ'লে, তাইৰ পুত্ৰৰ বয়স কিমান—?"
+    },
+    "options": {
+      "en": [
+        "3 years",
+        "5 years",
+        "4 years",
+        "Cannot be determined"
+      ],
+      "as": [
+        "3 বছৰ",
+        "5 বছৰ",
+        "4 বছৰ",
+        "নিৰ্ণয় কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the son's age be x. Then Rekha's present age is 3x and her husband's present age is 10x. Since there is no numerical relation given between Rekha's age and her husband's age or her age at marriage, the value of x cannot be determined.",
+      "as": "ধৰা হ'ল পুত্ৰৰ বয়স x। তেন্তে ৰেখাৰ বয়স 3x আৰু স্বামীৰ বয়স 10x। যিহেতু প্ৰশ্নত বিয়াৰ সময়ৰ বয়স বা ৰেখা আৰু স্বামীৰ বয়সৰ মাজত কোনো নিৰ্দিষ্ট সাংখ্যিক সম্পৰ্ক দিয়া নাই, সেয়েহে x-ৰ মান নিৰ্ণয় কৰিব নোৱাৰি।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002106",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ten years ago, the average age of A, B, and C was 15 years. However, five years from now, the average age of B and C will become 25 years. What is the present age of A?",
+      "as": "আজিৰ পৰা দহ বছৰ আগতে A, B আৰু C-ৰ গড় বয়স 15 বছৰ আছিল। কিন্তু আজিৰ পৰা পাঁচ বছৰ পিছত B আৰু C-ৰ গড় বয়স 25 বছৰ হ'ব। A-ৰ বৰ্তমান বয়স কিমান—?"
+    },
+    "options": {
+      "en": [
+        "35 years",
+        "38 years",
+        "25 years",
+        "Cannot be determined"
+      ],
+      "as": [
+        "35 বছৰ",
+        "38 বছৰ",
+        "25 বছৰ",
+        "নিৰ্ণয় কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Ten years ago, the sum of ages of A, B, and C was 15 × 3 = 45 years, so their present total age is 45 + 30 = 75 years. Five years hence, the sum of B and C will be 25 × 2 = 50 years, so their present sum is 50 − 10 = 40 years. Thus, A's present age = 75 − 40 = 35 years.",
+      "as": "দহ বছৰ আগতে A, B, C-ৰ মুঠ বয়স আছিল 15 × 3 = 45 বছৰ, গতিকে বৰ্তমান মুঠ বয়স = 45 + 30 = 75 বছৰ। পাঁচ বছৰ পিছত B + C = 25 × 2 = 50 বছৰ, গতিকে বৰ্তমান B + C = 50 − 10 = 40 বছৰ। সেয়েহে A-ৰ বৰ্তমান বয়স = 75 − 40 = 35 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002107",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Rahul is 10 years younger than Radha. If five years ago the ratio of their ages was 1 : 2, what is Radha's age?",
+      "as": "ৰাহুল, ৰাধাতকৈ 10 বছৰ সৰু। যদি পাঁচ বছৰ আগতে দুয়োৰে বয়সৰ অনুপাত 1 : 2 আছিল, তেন্তে ৰাধাৰ বয়স কিমান—?"
+    },
+    "options": {
+      "en": [
+        "20 years",
+        "15 years",
+        "25 years",
+        "Data incomplete"
+      ],
+      "as": [
+        "20 বছৰ",
+        "15 বছৰ",
+        "25 বছৰ",
+        "তথ্য অসম্পূৰ্ণ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Five years ago, the age difference between Rahul and Radha was still 10 years, and their age ratio was 1 : 2. Thus, 2x − x = 10 gives x = 10, so Radha's age five years ago was 2 × 10 = 20 years. Therefore, Radha's present age is 20 + 5 = 25 years.",
+      "as": "পাঁচ বছৰ আগতেও ৰাহুল আৰু ৰাধাৰ বয়সৰ পাৰ্থক্য 10 বছৰেই আছিল আৰু অনুপাত আছিল 1 : 2। গতিকে সেই সময়ত তেওঁলোকৰ বয়স আছিল 10 বছৰ আৰু 20 বছৰ। সেয়েহে বৰ্তমান সময়ত ৰাধাৰ বয়স হ'ব 20 + 5 = 25 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002108",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the present ages of P and Q is 5 : 7 respectively. If Q's present age is 2 years more than P's age after 6 years, what will be the sum of the present ages of P and Q?",
+      "as": "P আৰু Q-ৰ বৰ্তমান বয়সৰ অনুপাত ক্ৰমে 5 : 7। যদি Q-ৰ বৰ্তমান বয়স P-ৰ 6 বছৰ পিছৰ বয়সতকৈ 2 বছৰ বেছি হয়, তেন্তে P আৰু Q-ৰ বৰ্তমান বয়সৰ যোগফল কিমান হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "42 years",
+        "48 years",
+        "52 years",
+        "Cannot be determined"
+      ],
+      "as": [
+        "42 বছৰ",
+        "48 বছৰ",
+        "52 বছৰ",
+        "নিৰ্ণয় কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the present ages of P and Q be 5x and 7x. According to the question, 7x = (5x + 6) + 2, which gives 2x = 8, so x = 4. Therefore, the sum of their present ages is 5x + 7x = 12 × 4 = 48 years.",
+      "as": "ধৰা হ'ল P আৰু Q-ৰ বৰ্তমান বয়স 5x আৰু 7x। প্ৰশ্ন অনুসৰি 7x = (5x + 6) + 2, অৰ্থাৎ 2x = 8 বা x = 4। গতিকে P আৰু Q-ৰ বৰ্তমান বয়সৰ যোগফল = (5 + 7) × 4 = 12 × 4 = 48 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002109",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the present ages of P and Q is 5 : 7. If Q is 8 years older than P, what will be the ratio of the ages of P and Q after four years?",
+      "as": "P আৰু Q-ৰ বৰ্তমান বয়সৰ অনুপাত 5 : 7। যদি Q, P-তকৈ 8 বছৰ ডাঙৰ হয়, তেন্তে চাৰি বছৰ পিছত P আৰু Q-ৰ বয়সৰ অনুপাত কিমান হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "4:3",
+        "3:4",
+        "3:5",
+        "Data incomplete"
+      ],
+      "as": [
+        "4:3",
+        "3:4",
+        "3:5",
+        "তথ্য অসম্পূৰ্ণ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the present ages of P and Q be 5x and 7x. Since Q is 8 years older than P, 7x − 5x = 2x = 8, so x = 4. Their present ages are P = 20 and Q = 28. After 4 years, their ages will be 24 and 32, giving the ratio 24 : 32 = 3 : 4.",
+      "as": "ধৰা হ'ল P আৰু Q-ৰ বৰ্তমান বয়স 5x আৰু 7x। দুয়োৰে পাৰ্থক্য 7x − 5x = 2x = 8, গতিকে x = 4। সেয়েহে বৰ্তমান বয়স P = 20 আৰু Q = 28। 4 বছৰ পিছত অনুপাত হ'ব (20 + 4) : (28 + 4) = 24 : 32 = 3 : 4।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002110",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the present ages of A and B is 4 : 5 respectively, and the ratio of the present ages of C and D is 7 : 5 respectively. The average of the present ages of A, B, C, and D is 27 years, and 3 years from now D's age will be 14 years less than A's present age. What is the present age of B (in years)?",
+      "as": "A আৰু B-ৰ বৰ্তমান বয়সৰ অনুপাত ক্ৰমে 4 : 5 আৰু C তথা D-ৰ বৰ্তমান বয়সৰ অনুপাত ক্ৰমে 7 : 5। A, B, C আৰু D-ৰ বৰ্তমান বয়সৰ গড় 27 বছৰ আৰু আজিৰ পৰা 3 বছৰ পিছত D-ৰ বয়স A-ৰ বৰ্তমান বয়সতকৈ 14 বছৰ কম হ'ব। B-ৰ বৰ্তমান বয়স কিমান (বছৰত)?"
+    },
+    "options": {
+      "en": [
+        "30",
+        "25",
+        "40",
+        "50"
+      ],
+      "as": [
+        "30",
+        "25",
+        "40",
+        "50"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let A = 4x, B = 5x, C = 7y, and D = 5y. Total age = 9x + 12y = 27 × 4 = 108, so 3x + 4y = 36. Also, 5y + 3 = 4x − 14 gives 4x − 5y = 17. Solving 3x + 4y = 36 and 4x − 5y = 17 yields 31x = 248, so x = 8. Thus, B's present age = 5 × 8 = 40 years.",
+      "as": "ধৰা হ'ল A = 4x, B = 5x, C = 7y, D = 5y। মুঠ বয়স 9x + 12y = 108 অৰ্থাৎ 3x + 4y = 36। আকৌ 5y + 3 = 4x − 14 অৰ্থাৎ 4x − 5y = 17। সমীকৰণ দুটা সমাধান কৰিলে x = 8 পোৱা যায়। গতিকে B-ৰ বৰ্তমান বয়স = 5 × 8 = 40 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002111",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "7 years ago, A's age was 10 years more than half of his present age. The ratio of B's age 4 years ago to A's age 4 years ago was 2 : 5. If 12 years from now C's age will be three times B's age two years ago, what is C's present age (in years)?",
+      "as": "7 বছৰ আগতে A-ৰ বয়স তেওঁৰ বৰ্তমান বয়সৰ আধা বয়সতকৈ 10 বছৰ বেছি আছিল। 4 বছৰ আগতে B-ৰ বয়স আৰু 4 বছৰ আগতে A-ৰ বয়সৰ অনুপাত 2 : 5 আছিল। যদি আজিৰ পৰা 12 বছৰ পিছত C-ৰ বয়স B-ৰ দুবছৰ আগৰ বয়সৰ তিনিগুণ হয়, তেন্তে C-ৰ বৰ্তমান বয়স কিমান (বছৰত)?"
+    },
+    "options": {
+      "en": [
+        "38",
+        "30",
+        "42",
+        "37"
+      ],
+      "as": [
+        "38",
+        "30",
+        "42",
+        "37"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let A's present age be x. Then x − 7 = x/2 + 10, giving x/2 = 17, so x = 34 years. For B's present age y: (y − 4) / (34 − 4) = 2 / 5, so y − 4 = 12 and y = 16 years. Now, C + 12 = 3 × (16 − 2) = 42, which gives C = 42 − 12 = 30 years.",
+      "as": "ধৰা হ'ল A-ৰ বৰ্তমান বয়স x। তেন্তে x − 7 = x/2 + 10 সমাধান কৰিলে x = 34 বছৰ পোৱা যায়। আকৌ (y − 4) / 30 = 2 / 5-ৰ পৰা B-ৰ বয়স y = 16 বছৰ। এতিয়া C + 12 = 3 × (16 − 2) = 42, গতিকে C = 42 − 12 = 30 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002112",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Amit is 6 years older than his wife Soma. Their son Bunny's present age is one-third of Soma's present age. If the sum of the present ages of Amit and Bunny is 54 years, what was Soma's age when Bunny was born (in years)?",
+      "as": "অমিত নিজৰ পত্নী সোমাতকৈ 6 বছৰ ডাঙৰ। তেওঁলোকৰ পুত্ৰ বান্নীৰ বৰ্তমান বয়স সোমাৰ বৰ্তমান বয়সৰ এক-তৃতীয়াংশ। যদি অমিত আৰু বান্নীৰ বৰ্তমান বয়সৰ যোগফল 54 বছৰ হয়, তেন্তে বান্নীৰ জন্মৰ সময়ত সোমাৰ বয়স কিমান আছিল (বছৰত)?"
+    },
+    "options": {
+      "en": [
+        "32",
+        "28",
+        "24",
+        "36"
+      ],
+      "as": [
+        "32",
+        "28",
+        "24",
+        "36"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let Soma's present age be x. Then Amit's age is x + 6 and Bunny's age is x / 3. Given (x + 6) + x/3 = 54, we get 4x/3 = 48, so x = 36 years (Soma) and Bunny = 36 / 3 = 12 years. When Bunny was born (12 years ago), Soma's age was 36 − 12 = 24 years.",
+      "as": "ধৰা হ'ল সোমাৰ বৰ্তমান বয়স x, গতিকে অমিতৰ বয়স x + 6 আৰু বান্নীৰ বয়স x/3। প্ৰশ্ন অনুসৰি (x + 6) + x/3 = 54 সমাধান কৰিলে x = 36 বছৰ (সোমা) আৰু বান্নী = 12 বছৰ। সেয়েহে বান্নীৰ জন্মৰ সময়ত সোমাৰ বয়স আছিল 36 − 12 = 24 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002113",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The respective ratio of the present ages of P and Q is 5 : 7. The ratio of P's age 4 years ago to Q's age 10 years later is 1 : 2. What will be the respective ratio of P's age 2 years later to Q's age 6 years later?",
+      "as": "P আৰু Q-ৰ বৰ্তমান বয়সৰ অনুপাত 5 : 7। আজিৰ পৰা 4 বছৰ আগতে P-ৰ বয়স আৰু 10 বছৰ পিছত Q-ৰ বয়সৰ অনুপাত 1 : 2। 2 বছৰ পিছত P-ৰ বয়স আৰু 6 বছৰ পিছত Q-ৰ বয়সৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2:3",
+        "1:3",
+        "7:8",
+        "5:6"
+      ],
+      "as": [
+        "2:3",
+        "1:3",
+        "7:8",
+        "5:6"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the present ages of P and Q be 5x and 7x. Given (5x − 4) / (7x + 10) = 1 / 2, cross-multiplying gives 10x − 8 = 7x + 10, so 3x = 18 and x = 6. Their present ages are 30 and 42. Thus, (30 + 2) : (42 + 6) = 32 : 48 = 2 : 3.",
+      "as": "ধৰা হ'ল P আৰু Q-ৰ বৰ্তমান বয়স 5x আৰু 7x। (5x − 4) / (7x + 10) = 1 / 2 সমাধান কৰিলে 3x = 18 অৰ্থাৎ x = 6। গতিকে বৰ্তমান বয়স 30 আৰু 42। সেয়েহে 2 বছৰ পিছত P আৰু 6 বছৰ পিছত Q-ৰ অনুপাত = 32 : 48 = 2 : 3।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002114",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the present ages of A and B is 16 : 7. 12 years from now, A's age will be twice B's age. Find the present ages of A and B?",
+      "as": "A আৰু B-ৰ বৰ্তমান বয়সৰ অনুপাত 16 : 7। আজিৰ পৰা 12 বছৰ পিছত A-ৰ বয়স B-ৰ বয়সৰ দুগুণ হ'ব। A আৰু B-ৰ বৰ্তমান বয়স নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "60 years and 28 years",
+        "80 years and 35 years",
+        "None of the above",
+        "96 years and 42 years"
+      ],
+      "as": [
+        "60 বছৰ আৰু 28 বছৰ",
+        "80 বছৰ আৰু 35 বছৰ",
+        "ওপৰৰ কোনো এটাও নহয়",
+        "96 বছৰ আৰু 42 বছৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the present ages of A and B be 16x and 7x. After 12 years, 16x + 12 = 2(7x + 12), which gives 16x + 12 = 14x + 24, so 2x = 12 and x = 6. Therefore, A's present age is 16 × 6 = 96 years and B's present age is 7 × 6 = 42 years.",
+      "as": "ধৰা হ'ল A আৰু B-ৰ বৰ্তমান বয়স 16x আৰু 7x। 12 বছৰ পিছত 16x + 12 = 2(7x + 12) সমাধান কৰিলে 2x = 12 অৰ্থাৎ x = 6। গতিকে A-ৰ বৰ্তমান বয়স = 16 × 6 = 96 বছৰ আৰু B-ৰ বৰ্তমান বয়স = 7 × 6 = 42 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002115",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "John is 3 years younger than Kiara. At that time, the sum of the ages of both at the time of marriage, Kiara and John, was 45 years. What was the age of John's younger brother Sam at the time of John's marriage if Sam was 5 years younger than John? (in years)?",
+      "as": "জন, কিয়াৰাতকৈ 3 বছৰ সৰু। বিবাহৰ সময়ত দুয়োৰে অৰ্থাৎ কিয়াৰা আৰু জনৰ বয়সৰ যোগফল 45 বছৰ আছিল। জনৰ বিবাহৰ সময়ত তেওঁৰ সৰু ভায়েক ছেমৰ বয়স কিমান আছিল যদি ছেম জনতকৈ 5 বছৰ সৰু আছিল? (বছৰত)?"
+    },
+    "options": {
+      "en": [
+        "17",
+        "15",
+        "16",
+        "20"
+      ],
+      "as": [
+        "17",
+        "15",
+        "16",
+        "20"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "At the time of marriage, let Kiara's age be x, so John's age is x − 3. Given x + (x − 3) = 45, we get 2x = 48, so x = 24 and John's age was 24 − 3 = 21 years. Since Sam was 5 years younger than John, Sam's age was 21 − 5 = 16 years.",
+      "as": "বিয়াৰ সময়ত কিয়াৰাৰ বয়স x হ'লে জনৰ বয়স আছিল x − 3। x + x − 3 = 45 সমাধান কৰিলে 2x = 48 অৰ্থাৎ x = 24, গতিকে জনৰ বয়স আছিল 24 − 3 = 21 বছৰ। যিহেতু ছেম জনতকৈ 5 বছৰ সৰু, সেয়েহে ছেমৰ বয়স আছিল 21 − 5 = 16 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002116",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the present ages of a father and son is 8 : 1. The father's age is 6 years more than the mother's age. The respective ratio of the son's and mother's ages is 1 : 7. What is the father's present age?",
+      "as": "পিতৃ আৰু পুত্ৰৰ বৰ্তমান বয়সৰ অনুপাত 8 : 1। পিতৃৰ বয়স মাতৃৰ বয়সতকৈ 6 বছৰ বেছি। পুত্ৰ আৰু মাতৃৰ বয়সৰ অনুপাত 1 : 7। পিতৃৰ বৰ্তমান বয়স কিমান?"
+    },
+    "options": {
+      "en": [
+        "56",
+        "42",
+        "36",
+        "48"
+      ],
+      "as": [
+        "56",
+        "42",
+        "36",
+        "48"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the father's present age be 8x and the son's present age be x. Since the father is 6 years older than the mother, the mother's age is 8x − 6. Given (8x − 6) / x = 7, we get 8x − 6 = 7x, so x = 6. Thus, the father's present age is 8 × 6 = 48 years.",
+      "as": "ধৰা হ'ল পিতৃৰ বৰ্তমান বয়স 8x আৰু পুত্ৰৰ বয়স x। তেন্তে মাতৃৰ বয়স হ'ব 8x − 6। প্ৰশ্ন অনুসৰি (8x − 6) / x = 7 সমাধান কৰিলে 8x − 6 = 7x অৰ্থাৎ x = 6 পোৱা যায়। গতিকে পিতৃৰ বৰ্তমান বয়স = 8 × 6 = 48 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002117",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of Jiya's age 7 years from now to her father's age 4 years from now will be 3 : 8. Today, the sum of the ages of Jiya and her father is 44 years. What is Jiya's present age?",
+      "as": "আজিৰ পৰা 7 বছৰ পিছত জিয়াৰ বয়স আৰু 4 বছৰ পিছত তাইৰ পিতৃৰ বয়সৰ অনুপাত 3 : 8 হ'ব। আজি জিয়া আৰু তাইৰ পিতৃৰ বয়সৰ যোগফল 44 বছৰ। জিয়াৰ বৰ্তমান বয়স কিমান?"
+    },
+    "options": {
+      "en": [
+        "16 years",
+        "8 years",
+        "12 years",
+        "13 years"
+      ],
+      "as": [
+        "16 বছৰ",
+        "8 বছৰ",
+        "12 বছৰ",
+        "13 বছৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let Jiya's age 7 years from now be 3x and her father's age 4 years from now be 8x, so their present ages are 3x − 7 and 8x − 4. Given that their present sum is 44, (3x − 7) + (8x − 4) = 44 gives 11x = 55 and x = 5. Hence, Jiya's present age is 3(5) − 7 = 8 years. Therefore, option (b) 8 years is correct.",
+      "as": "আজিৰ পৰা 7 বছৰ পিছত জিয়াৰ বয়স 3x আৰু পিতৃৰ বয়স 8x ধৰা হ'ল, গতিকে বৰ্তমান বয়স 3x − 7 আৰু 8x − 4। বৰ্তমান যোগফল 44 দিয়া আছে, গতিকে (3x − 7) + (8x − 4) = 44, অৰ্থাৎ 11x = 55 আৰু x = 5। সেয়ে জিয়াৰ বৰ্তমান বয়স = 3(5) − 7 = 8 বছৰ। সেয়ে সঠিক উত্তৰ (b) 8 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002118",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There were 25 teachers in a school. Their average age was 30 years. At the same time, a teacher whose age was 60 years retired and a new teacher was appointed in place of that teacher. Now the average age of the teachers decreased by 1 year. The age of the new teacher is—?",
+      "as": "এখন বিদ্যালয়ত 25 জন শিক্ষক আছিল। তেওঁলোকৰ গড় বয়স 30 বছৰ আছিল। সেই সময়তে এজন শিক্ষক, যাৰ বয়স 60 বছৰ আছিল, অৱসৰ গ্ৰহণ কৰিলে আৰু সেই শিক্ষকজনৰ ঠাইত এজন নতুন শিক্ষক নিযুক্ত হ'ল। এতিয়া শিক্ষকসকলৰ গড় বয়স 1 বছৰ কমি গ'ল। নতুন শিক্ষকজনৰ বয়স হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "25 years",
+        "30 years",
+        "35 years",
+        "40 years"
+      ],
+      "as": [
+        "25 বছৰ",
+        "30 বছৰ",
+        "35 বছৰ",
+        "40 বছৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since the average age of 25 teachers decreased by 1 year, the total age decreased by 25 × 1 = 25 years. Because the retiring teacher was 60 years old, the age of the newly appointed teacher is 60 − 25 = 35 years.",
+      "as": "25 জন শিক্ষকৰ গড় বয়স 1 বছৰ কমি যোৱাৰ অৰ্থ হৈছে মুঠ বয়স 25 × 1 = 25 বছৰ কমি গ'ল। যিহেতু অৱসৰ লোৱা শিক্ষকজনৰ বয়স 60 বছৰ আছিল, সেয়েহে নতুন শিক্ষকজনৰ বয়স হ'ব 60 − 25 = 35 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002119",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "3 years ago, the sum of the ages of all members in a 5-member family was 80 years. The average age of this family today is the same as it was 3 years ago, because a baby was born in the family during the intervening period. What is the age of the baby?",
+      "as": "5 জনীয়া এটা পৰিয়ালত 3 বছৰ আগতে সকলো সদস্যৰ বয়সৰ যোগফল 80 বছৰ আছিল। এই পৰিয়ালটোৰ 3 বছৰ আগতে যি গড় বয়স আছিল, আজিও সেয়াই আছে, কাৰণ এই সময়ছোৱাত পৰিয়ালত এটি শিশুৰ জন্ম হৈছে। শিশুটিৰ বয়স কিমান?"
+    },
+    "options": {
+      "en": [
+        "6 months",
+        "1 year",
+        "2 years",
+        "2 years 6 months"
+      ],
+      "as": [
+        "6 মাহ",
+        "1 বছৰ",
+        "2 বছৰ",
+        "2 বছৰ 6 মাহ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Three years ago, the average age of the 5 members was 80 / 5 = 16 years. Today, those 5 members have a total age of 80 + (5 × 3) = 95 years. With the newborn baby, there are 6 members whose average age is still 16 years, so their total age is 6 × 16 = 96 years. Thus, the baby's age is 96 − 95 = 1 year.",
+      "as": "3 বছৰ আগতে 5 জন সদস্যৰ গড় বয়স আছিল 80 / 5 = 16 বছৰ। বৰ্তমান সেই 5 জনৰ মুঠ বয়স 80 + 15 = 95 বছৰ। নৱজাত শিশুসহ 6 জনৰ গড় বয়স 16 বছৰ হোৱাত মুঠ বয়স = 6 × 16 = 96 বছৰ। গতিকে শিশুটিৰ বয়স = 96 − 95 = 1 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002120",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the year 2002, Meenu's age was one-third of Meera's age, whereas in 2010, Meenu's age was half of Meera's age. What is Meenu's year of birth?",
+      "as": "2002 চনত মীনুৰ বয়স মীৰাৰ বয়সৰ এক-তৃতীয়াংশ আছিল, আনহাতে 2010 চনত মীনুৰ বয়স মীৰাৰ বয়সৰ আধা আছিল। মীনুৰ জন্মৰ চন কি?"
+    },
+    "options": {
+      "en": [
+        "1992",
+        "1994",
+        "1996",
+        "1998"
+      ],
+      "as": [
+        "1992",
+        "1994",
+        "1996",
+        "1998"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let Meenu's age in 2002 be x, so Meera's age in 2002 was 3x. In 2010 (8 years later), Meenu is x + 8 and Meera is 3x + 8. Given 3x + 8 = 2(x + 8), we get 3x + 8 = 2x + 16, so x = 8 years. Since Meenu was 8 years old in 2002, her year of birth is 2002 − 8 = 1994.",
+      "as": "ধৰা হ'ল 2002 চনত মীনুৰ বয়স x, গতিকে মীৰাৰ বয়স 3x। 2010 চনত (8 বছৰ পিছত) 3x + 8 = 2(x + 8) সমাধান কৰিলে x = 8 বছৰ পোৱা যায়। যিহেতু 2002 চনত মীনুৰ বয়স 8 বছৰ আছিল, সেয়েহে তেওঁৰ জন্মৰ চন = 2002 − 8 = 1994।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002121",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ena was born 4 years after her parents' marriage. Her mother is 3 years younger than her father and 24 years older than Ena, who is 13 years old. At what age did Ena's father get married?",
+      "as": "ইনা তাইৰ মাক-দেউতাকৰ বিয়াৰ 4 বছৰ পিছত জন্ম হৈছিল। তাইৰ মাক তাইৰ দেউতাকতকৈ 3 বছৰ সৰু আৰু 13 বছৰীয়া ইনাতকৈ 24 বছৰ ডাঙৰ। ইনাৰ দেউতাকৰ কিমান বয়সত বিয়া হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "22 years",
+        "23 years",
+        "24 years",
+        "25 years"
+      ],
+      "as": [
+        "22 বছৰ",
+        "23 বছৰ",
+        "24 বছৰ",
+        "25 বছৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Ena is 13 years old, and her mother is 24 years older than her, so her mother's present age is 13 + 24 = 37 years (and at Ena's birth, mother was 24). Since Ena was born 4 years after marriage, at the time of marriage her mother's age was 24 − 4 = 20 years. Since her father is 3 years older than her mother, her father got married at 20 + 3 = 23 years.",
+      "as": "ইনাৰ জন্মৰ সময়ত মাকৰ বয়স আছিল 24 বছৰ। ইনা বিয়াৰ 4 বছৰ পিছত জন্ম হোৱাত বিয়াৰ সময়ত মাকৰ বয়স আছিল 24 − 4 = 20 বছৰ। যিহেতু দেউতাক মাকতকৈ 3 বছৰ ডাঙৰ, সেয়েহে বিয়াৰ সময়ত দেউতাকৰ বয়স আছিল 20 + 3 = 23 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002122",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The average age of a teacher and three students is 20 years. If all three students are of the same age and the difference between the age of the teacher and each student is 20 years, what is the age of the teacher?",
+      "as": "এজন শিক্ষক আৰু তিনিজন ছাত্ৰৰ গড় বয়স 20 বছৰ। যদি তিনিওজন ছাত্ৰ সমান বয়সৰ হয় আৰু শিক্ষক তথা প্ৰত্যেক ছাত্ৰৰ বয়সৰ পাৰ্থক্য 20 বছৰ হয়, তেন্তে শিক্ষকৰ বয়স কিমান?"
+    },
+    "options": {
+      "en": [
+        "25 years",
+        "30 years",
+        "35 years",
+        "45 years"
+      ],
+      "as": [
+        "25 বছৰ",
+        "30 বছৰ",
+        "35 বছৰ",
+        "45 বছৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let each student's age be x, so the teacher's age is x + 20. Since the average age of the 4 people is 20 years, their total age is 3x + (x + 20) = 4 × 20 = 80. Solving 4x + 20 = 80 gives 4x = 60 and x = 15. Thus, the teacher's age is 15 + 20 = 35 years.",
+      "as": "ধৰা হ'ল প্ৰত্যেক ছাত্ৰৰ বয়স x, গতিকে শিক্ষকৰ বয়স x + 20। চাৰিজনৰ গড় বয়স 20 হোৱাত (3x + x + 20) / 4 = 20, অৰ্থাৎ 4x + 20 = 80। ইয়াৰ পৰা 4x = 60 বা x = 15। সেয়েহে শিক্ষকৰ বয়স = 15 + 20 = 35 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002123",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Problems on ages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A father's age is nine times his son's age, and the mother's age is eight times the son's age. The sum of the ages of the father and mother is 51 years. What is the son's age?",
+      "as": "এজন পিতৃৰ বয়স তেওঁৰ পুত্ৰৰ বয়সৰ নগুণ আৰু মাতৃৰ বয়স পুত্ৰৰ বয়সৰ আঠগুণ। পিতৃ আৰু মাতৃৰ বয়সৰ যোগফল 51 বছৰ। পুত্ৰৰ বয়স কিমান?"
+    },
+    "options": {
+      "en": [
+        "7 years",
+        "5 years",
+        "4 years",
+        "3 years"
+      ],
+      "as": [
+        "7 বছৰ",
+        "5 বছৰ",
+        "4 বছৰ",
+        "3 বছৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the son's age be x years. Then the father's age is 9x and the mother's age is 8x. Since the sum of the father's and mother's ages is 51 years, 9x + 8x = 17x = 51, which gives x = 51 / 17 = 3 years.",
+      "as": "ধৰা হ'ল পুত্ৰৰ বয়স x বছৰ। তেন্তে পিতৃৰ বয়স 9x আৰু মাতৃৰ বয়স 8x। পিতৃ আৰু মাতৃৰ বয়সৰ যোগফল 51 বছৰ হোৱাত 9x + 8x = 17x = 51। ইয়াৰ পৰা x = 51 / 17 = 3 বছৰ। গতিকে পুত্ৰৰ বয়স 3 বছৰ।"
+    },
+    "source": "Problems on ages (age_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

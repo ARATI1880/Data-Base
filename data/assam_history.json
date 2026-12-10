@@ -108253,6 +108253,1868 @@
     "verified": true
   },
   {
+    "id": "MATH-002759",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of ₹8.55 in paise?",
+      "as": "₹8.55-ৰ মান পইচাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "855",
+        "85.5",
+        "8550",
+        "8.55"
+      ],
+      "as": [
+        "855",
+        "85.5",
+        "8550",
+        "8.55"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since 1 rupee is equal to 100 paise, to convert an amount from rupees into paise, we multiply the rupee value by 100. Therefore, ₹8.55 = 8.55 × 100 = 855 paise, which corresponds to option (a).",
+      "as": "আমি জানো যে 1 টকা = 100 পইচা। গতিকে টকাৰ পৰা পইচালৈ পৰিৱৰ্তন কৰিবলৈ টকাৰ মানক 100-এৰে পূৰণ কৰিব লাগিব। সেয়েহে ₹8.55 = 8.55 × 100 = 855 পইচা হ'ব, যিটো বিকল্প (a)-ত দিয়া হৈছে।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002760",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 6000 paise in rupees?",
+      "as": "6000 পইচাৰ মান টকাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹600",
+        "₹60",
+        "₹6",
+        "₹6000"
+      ],
+      "as": [
+        "₹600",
+        "₹60",
+        "₹6",
+        "₹6000"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 100 paise equals 1 rupee, to convert an amount from paise into rupees, we divide the number of paise by 100. Therefore, 6000 paise = 6000 / 100 = ₹60, which matches option (b).",
+      "as": "যিহেতু 100 পইচা = 1 ভাৰতীয় টকা, সেয়েহে পইচাৰ পৰা টকালৈ পৰিৱৰ্তন কৰিবলৈ মুঠ পইচাৰ মানক 100-এৰে হৰণ কৰিব লাগিব। গতিকে 6000 পইচা = 6000 / 100 = ₹60 হ'ব, যিটো বিকল্প (b)-ত দিয়া হৈছে।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002761",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the following: ₹65.73 + ₹80.90 + ₹5.75?",
+      "as": "তলত দিয়াটো সমাধান কৰা: ₹65.73 + ₹80.90 + ₹5.75?"
+    },
+    "options": {
+      "en": [
+        "₹153.38",
+        "₹150.38",
+        "₹152.83",
+        "₹152.38"
+      ],
+      "as": [
+        "₹153.38",
+        "₹150.38",
+        "₹152.83",
+        "₹152.38"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Adding the three amounts by aligning the decimal points: 65.73 + 80.90 = 146.63. Next, adding 5.75 to 146.63 gives 146.63 + 5.75 = ₹152.38. Hence, the correct sum is ₹152.38, which is option (d).",
+      "as": "দশমিক বিন্দু একে ৰেখাত ৰাখি তিনিওটা ৰাশি যোগ কৰিলে: প্ৰথমে 65.73 + 80.90 = 146.63 পোৱা যায়। তাৰ পিছত 146.63-ৰ সৈতে 5.75 যোগ কৰিলে 146.63 + 5.75 = ₹152.38 পোৱা যায়। গতিকে সঠিক উত্তৰ বিকল্প (d)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002762",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ramesh bought a pen for ₹65.50, a notebook for ₹32.75, and a geometry box for ₹26.45. Tell how many rupees worth of goods did he buy in total?",
+      "as": "ৰমেশে ₹65.50-ত এটা কলম, ₹32.75-ত এখন বহী আৰু ₹26.45-ত এটা জ্যামিতি বাকচ কিনিলে। তেওঁ মুঠ কিমান টকাৰ সামগ্ৰী কিনিলে?"
+    },
+    "options": {
+      "en": [
+        "₹124.7",
+        "₹123.70",
+        "₹122",
+        "₹125.70"
+      ],
+      "as": [
+        "₹124.7",
+        "₹123.70",
+        "₹122",
+        "₹125.70"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "To find the total cost of the items bought by Ramesh, we add the prices of all three items: 65.50 + 32.75 + 26.45. Adding the first two gives 98.25, and adding 26.45 gives 98.25 + 26.45 = ₹124.70 (or ₹124.7).",
+      "as": "ৰমেশে কিনা মুঠ সামগ্ৰীৰ মূল্য উলিয়াবলৈ তিনিওটা বস্তুৰ দাম যোগ কৰিব লাগিব: 65.50 + 32.75 + 26.45। প্ৰথম দুটাৰ যোগফল 98.25 আৰু তাৰ লগত 26.45 যোগ কৰিলে 98.25 + 26.45 = ₹124.70 বা ₹124.7 পোৱা যায়।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002763",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Sanjay bought 5 kg of potatoes at ₹13.5 per kg and 2 kg of onions at ₹22.5 per kg. Tell how many rupees he spent in total?",
+      "as": "সঞ্জয়ে ₹13.5 প্ৰতি কিগ্ৰা দৰত 5 কিগ্ৰা আলু আৰু ₹22.5 প্ৰতি কিগ্ৰা দৰত 2 কিগ্ৰা পিয়াজ কিনিলে। তেওঁ মুঠ কিমান টকা খৰচ কৰিলে?"
+    },
+    "options": {
+      "en": [
+        "₹112.05",
+        "₹112.50",
+        "₹36",
+        "₹252"
+      ],
+      "as": [
+        "₹112.05",
+        "₹112.50",
+        "₹36",
+        "₹252"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Cost of 5 kg of potatoes at ₹13.5 per kg = 13.5 × 5 = ₹67.50. Cost of 2 kg of onions at ₹22.5 per kg = 22.5 × 2 = ₹45.00. Adding both amounts gives the total expenditure = 67.50 + 45.00 = ₹112.50.",
+      "as": "₹13.5 প্ৰতি কিগ্ৰা দৰত 5 কিগ্ৰা আলুৰ মূল্য = 13.5 × 5 = ₹67.50। ₹22.5 প্ৰতি কিগ্ৰা দৰত 2 কিগ্ৰা পিয়াজৰ মূল্য = 22.5 × 2 = ₹45.00। গতিকে তেওঁৰ মুঠ খৰচ হ'ব = 67.50 + 45.00 = ₹112.50।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002764",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the price of 9 pencils is ₹27.45, what will be the price of one pencil?",
+      "as": "9 ডাল পেঞ্চিলৰ মূল্য ₹27.45 হ'লে, এডাল পেঞ্চিলৰ মূল্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹3.5",
+        "₹3.45",
+        "₹3.05",
+        "₹305"
+      ],
+      "as": [
+        "₹3.5",
+        "₹3.45",
+        "₹3.05",
+        "₹305"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "To find the cost of one pencil, we divide the total price of 9 pencils by 9. Dividing 27.45 by 9 gives 27.45 / 9 = ₹3.05 (since 9 × 3 = 27 and 9 × 0.05 = 0.45). Thus, option (c) is correct.",
+      "as": "এডাল পেঞ্চিলৰ মূল্য উলিয়াবলৈ 9 ডাল পেঞ্চিলৰ মুঠ মূল্যক পেঞ্চিলৰ সংখ্যা 9-এৰে হৰণ কৰিব লাগিব। গতিকে 27.45-ক 9-এৰে হৰণ কৰিলে আমি পাওঁ 27.45 / 9 = ₹3.05। সেয়েহে এডাল পেঞ্চিলৰ মূল্য হ'ব ₹3.05, অৰ্থাৎ বিকল্প (c)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002765",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the price of 15 metres of cloth is ₹450, what will be the price of 10 metres of cloth?",
+      "as": "15 মিটাৰ কাপোৰৰ মূল্য ₹450 হ'লে, 10 মিটাৰ কাপোৰৰ মূল্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹675",
+        "₹300",
+        "₹30",
+        "₹45"
+      ],
+      "as": [
+        "₹675",
+        "₹300",
+        "₹30",
+        "₹45"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "First, find the price of 1 metre of cloth by dividing ₹450 by 15, which gives 450 / 15 = ₹30 per metre. Multiplying the unit price by 10 metres gives the cost of 10 metres of cloth = 30 × 10 = ₹300.",
+      "as": "প্ৰথমে 1 মিটাৰ কাপোৰৰ মূল্য উলিয়াবলৈ মুঠ মূল্য ₹450-ক 15 মিটাৰেৰে হৰণ কৰিলে 450 / 15 = ₹30 পোৱা যায়। গতিকে 10 মিটাৰ কাপোৰৰ মূল্য হ'ব 1 মিটাৰ কাপোৰৰ মূল্যৰ 10 গুণ, অৰ্থাৎ 30 × 10 = ₹300।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002766",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of ₹2670.70 in paise?",
+      "as": "₹2670.70-ৰ মান পইচাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "26.707",
+        "267070",
+        "2670.7",
+        "26707"
+      ],
+      "as": [
+        "26.707",
+        "267070",
+        "2670.7",
+        "26707"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 1 rupee equals 100 paise, converting a rupee amount into paise requires multiplying the rupee value by 100 (shifting the decimal point two places to the right). Therefore, ₹2670.70 = 2670.70 × 100 = 267070 paise, matching option (b).",
+      "as": "আমি জানো যে 1 টকা = 100 পইচা। টকাৰ পৰা পইচালৈ পৰিৱৰ্তন কৰিবলৈ টকাৰ মানক 100-এৰে পূৰণ কৰিব লাগে (অৰ্থাৎ দশমিক বিন্দুটো দুঘৰ সোঁফালে যাব)। গতিকে ₹2670.70 = 2670.70 × 100 = 267070 পইচা, যিটো বিকল্প (b)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002767",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 8400 paise in rupees?",
+      "as": "8400 পইচাৰ মান টকাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹84",
+        "₹840",
+        "₹8440",
+        "₹8.4"
+      ],
+      "as": [
+        "₹84",
+        "₹840",
+        "₹8440",
+        "₹8.4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since 100 paise equals 1 Indian rupee, converting an amount from paise into rupees requires dividing the total number of paise by 100. Dividing 8400 by 100 gives 8400 / 100 = ₹84, which corresponds to option (a).",
+      "as": "যিহেতু 100 পইচা = 1 ভাৰতীয় টকা, গতিকে পইচাৰ পৰা টকালৈ পৰিৱৰ্তন কৰিবলৈ পইচাৰ সংখ্যাটোক 100-এৰে হৰণ কৰিব লাগিব, অৰ্থাৎ দশমিক বিন্দু দুটা স্থান বাওঁফালে ঠেলিব লাগিব। সেয়েহে 8400 পইচা = 8400 / 100 = ₹84 হ'ব, আৰু ₹84 = 84 × 100 = 8400 পইচা বুলি উলটি পৰীক্ষা কৰিও সত্য পোৱা যায়। যিটো বিকল্প (a)-ত দিয়া হৈছে।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002768",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Solve the following: ₹35.73 + ₹84.90 + ₹15.75?",
+      "as": "তলত দিয়াটো সমাধান কৰা: ₹35.73 + ₹84.90 + ₹15.75?"
+    },
+    "options": {
+      "en": [
+        "₹134.38",
+        "₹135.38",
+        "₹136.38",
+        "₹137.38"
+      ],
+      "as": [
+        "₹134.38",
+        "₹135.38",
+        "₹136.38",
+        "₹137.38"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Adding the three currency amounts step by step while keeping the decimal points aligned: 35.73 + 84.90 = 120.63. Then adding 15.75 to 120.63 gives 120.63 + 15.75 = ₹136.38. Hence, the correct answer is ₹136.38, option (c).",
+      "as": "দশমিক বিন্দু একে ৰেখাত ৰাখি প্ৰথমে 35.73 আৰু 84.90 যোগ কৰিলে 120.63 পোৱা যায়। তাৰ পিছত 120.63-ৰ সৈতে 15.75 যোগ কৰিলে 120.63 + 15.75 = ₹136.38 পোৱা যায়। গতিকে সঠিক উত্তৰ হ'ল বিকল্প (c) ₹136.38।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002769",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many languages appear on an Indian currency note?",
+      "as": "ভাৰতীয় কাৰেন্সী নোটত কিমানটা ভাষা থাকে?"
+    },
+    "options": {
+      "en": [
+        "13",
+        "15",
+        "17",
+        "20"
+      ],
+      "as": [
+        "13",
+        "15",
+        "17",
+        "20"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "An Indian currency note displays a total of 17 languages: 15 regional languages are printed in the language panel on the reverse side of the note, in addition to Hindi and English printed prominently on the front and back.",
+      "as": "ভাৰতীয় কাৰেন্সী নোটত মুঠ 17 টা ভাষা থাকে। নোটৰ পিছফালৰ ভাষা পেনেলত অসমীয়াকে ধৰি 15 টা আঞ্চলিক ভাৰতীয় ভাষা ছপা কৰা থাকে আৰু তাৰ উপৰিও নোটখনৰ সন্মুখ আৰু পিছফালে হিন্দী আৰু ইংৰাজী ভাষা ব্যৱহাৰ কৰা হয়।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002770",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When was the symbol (₹) for Indian currency chosen?",
+      "as": "ভাৰতীয় মুদ্ৰাৰ বাবে প্ৰতীক চিহ্ন (₹) কেতিয়া নিৰ্বাচন কৰা হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "2009",
+        "2010",
+        "2012",
+        "2013"
+      ],
+      "as": [
+        "2009",
+        "2010",
+        "2012",
+        "2013"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The official symbol for the Indian Rupee (₹) was selected and adopted by the Government of India on 15 July 2010 following an open public design competition, giving the Indian currency a distinct and recognizable international identity.",
+      "as": "ভাৰতীয় টকাৰ আনুষ্ঠানিক প্ৰতীক চিহ্ন (₹) ভাৰত চৰকাৰে এখন ৰাজহুৱা প্ৰতিযোগিতাৰ পিছত 2010 চনৰ 15 জুলাই তাৰিখে নিৰ্বাচন আৰু গ্ৰহণ কৰিছিল। এই প্ৰতিযোগিতাত ড° ডি. উদয় কুমাৰৰ ডিজাইন নিৰ্বাচিত হৈছিল। ইয়াৰ ফলত আন্তঃৰাষ্ট্ৰীয় পৰ্যায়ত ভাৰতীয় মুদ্ৰাই এক সুকীয়া পৰিচয় লাভ কৰে, গতিকে সঠিক উত্তৰ বিকল্প (b) 2010 চন।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002771",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Who designed the symbol (₹) for Indian currency?",
+      "as": "ভাৰতীয় মুদ্ৰাৰ বাবে প্ৰতীক চিহ্ন (₹) কোনে ডিজাইন কৰিছিল?"
+    },
+    "options": {
+      "en": [
+        "Dr. Raghuram Rajan",
+        "Dr. Uday Shankar",
+        "Dr. Udaya Kumar",
+        "None of these"
+      ],
+      "as": [
+        "ড° ৰঘুৰাম ৰাজন",
+        "ড° উদয় শংকৰ",
+        "ড° উদয় কুমাৰ",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The Indian Rupee symbol (₹) was designed by Dr. D. Udaya Kumar, a postgraduate design student from IIT Bombay (later professor at IIT Guwahati), blending the Devanagari letter 'र' and the Roman capital letter 'R'.",
+      "as": "ভাৰতীয় মুদ্ৰাৰ প্ৰতীক চিহ্ন (₹)-ৰ ডিজাইন ড° ডি. উদয় কুমাৰে তৈয়াৰ কৰিছিল। এই বিশেষ চিহ্নটোত দেৱনাগৰী আখৰ 'र' আৰু ৰোমান বৰফলাৰ আখৰ 'R'-ৰ এক সুন্দৰ সংমিশ্ৰণ ঘটোৱা হৈছে, লগতে ওপৰৰ সমান্তৰাল ৰেখাডালে তিৰ্যক ৰেখাৰ সৈতে মিলি ভাৰতীয় পতাকাৰ ত্ৰিৰঙাৰ ইংগিত দিয়ে। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002772",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the ISO code of the Indian Rupee?",
+      "as": "ভাৰতীয় টকাৰ ISO ক'ড কি?"
+    },
+    "options": {
+      "en": [
+        "INR",
+        "IR",
+        "RBI",
+        "INC"
+      ],
+      "as": [
+        "INR",
+        "IR",
+        "RBI",
+        "INC"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Under the international ISO 4217 currency code standard, the official three-letter currency code assigned to the Indian Rupee is INR, where 'IN' represents the country code for India and 'R' represents Rupee. Hence, option (a) is correct.",
+      "as": "আন্তঃৰাষ্ট্ৰীয় ISO 4217 মুদ্ৰা মানদণ্ড অনুসৰি ভাৰতীয় টকাৰ আনুষ্ঠানিক তিনি আখৰযুক্ত ক'ড হৈছে INR, য'ত প্ৰথম দুটা আখৰ 'IN'-এ ইণ্ডিয়া (India) আৰু 'R'-এ ৰুপী (Rupee) বুজায়। এই ক'ড বেংকিং আৰু আন্তঃৰাষ্ট্ৰীয় বিত্তীয় লেনদেনত ব্যৱহাৰ হয়, আনহাতে RBI হৈছে ভাৰতৰ কেন্দ্ৰীয় বেংকৰ নাম। গতিকে সঠিক উত্তৰ বিকল্প (a)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002773",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "By whom is the money supply in India controlled?",
+      "as": "ভাৰতত মুদ্ৰা যোগান কাৰ দ্বাৰা নিয়ন্ত্ৰিত হয়?"
+    },
+    "options": {
+      "en": [
+        "Ministry of Finance",
+        "Stock Market",
+        "SBI",
+        "Reserve Bank of India"
+      ],
+      "as": [
+        "বিত্ত মন্ত্ৰালয়",
+        "শ্বেয়াৰ বজাৰ",
+        "এছ.বি.আই. (SBI)",
+        "ভাৰতীয় ৰিজাৰ্ভ বেংক"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In India, the Reserve Bank of India (RBI), functioning as the nation's central bank, holds the primary responsibility for formulating monetary policy, regulating commercial banks, and controlling the overall money supply and credit in the Indian economy.",
+      "as": "ভাৰতৰ কেন্দ্ৰীয় বেংক হিচাপে ভাৰতীয় ৰিজাৰ্ভ বেংক (RBI)-এ দেশৰ মুদ্ৰা নীতি প্ৰণয়ন কৰে, বাণিজ্যিক বেংকসমূহ নিয়ন্ত্ৰণ কৰে আৰু ভাৰতীয় অৰ্থনীতিত মুদ্ৰাৰ যোগান তথা ঋণ নিয়ন্ত্ৰণ কৰে। বিত্ত মন্ত্ৰালয়ে বাজেট আৰু কৰ সংক্ৰান্তীয় নীতি চম্ভালে, কিন্তু মুদ্ৰাৰ যোগানৰ নিয়ন্ত্ৰণ তেওঁলোকৰ হাতত নাই। গতিকে সঠিক উত্তৰ বিকল্প (d)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002774",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Who has the sole authority to issue paper currency notes in India?",
+      "as": "ভাৰতত কাগজী নোট মুদ্ৰা জাৰী কৰাৰ সম্পূৰ্ণ অধিকাৰ কাৰ হাতত আছে?"
+    },
+    "options": {
+      "en": [
+        "Government of India",
+        "Reserve Bank of India",
+        "Finance Commission",
+        "Central Bank of India"
+      ],
+      "as": [
+        "ভাৰত চৰকাৰ",
+        "ভাৰতীয় ৰিজাৰ্ভ বেংক",
+        "বিত্ত আয়োগ",
+        "চেণ্ট্ৰেল বেংক অৱ ইণ্ডিয়া"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Under Section 22 of the Reserve Bank of India Act, the Reserve Bank of India (RBI) has the sole right to issue paper currency notes in India (except the one-rupee note, which is issued by the Ministry of Finance).",
+      "as": "ভাৰতীয় ৰিজাৰ্ভ বেংক আইনৰ ধাৰা 22 অনুসৰি ভাৰতত কাগজী নোট মুদ্ৰা জাৰী কৰাৰ একচেটিয়া অধিকাৰ ভাৰতীয় ৰিজাৰ্ভ বেংকৰ হাতত আছে, কেৱল এটকীয়া নোটখন ভাৰত চৰকাৰৰ বিত্ত মন্ত্ৰালয়ে জাৰী কৰে। এই অধিকাৰৰ জৰিয়তে দেশত নোটৰ যোগান নিয়ন্ত্ৰিত হয়। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002775",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Who issues the one-rupee note?",
+      "as": "এটকীয়া নোটখন কোনে জাৰী কৰে?"
+    },
+    "options": {
+      "en": [
+        "Reserve Bank of India",
+        "State Bank of India",
+        "Ministry of Finance",
+        "National Stock Exchange"
+      ],
+      "as": [
+        "ভাৰতীয় ৰিজাৰ্ভ বেংক",
+        "ভাৰতীয় ষ্টেট বেংক",
+        "বিত্ত মন্ত্ৰালয়",
+        "নেচনেল ষ্টক এক্সচেঞ্জ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "While the Reserve Bank of India issues all currency notes of denominations ₹2 and above, the one-rupee note is issued directly by the Ministry of Finance, Government of India, under the Coinage Act. Hence, option (c) is correct.",
+      "as": "ভাৰতীয় ৰিজাৰ্ভ বেংকে দুই টকা আৰু তাৰ ওপৰৰ সকলো নোট জাৰী কৰিলেও, এটকীয়া নোটখন ভাৰত চৰকাৰৰ বিত্ত মন্ত্ৰালয়ে মুদ্ৰা আইনৰ অধীনত জাৰী কৰে। সেয়েহে এটকীয়া নোটৰ ক্ষেত্ৰত সঠিক উত্তৰ হ'ব বিকল্প (c) বিত্ত মন্ত্ৰালয়, আৰু বাকী নোটসমূহৰ বাবে RBI দায়ী।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002776",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Whose signature is on a one-rupee note?",
+      "as": "এটকীয়া নোটত কাৰ স্বাক্ষৰ থাকে?"
+    },
+    "options": {
+      "en": [
+        "RBI Governor",
+        "Finance Minister",
+        "Finance Secretary",
+        "Prime Minister"
+      ],
+      "as": [
+        "আৰ.বি.আই. গৱৰ্ণৰ",
+        "বিত্ত মন্ত্ৰী",
+        "বিত্ত সচিব",
+        "প্ৰধানমন্ত্ৰী"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Because the one-rupee note is issued directly by the Ministry of Finance, Government of India rather than the Reserve Bank of India, it does not carry the RBI Governor's signature; instead, it bears the signature of the Finance Secretary.",
+      "as": "যিহেতু এটকীয়া নোটখন ভাৰতীয় ৰিজাৰ্ভ বেংকৰ সলনি ভাৰত চৰকাৰৰ বিত্ত মন্ত্ৰালয়ে জাৰী কৰে, সেয়েহে এই নোটত ৰিজাৰ্ভ বেংকৰ গৱৰ্ণৰৰ সলনি ভাৰত চৰকাৰৰ বিত্ত সচিবৰ স্বাক্ষৰ থাকে। আনহাতে দুই টকা আৰু তাৰ ওপৰৰ নোটত RBI গৱৰ্ণৰৰ স্বাক্ষৰ থাকে। গতিকে সঠিক উত্তৰ বিকল্প (c)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002777",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Who is authorised to issue coins in India?",
+      "as": "ভাৰতত মুদ্ৰা (চিক্কা) জাৰী কৰাৰ বাবে কোন কৰ্তৃত্বপ্ৰাপ্ত?"
+    },
+    "options": {
+      "en": [
+        "Ministry of Finance",
+        "Planning Commission",
+        "Reserve Bank of India",
+        "State Bank of India"
+      ],
+      "as": [
+        "বিত্ত মন্ত্ৰালয়",
+        "পৰিকল্পনা আয়োগ",
+        "ভাৰতীয় ৰিজাৰ্ভ বেংক",
+        "ভাৰতীয় ষ্টেট বেংক"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Under the Coinage Act, the Ministry of Finance, Government of India, holds the sole legal authority to mint and issue coins of various denominations in India, although the Reserve Bank of India manages their distribution into public circulation.",
+      "as": "ভাৰতৰ মুদ্ৰা আইন (Coinage Act)-ৰ অধীনত ভাৰতত বিভিন্ন মূল্যৰ চিক্কা বা মুদ্ৰা প্ৰস্তুত আৰু জাৰী কৰাৰ একচেটিয়া অধিকাৰ ভাৰত চৰকাৰৰ বিত্ত মন্ত্ৰালয়ৰ হাতত আছে, আনহাতে ৰিজাৰ্ভ বেংকে এইবোৰ ৰাইজৰ মাজত বিতৰণ কৰাৰ দায়িত্ব পালন কৰে।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002778",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Whose motif is printed on the back of the new ₹2000 note?",
+      "as": "₹2000-ৰ নতুন নোটৰ পিছফালে কাৰ ছবি ছপা কৰা হৈছে?"
+    },
+    "options": {
+      "en": [
+        "Red Fort",
+        "Sanchi Stupa",
+        "Mangalyaan",
+        "Rani ki Vav"
+      ],
+      "as": [
+        "লালকিল্লা",
+        "সাঁচী স্তূপ",
+        "মংগলযান",
+        "ৰাণী কী বাৱ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The reverse side of the magenta-coloured ₹2000 Indian banknote in the Mahatma Gandhi (New) series features the motif of Mangalyaan (the Mars Orbiter Mission), celebrating India's first successful interplanetary space mission. Hence, option (c) is correct.",
+      "as": "মহাত্মা গান্ধী (নতুন) শৃংখলাৰ ₹2000-ৰ নতুন ভাৰতীয় নোটখনৰ পিছফালে ভাৰতৰ প্ৰথম সফল আন্তঃগ্ৰহ মহাকাশ অভিযান 'মংগলযান'-ৰ ছবি ছপা কৰা হৈছে, যিয়ে দেশৰ বিজ্ঞান আৰু প্ৰযুক্তিগত সাফল্যক দৰ্শায়। এই নোটখনৰ ৰং মেজেন্টা আৰু সন্মুখত মহাত্মা গান্ধীৰ প্ৰতিকৃতি আছে। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002779",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Whose motif is depicted on the back of the new ₹500 note?",
+      "as": "₹500-ৰ নতুন নোটৰ পিছফালে কাৰ ছবি অংকিত হৈ আছে?"
+    },
+    "options": {
+      "en": [
+        "Red Fort",
+        "Rani ki Vav",
+        "Hampi",
+        "Sanchi Stupa"
+      ],
+      "as": [
+        "লালকিল্লা",
+        "ৰাণী কী বাৱ",
+        "হাম্পী",
+        "সাঁচী স্তূপ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The reverse side of the stone-grey ₹500 Indian banknote in the Mahatma Gandhi (New) series depicts the iconic Red Fort (Lal Qila) in New Delhi, representing India's rich historical and architectural heritage. Thus, option (a) is correct.",
+      "as": "মহাত্মা গান্ধী (নতুন) শৃংখলাৰ ₹500-ৰ নতুন ভাৰতীয় নোটখনৰ পিছফালে ভাৰতৰ ঐতিহাসিক স্থাপত্য দিল্লীৰ বিখ্যাত লালকিল্লাৰ ছবি অংকিত কৰা হৈছে, যিয়ে দেশৰ চহকী ঐতিহ্যক প্ৰতিফলিত কৰে। এই নোটখনৰ ৰং শিল-ধূসৰ। গতিকে সঠিক উত্তৰ হ'ব বিকল্প (a) লালকিল্লা।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002780",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Whose picture is printed on the back of the new ₹200 note?",
+      "as": "₹200-ৰ নতুন নোটৰ পিছফালে কাৰ ছবি ছপা কৰা হৈছে?"
+    },
+    "options": {
+      "en": [
+        "Sanchi Stupa",
+        "Taj Mahal",
+        "Rani ki Vav",
+        "Konark Temple"
+      ],
+      "as": [
+        "সাঁচী স্তূপ",
+        "তাজমহল",
+        "ৰাণী কী বাৱ",
+        "কোণাৰ্ক মন্দিৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The reverse side of the bright yellow ₹200 Indian banknote in the Mahatma Gandhi (New) series features the motif of the Sanchi Stupa located in Madhya Pradesh, celebrating India's ancient cultural and architectural heritage. Hence, option (a) is correct.",
+      "as": "মহাত্মা গান্ধী (নতুন) শৃংখলাৰ ₹200-ৰ নতুন ভাৰতীয় নোটখনৰ পিছফালে মধ্যপ্ৰদেশত অৱস্থিত ঐতিহাসিক সাঁচী স্তূপৰ ছবি ছপা কৰা হৈছে। ই ভাৰতৰ প্ৰাচীন বৌদ্ধ স্থাপত্য আৰু সাংস্কৃতিক ঐতিহ্যক প্ৰতিফলিত কৰে, আৰু নোটখনৰ ৰং উজ্জ্বল হালধীয়া। গতিকে সঠিক উত্তৰ বিকল্প (a)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002781",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Whose motif is printed on the back of the new ₹100 note?",
+      "as": "₹100-ৰ নতুন নোটৰ পিছফালে কাৰ ছবি ছপা কৰা হৈছে?"
+    },
+    "options": {
+      "en": [
+        "Konark Temple",
+        "Hampi",
+        "Rani ki Vav",
+        "None of these"
+      ],
+      "as": [
+        "কোণাৰ্ক মন্দিৰ",
+        "হাম্পী",
+        "ৰাণী কী বাৱ",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The reverse side of the lavender-coloured ₹100 Indian banknote in the Mahatma Gandhi (New) series features the motif of 'Rani ki Vav' (the Queen's Stepwell) located in Patan, Gujarat, a UNESCO World Heritage Site. Thus, option (c) is correct.",
+      "as": "মহাত্মা গান্ধী (নতুন) শৃংখলাৰ ₹100-ৰ নতুন ভাৰতীয় নোটখনৰ পিছফালে গুজৰাটৰ পাটনত অৱস্থিত ইউনেস্ক'ৰ বিশ্ব ঐতিহ্য ক্ষেত্ৰ 'ৰাণী কী বাৱ' (ৰাণীৰ খটখটিযুক্ত কুঁৱা)-ৰ ছবি ছপা কৰা হৈছে। এই নোটখনৰ ৰং বেঙুনীয়া। গতিকে সঠিক উত্তৰ হ'ব বিকল্প (c)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002782",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Whose motif is printed on the back of the new ₹50 note?",
+      "as": "₹50-ৰ নতুন নোটৰ পিছফালে কাৰ ছবি ছপা কৰা হৈছে?"
+    },
+    "options": {
+      "en": [
+        "Rani ki Vav",
+        "Konark Temple",
+        "Chariot of Hampi",
+        "Red Fort"
+      ],
+      "as": [
+        "ৰাণী কী বাৱ",
+        "কোণাৰ্ক মন্দিৰ",
+        "হাম্পীৰ ৰথ",
+        "লালকিল্লা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The reverse side of the fluorescent blue ₹50 Indian banknote in the Mahatma Gandhi (New) series features the motif of the Stone Chariot of Hampi in Karnataka, showcasing India's magnificent Vijayanagara architectural heritage. Hence, option (c) is correct.",
+      "as": "মহাত্মা গান্ধী (নতুন) শৃংখলাৰ ₹50-ৰ নতুন ভাৰতীয় নোটখনৰ পিছফালে কৰ্ণাটকৰ হাম্পীত থকা বিখ্যাত শিলৰ ৰথ (হাম্পীৰ ৰথ)-ৰ ছবি ছপা কৰা হৈছে, যিয়ে বিজয়নগৰ সাম্ৰাজ্যৰ স্থাপত্য আৰু ভাৰতৰ সাংস্কৃতিক ঐতিহ্যক দৰ্শায়। নোটখনৰ ৰং ফ্ল'ৰেছেণ্ট নীলা। গতিকে বিকল্প (c) সঠিক।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002783",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Whose picture is printed on the back of the new ₹20 note?",
+      "as": "₹20-ৰ নতুন নোটৰ পিছফালে কাৰ ছবি ছপা কৰা হৈছে?"
+    },
+    "options": {
+      "en": [
+        "Elephanta Caves",
+        "Ellora Caves",
+        "Ajanta Caves",
+        "None of these"
+      ],
+      "as": [
+        "এলিফেণ্টা গুহা",
+        "ইলোৰা গুহা",
+        "অজন্তা গুহা",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The reverse side of the greenish-yellow ₹20 Indian banknote in the Mahatma Gandhi (New) series features the motif of the Ellora Caves located in Maharashtra, depicting India's ancient rock-cut cave temple architecture. Therefore, option (b) is correct.",
+      "as": "মহাত্মা গান্ধী (নতুন) শৃংখলাৰ ₹20-ৰ নতুন ভাৰতীয় নোটখনৰ পিছফালে মহাৰাষ্ট্ৰত অৱস্থিত ঐতিহাসিক ইলোৰা গুহাসমূহৰ ছবি ছপা কৰা হৈছে। ই ভাৰতৰ প্ৰাচীন শিল কটা স্থাপত্য কলাক প্ৰতিফলিত কৰে, আৰু নোটখনৰ ৰং সেউজ-হালধীয়া। গতিকে সঠিক উত্তৰ বিকল্প (b)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002784",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Whose picture is printed on the back of the new ₹10 note?",
+      "as": "₹10-ৰ নতুন নোটৰ পিছফালে কাৰ ছবি ছপা কৰা হৈছে?"
+    },
+    "options": {
+      "en": [
+        "Jagannath Temple",
+        "Konark Sun Temple",
+        "Golden Temple",
+        "Somnath Temple"
+      ],
+      "as": [
+        "জগন্নাথ মন্দিৰ",
+        "কোণাৰ্ক সূৰ্য মন্দিৰ",
+        "স্বৰ্ণ মন্দিৰ",
+        "সোমনাথ মন্দিৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The reverse side of the chocolate-brown ₹10 Indian banknote in the Mahatma Gandhi (New) series features the motif of the Konark Sun Temple in Odisha, famous worldwide for its intricately carved stone chariot wheels. Hence, option (b) is correct.",
+      "as": "মহাত্মা গান্ধী (নতুন) শৃংখলাৰ ₹10-ৰ নতুন ভাৰতীয় নোটখনৰ পিছফালে ওড়িশাৰ বিখ্যাত কোণাৰ্ক সূৰ্য মন্দিৰৰ শিলৰ ৰথৰ চকাৰ ছবি ছপা কৰা হৈছে। ই ভাৰতৰ গৌৰৱময় ঐতিহ্য আৰু স্থাপত্য কলাৰ প্ৰতীক, আৰু নোটখনৰ ৰং চক'লেট-ব্ৰাউন। গতিকে বিকল্প (b) সঠিক।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002785",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following banks is the central bank of India?",
+      "as": "তলত উল্লেখ কৰাসমূহৰ ভিতৰত কোনটো বেংক ভাৰতৰ কেন্দ্ৰীয় বেংক?"
+    },
+    "options": {
+      "en": [
+        "State Bank of India",
+        "Union Bank of India",
+        "Bank of India",
+        "Reserve Bank of India"
+      ],
+      "as": [
+        "ষ্টেট বেংক অৱ ইণ্ডিয়া",
+        "ইউনিয়ন বেংক অৱ ইণ্ডিয়া",
+        "বেংক অৱ ইণ্ডিয়া",
+        "ৰিজাৰ্ভ বেংক অৱ ইণ্ডিয়া"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The Reserve Bank of India (RBI) serves as the central bank of India, responsible for regulating the country's banking system, issuing paper currency, managing foreign exchange reserves, and controlling monetary policy to ensure financial stability. Hence, option (d) is correct.",
+      "as": "ৰিজাৰ্ভ বেংক অৱ ইণ্ডিয়া (RBI) ভাৰতৰ কেন্দ্ৰীয় বেংক। ই দেশৰ বেংকিং ব্যৱস্থা নিয়ন্ত্ৰণ কৰে, কাগজী মুদ্ৰা জাৰী কৰে, বৈদেশিক মুদ্ৰা ভাণ্ডাৰ পৰিচালনা কৰে আৰু বিত্তীয় সুস্থিৰতাৰ বাবে মুদ্ৰা নীতি চলায়। ভাৰতীয় ষ্টেট বেংক আৰু ইউনিয়ন বেংক হৈছে চৰকাৰী মালিকানাধীন বাণিজ্যিক বেংক। গতিকে বিকল্প (d) সঠিক।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002786",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The terminology 'Bull and Bear' is related to which of the following?",
+      "as": "'বুল এণ্ড বিয়েৰ' (Bull and Bear) শব্দাৱলী কিহৰ সৈতে জড়িত?"
+    },
+    "options": {
+      "en": [
+        "Foreign Exchange Reserve",
+        "Banking",
+        "Stock Market",
+        "Internal Trade"
+      ],
+      "as": [
+        "বৈদেশিক মুদ্ৰা ভাণ্ডাৰ",
+        "বেংকিং",
+        "ষ্টক মাৰ্কেট",
+        "আভ্যন্তৰীণ বাণিজ্য"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The terms 'Bull' and 'Bear' are widely used in the stock market. A 'Bull' market refers to a period of rising share prices and investor optimism, whereas a 'Bear' market refers to falling prices and pessimism.",
+      "as": "'বুল এণ্ড বিয়েৰ' (Bull and Bear) শব্দাৱলী শ্বেয়াৰ বজাৰ বা ষ্টক মাৰ্কেটৰ সৈতে জড়িত। বজাৰত শ্বেয়াৰৰ মূল্য ক্ৰমাগতভাৱে বৃদ্ধি পালে 'বুল' বজাৰ আৰু মূল্য হ্ৰাস পালে 'বিয়েৰ' বজাৰ বুলি কোৱা হয়। গতিকে সঠিক উত্তৰ বিকল্প (c)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002787",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In which year was NABARD established?",
+      "as": "কোন চনত নাবাৰ্ড (NABARD) স্থাপন কৰা হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "1992",
+        "1962",
+        "1982",
+        "1952"
+      ],
+      "as": [
+        "1992",
+        "1962",
+        "1982",
+        "1952"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The National Bank for Agriculture and Rural Development (NABARD) was established on 12 July 1982 on the recommendations of the B. Sivaraman Committee to promote sustainable agriculture, credit flow, and rural development across India. Hence, option (c) is correct.",
+      "as": "ভাৰতত কৃষি আৰু গ্ৰাম্য উন্নয়নৰ বাবে নেচনেল বেংক ফৰ এগ্ৰিকালচাৰ এণ্ড ৰুৰেল ডেভেলপমেণ্ট (NABARD) 1982 চনৰ 12 জুলাই তাৰিখে বি. শিৱৰামন সমিতিৰ পৰামৰ্শ মতে স্থাপন কৰা হৈছিল। ই গ্ৰাম্য বেংকসমূহক পুঁজি যোগান ধৰি কৃষি ঋণৰ প্ৰসাৰ ঘটায়। গতিকে সঠিক উত্তৰ বিকল্প (c) 1982।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002788",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When did the nationalisation of banks take place for the first time in India?",
+      "as": "ভাৰতত প্ৰথমবাৰৰ বাবে বেংকসমূহৰ ৰাষ্ট্ৰীয়কৰণ কেতিয়া হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "In 1950",
+        "In 1960",
+        "In 1969",
+        "In 1979"
+      ],
+      "as": [
+        "1950 চনত",
+        "1960 চনত",
+        "1969 চনত",
+        "1979 চনত"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The first major nationalisation of commercial banks in independent India took place on 19 July 1969, when the Government of India nationalised 14 major private commercial banks to expand banking access across the country. Therefore, option (c) is correct.",
+      "as": "স্বাধীন ভাৰতত প্ৰথমবাৰৰ বাবে 1969 চনৰ 19 জুলাই তাৰিখে 14 টা প্ৰধান ব্যক্তিগত বাণিজ্যিক বেংকৰ ৰাষ্ট্ৰীয়কৰণ কৰা হৈছিল। ইয়াৰ মূল উদ্দেশ্য আছিল দেশৰ সাধাৰণ জনতাৰ বাবে বেংকিং সেৱা সহজলভ্য কৰা। গতিকে সঠিক উত্তৰ বিকল্প (c)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002789",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When was the RBI established?",
+      "as": "RBI কেতিয়া স্থাপন কৰা হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "1 January, 1935",
+        "1 April, 1935",
+        "15 August, 1947",
+        "1 January, 1949"
+      ],
+      "as": [
+        "1 জানুৱাৰী, 1935",
+        "1 এপ্ৰিল, 1935",
+        "15 আগষ্ট, 1947",
+        "1 জানুৱাৰী, 1949"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The Reserve Bank of India (RBI) was established on 1 April 1935 in accordance with the provisions of the Reserve Bank of India Act, 1934, initially with its central office in Kolkata before moving to Mumbai in 1937.",
+      "as": "ভাৰতীয় ৰিজাৰ্ভ বেংক আইন, 1934-ৰ বিধান অনুসৰি 1935 চনৰ 1 এপ্ৰিল তাৰিখে ভাৰতীয় ৰিজাৰ্ভ বেংক (RBI) স্থাপন কৰা হৈছিল, যি প্ৰথমে কলকাতাত আৰম্ভ হৈ পিছত 1937 চনত মুম্বাইলৈ স্থানান্তৰিত হয়। গতিকে সঠিক উত্তৰ বিকল্প (b)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002790",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When was the RBI nationalised?",
+      "as": "RBI-ৰ ৰাষ্ট্ৰীয়কৰণ কেতিয়া কৰা হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "1 January, 1935",
+        "1 April, 1935",
+        "15 August, 1947",
+        "1 January, 1949"
+      ],
+      "as": [
+        "1 জানুৱাৰী, 1935",
+        "1 এপ্ৰিল, 1935",
+        "15 আগষ্ট, 1947",
+        "1 জানুৱাৰী, 1949"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Although the Reserve Bank of India began operations in 1935 as a privately owned shareholders' bank, it was nationalised by the Government of India on 1 January 1949 under the Reserve Bank (Transfer to Public Ownership) Act, 1948.",
+      "as": "1935 চনত ব্যক্তিগত অংশীদাৰিত্বৰ বেংক হিচাপে স্থাপিত হোৱা ভাৰতীয় ৰিজাৰ্ভ বেংকক স্বাধীনতাৰ পিছত 1949 চনৰ 1 জানুৱাৰী তাৰিখে ভাৰত চৰকাৰে ৰাষ্ট্ৰীয়কৰণ কৰি ৰাজহুৱা মালিকানাধীন কেন্দ্ৰীয় বেংকলৈ ৰূপান্তৰিত কৰিছিল। ইয়াৰ পিছতহে ই সম্পূৰ্ণৰূপে ৰাষ্ট্ৰৰ নিয়ন্ত্ৰণলৈ আহে। গতিকে সঠিক উত্তৰ বিকল্প (d)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002791",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Where is the headquarters of the RBI located?",
+      "as": "RBI-ৰ মুখ্য কাৰ্যালয় ক'ত অৱস্থিত?"
+    },
+    "options": {
+      "en": [
+        "Mumbai",
+        "Delhi",
+        "Kolkata",
+        "Bengaluru"
+      ],
+      "as": [
+        "মুম্বাই",
+        "দিল্লী",
+        "কলকাতা",
+        "বেংগালুৰু"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The headquarters (Central Office) of the Reserve Bank of India is located in Mumbai, Maharashtra. Although the bank was initially established in Kolkata in 1935, its Central Office was permanently shifted to Mumbai in 1937 where the Governor sits.",
+      "as": "ভাৰতীয় ৰিজাৰ্ভ বেংক (RBI)-ৰ মুখ্য কাৰ্যালয় মহাৰাষ্ট্ৰৰ মুম্বাইত অৱস্থিত। 1935 চনত স্থাপনৰ সময়ত ইয়াৰ কাৰ্যালয় কলকাতাত আছিল যদিও 1937 চনত ইয়াক স্থায়ীভাৱে মুম্বাইলৈ স্থানান্তৰিত কৰা হয়, য'ত গৱৰ্ণৰৰ লগতে বেংকৰ কেন্দ্ৰীয় কাৰ্যালয়ৰ অন্যান্য বিভাগসমূহো অৱস্থিত। নতুন দিল্লী, কলকাতা আৰু চেন্নাইত ইয়াৰ শাখা কাৰ্যালয় আছে। গতিকে সঠিক উত্তৰ বিকল্প (a) মুম্বাই।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002792",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Who was the first Governor of the RBI?",
+      "as": "RBI-ৰ প্ৰথম গৱৰ্ণৰ কোন আছিল?"
+    },
+    "options": {
+      "en": [
+        "Shaktikanta Das",
+        "Osborne Smith",
+        "Urjit Patel",
+        "Raghuram Rajan"
+      ],
+      "as": [
+        "শক্তিকান্ত দাস",
+        "অছবৰ্ণ স্মিথ",
+        "উৰ্জিত পেটেল",
+        "ৰঘুৰাম ৰাজন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Sir Osborne Smith was the first Governor of the Reserve Bank of India, serving from 1 April 1935 to 30 June 1937. (Note: C. D. Deshmukh was the first Indian Governor of the RBI.) Hence, option (b) is correct.",
+      "as": "ছাৰ অছবৰ্ণ স্মিথ ভাৰতীয় ৰিজাৰ্ভ বেংকৰ প্ৰথম গৱৰ্ণৰ আছিল, যিয়ে 1935 চনৰ 1 এপ্ৰিলৰ পৰা 1937 চনৰ 30 জুনলৈকে কাৰ্যনিৰ্বাহ কৰিছিল। আনহাতে চি. ডি. দেশমুখ আছিল RBI-ৰ প্ৰথম ভাৰতীয় গৱৰ্ণৰ। গতিকে সঠিক উত্তৰ বিকল্প (b)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002793",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Who is the Governor of the RBI (in 2020)?",
+      "as": "2020 চনত আৰ.বি.আই.-ৰ গৱৰ্ণৰ কোন আছিল?"
+    },
+    "options": {
+      "en": [
+        "Shaktikanta Das",
+        "Osborne Smith",
+        "Urjit Patel",
+        "Raghuram Rajan"
+      ],
+      "as": [
+        "শক্তিকান্ত দাস",
+        "অছবৰ্ণ স্মিথ",
+        "উৰ্জিত পেটেল",
+        "ৰঘুৰাম ৰাজন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Shaktikanta Das served as the 25th Governor of the Reserve Bank of India during 2020, having assumed office in December 2018 following the resignation of Urjit Patel, and continued leading India's monetary policy. Therefore, option (a) is the correct answer.",
+      "as": "2020 চনত ভাৰতীয় ৰিজাৰ্ভ বেংক (RBI)-ৰ 25 তম গৱৰ্ণৰ হিচাপে শক্তিকান্ত দাসে কাৰ্যনিৰ্বাহ কৰিছিল। তেওঁ 2018 চনৰ ডিচেম্বৰত উৰ্জিত পেটেলৰ পিছত এই পদত অধিষ্ঠিত হৈছিল। অ’ছবৰ্ণ স্মিথ আছিল প্ৰথম গৱৰ্ণৰ। গতিকে ইয়াৰ সঠিক উত্তৰ হ'ব বিকল্প (a) শক্তিকান্ত দাস।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002794",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On the recommendation of which committee was the RBI formed?",
+      "as": "কোনখন সমিতিৰ পৰামৰ্শৰ ভিত্তিত আৰ.বি.আই. গঠন কৰা হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "Bimal Jalan Committee",
+        "Sivaraman Committee",
+        "Hilton Young Commission",
+        "Woodsworth Committee"
+      ],
+      "as": [
+        "বিমল জালান সমিতি",
+        "শিৱৰামন সমিতি",
+        "হিল্টন ইয়ং সমিতি",
+        "উডছৱৰ্থ সমিতি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The Reserve Bank of India was established on the recommendation of the Royal Commission on Indian Currency and Finance (1926), which is widely known as the Hilton Young Commission after its chairman. Hence, option (c) Hilton Young Commission is correct.",
+      "as": "ভাৰতীয় ৰিজাৰ্ভ বেংক (RBI) 'ৰয়েল কমিছন অন ইণ্ডিয়ান কাৰেন্সী এণ্ড ফাইনেন্স' (1926)-ৰ পৰামৰ্শৰ ভিত্তিত গঠন কৰা হৈছিল, যাক ইয়াৰ অধ্যক্ষৰ নামেৰে হিল্টন ইয়ং সমিতি বুলি জনা যায়। গতিকে সঠিক উত্তৰ হ'ব বিকল্প (c) হিল্টন ইয়ং সমিতি।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002795",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which is the first digital currency?",
+      "as": "প্ৰথম ডিজিটেল মুদ্ৰা কোনটো?"
+    },
+    "options": {
+      "en": [
+        "Bitcoin",
+        "Libra",
+        "Ripple",
+        "Litecoin"
+      ],
+      "as": [
+        "বিটকইন",
+        "লিব্ৰা",
+        "ৰিপল",
+        "লাইটকইন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Bitcoin is recognized as the world's first decentralized digital cryptocurrency, created and launched in 2009 by an anonymous creator using the pseudonym Satoshi Nakamoto, operating on a peer-to-peer blockchain ledger without a central bank. Hence, option (a) is correct.",
+      "as": "বিটকইন (Bitcoin) হৈছে বিশ্বৰ প্ৰথম বিকেন্দ্ৰীকৃত ডিজিটেল মুদ্ৰা বা ক্ৰিপ্ট'কাৰেন্সী, যাক 2009 চনত ছাতোশ্বি নাকামোটো ছদ্মনামেৰে আৰম্ভ কৰা হৈছিল। ই কোনো কেন্দ্ৰীয় বেংক অবিহনে ব্লকচেইন নেটৱৰ্কত চলে, আনহাতে Libra আৰু Ripple আদি পৰৱৰ্তী সময়ৰ ডিজিটেল মুদ্ৰা। গতিকে সঠিক উত্তৰ হ'ব বিকল্প (a) বিটকইন।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002796",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which ruler first introduced the silver coin called 'Rupiya' (Rupee)?",
+      "as": "কোনজন শাসকে সৰ্বপ্ৰথমে 'ৰুপিয়া' (টকা) নামৰ মুদ্ৰা প্ৰচলন কৰিছিল?"
+    },
+    "options": {
+      "en": [
+        "Muhammad Tughlaq",
+        "Shah Jahan",
+        "Sher Shah Suri",
+        "Babur"
+      ],
+      "as": [
+        "মহম্মদ টোগলক",
+        "শ্বাহজাহান",
+        "শ্বেৰশ্বাহ ছুৰী",
+        "বাবৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Sher Shah Suri (who ruled from 1540 to 1545) first introduced the standardized silver coin named 'Rupiya', weighing 178 grains, which became the precursor to the modern Indian Rupee. Hence, option (c) is historically correct.",
+      "as": "ঐতিহাসিকভাৱে শ্বেৰশ্বাহ ছুৰীয়ে (1540–1545) সৰ্বপ্ৰথমে 178 গ্ৰেইন ওজনৰ এক মানক ৰূপৰ মুদ্ৰা 'ৰুপিয়া' প্ৰচলন কৰিছিল, যিয়ে পৰৱৰ্তী সময়ত আধুনিক ভাৰতীয় টকাৰ নাম আৰু ভিত্তি স্থাপন কৰিছিল। মোগল যুগতো এই ৰূপৰ মুদ্ৰাৰ প্ৰচলন অব্যাহত থাকে। গতিকে সঠিক উত্তৰ হ'ব বিকল্প (c) শ্বেৰশ্বাহ ছুৰী।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002797",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The symbol of Indian currency is:?",
+      "as": "ভাৰতীয় মুদ্ৰাৰ প্ৰতীক চিহ্ন হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "₹",
+        "Rs.",
+        "R",
+        "Rupay"
+      ],
+      "as": [
+        "₹",
+        "Rs.",
+        "R",
+        "Rupay"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The official symbol of Indian currency (the Indian Rupee) is '₹', which was adopted by the Government of India in 2010 and replaced older text abbreviations such as 'Rs.' or 'Re.' on banknotes, coins, and keyboards. Hence, option (a) is correct.",
+      "as": "ভাৰতীয় মুদ্ৰা অৰ্থাৎ ভাৰতীয় টকাৰ আনুষ্ঠানিক প্ৰতীক চিহ্ন হৈছে '₹', যাক ভাৰত চৰকাৰে 2010 চনত গ্ৰহণ কৰিছিল। ইয়াৰ আগতে টকা বুজাবলৈ 'Rs.' বা 'Re.' সংক্ষিপ্ত ৰূপ ব্যৱহাৰ কৰা হৈছিল, যি এতিয়াও অনানুষ্ঠানিকভাৱে ব্যৱহৃত হয়। গতিকে সঠিক উত্তৰ বিকল্প (a)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002798",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When did the first devaluation of currency (among the given years) take place?",
+      "as": "প্ৰথমবাৰৰ বাবে মুদ্ৰাৰ অৱমূল্যায়ন কেতিয়া হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "1966",
+        "1991",
+        "1999",
+        "1968"
+      ],
+      "as": [
+        "1966",
+        "1991",
+        "1999",
+        "1968"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Among the given options, the first major devaluation of the Indian Rupee after independence (in the 1966–1999 period) took place in June 1966 (followed by another major devaluation in 1991). Therefore, option (a) 1966 is correct.",
+      "as": "দিয়া বিকল্পসমূহৰ ভিতৰত স্বাধীনতাৰ পিছত ভাৰতীয় মুদ্ৰাৰ প্ৰথমটো ডাঙৰ অৱমূল্যায়ন 1966 চনৰ জুন মাহত কৰা হৈছিল, তাৰ পিছত 1991 চনত পুনৰ মুদ্ৰাৰ অৱমূল্যায়ন হৈছিল। অৱমূল্যায়নৰ ফলত ভাৰতীয় টকাৰ মূল্য আমেৰিকান ডলাৰৰ তুলনাত কমি যায়। গতিকে সঠিক উত্তৰ হ'ব বিকল্প (a) 1966 চন।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002799",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the price of potatoes is ₹12 per kg, then the price of 15 kg of potatoes will be:?",
+      "as": "যদি আলুৰ দাম ₹12 প্ৰতি কিগ্ৰা হয়, তেন্তে 15 কিগ্ৰা আলুৰ মূল্য হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "₹150",
+        "₹190",
+        "₹180",
+        "₹170"
+      ],
+      "as": [
+        "₹150",
+        "₹190",
+        "₹180",
+        "₹170"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "To find the total cost of 15 kg of potatoes at ₹12 per kg, multiply the rate per kg by the total quantity in kg: 12 × 15 = ₹180. Hence, option (c) is correct.",
+      "as": "15 কিগ্ৰা আলুৰ মুঠ মূল্য উলিয়াবলৈ প্ৰতি কিগ্ৰাৰ দৰক মুঠ পৰিমাণেৰে পূৰণ কৰিব লাগিব। ইয়াত দৰ = ₹12 আৰু পৰিমাণ = 15 কিগ্ৰা, গতিকে মুঠ মূল্য = 12 × 15 = ₹180। সেয়েহে সঠিক উত্তৰ বিকল্প (c)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002800",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the price of tomatoes is ₹25 per kg, then how much will have to be paid to the vegetable vendor on buying 10 kg of tomatoes?",
+      "as": "যদি বিলাহীৰ দাম ₹25 প্ৰতি কিগ্ৰা হয়, তেন্তে 10 কিগ্ৰা বিলাহী কিনিলে পাচলি বেপাৰীক কিমান টকা দিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "₹250",
+        "₹35",
+        "₹200",
+        "₹300"
+      ],
+      "as": [
+        "₹250",
+        "₹35",
+        "₹200",
+        "₹300"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since the price of 1 kg of tomatoes is ₹25, the total amount payable for 10 kg of tomatoes is obtained by multiplying the rate by the quantity: 25 × 10 = ₹250. Hence, option (a) is correct.",
+      "as": "1 কিগ্ৰা বিলাহীৰ মূল্য ₹25 হ'লে 10 কিগ্ৰা বিলাহীৰ মুঠ মূল্য উলিয়াবলৈ প্ৰতি কিগ্ৰাৰ দৰক মুঠ পৰিমাণেৰে পূৰণ কৰিব লাগিব। গতিকে মুঠ মূল্য = 25 × 10 = ₹250 দিব লাগিব। সেয়েহে সঠিক উত্তৰ বিকল্প (a)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002801",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A vegetable vendor buys coriander at the rate of ₹28 per kg. How much will he have to pay as the price for 5 kg of coriander?",
+      "as": "এজন পাচলি ব্যৱসায়ীয়ে ₹28 প্ৰতি কিগ্ৰা দৰত ধনীয়া কিনে। তেওঁ 5 কিগ্ৰা ধনীয়াৰ মূল্য কিমান টকা দিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "₹33",
+        "₹150",
+        "₹160",
+        "₹140"
+      ],
+      "as": [
+        "₹33",
+        "₹150",
+        "₹160",
+        "₹140"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The rate of coriander is ₹28 per kg, and the quantity purchased is 5 kg. Multiplying the rate per kg by the quantity gives the total price to be paid: 28 × 5 = ₹140, which matches option (d).",
+      "as": "ধনীয়াৰ দৰ ₹28 প্ৰতি কিগ্ৰা আৰু ক্ৰয় কৰা পৰিমাণ 5 কিগ্ৰা। গতিকে 5 কিগ্ৰা ধনীয়াৰ মুঠ মূল্য উলিয়াবলৈ 28-ক 5-এৰে পূৰণ কৰিলে 28 × 5 = ₹140 পোৱা যায়। সেয়েহে ব্যৱসায়ীজনে ₹140 দিব লাগিব, যিটো বিকল্প (d)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002802",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A merchant bought 15 kg of cabbage at the rate of ₹18 per kg. How many total rupees did that merchant have to pay?",
+      "as": "এজন ব্যৱসায়ীয়ে ₹18 প্ৰতি কিগ্ৰা দৰত 15 কিগ্ৰা বন্ধাকবি কিনিলে। সেই ব্যৱসায়ীজনে মুঠ কিমান টকা দিব লগা হ'ল?"
+    },
+    "options": {
+      "en": [
+        "₹250",
+        "₹260",
+        "₹270",
+        "₹280"
+      ],
+      "as": [
+        "₹250",
+        "₹260",
+        "₹270",
+        "₹280"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The cost of 1 kg of cabbage is ₹18, and the merchant bought 15 kg. To calculate the total amount payable, multiply the price per kg by the total weight: 18 × 15 = ₹270, which is option (c).",
+      "as": "1 কিগ্ৰা বন্ধাকবিৰ দাম ₹18 হ'লে 15 কিগ্ৰা বন্ধাকবিৰ মুঠ দাম উলিয়াবলৈ 18-ক 15-এৰে পূৰণ কৰিব লাগিব। ইয়াক পূৰণ কৰিলে 18 × 15 = ₹270 পোৱা যায়। গতিকে ব্যৱসায়ীজনে মুঠ ₹270 দিব লাগিব, যিটো বিকল্প (c)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002803",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the price of taro (arbi) is ₹36 per kg, how much did the merchant pay on buying 7 kg of taro?",
+      "as": "কচুৰ দাম ₹36 প্ৰতি কিগ্ৰা হ'লে ব্যৱসায়ীজনে 7 কিগ্ৰা কচু কিনি কিমান মূল্য দিলে?"
+    },
+    "options": {
+      "en": [
+        "₹240",
+        "₹252",
+        "₹250",
+        "₹260"
+      ],
+      "as": [
+        "₹240",
+        "₹252",
+        "₹250",
+        "₹260"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Given the rate of taro is ₹36 per kg and the quantity bought is 7 kg, the total cost is obtained by multiplying the rate by the quantity: 36 × 7 = ₹252. Hence, option (b) is correct.",
+      "as": "কচুৰ দৰ ₹36 প্ৰতি কিগ্ৰা আৰু ক্ৰয় কৰা পৰিমাণ 7 কিগ্ৰা। গতিকে 7 কিগ্ৰা কচুৰ মুঠ মূল্য উলিয়াবলৈ দৰ আৰু পৰিমাণ পূৰণ কৰিলে 36 × 7 = ₹252 পোৱা যায়। সেয়েহে সঠিক উত্তৰ বিকল্প (b)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002804",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "To find the price of an item, the quantity is ____ by the rate?",
+      "as": "বস্তুৰ মূল্য উলিয়াবলৈ পৰিমাণক দৰৰ সৈতে ____ কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "added",
+        "subtracted",
+        "multiplied",
+        "divided"
+      ],
+      "as": [
+        "যোগ",
+        "বিয়োগ",
+        "পূৰণ",
+        "হৰণ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The total cost of any commodity is always equal to its quantity multiplied by its unit rate (Price = Quantity × Rate). For example, 5 kg at ₹20/kg costs 5 × 20 = ₹100. Thus, option (c) is correct.",
+      "as": "যিকোনো বস্তুৰ মুঠ মূল্য সদায় বস্তুৰ পৰিমাণ আৰু তাৰ একক দৰৰ পূৰণফলৰ সমান হয় (মূল্য = পৰিমাণ × দৰ)। উদাহৰণস্বৰূপে 5 কিগ্ৰাৰ দাম ₹20 দৰত 5 × 20 = ₹100। গতিকে সঠিক উত্তৰ বিকল্প (c)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002805",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "At the rate of ₹45 per kg of rice, how much will 3 kg cost?",
+      "as": "চাউলৰ মূল্য ₹45 প্ৰতি কিগ্ৰা হিচাপত 3 কিগ্ৰাৰ দাম কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹135",
+        "₹50",
+        "₹15",
+        "₹1350"
+      ],
+      "as": [
+        "₹135",
+        "₹50",
+        "₹15",
+        "₹1350"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since the price of 1 kg of rice is ₹45, the cost of 3 kg of rice is found by multiplying the rate per kg by the quantity: 45 × 3 = ₹135. Hence, option (a) is correct.",
+      "as": "1 কিগ্ৰা চাউলৰ মূল্য ₹45 হ'লে 3 কিগ্ৰা চাউলৰ মুঠ মূল্য উলিয়াবলৈ প্ৰতি কিগ্ৰাৰ দৰ 45-ক পৰিমাণ 3-এৰে পূৰণ কৰিব লাগিব। গতিকে 3 কিগ্ৰা চাউলৰ মূল্য = 45 × 3 = ₹135 হ'ব। সেয়েহে সঠিক উত্তৰ বিকল্প (a)।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002806",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The total price of the prices of various items marked in a bill is found by:?",
+      "as": "বিলত উল্লেখ থকা বিভিন্ন সামগ্ৰীৰ দামৰ মুঠ মূল্য কেনেকৈ উলিওৱা হয়?"
+    },
+    "options": {
+      "en": [
+        "adding",
+        "subtracting",
+        "multiplying",
+        "dividing"
+      ],
+      "as": [
+        "যোগ কৰি",
+        "বিয়োগ কৰি",
+        "পূৰণ কৰি",
+        "হৰণ কৰি"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A bill lists the individual costs of multiple purchased items. To obtain the grand total amount payable on the bill, all the individual item prices are summed up by adding them together. Hence, option (a) is correct.",
+      "as": "এখন বিলত ক্ৰয় কৰা বিভিন্ন সামগ্ৰীৰ পৃথক পৃথক মূল্য উল্লেখ থাকে। বিলখনৰ সৰ্বমুঠ মূল্য বা পৰিশোধযোগ্য ধনৰাশি উলিয়াবলৈ বিলত থকা সকলো সামগ্ৰীৰ মূল্যসমূহ একেলগে যোগ কৰা হয়; ইয়াত পূৰণ বা হৰণ কৰাৰ প্ৰয়োজন নাই। গতিকে সঠিক উত্তৰ বিকল্প (a) যোগ কৰি।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002807",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Money and currency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the price of oil is ₹72.50 per kg, then the price of 9 kg of oil will be:?",
+      "as": "যদি তেলৰ দাম ₹72.50 প্ৰতি কিগ্ৰা হয়, তেন্তে 9 কিগ্ৰা তেলৰ মূল্য হ'ব:?"
+    },
+    "options": {
+      "en": [
+        "₹752.50",
+        "₹652.25",
+        "₹652.50",
+        "₹825.50"
+      ],
+      "as": [
+        "₹752.50",
+        "₹652.25",
+        "₹652.50",
+        "₹825.50"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "To find the cost of 9 kg of oil at ₹72.50 per kg, multiply 72.50 by 9: 72 × 9 = 648 and 0.50 × 9 = 4.50, so 648 + 4.50 = ₹652.50. Hence, option (c) is correct.",
+      "as": "₹72.50 প্ৰতি কিগ্ৰা দৰত 9 কিগ্ৰা তেলৰ মুঠ মূল্য উলিয়াবলৈ 72.50-ক 9-এৰে পূৰণ কৰিব লাগিব। ইয়াত 72 × 9 = 648 আৰু 0.50 × 9 = 4.50, গতিকে মুঠ মূল্য = 648 + 4.50 = ₹652.50।"
+    },
+    "source": "Indian currency (indian_currency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-10T12:08:17.378581+00:00",
-  "total": 3523,
-  "verified": 3523,
+  "updated": "2026-12-10T12:12:01.246710+00:00",
+  "total": 3567,
+  "verified": 3567,
   "chunk_size": 500,
   "total_pages": 8,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 3438,
+      "medium": 3482,
       "hard": 2
     },
     "language": {
-      "as": 3523,
-      "en": 3523
+      "as": 3567,
+      "en": 3567
     },
     "period": {
       "Medieval": 6,
-      "General": 3517
+      "General": 3561
     }
   },
   "health": {
@@ -31,10 +31,10 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 45.5,
+  "avg_words": 45.6,
   "subjects_count": 4,
   "topics": 10,
-  "subtopics": 29,
+  "subtopics": 30,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,8 +183,8 @@
     },
     {
       "name": "Mathematics",
-      "count": 2549,
-      "verified": 2549,
+      "count": 2593,
+      "verified": 2593,
       "first_page": 0,
       "first_index": 93,
       "topics": [
@@ -207,8 +207,8 @@
         },
         {
           "name": "Arithmetic",
-          "count": 2457,
-          "verified": 2457,
+          "count": 2501,
+          "verified": 2501,
           "first_page": 0,
           "first_index": 185,
           "subtopics": [
@@ -293,11 +293,19 @@
               "subsubtopics": []
             },
             {
+              "name": "Pipes and cisterns",
+              "count": 44,
+              "verified": 44,
+              "first_page": 3,
+              "first_index": 1830,
+              "subsubtopics": []
+            },
+            {
               "name": "Problems on ages",
               "count": 38,
               "verified": 38,
               "first_page": 3,
-              "first_index": 1830,
+              "first_index": 1874,
               "subsubtopics": []
             },
             {
@@ -305,7 +313,7 @@
               "count": 183,
               "verified": 183,
               "first_page": 3,
-              "first_index": 1868,
+              "first_index": 1912,
               "subsubtopics": []
             },
             {
@@ -313,7 +321,7 @@
               "count": 132,
               "verified": 132,
               "first_page": 4,
-              "first_index": 2051,
+              "first_index": 2095,
               "subsubtopics": []
             },
             {
@@ -321,7 +329,7 @@
               "count": 97,
               "verified": 97,
               "first_page": 4,
-              "first_index": 2183,
+              "first_index": 2227,
               "subsubtopics": []
             },
             {
@@ -329,7 +337,7 @@
               "count": 160,
               "verified": 160,
               "first_page": 4,
-              "first_index": 2280,
+              "first_index": 2324,
               "subsubtopics": []
             },
             {
@@ -337,7 +345,7 @@
               "count": 115,
               "verified": 115,
               "first_page": 4,
-              "first_index": 2440,
+              "first_index": 2484,
               "subsubtopics": []
             },
             {
@@ -345,7 +353,7 @@
               "count": 75,
               "verified": 75,
               "first_page": 5,
-              "first_index": 2555,
+              "first_index": 2599,
               "subsubtopics": []
             },
             {
@@ -353,7 +361,7 @@
               "count": 12,
               "verified": 12,
               "first_page": 5,
-              "first_index": 2630,
+              "first_index": 2674,
               "subsubtopics": []
             }
           ]
@@ -365,29 +373,29 @@
       "count": 881,
       "verified": 881,
       "first_page": 5,
-      "first_index": 2642,
+      "first_index": 2686,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
           "first_page": 5,
-          "first_index": 2642,
+          "first_index": 2686,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
               "first_page": 5,
-              "first_index": 2642,
+              "first_index": 2686,
               "subsubtopics": []
             },
             {
               "name": "Analogy",
               "count": 541,
               "verified": 541,
-              "first_page": 5,
-              "first_index": 2982,
+              "first_page": 6,
+              "first_index": 3026,
               "subsubtopics": []
             }
           ]

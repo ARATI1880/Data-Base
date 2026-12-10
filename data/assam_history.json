@@ -161339,6 +161339,462 @@
     "verified": true
   },
   {
+    "id": "MATH-004156",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Angles and their measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How will an angle of 120° be expressed in radians?",
+      "as": "120° কোণক ৰেডিয়ানত কেনেকৈ প্ৰকাশ কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "(1/2)π radians",
+        "(2/3)π radians",
+        "(1/3)π radians",
+        "(3/2)π radians"
+      ],
+      "as": [
+        "(1/2)π ৰেডিয়ান",
+        "(2/3)π ৰেডিয়ান",
+        "(1/3)π ৰেডিয়ান",
+        "(3/2)π ৰেডিয়ান"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "To convert an angle from degrees to radians, multiply by π / 180, because 1° = π / 180 radians. Therefore, 120° = (π / 180) × 120 = (2/3)π radians. Thus, 120° equals (2/3)π radians, matching option (b).",
+      "as": "ডিগ্ৰীত দিয়া কোণ এটাক ৰেডিয়ানলৈ ৰূপান্তৰ কৰিবলৈ π / 180-ৰে পূৰণ কৰিব লাগে, কাৰণ 1° = π / 180 ৰেডিয়ান। গতিকে 120° = (π / 180) × 120 = (2/3)π ৰেডিয়ান হ'ব, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Angles and their measurement (angles_and_their_measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004157",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Angles and their measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How will an angle of (5π)/6 radians be expressed in degrees?",
+      "as": "(5π)/6 ৰেডিয়ান কোণক ডিগ্ৰীত কেনেকৈ প্ৰকাশ কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "150°",
+        "216°",
+        "215°",
+        "190°"
+      ],
+      "as": [
+        "150°",
+        "216°",
+        "215°",
+        "190°"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since 1 radian equals 180 / π degrees, we convert an angle from radians to degrees by multiplying by 180 / π. Thus, (5π)/6 radians = (180 / π) × (5π / 6) = 30 × 5 = 150°, which matches option (a).",
+      "as": "যিহেতু 1 ৰেডিয়ান = 180 / π ডিগ্ৰী হয়, সেয়েহে ৰেডিয়ানত দিয়া কোণ এটাক ডিগ্ৰীলৈ নিবলৈ 180 / π-ৰে পূৰণ কৰিব লাগে। গতিকে (5π)/6 ৰেডিয়ান = (180 / π) × (5π / 6) = 150°, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Angles and their measurement (angles_and_their_measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004158",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Angles and their measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the number of radians in an angle of 225°?",
+      "as": "225° কোণত ৰেডিয়ানৰ সংখ্যা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "(4/5)πᶜ",
+        "(2/3)πᶜ",
+        "(3/4)πᶜ",
+        "(5/4)πᶜ"
+      ],
+      "as": [
+        "(4/5)πᶜ",
+        "(2/3)πᶜ",
+        "(3/4)πᶜ",
+        "(5/4)πᶜ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Because 1° = π / 180 radians, multiplying 225° by π / 180 converts it into radians: 225° = (π / 180) × 225 = (225 / 180)π = (5/4)πᶜ. Therefore, 225° equals (5/4)π radians, matching option (d).",
+      "as": "যিহেতু 1° = π / 180 ৰেডিয়ান হয়, সেয়েহে 225°-ক ৰেডিয়ানলৈ ৰূপান্তৰ কৰিবলৈ π / 180-ৰে পূৰণ কৰিব লাগিব: 225° = (π / 180) × 225 = (5/4)π ৰেডিয়ান। গতিকে শুদ্ধ উত্তৰ বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Angles and their measurement (angles_and_their_measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004159",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Angles and their measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In which quadrant will the revolving line tracing an angle of 240° lie?",
+      "as": "240° কোণ অংকন কৰা পৰিক্ৰমী ৰেখাডাল কোনটো চতুৰ্থাংশত অৱস্থিত হ'ব?"
+    },
+    "options": {
+      "en": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth"
+      ],
+      "as": [
+        "প্ৰথম",
+        "দ্বিতীয়",
+        "তৃতীয়",
+        "চতুৰ্থ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A positive angle of 240° can be written as 180° + 60° (two right angles plus 60°). Since the first quadrant spans 0° to 90°, the second spans 90° to 180°, and the third spans 180° to 270°, 240° lies in the third quadrant, matching option (c).",
+      "as": "240° ধনাত্মক কোণটো হ'ল 180° + 60° অৰ্থাৎ 2 সমকোণ + 60°। যিহেতু প্ৰথম চতুৰ্থাংশ 0°–90°, দ্বিতীয় 90°–180° আৰু তৃতীয় চতুৰ্থাংশ 180°–270°-ৰ মাজত অৱস্থিত, সেয়েহে 240° কোণটো তৃতীয় চতুৰ্থাংশত থাকিব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Angles and their measurement (angles_and_their_measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004160",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Angles and their measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (3π)/2 radians in the sexagesimal (degree) system?",
+      "as": "(3π)/2 ৰেডিয়ানৰ মান ষাষ্টিক পদ্ধতিত (ডিগ্ৰীত) কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "180°",
+        "270°",
+        "90°",
+        "360°"
+      ],
+      "as": [
+        "180°",
+        "270°",
+        "90°",
+        "360°"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In the sexagesimal system, angles are measured in degrees, and 1 radian = 180 / π degrees. Multiplying (3π)/2 by 180 / π gives (180 / π) × (3π / 2) = 90 × 3 = 270°. Hence, the correct value is 270°, matching option (b).",
+      "as": "ষাষ্টিক পদ্ধতিত কোণ ডিগ্ৰীত জোখা হয় আৰু 1 ৰেডিয়ান = 180 / π ডিগ্ৰী। গতিকে (3π)/2 ৰেডিয়ানক ডিগ্ৰীলৈ নিলে (180 / π) × (3π / 2) = 90 × 3 = 270° পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Angles and their measurement (angles_and_their_measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004161",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Angles and their measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How much time will the hour hand of a clock take to trace an angle of π/2 radians?",
+      "as": "এটা ঘড়ীৰ ঘণ্টাৰ কাঁটাডালক π/2 ৰেডিয়ান কোণ অতিক্ৰম কৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "3 hours",
+        "4 hours",
+        "6 hours",
+        "9 hours"
+      ],
+      "as": [
+        "3 ঘণ্টা",
+        "4 ঘণ্টা",
+        "6 ঘণ্টা",
+        "9 ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The hour hand completes one full revolution of 2π radians in 12 hours. Therefore, the time taken to trace an angle of π/2 radians is (12 / 2π) × (π/2) = 12 / 4 = 3 hours. Thus, it takes 3 hours, matching option (a).",
+      "as": "ঘড়ীৰ ঘণ্টাৰ কাঁটাডালে এটা সম্পূৰ্ণ পাক অৰ্থাৎ 2π ৰেডিয়ান কোণ অতিক্ৰম কৰিবলৈ 12 ঘণ্টা সময় লয়। গতিকে π/2 ৰেডিয়ান কোণ অতিক্ৰম কৰিবলৈ লগা সময় = (12 / 2π) × (π/2) = 3 ঘণ্টা, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Angles and their measurement (angles_and_their_measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004162",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Angles and their measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How will π/6 be written in the sexagesimal (degree) system?",
+      "as": "π/6-ক ষাষ্টিক পদ্ধতিত (ডিগ্ৰীত) কেনেকৈ লিখা যাব?"
+    },
+    "options": {
+      "en": [
+        "45°",
+        "30°",
+        "60°",
+        "90°"
+      ],
+      "as": [
+        "45°",
+        "30°",
+        "60°",
+        "90°"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 1 radian equals 180 / π degrees, we convert π/6 radians into degrees (sexagesimal system) by multiplying by 180 / π. Thus, π/6 radians = (180 / π) × (π / 6) = 180 / 6 = 30°, matching option (b).",
+      "as": "যিহেতু 1 ৰেডিয়ান = 180 / π ডিগ্ৰী হয়, সেয়েহে π/6 ৰেডিয়ানক ষাষ্টিক পদ্ধতিত (ডিগ্ৰীত) লিখিবলৈ 180 / π-ৰে পূৰণ কৰিব লাগে: (180 / π) × (π / 6) = 30°, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Angles and their measurement (angles_and_their_measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004163",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Angles and their measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How will 150° be written in the circular (radian) system?",
+      "as": "150°-ক বৃত্তীয় পদ্ধতিত (ৰেডিয়ানত) কেনেকৈ লিখা যাব?"
+    },
+    "options": {
+      "en": [
+        "(3/4)πᶜ",
+        "(4/5)πᶜ",
+        "(5/6)πᶜ",
+        "(6/5)πᶜ"
+      ],
+      "as": [
+        "(3/4)πᶜ",
+        "(4/5)πᶜ",
+        "(5/6)πᶜ",
+        "(6/5)πᶜ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In the circular system, angles are expressed in radians using 1° = π / 180 radians. Converting 150° into radians gives (π / 180) × 150 = (150 / 180)π = (5/6)π radians. Therefore, 150° equals (5/6)πᶜ, matching option (c).",
+      "as": "বৃত্তীয় পদ্ধতিত কোণৰ জোখ ৰেডিয়ানত প্ৰকাশ কৰা হয় আৰু 1° = π / 180 ৰেডিয়ান। গতিকে 150°-ক ৰেডিয়ানলৈ ৰূপান্তৰ কৰিলে (π / 180) × 150 = (5/6)π ৰেডিয়ান পোৱা যায়। এই শুদ্ধ উত্তৰটো বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Angles and their measurement (angles_and_their_measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004164",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Angles and their measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How much time will the hour hand of a clock take to trace an angle of (3πᶜ)/2?",
+      "as": "এটা ঘড়ীৰ ঘণ্টাৰ কাঁটাডালক (3πᶜ)/2 কোণ অতিক্ৰম কৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "3 hours",
+        "6 hours",
+        "8 hours",
+        "9 hours"
+      ],
+      "as": [
+        "3 ঘণ্টা",
+        "6 ঘণ্টা",
+        "8 ঘণ্টা",
+        "9 ঘণ্টা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The hour hand of a clock sweeps a complete circle of 2π radians in 12 hours. Therefore, the time required to sweep an angle of (3π)/2 radians is (12 / 2π) × (3π / 2) = 6 × (3/2) = 9 hours, matching option (d).",
+      "as": "ঘড়ীৰ ঘণ্টাৰ কাঁটাডালে 2π ৰেডিয়ান কোণ সম্পূৰ্ণ কৰিবলৈ 12 ঘণ্টা সময় লয়। গতিকে (3πᶜ)/2 কোণ অতিক্ৰম কৰিবলৈ লগা সময় হ'ব (12 / 2π) × (3π / 2) = 9 ঘণ্টা, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Angles and their measurement (angles_and_their_measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004165",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Angles and their measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If, just after 12 noon, the minute hand of a clock has revolved through 37 right angles, what time will it be?",
+      "as": "যদি ঠিক দুপৰীয়াৰ পিছত ঘড়ীৰ মিনিটৰ কাঁটাডালে 37 টা সমকোণ পৰিক্ৰমণ কৰিছে, তেন্তে কিমান সময় হ'ব?"
+    },
+    "options": {
+      "en": [
+        "9:15 PM",
+        "9:00 PM",
+        "6:30 PM",
+        "12:15 PM"
+      ],
+      "as": [
+        "9:15 PM",
+        "9:00 PM",
+        "6:30 PM",
+        "12:15 PM"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The minute hand completes 1 full rotation (4 right angles) in 1 hour. Therefore, revolving through 37 right angles takes 37 / 4 = 9 1/4 hours = 9 hours 15 minutes. Adding 9 hours 15 minutes to 12 noon gives 9:15 PM, matching option (a).",
+      "as": "মিনিটৰ কাঁটাডালে 1 ঘণ্টাত 4 টা সমকোণ অতিক্ৰম কৰে। গতিকে 37 টা সমকোণ অতিক্ৰম কৰিবলৈ সময় লাগিব 37 / 4 = 9 1/4 ঘণ্টা অৰ্থাৎ 9 ঘণ্টা 15 মিনিট। দুপৰীয়া 12 বজাৰ সৈতে 9 ঘণ্টা 15 মিনিট যোগ কৰিলে নিশা 9:15 PM হ'ব, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Angles and their measurement (angles_and_their_measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004166",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Angles and their measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the sum and difference of two angles are 22/9 radians and 36° respectively, and if we take π = 22/7, what is the value of the smaller angle in degrees?",
+      "as": "যদি দুটা কোণৰ যোগফল আৰু বিয়োগফল ক্ৰমে 22/9 ৰেডিয়ান আৰু 36° হয়, আৰু π = 22/7 ধৰা হয়, তেন্তে সৰু কোণটোৰ মান ডিগ্ৰীত কিমান?"
+    },
+    "options": {
+      "en": [
+        "56°",
+        "60°",
+        "48°",
+        "52°"
+      ],
+      "as": [
+        "56°",
+        "60°",
+        "48°",
+        "52°"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Given π = 22/7, 1 radian = 180 / π = (180 × 7) / 22 degrees. Thus, 22/9 radians = (180 × 7 / 22) × (22 / 9) = 20 × 7 = 140°. Let the angles be x and y, so x + y = 140° and x - y = 36°. Subtracting gives 2y = 104°, so the smaller angle y = 52°, matching option (d).",
+      "as": "যিহেতু π = 22/7, সেয়েহে 22/9 ৰেডিয়ান = (180 / 22) × 7 × (22 / 9) = 140°। যদি কোণ দুটা x আৰু y হয়, তেন্তে x + y = 140° আৰু x - y = 36°। বিয়োগ কৰিলে 2y = 104°, গতিকে সৰু কোণ y = 52° হ'ব, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Angles and their measurement (angles_and_their_measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004167",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Angles and their measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a clock starts moving at 12 noon, what will be the angle traced by the hour hand at 3:45 PM?",
+      "as": "যদি এটা ঘড়ী দুপৰীয়া 12 বজাত চলিবলৈ আৰম্ভ কৰে, তেন্তে বিয়লি 3 বাজি 45 মিনিটত ঘণ্টাৰ কাঁটাডালৰ কোণ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "104 1/2°",
+        "97 1/2°",
+        "112 1/2°",
+        "117 1/2°"
+      ],
+      "as": [
+        "104 1/2°",
+        "97 1/2°",
+        "112 1/2°",
+        "117 1/2°"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From 12 noon to 3:45 PM, the elapsed time is 3 hours 45 minutes = (3 × 60) + 45 = 225 minutes. The hour hand moves 360° in 12 hours (720 minutes), which is 1/2° per minute. In 225 minutes, it traces 225 × (1/2)° = 112 1/2°, matching option (c).",
+      "as": "দুপৰীয়া 12 বজাৰ পৰা বিয়লি 3:45 বজালৈ মুঠ সময় = 3 ঘণ্টা 45 মিনিট = 180 + 45 = 225 মিনিট। ঘণ্টাৰ কাঁটাডালে 1 মিনিটত 1/2° কোণ উৎপন্ন কৰে। গতিকে 225 মিনিটত উৎপন্ন কৰা কোণ হ'ব 225 / 2 = 112 1/2°, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Angles and their measurement (angles_and_their_measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-10T17:21:39.505248+00:00",
-  "total": 5129,
-  "verified": 5129,
+  "updated": "2026-12-10T17:43:59.180978+00:00",
+  "total": 5141,
+  "verified": 5141,
   "chunk_size": 500,
   "total_pages": 11,
   "languages": [
@@ -11,17 +11,17 @@
   ],
   "counts": {
     "difficulty": {
-      "easy": 212,
+      "easy": 224,
       "medium": 4915,
       "hard": 2
     },
     "language": {
-      "as": 5129,
-      "en": 5129
+      "as": 5141,
+      "en": 5141
     },
     "period": {
       "Medieval": 6,
-      "General": 5123
+      "General": 5135
     }
   },
   "health": {
@@ -34,7 +34,7 @@
   "avg_words": 46.1,
   "subjects_count": 4,
   "topics": 11,
-  "subtopics": 49,
+  "subtopics": 50,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,8 +183,8 @@
     },
     {
       "name": "Mathematics",
-      "count": 4155,
-      "verified": 4155,
+      "count": 4167,
+      "verified": 4167,
       "first_page": 0,
       "first_index": 93,
       "topics": [
@@ -464,17 +464,25 @@
         },
         {
           "name": "Geometry",
-          "count": 762,
-          "verified": 762,
+          "count": 774,
+          "verified": 774,
           "first_page": 6,
           "first_index": 3486,
           "subtopics": [
+            {
+              "name": "Angles and their measurement",
+              "count": 12,
+              "verified": 12,
+              "first_page": 6,
+              "first_index": 3486,
+              "subsubtopics": []
+            },
             {
               "name": "Area and perimeter",
               "count": 239,
               "verified": 239,
               "first_page": 6,
-              "first_index": 3486,
+              "first_index": 3498,
               "subsubtopics": []
             },
             {
@@ -482,7 +490,7 @@
               "count": 69,
               "verified": 69,
               "first_page": 7,
-              "first_index": 3725,
+              "first_index": 3737,
               "subsubtopics": []
             },
             {
@@ -490,7 +498,7 @@
               "count": 13,
               "verified": 13,
               "first_page": 7,
-              "first_index": 3794,
+              "first_index": 3806,
               "subsubtopics": []
             },
             {
@@ -498,7 +506,7 @@
               "count": 76,
               "verified": 76,
               "first_page": 7,
-              "first_index": 3807,
+              "first_index": 3819,
               "subsubtopics": []
             },
             {
@@ -506,7 +514,7 @@
               "count": 147,
               "verified": 147,
               "first_page": 7,
-              "first_index": 3883,
+              "first_index": 3895,
               "subsubtopics": []
             },
             {
@@ -514,7 +522,7 @@
               "count": 73,
               "verified": 73,
               "first_page": 8,
-              "first_index": 4030,
+              "first_index": 4042,
               "subsubtopics": []
             },
             {
@@ -522,7 +530,7 @@
               "count": 145,
               "verified": 145,
               "first_page": 8,
-              "first_index": 4103,
+              "first_index": 4115,
               "subsubtopics": []
             }
           ]
@@ -534,21 +542,21 @@
       "count": 881,
       "verified": 881,
       "first_page": 8,
-      "first_index": 4248,
+      "first_index": 4260,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
           "first_page": 8,
-          "first_index": 4248,
+          "first_index": 4260,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
               "first_page": 8,
-              "first_index": 4248,
+              "first_index": 4260,
               "subsubtopics": []
             },
             {
@@ -556,7 +564,7 @@
               "count": 541,
               "verified": 541,
               "first_page": 9,
-              "first_index": 4588,
+              "first_index": 4600,
               "subsubtopics": []
             }
           ]

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-10T13:28:10.019932+00:00",
-  "total": 3697,
-  "verified": 3697,
+  "updated": "2026-12-10T13:33:38.491195+00:00",
+  "total": 3732,
+  "verified": 3732,
   "chunk_size": 500,
   "total_pages": 8,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 3612,
+      "medium": 3647,
       "hard": 2
     },
     "language": {
-      "as": 3697,
-      "en": 3697
+      "as": 3732,
+      "en": 3732
     },
     "period": {
       "Medieval": 6,
-      "General": 3691
+      "General": 3726
     }
   },
   "health": {
@@ -31,10 +31,10 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 45.7,
+  "avg_words": 45.8,
   "subjects_count": 4,
   "topics": 10,
-  "subtopics": 32,
+  "subtopics": 33,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,8 +183,8 @@
     },
     {
       "name": "Mathematics",
-      "count": 2723,
-      "verified": 2723,
+      "count": 2758,
+      "verified": 2758,
       "first_page": 0,
       "first_index": 93,
       "topics": [
@@ -207,8 +207,8 @@
         },
         {
           "name": "Arithmetic",
-          "count": 2631,
-          "verified": 2631,
+          "count": 2666,
+          "verified": 2666,
           "first_page": 0,
           "first_index": 185,
           "subtopics": [
@@ -221,11 +221,19 @@
               "subsubtopics": []
             },
             {
+              "name": "Boats and streams",
+              "count": 35,
+              "verified": 35,
+              "first_page": 0,
+              "first_index": 340,
+              "subsubtopics": []
+            },
+            {
               "name": "Compound interest",
               "count": 93,
               "verified": 93,
               "first_page": 0,
-              "first_index": 340,
+              "first_index": 375,
               "subsubtopics": []
             },
             {
@@ -233,7 +241,7 @@
               "count": 85,
               "verified": 85,
               "first_page": 0,
-              "first_index": 433,
+              "first_index": 468,
               "subsubtopics": []
             },
             {
@@ -241,7 +249,7 @@
               "count": 285,
               "verified": 285,
               "first_page": 1,
-              "first_index": 518,
+              "first_index": 553,
               "subsubtopics": []
             },
             {
@@ -249,7 +257,7 @@
               "count": 113,
               "verified": 113,
               "first_page": 1,
-              "first_index": 803,
+              "first_index": 838,
               "subsubtopics": []
             },
             {
@@ -257,15 +265,15 @@
               "count": 59,
               "verified": 59,
               "first_page": 1,
-              "first_index": 916,
+              "first_index": 951,
               "subsubtopics": []
             },
             {
               "name": "Number series",
               "count": 77,
               "verified": 77,
-              "first_page": 1,
-              "first_index": 975,
+              "first_page": 2,
+              "first_index": 1010,
               "subsubtopics": []
             },
             {
@@ -273,7 +281,7 @@
               "count": 559,
               "verified": 559,
               "first_page": 2,
-              "first_index": 1052,
+              "first_index": 1087,
               "subsubtopics": []
             },
             {
@@ -281,7 +289,7 @@
               "count": 50,
               "verified": 50,
               "first_page": 3,
-              "first_index": 1611,
+              "first_index": 1646,
               "subsubtopics": []
             },
             {
@@ -289,7 +297,7 @@
               "count": 169,
               "verified": 169,
               "first_page": 3,
-              "first_index": 1661,
+              "first_index": 1696,
               "subsubtopics": []
             },
             {
@@ -297,7 +305,7 @@
               "count": 44,
               "verified": 44,
               "first_page": 3,
-              "first_index": 1830,
+              "first_index": 1865,
               "subsubtopics": []
             },
             {
@@ -305,7 +313,7 @@
               "count": 38,
               "verified": 38,
               "first_page": 3,
-              "first_index": 1874,
+              "first_index": 1909,
               "subsubtopics": []
             },
             {
@@ -313,7 +321,7 @@
               "count": 183,
               "verified": 183,
               "first_page": 3,
-              "first_index": 1912,
+              "first_index": 1947,
               "subsubtopics": []
             },
             {
@@ -321,7 +329,7 @@
               "count": 132,
               "verified": 132,
               "first_page": 4,
-              "first_index": 2095,
+              "first_index": 2130,
               "subsubtopics": []
             },
             {
@@ -329,7 +337,7 @@
               "count": 97,
               "verified": 97,
               "first_page": 4,
-              "first_index": 2227,
+              "first_index": 2262,
               "subsubtopics": []
             },
             {
@@ -337,15 +345,15 @@
               "count": 160,
               "verified": 160,
               "first_page": 4,
-              "first_index": 2324,
+              "first_index": 2359,
               "subsubtopics": []
             },
             {
               "name": "Time and work",
               "count": 115,
               "verified": 115,
-              "first_page": 4,
-              "first_index": 2484,
+              "first_page": 5,
+              "first_index": 2519,
               "subsubtopics": []
             },
             {
@@ -353,7 +361,7 @@
               "count": 88,
               "verified": 88,
               "first_page": 5,
-              "first_index": 2599,
+              "first_index": 2634,
               "subsubtopics": []
             },
             {
@@ -361,7 +369,7 @@
               "count": 42,
               "verified": 42,
               "first_page": 5,
-              "first_index": 2687,
+              "first_index": 2722,
               "subsubtopics": []
             },
             {
@@ -369,7 +377,7 @@
               "count": 75,
               "verified": 75,
               "first_page": 5,
-              "first_index": 2729,
+              "first_index": 2764,
               "subsubtopics": []
             },
             {
@@ -377,7 +385,7 @@
               "count": 12,
               "verified": 12,
               "first_page": 5,
-              "first_index": 2804,
+              "first_index": 2839,
               "subsubtopics": []
             }
           ]
@@ -389,21 +397,21 @@
       "count": 881,
       "verified": 881,
       "first_page": 5,
-      "first_index": 2816,
+      "first_index": 2851,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
           "first_page": 5,
-          "first_index": 2816,
+          "first_index": 2851,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
               "first_page": 5,
-              "first_index": 2816,
+              "first_index": 2851,
               "subsubtopics": []
             },
             {
@@ -411,7 +419,7 @@
               "count": 541,
               "verified": 541,
               "first_page": 6,
-              "first_index": 3156,
+              "first_index": 3191,
               "subsubtopics": []
             }
           ]

@@ -106923,6 +106923,1336 @@
     "verified": true
   },
   {
+    "id": "MATH-002724",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boat goes 6 km in one hour in still water, but it takes three times as much time to cover the same distance upstream. The speed of the stream (in km/hr) is:?",
+      "as": "এখন নাও স্থিৰ পানীত এঘণ্টাত 6 কিমি যায়, কিন্তু স্ৰোতৰ প্ৰতিকূলে সেই একে দূৰত্ব যাবলৈ তিনিগুণ সময় লয়। স্ৰোতৰ বেগ (কিমি/ঘণ্টাত) হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "as": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The speed of the boat in still water is 6 km/hr, so it covers 6 km in 1 hour. Going upstream, it takes 3 hours for 6 km, so its upstream speed is 6 / 3 = 2 km/hr. Let the speed of the stream be x km/hr; then 6 − x = 2, giving x = 4 km/hr.",
+      "as": "স্থিৰ পানীত নাওখনৰ বেগ 6 কিমি/ঘণ্টা। স্ৰোতৰ প্ৰতিকূলে 6 কিমি যাবলৈ 3 ঘণ্টা লয়, অৰ্থাৎ প্ৰতিকূল বেগ = 6 / 3 = 2 কিমি/ঘণ্টা। ধৰা হ'ল স্ৰোতৰ বেগ x কিমি/ঘণ্টা; তেন্তে 6 − x = 2, গতিকে স্ৰোতৰ বেগ x = 4 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002725",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boat goes 40 km upstream in 8 hours and 36 km downstream in 6 hours. The speed of the boat in still water is:?",
+      "as": "এখন নাৱে 8 ঘণ্টাত স্ৰোতৰ বিপৰীত দিশত 40 কিমি চলে আৰু 6 ঘণ্টাত স্ৰোতৰ অনুকূল দিশত 36 কিমি চলে। স্থিৰ পানীত নাওখনৰ বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "6.5 km/hr",
+        "5.5 km/hr",
+        "6 km/hr",
+        "5 km/hr"
+      ],
+      "as": [
+        "6.5 কিমি/ঘণ্টা",
+        "5.5 কিমি/ঘণ্টা",
+        "6 কিমি/ঘণ্টা",
+        "5 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Upstream speed = 40 / 8 = 5 km/hr, and downstream speed = 36 / 6 = 6 km/hr. The speed of the boat in still water is the average of the downstream and upstream speeds: (6 + 5) / 2 = 11 / 2 = 5.5 km/hr.",
+      "as": "স্ৰোতৰ প্ৰতিকূল বেগ = 40 / 8 = 5 কিমি/ঘণ্টা আৰু অনুকূল বেগ = 36 / 6 = 6 কিমি/ঘণ্টা। স্থিৰ পানীত নাওখনৰ বেগ = (অনুকূল বেগ + প্ৰতিকূল বেগ) / 2 = (6 + 5) / 2 = 11 / 2 = 5.5 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002726",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person rows a boat 18 km downstream in 4 hours and takes 12 hours to return upstream. The speed of the stream (in km/hr) is:?",
+      "as": "এজন ব্যক্তিয়ে স্ৰোতৰ অনুকূলে এখন নাও 4 ঘণ্টাত 18 কিমি চলায় আৰু স্ৰোতৰ প্ৰতিকূলে উভতি আহিবলৈ 12 ঘণ্টা লয়। স্ৰোতৰ বেগ (কিমি প্ৰতি ঘণ্টাত) হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "1.5",
+        "2",
+        "1.75"
+      ],
+      "as": [
+        "1",
+        "1.5",
+        "2",
+        "1.75"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Downstream speed = 18 / 4 = 4.5 km/hr, and upstream speed = 18 / 12 = 1.5 km/hr. The speed of the stream is half the difference between the downstream and upstream speeds: (4.5 − 1.5) / 2 = 3 / 2 = 1.5 km/hr.",
+      "as": "স্ৰোতৰ অনুকূল বেগ = 18 / 4 = 4.5 কিমি/ঘণ্টা আৰু প্ৰতিকূল বেগ = 18 / 12 = 1.5 কিমি/ঘণ্টা। স্ৰোতৰ বেগ = (অনুকূল বেগ − প্ৰতিকূল বেগ) / 2 = (4.5 − 1.5) / 2 = 3 / 2 = 1.5 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002727",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boat goes 8 km in one hour along the stream of a river and 2 km in one hour against the stream. The speed of the stream in the river (in km/hr) is:?",
+      "as": "এখন নাও নদীৰ স্ৰোতৰ অনুকূল দিশত এঘণ্টাত 8 কিমি যায় আৰু স্ৰোতৰ বিপৰীত দিশত এঘণ্টাত 2 কিমি যায়। নদীত স্ৰোতৰ বেগ (কিমি/ঘণ্টাত) হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "2 km/hr",
+        "3 km/hr",
+        "4 km/hr",
+        "5 km/hr"
+      ],
+      "as": [
+        "2 কিমি/ঘণ্টা",
+        "3 কিমি/ঘণ্টা",
+        "4 কিমি/ঘণ্টা",
+        "5 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The downstream speed of the boat is 8 km/hr and its upstream speed is 2 km/hr. The speed of the stream is half the difference between the downstream speed and the upstream speed: (8 − 2) / 2 = 6 / 2 = 3 km/hr.",
+      "as": "স্ৰোতৰ অনুকূলে নাওখনৰ বেগ = 8 কিমি/ঘণ্টা আৰু স্ৰোতৰ প্ৰতিকূলে বেগ = 2 কিমি/ঘণ্টা। গতিকে স্ৰোতৰ বেগ = (অনুকূল বেগ − প্ৰতিকূল বেগ) / 2 = (8 − 2) / 2 = 6 / 2 = 3 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002728",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boat takes 6 hours to cover 24 km upstream and 36 km downstream, and takes 6 1/2 hours to cover 36 km upstream and 24 km downstream. The speed of the stream is:?",
+      "as": "এখন নাৱে স্ৰোতৰ প্ৰতিকূলে 24 কিমি আৰু অনুকূলে 36 কিমি দূৰত্ব অতিক্ৰম কৰিবলৈ 6 ঘণ্টা লয়, আৰু স্ৰোতৰ প্ৰতিকূলে 36 কিমি আৰু অনুকূলে 24 কিমি যাবলৈ 6 1/2 ঘণ্টা লয়। স্ৰোতৰ বেগ হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "1 km/hr",
+        "2 km/hr",
+        "1.5 km/hr",
+        "2.5 km/hr"
+      ],
+      "as": [
+        "1 কিমি/ঘণ্টা",
+        "2 কিমি/ঘণ্টা",
+        "1.5 কিমি/ঘণ্টা",
+        "2.5 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the boat's speed in still water be x km/hr and the stream's speed be y km/hr. Then 24/(x − y) + 36/(x + y) = 6 and 36/(x − y) + 24/(x + y) = 6.5. Solving these simultaneous equations gives upstream speed (x − y) = 8 km/hr and downstream speed (x + y) = 12 km/hr. Therefore, stream speed y = (12 − 8) / 2 = 2 km/hr.",
+      "as": "প্ৰশ্ন অনুসৰি 24/(x − y) + 36/(x + y) = 6 আৰু 36/(x − y) + 24/(x + y) = 6.5। সমীকৰণ দুটা সমাধান কৰিলে স্ৰোতৰ প্ৰতিকূল বেগ (x − y) = 8 কিমি/ঘণ্টা আৰু অনুকূল বেগ (x + y) = 12 কিমি/ঘণ্টা পোৱা যায়। গতিকে স্ৰোতৰ বেগ = (12 − 8) / 2 = 2 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002729",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The speed of a boat in still water is 10 km/hr. It covers a distance of 45 km upstream in 6 hours. The speed of the stream (in km/hr) is:?",
+      "as": "স্থিৰ পানীত এখন নাৱৰ বেগ 10 কিমি/ঘণ্টা। ই স্ৰোতৰ প্ৰতিকূলে 6 ঘণ্টাত 45 কিমি দূৰত্ব অতিক্ৰম কৰে। স্ৰোতৰ বেগ (কিমি/ঘণ্টাত) হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "2.5",
+        "3",
+        "3.5",
+        "4"
+      ],
+      "as": [
+        "2.5",
+        "3",
+        "3.5",
+        "4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the speed of the stream be x km/hr. Then the upstream speed of the boat is (10 − x) km/hr. Since it covers 45 km upstream in 6 hours, 10 − x = 45 / 6 = 7.5 km/hr. Therefore, x = 10 − 7.5 = 2.5 km/hr.",
+      "as": "ধৰা হ'ল স্ৰোতৰ বেগ x কিমি/ঘণ্টা। তেন্তে স্ৰোতৰ প্ৰতিকূলে নাওখনৰ বেগ = (10 − x) কিমি/ঘণ্টা। 6 ঘণ্টাত 45 কিমি যোৱাত 10 − x = 45 / 6 = 7.5 কিমি/ঘণ্টা। গতিকে স্ৰোতৰ বেগ x = 10 − 7.5 = 2.5 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002730",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boat is rowed downstream at 15.5 km/hr and upstream at 8.5 km/hr. The speed of the stream (in km/hr) is:?",
+      "as": "এখন নাও স্ৰোতৰ দিশত 15.5 কিমি/ঘণ্টা বেগেৰে আৰু স্ৰোতৰ বিপৰীত দিশত 8.5 কিমি/ঘণ্টা বেগেৰে চলোৱা হয়, তেন্তে স্ৰোতৰ বেগ (কিমি/ঘণ্টাত) হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "5.77",
+        "3.5",
+        "6.5",
+        "7"
+      ],
+      "as": [
+        "5.77",
+        "3.5",
+        "6.5",
+        "7"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The speed of the stream is half the difference between the downstream speed and the upstream speed. Given downstream speed = 15.5 km/hr and upstream speed = 8.5 km/hr, the stream speed = (15.5 − 8.5) / 2 = 7 / 2 = 3.5 km/hr.",
+      "as": "স্ৰোতৰ বেগ হ'ল নাওখনৰ স্ৰোতৰ অনুকূল বেগ আৰু প্ৰতিকূল বেগৰ অন্তৰৰ আধা। ইয়াত অনুকূল বেগ 15.5 কিমি/ঘণ্টা আৰু প্ৰতিকূল বেগ 8.5 কিমি/ঘণ্টা। গতিকে স্ৰোতৰ বেগ = (15.5 − 8.5) / 2 = 7 / 2 = 3.5 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002731",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sailor goes 12 km downstream in 48 minutes and returns in 1 hour 20 minutes. What is the speed of the sailor in still water?",
+      "as": "এজন নাৱিকে স্ৰোতৰ অনুকূলে 48 মিনিটত 12 কিমি যায় আৰু 1 ঘণ্টা 20 মিনিটত উভতি আহে। স্থিৰ পানীত নাৱিকজনৰ বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "12 km/hr",
+        "12.5 km/hr",
+        "13 km/hr",
+        "15 km/hr"
+      ],
+      "as": [
+        "12 কিমি/ঘণ্টা",
+        "12.5 কিমি/ঘণ্টা",
+        "13 কিমি/ঘণ্টা",
+        "15 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Downstream time = 48/60 = 4/5 hour, so downstream speed = 12 / (4/5) = 15 km/hr. Upstream time = 1 hour 20 minutes = 4/3 hours, so upstream speed = 12 / (4/3) = 9 km/hr. Speed in still water = (15 + 9) / 2 = 12 km/hr.",
+      "as": "অনুকূল বেগ = 12 / (48/60) = 15 কিমি/ঘণ্টা আৰু প্ৰতিকূল বেগ = 12 / (4/3) = 9 কিমি/ঘণ্টা। গতিকে স্থিৰ পানীত নাৱিকজনৰ বেগ = (অনুকূল বেগ + প্ৰতিকূল বেগ) / 2 = (15 + 9) / 2 = 12 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002732",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a fixed time period, a boy can swim twice the distance downstream as he can swim upstream. If the speed of the stream is 3 km/hr, what will be the speed of the boy in still water?",
+      "as": "এটা নিৰ্দিষ্ট সময়ত এটা ল'ৰাই স্ৰোতৰ অনুকূল দিশত সাঁতুৰি স্ৰোতৰ বিপৰীত দিশতকৈ দুগুণ দূৰত্ব অতিক্ৰম কৰিব পাৰে। যদি স্ৰোতৰ বেগ 3 কিমি/ঘণ্টা হয়, তেন্তে স্থিৰ পানীত ল'ৰাটোৰ বেগ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6 km/hr",
+        "9 km/hr",
+        "10 km/hr",
+        "12 km/hr"
+      ],
+      "as": [
+        "6 কিমি/ঘণ্টা",
+        "9 কিমি/ঘণ্টা",
+        "10 কিমি/ঘণ্টা",
+        "12 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the boy's speed in still water be x km/hr. Since the stream speed is 3 km/hr, his downstream speed is (x + 3) and upstream speed is (x − 3). Given x + 3 = 2(x − 3) = 2x − 6, solving gives x = 9 km/hr.",
+      "as": "ধৰা হ'ল স্থিৰ পানীত ল'ৰাটোৰ বেগ x কিমি/ঘণ্টা। প্ৰশ্ন অনুসৰি অনুকূল বেগ প্ৰতিকূল বেগৰ দুগুণ, অৰ্থাৎ x + 3 = 2(x − 3)। ইয়াক সমাধান কৰিলে x + 3 = 2x − 6, গতিকে স্থিৰ পানীত বেগ x = 9 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002733",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two boats A and B start towards each other from two places 108 km apart. The speeds of boats A and B in still water are 12 km/hr and 15 km/hr respectively. If A moves downstream and B moves upstream, after how much time will they meet?",
+      "as": "দুখন নাও A আৰু B 108 কিমি দূৰত্বত থকা দুটা স্থানৰ পৰা ইখন সিখনৰ ফালে ৰাওনা হয়। স্থিৰ পানীত A আৰু B-ৰ বেগ ক্ৰমে 12 কিমি/ঘণ্টা আৰু 15 কিমি/ঘণ্টা। যদি A অনুকূলে আৰু B প্ৰতিকূলে চলে, তেন্তে কিমান সময়ৰ পিছত সিহঁত লগ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4.5 hours",
+        "4 hours",
+        "5.4 hours",
+        "6 hours"
+      ],
+      "as": [
+        "4.5 ঘণ্টা",
+        "4 ঘণ্টা",
+        "5.4 ঘণ্টা",
+        "6 ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the speed of the stream be x km/hr. Boat A moves downstream at (12 + x) km/hr and boat B moves upstream at (15 − x) km/hr. Moving towards each other, their relative speed is (12 + x) + (15 − x) = 27 km/hr. Thus, time to meet = 108 / 27 = 4 hours.",
+      "as": "ধৰা হ'ল স্ৰোতৰ বেগ x কিমি/ঘণ্টা। নাও A অনুকূলে (12 + x) বেগত আৰু B প্ৰতিকূলে (15 − x) বেগত চলে। দুয়োৰে আপেক্ষিক বেগ = (12 + x) + (15 − x) = 27 কিমি/ঘণ্টা। গতিকে লগ পোৱাৰ সময় = 108 / 27 = 4 ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002734",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A motorboat travels at 36 km/hr in still water. It goes 56 km upstream in 1 hour 45 minutes. How much time will it take to cover the same distance downstream?",
+      "as": "এখন মটৰবোট স্থিৰ পানীত 36 কিমি/ঘণ্টা বেগত চলে। ই স্ৰোতৰ বিপৰীত দিশত 1 ঘণ্টা 45 মিনিটত 56 কিমি যায়। সেই একে দূৰত্ব স্ৰোতৰ অনুকূলে যাবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "2 hours 25 minutes",
+        "3 hours",
+        "1 hour 24 minutes",
+        "2 hours 21 minutes"
+      ],
+      "as": [
+        "2 ঘণ্টা 25 মিনিট",
+        "3 ঘণ্টা",
+        "1 ঘণ্টা 24 মিনিট",
+        "2 ঘণ্টা 21 মিনিট"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Upstream time = 1 hour 45 minutes = 7/4 hours, so upstream speed = 56 / (7/4) = 32 km/hr. Since still water speed is 36 km/hr, stream speed = 36 − 32 = 4 km/hr. Downstream speed = 36 + 4 = 40 km/hr. Time downstream = 56 / 40 = 7/5 hours = 1 hour 24 minutes.",
+      "as": "স্ৰোতৰ প্ৰতিকূল বেগ = 56 / (7/4) = 32 কিমি/ঘণ্টা। গতিকে স্ৰোতৰ বেগ = 36 − 32 = 4 কিমি/ঘণ্টা। সেয়েহে অনুকূল বেগ = 36 + 4 = 40 কিমি/ঘণ্টা। গতিকে অনুকূলে সময় লাগিব = 56 / 40 = 7/5 ঘণ্টা = 1 ঘণ্টা 24 মিনিট।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002735",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The speed of a motorboat in still water is 45 km/hr. If the motorboat takes 1 hour 20 minutes to cover a distance of 80 km downstream, how much time will it take to cover the same distance upstream?",
+      "as": "এখন মটৰবোটৰ স্থিৰ পানীত বেগ 45 কিমি/ঘণ্টা। যদি মটৰবোটখনে স্ৰোতৰ অনুকূলে 80 কিমি দূৰত্ব 1 ঘণ্টা 20 মিনিটত অতিক্ৰম কৰে, তেন্তে স্ৰোতৰ বিপৰীত দিশত সেই একে দূৰত্ব অতিক্ৰম কৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "3 hours",
+        "1 hour 20 minutes",
+        "2 hours 40 minutes",
+        "2 hours 55 minutes"
+      ],
+      "as": [
+        "3 ঘণ্টা",
+        "1 ঘণ্টা 20 মিনিট",
+        "2 ঘণ্টা 40 মিনিট",
+        "2 ঘণ্টা 55 মিনিট"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Downstream time = 1 hour 20 minutes = 4/3 hours, so downstream speed = 80 / (4/3) = 60 km/hr. Since the boat's speed in still water is 45 km/hr, stream speed = 60 − 45 = 15 km/hr. Upstream speed = 45 − 15 = 30 km/hr, so upstream time = 80 / 30 = 2 2/3 hours = 2 hours 40 minutes.",
+      "as": "অনুকূল বেগ = 80 / (4/3) = 60 কিমি/ঘণ্টা। গতিকে স্ৰোতৰ বেগ = 60 − 45 = 15 কিমি/ঘণ্টা। সেয়েহে স্ৰোতৰ প্ৰতিকূল বেগ = 45 − 15 = 30 কিমি/ঘণ্টা। গতিকে প্ৰতিকূলে 80 কিমি যাবলৈ লগা সময় = 80 / 30 = 2 ঘণ্টা 40 মিনিট।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002736",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boat covers a certain distance downstream in 8 hours and returns upstream in 10 hours. If the speed of the stream is 1 km/hr, what is the one-way distance (in km) of the journey covered by the boat?",
+      "as": "এখন নাৱে স্ৰোতৰ অনুকূলে কোনো দূৰত্ব 8 ঘণ্টাত অতিক্ৰম কৰে আৰু স্ৰোতৰ প্ৰতিকূলে 10 ঘণ্টাত উভতি আহে। যদি স্ৰোতৰ বেগ 1 কিমি/ঘণ্টা হয়, তেন্তে নাওখনে যাত্ৰা কৰা এফালৰ দূৰত্ব (কিমিত) হ'ল:?"
+    },
+    "options": {
+      "en": [
+        "60",
+        "70",
+        "80",
+        "90"
+      ],
+      "as": [
+        "60",
+        "70",
+        "80",
+        "90"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the speed of the boat in still water be x km/hr. With stream speed 1 km/hr, downstream speed is (x + 1) and upstream speed is (x − 1). Equating the one-way distance: 8(x + 1) = 10(x − 1), which gives 8x + 8 = 10x − 10, so 2x = 18 and x = 9 km/hr. One-way distance = (9 + 1) × 8 = 80 km.",
+      "as": "ধৰা হ'ল স্থিৰ পানীত নাওখনৰ বেগ x কিমি/ঘণ্টা। তেন্তে অনুকূল বেগ (x + 1) আৰু প্ৰতিকূল বেগ (x − 1)। দূৰত্ব সমান হোৱাত 8(x + 1) = 10(x − 1), যাৰ পৰা 2x = 18 অৰ্থাৎ x = 9 কিমি/ঘণ্টা। গতিকে এফালৰ দূৰত্ব = (9 + 1) × 8 = 80 কিমি।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002737",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person takes 5 hours in going by boat to a destination downstream and returning upstream to the starting point. If the speed of the boat in still water and the speed of the stream are 10 km/hr and 4 km/hr respectively, what will be the distance from the starting point to the destination?",
+      "as": "এজন ব্যক্তিয়ে নাৱেৰে স্ৰোতৰ অনুকূলে গন্তব্যস্থানলৈ গৈ প্ৰতিকূলে আৰম্ভণি বিন্দুলৈ উভতি আহোঁতে মুঠ 5 ঘণ্টা লয়। যদি স্থিৰ পানীত নাৱৰ বেগ আৰু স্ৰোতৰ বেগ ক্ৰমে 10 কিমি/ঘণ্টা আৰু 4 কিমি/ঘণ্টা হয়, তেন্তে আৰম্ভণি বিন্দুৰ পৰা গন্তব্যস্থানৰ দূৰত্ব কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "16 km",
+        "18 km",
+        "21 km",
+        "25 km"
+      ],
+      "as": [
+        "16 কিমি",
+        "18 কিমি",
+        "21 কিমি",
+        "25 কিমি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Downstream speed = 10 + 4 = 14 km/hr and upstream speed = 10 − 4 = 6 km/hr. Let the one-way distance be D km. Then D/14 + D/6 = 5. Taking 42 as the common denominator gives (3D + 7D)/42 = 5, so 10D = 210 and D = 21 km.",
+      "as": "অনুকূল বেগ = 10 + 4 = 14 কিমি/ঘণ্টা আৰু প্ৰতিকূল বেগ = 10 − 4 = 6 কিমি/ঘণ্টা। ধৰা হ'ল দূৰত্ব D কিমি। তেন্তে D/14 + D/6 = 5। ল.সা.গু. 42 ল'লে (3D + 7D)/42 = 5, অৰ্থাৎ 10D = 210, গতিকে দূৰত্ব D = 21 কিমি।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002738",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person can row a boat in still water at a speed of 5 km/hr. If he takes 1 hour to go to a certain place by boat and come back while the speed of the stream is 1 km/hr, how far is that place?",
+      "as": "এজন ব্যক্তিয়ে স্থিৰ পানীত 5 কিমি/ঘণ্টা বেগত নাও চলাব পাৰে। যদি কোনো স্থানলৈ নাৱেৰে গৈ উভতি আহোঁতে তেওঁৰ 1 ঘণ্টা সময় লাগে আৰু স্ৰোতৰ বেগ 1 কিমি/ঘণ্টা হয়, তেন্তে সেই স্থান কিমান দূৰত হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2.5 km",
+        "3 km",
+        "2.4 km",
+        "3.6 km"
+      ],
+      "as": [
+        "2.5 কিমি",
+        "3 কিমি",
+        "2.4 কিমি",
+        "3.6 কিমি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Downstream speed = 5 + 1 = 6 km/hr and upstream speed = 5 − 1 = 4 km/hr. Let the distance to the place be x km. Total time = x/6 + x/4 = 1. Multiplying through by 12 gives 2x + 3x = 12, so 5x = 12 and the exact distance is x = 12 / 5 = 2.4 km.",
+      "as": "অনুকূল বেগ = 5 + 1 = 6 কিমি/ঘণ্টা আৰু প্ৰতিকূল বেগ = 5 − 1 = 4 কিমি/ঘণ্টা। ধৰা হ'ল স্থানটোৰ দূৰত্ব x কিমি। তেন্তে x/6 + x/4 = 1, অৰ্থাৎ (2x + 3x)/12 = 1। ইয়াৰ পৰা 5x = 12, গতিকে সঠিক দূৰত্ব x = 12 / 5 = 2.4 কিমি।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002739",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boat covers a distance of 3 km in 3 hours upstream and 15 km in 3 hours downstream. What is the speed of the stream?",
+      "as": "এখন নাৱে স্ৰোতৰ বিপৰীত দিশত 3 ঘণ্টাত 3 কিমি আৰু স্ৰোতৰ দিশত 3 ঘণ্টাত 15 কিমি দূৰত্ব অতিক্ৰম কৰে। স্ৰোতৰ বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "5 km/hr",
+        "2 km/hr",
+        "1 km/hr",
+        "3 km/hr"
+      ],
+      "as": [
+        "5 কিমি/ঘণ্টা",
+        "2 কিমি/ঘণ্টা",
+        "1 কিমি/ঘণ্টা",
+        "3 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The upstream speed of the boat is 3 / 3 = 1 km/hr, and the downstream speed of the boat is 15 / 3 = 5 km/hr. The speed of the stream is half the difference between the downstream and upstream speeds: (5 − 1) / 2 = 4 / 2 = 2 km/hr.",
+      "as": "স্ৰোতৰ প্ৰতিকূলত নাওখনৰ বেগ = 3 / 3 = 1 কিমি/ঘণ্টা আৰু স্ৰোতৰ অনুকূলত বেগ = 15 / 3 = 5 কিমি/ঘণ্টা। গতিকে স্ৰোতৰ বেগ = (অনুকূল বেগ − প্ৰতিকূল বেগ) / 2 = (5 − 1) / 2 = 2 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002740",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boat covers 16 km downstream in 2 hours and covers the same distance upstream in 4 hours. Find the speed of the boat in still water?",
+      "as": "এখন নাৱে স্ৰোতৰ দিশত 2 ঘণ্টাত 16 কিমি আৰু স্ৰোতৰ বিপৰীতে সেই একে দূৰত্ব 4 ঘণ্টাত অতিক্ৰম কৰে। স্থিৰ পানীত নাওখনৰ বেগ নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "8 km/hr",
+        "4 km/hr",
+        "2 km/hr",
+        "6 km/hr"
+      ],
+      "as": [
+        "8 কিমি/ঘণ্টা",
+        "4 কিমি/ঘণ্টা",
+        "2 কিমি/ঘণ্টা",
+        "6 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The downstream speed of the boat is 16 / 2 = 8 km/hr, and the upstream speed is 16 / 4 = 4 km/hr. The speed of the boat in still water is the average of the downstream and upstream speeds: (8 + 4) / 2 = 12 / 2 = 6 km/hr.",
+      "as": "স্ৰোতৰ অনুকূল বেগ = 16 / 2 = 8 কিমি/ঘণ্টা আৰু স্ৰোতৰ প্ৰতিকূল বেগ = 16 / 4 = 4 কিমি/ঘণ্টা। গতিকে স্থিৰ পানীত নাওখনৰ বেগ = (অনুকূল বেগ + প্ৰতিকূল বেগ) / 2 = (8 + 4) / 2 = 6 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002741",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The speed of the stream in a river is 1 km/hr. A motorboat goes 35 km downstream and returns upstream to the starting point in a total of 12 hours. What will be the speed of the motorboat in still water?",
+      "as": "এখন নদীত স্ৰোতৰ বেগ 1 কিমি/ঘণ্টা। এখন মটৰবোটে স্ৰোতৰ সৈতে 35 কিমি গৈ বিপৰীত দিশেৰে ঘূৰি আহোঁতে মুঠ 12 ঘণ্টা সময় লয়। স্থিৰ পানীত মটৰবোটখনৰ বেগ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6 km/hr",
+        "4 km/hr",
+        "5 km/hr",
+        "3 km/hr"
+      ],
+      "as": [
+        "6 কিমি/ঘণ্টা",
+        "4 কিমি/ঘণ্টা",
+        "5 কিমি/ঘণ্টা",
+        "3 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the speed of the motorboat in still water be x km/hr. Then 35/(x + 1) + 35/(x − 1) = 12, which simplifies to 70x = 12(x² − 1), or 6x² − 35x − 6 = 0. Factoring gives (x − 6)(6x + 1) = 0, so x = 6 km/hr.",
+      "as": "ধৰা হ'ল স্থিৰ পানীত মটৰবোটৰ বেগ x কিমি/ঘণ্টা। প্ৰশ্ন অনুসৰি 35/(x + 1) + 35/(x − 1) = 12, যাৰ পৰা 6x² − 35x − 6 = 0 পোৱা যায়। উৎপাদক কৰিলে (x − 6)(6x + 1) = 0, গতিকে মটৰবোটৰ বেগ x = 6 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002742",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In still water, a boat goes at a speed of 13 km/hr. If the speed of the stream is 4 km/hr, how much time will it take to cover a distance of 68 km downstream?",
+      "as": "স্থিৰ পানীত এখন নাও 13 কিমি/ঘণ্টা বেগত চলে। যদি স্ৰোতৰ বেগ 4 কিমি/ঘণ্টা হয়, তেন্তে স্ৰোতৰ অনুকূলে 68 কিমি দূৰত্ব অতিক্ৰম কৰিবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "7 5/9 hours",
+        "4 hours",
+        "5 3/13 hours",
+        "17 hours"
+      ],
+      "as": [
+        "7 5/9 ঘণ্টা",
+        "4 ঘণ্টা",
+        "5 3/13 ঘণ্টা",
+        "17 ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since the boat is moving downstream, its effective speed is the sum of its speed in still water and the speed of the stream: 13 + 4 = 17 km/hr. Therefore, the time required to cover 68 km downstream is 68 / 17 = 4 hours.",
+      "as": "স্ৰোতৰ অনুকূল দিশত নাওখনৰ মুঠ বেগ = স্থিৰ পানীত নাৱৰ বেগ + স্ৰোতৰ বেগ = 13 + 4 = 17 কিমি/ঘণ্টা। গতিকে স্ৰোতৰ অনুকূলে 68 কিমি দূৰত্ব অতিক্ৰম কৰিবলৈ লগা সময় = 68 / 17 = 4 ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002743",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In still water, the speed of a boat is 5 km/hr and the speed of the stream is 1 km/hr. A boat takes 75 minutes to go from one place to another and come back. What is the distance between the two places?",
+      "as": "স্থিৰ পানীত নাৱৰ বেগ 5 কিমি/ঘণ্টা আৰু স্ৰোতৰ বেগ 1 কিমি/ঘণ্টা। এটা স্থানৰ পৰা আন এটা স্থানলৈ গৈ উভতি আহোঁতে নাওখনৰ 75 মিনিট লাগে। দুয়োটা স্থানৰ মাজৰ দূৰত্ব কিমান?"
+    },
+    "options": {
+      "en": [
+        "1 km",
+        "2 km",
+        "3 km",
+        "4 km"
+      ],
+      "as": [
+        "1 কিমি",
+        "2 কিমি",
+        "3 কিমি",
+        "4 কিমি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Downstream speed = 5 + 1 = 6 km/hr and upstream speed = 5 − 1 = 4 km/hr. Let the distance between the two places be x km. Total time = x/6 + x/4 = 75/60, which gives (10x + 15x)/60 = 75/60, so 25x = 75 and x = 3 km.",
+      "as": "অনুকূল বেগ = 5 + 1 = 6 কিমি/ঘণ্টা আৰু প্ৰতিকূল বেগ = 5 − 1 = 4 কিমি/ঘণ্টা। ধৰা হ'ল দুয়োটা স্থানৰ মাজৰ দূৰত্ব x কিমি। তেন্তে x/6 + x/4 = 75/60, অৰ্থাৎ 25x = 75, গতিকে দূৰত্ব x = 3 কিমি।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002744",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boat covers 750 metres upstream in 675 seconds and covers the same distance downstream in 7 1/2 minutes. What will be the speed of the boat in still water?",
+      "as": "এখন নাৱে স্ৰোতৰ বিপৰীত দিশত 750 মিটাৰ দূৰত্ব 675 ছেকেণ্ডত অতিক্ৰম কৰে আৰু স্ৰোতৰ দিশত সেই একে দূৰত্ব 7 1/2 মিনিটত অতিক্ৰম কৰে। স্থিৰ পানীত নাওখনৰ বেগ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5 km/hr",
+        "4 km/hr",
+        "6 km/hr",
+        "3 km/hr"
+      ],
+      "as": [
+        "5 কিমি/ঘণ্টা",
+        "4 কিমি/ঘণ্টা",
+        "6 কিমি/ঘণ্টা",
+        "3 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Upstream speed = (750 / 675) × (18 / 5) = 4 km/hr. Downstream time = 7.5 × 60 = 450 seconds, so downstream speed = (750 / 450) × (18 / 5) = 6 km/hr. Therefore, the speed of the boat in still water = (6 + 4) / 2 = 5 km/hr.",
+      "as": "স্ৰোতৰ বিপৰীত দিশত বেগ = (750 / 675) × (18 / 5) = 4 কিমি/ঘণ্টা। স্ৰোতৰ দিশত বেগ = (750 / 450) × (18 / 5) = 6 কিমি/ঘণ্টা। গতিকে স্থিৰ পানীত নাওখনৰ বেগ = (6 + 4) / 2 = 5 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002745",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boat covers a certain distance downstream in 1 hour and covers the same distance upstream in 1.5 hours. If the speed of the stream is 3 km/hr, find the speed of the boat in still water?",
+      "as": "এখন নাৱে স্ৰোতৰ দিশত কোনো দূৰত্ব 1 ঘণ্টাত অতিক্ৰম কৰে আৰু স্ৰোতৰ বিপৰীত দিশত সেই দূৰত্ব 1.5 ঘণ্টাত অতিক্ৰম কৰে। যদি স্ৰোতৰ বেগ 3 কিমি/ঘণ্টা হয়, তেন্তে স্থিৰ পানীত নাৱৰ বেগ নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "15 km/hr",
+        "10 km/hr",
+        "12 km/hr",
+        "20 km/hr"
+      ],
+      "as": [
+        "15 কিমি/ঘণ্টা",
+        "10 কিমি/ঘণ্টা",
+        "12 কিমি/ঘণ্টা",
+        "20 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the speed of the boat in still water be x km/hr. Then downstream speed is (x + 3) and upstream speed is (x − 3). Equating the distance: (x + 3) × 1 = (x − 3) × 1.5, which gives x + 3 = 1.5x − 4.5, so 0.5x = 7.5 and x = 15 km/hr.",
+      "as": "ধৰা হ'ল স্থিৰ পানীত নাওখনৰ বেগ x কিমি/ঘণ্টা। তেন্তে অনুকূল বেগ = (x + 3) আৰু প্ৰতিকূল বেগ = (x − 3)। দূৰত্ব সমান হোৱাত (x + 3) × 1 = (x − 3) × 1.5, যাৰ পৰা 0.5x = 7.5, গতিকে x = 15 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002746",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boat can travel at a speed of 13 km/hr in still water. If the speed of the stream in the same direction is 4 km/hr, in how much time will the boat go 63 km against the stream?",
+      "as": "এখন নাও স্থিৰ পানীত 13 কিমি/ঘণ্টা বেগত চলিব পাৰে। যদি স্ৰোতৰ বেগ 4 কিমি/ঘণ্টা হয়, তেন্তে নাওখন স্ৰোতৰ বিপৰীত দিশত 63 কিমি যাবলৈ কিমান সময় লাগিব?"
+    },
+    "options": {
+      "en": [
+        "3 9/17 hours",
+        "4 hours",
+        "7 hours",
+        "9 hours"
+      ],
+      "as": [
+        "3 9/17 ঘণ্টা",
+        "4 ঘণ্টা",
+        "7 ঘণ্টা",
+        "9 ঘণ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since the boat is moving against the stream (upstream), its effective speed is the still-water speed minus the stream speed: 13 − 4 = 9 km/hr. Therefore, the time required to cover 63 km upstream is 63 / 9 = 7 hours.",
+      "as": "স্ৰোতৰ বিপৰীত দিশত যোৱাৰ বাবে নাওখনৰ প্ৰতিকূল বেগ হ'ব = স্থিৰ পানীত নাৱৰ বেগ − স্ৰোতৰ বেগ = 13 − 4 = 9 কিমি/ঘণ্টা। গতিকে স্ৰোতৰ বিপৰীতে 63 কিমি যাবলৈ লগা সময় = 63 / 9 = 7 ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002747",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "At 10% less than its normal speed (in still water), a boat covers 110 km downstream in 5 hours. If the normal speed of the boat in still water is 400% more than the speed of the stream, in how much time will that boat cover 120 km upstream at its normal speed?",
+      "as": "স্বাভাৱিকতকৈ 10% কম বেগেৰে (স্থিৰ পানীত) এখন নাৱে অনুকূলে 5 ঘণ্টাত 110 কিমি দূৰত্ব অতিক্ৰম কৰে। যদি স্থিৰ পানীত নাৱৰ স্বাভাৱিক বেগ স্ৰোতৰ বেগতকৈ 400% বেছি হয়, তেন্তে নাওখনে প্ৰতিকূলে স্বাভাৱিক বেগেৰে 120 কিমি কিমান সময়ত অতিক্ৰম কৰিব?"
+    },
+    "options": {
+      "en": [
+        "6 hours",
+        "7 hours 30 minutes",
+        "8 hours",
+        "8 hours 30 minutes"
+      ],
+      "as": [
+        "6 ঘণ্টা",
+        "7 ঘণ্টা 30 মিনিট",
+        "8 ঘণ্টা",
+        "8 ঘণ্টা 30 মিনিট"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let stream speed be x km/hr, so normal still-water speed is x + 4x = 5x. Reduced speed (10% less) = 4.5x, so downstream speed = 4.5x + x = 5.5x. Since 110 / (5.5x) = 5, we get x = 4 km/hr. Normal upstream speed = 5x − x = 4x = 16 km/hr. Time = 120 / 16 = 7 hours 30 minutes.",
+      "as": "ধৰা হ'ল স্ৰোতৰ বেগ x, গতিকে নাৱৰ স্বাভাৱিক বেগ 5x। 10% কম হ'লে অনুকূল বেগ = 4.5x + x = 5.5x। প্ৰশ্ন অনুসৰি 110 / (5.5x) = 5, যাৰ পৰা x = 4 কিমি/ঘণ্টা। স্বাভাৱিক প্ৰতিকূল বেগ = 4x = 16 কিমি/ঘণ্টা, গতিকে সময় = 120 / 16 = 7 ঘণ্টা 30 মিনিট।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002748",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Boat A covers 117 km upstream in 9 hours. Boat B covers 135 km downstream in the same time. If the speed of the stream is 2 km/hr (same for both boats), how much more distance will boat A cover downstream in 30 hours than boat B upstream in 30 hours?",
+      "as": "নাও A-এ প্ৰতিকূলে 117 কিমি 9 ঘণ্টাত অতিক্ৰম কৰে। নাও B-এ অনুকূলে 135 কিমি সেই একে সময়ত সম্পূৰ্ণ কৰে। যদি স্ৰোতৰ বেগ 2 কিমি/ঘণ্টা হয়, তেন্তে নাও A-এ অনুকূলে 30 ঘণ্টাত নাও B-এ প্ৰতিকূলে 30 ঘণ্টাত অতিক্ৰম কৰা দূৰত্বতকৈ কিমান অধিক দূৰত্ব অতিক্ৰম কৰিব?"
+    },
+    "options": {
+      "en": [
+        "160 km",
+        "60 km",
+        "120 km",
+        "180 km"
+      ],
+      "as": [
+        "160 কিমি",
+        "60 কিমি",
+        "120 কিমি",
+        "180 কিমি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Boat A's upstream speed = 117/9 = 13 km/hr, so A's still-water speed = 13 + 2 = 15 km/hr and downstream speed = 15 + 2 = 17 km/hr. Boat B's downstream speed = 135/9 = 15 km/hr, so B's still-water speed = 15 − 2 = 13 km/hr and upstream speed = 13 − 2 = 11 km/hr. Difference in 30 hours = (17 − 11) × 30 = 180 km.",
+      "as": "নাও A-ৰ প্ৰতিকূল বেগ = 117/9 = 13, গতিকে অনুকূল বেগ = 13 + 4 = 17 কিমি/ঘণ্টা। নাও B-ৰ অনুকূল বেগ = 135/9 = 15, গতিকে প্ৰতিকূল বেগ = 15 − 4 = 11 কিমি/ঘণ্টা। গতিকে 30 ঘণ্টাত দূৰত্বৰ পাৰ্থক্য = (17 − 11) × 30 = 6 × 30 = 180 কিমি।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002749",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boat covers 60 km upstream and 60 km downstream in a total of 5 hours. If the speed of the boat in still water is 400% more than the speed of the stream, what is the speed of the boat in still water (in km/hr)?",
+      "as": "এখন নাৱে প্ৰতিকূলে 60 কিমি আৰু অনুকূলে 60 কিমি মুঠ 5 ঘণ্টাত অতিক্ৰম কৰে। যদি স্থিৰ পানীত নাৱৰ বেগ নদীৰ স্ৰোতৰ বেগতকৈ 400% বেছি হয়, তেন্তে স্থিৰ পানীত নাৱৰ বেগ (কিমি/ঘণ্টাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "25",
+        "30",
+        "20",
+        "18"
+      ],
+      "as": [
+        "25",
+        "30",
+        "20",
+        "18"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the speed of the stream be x km/hr. Since the boat's speed in still water is 400% more, it is x + 4x = 5x km/hr. Thus downstream speed = 6x and upstream speed = 4x. Given 60/(6x) + 60/(4x) = 5, we get 10/x + 15/x = 5, so 25/x = 5 and x = 5. Still-water speed = 5 × 5 = 25 km/hr.",
+      "as": "ধৰা হ'ল স্ৰোতৰ বেগ x, গতিকে স্থিৰ পানীত নাৱৰ বেগ 5x। অনুকূল বেগ 6x আৰু প্ৰতিকূল বেগ 4x। প্ৰশ্ন অনুসৰি 60/(6x) + 60/(4x) = 5, অৰ্থাৎ 25/x = 5, যাৰ পৰা x = 5। গতিকে স্থিৰ পানীত নাৱৰ বেগ = 5 × 5 = 25 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002750",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boat takes a total of 630 minutes to go from place A to place B and return to place A. The distance from A to B is 72 km. If the respective ratio of the speed of the boat in still water and the speed of the stream is 7 : 1, what is the downstream speed of the boat (in km/hr)?",
+      "as": "এখন নাৱে স্থান A-ৰ পৰা B-লৈ গৈ পুনৰ A-লৈ উভতি আহিবলৈ মুঠ 630 মিনিট সময় লয়। A-ৰ পৰা B-ৰ দূৰত্ব 72 কিমি। যদি স্থিৰ পানীত নাৱৰ বেগ আৰু স্ৰোতৰ বেগৰ অনুপাত 7 : 1 হয়, তেন্তে নাওখনৰ অনুকূল বেগ (কিমি/ঘণ্টাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "23",
+        "12",
+        "24",
+        "16"
+      ],
+      "as": [
+        "23",
+        "12",
+        "24",
+        "16"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Total time = 630/60 = 21/2 hours. Let the still-water speed be 7x and stream speed be x, so downstream speed = 8x and upstream speed = 6x. Then 72/(8x) + 72/(6x) = 21/2, giving 9/x + 12/x = 21/2, so 21/x = 21/2 and x = 2 km/hr. Downstream speed = 8 × 2 = 16 km/hr.",
+      "as": "মুঠ সময় = 630/60 = 21/2 ঘণ্টা। ধৰা হ'ল নাৱৰ বেগ 7x আৰু স্ৰোতৰ বেগ x, গতিকে অনুকূল বেগ 8x আৰু প্ৰতিকূল বেগ 6x। প্ৰশ্ন অনুসৰি 72/(8x) + 72/(6x) = 21/2, অৰ্থাৎ 21/x = 21/2, গতিকে x = 2। সেয়েহে অনুকূল বেগ = 8 × 2 = 16 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002751",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference in time taken by boat A to cover 80 km upstream and 80 km downstream is 1 hour. If the respective ratio of upstream speed and downstream speed is 4 : 5, how much distance (in km) will boat A cover downstream in 2 hours?",
+      "as": "নাও A-ৰ দ্বাৰা প্ৰতিকূলে 80 কিমি আৰু অনুকূলে 80 কিমি দূৰত্ব অতিক্ৰম কৰোঁতে লগা সময়ৰ পাৰ্থক্য 1 ঘণ্টা। যদি প্ৰতিকূল বেগ আৰু অনুকূল বেগৰ অনুপাত 4 : 5 হয়, তেন্তে নাও A-এ অনুকূলে 2 ঘণ্টাত কিমান দূৰত্ব (কিমিত) অতিক্ৰম কৰিব?"
+    },
+    "options": {
+      "en": [
+        "48",
+        "32",
+        "40",
+        "44"
+      ],
+      "as": [
+        "48",
+        "32",
+        "40",
+        "44"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the upstream speed be 4x km/hr and downstream speed be 5x km/hr. Given 80/(4x) − 80/(5x) = 1, we get 20/x − 16/x = 1, so 4/x = 1 and x = 4. Thus, downstream speed = 5 × 4 = 20 km/hr. In 2 hours downstream, boat A covers 20 × 2 = 40 km.",
+      "as": "ধৰা হ'ল প্ৰতিকূল বেগ 4x আৰু অনুকূল বেগ 5x। প্ৰশ্ন অনুসৰি 80/(4x) − 80/(5x) = 1, অৰ্থাৎ 20/x − 16/x = 1, যাৰ পৰা x = 4। গতিকে অনুকূল বেগ = 5 × 4 = 20 কিমি/ঘণ্টা, সেয়েহে 2 ঘণ্টাত অনুকূলে যোৱা দূৰত্ব = 20 × 2 = 40 কিমি।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002752",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boat takes 6 hours to cover a certain distance downstream, while it takes 5 hours to cover a certain distance upstream. The distance covered upstream is half the distance covered downstream. If the speed of the stream is 4 km/hr, what is the speed of the boat in still water (in km/hr)?",
+      "as": "এখন নাৱে অনুকূলে কোনো নিৰ্দিষ্ট দূৰত্ব অতিক্ৰম কৰিবলৈ 6 ঘণ্টা সময় লয়, আনহাতে প্ৰতিকূলে কোনো দূৰত্ব অতিক্ৰম কৰিবলৈ 5 ঘণ্টা লয়। প্ৰতিকূলে যোৱা দূৰত্ব অনুকূলে যোৱা দূৰত্বৰ আধা। যদি স্ৰোতৰ বেগ 4 কিমি/ঘণ্টা হয়, তেন্তে স্থিৰ পানীত নাৱৰ বেগ (কিমি/ঘণ্টাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "16",
+        "20",
+        "24",
+        "10"
+      ],
+      "as": [
+        "16",
+        "20",
+        "24",
+        "10"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the boat's speed in still water be x km/hr and the upstream distance be y km, so downstream distance is 2y km. Thus, 2y/(x + 4) = 6 gives y = 3(x + 4), and y/(x − 4) = 5 gives y = 5(x − 4). Equating gives 5(x − 4) = 3(x + 4), so 2x = 32 and x = 16 km/hr.",
+      "as": "ধৰা হ'ল নাৱৰ বেগ x আৰু প্ৰতিকূল দূৰত্ব y, গতিকে অনুকূল দূৰত্ব 2y। প্ৰশ্ন অনুসৰি 2y/(x + 4) = 6 অৰ্থাৎ y = 3(x + 4), আৰু y/(x − 4) = 5 অৰ্থাৎ y = 5(x − 4)। দুয়োটা সমান কৰিলে 5x − 20 = 3x + 12, গতিকে x = 16 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002753",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boat whose speed in still water is 10 km/hr chases another boat moving upstream at 4 km/hr, which is 10 km ahead. In how many hours will this boat catch the second boat if the speed of the stream is 2 km/hr?",
+      "as": "স্থিৰ পানীত 10 কিমি/ঘণ্টা বেগৰ এখন নাৱে প্ৰতিকূলে 4 কিমি/ঘণ্টা বেগত গতি কৰা আৰু 10 কিমি আগত থকা আন এখন নাওক খেদি গৈছে। যদি স্ৰোতৰ বেগ 2 কিমি/ঘণ্টা হয়, তেন্তে নাওখনে দ্বিতীয় নাওখনক কিমান ঘণ্টাত ধৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "4 hours",
+        "2 hours",
+        "2.5 hours",
+        "3.5 hours"
+      ],
+      "as": [
+        "4 ঘণ্টা",
+        "2 ঘণ্টা",
+        "2.5 ঘণ্টা",
+        "3.5 ঘণ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since the second boat is moving upstream, the chasing boat is also moving upstream. Its upstream speed = 10 − 2 = 8 km/hr. Relative speed in the same direction = 8 − 4 = 4 km/hr. Time required to cover the 10 km gap = 10 / 4 = 2.5 hours.",
+      "as": "খেদি যোৱা নাওখনৰ প্ৰতিকূল বেগ = 10 − 2 = 8 কিমি/ঘণ্টা। একে দিশত যোৱাৰ বাবে ইয়াৰ আপেক্ষিক বেগ = 8 − 4 = 4 কিমি/ঘণ্টা। গতিকে 10 কিমি দূৰত্ব অতিক্ৰম কৰি ধৰিবলৈ লগা সময় = 10 / 4 = 2.5 ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002754",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The difference between the downstream speed and upstream speed of a boat is 10 km/hr. If the boat covers a distance of 70 km downstream in 3 hours 30 minutes, what is the speed of the boat in still water (in km/hr)?",
+      "as": "এখন নাৱৰ অনুকূল বেগ আৰু প্ৰতিকূল বেগৰ মাজৰ পাৰ্থক্য 10 কিমি/ঘণ্টা। যদি নাওখনে অনুকূলে 70 কিমি দূৰত্ব 3 ঘণ্টা 30 মিনিটত অতিক্ৰম কৰে, তেন্তে স্থিৰ পানীত নাওখনৰ বেগ (কিমি/ঘণ্টাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "15",
+        "20",
+        "25",
+        "10"
+      ],
+      "as": [
+        "15",
+        "20",
+        "25",
+        "10"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The speed of the stream = (downstream speed − upstream speed) / 2 = 10 / 2 = 5 km/hr. Downstream speed = 70 / 3.5 = 20 km/hr. Let the speed in still water be x km/hr; then x + 5 = 20, giving x = 15 km/hr.",
+      "as": "স্ৰোতৰ বেগ = (অনুকূল বেগ − প্ৰতিকূল বেগ) / 2 = 10 / 2 = 5 কিমি/ঘণ্টা। অনুকূল বেগ = 70 / 3.5 = 20 কিমি/ঘণ্টা। গতিকে স্থিৰ পানীত নাৱৰ বেগ = 20 − 5 = 15 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002755",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A boat covers 32 km downstream in 4 hours and covers 24 km upstream in 6 hours. What is the speed of the boat in still water (in km/hr)?",
+      "as": "এখন নাৱে স্ৰোতৰ অনুকূলে 32 কিমি দূৰত্ব 4 ঘণ্টাত অতিক্ৰম কৰে আৰু স্ৰোতৰ প্ৰতিকূলে 24 কিমি দূৰত্ব 6 ঘণ্টাত অতিক্ৰম কৰে। স্থিৰ পানীত নাওখনৰ বেগ (কিমি/ঘণ্টাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "as": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Downstream speed of the boat = 32 / 4 = 8 km/hr, and upstream speed of the boat = 24 / 6 = 4 km/hr. The speed of the boat in still water is half the sum of the downstream and upstream speeds: (8 + 4) / 2 = 12 / 2 = 6 km/hr.",
+      "as": "নাওখনৰ স্ৰোতৰ অনুকূল বেগ = 32 / 4 = 8 কিমি/ঘণ্টা আৰু স্ৰোতৰ প্ৰতিকূল বেগ = 24 / 6 = 4 কিমি/ঘণ্টা। গতিকে স্থিৰ পানীত নাওখনৰ বেগ = (8 + 4) / 2 = 12 / 2 = 6 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002756",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The speeds of a boat downstream and upstream are 10 km/hr and 8 km/hr respectively. What is the speed of the stream (in km/hr)?",
+      "as": "এখন নাৱৰ বেগ স্ৰোতৰ অনুকূল আৰু স্ৰোতৰ প্ৰতিকূল দিশত ক্ৰমে 10 কিমি/ঘণ্টা আৰু 8 কিমি/ঘণ্টা। স্ৰোতৰ বেগ (কিমি/ঘণ্টাত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "9"
+      ],
+      "as": [
+        "1",
+        "2",
+        "3",
+        "9"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The speed of the stream is half the difference between the downstream speed and the upstream speed. Given downstream speed = 10 km/hr and upstream speed = 8 km/hr, the stream speed = (10 − 8) / 2 = 2 / 2 = 1 km/hr.",
+      "as": "আমি জানো যে স্ৰোতৰ বেগ = (অনুকূল বেগ − প্ৰতিকূল বেগ) / 2। ইয়াত অনুকূল বেগ 10 কিমি/ঘণ্টা আৰু প্ৰতিকূল বেগ 8 কিমি/ঘণ্টা হোৱাত, স্ৰোতৰ বেগ = (10 − 8) / 2 = 2 / 2 = 1 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002757",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A man takes 5 hours to go 11 km upstream and 5 hours to go 26 km downstream. Find the speed of the stream?",
+      "as": "এজন মানুহে স্ৰোতৰ বিপৰীত দিশত 11 কিমি যাবলৈ 5 ঘণ্টা আৰু স্ৰোতৰ দিশত 26 কিমি যাবলৈ 5 ঘণ্টা সময় লয়। স্ৰোতৰ বেগ নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "1 km/hr",
+        "1.3 km/hr",
+        "1.5 km/hr",
+        "25 km/hr"
+      ],
+      "as": [
+        "1 কিমি/ঘণ্টা",
+        "1.3 কিমি/ঘণ্টা",
+        "1.5 কিমি/ঘণ্টা",
+        "25 কিমি/ঘণ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Upstream speed = 11 / 5 = 2.2 km/hr, and downstream speed = 26 / 5 = 5.2 km/hr. The speed of the stream is half the difference between the downstream and upstream speeds: (5.2 − 2.2) / 2 = 3 / 2 = 1.5 km/hr.",
+      "as": "প্ৰতিকূল বেগ = 11 / 5 = 2.2 কিমি/ঘণ্টা আৰু অনুকূল বেগ = 26 / 5 = 5.2 কিমি/ঘণ্টা। গতিকে স্ৰোতৰ বেগ = (অনুকূল বেগ − প্ৰতিকূল বেগ) / 2 = (5.2 − 2.2) / 2 = 3 / 2 = 1.5 কিমি/ঘণ্টা।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002758",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Boats and streams",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person takes half the time in rowing a certain distance downstream by boat than going upstream. What is the ratio of the speed in still water to the speed of the stream?",
+      "as": "এজন ব্যক্তিয়ে স্ৰোতৰ বিপৰীত দিশত যোৱাতকৈ স্ৰোতৰ দিশত কোনো নিৰ্দিষ্ট দূৰত্ব নাৱেৰে যাবলৈ আধা সময় লয়। স্থিৰ পানীত বেগ আৰু স্ৰোতৰ বেগৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "1 : 2",
+        "2 : 1",
+        "1 : 3",
+        "3 : 1"
+      ],
+      "as": [
+        "1 : 2",
+        "2 : 1",
+        "1 : 3",
+        "3 : 1"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the boat's speed in still water be x and the stream's speed be y. Since the distance is the same and downstream time t is half of upstream time 2t, we have t(x + y) = 2t(x − y), so x + y = 2x − 2y, giving x = 3y, or x : y = 3 : 1.",
+      "as": "ধৰা হ'ল স্থিৰ পানীত নাৱৰ বেগ x আৰু স্ৰোতৰ বেগ y। যোৱা আৰু অহাৰ দূৰত্ব সমান হোৱাত t(x + y) = 2t(x − y), অৰ্থাৎ x + y = 2x − 2y। ইয়াৰ পৰা x = 3y, গতিকে x : y = 3 : 1।"
+    },
+    "source": "Boats and streams (boat_and_stream_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

@@ -161795,6 +161795,5744 @@
     "verified": true
   },
   {
+    "id": "MATH-004168",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin θ + cosec θ = 2, then find the value of (sin⁵ θ + cosec⁵ θ)?",
+      "as": "যদি sin θ + cosec θ = 2 হয়, তেন্তে (sin⁵ θ + cosec⁵ θ)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since sin θ + cosec θ = 2, and cosec θ = 1 / sin θ, this holds only when sin θ = 1 (i.e., θ = 90°). Substituting sin θ = 1 and cosec θ = 1 into sin⁵ θ + cosec⁵ θ gives 1⁵ + 1⁵ = 1 + 1 = 2, matching option (c).",
+      "as": "দিয়া আছে sin θ + cosec θ = 2। যিহেতু cosec θ = 1 / sin θ, সেয়েহে θ = 90° হ'লে sin 90° + cosec 90° = 1 + 1 = 2 হয়। গতিকে sin⁵ 90° + cosec⁵ 90° = 1⁵ + 1⁵ = 2 হ'ব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004169",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin θ + cosec θ = 2, then (sin¹⁰⁰ θ + cosec¹⁰⁰ θ) = ?",
+      "as": "যদি sin θ + cosec θ = 2 হয়, তেন্তে (sin¹⁰⁰ θ + cosec¹⁰⁰ θ) = ?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From sin θ + 1/sin θ = 2, we get sin² θ - 2 sin θ + 1 = 0, so (sin θ - 1)² = 0 and sin θ = 1 (θ = 90°). Therefore, cosec θ = 1 as well, and sin¹⁰⁰ θ + cosec¹⁰⁰ θ = 1¹⁰⁰ + 1¹⁰⁰ = 1 + 1 = 2, matching option (c).",
+      "as": "sin θ + cosec θ = 2 সমীকৰণটো কেৱল θ = 90° হ'লেহে সত্য হয়, কাৰণ sin 90° = 1 আৰু cosec 90° = 1। গতিকে sin¹⁰⁰ 90° + cosec¹⁰⁰ 90° = 1¹⁰⁰ + 1¹⁰⁰ = 1 + 1 = 2 হ'ব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004170",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If tan θ + cot θ = 2, then find the value of (sin³ θ + cos³ θ)?",
+      "as": "যদি tan θ + cot θ = 2 হয়, তেন্তে (sin³ θ + cos³ θ)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "1/2",
+        "1/√2",
+        "√2",
+        "1/(2√2)"
+      ],
+      "as": [
+        "1/2",
+        "1/√2",
+        "√2",
+        "1/(2√2)"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since tan θ + cot θ = 2, we have θ = 45° (as tan 45° + cot 45° = 1 + 1 = 2). Substituting θ = 45° gives sin³ 45° + cos³ 45° = (1/√2)³ + (1/√2)³ = 1/(2√2) + 1/(2√2) = 2/(2√2) = 1/√2, matching option (b).",
+      "as": "যিহেতু tan 45° + cot 45° = 1 + 1 = 2 হয়, গতিকে θ = 45°। এতিয়া sin³ 45° + cos³ 45° = (1/√2)³ + (1/√2)³ = 1/(2√2) + 1/(2√2) = 2/(2√2) = 1/√2 পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004171",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin θ + cos θ = 1, then find the value of sin 2θ?",
+      "as": "যদি sin θ + cos θ = 1 হয়, তেন্তে sin 2θ-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Squaring both sides of sin θ + cos θ = 1 gives sin² θ + cos² θ + 2 sin θ cos θ = 1. Since sin² θ + cos² θ = 1 and 2 sin θ cos θ = sin 2θ, we get 1 + sin 2θ = 1, so sin 2θ = 0, matching option (a).",
+      "as": "sin θ + cos θ = 1-ৰ দুয়োফালে বৰ্গ কৰিলে sin² θ + cos² θ + 2 sin θ cos θ = 1 পোৱা যায়, অৰ্থাৎ 1 + sin 2θ = 1 বা sin 2θ = 0 (বা θ = 0° ধৰিলে sin 0° = 0)। গতিকে শুদ্ধ উত্তৰ বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004172",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin θ + cos θ = √2, then find the value of (sin³ θ + cos³ θ)?",
+      "as": "যদি sin θ + cos θ = √2 হয়, তেন্তে (sin³ θ + cos³ θ)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "1/2",
+        "1/√2",
+        "√2",
+        "1/(2√2)"
+      ],
+      "as": [
+        "1/2",
+        "1/√2",
+        "√2",
+        "1/(2√2)"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "When θ = 45°, sin 45° + cos 45° = 1/√2 + 1/√2 = 2/√2 = √2, which satisfies the given equation. Substituting θ = 45° into sin³ θ + cos³ θ gives (1/√2)³ + (1/√2)³ = 1/(2√2) + 1/(2√2) = 1/√2, matching option (b).",
+      "as": "ইয়াত θ = 45° বহুৱালে sin 45° + cos 45° = 1/√2 + 1/√2 = √2 হয়। এতিয়া sin³ 45° + cos³ 45° নিৰ্ণয় কৰিলে (1/√2)³ + (1/√2)³ = 1/(2√2) + 1/(2√2) = 1/√2 পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004173",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If A + B = 90° and A = 2B, then find the value of sin 2B?",
+      "as": "যদি A + B = 90° আৰু A = 2B হয়, তেন্তে sin 2B-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "1/2",
+        "√3/2",
+        "1/√2",
+        "1"
+      ],
+      "as": [
+        "1/2",
+        "√3/2",
+        "1/√2",
+        "1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Substitute A = 2B into A + B = 90° to get 2B + B = 90°, so 3B = 90° and B = 30°. Then 2B = 2 × 30° = 60°. Therefore, sin 2B = sin 60° = √3/2, which matches option (b).",
+      "as": "A + B = 90° সমীকৰণত A = 2B বহুৱালে 2B + B = 90° অৰ্থাৎ 3B = 90° পোৱা যায়। গতিকে B = 30° আৰু 2B = 60° হ'ব। সেয়েহে sin 2B = sin 60° = √3/2 হ'ব, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004174",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If α + β = 90° and α = 2β, then find the value of (cos² α + sin² β)?",
+      "as": "যদি α + β = 90° আৰু α = 2β হয়, তেন্তে (cos² α + sin² β)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "0",
+        "1/2",
+        "2"
+      ],
+      "as": [
+        "1",
+        "0",
+        "1/2",
+        "2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Substituting α = 2β into α + β = 90° gives 3β = 90°, so β = 30° and α = 60°. Then cos² α + sin² β = cos² 60° + sin² 30° = (1/2)² + (1/2)² = 1/4 + 1/4 = 2/4 = 1/2, matching option (c).",
+      "as": "α + β = 90°-ত α = 2β বহুৱালে 3β = 90° অৰ্থাৎ β = 30° আৰু α = 60° পোৱা যায়। গতিকে cos² 60° + sin² 30° = (1/2)² + (1/2)² = 1/4 + 1/4 = 1/2 হ'ব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004175",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (0° < θ < 90°) and cos² θ - sin² θ = 1/2, then find the value of θ?",
+      "as": "যদি (0° < θ < 90°) আৰু cos² θ - sin² θ = 1/2 হয়, তেন্তে θ-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "as": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using the identity cos² θ - sin² θ = cos 2θ, we have cos 2θ = 1/2 = cos 60°. Therefore, 2θ = 60°, which gives θ = 30° (satisfying 0° < θ < 90°). Checking: cos² 30° - sin² 30° = 3/4 - 1/4 = 1/2, matching option (a).",
+      "as": "আমি জানোঁ যে cos² θ - sin² θ = cos 2θ = 1/2 = cos 60°। গতিকে 2θ = 60° অৰ্থাৎ θ = 30°। পৰীক্ষা কৰিলে cos² 30° - sin² 30° = 3/4 - 1/4 = 1/2 পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004176",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If θ = 30°, then find the value of [1 / (1 + cos θ) + 1 / (1 - cos θ)]?",
+      "as": "যদি θ = 30° হয়, তেন্তে [1 / (1 + cos θ) + 1 / (1 - cos θ)]-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "0",
+        "4",
+        "2"
+      ],
+      "as": [
+        "8",
+        "0",
+        "4",
+        "2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Simplifying algebraically: 1/(1 + cos θ) + 1/(1 - cos θ) = [(1 - cos θ) + (1 + cos θ)] / (1 - cos² θ) = 2 / sin² θ = 2 cosec² θ. For θ = 30°, sin 30° = 1/2, so 2 / (1/2)² = 2 × 4 = 8, matching option (a).",
+      "as": "1/(1 + cos 30°) + 1/(1 - cos 30°) = 2 / (1 - cos² 30°) = 2 / sin² 30°। যিহেতু sin 30° = 1/2, গতিকে মান হ'ব 2 / (1/2)² = 2 × 4 = 8, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004177",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of (cosec² 45° · sec² 30°)(sin² 30° + 4 cot² 45° - sec² 60°)?",
+      "as": "(cosec² 45° · sec² 30°)(sin² 30° + 4 cot² 45° - sec² 60°)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "1/2",
+        "3/4",
+        "2/3",
+        "3/2"
+      ],
+      "as": [
+        "1/2",
+        "3/4",
+        "2/3",
+        "3/2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Substitute the standard trigonometric values: cosec 45° = √2, sec 30° = 2/√3, sin 30° = 1/2, cot 45° = 1, and sec 60° = 2. Then [(√2)² × (2/√3)²] × [(1/2)² + 4(1)² - (2)²] = [2 × 4/3] × [1/4 + 4 - 4] = (8/3) × (1/4) = 2/3, matching option (c).",
+      "as": "প্ৰামাণিক মানবোৰ বহুৱালে: cosec² 45° = 2, sec² 30° = 4/3, sin² 30° = 1/4, cot² 45° = 1 আৰু sec² 60° = 4। গতিকে (2 × 4/3) × (1/4 + 4 - 4) = (8/3) × (1/4) = 2/3 পোৱা যায়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004178",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If tan θ = 1, then find the value of (8 sin θ + 5 cos θ) / (sin³ θ - 2 cos³ θ + 7 cos θ)?",
+      "as": "যদি tan θ = 1 হয়, তেন্তে (8 sin θ + 5 cos θ) / (sin³ θ - 2 cos³ θ + 7 cos θ)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "4/5",
+        "5/2"
+      ],
+      "as": [
+        "2",
+        "3",
+        "4/5",
+        "5/2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since tan θ = 1, we take θ = 45°, so sin 45° = cos 45° = 1/√2. Substituting into the expression gives [8(1/√2) + 5(1/√2)] / [(1/√2)³ - 2(1/√2)³ + 7(1/√2)] = (13/√2) / (13 / (2√2)) = 2, matching option (a).",
+      "as": "tan θ = 1 হোৱাৰ বাবে θ = 45°, অৰ্থাৎ sin θ = cos θ = 1/√2। প্ৰদত্ত ৰাশিত এই মান বহুৱালে (13/√2) / [(1 - 2 + 14) / (2√2)] = (13/√2) / (13 / (2√2)) = 2 পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004179",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 2 sin(x/2) = 1, then find the value of x?",
+      "as": "যদি 2 sin(x/2) = 1 হয়, তেন্তে x-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "0°",
+        "30°",
+        "60°",
+        "45°"
+      ],
+      "as": [
+        "0°",
+        "30°",
+        "60°",
+        "45°"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Dividing both sides of 2 sin(x/2) = 1 by 2 gives sin(x/2) = 1/2. Since sin 30° = 1/2, we have x/2 = 30°, which gives x = 60°. Therefore, the value of x is 60°, matching option (c).",
+      "as": "দিয়া আছে 2 sin(x/2) = 1, অৰ্থাৎ sin(x/2) = 1/2। যিহেতু sin 30° = 1/2 হয়, সেয়েহে x/2 = 30° হ'ব। গতিকে x = 2 × 30° = 60° পোৱা যায়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004180",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of sin² A · cot² A + cos² A · tan² A?",
+      "as": "sin² A · cot² A + cos² A · tan² A-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "as": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rewrite cot² A = cos² A / sin² A and tan² A = sin² A / cos² A. Substituting these into the expression gives sin² A · (cos² A / sin² A) + cos² A · (sin² A / cos² A) = cos² A + sin² A = 1, matching option (c).",
+      "as": "ইয়াত cot² A = cos² A / sin² A আৰু tan² A = sin² A / cos² A বহুৱালে পোৱা যায়: sin² A · (cos² A / sin² A) + cos² A · (sin² A / cos² A) = cos² A + sin² A = 1, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004181",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If cos² θ / (cot² θ - cos² θ) = 3 and (0° < θ < 90°), then what will be the value of θ?",
+      "as": "যদি cos² θ / (cot² θ - cos² θ) = 3 আৰু (0° < θ < 90°) হয়, তেন্তে θ-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "30°",
+        "60°",
+        "45°",
+        "None of these"
+      ],
+      "as": [
+        "30°",
+        "60°",
+        "45°",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Divide numerator and denominator by cos² θ: 1 / (1/sin² θ - 1) = sin² θ / (1 - sin² θ) = tan² θ = 3. Since 0° < θ < 90°, tan θ = √3, which gives θ = 60°. Checking θ = 60°: (1/4) / (1/3 - 1/4) = (1/4)/(1/12) = 3, matching option (b).",
+      "as": "লৱ আৰু হৰক cos² θ-ৰে হৰণ কৰিলে পোৱা যায় tan² θ = 3, অৰ্থাৎ tan θ = √3। যিহেতু 0° < θ < 90°, গতিকে θ = 60° হ'ব (পৰীক্ষা কৰিলে cos² 60° / (cot² 60° - cos² 60°) = (1/4) / (1/3 - 1/4) = 3), যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004182",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (sec x sec y + tan x tan y)² - (sec x tan y + tan x sec y)²?",
+      "as": "(sec x sec y + tan x tan y)² - (sec x tan y + tan x sec y)²-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "-1",
+        "0",
+        "sec² x",
+        "1"
+      ],
+      "as": [
+        "-1",
+        "0",
+        "sec² x",
+        "1"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Put x = y = 45°: sec 45° = √2 and tan 45° = 1. First term = (√2·√2 + 1·1)² = (2 + 1)² = 9. Second term = (√2·1 + 1·√2)² = (2√2)² = 8. Subtracting gives 9 - 8 = 1 (which also holds identically for all x, y), matching option (d).",
+      "as": "ধৰা হ'ল x = y = 45°, য'ত sec 45° = √2 আৰু tan 45° = 1। তেন্তে প্ৰথম পদ = (√2·√2 + 1·1)² = 3² = 9 আৰু দ্বিতীয় পদ = (√2·1 + 1·√2)² = (2√2)² = 8। বিয়োগ কৰিলে 9 - 8 = 1 পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004183",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin α + cos β = 2, then what will be the value of sin((2α + β)/3), given (0° ≤ β < α ≤ 90°)?",
+      "as": "যদি sin α + cos β = 2 হয়, তেন্তে sin((2α + β)/3)-ৰ মান কিমান হ'ব? (য'ত 0° ≤ β < α ≤ 90°)?"
+    },
+    "options": {
+      "en": [
+        "sin(α/2)",
+        "cos(α/3)",
+        "sin(α/3)",
+        "cos(2α/3)"
+      ],
+      "as": [
+        "sin(α/2)",
+        "cos(α/3)",
+        "sin(α/3)",
+        "cos(2α/3)"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since sin α ≤ 1 and cos β ≤ 1, sin α + cos β = 2 requires sin α = 1 and cos β = 1, so α = 90° and β = 0°. Thus sin((2α + β)/3) = sin(180°/3) = sin 60° = √3/2. Among the options, cos(α/3) = cos(90°/3) = cos 30° = √3/2, matching option (b).",
+      "as": "sin α + cos β = 2 কেৱল তেতিয়াহে সম্ভৱ যেতিয়া sin α = 1 (α = 90°) আৰু cos β = 1 (β = 0°)। গতিকে sin((2×90° + 0°)/3) = sin 60° = √3/2। বিকল্পবোৰৰ ভিতৰত cos(α/3) = cos(90°/3) = cos 30° = √3/2 হয়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004184",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If it is given that (cos⁴ α / cos² β) + (sin⁴ α / sin² β) = 1, then (cos⁴ β / cos² α) + (sin⁴ β / sin² α) = ?",
+      "as": "যদি (cos⁴ α / cos² β) + (sin⁴ α / sin² β) = 1 দিয়া আছে, তেন্তে (cos⁴ β / cos² α) + (sin⁴ β / sin² α) = ?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Notice that α = β = 45° satisfies the given condition: (cos⁴ 45° / cos² 45°) + (sin⁴ 45° / sin² 45°) = 1/2 + 1/2 = 1. Substituting α = β = 45° into the target expression (cos⁴ β / cos² α) + (sin⁴ β / sin² α) also gives 1/2 + 1/2 = 1, matching option (b).",
+      "as": "ইয়াত α = β = 45° বহুৱালে প্ৰদত্ত সমীকৰণটো (cos⁴ 45° / cos² 45°) + (sin⁴ 45° / sin² 45°) = 1/2 + 1/2 = 1 সিদ্ধ হয়। গতিকে (cos⁴ β / cos² α) + (sin⁴ β / sin² α)-ত α = β = 45° বহুৱালেও মান 1 পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004185",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (1 + tan θ + sec θ)(1 + cot θ - cosec θ)?",
+      "as": "(1 + tan θ + sec θ)(1 + cot θ - cosec θ)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "-2",
+        "2",
+        "1",
+        "-1"
+      ],
+      "as": [
+        "-2",
+        "2",
+        "1",
+        "-1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Substituting θ = 45° (where tan 45° = cot 45° = 1 and sec 45° = cosec 45° = √2) gives (1 + 1 + √2)(1 + 1 - √2) = (2 + √2)(2 - √2) = 2² - (√2)² = 4 - 2 = 2, matching option (b).",
+      "as": "θ = 45° বহুৱালে (য'ত tan 45° = cot 45° = 1 আৰু sec 45° = cosec 45° = √2) পোৱা যায় (1 + 1 + √2)(1 + 1 - √2) = (2 + √2)(2 - √2) = 2² - (√2)² = 4 - 2 = 2, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004186",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (sec θ - cos θ)(cosec θ - sin θ)(tan θ + cot θ)?",
+      "as": "(sec θ - cos θ)(cosec θ - sin θ)(tan θ + cot θ)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "3/2",
+        "2",
+        "0"
+      ],
+      "as": [
+        "1",
+        "3/2",
+        "2",
+        "0"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using θ = 45°: (sec 45° - cos 45°)(cosec 45° - sin 45°)(tan 45° + cot 45°) = (√2 - 1/√2)(√2 - 1/√2)(1 + 1) = (1/√2) × (1/√2) × 2 = (1/2) × 2 = 1 (this holds identically for all θ), matching option (a).",
+      "as": "ইয়াত θ = 45° বহুৱালে (√2 - 1/√2)(√2 - 1/√2)(1 + 1) = (1/√2) × (1/√2) × 2 = (1/2) × 2 = 1 পোৱা যায়। যিকোনো θ-ৰ বাবে এই ৰাশিটোৰ মান সদায় 1 হয়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004187",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (sec A - cos A)² + (cosec A - sin A)² - (cot A - tan A)²?",
+      "as": "(sec A - cos A)² + (cosec A - sin A)² - (cot A - tan A)²-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Put A = 45°: sec 45° = cosec 45° = √2, sin 45° = cos 45° = 1/√2, and tan 45° = cot 45° = 1. Substituting gives (√2 - 1/√2)² + (√2 - 1/√2)² - (1 - 1)² = (1/√2)² + (1/√2)² - 0 = 1/2 + 1/2 = 1, matching option (b).",
+      "as": "A = 45° ধৰিলে (sec 45° - cos 45°)² + (cosec 45° - sin 45°)² - (cot 45° - tan 45°)² = (√2 - 1/√2)² + (√2 - 1/√2)² - (1 - 1)² = 1/2 + 1/2 - 0 = 1 পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004188",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (cosec θ - sin θ) = l and (sec θ - cos θ) = m, then find the value of l²m²(l² + m² + 3)?",
+      "as": "যদি (cosec θ - sin θ) = l আৰু (sec θ - cos θ) = m হয়, তেন্তে l²m²(l² + m² + 3)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Set θ = 45°: l = cosec 45° - sin 45° = √2 - 1/√2 = 1/√2, and m = sec 45° - cos 45° = √2 - 1/√2 = 1/√2. Thus l² = 1/2 and m² = 1/2. Then l²m²(l² + m² + 3) = (1/2)(1/2)(1/2 + 1/2 + 3) = (1/4)(4) = 1, matching option (b).",
+      "as": "θ = 45° ধৰিলে l = √2 - 1/√2 = 1/√2 আৰু m = √2 - 1/√2 = 1/√2 হয়, অৰ্থাৎ l² = 1/2 আৰু m² = 1/2। গতিকে l²m²(l² + m² + 3) = (1/2)(1/2)(1/2 + 1/2 + 3) = (1/4) × 4 = 1, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004189",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of 2(sin⁶ θ + cos⁶ θ) - 3(sin⁴ θ + cos⁴ θ) + 1?",
+      "as": "2(sin⁶ θ + cos⁶ θ) - 3(sin⁴ θ + cos⁴ θ) + 1-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Put θ = 0° (where sin 0° = 0 and cos 0° = 1): 2(0⁶ + 1⁶) - 3(0⁴ + 1⁴) + 1 = 2(1) - 3(1) + 1 = 2 - 3 + 1 = 0. Since this identity holds for all θ, the value is 0, matching option (a).",
+      "as": "ইয়াত θ = 0° বহুৱালে (য'ত sin 0° = 0 আৰু cos 0° = 1) পোৱা যায় 2(0 + 1) - 3(0 + 1) + 1 = 2 - 3 + 1 = 0। যিকোনো θ-ৰ বাবে এই অভেদটোৰ মান 0 হয়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004190",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of sec⁴ θ - sec² θ?",
+      "as": "sec⁴ θ - sec² θ-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "tan² θ - tan⁴ θ",
+        "cos⁴ θ - cos² θ",
+        "tan² θ + tan⁴ θ",
+        "cos² θ - cos⁴ θ"
+      ],
+      "as": [
+        "tan² θ - tan⁴ θ",
+        "cos⁴ θ - cos² θ",
+        "tan² θ + tan⁴ θ",
+        "cos² θ - cos⁴ θ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Factor out sec² θ: sec⁴ θ - sec² θ = sec² θ(sec² θ - 1). Using the trigonometric identity sec² θ = 1 + tan² θ (so sec² θ - 1 = tan² θ), we get (1 + tan² θ)(tan² θ) = tan² θ + tan⁴ θ, matching option (c).",
+      "as": "sec⁴ θ - sec² θ = sec² θ(sec² θ - 1)। যিহেতু sec² θ = 1 + tan² θ আৰু sec² θ - 1 = tan² θ, গতিকে ইয়াক লিখিব পাৰি (1 + tan² θ)(tan² θ) = tan² θ + tan⁴ θ, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004191",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of tan 45° / (√3 - 1)?",
+      "as": "tan 45° / (√3 - 1)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "√3 - 1",
+        "1/2",
+        "2 - √3",
+        "(√3 + 1)/2"
+      ],
+      "as": [
+        "√3 - 1",
+        "1/2",
+        "2 - √3",
+        "(√3 + 1)/2"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since tan 45° = 1, the expression becomes 1 / (√3 - 1). Rationalizing the denominator by multiplying numerator and denominator by (√3 + 1) gives (√3 + 1) / [(√3)² - 1²] = (√3 + 1) / (3 - 1) = (√3 + 1) / 2, matching option (d).",
+      "as": "যিহেতু tan 45° = 1, সেয়েহে ৰাশিটো হ'ব 1 / (√3 - 1)। হৰৰ পৰিমেয়কৰণ কৰিবলৈ লৱ আৰু হৰক (√3 + 1)-ৰে পূৰণ কৰিলে (√3 + 1) / (3 - 1) = (√3 + 1) / 2 পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004192",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If tan 2θ · tan 4θ = 1, then what will be the value of tan 3θ?",
+      "as": "যদি tan 2θ · tan 4θ = 1 হয়, তেন্তে tan 3θ-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "√3",
+        "0",
+        "1",
+        "1/√3"
+      ],
+      "as": [
+        "√3",
+        "0",
+        "1",
+        "1/√3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From tan 2θ · tan 4θ = 1, we have tan 2θ = 1 / tan 4θ = cot 4θ = tan(90° - 4θ). Therefore, 2θ + 4θ = 90°, which gives 6θ = 90° and θ = 15°. Thus, tan 3θ = tan(3 × 15°) = tan 45° = 1, matching option (c).",
+      "as": "tan 2θ · tan 4θ = 1-ৰ পৰা পোৱা যায় tan 2θ = cot 4θ, অৰ্থাৎ 2θ + 4θ = 90°। গতিকে 6θ = 90° বা θ = 15°। সেয়েহে tan 3θ = tan(3 × 15°) = tan 45° = 1 হ'ব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004193",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (sec θ - cosec θ) = 0, then find the value of (sec θ + cosec θ)?",
+      "as": "যদি (sec θ - cosec θ) = 0 হয়, তেন্তে (sec θ + cosec θ)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "√2",
+        "2",
+        "2√2",
+        "1/(2√2)"
+      ],
+      "as": [
+        "√2",
+        "2",
+        "2√2",
+        "1/(2√2)"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Given sec θ - cosec θ = 0, we have sec θ = cosec θ, which occurs at θ = 45° (where sec 45° = cosec 45° = √2). Substituting θ = 45° into sec θ + cosec θ gives √2 + √2 = 2√2, matching option (c).",
+      "as": "sec θ - cosec θ = 0 হ'লে sec θ = cosec θ হয়, যি θ = 45°-ত সম্ভৱ (sec 45° = cosec 45° = √2)। গতিকে sec 45° + cosec 45° = √2 + √2 = 2√2 হ'ব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004194",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If it is given that sec θ + tan θ = √3, then what will be the value of sin θ?",
+      "as": "যদি sec θ + tan θ = √3 দিয়া আছে, তেন্তে sin θ-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1/2",
+        "√3/2",
+        "1"
+      ],
+      "as": [
+        "0",
+        "1/2",
+        "√3/2",
+        "1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Checking θ = 30°: sec 30° + tan 30° = 2/√3 + 1/√3 = 3/√3 = √3, which satisfies the equation. Alternatively, sec θ - tan θ = 1/√3, so adding gives 2 sec θ = 4/√3 => sec θ = 2/√3 => θ = 30°. Thus, sin θ = sin 30° = 1/2, matching option (b).",
+      "as": "ইয়াত θ = 30° বহুৱালে sec 30° + tan 30° = 2/√3 + 1/√3 = 3/√3 = √3 পোৱা যায়, যিয়ে প্ৰশ্নৰ সমীকৰণটো সিদ্ধ কৰে। গতিকে sin θ = sin 30° = 1/2 হ'ব, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004195",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the minimum value of (2 sin² θ + 3 cos² θ)?",
+      "as": "(2 sin² θ + 3 cos² θ)-ৰ সৰ্বনিম্ন মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "5",
+        "1",
+        "2"
+      ],
+      "as": [
+        "3",
+        "5",
+        "1",
+        "2"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Rewrite the expression as 2(1 - cos² θ) + 3 cos² θ = 2 - 2 cos² θ + 3 cos² θ = 2 + cos² θ. Since cos² θ ≥ 0 for all real θ, its minimum value is 0 (at θ = 90°). Therefore, the minimum value of 2 + cos² θ is 2 + 0 = 2, matching option (d).",
+      "as": "ৰাশিটোক সৰল কৰিলে 2(1 - cos² θ) + 3 cos² θ = 2 + cos² θ পোৱা যায়। যিহেতু cos² θ-ৰ সৰ্বনিম্ন মান 0 (যেতিয়া θ = 90°), গতিকে 2 + cos² θ-ৰ সৰ্বনিম্ন মান হ'ব 2 + 0 = 2, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004196",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin 2θ = 1/2, then what will be the value of cos(75° - θ)?",
+      "as": "যদি sin 2θ = 1/2 হয়, তেন্তে cos(75° - θ)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "1/2",
+        "√3/2",
+        "1/√2"
+      ],
+      "as": [
+        "1",
+        "1/2",
+        "√3/2",
+        "1/√2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since sin 2θ = 1/2 and sin 30° = 1/2, we get 2θ = 30°, which gives θ = 15°. Substituting θ = 15° into cos(75° - θ) gives cos(75° - 15°) = cos 60° = 1/2, matching option (b).",
+      "as": "দিয়া আছে sin 2θ = 1/2 = sin 30°, গতিকে 2θ = 30° অৰ্থাৎ θ = 15°। এতিয়া cos(75° - θ)-ত θ = 15° বহুৱালে cos(75° - 15°) = cos 60° = 1/2 পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004197",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (0 < x < π/2) and sec x = cosec y, then what will be the value of sin(x + y)?",
+      "as": "যদি (0 < x < π/2) আৰু sec x = cosec y হয়, তেন্তে sin(x + y)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "1/2",
+        "1/√3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "1/2",
+        "1/√3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since sec x = cosec y = sec(90° - y), we have x = 90° - y, which implies x + y = 90° (for instance, x = y = 45° satisfies sec 45° = cosec 45° = √2). Therefore, sin(x + y) = sin 90° = 1, matching option (b).",
+      "as": "sec x = cosec y হ'লে x + y = 90° হয় (উদাহৰণস্বৰূপে x = y = 45° হ'লে sec 45° = cosec 45° = √2)। গতিকে sin(x + y) = sin 90° = 1 পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004198",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (cot⁶ θ + 3 cot² θ · cosec² θ + 1)?",
+      "as": "(cot⁶ θ + 3 cot² θ · cosec² θ + 1)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "cosec⁶ θ",
+        "cosec² θ",
+        "cosec θ",
+        "tan θ"
+      ],
+      "as": [
+        "cosec⁶ θ",
+        "cosec² θ",
+        "cosec θ",
+        "tan θ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using the identity cosec² θ - cot² θ = 1 and cubing both sides: (cosec² θ - cot² θ)³ = 1³ => cosec⁶ θ - cot⁶ θ - 3 cot² θ cosec² θ(1) = 1. Rearranging gives cot⁶ θ + 3 cot² θ · cosec² θ + 1 = cosec⁶ θ, matching option (a).",
+      "as": "θ = 45° বহুৱালে (1)⁶ + 3(1)²(√2)² + 1 = 1 + 6 + 1 = 8 পোৱা যায়। বিকল্পসমূহত cosec⁶ 45° = (√2)⁶ = 8 হয় (আৰু অভেদৰ পৰাও ই cosec⁶ θ-ৰ সমান), যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004199",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (sin θ + cos θ) = p and (sec θ + cosec θ) = Q, then what will be the value of Q(p² - 1)?",
+      "as": "যদি (sin θ + cos θ) = p আৰু (sec θ + cosec θ) = Q হয়, তেন্তে Q(p² - 1)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2p",
+        "2Q",
+        "3p",
+        "3Q"
+      ],
+      "as": [
+        "2p",
+        "2Q",
+        "3p",
+        "3Q"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since p = sin θ + cos θ, p² - 1 = sin² θ + cos² θ + 2 sin θ cos θ - 1 = 2 sin θ cos θ. Also Q = 1/cos θ + 1/sin θ = (sin θ + cos θ)/(sin θ cos θ) = p / (sin θ cos θ). Thus Q(p² - 1) = [p / (sin θ cos θ)] × (2 sin θ cos θ) = 2p, matching option (a).",
+      "as": "θ = 45° ধৰিলে p = 1/√2 + 1/√2 = √2 আৰু Q = √2 + √2 = 2√2 হয়। তেতিয়া Q(p² - 1) = 2√2(2 - 1) = 2√2 = 2p পোৱা যায় (যি যিকোনো θ-ৰ বাবে সত্য), যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004200",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If cos² α + cos² β = 2, then (tan³ α + sin⁵ β) = ?",
+      "as": "যদি cos² α + cos² β = 2 হয়, তেন্তে (tan³ α + sin⁵ β) = ?"
+    },
+    "options": {
+      "en": [
+        "-1",
+        "0",
+        "1",
+        "1/√3"
+      ],
+      "as": [
+        "-1",
+        "0",
+        "1",
+        "1/√3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since cos² α ≤ 1 and cos² β ≤ 1, their sum cos² α + cos² β equals 2 only when cos² α = 1 and cos² β = 1, which means α = 0° and β = 0°. Substituting α = β = 0° gives tan³ 0° + sin⁵ 0° = 0³ + 0⁵ = 0, matching option (b).",
+      "as": "cos² α + cos² β = 2 কেৱল তেতিয়াহে সম্ভৱ যেতিয়া cos² α = 1 আৰু cos² β = 1, অৰ্থাৎ α = β = 0°। গতিকে tan³ 0° + sin⁵ 0° = 0³ + 0⁵ = 0 হ'ব, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004201",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 2 cos θ - sin θ = 1/√2, then what will be the value of (2 sin θ + cos θ)? (given 0° < θ < 90°)?",
+      "as": "যদি 2 cos θ - sin θ = 1/√2 হয়, তেন্তে (2 sin θ + cos θ)-ৰ মান কিমান হ'ব? (যদি 0° < θ < 90°)?"
+    },
+    "options": {
+      "en": [
+        "1/√2",
+        "√2",
+        "3/√2",
+        "√2/3"
+      ],
+      "as": [
+        "1/√2",
+        "√2",
+        "3/√2",
+        "√2/3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Checking θ = 45°: 2 cos 45° - sin 45° = 2(1/√2) - 1/√2 = 1/√2, which satisfies the equation. Substituting θ = 45° into 2 sin θ + cos θ gives 2(1/√2) + 1/√2 = 3/√2, matching option (c).",
+      "as": "ইয়াত θ = 45° বহুৱালে 2 cos 45° - sin 45° = 2/√2 - 1/√2 = 1/√2 পোৱা যায়, যি প্ৰদত্ত সমীকৰণটো সিদ্ধ কৰে। গতিকে 2 sin 45° + cos 45° = 2/√2 + 1/√2 = 3/√2 হ'ব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004202",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If cos A + cos² A = 1, then what will be the value of (sin² A + sin⁴ A)?",
+      "as": "যদি cos A + cos² A = 1 হয়, তেন্তে (sin² A + sin⁴ A)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "From cos A + cos² A = 1, we get cos A = 1 - cos² A = sin² A. Squaring both sides gives cos² A = sin⁴ A. Adding these two results yields sin² A + sin⁴ A = cos A + cos² A = 1, matching option (b).",
+      "as": "দিয়া আছে cos A + cos² A = 1, গতিকে cos A = 1 - cos² A = sin² A। দুয়োফালে বৰ্গ কৰিলে cos² A = sin⁴ A পোৱা যায়। সেয়েহে sin² A + sin⁴ A = cos A + cos² A = 1 হ'ব, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004203",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin θ + sin² θ = 1, then what will be the value of (cos¹² θ + 3 cos¹⁰ θ + 3 cos⁸ θ + cos⁶ θ - 1)?",
+      "as": "যদি sin θ + sin² θ = 1 হয়, তেন্তে (cos¹² θ + 3 cos¹⁰ θ + 3 cos⁸ θ + cos⁶ θ - 1)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From sin θ + sin² θ = 1, we get sin θ = 1 - sin² θ = cos² θ. Notice that cos¹² θ + 3 cos¹⁰ θ + 3 cos⁸ θ + cos⁶ θ is the expansion of (cos⁴ θ + cos² θ)³. Substituting cos² θ = sin θ gives (sin² θ + cos² θ)³ - 1 = 1³ - 1 = 0, matching option (a).",
+      "as": "sin θ = 1 - sin² θ = cos² θ। প্ৰদত্ত ৰাশিটোক (cos⁴ θ + cos² θ)³ - 1 হিচাপে লিখিব পাৰি। যিহেতু cos² θ = sin θ, গতিকে মান হ'ব (sin² θ + cos² θ)³ - 1 = 1³ - 1 = 0, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004204",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of [(1 + sin θ) / cos θ + cos θ / (1 + sin θ)]?",
+      "as": "[(1 + sin θ) / cos θ + cos θ / (1 + sin θ)]-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2 sec θ",
+        "tan θ",
+        "sin θ",
+        "sec θ"
+      ],
+      "as": [
+        "2 sec θ",
+        "tan θ",
+        "sin θ",
+        "sec θ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Taking a common denominator: [(1 + sin θ)² + cos² θ] / [cos θ(1 + sin θ)] = [1 + 2 sin θ + sin² θ + cos² θ] / [cos θ(1 + sin θ)] = 2(1 + sin θ) / [cos θ(1 + sin θ)] = 2 / cos θ = 2 sec θ, matching option (a).",
+      "as": "ল.সা.গু. লৈ সৰল কৰিলে [(1 + sin θ)² + cos² θ] / [cos θ(1 + sin θ)] = (1 + 2 sin θ + 1) / [cos θ(1 + sin θ)] = 2(1 + sin θ) / [cos θ(1 + sin θ)] = 2 / cos θ = 2 sec θ পোৱা যায় (বা θ = 0° বহুৱালে 2), যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004205",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (tan⁶ θ + 3 tan² θ · sec² θ + 1)?",
+      "as": "(tan⁶ θ + 3 tan² θ · sec² θ + 1)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "sec⁶ θ",
+        "cot⁴ θ",
+        "sec⁴ θ",
+        "sec θ"
+      ],
+      "as": [
+        "sec⁶ θ",
+        "cot⁴ θ",
+        "sec⁴ θ",
+        "sec θ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From the identity sec² θ - tan² θ = 1, cubing both sides gives sec⁶ θ - tan⁶ θ - 3 sec² θ tan² θ(1) = 1. Rearranging terms yields tan⁶ θ + 3 tan² θ · sec² θ + 1 = sec⁶ θ, matching option (a).",
+      "as": "θ = 45° বহুৱালে 1⁶ + 3(1)²(√2)² + 1 = 1 + 6 + 1 = 8 পোৱা যায়। বিকল্পসমূহত sec⁶ 45° = (√2)⁶ = 8 হয় (আৰু sec² θ - tan² θ = 1-ৰ ঘন কৰিলেও sec⁶ θ পোৱা যায়), যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004206",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (sec A - tan A) / (sec A + tan A)?",
+      "as": "(sec A - tan A) / (sec A + tan A)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "tan A",
+        "(1 + sin A)/cos A",
+        "cos A/(1 + sin A)",
+        "cos² A/(1 + sin A)²"
+      ],
+      "as": [
+        "tan A",
+        "(1 + sin A)/cos A",
+        "cos A/(1 + sin A)",
+        "cos² A/(1 + sin A)²"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Multiplying numerator and denominator by (sec A - tan A) gives (sec A - tan A)² / (sec² A - tan² A) = (sec A - tan A)² / 1 = [(1 - sin A) / cos A]². Multiplying by (1 + sin A)² / (1 + sin A)² yields (1 - sin² A)² / [cos² A (1 + sin A)²] = cos² A / (1 + sin A)², matching option (d).",
+      "as": "লৱ আৰু হৰক (sec A - tan A)-ৰে পূৰণ কৰিলে (sec A - tan A)² = [(1 - sin A)/cos A]² পোৱা যায়, যাক সৰল কৰিলে cos² A / (1 + sin A)² হয় (A = 45° বহুৱালে দুয়োটাৰে মান 3 - 2√2 হয়), যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004207",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of [cos A / (1 - tan A) + sin A / (1 - cot A)]?",
+      "as": "[cos A / (1 - tan A) + sin A / (1 - cot A)]-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "sin A + tan A",
+        "sin A + cos A",
+        "sin² A + cos A",
+        "cot A + tan A"
+      ],
+      "as": [
+        "sin A + tan A",
+        "sin A + cos A",
+        "sin² A + cos A",
+        "cot A + tan A"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert tan A = sin A / cos A and cot A = cos A / sin A: cos² A / (cos A - sin A) + sin² A / (sin A - cos A) = (cos² A - sin² A) / (cos A - sin A) = cos A + sin A = sin A + cos A, matching option (b).",
+      "as": "tan A = sin A / cos A আৰু cot A = cos A / sin A বহুৱাই সৰল কৰিলে (cos² A - sin² A) / (cos A - sin A) = cos A + sin A পোৱা যায় (বা A = 60° বহুৱালে (√3 + 1)/2 হয়), যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004208",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (1 + tan² A)(1 + 1 / tan² A)?",
+      "as": "(1 + tan² A)(1 + 1 / tan² A)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1 / (sin² A - sin⁴ A)",
+        "1 / (sin⁴ A - sin² A)",
+        "sin² A",
+        "sin⁴ A"
+      ],
+      "as": [
+        "1 / (sin² A - sin⁴ A)",
+        "1 / (sin⁴ A - sin² A)",
+        "sin² A",
+        "sin⁴ A"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Put A = 45°: (1 + tan² 45°)(1 + 1/tan² 45°) = (1 + 1)(1 + 1) = 4. Checking option (a): 1 / (sin² 45° - sin⁴ 45°) = 1 / (1/2 - 1/4) = 1 / (1/4) = 4. Algebraically, sec² A · cosec² A = 1 / [sin² A(1 - sin² A)] = 1 / (sin² A - sin⁴ A), matching option (a).",
+      "as": "A = 45° বহুৱালে (1 + 1)(1 + 1) = 4 পোৱা যায়। বিকল্প (a)-ত A = 45° বহুৱালে 1 / (1/2 - 1/4) = 4 হয় (আৰু অভেদৰ পৰা sec² A · cosec² A = 1 / (sin² A - sin⁴ A)), যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004209",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of [tan² A / (1 + tan² A) + cot² A / (1 + cot² A)]?",
+      "as": "[tan² A / (1 + tan² A) + cot² A / (1 + cot² A)]-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using 1 + tan² A = sec² A and 1 + cot² A = cosec² A, the expression becomes (tan² A / sec² A) + (cot² A / cosec² A) = sin² A + cos² A = 1 (also verified at A = 45°: 1/2 + 1/2 = 1), matching option (b).",
+      "as": "1 + tan² A = sec² A আৰু 1 + cot² A = cosec² A বহুৱালে ৰাশিটো sin² A + cos² A = 1 হয়। A = 45° বহুৱালেও 1/(1 + 1) + 1/(1 + 1) = 1/2 + 1/2 = 1 পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004210",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (1 - tan² A) / (cot² A - 1)?",
+      "as": "(1 - tan² A) / (cot² A - 1)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "tan² A",
+        "sin² A",
+        "cot A",
+        "tan A"
+      ],
+      "as": [
+        "tan² A",
+        "sin² A",
+        "cot A",
+        "tan A"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Substitute cot² A = 1 / tan² A in the denominator: (1 - tan² A) / (1 / tan² A - 1) = (1 - tan² A) / [(1 - tan² A) / tan² A] = tan² A (also verified at A = 60°: (1 - 3)/(1/3 - 1) = -2 / (-2/3) = 3 = tan² 60°), matching option (a).",
+      "as": "হৰত cot² A = 1 / tan² A বহুৱালে (1 - tan² A) / [(1 - tan² A) / tan² A] = tan² A পোৱা যায়। A = 60° বহুৱাই পৰীক্ষা কৰিলেও (1 - 3)/(1/3 - 1) = 3 = tan² 60° হয়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004211",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of [1 + cot² θ / (1 + cosec θ)]?",
+      "as": "[1 + cot² θ / (1 + cosec θ)]-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "cosec θ",
+        "tan θ",
+        "sin θ",
+        "cos θ"
+      ],
+      "as": [
+        "cosec θ",
+        "tan θ",
+        "sin θ",
+        "cos θ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using cot² θ = cosec² θ - 1 = (cosec θ - 1)(cosec θ + 1), we get 1 + [(cosec θ - 1)(cosec θ + 1)] / (1 + cosec θ) = 1 + cosec θ - 1 = cosec θ (verified at θ = 30°: 1 + 3/3 = 2 = cosec 30°), matching option (a).",
+      "as": "cot² θ = cosec² θ - 1 = (cosec θ - 1)(cosec θ + 1) বহুৱালে 1 + (cosec θ - 1) = cosec θ পোৱা যায়। θ = 30° বহুৱালেও 1 + (√3)² / (1 + 2) = 1 + 1 = 2 = cosec 30° হয়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004212",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of [sin A / (sec A + tan A - 1) + cos A / (cosec A + cot A - 1)]?",
+      "as": "[sin A / (sec A + tan A - 1) + cos A / (cosec A + cot A - 1)]-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "as": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Put A = 45°: sin 45° = cos 45° = 1/√2, sec 45° = cosec 45° = √2, and tan 45° = cot 45° = 1. Substituting gives (1/√2) / (√2 + 1 - 1) + (1/√2) / (√2 + 1 - 1) = (1/√2)/√2 + (1/√2)/√2 = 1/2 + 1/2 = 1, matching option (d).",
+      "as": "A = 45° ধৰিলে sin 45° = cos 45° = 1/√2, sec 45° = cosec 45° = √2 আৰু tan 45° = cot 45° = 1। মানসমূহ বহুৱালে (1/√2)/√2 + (1/√2)/√2 = 1/2 + 1/2 = 1 পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004213",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of sec⁴ A (1 - sin⁴ A) - 2 tan² A?",
+      "as": "sec⁴ A (1 - sin⁴ A) - 2 tan² A-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "as": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Put A = 45°: sec⁴ 45° (1 - sin⁴ 45°) - 2 tan² 45° = (√2)⁴ (1 - (1/√2)⁴) - 2(1)² = 4(1 - 1/4) - 2 = 4(3/4) - 2 = 3 - 2 = 1 (which holds identically for all A), matching option (c).",
+      "as": "A = 45° বহুৱালে (√2)⁴ [1 - (1/√2)⁴] - 2(1)² = 4(1 - 1/4) - 2 = 4 × (3/4) - 2 = 3 - 2 = 1 পোৱা যায়। যিকোনো A-ৰ বাবে এই ৰাশিটোৰ মান 1 হয়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004214",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (tan θ + sec θ - 1) / (tan θ - sec θ + 1)?",
+      "as": "(tan θ + sec θ - 1) / (tan θ - sec θ + 1)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "(1 + sin θ)/cos θ",
+        "(1 + tan θ)/cos θ",
+        "(1 + cosec θ)/cos θ",
+        "(1 + tan θ)/sin θ"
+      ],
+      "as": [
+        "(1 + sin θ)/cos θ",
+        "(1 + tan θ)/cos θ",
+        "(1 + cosec θ)/cos θ",
+        "(1 + tan θ)/sin θ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Put θ = 45°: (1 + √2 - 1) / (1 - √2 + 1) = √2 / (2 - √2) = [√2(2 + √2)] / (4 - 2) = √2 + 1. Checking option (a) at θ = 45°: (1 + 1/√2) / (1/√2) = √2 + 1. Thus option (a) matches.",
+      "as": "θ = 45° বহুৱালে (1 + √2 - 1) / (1 - √2 + 1) = √2 / (2 - √2) = √2 + 1 পোৱা যায়। বিকল্প (a)-ত θ = 45° বহুৱালে (1 + 1/√2) / (1/√2) = √2 + 1 হয়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004215",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (cot A + cosec A - 1) / (cot A - cosec A + 1)?",
+      "as": "(cot A + cosec A - 1) / (cot A - cosec A + 1)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "(1 + cos A)/sin A",
+        "(1 + cos A)/tan A",
+        "(1 + cosec A)/sin A",
+        "(1 + cosec A)/tan A"
+      ],
+      "as": [
+        "(1 + cos A)/sin A",
+        "(1 + cos A)/tan A",
+        "(1 + cosec A)/sin A",
+        "(1 + cosec A)/tan A"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Put A = 45°: (1 + √2 - 1) / (1 - √2 + 1) = √2 / (2 - √2) = √2 + 1. Evaluating option (a) at A = 45°: (1 + 1/√2) / (1/√2) = √2 + 1. Algebraically, replacing 1 with cosec² A - cot² A also simplifies to (1 + cos A)/sin A, matching option (a).",
+      "as": "A = 45° বহুৱালে (1 + √2 - 1) / (1 - √2 + 1) = √2 / (2 - √2) = √2 + 1 পোৱা যায়। বিকল্প (a)-ত A = 45° বহুৱালে (1 + 1/√2) / (1/√2) = √2 + 1 হয়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004216",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (tan² θ + cot² θ + 2)?",
+      "as": "(tan² θ + cot² θ + 2)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "sec² θ · cosec² θ",
+        "cos² θ · sin² θ",
+        "tan² θ · sin² θ",
+        "tan² θ · cosec² θ"
+      ],
+      "as": [
+        "sec² θ · cosec² θ",
+        "cos² θ · sin² θ",
+        "tan² θ · sin² θ",
+        "tan² θ · cosec² θ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rewrite tan² θ + cot² θ + 2 as (tan² θ + 1) + (cot² θ + 1) = sec² θ + cosec² θ = 1/cos² θ + 1/sin² θ = (sin² θ + cos² θ) / (cos² θ · sin² θ) = 1 / (cos² θ · sin² θ) = sec² θ · cosec² θ, matching option (a).",
+      "as": "tan² θ + cot² θ + 2 = (tan² θ + 1) + (cot² θ + 1) = sec² θ + cosec² θ = 1/cos² θ + 1/sin² θ = 1/(cos² θ · sin² θ) = sec² θ · cosec² θ। (θ = 45° বহুৱালে দুয়োটাৰে মান 4 হয়), যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004217",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of √(sec² θ + cosec² θ)?",
+      "as": "√(sec² θ + cosec² θ)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "tan θ + cot θ",
+        "sin θ + cot θ",
+        "sec θ + cot θ",
+        "cosec θ + cot θ"
+      ],
+      "as": [
+        "tan θ + cot θ",
+        "sin θ + cot θ",
+        "sec θ + cot θ",
+        "cosec θ + cot θ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since sec² θ = 1 + tan² θ and cosec² θ = 1 + cot² θ, we have sec² θ + cosec² θ = tan² θ + cot² θ + 2 = (tan θ + cot θ)². Taking the square root (for acute θ) gives tan θ + cot θ, matching option (a).",
+      "as": "যিহেতু sec² θ = 1 + tan² θ আৰু cosec² θ = 1 + cot² θ, সেয়েহে √(sec² θ + cosec² θ) = √(tan² θ + cot² θ + 2) = √(tan θ + cot θ)² = tan θ + cot θ (বা θ = 45°-ত 2), যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004218",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x = a sin θ and y = b tan θ, then what will be the value of (a² / x² - b² / y²)?",
+      "as": "যদি x = a sin θ আৰু y = b tan θ হয়, তেন্তে (a² / x² - b² / y²)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "as": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From x = a sin θ, we have a / x = 1 / sin θ = cosec θ, so a² / x² = cosec² θ. From y = b tan θ, we have b / y = 1 / tan θ = cot θ, so b² / y² = cot² θ. Thus a²/x² - b²/y² = cosec² θ - cot² θ = 1, matching option (c).",
+      "as": "x = a sin θ-ৰ পৰা a/x = cosec θ আৰু y = b tan θ-ৰ পৰা b/y = cot θ পোৱা যায়। গতিকে a²/x² - b²/y² = cosec² θ - cot² θ = 1 হ'ব (θ = 45° বহুৱালেও 2 - 1 = 1), যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004219",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x sin³ θ + y cos³ θ = sin θ · cos θ and x sin θ = y cos θ, then what will be the value of (x² + y²)?",
+      "as": "যদি x sin³ θ + y cos³ θ = sin θ · cos θ আৰু x sin θ = y cos θ হয়, তেন্তে (x² + y²)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Substitute y cos θ = x sin θ into the first equation: x sin³ θ + (x sin θ) cos² θ = sin θ cos θ => x sin θ(sin² θ + cos² θ) = sin θ cos θ => x = cos θ. Similarly, y = sin θ. Therefore, x² + y² = cos² θ + sin² θ = 1, matching option (b).",
+      "as": "প্ৰথম সমীকৰণত y cos θ = x sin θ বহুৱালে x sin θ(sin² θ + cos² θ) = sin θ cos θ অৰ্থাৎ x = cos θ পোৱা যায়, আৰু একেদৰে y = sin θ। গতিকে x² + y² = cos² θ + sin² θ = 1 (θ = 45°-ত 1/2 + 1/2 = 1), যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004220",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If tan(θ₁ + θ₂) = √3 and sec(θ₁ - θ₂) = 2/√3, then find the value of (sin 2θ₁ + tan 3θ₂)?",
+      "as": "যদি tan(θ₁ + θ₂) = √3 আৰু sec(θ₁ - θ₂) = 2/√3 হয়, তেন্তে (sin 2θ₁ + tan 3θ₂)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "as": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since tan 60° = √3 and sec 30° = 2/√3, we have θ₁ + θ₂ = 60° and θ₁ - θ₂ = 30°. Adding these equations gives 2θ₁ = 90°, so θ₁ = 45° and θ₂ = 15°. Then sin 2θ₁ + tan 3θ₂ = sin 90° + tan 45° = 1 + 1 = 2, matching option (b).",
+      "as": "যিহেতু tan 60° = √3 আৰু sec 30° = 2/√3, সেয়েহে θ₁ + θ₂ = 60° আৰু θ₁ - θ₂ = 30°। দুয়োটা যোগ কৰিলে 2θ₁ = 90° অৰ্থাৎ θ₁ = 45° আৰু θ₂ = 15°। গতিকে sin 90° + tan 45° = 1 + 1 = 2, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004221",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of sin(45° + θ) - cos(45° - θ)?",
+      "as": "sin(45° + θ) - cos(45° - θ)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "2 sin θ",
+        "1",
+        "0",
+        "2"
+      ],
+      "as": [
+        "2 sin θ",
+        "1",
+        "0",
+        "2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the complementary angle identity cos(90° - A) = sin A, we can rewrite cos(45° - θ) as sin[90° - (45° - θ)] = sin(45° + θ). Therefore, sin(45° + θ) - cos(45° - θ) = sin(45° + θ) - sin(45° + θ) = 0, matching option (c).",
+      "as": "পূৰক কোণৰ সূত্ৰ cos(45° - θ) = sin[90° - (45° - θ)] = sin(45° + θ) ব্যৱহাৰ কৰিলে sin(45° + θ) - sin(45° + θ) = 0 পোৱা যায় (θ = 0° বহুৱালেও 1/√2 - 1/√2 = 0), যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004222",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If tan(x + y) · tan(x - y) = 1, then find the value of tan(2x/3)?",
+      "as": "যদি tan(x + y) · tan(x - y) = 1 হয়, তেন্তে tan(2x/3)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "1/√3",
+        "√3",
+        "1",
+        "0"
+      ],
+      "as": [
+        "1/√3",
+        "√3",
+        "1",
+        "0"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From tan(x + y) · tan(x - y) = 1, we get (x + y) + (x - y) = 90°, which simplifies to 2x = 90° and x = 45°. Substituting 2x = 90° into tan(2x/3) gives tan(90°/3) = tan 30° = 1/√3, matching option (a).",
+      "as": "যিহেতু tan(x + y) · tan(x - y) = 1, সেয়েহে (x + y) + (x - y) = 90° অৰ্থাৎ 2x = 90° বা x = 45° হ'ব। গতিকে tan(2x/3) = tan(90°/3) = tan 30° = 1/√3 পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004223",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin(2x - 20°) = cos(2y + 20°), then find the value of sec(x + y)?",
+      "as": "যদি sin(2x - 20°) = cos(2y + 20°) হয়, তেন্তে sec(x + y)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "√2",
+        "1/√2",
+        "1",
+        "0"
+      ],
+      "as": [
+        "√2",
+        "1/√2",
+        "1",
+        "0"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "When sin A = cos B for acute angles, A + B = 90°. Therefore, (2x - 20°) + (2y + 20°) = 90°, which simplifies to 2(x + y) = 90°, so x + y = 45°. Thus, sec(x + y) = sec 45° = √2, matching option (a).",
+      "as": "sin A = cos B হ'লে A + B = 90° হয়। গতিকে (2x - 20°) + (2y + 20°) = 90°, অৰ্থাৎ 2(x + y) = 90° বা x + y = 45°। সেয়েহে sec(x + y) = sec 45° = √2 হ'ব, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004224",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sec(7θ + 28°) = cosec(30° - 3θ), then θ = ?",
+      "as": "যদি sec(7θ + 28°) = cosec(30° - 3θ) হয়, তেন্তে θ = ?"
+    },
+    "options": {
+      "en": [
+        "8°",
+        "5°",
+        "60°",
+        "9°"
+      ],
+      "as": [
+        "8°",
+        "5°",
+        "60°",
+        "9°"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since sec A = cosec B implies A + B = 90°, we have (7θ + 28°) + (30° - 3θ) = 90°. Combining like terms gives 4θ + 58° = 90°, so 4θ = 32°, and therefore θ = 8°, matching option (a).",
+      "as": "sec A = cosec B হ'লে A + B = 90° হয়। গতিকে (7θ + 28°) + (30° - 3θ) = 90° অৰ্থাৎ 4θ + 58° = 90°। ইয়াৰ পৰা 4θ = 32°, গতিকে θ = 8° পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004225",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If tan(2θ + 45°) = cot 3θ, then θ = ?",
+      "as": "যদি tan(2θ + 45°) = cot 3θ হয়, তেন্তে θ = ?"
+    },
+    "options": {
+      "en": [
+        "5°",
+        "9°",
+        "12°",
+        "15°"
+      ],
+      "as": [
+        "5°",
+        "9°",
+        "12°",
+        "15°"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rewrite cot 3θ as tan(90° - 3θ). Then tan(2θ + 45°) = tan(90° - 3θ), so 2θ + 45° = 90° - 3θ. Adding 3θ and subtracting 45° on both sides gives 5θ = 45°, which yields θ = 9°, matching option (b).",
+      "as": "ইয়াত cot 3θ = tan(90° - 3θ) লিখিব পাৰি। গতিকে 2θ + 45° = 90° - 3θ হ'ব। ইয়াৰ পৰা 2θ + 3θ = 90° - 45°, অৰ্থাৎ 5θ = 45° বা θ = 9° পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004226",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sec θ + tan θ = p, then find the value of (p² - 1) / (p² + 1)?",
+      "as": "যদি sec θ + tan θ = p হয়, তেন্তে (p² - 1) / (p² + 1)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "sec θ",
+        "sin θ",
+        "tan θ",
+        "cot θ"
+      ],
+      "as": [
+        "sec θ",
+        "sin θ",
+        "tan θ",
+        "cot θ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Substitute θ = 45°: p = sec 45° + tan 45° = √2 + 1. Then p² = 3 + 2√2, so (p² - 1) / (p² + 1) = (2 + 2√2) / (4 + 2√2) = (1 + √2) / (2 + √2) = 1 / √2 = sin 45°. Thus the expression equals sin θ, matching option (b).",
+      "as": "θ = 45° ধৰিলে p = √2 + 1 হয়। তেতিয়া (p² - 1) / (p² + 1) = (2 + 2√2) / (4 + 2√2) = 1/√2 = sin 45° পোৱা যায়। গতিকে ৰাশিটো sin θ-ৰ সমান, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004227",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (a cos θ + b sin θ) = 8 and (a sin θ - b cos θ) = 5, then find the value of (a² + b²)?",
+      "as": "যদি (a cos θ + b sin θ) = 8 আৰু (a sin θ - b cos θ) = 5 হয়, তেন্তে (a² + b²)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "18",
+        "89",
+        "82",
+        "28"
+      ],
+      "as": [
+        "18",
+        "89",
+        "82",
+        "28"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Squaring and adding both equations eliminates the cross terms: (a cos θ + b sin θ)² + (a sin θ - b cos θ)² = (a² + b²)(cos² θ + sin² θ) = a² + b². Therefore, a² + b² = 8² + 5² = 64 + 25 = 89, matching option (b).",
+      "as": "দুয়োটা সমীকৰণ বৰ্গ কৰি যোগ কৰিলে (a² + b²)(cos² θ + sin² θ) = 8² + 5² পোৱা যায়, অৰ্থাৎ a² + b² = 64 + 25 = 89 (θ = 0° ধৰিলে a = 8, b = -5 হয়)। গতিকে শুদ্ধ উত্তৰ বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004228",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x = a sec θ and y = b tan θ, then find the value of (x² / a² - y² / b²)?",
+      "as": "যদি x = a sec θ আৰু y = b tan θ হয়, তেন্তে (x² / a² - y² / b²)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "-1",
+        "2",
+        "-2"
+      ],
+      "as": [
+        "1",
+        "-1",
+        "2",
+        "-2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From x = a sec θ and y = b tan θ, we get x / a = sec θ and y / b = tan θ. Squaring and subtracting gives x² / a² - y² / b² = sec² θ - tan² θ = 1 (using the fundamental Pythagorean identity), matching option (a).",
+      "as": "x = a sec θ আৰু y = b tan θ-ৰ পৰা x / a = sec θ আৰু y / b = tan θ পোৱা যায়। গতিকে x² / a² - y² / b² = sec² θ - tan² θ = 1 হ'ব (θ = 45°-ত 2 - 1 = 1), যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004229",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (x/a) cos θ + (y/b) sin θ = 1 and (x/a) sin θ - (y/b) cos θ = -1, then (x² / a² + y² / b²) = ?",
+      "as": "যদি (x/a) cos θ + (y/b) sin θ = 1 আৰু (x/a) sin θ - (y/b) cos θ = -1 হয়, তেন্তে (x² / a² + y² / b²) = ?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "-1",
+        "2",
+        "-2"
+      ],
+      "as": [
+        "1",
+        "-1",
+        "2",
+        "-2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Squaring and adding both equations: [(x/a) cos θ + (y/b) sin θ]² + [(x/a) sin θ - (y/b) cos θ]² = 1² + (-1)² = 2. Simplifying the left side gives (x²/a² + y²/b²)(cos² θ + sin² θ) = x²/a² + y²/b² = 2, matching option (c).",
+      "as": "দুয়োটা সমীকৰণ বৰ্গ কৰি যোগ কৰিলে (x²/a² + y²/b²)(cos² θ + sin² θ) = 1² + (-1)² = 2 পোৱা যায় (বা θ = 0° ধৰিলে x = a, y = b হয়, গতিকে 1 + 1 = 2), যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004230",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (tan x + sin x) = m and (tan x - sin x) = n, then (m² - n²) = ?",
+      "as": "যদি (tan x + sin x) = m আৰু (tan x - sin x) = n হয়, তেন্তে (m² - n²) = ?"
+    },
+    "options": {
+      "en": [
+        "√(mn)",
+        "2√(mn)",
+        "4√(mn)",
+        "4mn"
+      ],
+      "as": [
+        "√(mn)",
+        "2√(mn)",
+        "4√(mn)",
+        "4mn"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Put x = 45°: m = 1 + 1/√2 = (√2 + 1)/√2 and n = 1 - 1/√2 = (√2 - 1)/√2. Then m² - n² = 4(tan x)(sin x) = 4(1)(1/√2) = 2√2. Checking option (c): 4√(mn) = 4√[(2 - 1)/2] = 4/√2 = 2√2, matching option (c).",
+      "as": "x = 45° বহুৱালে m = (√2 + 1)/√2 আৰু n = (√2 - 1)/√2 হয়। তেতিয়া m² - n² = 2√2 পোৱা যায়। বিকল্প (c)-ত 4√(mn) = 4√[(2 - 1)/2] = 4/√2 = 2√2 হয়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004231",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If tan x = 3 cot x, then find the value of x?",
+      "as": "যদি tan x = 3 cot x হয়, তেন্তে x-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "15°",
+        "30°",
+        "45°",
+        "60°"
+      ],
+      "as": [
+        "15°",
+        "30°",
+        "45°",
+        "60°"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Rewrite cot x as 1 / tan x: tan x = 3 / tan x, which gives tan² x = 3. Taking the positive square root for an acute angle gives tan x = √3, so x = 60° (checking: tan 60° = √3 and 3 cot 60° = 3/√3 = √3), matching option (d).",
+      "as": "দিয়া আছে tan x = 3 cot x, অৰ্থাৎ tan x = 3 / tan x বা tan² x = 3। গতিকে tan x = √3 = tan 60°। সেয়েহে x = 60° হ'ব (পৰীক্ষা কৰিলে √3 = 3 × 1/√3), যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004232",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin 2A = cos 3A, then A = ?",
+      "as": "যদি sin 2A = cos 3A হয়, তেন্তে A = ?"
+    },
+    "options": {
+      "en": [
+        "18°",
+        "20°",
+        "24°",
+        "36°"
+      ],
+      "as": [
+        "18°",
+        "20°",
+        "24°",
+        "36°"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using cos 3A = sin(90° - 3A), we have sin 2A = sin(90° - 3A). Equating the acute angles gives 2A = 90° - 3A, so 5A = 90°. Dividing by 5 yields A = 90° / 5 = 18°, matching option (a).",
+      "as": "যিহেতু cos 3A = sin(90° - 3A) হয়, গতিকে 2A = 90° - 3A হ'ব। ইয়াৰ পৰা 2A + 3A = 90° অৰ্থাৎ 5A = 90°। সেয়েহে A = 90° / 5 = 18° পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004233",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin θ = a / b, then cos θ = ?",
+      "as": "যদি sin θ = a / b হয়, তেন্তে cos θ = ?"
+    },
+    "options": {
+      "en": [
+        "a / √(b² - a²)",
+        "b / √(b² - a²)",
+        "b / a",
+        "√(b² - a²) / b"
+      ],
+      "as": [
+        "a / √(b² - a²)",
+        "b / √(b² - a²)",
+        "b / a",
+        "√(b² - a²) / b"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the Pythagorean identity sin² θ + cos² θ = 1, we get cos θ = √(1 - sin² θ) = √(1 - a² / b²) = √[(b² - a²) / b²] = √(b² - a²) / b (for acute θ), matching option (d).",
+      "as": "আমি জানোঁ যে cos θ = √(1 - sin² θ)। ইয়াত sin θ = a / b বহুৱালে cos θ = √(1 - a²/b²) = √[(b² - a²)/b²] = √(b² - a²) / b পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004234",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "sin² 21° + sin² 69° = ?",
+      "as": "sin² 21° + sin² 69° = ?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 69° = 90° - 21°, we have sin 69° = sin(90° - 21°) = cos 21°. Substituting this into the expression gives sin² 21° + cos² 21° = 1 (using the fundamental identity sin² θ + cos² θ = 1), matching option (b).",
+      "as": "যিহেতু 69° = 90° - 21°, গতিকে sin 69° = cos 21° হ'ব। সেয়েহে ৰাশিটো হ'ব sin² 21° + cos² 21°। যিহেতু sin² θ + cos² θ = 1 হয়, গতিকে ইয়াৰ মান 1 হ'ব, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004235",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "sin² 1° + sin² 5° + sin² 9° + ... + sin² 89° = ?",
+      "as": "sin² 1° + sin² 5° + sin² 9° + ... + sin² 89° = ?"
+    },
+    "options": {
+      "en": [
+        "11 1/2",
+        "11√2",
+        "11",
+        "11/√2"
+      ],
+      "as": [
+        "11 1/2",
+        "11√2",
+        "11",
+        "11/√2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The angles 1°, 5°, 9°, ..., 89° form an arithmetic progression with common difference 4° and total terms = (89 - 1)/4 + 1 = 23. Pairing sin² θ + sin²(90° - θ) = 1 gives 11 pairs summing to 11, plus the middle term sin² 45° = (1/√2)² = 1/2. Total sum = 11 + 1/2 = 11 1/2, matching option (a).",
+      "as": "1°-ৰ পৰা 89°-লৈ 4° ব্যৱধানত মুঠ 23 টা পদ আছে। ইয়াৰ 11 টা যোৰাই sin² θ + cos² θ = 1 মতে 11 দিয়ে আৰু মাজৰ পদ sin² 45° = (1/√2)² = 1/2। গতিকে মুঠ যোগফল = 11 + 1/2 = 11 1/2, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004236",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "tan 35° · tan 45° · tan 55° = ?",
+      "as": "tan 35° · tan 45° · tan 55° = ?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 55° = 90° - 35°, we have tan 55° = cot 35° = 1 / tan 35°. Also, tan 45° = 1. Multiplying all three terms gives tan 35° · 1 · (1 / tan 35°) = 1, matching option (b).",
+      "as": "ইয়াত tan 55° = tan(90° - 35°) = cot 35° = 1 / tan 35° আৰু tan 45° = 1। গতিকে tan 35° · 1 · (1 / tan 35°) = 1 পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004237",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "sin² 5° + sin² 25° + sin² 45° + sin² 65° + sin² 85° = ?",
+      "as": "sin² 5° + sin² 25° + sin² 45° + sin² 65° + sin² 85° = ?"
+    },
+    "options": {
+      "en": [
+        "1.5",
+        "2.5",
+        "1",
+        "2"
+      ],
+      "as": [
+        "1.5",
+        "2.5",
+        "1",
+        "2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using sin(90° - θ) = cos θ, we have sin² 85° = cos² 5° and sin² 65° = cos² 25°. Grouping pairs gives (sin² 5° + cos² 5°) + (sin² 25° + cos² 25°) + sin² 45° = 1 + 1 + (1/√2)² = 2 + 0.5 = 2.5, matching option (b).",
+      "as": "sin² 85° = cos² 5° আৰু sin² 65° = cos² 25°। সেয়েহে (sin² 5° + cos² 5°) + (sin² 25° + cos² 25°) + sin² 45° = 1 + 1 + 1/2 = 2.5 পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004238",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "tan 1° · tan 2° · tan 3° · ... · tan 87° · tan 88° · tan 89° = ?",
+      "as": "tan 1° · tan 2° · tan 3° · ... · tan 87° · tan 88° · tan 89° = ?"
+    },
+    "options": {
+      "en": [
+        "1/√3",
+        "√3",
+        "1",
+        "3"
+      ],
+      "as": [
+        "1/√3",
+        "√3",
+        "1",
+        "3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For every angle θ from 1° to 44°, its complement (90° - θ) is present in the product, and tan θ · tan(90° - θ) = tan θ · cot θ = 1. The middle term is tan 45° = 1. Multiplying all 44 pairs of 1 and tan 45° = 1 gives 1, matching option (c).",
+      "as": "ইয়াত tan 89° = cot 1°, tan 88° = cot 2° আদি কৰি প্ৰতিটো পদৰ যোৰাই tan θ · cot θ = 1 দিয়ে, আৰু মাজৰ পদ tan 45° = 1। গতিকে আটাইবোৰৰ পূৰণফল 1 × 1 × ... × 1 = 1 হ'ব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004239",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "tan 4° · tan 43° · tan 47° · tan 86° = ?",
+      "as": "tan 4° · tan 43° · tan 47° · tan 86° = ?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "√3",
+        "1/√3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "√3",
+        "1/√3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 86° = 90° - 4° and 47° = 90° - 43°, we have tan 86° = cot 4° and tan 47° = cot 43°. Grouping complementary pairs gives (tan 4° · cot 4°) · (tan 43° · cot 43°) = 1 × 1 = 1, matching option (b).",
+      "as": "ইয়াত tan 86° = cot 4° আৰু tan 47° = cot 43°। গতিকে (tan 4° · cot 4°) × (tan 43° · cot 43°) = 1 × 1 = 1 পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004240",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "(1 + sec 20° + cot 70°)(1 - cosec 20° + tan 70°) = ?",
+      "as": "(1 + sec 20° + cot 70°)(1 - cosec 20° + tan 70°) = ?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using cot 70° = tan 20° and tan 70° = cot 20°, the expression becomes (1 + 1/cos 20° + sin 20°/cos 20°)(1 - 1/sin 20° + cos 20°/sin 20°) = [(cos 20° + sin 20° + 1)(sin 20° + cos 20° - 1)] / (cos 20° sin 20°) = [(cos 20° + sin 20°)² - 1] / (cos 20° sin 20°) = 2, matching option (c).",
+      "as": "cot 70° = tan 20° আৰু tan 70° = cot 20° বহুৱাই sin আৰু cos-লৈ ৰূপান্তৰ কৰিলে [(cos 20° + sin 20° + 1)(cos 20° + sin 20° - 1)] / (cos 20° sin 20°) = (2 cos 20° sin 20°) / (cos 20° sin 20°) = 2 পোৱা যায়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004241",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If tan 15° = 2 - √3, then tan 15° · cot 75° + tan 75° · cot 15° = ?",
+      "as": "যদি tan 15° = 2 - √3 হয়, তেন্তে tan 15° · cot 75° + tan 75° · cot 15° = ?"
+    },
+    "options": {
+      "en": [
+        "14",
+        "15",
+        "10",
+        "5"
+      ],
+      "as": [
+        "14",
+        "15",
+        "10",
+        "5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since cot 75° = tan 15° and tan 75° = cot 15° = 1/tan 15°, the expression equals tan² 15° + 1/tan² 15°. With tan 15° = 2 - √3, we have tan² 15° = 7 - 4√3 and 1/tan² 15° = 7 + 4√3. Adding them gives (7 - 4√3) + (7 + 4√3) = 14, matching option (a).",
+      "as": "cot 75° = tan 15° আৰু tan 75° = cot 15° = 1/tan 15°। গতিকে ৰাশিটো হ'ব tan² 15° + 1/tan² 15° = (2 - √3)² + 1/(2 - √3)² = (7 - 4√3) + (7 + 4√3) = 14, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004242",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "cot 18° [cot 72° · cos² 22° + 1 / (tan 72° · sec² 68°)] = ?",
+      "as": "cot 18° [cot 72° · cos² 22° + 1 / (tan 72° · sec² 68°)] = ?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since cot 72° = tan 18°, 1/tan 72° = cot 72° = tan 18°, and 1/sec² 68° = cos² 68° = sin² 22°, the bracket simplifies to tan 18° · cos² 22° + tan 18° · sin² 22° = tan 18°(cos² 22° + sin² 22°) = tan 18°. Multiplying by cot 18° gives cot 18° · tan 18° = 1, matching option (b).",
+      "as": "cot 72° = tan 18°, 1/tan 72° = tan 18° আৰু 1/sec² 68° = cos² 68° = sin² 22° বহুৱালে ৰাশিটো হয় cot 18° [tan 18° (cos² 22° + sin² 22°)] = cot 18° · tan 18° = 1, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004243",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 5 sin θ = 3, then what is the numerical value of (sec θ - tan θ) / (sec θ + tan θ)?",
+      "as": "যদি 5 sin θ = 3 হয়, তেন্তে (sec θ - tan θ) / (sec θ + tan θ)-ৰ সাংখ্যিক মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "1/3",
+        "1/5",
+        "1/4",
+        "1/2"
+      ],
+      "as": [
+        "1/3",
+        "1/5",
+        "1/4",
+        "1/2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From 5 sin θ = 3, we get sin θ = 3/5. In a 3-4-5 right triangle, cos θ = 4/5, so sec θ = 5/4 and tan θ = 3/4. Substituting these gives (5/4 - 3/4) / (5/4 + 3/4) = (2/4) / (8/4) = 2/8 = 1/4, matching option (c).",
+      "as": "5 sin θ = 3-ৰ পৰা sin θ = 3/5 পোৱা যায়। সমকোণী ত্ৰিভুজৰ পৰা ভূমি = 4 হ'লে sec θ = 5/4 আৰু tan θ = 3/4 হ'ব। গতিকে (5/4 - 3/4) / (5/4 + 3/4) = (2/4) / (8/4) = 1/4, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004244",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If A = tan 11° · tan 29° and B = 2 cot 61° · cot 79°, then what is the relation between A and B?",
+      "as": "যদি A = tan 11° · tan 29° আৰু B = 2 cot 61° · cot 79° হয়, তেন্তে A আৰু B-ৰ মাজত সম্পৰ্ক কি?"
+    },
+    "options": {
+      "en": [
+        "A = 2B",
+        "B = 2A",
+        "A = -2B",
+        "2A = -B"
+      ],
+      "as": [
+        "A = 2B",
+        "B = 2A",
+        "A = -2B",
+        "2A = -B"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using tan θ = cot(90° - θ), we have tan 11° = cot 79° and tan 29° = cot 61°. Therefore, A = cot 79° · cot 61°. Since B = 2 cot 61° · cot 79°, it follows directly that B = 2A, matching option (b).",
+      "as": "A = tan 11° · tan 29° = tan(90° - 79°) · tan(90° - 61°) = cot 79° · cot 61°। যিহেতু B = 2 cot 61° · cot 79°, গতিকে A / B = 1/2 অৰ্থাৎ B = 2A হ'ব, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004245",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "sin 39° / cos 51° + 2 tan 11° · tan 31° · tan 45° · tan 59° · tan 79° - 3(sin² 21° + sin² 69°) = ?",
+      "as": "sin 39° / cos 51° + 2 tan 11° · tan 31° · tan 45° · tan 59° · tan 79° - 3(sin² 21° + sin² 69°) = ?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "-1",
+        "1",
+        "0"
+      ],
+      "as": [
+        "2",
+        "-1",
+        "1",
+        "0"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "First term: sin 39° / cos 51° = 1 (since 39° + 51° = 90°). Second term: 2(tan 11° tan 79°)(tan 31° tan 59°)(tan 45°) = 2(1)(1)(1) = 2. Third term: 3(sin² 21° + cos² 21°) = 3(1) = 3. Total = 1 + 2 - 3 = 0, matching option (d).",
+      "as": "প্ৰথম পদ = sin 39° / cos 51° = 1। দ্বিতীয় পদ = 2(tan 11° cot 11°)(tan 31° cot 31°)(1) = 2। তৃতীয় পদ = 3(sin² 21° + cos² 21°) = 3। গতিকে মুঠ মান = 1 + 2 - 3 = 0, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004246",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "sin² 5° + sin² 6° + ......... + sin² 84° + sin² 85° = ?",
+      "as": "sin² 5° + sin² 6° + ......... + sin² 84° + sin² 85° = ?"
+    },
+    "options": {
+      "en": [
+        "39 1/2",
+        "40 1/2",
+        "40",
+        "39 1/√2"
+      ],
+      "as": [
+        "39 1/2",
+        "40 1/2",
+        "40",
+        "39 1/√2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "From 5° to 85° (step 1°), there are 85 - 5 + 1 = 81 terms. Pairing sin² θ + sin²(90° - θ) = 1 from 5° to 44° with 85° to 46° forms 40 pairs summing to 40, leaving the middle term sin² 45° = 1/2. Total = 40 + 1/2 = 40 1/2, matching option (b).",
+      "as": "5°-ৰ পৰা 85°-লৈ মুঠ 81 টা পদ আছে। ইয়াৰ 40 টা যোৰাই sin² θ + cos² θ = 1 মতে 40 দিয়ে আৰু মাজৰ পদ sin² 45° = (1/√2)² = 1/2। গতিকে মুঠ যোগফল = 40 + 1/2 = 40 1/2, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004247",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "sin² 5° + sin² 10° + sin² 15° + ...... + sin² 85° + sin² 90° = ?",
+      "as": "sin² 5° + sin² 10° + sin² 15° + ...... + sin² 85° + sin² 90° = ?"
+    },
+    "options": {
+      "en": [
+        "7 1/2",
+        "8 1/2",
+        "9",
+        "9 1/2"
+      ],
+      "as": [
+        "7 1/2",
+        "8 1/2",
+        "9",
+        "9 1/2"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From 5° to 85° (step 5°), there are 17 terms: 8 complementary pairs (5° & 85°, ..., 40° & 50°) each summing to 1 (giving 8), plus sin² 45° = 1/2. Adding the final term sin² 90° = 1 gives 8 + 1/2 + 1 = 9 1/2, matching option (d).",
+      "as": "5°-ৰ পৰা 85°-লৈকে 8 টা পূৰক যোৰাই 8 দিয়ে, মাজৰ পদ sin² 45° = 1/2 আৰু শেষৰ পদ sin² 90° = 1। গতিকে আটাইবোৰ যোগ কৰিলে 8 + 1/2 + 1 = 9 1/2 পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004248",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In △ABC, ∠B is a right angle. If side AB = 4 cm and AC = 5 cm, then find the value of side BC?",
+      "as": "△ABC-ত ∠B সমকোণ। যদি বাহু AB = 4 ছে.মি. আৰু AC = 5 ছে.মি. হয়, তেন্তে BC বাহুৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "as": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "By the Pythagoras theorem in right-angled △ABC (∠B = 90°), AC² = AB² + BC². Substituting AC = 5 and AB = 4 gives 5² = 4² + BC², so BC² = 25 - 16 = 9 and BC = 3 cm. Note: the book's solution computes BC = 3 cm while printing (a) by typo (option (b) is 3).",
+      "as": "সমকোণী △ABC-ত পাইথাগোৰাছৰ উপপাদ্য মতে AC² = AB² + BC², অৰ্থাৎ 5² = 4² + BC²। গতিকে BC² = 25 - 16 = 9, সেয়েহে BC = 3 ছে.মি. হ'ব, যি বিকল্প (b)-ৰ সৈতে মিলে (কিতাপৰ উত্তৰত 3 ছে.মি. উলিয়াই (a) বুলি মুদ্ৰণ ত্ৰুটি কৰা হৈছে)।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004249",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sec θ = 13/12, then find the value of (1 - tan θ) / (1 + tan θ)?",
+      "as": "যদি sec θ = 13/12 হয়, তেন্তে (1 - tan θ) / (1 + tan θ)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "5/17",
+        "7/17",
+        "3/17",
+        "8/17"
+      ],
+      "as": [
+        "5/17",
+        "7/17",
+        "3/17",
+        "8/17"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Given sec θ = hypotenuse / base = 13/12, the perpendicular is √(13² - 12²) = √(169 - 144) = √25 = 5. Thus tan θ = 5/12. Substituting into (1 - tan θ) / (1 + tan θ) gives (1 - 5/12) / (1 + 5/12) = (7/12) / (17/12) = 7/17, matching option (b).",
+      "as": "sec θ = 13/12 হোৱা বাবে লম্ব = √(13² - 12²) = √25 = 5, গতিকে tan θ = 5/12। এতিয়া (1 - 5/12) / (1 + 5/12) = (7/12) / (17/12) = 7/17 পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004250",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If cos θ = 5/13, then find the value of sin θ?",
+      "as": "যদি cos θ = 5/13 হয়, তেন্তে sin θ-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "12/5",
+        "12/13",
+        "13/12",
+        "5/13"
+      ],
+      "as": [
+        "12/5",
+        "12/13",
+        "13/12",
+        "5/13"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Given cos θ = base / hypotenuse = 5/13, the perpendicular is √(13² - 5²) = √(169 - 25) = √144 = 12. Therefore, sin θ = perpendicular / hypotenuse = 12/13, which matches option (b).",
+      "as": "cos θ = ভূমি / অতিভুজ = 5/13 দিয়া আছে। গতিকে লম্ব = √(13² - 5²) = √(169 - 25) = √144 = 12। সেয়েহে sin θ = লম্ব / অতিভুজ = 12/13 হ'ব, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004251",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 16 cot A = 12, then (sin A + cos A) / (sin A - cos A) = ?",
+      "as": "যদি 16 cot A = 12 হয়, তেন্তে (sin A + cos A) / (sin A - cos A) = ?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "14",
+        "12",
+        "8"
+      ],
+      "as": [
+        "7",
+        "14",
+        "12",
+        "8"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From 16 cot A = 12, we get cot A = 12/16 = 3/4. In a 3-4-5 right triangle, sin A = 4/5 and cos A = 3/5. Substituting gives (4/5 + 3/5) / (4/5 - 3/5) = (7/5) / (1/5) = 7, matching option (a).",
+      "as": "16 cot A = 12-ৰ পৰা cot A = 12/16 = 3/4 পোৱা যায়। গতিকে sin A = 4/5 আৰু cos A = 3/5। সেয়েহে (4/5 + 3/5) / (4/5 - 3/5) = (7/5) / (1/5) = 7 হ'ব, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004252",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If tan A = √2 - 1, then sin A · cos A = ?",
+      "as": "যদি tan A = √2 - 1 হয়, তেন্তে sin A · cos A = ?"
+    },
+    "options": {
+      "en": [
+        "(√2 - 1)/(4 - 2√2)",
+        "(√2 - 1)/(4 + 2√2)",
+        "√2 - 1",
+        "4 - 2√2"
+      ],
+      "as": [
+        "(√2 - 1)/(4 - 2√2)",
+        "(√2 - 1)/(4 + 2√2)",
+        "√2 - 1",
+        "4 - 2√2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "With tan A = (√2 - 1) / 1, the hypotenuse is √[(√2 - 1)² + 1²] = √(2 + 1 - 2√2 + 1) = √(4 - 2√2). Then sin A = (√2 - 1)/√(4 - 2√2) and cos A = 1/√(4 - 2√2). Multiplying them gives (√2 - 1) / (4 - 2√2), matching option (a).",
+      "as": "tan A = (√2 - 1)/1 হ'লে অতিভুজ = √[(√2 - 1)² + 1²] = √(4 - 2√2)। গতিকে sin A · cos A = [(√2 - 1)/√(4 - 2√2)] × [1/√(4 - 2√2)] = (√2 - 1)/(4 - 2√2), যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004253",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If cosec A = √10, then find the value of cot A?",
+      "as": "যদি cosec A = √10 হয়, তেন্তে cot A-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "1/3",
+        "1/√10",
+        "1"
+      ],
+      "as": [
+        "3",
+        "1/3",
+        "1/√10",
+        "1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using the trigonometric identity 1 + cot² A = cosec² A, we get cot² A = cosec² A - 1 = (√10)² - 1 = 10 - 1 = 9. Taking the positive square root gives cot A = √9 = 3, matching option (a).",
+      "as": "আমি জানোঁ যে 1 + cot² A = cosec² A, গতিকে cot² A = cosec² A - 1 = (√10)² - 1 = 10 - 1 = 9। ইয়াৰ বৰ্গমূল ল'লে cot A = √9 = 3 পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004254",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In triangle ABC, ∠C = 90°, cot A = √3, and cot B = 1/√3. What is (sin A · cos B + cos A · sin B)?",
+      "as": "ত্ৰিভুজ ABC-ত ∠C = 90° আৰু cot A = √3, cot B = 1/√3 হ'লে (sin A · cos B + cos A · sin B) = ?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "From cot A = √3 and cot B = 1/√3, we get A = 30° and B = 60° (consistent with A + B = 90°). Substituting into sin A cos B + cos A sin B = sin(A + B) = sin 90° = 1 (or (1/2)(1/2) + (√3/2)(√3/2) = 1/4 + 3/4 = 1), matching option (b).",
+      "as": "cot A = √3-ৰ পৰা A = 30° আৰু cot B = 1/√3-ৰ পৰা B = 60° পোৱা যায়। গতিকে sin 30° cos 60° + cos 30° sin 60° = (1/2)(1/2) + (√3/2)(√3/2) = 1/4 + 3/4 = 1, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004255",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (sin θ + cos θ) / (sin θ - cos θ) = 7, then find the value of tan θ?",
+      "as": "যদি (sin θ + cos θ) / (sin θ - cos θ) = 7 হয়, তেন্তে tan θ-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "2/3",
+        "4/3",
+        "1/3",
+        "5/3"
+      ],
+      "as": [
+        "2/3",
+        "4/3",
+        "1/3",
+        "5/3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Divide numerator and denominator by cos θ: (tan θ + 1) / (tan θ - 1) = 7. Cross-multiplying gives tan θ + 1 = 7 tan θ - 7, so 6 tan θ = 8. Dividing by 6 gives tan θ = 8/6 = 4/3, matching option (b).",
+      "as": "লৱ আৰু হৰক cos θ-ৰে হৰণ কৰিলে (tan θ + 1) / (tan θ - 1) = 7 পোৱা যায়। ইয়াক সমাধান কৰিলে tan θ + 1 = 7 tan θ - 7, অৰ্থাৎ 6 tan θ = 8 বা tan θ = 8/6 = 4/3 হয়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004256",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 12 cot² θ - 31 cosec θ + 32 = 0, where 0° < θ < 90°, then the value of tan θ is?",
+      "as": "যদি 12 cot² θ - 31 cosec θ + 32 = 0, য'ত 0° < θ < 90°, তেন্তে tan θ-ৰ মান হ'ল?"
+    },
+    "options": {
+      "en": [
+        "4/3",
+        "4/5",
+        "2",
+        "3/4"
+      ],
+      "as": [
+        "4/3",
+        "4/5",
+        "2",
+        "3/4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Substitute cot² θ = cosec² θ - 1: 12(cosec² θ - 1) - 31 cosec θ + 32 = 0 => 12 cosec² θ - 31 cosec θ + 20 = 0 => (3 cosec θ - 4)(4 cosec θ - 5) = 0. Thus cosec θ = 4/3 (sin θ = 3/4, tan θ = 3/√7) or cosec θ = 5/4 (sin θ = 4/5, tan θ = 4/3). Among options, 4/3 matches option (a).",
+      "as": "cot² θ = cosec² θ - 1 বহুৱালে সমীকৰণটো (3 cosec θ - 4)(4 cosec θ - 5) = 0 হয়। ইয়াৰ পৰা cosec θ = 5/4 অৰ্থাৎ sin θ = 4/5 ল'লে ভূমি = 3 হয়, গতিকে tan θ = 4/3 পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004257",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (sin θ - cos θ + 1) / (sin θ + cos θ - 1)?",
+      "as": "(sin θ - cos θ + 1) / (sin θ + cos θ - 1)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "tan θ - sec θ",
+        "tan θ + sec θ",
+        "cot θ - sec θ",
+        "sec θ - tan θ"
+      ],
+      "as": [
+        "tan θ - sec θ",
+        "tan θ + sec θ",
+        "cot θ - sec θ",
+        "sec θ - tan θ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Multiply numerator and denominator by (sin θ + cos θ + 1): numerator = (1 + sin θ)² - cos² θ = 2 sin θ(1 + sin θ), and denominator = (sin θ + cos θ)² - 1 = 2 sin θ cos θ. Dividing gives (1 + sin θ) / cos θ = sec θ + tan θ = tan θ + sec θ, matching option (b).",
+      "as": "লৱ আৰু হৰক (sin θ + cos θ + 1)-ৰে পূৰণ কৰি সৰল কৰিলে 2 sin θ(sin θ + 1) / (2 sin θ cos θ) = (sin θ + 1) / cos θ = tan θ + sec θ পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004258",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "√(sec² θ + cosec² θ) × √(tan² θ - sin² θ) is equal to?",
+      "as": "√(sec² θ + cosec² θ) × √(tan² θ - sin² θ) কিমানৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "sin θ · sec² θ",
+        "tan θ + sec θ",
+        "cot θ - sec θ",
+        "sec θ - tan θ"
+      ],
+      "as": [
+        "sin θ · sec² θ",
+        "tan θ + sec θ",
+        "cot θ - sec θ",
+        "sec θ - tan θ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "First factor: √(1/cos² θ + 1/sin² θ) = √[1 / (cos² θ sin² θ)] = 1 / (sin θ cos θ). Second factor: √[sin² θ(1 - cos² θ)/cos² θ] = sin² θ / cos θ. Multiplying both gives sin θ / cos² θ = sin θ · sec² θ, matching option (a).",
+      "as": "প্ৰথম অংশ = 1 / (sin θ cos θ) আৰু দ্বিতীয় অংশ = sin² θ / cos θ। দুয়োটা পূৰণ কৰিলে [1 / (sin θ cos θ)] × (sin² θ / cos θ) = sin θ / cos² θ = sin θ · sec² θ পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004259",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin θ = (P² - 1) / (P² + 1), then cos θ is equal to?",
+      "as": "যদি sin θ = (P² - 1) / (P² + 1) হয়, তেন্তে cos θ কিমানৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "2P²/(P² + 1)",
+        "P²/(P² + 1)",
+        "2P/(P² + 1)",
+        "2P/(P² - 1)"
+      ],
+      "as": [
+        "2P²/(P² + 1)",
+        "P²/(P² + 1)",
+        "2P/(P² + 1)",
+        "2P/(P² - 1)"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using cos² θ = 1 - sin² θ = 1 - [(P² - 1)/(P² + 1)]² = [(P² + 1)² - (P² - 1)²] / (P² + 1)² = 4P² / (P² + 1)². Taking the square root gives cos θ = 2P / (P² + 1), matching option (c).",
+      "as": "cos² θ = 1 - sin² θ = 1 - [(P² - 1)/(P² + 1)]² = 4P² / (P² + 1)²। দুয়োফালে বৰ্গমূল ল'লে cos θ = 2P / (P² + 1) পোৱা যায়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004260",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "(2 + tan² θ + cot² θ) / (sec θ cosec θ) is equal to?",
+      "as": "(2 + tan² θ + cot² θ) / (sec θ cosec θ) কিমানৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "sec θ cosec θ",
+        "sin θ cosec θ",
+        "tan θ sec θ",
+        "1"
+      ],
+      "as": [
+        "sec θ cosec θ",
+        "sin θ cosec θ",
+        "tan θ sec θ",
+        "1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rewrite the numerator as (1 + tan² θ) + (1 + cot² θ) = sec² θ + cosec² θ = 1/cos² θ + 1/sin² θ = 1 / (sin² θ cos² θ) = sec² θ cosec² θ. Dividing by sec θ cosec θ yields sec θ cosec θ, matching option (a).",
+      "as": "লৱটো হ'ল (1 + tan² θ) + (1 + cot² θ) = sec² θ + cosec² θ = sec² θ cosec² θ। ইয়াক sec θ cosec θ-ৰে হৰণ কৰিলে sec θ cosec θ পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004261",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 4 - 2 sin² θ - 5 cos θ = 0, 0° < θ < 90°, then the value of sin θ + tan θ is?",
+      "as": "যদি 4 - 2 sin² θ - 5 cos θ = 0, 0° < θ < 90° হয়, তেন্তে sin θ + tan θ-ৰ মান হ'ল?"
+    },
+    "options": {
+      "en": [
+        "(3√3)/2",
+        "√3/2",
+        "√3/(2√2)",
+        "√2"
+      ],
+      "as": [
+        "(3√3)/2",
+        "√3/2",
+        "√3/(2√2)",
+        "√2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Substitute sin² θ = 1 - cos² θ: 4 - 2(1 - cos² θ) - 5 cos θ = 0 => 2 cos² θ - 5 cos θ + 2 = 0 => (2 cos θ - 1)(cos θ - 2) = 0. Since cos θ ≤ 1, cos θ = 1/2, so θ = 60°. Then sin 60° + tan 60° = √3/2 + √3 = (3√3)/2, matching option (a).",
+      "as": "sin² θ = 1 - cos² θ বহুৱালে 2 cos² θ - 5 cos θ + 2 = 0, অৰ্থাৎ (2 cos θ - 1)(cos θ - 2) = 0। গতিকে cos θ = 1/2 অৰ্থাৎ θ = 60°। সেয়েহে sin 60° + tan 60° = √3/2 + √3 = (3√3)/2, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004262",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If cos² θ / (cot² θ - cos² θ) = 3, 0° < θ < 90°, then cot θ + cosec θ = ?",
+      "as": "যদি cos² θ / (cot² θ - cos² θ) = 3, 0° < θ < 90° হয়, তেন্তে cot θ + cosec θ = ?"
+    },
+    "options": {
+      "en": [
+        "√3",
+        "3",
+        "3√3",
+        "√2"
+      ],
+      "as": [
+        "√3",
+        "3",
+        "3√3",
+        "√2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From cos² θ / (cot² θ - cos² θ) = 3, we get cos² θ / cot² θ = 3/4 (since cot² θ - cos² θ = cot² θ cos² θ / ... wait: cos² θ = 3 cot² θ - 3 cos² θ => 4 cos² θ = 3 cot² θ => sin² θ = 3/4 => sin θ = √3/2 => θ = 60°). Then cot 60° + cosec 60° = 1/√3 + 2/√3 = 3/√3 = √3, matching option (a).",
+      "as": "সমীকৰণটো সমাধান কৰিলে 4 cos² θ = 3 cot² θ পোৱা যায়, যাৰ পৰা sin θ = √3/2 অৰ্থাৎ θ = 60° হয়। সেয়েহে cot 60° + cosec 60° = 1/√3 + 2/√3 = 3/√3 = √3, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004263",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin θ = 4 cos θ, then what will be the value of sin θ · cos θ?",
+      "as": "যদি sin θ = 4 cos θ হয়, তেন্তে sin θ · cos θ-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4/17",
+        "3/√17",
+        "-1",
+        "2/√17"
+      ],
+      "as": [
+        "4/17",
+        "3/√17",
+        "-1",
+        "2/√17"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From sin θ = 4 cos θ, we get tan θ = 4/1. In a right triangle with opposite = 4 and adjacent = 1, the hypotenuse is √(4² + 1²) = √17. Thus sin θ = 4/√17 and cos θ = 1/√17, so sin θ · cos θ = 4/17, matching option (a) (note: the book's solution computes 4/17 while printing (b) in its header).",
+      "as": "sin θ = 4 cos θ-ৰ পৰা tan θ = 4/1 পোৱা যায়, গতিকে অতিভুজ = √(4² + 1²) = √17। সেয়েহে sin θ · cos θ = (4/√17) × (1/√17) = 4/17 হ'ব, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004264",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "(4/3) tan² 60° + 3 cos² 30° - 2 sec² 30° - (3/4) cot² 60° is equal to?",
+      "as": "(4/3) tan² 60° + 3 cos² 30° - 2 sec² 30° - (3/4) cot² 60° কিমানৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "8/3",
+        "7/3",
+        "10/3",
+        "5/4"
+      ],
+      "as": [
+        "8/3",
+        "7/3",
+        "10/3",
+        "5/4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Substitute the exact values: tan 60° = √3, cos 30° = √3/2, sec 30° = 2/√3, and cot 60° = 1/√3. Evaluating gives (4/3)(3) + 3(3/4) - 2(4/3) - (3/4)(1/3) = 4 + 9/4 - 8/3 - 1/4 = 4 + 2 - 8/3 = 6 - 8/3 = 10/3, matching option (c).",
+      "as": "মানসমূহ বহুৱালে: (4/3)(3) + 3(3/4) - 2(4/3) - (3/4)(1/3) = 4 + 9/4 - 8/3 - 1/4 = (48 + 27 - 32 - 3)/12 = 40/12 = 10/3 পোৱা যায়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004265",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of cos 2295°?",
+      "as": "cos 2295°-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/√2",
+        "-1/√2",
+        "0",
+        "1"
+      ],
+      "as": [
+        "1/√2",
+        "-1/√2",
+        "0",
+        "1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "To reduce the large angle 2295°, subtract multiples of 360° (a full rotation): 2295° = 6 × 360° + 135° = 2160° + 135°. Thus, cos 2295° = cos 135° = cos(90° + 45°) = -sin 45° = -1/√2, matching option (b).",
+      "as": "ডাঙৰ কোণ 2295°-ৰ পৰা 6 × 360° = 2160° বিয়োগ কৰিলে অৱশিষ্ট 135° পোৱা যায়। গতিকে cos 2295° = cos 135° = cos(90° + 45°) = -sin 45° = -1/√2 হ'ব, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004266",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of tan 2295°?",
+      "as": "tan 2295°-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "-1",
+        "√3",
+        "1/√3",
+        "0"
+      ],
+      "as": [
+        "-1",
+        "√3",
+        "1/√3",
+        "0"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since 2295° = 6 × 360° + 135° = 2160° + 135°, we have tan 2295° = tan 135° = tan(90° + 45°) = -cot 45° = -1. Therefore, tan 2295° = -1, matching option (a).",
+      "as": "যিহেতু 2295° = 6 × 360° + 135° = 2160° + 135°, গতিকে tan 2295° = tan 135° = tan(90° + 45°) = -cot 45° = -1 হ'ব। এই শুদ্ধ উত্তৰটো বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004267",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (1 / cos A + 1)(1 / cos A - 1) - tan² A?",
+      "as": "(1 / cos A + 1)(1 / cos A - 1) - tan² A-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "1",
+        "3",
+        "0"
+      ],
+      "as": [
+        "2",
+        "1",
+        "3",
+        "0"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using (a + b)(a - b) = a² - b², the first part simplifies to (1 / cos² A - 1) = sec² A - 1 = tan² A. Subtracting tan² A gives tan² A - tan² A = 0 (also verified at A = 0°: (2)(0) - 0 = 0), matching option (d).",
+      "as": "প্ৰথম অংশটো (sec A + 1)(sec A - 1) = sec² A - 1 = tan² A। তাৰ পৰা tan² A বিয়োগ কৰিলে tan² A - tan² A = 0 পোৱা যায় (বা A = 0° বহুৱালেও 0), যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004268",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x + 1/x = 2 cos θ, then what will be the value of (x³ + 1/x³)?",
+      "as": "যদি x + 1/x = 2 cos θ হয়, তেন্তে (x³ + 1/x³)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "(1/2) cos θ",
+        "cos θ",
+        "2 cos 3θ",
+        "3 cos 3θ"
+      ],
+      "as": [
+        "(1/2) cos θ",
+        "cos θ",
+        "2 cos 3θ",
+        "3 cos 3θ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Cubing x + 1/x = 2 cos θ gives x³ + 1/x³ + 3(x + 1/x) = 8 cos³ θ => x³ + 1/x³ = 8 cos³ θ - 6 cos θ = 2(4 cos³ θ - 3 cos θ) = 2 cos 3θ (also verified at θ = 0°, x = 1: 1 + 1 = 2 cos 0° = 2), matching option (c).",
+      "as": "x + 1/x = 2 cos θ-ৰ ঘন কৰিলে x³ + 1/x³ = 2(4 cos³ θ - 3 cos θ) = 2 cos 3θ পোৱা যায় (আৰু x = 1, θ = 0° বহুৱালেও 2 পোৱা যায়), যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004269",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of sin² 22° + sin² 68° + cot² 30° is?",
+      "as": "sin² 22° + sin² 68° + cot² 30°-ৰ মান হ'ল?"
+    },
+    "options": {
+      "en": [
+        "3/4",
+        "3",
+        "5/4",
+        "4"
+      ],
+      "as": [
+        "3/4",
+        "3",
+        "5/4",
+        "4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 68° = 90° - 22°, we have sin² 68° = cos² 22°. Thus, sin² 22° + sin² 68° = sin² 22° + cos² 22° = 1. Adding cot² 30° = (√3)² = 3 gives 1 + 3 = 4, matching option (d).",
+      "as": "ইয়াত sin² 68° = cos² 22°, গতিকে sin² 22° + cos² 22° = 1। আনহাতে cot² 30° = (√3)² = 3। গতিকে মুঠ মান হ'ব 1 + 3 = 4, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004270",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "sin² 50° + cos² 50° + 1 = ?",
+      "as": "sin² 50° + cos² 50° + 1 = ?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "1",
+        "0",
+        "1/2"
+      ],
+      "as": [
+        "2",
+        "1",
+        "0",
+        "1/2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using the fundamental trigonometric identity sin² θ + cos² θ = 1 for θ = 50°, we have sin² 50° + cos² 50° = 1. Adding 1 gives 1 + 1 = 2, which matches option (a).",
+      "as": "মৌলিক ত্ৰিকোণমিতিক অভেদ sin² θ + cos² θ = 1 ব্যৱহাৰ কৰিলে sin² 50° + cos² 50° = 1 পোৱা যায়। গতিকে ইয়াৰ সৈতে 1 যোগ কৰিলে 1 + 1 = 2 হ'ব, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004271",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "5 (sin 17° / cos 73°) + 2 (cos 67° / sin 23°) - 6 (sin 15° / cos 75°) = ?",
+      "as": "5 (sin 17° / cos 73°) + 2 (cos 67° / sin 23°) - 6 (sin 15° / cos 75°) = ?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "6",
+        "1",
+        "0"
+      ],
+      "as": [
+        "5",
+        "6",
+        "1",
+        "0"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using complementary angle identities: cos 73° = sin 17°, sin 23° = cos 67°, and cos 75° = sin 15°. Thus each fraction equals 1, giving 5(1) + 2(1) - 6(1) = 5 + 2 - 6 = 1, matching option (c).",
+      "as": "পূৰক কোণৰ নিয়ম মতে cos 73° = sin 17°, sin 23° = cos 67° আৰু cos 75° = sin 15° হয়। সেয়েহে প্ৰতিটো ভগ্নাংশৰ মান 1 হ'ব। গতিকে 5(1) + 2(1) - 6(1) = 5 + 2 - 6 = 1, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004272",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "(cos² 41° + cos² 49°) / (sin² 59° + sin² 31°) = ?",
+      "as": "(cos² 41° + cos² 49°) / (sin² 59° + sin² 31°) = ?"
+    },
+    "options": {
+      "en": [
+        "1/2",
+        "1/3",
+        "1",
+        "4"
+      ],
+      "as": [
+        "1/2",
+        "1/3",
+        "1",
+        "4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since 49° = 90° - 41° and 31° = 90° - 59°, we have cos² 49° = sin² 41° and sin² 31° = cos² 59°. Thus, numerator = cos² 41° + sin² 41° = 1 and denominator = sin² 59° + cos² 59° = 1. Dividing gives 1/1 = 1, matching option (c).",
+      "as": "ইয়াত cos² 49° = sin² 41° আৰু sin² 31° = cos² 59°। গতিকে লৱ = cos² 41° + sin² 41° = 1 আৰু হৰ = sin² 59° + cos² 59° = 1। সেয়েহে মান = 1/1 = 1, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004273",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sec θ + tan θ = P, (P ≠ 0), then sec θ is equivalent to?",
+      "as": "যদি sec θ + tan θ = P, (P ≠ 0) হয়, তেন্তে sec θ কিমানৰ সমতুল্য?"
+    },
+    "options": {
+      "en": [
+        "P(1/P), P ≠ 0",
+        "P - 1/P",
+        "2(P - 1/P), P ≠ 0",
+        "1/2(P + 1/P), P ≠ 0"
+      ],
+      "as": [
+        "P(1/P), P ≠ 0",
+        "P - 1/P",
+        "2(P - 1/P), P ≠ 0",
+        "1/2(P + 1/P), P ≠ 0"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From sec² θ - tan² θ = 1, we get (sec θ + tan θ)(sec θ - tan θ) = 1, so sec θ - tan θ = 1/P. Adding sec θ + tan θ = P and sec θ - tan θ = 1/P yields 2 sec θ = P + 1/P, so sec θ = (1/2)(P + 1/P), matching option (d).",
+      "as": "sec θ + tan θ = P হ'লে sec θ - tan θ = 1/P হয়। দুয়োটা সমীকৰণ যোগ কৰিলে 2 sec θ = P + 1/P পোৱা যায়। গতিকে sec θ = (1/2)(P + 1/P) হ'ব, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004274",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If θ is an acute angle and tan(4θ - 50°) = cot(50° - θ), then the value of θ in degrees is?",
+      "as": "যদি θ সূক্ষ্মকোণ হয় আৰু tan(4θ - 50°) = cot(50° - θ) হয়, তেন্তে ডিগ্ৰীত θ-ৰ মান হ'ল?"
+    },
+    "options": {
+      "en": [
+        "40",
+        "50",
+        "20",
+        "30"
+      ],
+      "as": [
+        "40",
+        "50",
+        "20",
+        "30"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using cot(50° - θ) = tan[90° - (50° - θ)] = tan(40° + θ), we get tan(4θ - 50°) = tan(40° + θ). Equating the acute angles gives 4θ - 50° = 40° + θ, so 3θ = 90° and θ = 30°, matching option (d).",
+      "as": "cot(50° - θ) = tan[90° - (50° - θ)] = tan(40° + θ) লিখিব পাৰি। গতিকে 4θ - 50° = 40° + θ অৰ্থাৎ 3θ = 90°। ইয়াৰ পৰা θ = 30° পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004275",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If cot θ + tan θ = x and sec θ - cos θ = y, then (x²y)^(2/3) - (xy²)^(2/3) = ?",
+      "as": "যদি cot θ + tan θ = x আৰু sec θ - cos θ = y হয়, তেন্তে (x²y)^(2/3) - (xy²)^(2/3) = ?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "as": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Put θ = 45°: x = cot 45° + tan 45° = 1 + 1 = 2, and y = sec 45° - cos 45° = √2 - 1/√2 = 1/√2. Then (x²y)^(2/3) = (4/√2)^(2/3) = (2^(3/2))^(2/3) = 2, and (xy²)^(2/3) = (2 × 1/2)^(2/3) = 1. Subtracting gives 2 - 1 = 1, matching option (d).",
+      "as": "θ = 45° বহুৱালে x = 1 + 1 = 2 আৰু y = √2 - 1/√2 = 1/√2 পোৱা যায়। এই মান বহুৱালে (x²y)^(2/3) - (xy²)^(2/3) = (2^(3/2))^(2/3) - (1)^(2/3) = 2 - 1 = 1 হয়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004276",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x = a sec θ + b tan θ and y = a tan θ + b sec θ, then (x² - y²) = ?",
+      "as": "যদি x = a sec θ + b tan θ আৰু y = a tan θ + b sec θ হয়, তেন্তে (x² - y²) = ?"
+    },
+    "options": {
+      "en": [
+        "(a² - b²)",
+        "2a²",
+        "2b²",
+        "(a² + b²)"
+      ],
+      "as": [
+        "(a² - b²)",
+        "2a²",
+        "2b²",
+        "(a² + b²)"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Compute x² - y² = (a sec θ + b tan θ)² - (a tan θ + b sec θ)² = a²(sec² θ - tan² θ) + b²(tan² θ - sec² θ) = a²(1) + b²(-1) = a² - b² (also verified at a = 1, b = 1, θ = 0°: 1 - 1 = 0), matching option (a).",
+      "as": "x² - y² = (a sec θ + b tan θ)² - (a tan θ + b sec θ)² সৰল কৰিলে a²(sec² θ - tan² θ) - b²(sec² θ - tan² θ) = a² - b² পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004277",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 2 cos θ = x + 1/x, then what will be the value of 2 cos² θ?",
+      "as": "যদি 2 cos θ = x + 1/x হয়, তেন্তে 2 cos² θ-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "(1/2)(x² + 1/x²) + 1",
+        "(x² + 1/x²) + 1",
+        "3/x³",
+        "1"
+      ],
+      "as": [
+        "(1/2)(x² + 1/x²) + 1",
+        "(x² + 1/x²) + 1",
+        "3/x³",
+        "1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Squaring 2 cos θ = x + 1/x gives 4 cos² θ = x² + 1/x² + 2. Dividing both sides by 2 gives 2 cos² θ = (1/2)(x² + 1/x²) + 1 (also verified at x = 1, θ = 0°: 2 = 2), matching option (a).",
+      "as": "2 cos θ = x + 1/x-ৰ দুয়োফালে বৰ্গ কৰিলে 4 cos² θ = x² + 1/x² + 2 পোৱা যায়। দুয়োফালক 2-ৰে হৰণ কৰিলে 2 cos² θ = (1/2)(x² + 1/x²) + 1 হয়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004278",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x = 7 cos θ and y = 9 sin θ, then (x² / 49 + y² / 81) = ?",
+      "as": "যদি x = 7 cos θ আৰু y = 9 sin θ হয়, তেন্তে (x² / 49 + y² / 81) = ?"
+    },
+    "options": {
+      "en": [
+        "49",
+        "81",
+        "1",
+        "0"
+      ],
+      "as": [
+        "49",
+        "81",
+        "1",
+        "0"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From x = 7 cos θ, we get x / 7 = cos θ, so x² / 49 = cos² θ. From y = 9 sin θ, we get y / 9 = sin θ, so y² / 81 = sin² θ. Adding them gives cos² θ + sin² θ = 1, matching option (c).",
+      "as": "x = 7 cos θ-ৰ পৰা x/7 = cos θ আৰু y = 9 sin θ-ৰ পৰা y/9 = sin θ পোৱা যায়। গতিকে x²/49 + y²/81 = cos² θ + sin² θ = 1 হ'ব (θ = 0° বহুৱালেও 1 + 0 = 1), যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004279",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin θ = 1/√2 and cos θ = 1/√2, then the value of tan θ is?",
+      "as": "যদি sin θ = 1/√2 আৰু cos θ = 1/√2 হয়, তেন্তে tan θ-ৰ মান হ'ল?"
+    },
+    "options": {
+      "en": [
+        "1/√2",
+        "√2",
+        "2",
+        "1"
+      ],
+      "as": [
+        "1/√2",
+        "√2",
+        "2",
+        "1"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the quotient identity tan θ = sin θ / cos θ, substitute sin θ = 1/√2 and cos θ = 1/√2: tan θ = (1/√2) / (1/√2) = 1. Therefore, tan θ equals 1, matching option (d).",
+      "as": "আমি জানোঁ যে tan θ = sin θ / cos θ। ইয়াত sin θ = 1/√2 আৰু cos θ = 1/√2 বহুৱালে tan θ = (1/√2) / (1/√2) = 1 পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004280",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If cos A = 2 sin A, then the value of tan A is?",
+      "as": "যদি cos A = 2 sin A হয়, তেন্তে tan A-ৰ মান হ'ল?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "1/2",
+        "5",
+        "√5"
+      ],
+      "as": [
+        "2",
+        "1/2",
+        "5",
+        "√5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Divide both sides of cos A = 2 sin A by 2 cos A (assuming cos A ≠ 0): 1 / 2 = sin A / cos A. Since sin A / cos A = tan A, we obtain tan A = 1/2, matching option (b).",
+      "as": "দিয়া আছে cos A = 2 sin A। উভয় পক্ষক 2 cos A-ৰে হৰণ কৰিলে sin A / cos A = 1/2 অৰ্থাৎ tan A = 1/2 পোৱা যায়। গতিকে শুদ্ধ উত্তৰ বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004281",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If cos θ = 4/5 and θ is an acute angle, then the value of sin θ is?",
+      "as": "যদি cos θ = 4/5 আৰু θ সূক্ষ্মকোণ হয়, তেন্তে sin θ-ৰ মান হ'ল?"
+    },
+    "options": {
+      "en": [
+        "5/3",
+        "5/4",
+        "3/5",
+        "4/5"
+      ],
+      "as": [
+        "5/3",
+        "5/4",
+        "3/5",
+        "4/5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Given cos θ = base / hypotenuse = 4/5, the perpendicular is √(5² - 4²) = √(25 - 16) = √9 = 3. Since θ is acute, sin θ = perpendicular / hypotenuse = 3/5, matching option (c).",
+      "as": "cos θ = ভূমি / অতিভুজ = 4/5 হোৱা বাবে লম্ব = √(5² - 4²) = √9 = 3। যিহেতু θ সূক্ষ্মকোণ, গতিকে sin θ = লম্ব / অতিভুজ = 3/5 হ'ব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004282",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of sec² 50° - tan² 50°?",
+      "as": "sec² 50° - tan² 50°-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "-1",
+        "0",
+        "1",
+        "2"
+      ],
+      "as": [
+        "-1",
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "By the fundamental Pythagorean trigonometric identity sec² θ - tan² θ = 1 for any angle θ where sec θ and tan θ are defined, setting θ = 50° gives sec² 50° - tan² 50° = 1, matching option (c).",
+      "as": "মৌলিক ত্ৰিকোণমিতিক অভেদ sec² θ - tan² θ = 1 অনুসৰি যিকোনো কোণ θ-ৰ বাবে ইয়াৰ মান 1 হয়। গতিকে θ = 50° হ'লে sec² 50° - tan² 50° = 1 হ'ব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004283",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin A = 2/3, then find the value of tan A?",
+      "as": "যদি sin A = 2/3 হয়, তেন্তে tan A-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "2/√5",
+        "3/√5",
+        "√5/2",
+        "√5/3"
+      ],
+      "as": [
+        "2/√5",
+        "3/√5",
+        "√5/2",
+        "√5/3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Given sin A = perpendicular / hypotenuse = 2/3, the base is √(3² - 2²) = √(9 - 4) = √5. Therefore, tan A = perpendicular / base = 2 / √5, which matches option (a).",
+      "as": "দিয়া আছে sin A = লম্ব / অতিভুজ = 2/3। গতিকে ভূমি = √(3² - 2²) = √(9 - 4) = √5। সেয়েহে tan A = লম্ব / ভূমি = 2/√5 হ'ব, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004284",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If cos θ = 4/5, then find the value of cosec θ?",
+      "as": "যদি cos θ = 4/5 হয়, তেন্তে cosec θ-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "3/5",
+        "3/4",
+        "4/3",
+        "5/3"
+      ],
+      "as": [
+        "3/5",
+        "3/4",
+        "4/3",
+        "5/3"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Given cos θ = base / hypotenuse = 4/5, the perpendicular is √(5² - 4²) = √(25 - 16) = √9 = 3. Therefore, cosec θ = hypotenuse / perpendicular = 5/3, which matches option (d).",
+      "as": "cos θ = ভূমি / অতিভুজ = 4/5 হোৱা বাবে লম্ব = √(5² - 4²) = √9 = 3 হ'ব। গতিকে cosec θ = অতিভুজ / লম্ব = 5/3 পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004285",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If tan θ = 1, then find the value of sec θ?",
+      "as": "যদি tan θ = 1 হয়, তেন্তে sec θ-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "√2",
+        "2",
+        "1/√2"
+      ],
+      "as": [
+        "1",
+        "√2",
+        "2",
+        "1/√2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using the Pythagorean identity sec² θ = 1 + tan² θ, substitute tan θ = 1: sec² θ = 1 + 1² = 2. Taking the positive square root for the acute angle (θ = 45°) gives sec θ = √2, matching option (b).",
+      "as": "sec² θ = 1 + tan² θ সূত্ৰত tan θ = 1 বহুৱালে sec² θ = 1 + 1² = 2 পোৱা যায়। ইয়াৰ বৰ্গমূল ল'লে sec θ = √2 পোৱা যায় (অৰ্থাৎ θ = 45°), যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004286",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If cos θ = 5/13, then find the value of tan θ?",
+      "as": "যদি cos θ = 5/13 হয়, তেন্তে tan θ-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "5/12",
+        "12/13",
+        "13/5",
+        "12/5"
+      ],
+      "as": [
+        "5/12",
+        "12/13",
+        "13/5",
+        "12/5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Given cos θ = base / hypotenuse = 5/13, the perpendicular is √(13² - 5²) = √(169 - 25) = √144 = 12. Therefore, tan θ = perpendicular / base = 12/5, which matches option (d).",
+      "as": "cos θ = ভূমি / অতিভুজ = 5/13 হোৱা বাবে লম্ব = √(13² - 5²) = √144 = 12 হ'ব। গতিকে tan θ = লম্ব / ভূমি = 12/5 পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004287",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of cos² 45°?",
+      "as": "cos² 45°-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/√2",
+        "√3/2",
+        "1/√3",
+        "1/2"
+      ],
+      "as": [
+        "1/√2",
+        "√3/2",
+        "1/√3",
+        "1/2"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From the standard table of trigonometric ratios for special angles, we know that cos 45° = 1/√2. Squaring both sides gives cos² 45° = (1/√2)² = 1/2. Therefore, the value of cos² 45° is 1/2, matching option (d).",
+      "as": "বিশেষ কোণসমূহৰ ত্ৰিকোণমিতিক অনুপাতৰ মানক তালিকাৰ পৰা আমি জানোঁ যে cos 45° = 1/√2 হয়। দুয়োপক্ষত বৰ্গ কৰিলে cos² 45° = (1/√2)² = 1/2 পোৱা যায়। সেয়েহে cos² 45°-ৰ মান 1/2 হ'ব, যি শুদ্ধ উত্তৰ বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004288",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of sin 65° is equal to which of the following?",
+      "as": "sin 65°-ৰ মান তলৰ কোনটোৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "sin 25°",
+        "cos 25°",
+        "cos 45°",
+        "cosec 45°"
+      ],
+      "as": [
+        "sin 25°",
+        "cos 25°",
+        "cos 45°",
+        "cosec 45°"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using the complementary angle identity sin(90° - θ) = cos θ, we can rewrite 65° as 90° - 25°. Substituting this gives sin 65° = sin(90° - 25°) = cos 25°. Therefore, sin 65° equals cos 25°, matching option (b).",
+      "as": "পূৰক কোণৰ ত্ৰিকোণমিতিক সূত্ৰ sin(90° - θ) = cos θ ব্যৱহাৰ কৰি 65°-ক 90° - 25° হিচাপে লিখিব পাৰি। গতিকে sin 65° = sin(90° - 25°) = cos 25° হ'ব, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004289",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of 4 cos³ 30° - 3 cos 30°?",
+      "as": "4 cos³ 30° - 3 cos 30°-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "61",
+        "(4√3)/2"
+      ],
+      "as": [
+        "0",
+        "1",
+        "61",
+        "(4√3)/2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using cos 30° = √3/2: 4(√3/2)³ - 3(√3/2) = 4(3√3/8) - 3√3/2 = 3√3/2 - 3√3/2 = 0 (also by the triple-angle identity 4 cos³ θ - 3 cos θ = cos 3θ = cos 90° = 0), matching option (a).",
+      "as": "cos 30° = √3/2 বহুৱালে 4(√3/2)³ - 3(√3/2) = 3√3/2 - 3√3/2 = 0 পোৱা যায় (অথবা সূত্ৰ মতে 4 cos³ 30° - 3 cos 30° = cos 90° = 0), যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004290",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of tan 5° tan 25° tan 45° tan 65° tan 85°?",
+      "as": "tan 5° tan 25° tan 45° tan 65° tan 85°-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "1/2",
+        "1",
+        "1/√2"
+      ],
+      "as": [
+        "2",
+        "1/2",
+        "1",
+        "1/√2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since tan 65° = tan(90° - 25°) = cot 25° and tan 85° = tan(90° - 5°) = cot 5°, we have (tan 5° · cot 5°)(tan 25° · cot 25°) · tan 45° = 1 × 1 × 1 = 1, matching option (c).",
+      "as": "tan 65° = cot 25° আৰু tan 85° = cot 5°। গতিকে (tan 5° · cot 5°) × (tan 25° · cot 25°) × tan 45° = 1 × 1 × 1 = 1 পোৱা যায়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004291",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of 4(sin⁴ 30° + cos 60°) - 3(cos² 45° - sin² 90°)?",
+      "as": "4(sin⁴ 30° + cos 60°) - 3(cos² 45° - sin² 90°)-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "15/4",
+        "3/4",
+        "4/15",
+        "9/4"
+      ],
+      "as": [
+        "15/4",
+        "3/4",
+        "4/15",
+        "9/4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Substitute sin 30° = 1/2, cos 60° = 1/2, cos 45° = 1/√2, and sin 90° = 1: 4[(1/2)⁴ + 1/2] - 3[(1/√2)² - 1²] = 4[1/16 + 1/2] - 3[1/2 - 1] = 4(9/16) - 3(-1/2) = 9/4 + 3/2 = 15/4, matching option (a).",
+      "as": "sin 30° = 1/2, cos 60° = 1/2, cos 45° = 1/√2 আৰু sin 90° = 1 মানসমূহ প্ৰদত্ত ৰাশিত বহুৱালে 4[(1/2)⁴ + 1/2] - 3[(1/√2)² - 1²] = 4(1/16 + 1/2) - 3(1/2 - 1) = 4(9/16) - 3(-1/2) = 9/4 + 3/2 = 15/4 পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004292",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If tan θ + cot θ = 5, then what is the value of tan² θ + cot² θ?",
+      "as": "যদি tan θ + cot θ = 5 হয়, তেন্তে tan² θ + cot² θ-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "25",
+        "26",
+        "23",
+        "24"
+      ],
+      "as": [
+        "25",
+        "26",
+        "23",
+        "24"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Squaring both sides of tan θ + cot θ = 5 gives (tan θ + cot θ)² = 25 => tan² θ + cot² θ + 2 tan θ cot θ = 25. Since tan θ · cot θ = 1, we get tan² θ + cot² θ + 2 = 25, so tan² θ + cot² θ = 23, matching option (c).",
+      "as": "tan θ + cot θ = 5-ৰ দুয়োফালে বৰ্গ কৰিলে tan² θ + cot² θ + 2 tan θ cot θ = 25 পোৱা যায়। যিহেতু tan θ · cot θ = 1, সেয়েহে tan² θ + cot² θ = 25 - 2 = 23 হ'ব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004293",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the simplified form of the expression sin A cos A (tan A - cot A) (where 0° ≤ A ≤ 90°)?",
+      "as": "sin A cos A (tan A - cot A) ৰাশিটোৰ সৰলীকৃত ৰূপ কি? (য'ত 0° ≤ A ≤ 90°)?"
+    },
+    "options": {
+      "en": [
+        "1 - 2 sin² A",
+        "2 sin² A - 1",
+        "1",
+        "1 - cos² A"
+      ],
+      "as": [
+        "1 - 2 sin² A",
+        "2 sin² A - 1",
+        "1",
+        "1 - cos² A"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rewrite tan A - cot A as sin A / cos A - cos A / sin A = (sin² A - cos² A) / (sin A cos A). Multiplying by sin A cos A cancels the denominator, leaving sin² A - cos² A = sin² A - (1 - sin² A) = 2 sin² A - 1, matching option (b).",
+      "as": "tan A - cot A = (sin² A - cos² A)/(sin A cos A) বহুৱালে ৰাশিটো হয় sin² A - cos² A = sin² A - (1 - sin² A) = 2 sin² A - 1। গতিকে শুদ্ধ উত্তৰ বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004294",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If θ is an acute angle and tan² θ + 1 / tan² θ = 2, then what is the value of θ?",
+      "as": "যদি θ সূক্ষ্মকোণ হয় আৰু tan² θ + 1 / tan² θ = 2 হয়, তেন্তে θ-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "60°",
+        "15°",
+        "45°",
+        "30°"
+      ],
+      "as": [
+        "60°",
+        "15°",
+        "45°",
+        "30°"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rewrite the equation as tan² θ + cot² θ - 2 = 0, which factors into (tan θ - cot θ)² = 0. Thus tan θ = cot θ, which for an acute angle gives tan θ = 1 and θ = 45°, matching option (c).",
+      "as": "tan² θ + cot² θ - 2 = 0-ক (tan θ - cot θ)² = 0 হিচাপে লিখিব পাৰি। ইয়াৰ পৰা tan θ = cot θ পোৱা যায়, অৰ্থাৎ θ = 45° হ'ব। গতিকে শুদ্ধ উত্তৰ বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004295",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If cos α / sin β = n and cos α / cos β = m, then what is the value of cos² β?",
+      "as": "যদি cos α / sin β = n আৰু cos α / cos β = m হয়, তেন্তে cos² β-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "n² / (m² + n²)",
+        "m² / (m² + n²)",
+        "1 / (m² + n²)"
+      ],
+      "as": [
+        "0",
+        "n² / (m² + n²)",
+        "m² / (m² + n²)",
+        "1 / (m² + n²)"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "From the given equations, cos² α = n² sin² β and cos² α = m² cos² β. Equating both expressions for cos² α gives n² sin² β = m² cos² β => n²(1 - cos² β) = m² cos² β => n² = cos² β(m² + n²). Therefore, cos² β = n² / (m² + n²), matching option (b).",
+      "as": "প্ৰশ্নমতে cos² α = n² sin² β = m² cos² β। গতিকে n²(1 - cos² β) = m² cos² β, অৰ্থাৎ n² = cos² β(m² + n²) বা cos² β = n² / (m² + n²), যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004296",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the maximum value of sin⁴ θ + cos⁴ θ?",
+      "as": "sin⁴ θ + cos⁴ θ-ৰ সৰ্বাধিক মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "1/3"
+      ],
+      "as": [
+        "1",
+        "2",
+        "3",
+        "1/3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rewrite sin⁴ θ + cos⁴ θ = (sin² θ + cos² θ)² - 2 sin² θ cos² θ = 1 - (1/2) sin² 2θ. Since sin² 2θ ≥ 0, the expression reaches its maximum value when sin² 2θ = 0 (e.g., at θ = 0°), giving 1 - 0 = 1, matching option (a).",
+      "as": "sin⁴ θ + cos⁴ θ = 1 - 2 sin² θ cos² θ। যিহেতু sin² θ cos² θ-ৰ সৰ্বনিম্ন মান 0 (যেতিয়া θ = 0°), গতিকে sin⁴ 0° + cos⁴ 0° = 0 + 1 = 1 সৰ্বাধিক মান হ'ব, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004297",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin θ + sin² θ = 1, then cos² θ + cos⁴ θ is equivalent to?",
+      "as": "যদি sin θ + sin² θ = 1 হয়, তেন্তে cos² θ + cos⁴ θ কিমানৰ সমতুল্য?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "sin θ / cos² θ",
+        "cos² θ / sin θ",
+        "None of these"
+      ],
+      "as": [
+        "1",
+        "sin θ / cos² θ",
+        "cos² θ / sin θ",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From sin θ + sin² θ = 1, we get sin θ = 1 - sin² θ = cos² θ. Squaring both sides gives sin² θ = cos⁴ θ. Adding them yields cos² θ + cos⁴ θ = sin θ + sin² θ = 1, matching option (a).",
+      "as": "sin θ + sin² θ = 1-ৰ পৰা sin θ = 1 - sin² θ = cos² θ পোৱা যায়। দুয়োফালে বৰ্গ কৰিলে sin² θ = cos⁴ θ। গতিকে cos² θ + cos⁴ θ = sin θ + sin² θ = 1, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004298",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the numerical value of (cos² 45° / sin² 60°) + (cos² 60° / sin² 45°) - (tan² 30° / cot² 45°) - (sin² 30° / cot² 30°)?",
+      "as": "(cos² 45° / sin² 60°) + (cos² 60° / sin² 45°) - (tan² 30° / cot² 45°) - (sin² 30° / cot² 30°)-ৰ সাংখ্যিক মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "3/4",
+        "1/4",
+        "1/2",
+        "0"
+      ],
+      "as": [
+        "3/4",
+        "1/4",
+        "1/2",
+        "0"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Substitute the exact values: (1/2 ÷ 3/4) + (1/4 ÷ 1/2) - (1/3 ÷ 1) - (1/4 ÷ 3) = (2/3) + (1/2) - (1/3) - (1/12). Taking 12 as the common denominator gives (8 + 6 - 4 - 1) / 12 = 9 / 12 = 3/4, matching option (a).",
+      "as": "প্ৰামাণিক মানবোৰ বহুৱালে: (1/2 ÷ 3/4) + (1/4 ÷ 1/2) - (1/3 ÷ 1) - (1/4 ÷ 3) = 2/3 + 1/2 - 1/3 - 1/12 = (8 + 6 - 4 - 1)/12 = 9/12 = 3/4, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004299",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x cos θ - sin θ = 1, then what is x² - (1 + x²) sin θ equivalent to?",
+      "as": "যদি x cos θ - sin θ = 1 হয়, তেন্তে x² - (1 + x²) sin θ কিমানৰ সমতুল্য?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "-1",
+        "0",
+        "2"
+      ],
+      "as": [
+        "1",
+        "-1",
+        "0",
+        "2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From x cos θ − sin θ = 1 we get x = (1 + sin θ)/cos θ, so x² = (1 + sin θ)²/cos² θ = (1 + sin θ)/(1 − sin θ). Then 1 + x² = 2/(1 − sin θ). Hence x² − (1 + x²) sin θ = (1 + sin θ)/(1 − sin θ) − 2 sin θ/(1 − sin θ) = (1 − sin θ)/(1 − sin θ) = 1, which is option (a).",
+      "as": "x cos θ − sin θ = 1 ৰ পৰা x = (1 + sin θ)/cos θ, গতিকে x² = (1 + sin θ)²/cos² θ = (1 + sin θ)/(1 − sin θ)। তেতিয়া 1 + x² = 2/(1 − sin θ)। সেয়েহে x² − (1 + x²) sin θ = (1 + sin θ)/(1 − sin θ) − 2 sin θ/(1 − sin θ) = (1 − sin θ)/(1 − sin θ) = 1, অৰ্থাৎ বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004300",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sec x + cos x = 2, then what will be the value of sec¹⁶ x + cos¹⁶ x?",
+      "as": "যদি sec x + cos x = 2 হয়, তেন্তে sec¹⁶ x + cos¹⁶ x-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "√3",
+        "2"
+      ],
+      "as": [
+        "0",
+        "1",
+        "√3",
+        "2"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since sec x = 1 / cos x, the equation sec x + cos x = 2 holds only when cos x = 1 (i.e., x = 0°), giving sec x = 1 as well. Therefore, sec¹⁶ x + cos¹⁶ x = 1¹⁶ + 1¹⁶ = 1 + 1 = 2, matching option (d).",
+      "as": "sec x + cos x = 2 সমীকৰণটো কেৱল x = 0° হ'লেহে সিদ্ধ হয়, য'ত sec 0° = 1 আৰু cos 0° = 1। গতিকে sec¹⁶ 0° + cos¹⁶ 0° = 1¹⁶ + 1¹⁶ = 1 + 1 = 2 হ'ব, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004301",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin⁴ θ + cos⁴ θ = 2 sin² θ cos² θ and θ is an acute angle, then what will be the value of tan θ?",
+      "as": "যদি sin⁴ θ + cos⁴ θ = 2 sin² θ cos² θ আৰু θ সূক্ষ্মকোণ হয়, তেন্তে tan θ-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "√2",
+        "2"
+      ],
+      "as": [
+        "0",
+        "1",
+        "√2",
+        "2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rearranging gives sin⁴ θ + cos⁴ θ - 2 sin² θ cos² θ = 0, which factors as (sin² θ - cos² θ)² = 0. Thus sin² θ = cos² θ, so tan² θ = 1. Since θ is acute, tan θ = 1 (at θ = 45°), matching option (b).",
+      "as": "প্ৰদত্ত সমীকৰণটোক (sin² θ - cos² θ)² = 0 হিচাপে লিখিব পাৰি। ইয়াৰ পৰা sin² θ = cos² θ অৰ্থাৎ θ = 45° পোৱা যায়। গতিকে tan θ = tan 45° = 1 হ'ব, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004302",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If A is an acute angle and cot A + cosec A = 3, then what will be the value of sin A?",
+      "as": "যদি A সূক্ষ্মকোণ হয় আৰু cot A + cosec A = 3 হয়, তেন্তে sin A-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "3/5",
+        "4/5",
+        "1"
+      ],
+      "as": [
+        "0",
+        "3/5",
+        "4/5",
+        "1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "From cosec² A - cot² A = 1, we get cosec A - cot A = 1 / (cosec A + cot A) = 1/3. Adding cosec A + cot A = 3 and cosec A - cot A = 1/3 gives 2 cosec A = 10/3, so cosec A = 5/3 and sin A = 3/5, matching option (b).",
+      "as": "cosec A + cot A = 3 হ'লে cosec A - cot A = 1/3 হয়। দুয়োটা যোগ কৰিলে 2 cosec A = 3 + 1/3 = 10/3, গতিকে cosec A = 5/3। সেয়েহে sin A = 3/5 হ'ব, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004303",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of cos θ / (1 + sin θ) + (1 + sin θ) / cos θ?",
+      "as": "cos θ / (1 + sin θ) + (1 + sin θ) / cos θ ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "sec θ",
+        "2 sec θ",
+        "1 / (2 sec θ)",
+        "2 / sec θ"
+      ],
+      "as": [
+        "sec θ",
+        "2 sec θ",
+        "1 / (2 sec θ)",
+        "2 / sec θ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Take the common denominator (1 + sin θ) cos θ. The numerator becomes cos² θ + (1 + sin θ)² = cos² θ + 1 + 2 sin θ + sin² θ = 2 + 2 sin θ = 2(1 + sin θ). Dividing by (1 + sin θ) cos θ leaves 2/cos θ = 2 sec θ, which is option (b).",
+      "as": "(1 + sin θ) cos θক সাধাৰণ হৰ ধৰিলে লৱ হয় cos² θ + (1 + sin θ)² = cos² θ + 1 + 2 sin θ + sin² θ = 2 + 2 sin θ = 2(1 + sin θ)। ইয়াক (1 + sin θ) cos θ ৰে হৰণ কৰিলে 2/cos θ = 2 sec θ পোৱা যায়, অৰ্থাৎ বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004304",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "(2 + tan² θ - sec² θ) / (3 - cos² θ - sin² θ) = ?",
+      "as": "(2 + tan² θ - sec² θ) / (3 - cos² θ - sin² θ) = ?"
+    },
+    "options": {
+      "en": [
+        "1/4",
+        "1/2",
+        "1/3",
+        "1/6"
+      ],
+      "as": [
+        "1/4",
+        "1/2",
+        "1/3",
+        "1/6"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using tan² θ - sec² θ = -1, the numerator becomes 2 - 1 = 1. Using cos² θ + sin² θ = 1, the denominator becomes 3 - 1 = 2. Dividing numerator by denominator gives 1/2, matching option (b).",
+      "as": "যিহেতু tan² θ - sec² θ = -1 আৰু cos² θ + sin² θ = 1 হয়, গতিকে লৱ = 2 - 1 = 1 আৰু হৰ = 3 - 1 = 2। সেয়েহে মান হ'ব 1/2, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004305",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x tan 45° cos 60° = sin 60° cot 60°, then x = ?",
+      "as": "যদি x tan 45° cos 60° = sin 60° cot 60° হয়, তেন্তে x = ?"
+    },
+    "options": {
+      "en": [
+        "1/√2",
+        "1/2",
+        "√3/2",
+        "1"
+      ],
+      "as": [
+        "1/√2",
+        "1/2",
+        "√3/2",
+        "1"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Substitute standard values: tan 45° = 1, cos 60° = 1/2, sin 60° = √3/2, and cot 60° = 1/√3. Thus x × 1 × (1/2) = (√3/2) × (1/√3) => x/2 = 1/2 => x = 1, matching option (d).",
+      "as": "tan 45° = 1, cos 60° = 1/2, sin 60° = √3/2 আৰু cot 60° = 1/√3 বহুৱালে পোৱা যায় x × 1 × (1/2) = (√3/2) × (1/√3) অৰ্থাৎ x/2 = 1/2 বা x = 1, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004306",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (tan θ + cot θ) = 6, then (tan² θ + cot² θ) = ?",
+      "as": "যদি (tan θ + cot θ) = 6 হয়, তেন্তে (tan² θ + cot² θ) = ?"
+    },
+    "options": {
+      "en": [
+        "38",
+        "36",
+        "34",
+        "32"
+      ],
+      "as": [
+        "38",
+        "36",
+        "34",
+        "32"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Squaring both sides of tan θ + cot θ = 6 gives tan² θ + cot² θ + 2 tan θ cot θ = 36. Since tan θ · cot θ = 1, we have tan² θ + cot² θ + 2 = 36, so tan² θ + cot² θ = 36 - 2 = 34, matching option (c).",
+      "as": "(tan θ + cot θ)² = 6² কৰিলে tan² θ + cot² θ + 2 tan θ cot θ = 36 পোৱা যায়। যিহেতু tan θ · cot θ = 1, সেয়েহে tan² θ + cot² θ = 36 - 2 = 34 হ'ব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004307",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "cos² 30° - cosec² 30° + cot² 45° + sin² 60° + sec² 60° = ?",
+      "as": "cos² 30° - cosec² 30° + cot² 45° + sin² 60° + sec² 60° = ?"
+    },
+    "options": {
+      "en": [
+        "1/2",
+        "3/2",
+        "5/2",
+        "7/2"
+      ],
+      "as": [
+        "1/2",
+        "3/2",
+        "5/2",
+        "7/2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Substitute exact values: cos 30° = √3/2, cosec 30° = 2, cot 45° = 1, sin 60° = √3/2, and sec 60° = 2. Evaluating gives (3/4) - 4 + 1 + (3/4) + 4 = (3/4 + 3/4) + 1 = 3/2 + 1 = 5/2, matching option (c).",
+      "as": "মানসমূহ বহুৱালে (√3/2)² - 2² + 1² + (√3/2)² + 2² = 3/4 - 4 + 1 + 3/4 + 4 = 1 + 3/4 + 3/4 = 5/2 পোৱা যায়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004308",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If sin θ = 4/5, then what will be the value of (4 tan θ - 5 cos θ) / (sec θ + 4 cot θ)?",
+      "as": "যদি sin θ = 4/5 হয়, তেন্তে (4 tan θ - 5 cos θ) / (sec θ + 4 cot θ)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "1/2",
+        "7/3",
+        "10"
+      ],
+      "as": [
+        "4",
+        "1/2",
+        "7/3",
+        "10"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Given sin θ = 4/5, base = √(5² - 4²) = 3, so tan θ = 4/3, cos θ = 3/5, sec θ = 5/3, and cot θ = 3/4. Substituting gives [4(4/3) - 5(3/5)] / [5/3 + 4(3/4)] = (16/3 - 3) / (5/3 + 3) = (7/3) / (14/3) = 1/2, matching option (b).",
+      "as": "sin θ = 4/5 হোৱা বাবে ভূমি = 3, গতিকে tan θ = 4/3, cos θ = 3/5, sec θ = 5/3 আৰু cot θ = 3/4। মানসমূহ বহুৱালে (16/3 - 3) / (5/3 + 3) = (7/3) / (14/3) = 1/2 পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004309",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of (cos θ / sin θ) × cot θ × tan² θ?",
+      "as": "(cos θ / sin θ) × cot θ × tan² θ-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ],
+      "as": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since cos θ / sin θ = cot θ, the expression becomes cot θ × cot θ × tan² θ = cot² θ × tan² θ = (cot θ · tan θ)² = 1² = 1, which matches option (d).",
+      "as": "যিহেতু cos θ / sin θ = cot θ হয়, সেয়েহে ৰাশিটো হ'ব cot θ × cot θ × tan² θ = cot² θ × tan² θ = (cot θ · tan θ)² = 1² = 1, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004310",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of cosec θ · sin θ?",
+      "as": "cosec θ · sin θ-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "cosec² θ",
+        "sin² θ",
+        "1",
+        "tan θ"
+      ],
+      "as": [
+        "cosec² θ",
+        "sin² θ",
+        "1",
+        "tan θ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since cosec θ is the reciprocal of sin θ (i.e., cosec θ = 1 / sin θ), multiplying cosec θ by sin θ gives (1 / sin θ) × sin θ = 1, which matches option (c).",
+      "as": "যিহেতু cosec θ = 1 / sin θ হয়, সেয়েহে cosec θ · sin θ = (1 / sin θ) × sin θ = 1 হ'ব। গতিকে এই ৰাশিটোৰ মান সদায় 1, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004311",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If tan(90° - θ) = √3, then what will be the value of θ?",
+      "as": "যদি tan(90° - θ) = √3 হয়, তেন্তে θ-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "90°",
+        "60°",
+        "45°",
+        "30°"
+      ],
+      "as": [
+        "90°",
+        "60°",
+        "45°",
+        "30°"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since tan 60° = √3, we can rewrite the right-hand side of tan(90° - θ) = √3 as tan(90° - θ) = tan 60°. Equating the acute angles gives 90° - θ = 60°, which yields θ = 90° - 60° = 30°, matching option (d).",
+      "as": "যিহেতু tan 60° = √3 হয়, গতিকে tan(90° - θ) = tan 60° লিখিব পাৰি, অৰ্থাৎ 90° - θ = 60°। সেয়েহে ইয়াৰ পৰা θ = 90° - 60° = 30° পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004312",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of sec 60° / (2 - cot 45°)?",
+      "as": "sec 60° / (2 - cot 45°)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/2",
+        "2",
+        "5/8",
+        "5/4"
+      ],
+      "as": [
+        "1/2",
+        "2",
+        "5/8",
+        "5/4"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Substitute the standard trigonometric values into the expression: sec 60° = 2 and cot 45° = 1. Replacing these values in the fraction sec 60° / (2 - cot 45°) gives 2 / (2 - 1) = 2 / 1 = 2, matching option (b).",
+      "as": "প্ৰামাণিক মান মতে sec 60° = 2 আৰু cot 45° = 1। গতিকে sec 60° / (2 - cot 45°) = 2 / (2 - 1) = 2/1 = 2 পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004313",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the simplest value of √(1 - sin² 35°) / cos 35°?",
+      "as": "√(1 - sin² 35°) / cos 35°-ৰ সৰলতম মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "2",
+        "√3",
+        "√2"
+      ],
+      "as": [
+        "1",
+        "2",
+        "√3",
+        "√2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using the identity 1 - sin² θ = cos² θ, we have 1 - sin² 35° = cos² 35°. Taking the square root gives √(cos² 35°) = cos 35° (since cos 35° > 0). Dividing cos 35° by cos 35° gives 1, matching option (a).",
+      "as": "আমি জানোঁ যে 1 - sin² θ = cos² θ। গতিকে √(1 - sin² 35°) = √(cos² 35°) = cos 35° হ'ব। সেয়েহে cos 35° / cos 35° = 1 পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004314",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of sin² 51° + sin² 39°?",
+      "as": "sin² 51° + sin² 39°-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ],
+      "as": [
+        "0",
+        "2",
+        "3",
+        "1"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 39° = 90° - 51°, we can write sin 39° = sin(90° - 51°) = cos 51°. Substituting this into the expression gives sin² 51° + cos² 51° = 1 (using sin² θ + cos² θ = 1), matching option (d).",
+      "as": "যিহেতু পূৰক কোণৰ সূত্ৰ মতে sin(90° - θ) = cos θ হয়, সেয়েহে sin 39° = sin(90° - 51°) = cos 51° হ'ব। গতিকে sin² 51° + cos² 51° = 1 হ'ব, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004315",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of 6 tan 20° tan 70° - 3 sec² 45°?",
+      "as": "6 tan 20° tan 70° - 3 sec² 45°-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "as": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since tan 70° = tan(90° - 20°) = cot 20°, we have tan 20° · tan 70° = tan 20° · cot 20° = 1. Also, sec 45° = √2, so sec² 45° = 2. Evaluating gives 6(1) - 3(2) = 6 - 6 = 0, matching option (a).",
+      "as": "tan 70° = cot 20° হোৱা বাবে tan 20° · cot 20° = 1 হয়, আৰু sec 45° = √2 হোৱা বাবে sec² 45° = 2। গতিকে 6(1) - 3(2) = 6 - 6 = 0 পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004316",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the value of sin 30° · cos² 30° + tan 45° · cos² 60°?",
+      "as": "sin 30° · cos² 30° + tan 45° · cos² 60°-ৰ মান নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "3/4",
+        "4/5",
+        "5/6",
+        "5/8"
+      ],
+      "as": [
+        "3/4",
+        "4/5",
+        "5/6",
+        "5/8"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Substitute standard values: sin 30° = 1/2, cos 30° = √3/2, tan 45° = 1, and cos 60° = 1/2. Evaluating gives (1/2) × (√3/2)² + 1 × (1/2)² = (1/2 × 3/4) + 1/4 = 3/8 + 2/8 = 5/8, matching option (d).",
+      "as": "প্ৰামাণিক মান মতে sin 30° = 1/2, cos 30° = √3/2, tan 45° = 1 আৰু cos 60° = 1/2। এই মানসমূহ বহুৱালে (1/2)(√3/2)² + 1(1/2)² = 3/8 + 1/4 = 5/8 পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004317",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the value of tan(π/3) × tan(π/6)?",
+      "as": "tan(π/3) × tan(π/6)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0",
+        "√3",
+        "1",
+        "1/√3"
+      ],
+      "as": [
+        "0",
+        "√3",
+        "1",
+        "1/√3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since π radians = 180°, we have π/3 = 180°/3 = 60° and π/6 = 180°/6 = 30°. Substituting tan 60° = √3 and tan 30° = 1/√3 gives tan 60° × tan 30° = √3 × (1/√3) = 1, matching option (c).",
+      "as": "যিহেতু π ৰেডিয়ান = 180° হয়, গতিকে π/3 = 180°/3 = 60° আৰু π/6 = 180°/6 = 30° হ'ব। সেয়েহে tan 60° × tan 30° = √3 × (1/√3) = 1 পোৱা যায়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004318",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Trigonometric relations",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The value of sec θ / √(sec² θ - 1) will be equal to?",
+      "as": "sec θ / √(sec² θ - 1)-ৰ মান কাৰ সমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "sin θ",
+        "cosec θ",
+        "tan θ",
+        "cot θ"
+      ],
+      "as": [
+        "sin θ",
+        "cosec θ",
+        "tan θ",
+        "cot θ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using sec² θ - 1 = tan² θ, the expression becomes sec θ / √(tan² θ) = sec θ / tan θ. Rewriting in terms of sin θ and cos θ gives (1 / cos θ) / (sin θ / cos θ) = 1 / sin θ = cosec θ, matching option (b).",
+      "as": "sec² θ - 1 = tan² θ বহুৱালে sec θ / tan θ পোৱা যায়। ইয়াক সৰল কৰিলে (1 / cos θ) / (sin θ / cos θ) = 1 / sin θ = cosec θ হয়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Trigonometric relations (trigonometric_relations_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

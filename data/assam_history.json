@@ -86023,6 +86023,2248 @@
     "verified": true
   },
   {
+    "id": "MATH-002174",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In one alloy, zinc and copper are in the ratio 1 : 2. In a second alloy, these elements are in the ratio 2 : 3. If these two alloys are mixed to form a new alloy in which the two elements are in the ratio 5 : 8, in what ratio should the two alloys be mixed in the new alloy?",
+      "as": "এটা সংকৰ ধাতুত দস্তা আৰু তাম 1 : 2 অনুপাতত আছে। দ্বিতীয় সংকৰ ধাতু এটাত এই মৌলবোৰ 2 : 3 অনুপাতত আছে। যদি এই দুয়োটা সংকৰ ধাতু মিহলাই এটা নতুন সংকৰ ধাতু তৈয়াৰ কৰা হয় য'ত দুয়োটা মৌল 5 : 8 অনুপাতত থাকে, তেন্তে নতুন সংকৰ ধাতুটোত দুয়োটা সংকৰ ধাতু কি অনুপাতত মিহলোৱা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3:10",
+        "3:7",
+        "10:3",
+        "7:3"
+      ],
+      "as": [
+        "3:10",
+        "3:7",
+        "10:3",
+        "7:3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The fraction of zinc in the first alloy is 1/3, in the second alloy is 2/5, and in the desired mixture is 5/13. By the rule of alligation, the mixing ratio is (2/5 − 5/13) : (5/13 − 1/3) = (1/65) : (2/39). Multiplying both terms by 195 gives 3 : 10.",
+      "as": "প্ৰথম সংকৰ ধাতুত দস্তাৰ অংশ 1/3, দ্বিতীয়টোত 2/5 আৰু নতুন মিশ্ৰণত 5/13। মিশ্ৰণৰ নিয়ম অনুসৰি অনুপাত হ'ব (2/5 − 5/13) : (5/13 − 1/3) = (1/65) : (2/39)। দুয়োটা পদক 195-এৰে পূৰণ কৰিলে অনুপাত 3 : 10 পোৱা যায়।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002175",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In what ratio should two sugar solutions of 15% and 40% concentration be mixed so as to obtain a solution with 30% concentration?",
+      "as": "15% আৰু 40% গাঢ়তাৰ দুটা চেনিৰ দ্ৰৱ কি অনুপাতত মিহলালে 30% গাঢ়তাৰ দ্ৰৱ পোৱা যাব?"
+    },
+    "options": {
+      "en": [
+        "2:3",
+        "3:2",
+        "8:9",
+        "9:8"
+      ],
+      "as": [
+        "2:3",
+        "3:2",
+        "8:9",
+        "9:8"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Using the rule of alligation with concentrations 15% and 40% to get a mean concentration of 30%, the required ratio is (40 − 30) : (30 − 15) = 10 : 15. Dividing both terms by 5 gives the simplified ratio 2 : 3.",
+      "as": "15% আৰু 40% গাঢ়তাৰ দ্ৰৱ মিহলাই 30% গাঢ়তাৰ দ্ৰৱ পাবলৈ মিশ্ৰণৰ নিয়ম ব্যৱহাৰ কৰিলে অনুপাত হ'ব (40 − 30) : (30 − 15) = 10 : 15। দুয়োটা পদক 5-এৰে হৰণ কৰিলে 2 : 3 অনুপাত পোৱা যায়।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002176",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In four vessels, mixtures of milk and water are in the ratios 5:3, 2:1, 3:2, and 7:4 respectively. In which vessel is the quantity of milk relative to water the least?",
+      "as": "চাৰিটা পাত্ৰত গাখীৰ আৰু পানীৰ মিশ্ৰণ ক্ৰমে 5:3, 2:1, 3:2 আৰু 7:4 অনুপাতত আছে। কোনটো পাত্ৰত পানীৰ তুলনাত গাখীৰৰ পৰিমাণ আটাইতকৈ কম?"
+    },
+    "options": {
+      "en": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth"
+      ],
+      "as": [
+        "প্ৰথম",
+        "দ্বিতীয়",
+        "তৃতীয়",
+        "চতুৰ্থ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Calculating the ratio of milk to water in each vessel: First = 5/3 ≈ 1.67, Second = 2/1 = 2.00, Third = 3/2 = 1.50, and Fourth = 7/4 = 1.75. Comparing these values, 1.50 is the smallest, so the third vessel has the least milk relative to water.",
+      "as": "প্ৰতিটো পাত্ৰত পানীৰ তুলনাত গাখীৰৰ পৰিমাণ হ'ল: প্ৰথম = 5/3 ≈ 1.67, দ্বিতীয় = 2/1 = 2.00, তৃতীয় = 3/2 = 1.50 আৰু চতুৰ্থ = 7/4 = 1.75। ইয়াৰ ভিতৰত 1.50 আটাইতকৈ কম হোৱাত তৃতীয় পাত্ৰত গাখীৰ আটাইতকৈ কম।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002177",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In two types of alloys, gold and silver are in the ratios 7:22 and 21:37. In what ratio should these alloys be mixed so that in the new alloy gold and silver are present in the ratio 25:62?",
+      "as": "দুবিধ সংকৰ ধাতুত সোণ আৰু ৰূপ 7:22 আৰু 21:37 অনুপাতত আছে। এই সংকৰ ধাতু দুটা কি অনুপাতত মিহলালে নতুন সংকৰ ধাতুত সোণ আৰু ৰূপ 25:62 অনুপাতত থাকিব?"
+    },
+    "options": {
+      "en": [
+        "13:8",
+        "8:13",
+        "13:12",
+        "6:9"
+      ],
+      "as": [
+        "13:8",
+        "8:13",
+        "13:12",
+        "6:9"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The proportion of gold in the first alloy is 7/29, in the second alloy is 21/58, and in the final mixture is 25/87. By alligation, the mixing ratio is (21/58 − 25/87) : (25/87 − 7/29) = (13/174) : (4/87) = 13/174 : 8/174 = 13 : 8.",
+      "as": "প্ৰথম সংকৰ ধাতুত সোণৰ অংশ = 7/29, দ্বিতীয়টোত = 21/58 আৰু নতুন সংকৰ ধাতুটোত = 25/87। মিশ্ৰণৰ নিয়ম অনুসৰি দুয়োটা মিহলোৱাৰ অনুপাত হ'ব (21/58 − 25/87) : (25/87 − 7/29) = (13/174) : (4/87) = 13/174 : 8/174 = 13 : 8।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002178",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In one glass, milk and water are mixed in the ratio 3:5, and in another glass they are mixed in the ratio 6:1. In what ratio should the mixtures of both glasses be mixed together so that the new mixture has milk and water in the ratio 1:1?",
+      "as": "এটা গিলাচত গাখীৰ আৰু পানী 3:5 অনুপাতত মিহলোৱা হৈছে, আৰু আন এটা গিলাচত এইবোৰ 6:1 অনুপাতত মিহলোৱা হৈছে। দুয়োটা গিলাচৰ মিশ্ৰণ কি অনুপাতত মিহলালে নতুন মিশ্ৰণত গাখীৰ আৰু পানী 1:1 অনুপাতত থাকিব?"
+    },
+    "options": {
+      "en": [
+        "20:7",
+        "8:3",
+        "27:4",
+        "25:9"
+      ],
+      "as": [
+        "20:7",
+        "8:3",
+        "27:4",
+        "25:9"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The fraction of milk in the first glass is 3/8, in the second glass is 6/7, and in the required mixture is 1/2. Using alligation, the ratio is (6/7 − 1/2) : (1/2 − 3/8) = (5/14) : (1/8). Multiplying both sides by 56 gives 20 : 7.",
+      "as": "প্ৰথম গিলাচত গাখীৰৰ অংশ 3/8, দ্বিতীয় গিলাচত 6/7 আৰু নতুন মিশ্ৰণত 1/2। মিশ্ৰণৰ নিয়ম মতে অনুপাত = (6/7 − 1/2) : (1/2 − 3/8) = (5/14) : (1/8)। দুয়োটা পদক 56-এৰে পূৰণ কৰিলে অনুপাত 20 : 7 পোৱা যায়।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002179",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two vessels of equal capacity are filled with mixtures of water and milk in the ratios 3:4 and 5:3 respectively. If their mixtures are poured into a third vessel, what will be the ratio of water and milk in the third vessel?",
+      "as": "সমান ধাৰণক্ষমতাৰ দুটা পাত্ৰ পানী আৰু গাখীৰৰ মিশ্ৰণেৰে ক্ৰমে 3:4 আৰু 5:3 অনুপাতত ভৰ্তি আছে। যদি সেই মিশ্ৰণবোৰ তৃতীয় এটা পাত্ৰত ঢালি দিয়া হয়, তেন্তে তৃতীয় পাত্ৰত পানী আৰু গাখীৰৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "15:12",
+        "53:59",
+        "20:9",
+        "59:53"
+      ],
+      "as": [
+        "15:12",
+        "53:59",
+        "20:9",
+        "59:53"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In the first vessel, water = 3/7 and milk = 4/7. In the second vessel, water = 5/8 and milk = 3/8. Since both vessels have equal capacity, the combined ratio of water to milk is (3/7 + 5/8) : (4/7 + 3/8) = (59/56) : (53/56) = 59 : 53.",
+      "as": "প্ৰথম পাত্ৰত পানী = 3/7 আৰু গাখীৰ = 4/7। দ্বিতীয় পাত্ৰত পানী = 5/8 আৰু গাখীৰ = 3/8। সমান ধাৰণক্ষমতা হোৱাত তৃতীয় পাত্ৰত পানী আৰু গাখীৰৰ অনুপাত হ'ব (3/7 + 5/8) : (4/7 + 3/8) = (59/56) : (53/56) = 59 : 53।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002180",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the ratio in which sugar costing ₹20 per kg should be mixed with sugar costing ₹15 per kg so that selling the mixture at ₹16 per kg results in neither loss nor profit?",
+      "as": "প্ৰতি কেজি ₹20 দামৰ চেনিক প্ৰতি কেজি ₹15 দামৰ চেনিৰ সৈতে কি অনুপাতত মিহলালে মিশ্ৰণটো প্ৰতি কেজি ₹16 দৰত বিক্ৰী কৰিলে লাভ বা লোকচান নহয়?"
+    },
+    "options": {
+      "en": [
+        "2:1",
+        "1:2",
+        "4:1",
+        "1:4"
+      ],
+      "as": [
+        "2:1",
+        "1:2",
+        "4:1",
+        "1:4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since selling at ₹16 per kg gives no profit and no loss, the cost price of the mixture is ₹16 per kg. By the rule of alligation between ₹20 and ₹15 with mean ₹16, the required ratio is (16 − 15) : (20 − 16) = 1 : 4.",
+      "as": "প্ৰতি কেজি ₹16 দৰত বিক্ৰী কৰিলে কোনো লাভ বা লোকচান নহয় অৰ্থাৎ মিশ্ৰণটোৰ ক্ৰয়মূল্য ₹16। ₹20 আৰু ₹15-ৰ মাজত মিশ্ৰণৰ নিয়ম ব্যৱহাৰ কৰিলে অনুপাত হ'ব (16 − 15) : (20 − 16) = 1 : 4।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002181",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In what ratio should a mixture with 30% alcohol concentration be mixed with a mixture with 50% alcohol concentration so that a mixture with 45% alcohol concentration is obtained?",
+      "as": "30% এলকহলৰ গাঢ়তা থকা মিশ্ৰণক 50% এলকহলৰ গাঢ়তা থকা মিশ্ৰণৰ সৈতে কি অনুপাতত মিহলালে 45% এলকহলৰ গাঢ়তা থকা মিশ্ৰণ পোৱা যাব?"
+    },
+    "options": {
+      "en": [
+        "1:2",
+        "1:3",
+        "2:1",
+        "3:1"
+      ],
+      "as": [
+        "1:2",
+        "1:3",
+        "2:1",
+        "3:1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Applying the rule of alligation to 30% and 50% alcohol concentrations to obtain a 45% alcohol mixture, the mixing ratio is (50 − 45) : (45 − 30) = 5 : 15. Simplifying by dividing by 5 gives 1 : 3.",
+      "as": "30% আৰু 50% এলকহলৰ মিশ্ৰণ মিহলাই 45% গাঢ়তাৰ মিশ্ৰণ পাবলৈ মিশ্ৰণৰ নিয়ম ব্যৱহাৰ কৰিলে অনুপাত হ'ব (50 − 45) : (45 − 30) = 5 : 15। 5-এৰে হৰণ কৰিলে অনুপাত 1 : 3 পোৱা যায়।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002182",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a 200 gram alloy, zinc and copper are in the ratio 5:3. How many grams of copper should be added to it so that the ratio becomes 3:5?",
+      "as": "200 গ্ৰামৰ এটা সংকৰ ধাতুত দস্তা আৰু তাম 5:3 অনুপাতত আছে। ইয়াত কিমান গ্ৰাম তাম মিহলালে এই অনুপাত 3:5 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "133 1/3",
+        "1/200",
+        "72",
+        "66"
+      ],
+      "as": [
+        "133 1/3",
+        "1/200",
+        "72",
+        "66"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In 200 g of the alloy, zinc = (5/8) × 200 = 125 g and copper = (3/8) × 200 = 75 g. Let x grams of copper be added. Then 125 / (75 + x) = 3 / 5, giving 625 = 225 + 3x, so 3x = 400 and x = 400/3 = 133 1/3 grams.",
+      "as": "200 গ্ৰামত দস্তা = (5/8) × 200 = 125 গ্ৰাম আৰু তাম = 75 গ্ৰাম। ধৰা হ'ল x গ্ৰাম তাম মিহলোৱা হ'ল। তেন্তে 125 / (75 + x) = 3 / 5, যাৰ পৰা 625 = 225 + 3x, অৰ্থাৎ x = 400/3 = 133 1/3 গ্ৰাম।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002183",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a 75 litre mixture, the ratio of milk to water is 2:1. How much more water should be added to the mixture so that the ratio of milk to water becomes 1:2?",
+      "as": "75 লিটাৰ মিশ্ৰণত গাখীৰ আৰু পানীৰ অনুপাত 2:1। মিশ্ৰণটোত আৰু কিমান পানী মিহলালে গাখীৰ আৰু পানীৰ অনুপাত 1:2 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "45 litres",
+        "60 litres",
+        "75 litres",
+        "80 litres"
+      ],
+      "as": [
+        "45 লিটাৰ",
+        "60 লিটাৰ",
+        "75 লিটাৰ",
+        "80 লিটাৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In 75 litres, milk = (2/3) × 75 = 50 litres and water = 25 litres. Let x litres of water be added so that the new ratio becomes 1 : 2. Then 50 / (25 + x) = 1 / 2, which gives 25 + x = 100, so x = 75 litres.",
+      "as": "75 লিটাৰ মিশ্ৰণত গাখীৰ = 50 লিটাৰ আৰু পানী = 25 লিটাৰ। ধৰা হ'ল x লিটাৰ পানী মিহলোৱা হ'ল যাতে অনুপাত 1:2 হয়। তেন্তে 50 / (25 + x) = 1 / 2, গতিকে 25 + x = 100 অৰ্থাৎ x = 75 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002184",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a mixture, the ratio of acid to water is 1:3. If 5 litres more acid is added to the same mixture, the ratio of the mixture becomes 1:2. Accordingly, what is the total quantity of that new mixture in litres?",
+      "as": "এটা মিশ্ৰণত এচিড আৰু পানীৰ অনুপাত 1:3। যদি সেই মিশ্ৰণত 5 লিটাৰ এচিড আৰু ঢালি দিয়া যায়, তেন্তে মিশ্ৰণৰ অনুপাত 1:2 হয়। তেন্তে নতুন মিশ্ৰণৰ মুঠ পৰিমাণ কিমান লিটাৰ?"
+    },
+    "options": {
+      "en": [
+        "32",
+        "40",
+        "42",
+        "45"
+      ],
+      "as": [
+        "32",
+        "40",
+        "42",
+        "45"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the initial quantities of acid and water be x and 3x litres. Adding 5 litres of acid gives (x + 5) / (3x) = 1 / 2, so 2x + 10 = 3x, giving x = 10 litres. Initially water = 30 litres and acid = 10 litres. After adding 5 litres of acid, total quantity = 30 + 15 = 45 litres.",
+      "as": "ধৰা হ'ল এচিড x আৰু পানী 3x লিটাৰ। 5 লিটাৰ এচিড মিহলালে (x + 5) / (3x) = 1 / 2, যাৰ পৰা x = 10 লিটাৰ। আৰম্ভণিতে পানী = 30 লিটাৰ আৰু এচিড = 10 + 5 = 15 লিটাৰ হোৱাত মুঠ পৰিমাণ = 45 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002185",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A mixture of glycerin and water contains 45% glycerin. Later, 35 grams (by weight) of water is added to 100 grams of that mixture. Accordingly, what will be the percentage of glycerin by weight in that new mixture?",
+      "as": "গ্লিচাৰিন আৰু পানীৰ এটা মিশ্ৰণত গ্লিচাৰিন 45% আছে। পিছত সেই মিশ্ৰণৰ 100 গ্ৰামত 35 গ্ৰাম (ভৰ অনুসৰি) পানী মিহলাই দিয়া হয়। তেন্তে নতুন মিশ্ৰণত ভৰ অনুসৰি গ্লিচাৰিনৰ শতাংশ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "33",
+        "33 1/3",
+        "40 20/27",
+        "45"
+      ],
+      "as": [
+        "33",
+        "33 1/3",
+        "40 20/27",
+        "45"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In 100 grams of the original mixture, glycerin = 45% of 100 = 45 grams. After adding 35 grams of water, the total weight of the new mixture becomes 100 + 35 = 135 grams. The percentage of glycerin in the new mixture = (45 / 135) × 100 = (1/3) × 100 = 33 1/3%.",
+      "as": "100 গ্ৰাম মিশ্ৰণত গ্লিচাৰিনৰ পৰিমাণ = 45 গ্ৰাম। 35 গ্ৰাম পানী মিহলোৱাৰ পিছত নতুন মিশ্ৰণৰ মুঠ ওজন = 100 + 35 = 135 গ্ৰাম। গতিকে নতুন মিশ্ৰণত গ্লিচাৰিনৰ শতাংশ = (45 / 135) × 100 = 33 1/3%।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002186",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A jar contained a mixture of two liquids A and B in the ratio 4:1. When 10 litres of the mixture was taken out and 10 litres of liquid B was poured into the jar, this ratio changed to 2:3. The quantity of liquid A in the jar originally was—?",
+      "as": "এটা পাত্ৰত দুটা তৰল A আৰু B-ৰ মিশ্ৰণ 4:1 অনুপাতত আছিল। 10 লিটাৰ মিশ্ৰণ উলিয়াই লৈ তাৰ ঠাইত 10 লিটাৰ তৰল B ঢালি দিয়াত অনুপাতটো 2:3-লৈ পৰিৱৰ্তন হ'ল। আৰম্ভণিতে পাত্ৰটোত তৰল A-ৰ পৰিমাণ আছিল—?"
+    },
+    "options": {
+      "en": [
+        "4 litres",
+        "8 litres",
+        "16 litres",
+        "32 litres"
+      ],
+      "as": [
+        "4 লিটাৰ",
+        "8 লিটাৰ",
+        "16 লিটাৰ",
+        "32 লিটাৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let initial quantities of A and B be 4x and x litres (total 5x). Removing 10 litres removes 8 litres of A and 2 litres of B. Adding 10 litres of B gives (4x − 8) / (x − 2 + 10) = 2 / 3, or (4x − 8) / (x + 8) = 2 / 3. Solving: 12x − 24 = 2x + 16 gives 10x = 40, x = 4. Thus, initial liquid A = 4 × 4 = 16 litres.",
+      "as": "ধৰা হ'ল A = 4x আৰু B = x। 10 লিটাৰ মিশ্ৰণ উলিয়ালে A ওলায় 8 লিটাৰ আৰু B ওলায় 2 লিটাৰ। 10 লিটাৰ B যোগ দিলে (4x − 8) / (x + 8) = 2 / 3 হ'ব, যাৰ পৰা 10x = 40 অৰ্থাৎ x = 4। গতিকে আৰম্ভণিতে A আছিল 4 × 4 = 16 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002187",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a 729 litre mixture of milk and water, the ratio of milk to water is 7:2. To get a mixture in which the ratio of milk to water is 7:3, what will be the quantity of water to be added to the above mixture?",
+      "as": "729 লিটাৰ গাখীৰ আৰু পানীৰ মিশ্ৰণত গাখীৰ আৰু পানীৰ অনুপাত 7:2। গাখীৰ আৰু পানীৰ অনুপাত 7:3 থকা এটা মিশ্ৰণ পাবলৈ ওপৰোক্ত মিশ্ৰণত মিহলাবলগীয়া পানীৰ পৰিমাণ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "81 litres",
+        "71 litres",
+        "56 litres",
+        "50 litres"
+      ],
+      "as": [
+        "81 লিটাৰ",
+        "71 লিটাৰ",
+        "56 লিটাৰ",
+        "50 লিটাৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In 729 litres, milk = (7/9) × 729 = 567 litres and water = 729 − 567 = 162 litres. Let x litres of water be added so the ratio becomes 7 : 3. Then 567 / (162 + x) = 7 / 3, giving 162 + x = 243, so x = 81 litres.",
+      "as": "729 লিটাৰত গাখীৰ = (7/9) × 729 = 567 লিটাৰ আৰু পানী = 162 লিটাৰ। ধৰা হ'ল x লিটাৰ পানী মিহলোৱা হ'ল। তেন্তে 567 / (162 + x) = 7 / 3, যাৰ পৰা 162 + x = 243, অৰ্থাৎ x = 81 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002188",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a 40 litre mixture of milk and water, the ratio of milk to water is 7:1. How much water (in litres) should be added to the mixture to make the ratio of milk to water 3:1?",
+      "as": "গাখীৰ আৰু পানীৰ 40 লিটাৰ মিশ্ৰণত গাখীৰ আৰু পানীৰ অনুপাত 7:1। গাখীৰ আৰু পানীৰ অনুপাত 3:1 কৰিবলৈ মিশ্ৰণটোত কিমান পানী (লিটাৰত) মিহলাব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "6 1/2",
+        "6 2/3",
+        "6 3/4"
+      ],
+      "as": [
+        "6",
+        "6 1/2",
+        "6 2/3",
+        "6 3/4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In 40 litres, milk = (7/8) × 40 = 35 litres and water = 40 − 35 = 5 litres. Let x litres of water be added to make the ratio 3 : 1. Then 35 / (5 + x) = 3 / 1, giving 15 + 3x = 35, so 3x = 20 and x = 20/3 = 6 2/3 litres.",
+      "as": "40 লিটাৰত গাখীৰ = (7/8) × 40 = 35 লিটাৰ আৰু পানী = 5 লিটাৰ। ধৰা হ'ল x লিটাৰ পানী মিহলোৱা হ'ল। তেন্তে 35 / (5 + x) = 3 / 1, যাৰ পৰা 15 + 3x = 35, অৰ্থাৎ x = 20/3 = 6 2/3 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002189",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a 240 cc mixture of water and glycerin, the ratio of their volumes is 1:3. Accordingly, how much water (in cc) should be added to that mixture so that the new ratio of volumes of water and glycerin becomes 2:3?",
+      "as": "পানী আৰু গ্লিচাৰিনৰ 240 cc মিশ্ৰণত সিহঁতৰ আয়তনৰ অনুপাত 1:3। তেন্তে সেই মিশ্ৰণত কিমান পানী (cc-ত) মিহলালে পানী আৰু গ্লিচাৰিনৰ আয়তনৰ নতুন অনুপাত 2:3 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "55",
+        "60",
+        "62.5",
+        "64"
+      ],
+      "as": [
+        "55",
+        "60",
+        "62.5",
+        "64"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In 240 cc of the mixture, water = (1/4) × 240 = 60 cc and glycerin = 240 − 60 = 180 cc. Let x cc of water be added. Then (60 + x) / 180 = 2 / 3, giving 180 + 3x = 360, so 3x = 180 and x = 60 cc.",
+      "as": "240 cc মিশ্ৰণত পানী = (1/4) × 240 = 60 cc আৰু গ্লিচাৰিন = 180 cc। ধৰা হ'ল x cc পানী মিহলোৱা হ'ল। তেন্তে (60 + x) / 180 = 2 / 3, যাৰ পৰা 180 + 3x = 360 অৰ্থাৎ x = 60 cc।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002190",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a 40 litre mixture of milk and water, there is 10% water. What is the quantity of water to be added to the original mixture to keep 20% water in the new mixture?",
+      "as": "গাখীৰ আৰু পানীৰ এটা 40 লিটাৰ মিশ্ৰণত 10% পানী আছে। নতুন মিশ্ৰণত 20% পানী ৰাখিবলৈ মূল মিশ্ৰণত মিহলাবলগীয়া পানীৰ পৰিমাণ কিমান?"
+    },
+    "options": {
+      "en": [
+        "6 litres",
+        "6.5 litres",
+        "5.5 litres",
+        "5 litres"
+      ],
+      "as": [
+        "6 লিটাৰ",
+        "6.5 লিটাৰ",
+        "5.5 লিটাৰ",
+        "5 লিটাৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In 40 litres, initial water = 10% of 40 = 4 litres. Let x litres of water be added so that the new mixture (40 + x) litres contains 20% water. Then (40 + x) × (20/100) = 4 + x, giving 40 + x = 20 + 5x, so 4x = 20 and x = 5 litres.",
+      "as": "40 লিটাৰ মিশ্ৰণত আৰম্ভণিৰ পানী = 4 লিটাৰ। ধৰা হ'ল x লিটাৰ পানী মিহলোৱা হ'ল যাতে নতুন মিশ্ৰণ (40 + x)-ত 20% পানী থাকে। তেন্তে (40 + x) × 20/100 = 4 + x, যাৰ পৰা 4x = 20 অৰ্থাৎ x = 5 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002191",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In one alloy, zinc, copper, and tin are in the ratio 2:3:1, and in another alloy, copper, tin, and lead are in the ratio 5:4:3. If equal weights of both alloys are taken to make a third alloy, what will be the weight of lead per kilogram in the new alloy?",
+      "as": "এটা সংকৰ ধাতুত দস্তা, তাম আৰু টিন 2:3:1 অনুপাতত আছে আৰু আন এটা সংকৰ ধাতুত তাম, টিন আৰু সীহ 5:4:3 অনুপাতত আছে। যদি দুয়োটা সংকৰ ধাতুৰ সমান ওজন লৈ তৃতীয় সংকৰ ধাতু বনোৱা হয়, তেন্তে নতুন সংকৰ ধাতুত প্ৰতি কেজিত সীহৰ ওজন কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/2 kg",
+        "1/8 kg",
+        "3/14 kg",
+        "7/9 kg"
+      ],
+      "as": [
+        "1/2 কেজি",
+        "1/8 কেজি",
+        "3/14 কেজি",
+        "7/9 কেজি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Sum of parts in the first alloy = 2 + 3 + 1 = 6, and in the second alloy = 5 + 4 + 3 = 12. Taking 12 kg of each alloy (equal weights) gives 24 kg in total. The first alloy has 0 kg of lead, while the second has 3 kg of lead. Thus, lead per kg = 3 / 24 = 1/8 kg.",
+      "as": "প্ৰথম সংকৰ ধাতুৰ ভাগৰ যোগফল 6 আৰু দ্বিতীয়টোৰ 12। সমান ওজন অৰ্থাৎ দুয়োটাৰে 12 কেজিকৈ ল'লে মুঠ ওজন = 24 কেজি হয়। ইয়াত সীহ কেৱল দ্বিতীয়টোত 3 কেজি থাকে। গতিকে প্ৰতি কেজিত সীহৰ ওজন = 3 / 24 = 1/8 কেজি।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002192",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A shopkeeper bought 80 kg of sugar at the rate of ₹13.50 per kg. He mixed it with 120 kg of sugar worth ₹16 per kg. At what rate will he sell the mixed sugar to earn a 20% profit?",
+      "as": "এজন দোকানীয়ে 80 কেজি চেনি প্ৰতি কেজি ₹13.50 দৰত কিনিলে। তেওঁ ইয়াক প্ৰতি কেজি ₹16 দামৰ 120 কেজি চেনিৰ সৈতে মিহলালে। 20% লাভ পাবলৈ তেওঁ মিশ্ৰিত চেনি কিমান দৰত বিক্ৰী কৰিব?"
+    },
+    "options": {
+      "en": [
+        "₹18 per kg",
+        "₹17 per kg",
+        "₹16.40 per kg",
+        "₹15 per kg"
+      ],
+      "as": [
+        "₹18 প্ৰতি কেজি",
+        "₹17 প্ৰতি কেজি",
+        "₹16.40 প্ৰতি কেজি",
+        "₹15 প্ৰতি কেজি"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total cost price = (80 × 13.50) + (120 × 16) = 1080 + 1920 = ₹3000 for 80 + 120 = 200 kg of sugar. To earn a 20% profit, total selling price = 3000 × 1.20 = ₹3600. Thus, selling price per kg = 3600 / 200 = ₹18 per kg.",
+      "as": "মুঠ ক্ৰয়মূল্য = (80 × 13.50) + (120 × 16) = 1080 + 1920 = ₹3000 (মুঠ 200 কেজি)। 20% লাভত মুঠ বিক্ৰীমূল্য = 3000 × 120/100 = ₹3600। গতিকে প্ৰতি কেজি বিক্ৰীমূল্য = 3600 / 200 = ₹18 প্ৰতি কেজি।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002193",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 12 litres of a solution containing 7% salt is boiled and 4 litres of water is evaporated, what is the percentage of salt in the remaining solution?",
+      "as": "যদি 7% নিমখ থকা 12 লিটাৰ দ্ৰৱ উতলাই 4 লিটাৰ পানী বাষ্পীভূত কৰা হয়, তেন্তে বাকী থকা দ্ৰৱত নিমখৰ শতাংশ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "10.5",
+        "11.5",
+        "12",
+        "13"
+      ],
+      "as": [
+        "10.5",
+        "11.5",
+        "12",
+        "13"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In 12 litres of solution, quantity of salt = 7% of 12 = 0.84 litres. After 4 litres of water evaporates, the remaining solution is 12 − 4 = 8 litres, while the salt remains 0.84 litres. Hence, salt percentage = (0.84 / 8) × 100 = 10.5%.",
+      "as": "12 লিটাৰ দ্ৰৱত নিমখৰ পৰিমাণ = 12-ৰ 7% = 0.84 লিটাৰ। 4 লিটাৰ পানী বাষ্প হোৱাৰ পিছত বাকী দ্ৰৱ = 12 − 4 = 8 লিটাৰ। গতিকে বাকী দ্ৰৱত নিমখৰ শতাংশ = (0.84 / 8) × 100 = 10.5%।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002194",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "From a vessel filled with pure milk, 20% of the milk is removed and replaced with an equal quantity of water, and this process is repeated three times. After the third operation, what will the quantity of pure milk in the vessel reduce to?",
+      "as": "বিশুদ্ধ গাখীৰেৰে ভৰা এটা পাত্ৰৰ পৰা 20% গাখীৰ উলিয়াই সমান পৰিমাণৰ পানী ঢালি দিয়া হয় আৰু এই প্ৰক্ৰিয়া তিনিবাৰ দোহাৰা হয়। তৃতীয়বাৰৰ পিছত পাত্ৰটোত বিশুদ্ধ গাখীৰৰ পৰিমাণ কিমান শতাংশলৈ হ্ৰাস পাব?"
+    },
+    "options": {
+      "en": [
+        "40.0%",
+        "50.0%",
+        "51.2%",
+        "58.8%"
+      ],
+      "as": [
+        "40.0%",
+        "50.0%",
+        "51.2%",
+        "58.8%"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the initial quantity of pure milk in the vessel be 100 units. Since 20% is removed and replaced with water three times, using the repeated replacement formula gives remaining pure milk = 100 × (1 − 20/100)^3 = 100 × (4/5)^3 = 100 × (64/125) = 256/5 = 51.2%.",
+      "as": "ধৰা হ'ল পাত্ৰত প্ৰথমে 100 একক বিশুদ্ধ গাখীৰ আছিল। যিহেতু 20% গাখীৰ উলিয়াই পানীৰে সলনি কৰা প্ৰক্ৰিয়া তিনিবাৰ কৰা হৈছে, সেয়েহে বাকী থকা বিশুদ্ধ গাখীৰৰ শতাংশ = 100 × (1 − 20/100)^3 = 100 × (4/5)^3 = 100 × (64/125) = 256/5 = 51.2%।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002195",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A trader had 10 quintals of sugar, out of which he sold some sugar at 8% profit and the remaining at 18% profit. If he made 12% profit on the entire sugar, how much sugar did he sell at 8% profit?",
+      "as": "এজন ব্যৱসায়ীৰ ওচৰত 10 কুইণ্টল চেনি আছিল, তাৰে কিছু চেনি তেওঁ 8% লাভত আৰু বাকী 18% লাভত বিক্ৰী কৰিলে। গোটেই চেনিত যদি 12% লাভ হয়, তেন্তে 8% লাভত কিমান চেনি বিক্ৰী কৰিলে?"
+    },
+    "options": {
+      "en": [
+        "4 quintals",
+        "6 quintals",
+        "5 quintals",
+        "8 quintals"
+      ],
+      "as": [
+        "4 কুইণ্টল",
+        "6 কুইণ্টল",
+        "5 কুইণ্টল",
+        "8 কুইণ্টল"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "By the rule of alligation between 8% profit and 18% profit with an overall 12% profit, the ratio of quantities is (18 − 12) : (12 − 8) = 6 : 4 (sum = 10). Therefore, quantity sold at 8% profit = (6 / 10) × 10 = 6 quintals.",
+      "as": "8% আৰু 18% লাভৰ মাজত 12% গড় লাভত মিশ্ৰণৰ নিয়ম ব্যৱহাৰ কৰিলে পৰিমাণৰ অনুপাত হ'ব (18 − 12) : (12 − 8) = 6 : 4 (মুঠ 10)। গতিকে 8% লাভত বিক্ৰী কৰা চেনি = (6/10) × 10 = 6 কুইণ্টল।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002196",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In what ratio should milk and water be mixed so that selling the mixture at cost price yields a 20% profit?",
+      "as": "গাখীৰ আৰু পানী কি অনুপাতত মিহলালে মিশ্ৰণটো ক্ৰয়মূল্যত বিক্ৰী কৰিলেও 20% লাভ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1:5",
+        "1:4",
+        "5:1",
+        "4:1"
+      ],
+      "as": [
+        "1:5",
+        "1:4",
+        "5:1",
+        "4:1"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the cost price of 1 litre of pure milk be ₹1. Since the mixture is sold at ₹1 per litre for a 20% profit, the cost price of 1 litre of the mixture is 1 × (100/120) = 5/6. Since water costs ₹0, the ratio of milk to water = 5/6 : 1/6 = 5 : 1.",
+      "as": "ধৰা হ'ল 1 লিটাৰ গাখীৰৰ ক্ৰয়মূল্য ₹1। 20% লাভত ₹1-ত বিক্ৰী কৰিলে মিশ্ৰণৰ ক্ৰয়মূল্য হ'ব 100/120 = 5/6 টকা। পানীৰ মূল্য ₹0 হোৱাত গাখীৰ আৰু পানীৰ অনুপাত = 5/6 : 1/6 = 5 : 1।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002197",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In what ratio should tea costing ₹60 per kg be mixed with tea costing ₹65 per kg so that selling the mixture at ₹68.20 per kg yields a 10% profit?",
+      "as": "প্ৰতি কেজি ₹60 দামৰ চাহপাতিক প্ৰতি কেজি ₹65 দামৰ চাহপাতিৰ সৈতে কি অনুপাতত মিহলালে মিশ্ৰণটো ₹68.20 প্ৰতি কেজি দৰত বিক্ৰী কৰিলে 10% লাভ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4:5",
+        "3:5",
+        "3:4",
+        "3:2"
+      ],
+      "as": [
+        "4:5",
+        "3:5",
+        "3:4",
+        "3:2"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Selling price of mixture = ₹68.20 at 10% profit, so cost price of the mixture = 68.20 × (100/110) = ₹62 per kg. Using alligation between ₹60 and ₹65 with mean ₹62 gives (65 − 62) : (62 − 60) = 3 : 2.",
+      "as": "10% লাভত বিক্ৰীমূল্য ₹68.20 হোৱাত মিশ্ৰণটোৰ ক্ৰয়মূল্য = 68.20 × (100/110) = ₹62 প্ৰতি কেজি। ₹60 আৰু ₹65-ৰ মাজত ₹62 লৈ মিশ্ৰণৰ নিয়ম ব্যৱহাৰ কৰিলে অনুপাত হ'ব (65 − 62) : (62 − 60) = 3 : 2।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002198",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A milkman claims to sell milk at cost price, but he earns a 25% profit by mixing water in it. What percentage of water is in this mixture?",
+      "as": "এজন গোৱালাই গাখীৰ ক্ৰয়মূল্যত বিক্ৰী কৰা বুলি দাবী কৰে কিন্তু তাত পানী মিহলাই 25% লাভ উপাৰ্জন কৰে। এই মিশ্ৰণত কিমান শতাংশ পানী আছে?"
+    },
+    "options": {
+      "en": [
+        "25%",
+        "20%",
+        "16 1/3%",
+        "5%"
+      ],
+      "as": [
+        "25%",
+        "20%",
+        "16 1/3%",
+        "5%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A 25% profit by selling at cost price means water added is 25% of the pure milk, so the ratio of milk to water is 100 : 25 = 4 : 1 (total 5 parts). Therefore, the percentage of water in the mixture = (1 / 5) × 100 = 20%.",
+      "as": "ক্ৰয়মূল্যত বিক্ৰী কৰি 25% লাভ পোৱাৰ অৰ্থ হ'ল গাখীৰ আৰু পানীৰ অনুপাত 100 : 25 = 4 : 1 (মুঠ 5 ভাগ)। গতিকে এই মিশ্ৰণত পানীৰ শতাংশ = (1 / 5) × 100 = 20%।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002199",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In two vessels A and B, the mixtures have milk and water in the ratios 5:3 and 2:3 respectively. In what ratio should the mixtures of these two vessels be mixed so that the new mixture has equal quantities of milk and water?",
+      "as": "দুটা পাত্ৰ A আৰু B-ত থকা মিশ্ৰণত গাখীৰ আৰু পানীৰ অনুপাত ক্ৰমে 5:3 আৰু 2:3। এই দুয়োটা পাত্ৰৰ মিশ্ৰণ কি অনুপাতত মিহলালে নতুন মিশ্ৰণত গাখীৰ আৰু পানী সমান পৰিমাণত থাকিব?"
+    },
+    "options": {
+      "en": [
+        "4:5",
+        "5:2",
+        "10:9",
+        "9:10"
+      ],
+      "as": [
+        "4:5",
+        "5:2",
+        "10:9",
+        "9:10"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The fraction of milk in vessel A is 5/8, in vessel B is 2/5, and in the desired equal mixture is 1/2. Applying alligation: (1/2 − 2/5) : (5/8 − 1/2) = (1/10) : (1/8). Multiplying both terms by 40 gives 4 : 5.",
+      "as": "পাত্ৰ A-ত গাখীৰ = 5/8, পাত্ৰ B-ত = 2/5 আৰু নতুন মিশ্ৰণত = 1/2। মিশ্ৰণৰ নিয়ম মতে অনুপাত = (1/2 − 2/5) : (5/8 − 1/2) = (1/10) : (1/8)। দুয়োটাকে 40-এৰে পূৰণ কৰিলে অনুপাত 4 : 5 পোৱা যায়।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002200",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A glass full of liquor contains 40% alcohol. Some part of it is replaced by liquor containing 19% alcohol, and now the alcohol becomes 26%. Tell what fraction of the 40% liquor was replaced?",
+      "as": "সুৰাৰে ভৰা এটা গিলাচত 40% এলকহল আছে। ইয়াৰ কিছু অংশ 19% এলকহল থকা সুৰাৰে সলনি কৰাত এতিয়া 26% এলকহল হয়। 40% সুৰাৰ কিমান অংশ সলনি কৰা হ'ল?"
+    },
+    "options": {
+      "en": [
+        "1/3",
+        "2/5",
+        "2/3",
+        "3/5"
+      ],
+      "as": [
+        "1/3",
+        "2/5",
+        "2/3",
+        "3/5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "By alligation between the remaining 40% liquor and the added 19% liquor to achieve 26%, their ratio is (26 − 19) : (40 − 26) = 7 : 14 = 1 : 2 (total 3 parts). Since the 19% liquor represents the replaced portion (2 parts out of 3), the replaced fraction is 2/3.",
+      "as": "40% আৰু 19% সুৰা মিহলাই 26% পাবলৈ মিশ্ৰণৰ নিয়ম অনুসৰি অনুপাত = (26 − 19) : (40 − 26) = 7 : 14 = 1 : 2 (মুঠ 3 ভাগ)। ইয়াত 19% সুৰা অৰ্থাৎ সলনি কৰা অংশ হ'ল 2/3।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002201",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A farmer has some cows and some hens. If the total number of heads of cows and hens is 30 and the number of legs is 78, how many cows does the farmer have?",
+      "as": "এজন খেতিয়কৰ ওচৰত কিছুমান গৰু আৰু কিছুমান কুকুৰা আছে। যদি গৰু আৰু কুকুৰাৰ মুঠ মূৰৰ সংখ্যা 30 আৰু ভৰিৰ সংখ্যা 78 হয়, তেন্তে খেতিয়কজনৰ ওচৰত কিমানটা গৰু আছে?"
+    },
+    "options": {
+      "en": [
+        "21",
+        "9",
+        "15",
+        "10"
+      ],
+      "as": [
+        "21",
+        "9",
+        "15",
+        "10"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "If all 30 were cows, legs = 30 × 4 = 120; if all 30 were hens, legs = 30 × 2 = 60. Actual legs = 78. By alligation, ratio of cows to hens = (78 − 60) : (120 − 78) = 18 : 42 = 3 : 7 (sum = 10). Therefore, number of cows = (3 / 10) × 30 = 9.",
+      "as": "সকলো গৰু হ'লে ভৰি = 120 আৰু সকলো কুকুৰা হ'লে ভৰি = 60। মুঠ ভৰি 78 হোৱাত মিশ্ৰণৰ নিয়ম মতে গৰু : কুকুৰা = (78 − 60) : (120 − 78) = 18 : 42 = 3 : 7 (মুঠ 10)। গতিকে গৰুৰ সংখ্যা = (3/10) × 30 = 9টা।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002202",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In what ratio should a shopkeeper mix potatoes costing ₹7 per kg and ₹5 per kg so that the price of the mixture becomes ₹6.50 per kg?",
+      "as": "দোকানীয়ে প্ৰতি কেজি ₹7-ৰ আলু আৰু প্ৰতি কেজি ₹5-ৰ আলু কি অনুপাতত মিহলালে মিশ্ৰণৰ মূল্য প্ৰতি কেজি ₹6.50 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2:1",
+        "1:2",
+        "3:1",
+        "1:3"
+      ],
+      "as": [
+        "2:1",
+        "1:2",
+        "3:1",
+        "1:3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the rule of alligation between potatoes costing ₹7 per kg and ₹5 per kg to obtain a mixture worth ₹6.50 per kg, the required ratio is (6.50 − 5) : (7 − 6.50) = 1.50 : 0.50 = 3 : 1.",
+      "as": "প্ৰতি কেজি ₹7 দামৰ আলু আৰু প্ৰতি কেজি ₹5 দামৰ আলু মিহলাই ₹6.50 প্ৰতি কেজি মূল্যৰ মিশ্ৰণ পাবলৈ মিশ্ৰণৰ নিয়ম ব্যৱহাৰ কৰিলে অনুপাত হ'ব (6.50 − 5) : (7 − 6.50) = 1.50 : 0.50 = 3 : 1।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002203",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three vessels are of equal measure. In the first, the ratio of milk to water is 2:1; in the second, it is 3:2; and in the third, it is 4:5. If all are mixed together, what will be the ratio of milk to water in the new mixture?",
+      "as": "তিনিটা পাত্ৰ সমান মাপৰ। প্ৰথমটোত গাখীৰ আৰু পানীৰ অনুপাত 2:1, দ্বিতীয়টোত 3:2 আৰু তৃতীয়টোত 4:5। যদি আটাইকেইটা মিহলাই দিয়া হয়, তেন্তে নতুন মিশ্ৰণত গাখীৰ আৰু পানীৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "58:77",
+        "77:58",
+        "58:70",
+        "70:58"
+      ],
+      "as": [
+        "58:77",
+        "77:58",
+        "58:70",
+        "70:58"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since all three vessels have equal capacity, we sum the fractions of milk and water separately. Milk = 2/3 + 3/5 + 4/9 = (30 + 27 + 20) / 45 = 77/45. Water = 1/3 + 2/5 + 5/9 = (15 + 18 + 25) / 45 = 58/45. Therefore, the ratio of milk to water is 77 : 58.",
+      "as": "তিনিওটা পাত্ৰ সমান হোৱাত গাখীৰৰ মুঠ অংশ = 2/3 + 3/5 + 4/9 = 77/45 আৰু পানীৰ মুঠ অংশ = 1/3 + 2/5 + 5/9 = 58/45। গতিকে নতুন মিশ্ৰণত গাখীৰ আৰু পানীৰ অনুপাত = 77 : 58।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002204",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a mixture, the ratio of milk to water is 8:9. If 8 litres more water is added to it, the ratio of milk to water becomes 4:5. How much milk was in the mixture?",
+      "as": "এটা মিশ্ৰণত গাখীৰ আৰু পানীৰ অনুপাত 8:9। তাত 8 লিটাৰ পানী আৰু ঢালি দিলে গাখীৰ আৰু পানীৰ অনুপাত 4:5 হয়। মিশ্ৰণত কিমান গাখীৰ আছিল?"
+    },
+    "options": {
+      "en": [
+        "64 litres",
+        "24 litres",
+        "44 litres",
+        "54 litres"
+      ],
+      "as": [
+        "64 লিটাৰ",
+        "24 লিটাৰ",
+        "44 লিটাৰ",
+        "54 লিটাৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the quantities of milk and water in the mixture be 8x and 9x litres respectively. After adding 8 litres of water, 8x / (9x + 8) = 4 / 5. Cross-multiplying gives 40x = 36x + 32, so 4x = 32 and x = 8. Thus, milk in the mixture = 8 × 8 = 64 litres.",
+      "as": "ধৰা হ'ল মিশ্ৰণত গাখীৰ 8x লিটাৰ আৰু পানী 9x লিটাৰ আছে। 8 লিটাৰ পানী ঢালি দিলে 8x / (9x + 8) = 4 / 5 হ'ব। ইয়াৰ পৰা 40x = 36x + 32 অৰ্থাৎ x = 8। গতিকে গাখীৰ = 8 × 8 = 64 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002205",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A 729 ml mixture contains milk and water in the ratio 7:2. How much more water should be added to it so that the ratio of milk to water in the new mixture becomes 7:3?",
+      "as": "729 মিলি মিশ্ৰণত 7:2 অনুপাতত গাখীৰ আৰু পানী আছে। ইয়াত কিমান পানী আৰু মিহলালে নতুন মিশ্ৰণত গাখীৰ আৰু পানীৰ অনুপাত 7:3 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "60 ml",
+        "71 ml",
+        "52 ml",
+        "81 ml"
+      ],
+      "as": [
+        "60 মিলি",
+        "71 মিলি",
+        "52 মিলি",
+        "81 মিলি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In 729 ml, milk = (7/9) × 729 = 567 ml and water = (2/9) × 729 = 162 ml. Let x ml of water be added so the ratio becomes 7 : 3. Then 567 / (162 + x) = 7 / 3, which gives 162 + x = 243, so x = 81 ml.",
+      "as": "729 মিলিত গাখীৰ = (7/9) × 729 = 567 মিলি আৰু পানী = 162 মিলি। ধৰা হ'ল x মিলি পানী মিহলোৱা হ'ল। তেন্তে 567 / (162 + x) = 7 / 3, যাৰ পৰা 162 + x = 243 অৰ্থাৎ x = 81 মিলি।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002206",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Vessel A contains x litres of milk and vessel B contains y litres of water. By taking 60% milk from vessel A and 12% water from vessel B, they are mixed in vessel C. In vessel C, the corresponding ratio of quantities of milk and water is 25:4. If the value of x is 20 litres more than y, what is the quantity of milk in vessel C (in litres)?",
+      "as": "পাত্ৰ A-ত x লিটাৰ গাখীৰ আৰু পাত্ৰ B-ত y লিটাৰ পানী আছে। পাত্ৰ A-ৰ পৰা 60% গাখীৰ আৰু B-ৰ পৰা 12% পানী লৈ পাত্ৰ C-ত মিহলোৱা হ'ল। পাত্ৰ C-ত গাখীৰ আৰু পানীৰ অনুপাত 25:4। যদি x-ৰ মান y-তকৈ 20 লিটাৰ বেছি হয়, তেন্তে পাত্ৰ C-ত গাখীৰৰ পৰিমাণ কিমান (লিটাৰত)?"
+    },
+    "options": {
+      "en": [
+        "60",
+        "80",
+        "90",
+        "50"
+      ],
+      "as": [
+        "60",
+        "80",
+        "90",
+        "50"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Given x = y + 20, and (0.60x) / (0.12y) = 25 / 4. Simplifying the ratio gives 5x / y = 25 / 4, so x / y = 5 / 4. Substituting y = x − 20 gives x / (x − 20) = 5 / 4, so 4x = 5x − 100 and x = 100 litres. Hence, milk in vessel C = 60% of 100 = 60 litres.",
+      "as": "দিয়া আছে x = y + 20 আৰু (0.60x) / (0.12y) = 25 / 4। সৰল কৰিলে x / y = 5 / 4 পোৱা যায়। গতিকে x / (x − 20) = 5 / 4 হোৱাত x = 100 লিটাৰ। সেয়েহে পাত্ৰ C-ত গাখীৰৰ পৰিমাণ = 100-ৰ 60% = 60 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002207",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "30 litres of pure water was mixed with 150 litres of pure milk. After that, 30 litres of the mixture was sold, and again some additional quantities of milk and water were added in the ratio 5:6 to the remaining mixture. If the quantity of milk in the resulting mixture was 500% more than the initial quantity of water, what was the quantity of pure water added (in litres)?",
+      "as": "30 লিটাৰ বিশুদ্ধ পানী 150 লিটাৰ বিশুদ্ধ গাখীৰৰ সৈতে মিহলোৱা হ'ল। তাৰ পিছত 30 লিটাৰ মিশ্ৰণ বিক্ৰী কৰা হ'ল আৰু বাকী মিশ্ৰণত গাখীৰ আৰু পানীৰ অতিৰিক্ত পৰিমাণ 5:6 অনুপাতত মিহলোৱা হ'ল। যদি পৰিণামী মিশ্ৰণত গাখীৰৰ পৰিমাণ প্ৰাৰম্ভিক পানীতকৈ 500% বেছি হয়, তেন্তে মিহলোৱা পানীৰ পৰিমাণ কিমান (লিটাৰত)?"
+    },
+    "options": {
+      "en": [
+        "30",
+        "18",
+        "24",
+        "66"
+      ],
+      "as": [
+        "30",
+        "18",
+        "24",
+        "66"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Initial milk : water = 150 : 30 = 5 : 1 (total 180 L). Selling 30 L removes 25 L milk and 5 L water, leaving 125 L milk and 25 L water. Adding 5x milk and 6x water gives final milk = 125 + 5x. Since final milk is 500% more than 30 L (i.e., 6 × 30 = 180 L), 125 + 5x = 180 gives x = 11. Thus, water added = 6 × 11 = 66 litres.",
+      "as": "আৰম্ভণিতে গাখীৰ : পানী = 150 : 30 = 5 : 1। 30 লিটাৰ বিক্ৰী কৰাত 25 লিটাৰ গাখীৰ আৰু 5 লিটাৰ পানী ওলাই গ'ল, বাকী থাকিল 125 লিটাৰ গাখীৰ। 5x গাখীৰ আৰু 6x পানী যোগ দিয়াত 125 + 5x = 30 × 6 = 180, অৰ্থাৎ x = 11। গতিকে মিহলোৱা পানী = 6 × 11 = 66 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002208",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A vessel contains 48 litres of milk and x litres of water. If another mixture containing 2x litres of milk and 3x litres of water is poured into that vessel, the resulting mixture becomes 60 litres. What is the quantity of milk in the final mixture (in litres)?",
+      "as": "এটা পাত্ৰত 48 লিটাৰ গাখীৰ আৰু x লিটাৰ পানী আছে। যদি আন এটা মিশ্ৰণ য'ত 2x লিটাৰ গাখীৰ আৰু 3x লিটাৰ পানী আছে, সেই পাত্ৰত ঢালি দিয়া হয়, তেন্তে পৰিণামী মিশ্ৰণ 60 লিটাৰ হয়। অন্তিম মিশ্ৰণত গাখীৰৰ পৰিমাণ কিমান (লিটাৰত)?"
+    },
+    "options": {
+      "en": [
+        "54",
+        "48",
+        "52",
+        "45"
+      ],
+      "as": [
+        "54",
+        "48",
+        "52",
+        "45"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The total volume of the resulting mixture is the sum of all milk and water added: 48 + x + 2x + 3x = 60. Simplifying gives 48 + 6x = 60, so 6x = 12 and x = 2. Therefore, the quantity of milk in the final mixture = 48 + 2x = 48 + 4 = 52 litres.",
+      "as": "প্ৰশ্ন অনুসৰি মুঠ মিশ্ৰণ = 48 + x + 2x + 3x = 60। ইয়াৰ পৰা 48 + 6x = 60, অৰ্থাৎ 6x = 12 আৰু x = 2। গতিকে অন্তিম মিশ্ৰণত গাখীৰৰ পৰিমাণ = 48 + 2x = 48 + 4 = 52 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002209",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A vessel contains 30 litres of water. If 3 litres of water is taken out and replaced with 3 litres of spirit, and this process is repeated twice, what will be the quantity of water in the new mixture?",
+      "as": "এটা পাত্ৰত 30 লিটাৰ পানী আছে। যদি 3 লিটাৰ পানী উলিয়াই লৈ 3 লিটাৰ স্পিৰিট মিহলোৱা হয় আৰু এই প্ৰক্ৰিয়া দুবাৰ কৰা হয়, তেন্তে নতুন মিশ্ৰণত পানীৰ পৰিমাণ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "24",
+        "23",
+        "24.3",
+        "23.3"
+      ],
+      "as": [
+        "24",
+        "23",
+        "24.3",
+        "23.3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The vessel initially holds 30 litres of water, and 3 litres are drawn out and replaced with spirit twice (n = 2). Using the repeated replacement formula, remaining water = 30 × (1 − 3/30)^2 = 30 × (9/10)^2 = 30 × (81/100) = 24.3 litres.",
+      "as": "পাত্ৰটোত আৰম্ভণিতে 30 লিটাৰ পানী আছিল আৰু 3 লিটাৰ উলিয়াই স্পিৰিট মিহলোৱা প্ৰক্ৰিয়াটো মুঠ দুবাৰ কৰা হৈছে। সেয়েহে সূত্ৰ অনুসৰি বাকী থকা পানীৰ পৰিমাণ = 30 × (1 − 3/30)^2 = 30 × (9/10)^2 = 30 × (81/100) = 24.3 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002210",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Liquids A and B are mixed in equal proportions in a vessel X to prepare a 200 litre mixture. 50 litres of liquid C is added to the mixture in vessel X. From this, 100 litres of mixture is taken out and poured into vessel Y. If 20 litres of liquid D is added to vessel Y, what is the percentage of C in vessel Y (rounded to two decimal places)?",
+      "as": "তৰল A আৰু B সমান অনুপাতত মিহলাই পাত্ৰ X-ত 200 লিটাৰ মিশ্ৰণ তৈয়াৰ কৰা হয়। 50 লিটাৰ তৰল C পাত্ৰ X-ৰ মিশ্ৰণত মিহলোৱা হয়। ইয়াৰ পৰা 100 লিটাৰ মিশ্ৰণ উলিয়াই পাত্ৰ Y-ত ঢালি দিয়া হয়। যদি 20 লিটাৰ তৰল D পাত্ৰ Y-ত মিহলোৱা হয়, তেন্তে পাত্ৰ Y-ত C-ৰ শতাংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "16.67",
+        "18.5",
+        "15.75",
+        "22.5"
+      ],
+      "as": [
+        "16.67",
+        "18.5",
+        "15.75",
+        "22.5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In vessel X, A = 100 L, B = 100 L, and C = 50 L, so A : B : C = 2 : 2 : 1. Taking 100 L into vessel Y brings C = (1/5) × 100 = 20 L. After adding 20 L of liquid D, total volume in vessel Y = 100 + 20 = 120 L. Percentage of C = (20 / 120) × 100 = 16.67%.",
+      "as": "পাত্ৰ X-ত A = 100, B = 100 আৰু C = 50 লিটাৰ, অৰ্থাৎ অনুপাত 2 : 2 : 1। তাৰ পৰা 100 লিটাৰ পাত্ৰ Y-ত ল'লে C-ৰ পৰিমাণ হ'ব 20 লিটাৰ। 20 লিটাৰ D মিহলোৱাত মুঠ আয়তন = 120 লিটাৰ। গতিকে C-ৰ শতাংশ = (20 / 120) × 100 = 16.67%।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002211",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Each of vessel A and vessel B contains a mixture of milk and water. In vessel A, the quantity of milk is 180 litres, which is three times the quantity of water in that vessel. In vessel B, the quantity of milk is double the quantity of water. The mixture of vessel B is poured into vessel A, resulting in milk and water in vessel A in the ratio 11:4. What was the initial quantity of milk in vessel B (in litres)?",
+      "as": "পাত্ৰ A আৰু পাত্ৰ B দুয়োটাতে গাখীৰ আৰু পানীৰ মিশ্ৰণ আছে। পাত্ৰ A-ত গাখীৰ 180 লিটাৰ, যি পানীৰ তিনিগুণ। পাত্ৰ B-ত গাখীৰ পানীৰ দুগুণ। B-ৰ মিশ্ৰণ A-ত ঢালি দিয়াত A-ত গাখীৰ আৰু পানীৰ অনুপাত 11:4 হ'ল। পাত্ৰ B-ত গাখীৰৰ প্ৰাৰম্ভিক পৰিমাণ কিমান আছিল (লিটাৰত)?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "60",
+        "16",
+        "40"
+      ],
+      "as": [
+        "10",
+        "60",
+        "16",
+        "40"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In vessel A, milk = 180 L, so water = 180 / 3 = 60 L. In vessel B, let water = x L, so milk = 2x L. Pouring B into A gives (180 + 2x) / (60 + x) = 11 / 4. Cross-multiplying: 720 + 8x = 660 + 11x, so 3x = 60 and x = 20. Initial milk in vessel B = 2x = 40 litres.",
+      "as": "পাত্ৰ A-ত গাখীৰ = 180 লিটাৰ আৰু পানী = 60 লিটাৰ। পাত্ৰ B-ত পানী x লিটাৰ হ'লে গাখীৰ 2x লিটাৰ। B-ক A-ত ঢালি দিলে (180 + 2x) / (60 + x) = 11 / 4 হয়, যাৰ পৰা 3x = 60 অৰ্থাৎ x = 20। গতিকে পাত্ৰ B-ত গাখীৰ আছিল 2 × 20 = 40 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002212",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a 160 litre mixture of milk and water, the quantity of water is 35%. The milkman gave 40 litres from this mixture to a customer and added x litres of pure milk to the remaining mixture, as a result of which the percentage of water in the resulting mixture became 30%. What is the value of x?",
+      "as": "গাখীৰ আৰু পানীৰ 160 লিটাৰ মিশ্ৰণত পানীৰ পৰিমাণ 35%। গোৱালাজনে এই মিশ্ৰণৰ পৰা 40 লিটাৰ এজন গ্ৰাহকক দি বাকী মিশ্ৰণত x লিটাৰ বিশুদ্ধ গাখীৰ মিহলালে, যাৰ ফলত নতুন মিশ্ৰণত পানীৰ শতাংশ 30% হ'ল। x-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "25",
+        "30",
+        "15"
+      ],
+      "as": [
+        "20",
+        "25",
+        "30",
+        "15"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "After giving away 40 litres, 160 − 40 = 120 litres remain, containing 35% water = 0.35 × 120 = 42 litres of water. After adding x litres of pure milk, water becomes 30%: 42 / (120 + x) = 30 / 100 = 3 / 10. Solving: 360 + 3x = 420 gives 3x = 60, so x = 20 litres.",
+      "as": "40 লিটাৰ দিয়াৰ পিছত বাকী 120 লিটাৰ মিশ্ৰণত পানী = 120-ৰ 35% = 42 লিটাৰ। x লিটাৰ গাখীৰ মিহলোৱাত পানী 30% হয়, অৰ্থাৎ 42 / (120 + x) = 30 / 100। ইয়াৰ পৰা 360 + 3x = 420 অৰ্থাৎ x = 20 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002213",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a mixture, the ratio of wine to water is 5:1. On adding 5 litres of water to it, the ratio of wine to water becomes 5:2. What is the quantity of wine in the mixture?",
+      "as": "এটা মিশ্ৰণত সুৰা আৰু পানীৰ অনুপাত 5:1। তাত 5 লিটাৰ পানী মিহলালে সুৰা আৰু পানীৰ অনুপাত 5:2 হয়। মিশ্ৰণত সুৰাৰ পৰিমাণ কিমান?"
+    },
+    "options": {
+      "en": [
+        "22 litres",
+        "24 litres",
+        "26 litres",
+        "None of these"
+      ],
+      "as": [
+        "22 লিটাৰ",
+        "24 লিটাৰ",
+        "26 লিটাৰ",
+        "ইয়াৰ কোনো এটা নহয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the initial quantities of wine and water be 5x and x litres respectively. Adding 5 litres of water gives 5x / (x + 5) = 5 / 2. Cross-multiplying: 10x = 5x + 25, or 2x = x + 5, so x = 5. Hence, quantity of wine = 5 × 5 = 25 litres, which is none of the given options.",
+      "as": "ধৰা হ'ল সুৰা 5x লিটাৰ আৰু পানী x লিটাৰ। 5 লিটাৰ পানী মিহলালে 5x / (x + 5) = 5 / 2 হ'ব, যাৰ পৰা 2x = x + 5 অৰ্থাৎ x = 5। গতিকে সুৰাৰ পৰিমাণ = 5 × 5 = 25 লিটাৰ, যিটো দিয়া বিকল্পসমূহৰ কোনো এটাতে নাই।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002214",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A vessel has 72 litres of pure milk in which 18 litres of water is added. If 45 litres of mixture is taken out from the resulting mixture of the vessel, how much milk (in litres) will remain in the vessel?",
+      "as": "এটা পাত্ৰত 72 লিটাৰ বিশুদ্ধ গাখীৰ আছে য'ত 18 লিটাৰ পানী মিহলোৱা হ'ল। যদি পাত্ৰৰ পৰিণামী মিশ্ৰণৰ পৰা 45 লিটাৰ মিশ্ৰণ উলিয়াই লোৱা হয়, তেন্তে পাত্ৰত কিমান গাখীৰ (লিটাৰত) বাকী থাকিব?"
+    },
+    "options": {
+      "en": [
+        "60",
+        "36",
+        "42",
+        "None of these"
+      ],
+      "as": [
+        "60",
+        "36",
+        "42",
+        "ইয়াৰ কোনো এটা নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total initial mixture = 72 + 18 = 90 litres, with milk : water = 72 : 18 = 4 : 1. After removing 45 litres, the remaining mixture is 90 − 45 = 45 litres, which retains the same 4 : 1 ratio. Thus, remaining milk = (4 / 5) × 45 = 36 litres.",
+      "as": "মুঠ মিশ্ৰণ = 72 + 18 = 90 লিটাৰ, য'ত গাখীৰ : পানী = 72 : 18 = 4 : 1। 45 লিটাৰ উলিওৱাৰ পিছত বাকী থকা 45 লিটাৰতো অনুপাত 4 : 1 থাকিব। গতিকে বাকী গাখীৰ = (4 / 5) × 45 = 36 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002215",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There are two vessels A and B. Vessel A has 40 litres of pure milk and vessel B has 22 litres of pure water. 8 litres of milk is taken out from vessel A and mixed into vessel B. After this, 6 litres of mixture (milk and water) is taken out from vessel B and mixed into vessel A. What is the ratio of pure milk in vessel A to pure water in vessel B?",
+      "as": "দুটা পাত্ৰ A আৰু B আছে। পাত্ৰ A-ত 40 লিটাৰ বিশুদ্ধ গাখীৰ আৰু B-ত 22 লিটাৰ বিশুদ্ধ পানী আছে। A-ৰ পৰা 8 লিটাৰ গাখীৰ B-ত মিহলোৱা হয়। তাৰ পিছত B-ৰ পৰা 6 লিটাৰ মিশ্ৰণ A-ত মিহলোৱা হয়। পাত্ৰ A-ত বিশুদ্ধ গাখীৰ আৰু B-ত বিশুদ্ধ পানীৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "14 : 9",
+        "21 : 11",
+        "24 : 13",
+        "14 : 5"
+      ],
+      "as": [
+        "14 : 9",
+        "21 : 11",
+        "24 : 13",
+        "14 : 5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "After transferring 8 L milk from A to B, A has 32 L milk and B has 8 L milk + 22 L water = 30 L (ratio 4:11). Removing 6 L from B transfers (4/15)×6 = 8/5 L milk and (11/15)×6 = 22/5 L water to A. Now pure milk in A = 32 + 8/5 = 168/5 L, and pure water in B = 22 − 22/5 = 88/5 L. Ratio = 168 : 88 = 21 : 11.",
+      "as": "8 লিটাৰ গাখীৰ B-ত দিয়াত B-ত গাখীৰ : পানী = 8 : 22 = 4 : 11 হয়। ইয়াৰ পৰা 6 লিটাৰ মিশ্ৰণত গাখীৰ = 8/5 লিটাৰ আৰু পানী = 22/5 লিটাৰ। এতিয়া A-ত গাখীৰ = 32 + 8/5 = 168/5 লিটাৰ আৰু B-ত পানী = 22 − 22/5 = 88/5 লিটাৰ। অনুপাত = 168 : 88 = 21 : 11।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002216",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A one litre mixture of alcohol and water contains 30% water. What additional quantity of alcohol should be added to the mixture so that the water in the resulting mixture becomes 15%?",
+      "as": "এলকহল আৰু পানীৰ এক লিটাৰ মিশ্ৰণত 30% পানী আছে। মিশ্ৰণত কিমান অতিৰিক্ত এলকহল মিহলালে পৰিণামী মিশ্ৰণত পানীৰ পৰিমাণ 15% হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0.5 litres",
+        "2 litres",
+        "3 litres",
+        "1 litre"
+      ],
+      "as": [
+        "0.5 লিটাৰ",
+        "2 লিটাৰ",
+        "3 লিটাৰ",
+        "1 লিটাৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In 1 litre of the mixture, water = 30% of 1 = 0.3 litres and alcohol = 0.7 litres. Let x litres of alcohol be added so that water becomes 15% of the new total (1 + x). Then 0.3 / (1 + x) = 15 / 100 = 3 / 20, giving 6 = 3 + 3x, so x = 1 litre.",
+      "as": "1 লিটাৰ মিশ্ৰণত পানী = 0.3 লিটাৰ আৰু এলকহল = 0.7 লিটাৰ। ধৰা হ'ল x লিটাৰ এলকহল মিহলোৱা হ'ল। তেন্তে 0.3 / (1 + x) = 15 / 100, যাৰ পৰা 6 = 3 + 3x অৰ্থাৎ x = 1 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002217",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A vessel contains x litres of a mixture of liquid A and liquid B in the corresponding ratio 2:3. 6 litres each of liquid A and B were added to the mixture in that vessel, as a result of which the quantity of liquid A in the vessel became 18 litres less than the quantity of liquid B. What is the value of x?",
+      "as": "এটা পাত্ৰত তৰল A আৰু তৰল B-ৰ x লিটাৰ মিশ্ৰণ 2:3 অনুপাতত আছে। প্ৰতিটো তৰল A আৰু B-ৰ 6 লিটাৰকৈ মিশ্ৰণত মিহলোৱাত পাত্ৰটোত তৰল A-ৰ পৰিমাণ তৰল B-তকৈ 18 লিটাৰ কম হ'ল। x-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "100",
+        "75",
+        "90",
+        "80"
+      ],
+      "as": [
+        "100",
+        "75",
+        "90",
+        "80"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let initial quantities of liquid A and liquid B be 2y and 3y litres (so x = 5y). After adding 6 litres of each, the new quantities are (2y + 6) and (3y + 6). Their difference remains (3y + 6) − (2y + 6) = y = 18 litres. Thus, x = 5 × 18 = 90 litres.",
+      "as": "ধৰা হ'ল আৰম্ভণিতে তৰল A = 2y আৰু B = 3y লিটাৰ (x = 5y)। দুয়োটাতে 6 লিটাৰকৈ যোগ দিলেও পাৰ্থক্য একে থাকিব: (3y + 6) − (2y + 6) = 18, অৰ্থাৎ y = 18। গতিকে x = 5 × 18 = 90 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002218",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two vessels A and B contain mixtures of acid and water. In A and B, the ratios of acid to water are 7:3 and 4:1 respectively. They are mixed in the ratio 1:2. What is the ratio of acid to water in the obtained mixture?",
+      "as": "দুটা পাত্ৰ A আৰু B-ত এচিড আৰু পানীৰ মিশ্ৰণ আছে। A আৰু B-ত এচিড আৰু পানীৰ অনুপাত ক্ৰমে 7:3 আৰু 4:1। সিহঁতক 1:2 অনুপাতত মিহলোৱা হ'ল। পোৱা মিশ্ৰণত এচিড আৰু পানীৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "23 : 7",
+        "16 : 7",
+        "25 : 9",
+        "3 : 1"
+      ],
+      "as": [
+        "23 : 7",
+        "16 : 7",
+        "25 : 9",
+        "3 : 1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In vessel A, acid = 7/10 and water = 3/10. In vessel B, acid = 4/5 = 8/10 and water = 1/5 = 2/10. Mixing A and B in the ratio 1 : 2 gives acid = 1×7 + 2×8 = 23 and water = 1×3 + 2×2 = 7, so the ratio is 23 : 7. (Note: the book's answer key prints (d) 3:1 by mistakenly mixing in a 1:1 ratio.)",
+      "as": "পাত্ৰ A-ত এচিড : পানী = 7 : 3 (মুঠ 10) আৰু পাত্ৰ B-ত 4 : 1 = 8 : 2 (মুঠ 10)। সিহঁতক 1 : 2 অনুপাতত মিহলালে এচিড = 7 + 2×8 = 23 আৰু পানী = 3 + 2×2 = 7, অৰ্থাৎ অনুপাত 23 : 7 (বিকল্প a; কিতাপৰ সমাধানত ভুলতে 1:1 অনুপাত লৈ d দিয়া আছে)।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002219",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In what ratio should coffee powder costing ₹2500 per kg be mixed with coffee powder costing ₹1500 per kg so that the price of the mixture becomes ₹2250 per kg?",
+      "as": "প্ৰতি কেজি ₹2500 দামৰ কফি পাউদাৰ প্ৰতি কেজি ₹1500 দামৰ কফি পাউদাৰৰ সৈতে কি অনুপাতত মিহলালে মিশ্ৰণৰ মূল্য প্ৰতি কেজি ₹2250 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1 : 4",
+        "4 : 1",
+        "3 : 1",
+        "1 : 3"
+      ],
+      "as": [
+        "1 : 4",
+        "4 : 1",
+        "3 : 1",
+        "1 : 3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Applying the rule of alligation between ₹2500 per kg and ₹1500 per kg to obtain a mixture worth ₹2250 per kg, the required ratio is (2250 − 1500) : (2500 − 2250) = 750 : 250. Dividing by 250 gives 3 : 1.",
+      "as": "প্ৰতি কেজি ₹2500 দামৰ কফি পাউদাৰ আৰু ₹1500 দামৰ কফি পাউদাৰ মিহলাই ₹2250 প্ৰতি কেজি মূল্যৰ মিশ্ৰণ পাবলৈ মিশ্ৰণৰ নিয়ম ব্যৱহাৰ কৰিলে অনুপাত হ'ব (2250 − 1500) : (2500 − 2250) = 750 : 250 = 3 : 1।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002220",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A drum contains 80 litres of ethanol. 20 litres of this liquid is drawn out and replaced with water. 20 litres of this mixture is again drawn out and replaced with water. How much water (in litres) is now present in this drum?",
+      "as": "এটা ড্ৰামত 80 লিটাৰ ইথানল আছে। এই তৰলৰ পৰা 20 লিটাৰ উলিয়াই পানীৰে সলনি কৰা হ'ল। এই মিশ্ৰণৰ 20 লিটাৰ পুনৰ উলিয়াই পানীৰে সলনি কৰা হ'ল। এতিয়া এই ড্ৰামত কিমান পানী (লিটাৰত) আছে?"
+    },
+    "options": {
+      "en": [
+        "45",
+        "40",
+        "35",
+        "44"
+      ],
+      "as": [
+        "45",
+        "40",
+        "35",
+        "44"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the repeated replacement formula for 2 operations, remaining ethanol = 80 × (1 − 20/80)^2 = 80 × (3/4)^2 = 80 × (9/16) = 45 litres. Since the total capacity of the drum remains 80 litres, the quantity of water present = 80 − 45 = 35 litres.",
+      "as": "দুবাৰ সলনি কৰাৰ পিছত বাকী থকা ইথানল = 80 × (1 − 20/80)^2 = 80 × (3/4)^2 = 45 লিটাৰ। মুঠ আয়তন 80 লিটাৰ হোৱাত ড্ৰামত থকা পানীৰ পৰিমাণ = 80 − 45 = 35 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002221",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Mixture A has 10% acid and mixture B has 30% acid. In what ratio should mixture A be mixed with mixture B so as to obtain a mixture with 25% acid?",
+      "as": "মিশ্ৰণ A-ত 10% এচিড আৰু মিশ্ৰণ B-ত 30% এচিড আছে। মিশ্ৰণ A-ক মিশ্ৰণ B-ৰ সৈতে কি অনুপাতত মিহলালে 25% এচিড পোৱা যাব?"
+    },
+    "options": {
+      "en": [
+        "1 : 2",
+        "3 : 1",
+        "1 : 3",
+        "2 : 1"
+      ],
+      "as": [
+        "1 : 2",
+        "3 : 1",
+        "1 : 3",
+        "2 : 1"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "By the rule of alligation between 10% acid (mixture A) and 30% acid (mixture B) to obtain a 25% acid mixture, the ratio A : B is (30 − 25) : (25 − 10) = 5 : 15. Dividing both terms by 5 gives 1 : 3.",
+      "as": "10% এচিড থকা মিশ্ৰণ A আৰু 30% এচিড থকা মিশ্ৰণ B মিহলাই 25% এচিডযুক্ত মিশ্ৰণ পাবলৈ মিশ্ৰণৰ নিয়ম ব্যৱহাৰ কৰিলে মিশ্ৰণ A আৰু B-ৰ অনুপাত হ'ব (30 − 25) : (25 − 10) = 5 : 15 = 1 : 3।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002222",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two varieties of sugar are mixed together in a certain ratio. The price per kg of the mixture is ₹0.50 less than the cost of superior quality sugar and ₹0.75 more than the cost of inferior quality sugar. In what ratio have the superior quality sugar and inferior quality sugar been mixed?",
+      "as": "চেনিৰ দুটা জাত এক নিৰ্দিষ্ট অনুপাতত মিহলোৱা হ'ল। মিশ্ৰণৰ প্ৰতি কেজি দাম উচ্চ মানৰ চেনিৰ দামতকৈ ₹0.50 কম আৰু নিম্ন মানৰ চেনিৰ দামতকৈ ₹0.75 বেছি। উচ্চ মানৰ চেনি আৰু নিম্ন মানৰ চেনি কি অনুপাতত মিহলোৱা হৈছে?"
+    },
+    "options": {
+      "en": [
+        "5 : 2",
+        "2 : 3",
+        "3 : 2",
+        "5 : 1"
+      ],
+      "as": [
+        "5 : 2",
+        "2 : 3",
+        "3 : 2",
+        "5 : 1"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the mixture price be ₹x/kg. Then superior sugar costs (x + 0.50) and inferior sugar costs (x − 0.75). By alligation, the ratio of superior to inferior sugar is (x − (x − 0.75)) : ((x + 0.50) − x) = 0.75 : 0.50 = 3 : 2. (Note: the book's answer key prints (b) 2:3 by reversing the order in its alligation diagram.)",
+      "as": "ধৰা হ'ল মিশ্ৰণৰ মূল্য ₹x। তেন্তে উচ্চ মানৰ চেনি = x + 0.50 আৰু নিম্ন মানৰ চেনি = x − 0.75। মিশ্ৰণৰ নিয়ম অনুসৰি উচ্চ : নিম্ন = 0.75 : 0.50 = 3 : 2 (বিকল্প c; কিতাপৰ সমাধানত ক্ৰম ওলোটা হোৱাত b ছপা হৈছে)।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002223",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One litre of water weighs 1 kilogram and one litre of another liquid weighs 1.340 kilograms. If both are mixed, the weight of their mixture becomes 1.270 kilograms per litre. Tell the ratio of their volumes in a one litre mixture?",
+      "as": "এক লিটাৰ পানীৰ ওজন 1 কিলোগ্ৰাম আৰু এক লিটাৰ আন এটা তৰলৰ ওজন 1.340 কিলোগ্ৰাম। যদি দুয়োটা মিহলোৱা হয় তেন্তে মিশ্ৰণৰ ওজন প্ৰতি লিটাৰত 1.270 কিলোগ্ৰাম হয়। এক লিটাৰ মিশ্ৰণত সিহঁতৰ আয়তনৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "27 : 34",
+        "7 : 17",
+        "17 : 24",
+        "7 : 27"
+      ],
+      "as": [
+        "27 : 34",
+        "7 : 17",
+        "17 : 24",
+        "7 : 27"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the rule of alligation between water (1.000 kg/L) and the other liquid (1.340 kg/L) to get a mixture of 1.270 kg/L, the ratio of their volumes is (1.340 − 1.270) : (1.270 − 1.000) = 0.07 : 0.27 = 7 : 27.",
+      "as": "এক লিটাৰ পানীৰ ওজন 1.000 কেজি আৰু আন তৰলৰ ওজন 1.340 কেজি, আনহাতে মিশ্ৰণৰ ওজন 1.270 কেজি। মিশ্ৰণৰ নিয়ম ব্যৱহাৰ কৰিলে সিহঁতৰ আয়তনৰ অনুপাত হ'ব (1.340 − 1.270) : (1.270 − 1.000) = 0.07 : 0.27 = 7 : 27।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002224",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "An 80 litre mixture of milk and water contains 10% milk. How much milk (in litres) will have to be added to make the percentage of water in the mixture 80%?",
+      "as": "গাখীৰ আৰু পানীৰ 80 লিটাৰ মিশ্ৰণত 10% গাখীৰ আছে। মিশ্ৰণত পানীৰ শতাংশ 80% কৰিবলৈ কিমান গাখীৰ (লিটাৰত) মিহলাব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "as": [
+        "8",
+        "9",
+        "10",
+        "12"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In 80 litres, milk = 10% of 80 = 8 litres, and water = 72 litres. To make water 80% of the new mixture (so milk becomes 20%), we set 72 / (80 + x) = 80 / 100 = 4 / 5, where x is added milk. Solving gives 360 = 320 + 4x, so x = 10 litres.",
+      "as": "80 লিটাৰত গাখীৰ = 8 লিটাৰ আৰু পানী = 72 লিটাৰ। পানীৰ পৰিমাণ 80% কৰিবলৈ হ'লে গাখীৰ 20% হ'ব লাগিব, অৰ্থাৎ 72 / (80 + x) = 80 / 100 = 4 / 5। ইয়াৰ পৰা 360 = 320 + 4x, গতিকে x = 10 লিটাৰ।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002225",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In what ratio should sugar costing ₹30 per kg be mixed with sugar costing ₹45 per kg so that selling this mixture at ₹42 per kg gives a 20% profit?",
+      "as": "প্ৰতি কেজি ₹30 দামৰ চেনিক প্ৰতি কেজি ₹45 দামৰ চেনিৰ সৈতে কি অনুপাতত মিহলালে মিশ্ৰণটো ₹42 প্ৰতি কেজি দৰত বিক্ৰী কৰিলে 20% লাভ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2 : 1",
+        "2 : 3",
+        "5 : 2",
+        "3 : 7"
+      ],
+      "as": [
+        "2 : 1",
+        "2 : 3",
+        "5 : 2",
+        "3 : 7"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Selling price of the mixture is ₹42 at 20% profit, so its cost price is 42 × (100 / 120) = ₹35 per kg. By alligation between ₹30 and ₹45 with mean ₹35, the ratio is (45 − 35) : (35 − 30) = 10 : 5 = 2 : 1.",
+      "as": "20% লাভত বিক্ৰীমূল্য ₹42 হোৱাত মিশ্ৰণটোৰ ক্ৰয়মূল্য = 42 × (100/120) = ₹35 প্ৰতি কেজি। ₹30 আৰু ₹45-ৰ মাজত ₹35 লৈ মিশ্ৰণৰ নিয়ম ব্যৱহাৰ কৰিলে অনুপাত হ'ব (45 − 35) : (35 − 30) = 10 : 5 = 2 : 1।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002226",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In what ratio should tea costing ₹240 per kg be mixed with tea costing ₹280 per kg so that selling this mixture at the rate of ₹324 per kg gives a 20% profit?",
+      "as": "প্ৰতি কেজি ₹240 দামৰ চাহক প্ৰতি কেজি ₹280 দামৰ চাহৰ সৈতে কি অনুপাতত মিহলালে মিশ্ৰণটো ₹324 প্ৰতি কেজি দৰত বিক্ৰী কৰিলে 20% লাভ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1 : 1",
+        "1 : 2",
+        "1 : 3",
+        "1 : 4"
+      ],
+      "as": [
+        "1 : 1",
+        "1 : 2",
+        "1 : 3",
+        "1 : 4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since the mixture is sold at ₹324 per kg for a 20% profit, the cost price of the mixture is 324 × (100 / 120) = ₹270 per kg. Applying alligation between ₹240 and ₹280 with mean ₹270 gives (280 − 270) : (270 − 240) = 10 : 30 = 1 : 3.",
+      "as": "20% লাভত বিক্ৰীমূল্য ₹324 হোৱাত মিশ্ৰণৰ ক্ৰয়মূল্য = 324 × (100/120) = ₹270 প্ৰতি কেজি। ₹240 আৰু ₹280-ৰ মাজত ₹270 লৈ মিশ্ৰণৰ নিয়ম ব্যৱহাৰ কৰিলে অনুপাত = (280 − 270) : (270 − 240) = 10 : 30 = 1 : 3।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002227",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three boxes whose capacities are 24 kg, 36 kg, and 84 kg are completely filled with three types of wheat A, B, and C respectively. All three boxes are emptied, and after mixing the three types of wheat well, the mixture is refilled into the three boxes. What will be the quantity (in kg) of type A wheat in the third box?",
+      "as": "তিনিটা বাকচ যাৰ ধাৰণক্ষমতা 24 কেজি, 36 কেজি আৰু 84 কেজি, ক্ৰমে A, B আৰু C তিনিবিধ ঘেঁহুৰে সম্পূৰ্ণকৈ ভৰ্তি আছে। তিনিওটা বাকচ খালী কৰি ঘেঁহুখিনি ভালদৰে মিহলাই পুনৰ বাকচকেইটাত ভৰোৱা হ'ল। তৃতীয় বাকচটোত A প্ৰকাৰৰ ঘেঁহুৰ পৰিমাণ (কেজিত) কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "as": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The ratio of the three types of wheat A : B : C in the uniform mixture is 24 : 36 : 84 = 2 : 3 : 7 (sum = 12). When the 84 kg third box is filled with this mixture, the quantity of type A wheat in it = (2 / 12) × 84 = 14 kg.",
+      "as": "মিশ্ৰণত তিনিওবিধ ঘেঁহুৰ অনুপাত A : B : C = 24 : 36 : 84 = 2 : 3 : 7 (মুঠ 12 ভাগ)। 84 কেজিৰ তৃতীয় বাকচটোত A প্ৰকাৰৰ ঘেঁহুৰ পৰিমাণ হ'ব = (2 / 12) × 84 = 14 কেজি।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002228",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "30 grams of sugar was dissolved in 180 ml of water in vessel A, 40 grams of sugar was dissolved in 280 ml of water in vessel B, and 20 grams of sugar was dissolved in 100 ml of water in vessel C. How is the solution of vessel B?",
+      "as": "পাত্ৰ A-ত 30 গ্ৰাম চেনি 180 মিলি পানীত মিহলোৱা হ'ল, পাত্ৰ B-ত 40 গ্ৰাম চেনি 280 মিলি পানীত আৰু পাত্ৰ C-ত 20 গ্ৰাম চেনি 100 মিলি পানীত মিহলোৱা হ'ল। পাত্ৰ B-ৰ দ্ৰৱটো কেনেকুৱা?"
+    },
+    "options": {
+      "en": [
+        "Sweeter than the solution of C",
+        "Sweeter than the solution of A",
+        "Equally sweet as the solution of C",
+        "Less sweet than the solution of C"
+      ],
+      "as": [
+        "C-ৰ দ্ৰৱতকৈ বেছি মিঠা",
+        "A-ৰ দ্ৰৱতকৈ বেছি মিঠা",
+        "C-ৰ দ্ৰৱৰ সমান মিঠা",
+        "C-ৰ দ্ৰৱতকৈ কম মিঠা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Sugar concentration (g/ml): Vessel A = 30/180 = 1/6 ≈ 0.167, Vessel B = 40/280 = 1/7 ≈ 0.143, and Vessel C = 20/100 = 1/5 = 0.200. Since 1/7 < 1/6 < 1/5, the solution in vessel B has the lowest sugar concentration and is less sweet than the solution of C.",
+      "as": "প্ৰতি মিলি পানীত চেনিৰ পৰিমাণ: A = 30/180 = 1/6 গ্ৰাম, B = 40/280 = 1/7 গ্ৰাম আৰু C = 20/100 = 1/5 গ্ৰাম। যিহেতু 1/7 < 1/5, সেয়েহে পাত্ৰ B-ৰ দ্ৰৱ C-ৰ দ্ৰৱতকৈ কম মিঠা।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002229",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The average monthly salary of all employees in a company was ₹5000. The given monthly average salaries of male and female employees were ₹5200 and ₹4200 respectively. What is the percentage of male employees working in the company?",
+      "as": "এটা কোম্পানীৰ সকলো কৰ্মচাৰীৰ মাহেকীয়া গড় দৰমহা ₹5000 আছিল। পুৰুষ আৰু মহিলা কৰ্মচাৰীৰ মাহেকীয়া গড় দৰমহা ক্ৰমে ₹5200 আৰু ₹4200 আছিল। কোম্পানীটোত কৰ্মৰত পুৰুষ কৰ্মচাৰীৰ শতাংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "75%",
+        "80%",
+        "85%",
+        "90%"
+      ],
+      "as": [
+        "75%",
+        "80%",
+        "85%",
+        "90%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using the rule of alligation between male average salary (₹5200) and female average salary (₹4200) with overall average ₹5000, the ratio of male to female employees is (5000 − 4200) : (5200 − 5000) = 800 : 200 = 4 : 1 (sum = 5). Thus, percentage of male employees = (4 / 5) × 100 = 80%.",
+      "as": "পুৰুষ (₹5200) আৰু মহিলা (₹4200)-ৰ গড় দৰমহাৰ মাজত মুঠ গড় ₹5000 লৈ মিশ্ৰণৰ নিয়ম ব্যৱহাৰ কৰিলে পুৰুষ : মহিলা = (5000 − 4200) : (5200 − 5000) = 800 : 200 = 4 : 1 (মুঠ 5)। গতিকে পুৰুষ কৰ্মচাৰীৰ শতাংশ = (4 / 5) × 100 = 80%।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002230",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A sample of milk contains 50% water. If 1/3 part of this milk is mixed with an equal quantity of pure milk, then to what percentage will the quantity of water in the new mixture decrease?",
+      "as": "গাখীৰৰ এটা নমুনাত 50% পানী আছে। যদি এই গাখীৰৰ 1/3 অংশ সমান পৰিমাণৰ বিশুদ্ধ গাখীৰৰ সৈতে মিহলোৱা হয়, তেন্তে নতুন মিশ্ৰণত পানীৰ পৰিমাণ কিমান শতাংশলৈ হ্ৰাস পাব?"
+    },
+    "options": {
+      "en": [
+        "25%",
+        "30%",
+        "35%",
+        "40%"
+      ],
+      "as": [
+        "25%",
+        "30%",
+        "35%",
+        "40%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the original sample be 150 ml (75 ml milk, 75 ml water). Taking 1/3 of it gives 50 ml of the sample (25 ml milk, 25 ml water), which is mixed with 50 ml of pure milk. The new 100 ml mixture contains 25 ml of water, which is (25 / 100) × 100 = 25%.",
+      "as": "ধৰা হ'ল নমুনাৰ মুঠ পৰিমাণ 150 মিলি। ইয়াৰ 1/3 অংশ অৰ্থাৎ 50 মিলিত (25 মিলি গাখীৰ + 25 মিলি পানী) সমান পৰিমাণৰ অৰ্থাৎ 50 মিলি বিশুদ্ধ গাখীৰ মিহলালে মুঠ 100 মিলি মিশ্ৰণত পানী থাকিব 25 মিলি, অৰ্থাৎ 25%।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002231",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two glasses of equal volume are half and three-quarters full of milk respectively. Later they are filled to the brim by adding water. Thereafter, their liquid is poured into another vessel. What is the ratio of milk to water in this vessel?",
+      "as": "সমান আয়তনৰ দুটা গিলাচ ক্ৰমে আধা আৰু তিনি-চতুৰ্থাংশ গাখীৰেৰে ভৰ্তি আছে। পিছত তাত পানী মিহলাই সম্পূৰ্ণকৈ ভৰাই দিয়া হয়। তাৰ পিছত সিহঁতৰ তৰল আন এটা পাত্ৰত ঢালি দিয়া হয়। এই পাত্ৰত গাখীৰ আৰু পানীৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "1:3",
+        "2:3",
+        "3:2",
+        "5:3"
+      ],
+      "as": [
+        "1:3",
+        "2:3",
+        "3:2",
+        "5:3"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let each glass have volume v. The first glass has (1/2)v milk and (1/2)v water; the second glass has (3/4)v milk and (1/4)v water. Combining them in another vessel gives total milk = (1/2 + 3/4)v = (5/4)v and total water = (1/2 + 1/4)v = (3/4)v, so the ratio is 5 : 3.",
+      "as": "ধৰা হ'ল প্ৰতিটো গিলাচৰ আয়তন v। প্ৰথম গিলাচত গাখীৰ (1/2)v আৰু পানী (1/2)v। দ্বিতীয় গিলাচত গাখীৰ (3/4)v আৰু পানী (1/4)v। আন এটা পাত্ৰত ঢালিলে মুঠ গাখীৰ = (1/2 + 3/4)v = 5v/4 আৰু মুঠ পানী = (1/2 + 1/4)v = 3v/4। গতিকে অনুপাত = 5 : 3।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002232",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Mixture and alligation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A bottle contains 20 litres of liquid A. 4 litres of liquid A is taken out from it and the same quantity of liquid B is poured back. Again, 4 litres of the mixture is taken out and the same quantity of liquid B is poured back. What is the ratio of the quantity of liquid A to the quantity of liquid B in the final mixture?",
+      "as": "এটা বটলত তৰল A-ৰ 20 লিটাৰ পৰিমাণ আছে। ইয়াৰ পৰা 4 লিটাৰ উলিয়াই সমান পৰিমাণৰ তৰল B ঢালি দিয়া হয়। পুনৰ মিশ্ৰণৰ 4 লিটাৰ উলিয়াই সমান পৰিমাণৰ তৰল B ঢালি দিয়া হয়। অন্তিম মিশ্ৰণত তৰল A আৰু তৰল B-ৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "4 : 1",
+        "5 : 1",
+        "16 : 9",
+        "17 : 8"
+      ],
+      "as": [
+        "4 : 1",
+        "5 : 1",
+        "16 : 9",
+        "17 : 8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "After two replacements of 4 litres out of 20 litres, the fraction of liquid A remaining in the mixture is ((20 − 4) / 20)^2 = (16 / 20)^2 = (4 / 5)^2 = 16 / 25. Therefore, liquid B makes up 1 − 16/25 = 9/25 of the mixture, giving the ratio A : B = 16 : 9.",
+      "as": "দুবাৰ সলনি কৰাৰ পিছত অন্তিম মিশ্ৰণত তৰল A-ৰ অংশ = ((20 − 4) / 20)^2 = (4 / 5)^2 = 16 / 25। গতিকে তৰল B-ৰ অংশ = 1 − 16/25 = 9 / 25। সেয়েহে তৰল A আৰু তৰল B-ৰ অনুপাত = 16 : 9।"
+    },
+    "source": "Mixture and alligation (mixture_and_alligation_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

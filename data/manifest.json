@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-10T14:45:46.575620+00:00",
-  "total": 4576,
-  "verified": 4576,
+  "updated": "2026-12-10T15:01:48.338585+00:00",
+  "total": 4815,
+  "verified": 4815,
   "chunk_size": 500,
   "total_pages": 10,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 132,
-      "medium": 4442,
+      "medium": 4681,
       "hard": 2
     },
     "language": {
-      "as": 4576,
-      "en": 4576
+      "as": 4815,
+      "en": 4815
     },
     "period": {
       "Medieval": 6,
-      "General": 4570
+      "General": 4809
     }
   },
   "health": {
@@ -31,10 +31,10 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 45.7,
+  "avg_words": 46.0,
   "subjects_count": 4,
   "topics": 11,
-  "subtopics": 44,
+  "subtopics": 45,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,8 +183,8 @@
     },
     {
       "name": "Mathematics",
-      "count": 3602,
-      "verified": 3602,
+      "count": 3841,
+      "verified": 3841,
       "first_page": 0,
       "first_index": 93,
       "topics": [
@@ -440,41 +440,49 @@
         },
         {
           "name": "Geometry",
-          "count": 378,
-          "verified": 378,
+          "count": 617,
+          "verified": 617,
           "first_page": 6,
           "first_index": 3317,
           "subtopics": [
             {
+              "name": "Area and perimeter",
+              "count": 239,
+              "verified": 239,
+              "first_page": 6,
+              "first_index": 3317,
+              "subsubtopics": []
+            },
+            {
               "name": "Circles",
               "count": 69,
               "verified": 69,
-              "first_page": 6,
-              "first_index": 3317,
+              "first_page": 7,
+              "first_index": 3556,
               "subsubtopics": []
             },
             {
               "name": "Coordinate geometry",
               "count": 13,
               "verified": 13,
-              "first_page": 6,
-              "first_index": 3386,
+              "first_page": 7,
+              "first_index": 3625,
               "subsubtopics": []
             },
             {
               "name": "Lines and angles",
               "count": 76,
               "verified": 76,
-              "first_page": 6,
-              "first_index": 3399,
+              "first_page": 7,
+              "first_index": 3638,
               "subsubtopics": []
             },
             {
               "name": "Mixed geometry",
               "count": 147,
               "verified": 147,
-              "first_page": 6,
-              "first_index": 3475,
+              "first_page": 7,
+              "first_index": 3714,
               "subsubtopics": []
             },
             {
@@ -482,7 +490,7 @@
               "count": 73,
               "verified": 73,
               "first_page": 7,
-              "first_index": 3622,
+              "first_index": 3861,
               "subsubtopics": []
             }
           ]
@@ -494,21 +502,21 @@
       "count": 881,
       "verified": 881,
       "first_page": 7,
-      "first_index": 3695,
+      "first_index": 3934,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
           "first_page": 7,
-          "first_index": 3695,
+          "first_index": 3934,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
               "first_page": 7,
-              "first_index": 3695,
+              "first_index": 3934,
               "subsubtopics": []
             },
             {
@@ -516,7 +524,7 @@
               "count": 541,
               "verified": 541,
               "first_page": 8,
-              "first_index": 4035,
+              "first_index": 4274,
               "subsubtopics": []
             }
           ]

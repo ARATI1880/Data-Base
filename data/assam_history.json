@@ -77815,6 +77815,4870 @@
     "verified": true
   },
   {
+    "id": "MATH-001958",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x = (1/3)y and y = (1/2)z, then x : y : z is equal to—?",
+      "as": "যদি x = (1/3)y আৰু y = (1/2)z হয়, তেন্তে x : y : z-ৰ মান হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "3:2:1",
+        "1:2:6",
+        "1:3:6",
+        "2:4:6"
+      ],
+      "as": [
+        "3:2:1",
+        "1:2:6",
+        "1:3:6",
+        "2:4:6"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From x = (1/3)y, we get x / y = 1 / 3, so x : y = 1 : 3. From y = (1/2)z, we get y / z = 1 / 2, so y : z = 1 : 2 = 3 : 6. Combining the two ratios with y = 3 gives x : y : z = 1 : 3 : 6.",
+      "as": "দিয়া আছে x = (1/3)y, অৰ্থাৎ x / y = 1 / 3 বা x : y = 1 : 3। আকৌ y = (1/2)z, অৰ্থাৎ y / z = 1 / 2 বা y : z = 1 : 2 = 3 : 6। দুয়োটা অনুপাত সংযুক্ত কৰিলে x : y : z = 1 : 3 : 6 পোৱা যায়।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001959",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio 2^(1.5) : 2^(0.5) is equal to which of the following?",
+      "as": "2^(1.5) : 2^(0.5)-ৰ অনুপাত তলৰ কোনটোৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "2:1",
+        "3:1",
+        "6:1",
+        "3:2"
+      ],
+      "as": [
+        "2:1",
+        "3:1",
+        "6:1",
+        "3:2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "To simplify the ratio 2^(1.5) : 2^(0.5), divide both terms by 2^(0.5). Using the law of exponents a^m / a^n = a^(m − n), we get 2^(1.5 − 0.5) : 1 = 2^1 : 1 = 2 : 1. Therefore, the required ratio is 2 : 1.",
+      "as": "2^(1.5) : 2^(0.5) অনুপাতটো সৰল কৰিবলৈ দুয়োটা পদক 2^(0.5)-ৰে হৰণ কৰিব লাগিব। সূচকৰ নিয়ম a^m / a^n = a^(m − n) ব্যৱহাৰ কৰিলে পোৱা যায় 2^(1.5 − 0.5) : 1 = 2^1 : 1 = 2 : 1। গতিকে শুদ্ধ উত্তৰ হৈছে বিকল্প (a) 2:1।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001960",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the ratio of the fifth and sixth terms of the sequence 1, 3, 6, 10, .......?",
+      "as": "অনুক্ৰম 1, 3, 6, 10, .......-ৰ পঞ্চম আৰু ষষ্ঠ পদৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "5:6",
+        "5:7",
+        "7:5",
+        "6:5"
+      ],
+      "as": [
+        "5:6",
+        "5:7",
+        "7:5",
+        "6:5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In the sequence 1, 3, 6, 10, ..., the differences between consecutive terms are +2, +3, +4, and so on. Thus, the 5th term is 10 + 5 = 15, and the 6th term is 15 + 6 = 21. Their ratio is 15 : 21 = 5 : 7.",
+      "as": "1, 3, 6, 10, ... অনুক্ৰমটোত ক্ৰমিক পদসমূহৰ মাজৰ পাৰ্থক্য ক্ৰমে +2, +3, +4, ...। সেয়েহে পঞ্চম পদ হ'ব 10 + 5 = 15 আৰু ষষ্ঠ পদ হ'ব 15 + 6 = 21। গতিকে পঞ্চম আৰু ষষ্ঠ পদৰ অনুপাত হ'ব 15 : 21 = 5 : 7।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001961",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a : b = 7 : 9 and b : c = 15 : 7, then what is a : c?",
+      "as": "যদি a : b = 7 : 9 আৰু b : c = 15 : 7 হয়, তেন্তে a : c কিমান?"
+    },
+    "options": {
+      "en": [
+        "5:3",
+        "7:21",
+        "3:5",
+        "7:15"
+      ],
+      "as": [
+        "5:3",
+        "7:21",
+        "3:5",
+        "7:15"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "We have a / b = 7 / 9 and b / c = 15 / 7. Multiplying these two fractions gives a / c = (a / b) × (b / c) = (7 / 9) × (15 / 7) = 15 / 9 = 5 / 3. Hence, a : c = 5 : 3.",
+      "as": "ইয়াত a / b = 7 / 9 আৰু b / c = 15 / 7 দিয়া আছে। দুয়োটা ভগ্নাংশ পূৰণ কৰিলে পোৱা যায় a / c = (a / b) × (b / c) = (7 / 9) × (15 / 7) = 15 / 9 = 5 / 3। গতিকে a : c = 5 : 3।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001962",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a : b = 2/9 : 1/3, b : c = 2/7 : 5/14, and d : c = 7/10 : 3/5, then a : b : c : d is equal to—?",
+      "as": "যদি a : b = 2/9 : 1/3, b : c = 2/7 : 5/14 আৰু d : c = 7/10 : 3/5 হয়, তেন্তে a : b : c : d সমান হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "4:6:7:9",
+        "16:24:30:35",
+        "8:12:15:7",
+        "30:35:24:16"
+      ],
+      "as": [
+        "4:6:7:9",
+        "16:24:30:35",
+        "8:12:15:7",
+        "30:35:24:16"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Simplifying each ratio: a : b = 2/9 : 3/9 = 2 : 3; b : c = 4/14 : 5/14 = 4 : 5; and c : d = 3/5 : 7/10 = 6 : 7. Scaling a : b = 2 : 3 to 8 : 12 and b : c = 4 : 5 to 12 : 15 gives a : b : c = 8 : 12 : 15 = 16 : 24 : 30. Since c : d = 6 : 7 = 30 : 35, we get a : b : c : d = 16 : 24 : 30 : 35.",
+      "as": "প্ৰতিটো অনুপাত সৰল কৰিলে: a : b = 2 : 3, b : c = 4 : 5, আৰু c : d = 3/5 : 7/10 = 6 : 7। এতিয়া পদবোৰ সমান কৰিলে a : b : c = 8 : 12 : 15 = 16 : 24 : 30 আৰু c : d = 30 : 35। গতিকে a : b : c : d = 16 : 24 : 30 : 35।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001963",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 78 is divided into three parts in the ratio 1 : 1/3 : 1/6, what will be the middle part?",
+      "as": "যদি 78-ক এনে তিনিটা ভাগত ভগোৱা হয় যে সিহঁত 1 : 1/3 : 1/6 অনুপাতত থাকে, তেন্তে মাজৰ ভাগটো কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "9 1/3",
+        "13",
+        "17 1/3",
+        "18 1/3"
+      ],
+      "as": [
+        "9 1/3",
+        "13",
+        "17 1/3",
+        "18 1/3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Multiplying the ratio 1 : 1/3 : 1/6 by 6 gives the whole-number ratio 6 : 2 : 1. The sum of the ratio parts is 6 + 2 + 1 = 9. Therefore, the middle part is (2 / 9) × 78 = 52 / 3 = 17 1/3.",
+      "as": "1 : 1/3 : 1/6 অনুপাতটোক 6-ৰে পূৰণ কৰিলে পূৰ্ণ সংখ্যাৰ অনুপাত পোৱা যায় 6 : 2 : 1। অনুপাতৰ যোগফল = 6 + 2 + 1 = 9। গতিকে মাজৰ ভাগটো হ'ব (2 / 9) × 78 = 52 / 3 = 17 1/3।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001964",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (a + b) : (a − b) = 5 : 3, then (a^2 + b^2) : (a^2 − b^2) = ?",
+      "as": "যদি (a + b) : (a − b) = 5 : 3 হয়, তেন্তে (a^2 + b^2) : (a^2 − b^2) = ?"
+    },
+    "options": {
+      "en": [
+        "17:15",
+        "25:9",
+        "4:1",
+        "16:1"
+      ],
+      "as": [
+        "17:15",
+        "25:9",
+        "4:1",
+        "16:1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From (a + b) / (a − b) = 5 / 3, cross-multiplying gives 3a + 3b = 5a − 5b, so 2a = 8b, or a : b = 4 : 1. Substituting a = 4 and b = 1 gives (a^2 + b^2) : (a^2 − b^2) = (16 + 1) : (16 − 1) = 17 : 15.",
+      "as": "(a + b) / (a − b) = 5 / 3 সমাধান কৰিলে পোৱা যায় 3a + 3b = 5a − 5b, অৰ্থাৎ 2a = 8b বা a : b = 4 : 1। ইয়াত a = 4 আৰু b = 1 বহুৱালে পোৱা যায় (4^2 + 1^2) : (4^2 − 1^2) = (16 + 1) : (16 − 1) = 17 : 15।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001965",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the incomes of P and Q is 3 : 4 and the ratio of their expenditures is 2 : 3. If each of them saves ₹6000, what is the income of P?",
+      "as": "P আৰু Q-ৰ আয়ৰ অনুপাত 3 : 4 আৰু তেওঁলোকৰ ব্যয়ৰ অনুপাত 2 : 3। যদি ইয়াৰে প্ৰত্যেকে ₹6000 সঞ্চয় কৰে, তেন্তে P-ৰ আয় কিমান?"
+    },
+    "options": {
+      "en": [
+        "20000",
+        "12000",
+        "18000",
+        "24000"
+      ],
+      "as": [
+        "20000",
+        "12000",
+        "18000",
+        "24000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the incomes of P and Q be 3x and 4x. Since each saves ₹6000, their expenditures are 3x − 6000 and 4x − 6000. Given (3x − 6000) / (4x − 6000) = 2 / 3, cross-multiplying gives 9x − 18000 = 8x − 12000, so x = 6000. Thus, P's income = 3 × 6000 = ₹18,000.",
+      "as": "ধৰা হ'ল P আৰু Q-ৰ আয় ক্ৰমে 3x আৰু 4x। প্ৰত্যেকে ₹6000 সঞ্চয় কৰাত (3x − 6000) / (4x − 6000) = 2 / 3। সমাধান কৰিলে 9x − 18000 = 8x − 12000, অৰ্থাৎ x = 6000। গতিকে P-ৰ আয় = 3 × 6000 = ₹18,000।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001966",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the monthly incomes of H and W is 4 : 3 and the ratio of their expenditures is 3 : 2. If each of them saves ₹600 per month, what was W's income (in rupees)?",
+      "as": "H আৰু W-ৰ মাহিলী আয়ৰ অনুপাত 4 : 3 আৰু তেওঁলোকৰ খৰচৰ অনুপাত 3 : 2। যদি তেওঁলোকৰ প্ৰত্যেকে মাহে ₹600 সঞ্চয় কৰে, তেন্তে W-ৰ আয় কিমান টকা আছিল?"
+    },
+    "options": {
+      "en": [
+        "1,200",
+        "2,400",
+        "1,800",
+        "9,000"
+      ],
+      "as": [
+        "1,200",
+        "2,400",
+        "1,800",
+        "9,000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the monthly incomes of H and W be 4x and 3x, and their expenditures be 3y and 2y. Then 4x − 3y = 600 and 3x − 2y = 600. Subtracting the first from the second gives y − x = 0, so x = y = 600. Therefore, W's income is 3 × 600 = ₹1,800.",
+      "as": "ধৰা হ'ল H আৰু W-ৰ মাহিলী আয় 4x, 3x আৰু খৰচ 3y, 2y। তেন্তে 4x − 3y = 600 আৰু 3x − 2y = 600। সমীকৰণ দুটা সমাধান কৰিলে x = 600 পোৱা যায়। সেয়েহে W-ৰ মাহিলী আয় = 3 × 600 = ₹1,800।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001967",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The salaries of P, Q, and R are in the ratio 3 : 4 : 5, and they are increased by 10%, 15%, and 20% respectively. Find the new ratio of their salaries?",
+      "as": "P, Q আৰু R-ৰ দৰমহাৰ অনুপাত 3 : 4 : 5 আৰু সেইবোৰত ক্ৰমে 10%, 15%, 20% বৃদ্ধি কৰা হয়। তেওঁলোকৰ দৰমহাৰ নতুন অনুপাত নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "3:4:5",
+        "30:44:57",
+        "33:46:60",
+        "33:60:46"
+      ],
+      "as": [
+        "3:4:5",
+        "30:44:57",
+        "33:46:60",
+        "33:60:46"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the initial salaries of P, Q, and R be 300, 400, and 500. After increases of 10%, 15%, and 20%, their new salaries become 300 × 1.10 = 330, 400 × 1.15 = 460, and 500 × 1.20 = 600. Dividing by 10 gives the new ratio 33 : 46 : 60.",
+      "as": "ধৰা হ'ল P, Q আৰু R-ৰ পূৰ্বৰ দৰমহা ক্ৰমে 300, 400 আৰু 500। ক্ৰমে 10%, 15% আৰু 20% বৃদ্ধিৰ পিছত নতুন দৰমহা হ'ব 330, 460 আৰু 600। 10-ৰে হৰণ কৰিলে নতুন অনুপাত পোৱা যায় 33 : 46 : 60।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001968",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x : y = 4 : 5, then (3x + y) : (5x + 3y) will be—?",
+      "as": "যদি x : y = 4 : 5 হয়, তেন্তে (3x + y) : (5x + 3y) হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "3:5",
+        "5:3",
+        "17:35",
+        "35:17"
+      ],
+      "as": [
+        "3:5",
+        "5:3",
+        "17:35",
+        "35:17"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Given x : y = 4 : 5, let x = 4 and y = 5. Substituting these values into (3x + y) : (5x + 3y) gives (3×4 + 5) : (5×4 + 3×5) = (12 + 5) : (20 + 15) = 17 : 35.",
+      "as": "দিয়া আছে x : y = 4 : 5, গতিকে x = 4 আৰু y = 5 বুলি ধৰিলে (3x + y) : (5x + 3y) = (3×4 + 5) : (5×4 + 3×5) = (12 + 5) : (20 + 15) = 17 : 35।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001969",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a / b = 2 / 3 and b / c = 4 / 5, then what will (a + b) / (b + c) be equal to?",
+      "as": "যদি a / b = 2 / 3 আৰু b / c = 4 / 5 হয়, তেন্তে (a + b) / (b + c) কিহৰ সমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "20/27",
+        "27/20",
+        "6/8",
+        "8/6"
+      ],
+      "as": [
+        "20/27",
+        "27/20",
+        "6/8",
+        "8/6"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From a : b = 2 : 3 = 8 : 12 and b : c = 4 : 5 = 12 : 15, we get a : b : c = 8 : 12 : 15. Substituting a = 8, b = 12, and c = 15 gives (a + b) / (b + c) = (8 + 12) / (12 + 15) = 20 / 27.",
+      "as": "a : b = 2 : 3 = 8 : 12 আৰু b : c = 4 : 5 = 12 : 15 হোৱা বাবে a : b : c = 8 : 12 : 15। সেয়েহে (a + b) / (b + c) = (8 + 12) / (12 + 15) = 20 / 27।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001970",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If A = (4/5) of B and B = (5/2) of C, then the ratio A : C will be—?",
+      "as": "যদি A = B-ৰ 4/5 আৰু B = C-ৰ 5/2 হয়, তেন্তে A : C-ৰ অনুপাত হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "1:2",
+        "2:1",
+        "2:3",
+        "1:3"
+      ],
+      "as": [
+        "1:2",
+        "2:1",
+        "2:3",
+        "1:3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "From A = (4/5)B, we have A / B = 4 / 5. From B = (5/2)C, we have B / C = 5 / 2. Multiplying gives A / C = (A / B) × (B / C) = (4 / 5) × (5 / 2) = 2 / 1, so A : C = 2 : 1.",
+      "as": "ইয়াত A / B = 4 / 5 আৰু B / C = 5 / 2 দিয়া আছে। দুয়োটা পূৰণ কৰিলে A / C = (4 / 5) × (5 / 2) = 2 / 1 পোৱা যায়। গতিকে A : C-ৰ অনুপাত হ'ব 2 : 1।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001971",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If A : B = 3 : 5 and B : C = 4 : 7, then A : B : C will be—?",
+      "as": "যদি A : B = 3 : 5 আৰু B : C = 4 : 7 হয়, তেন্তে A : B : C হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "6:9:14",
+        "3:5:7",
+        "12:20:21",
+        "12:20:35"
+      ],
+      "as": [
+        "6:9:14",
+        "3:5:7",
+        "12:20:21",
+        "12:20:35"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "To combine A : B = 3 : 5 and B : C = 4 : 7, make the value of B equal to the LCM of 5 and 4, which is 20. Scaling gives A : B = 12 : 20 and B : C = 20 : 35. Therefore, A : B : C = 12 : 20 : 35.",
+      "as": "A : B = 3 : 5 আৰু B : C = 4 : 7-ক সংযুক্ত কৰিবলৈ B-ৰ মান সমান (5 আৰু 4-ৰ ল.সা.গু. = 20) কৰিব লাগিব। ইয়াৰ পৰা A : B = 12 : 20 আৰু B : C = 20 : 35, গতিকে A : B : C = 12 : 20 : 35।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001972",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a : b : c = 3 : 4 : 7, then (a + b + c) : c will be equal to—?",
+      "as": "যদি a : b : c = 3 : 4 : 7 হয়, তেন্তে (a + b + c) : c সমান হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "2:1",
+        "14:3",
+        "7:2",
+        "1:2"
+      ],
+      "as": [
+        "2:1",
+        "14:3",
+        "7:2",
+        "1:2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let a = 3x, b = 4x, and c = 7x. Then a + b + c = 3x + 4x + 7x = 14x. Therefore, (a + b + c) : c = 14x : 7x = 2 : 1.",
+      "as": "ধৰা হ'ল a = 3x, b = 4x আৰু c = 7x। তেন্তে a + b + c = 3x + 4x + 7x = 14x। গতিকে (a + b + c) : c = 14x : 7x = 2 : 1।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001973",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If ₹1,000 is divided between A and B in the ratio 3 : 2, then A will receive—?",
+      "as": "যদি ₹1,000-ক A আৰু B-ৰ মাজত 3 : 2 অনুপাতত ভগোৱা হয়, তেন্তে A-য়ে পাব—?"
+    },
+    "options": {
+      "en": [
+        "₹400",
+        "₹500",
+        "₹600",
+        "₹800"
+      ],
+      "as": [
+        "₹400",
+        "₹500",
+        "₹600",
+        "₹800"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The total amount of ₹1,000 is divided in the ratio 3 : 2, so the sum of the ratio parts is 3 + 2 = 5. A's share is (3 / 5) × 1,000 = ₹600.",
+      "as": "মুঠ ₹1,000-ক A আৰু B-ৰ মাজত 3 : 2 অনুপাতত ভগোৱা হৈছে, অৰ্থাৎ অনুপাতৰ মুঠ যোগফল = 3 + 2 = 5। ইয়াত A-ৰ অংশ 3 হোৱা বাবে A-য়ে পোৱা ধন হ'ব (3 / 5) × 1,000 = ₹600। সেয়েহে সঠিক উত্তৰ বিকল্প (c) ₹600।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001974",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 60% of A = 3/4 of B, then A : B will be—?",
+      "as": "যদি A-ৰ 60% = B-ৰ 3/4 হয়, তেন্তে A : B হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "9:20",
+        "20:9",
+        "4:5",
+        "5:4"
+      ],
+      "as": [
+        "9:20",
+        "20:9",
+        "4:5",
+        "5:4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "We are given A × (60 / 100) = B × (3 / 4), which simplifies to (3 / 5)A = (3 / 4)B. Dividing both sides by B and multiplying by 5 / 3 gives A / B = (3 / 4) × (5 / 3) = 5 / 4, so A : B = 5 : 4.",
+      "as": "প্ৰশ্ন অনুসৰি A × (60 / 100) = B × (3 / 4), অৰ্থাৎ (3 / 5)A = (3 / 4)B। ইয়াৰ পৰা A / B = (3 / 4) × (5 / 3) = 5 / 4, গতিকে A : B = 5 : 4।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001975",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If A : B = 1 : 2, B : C = 3 : 4, C : D = 6 : 9, and D : E = 12 : 16, then A : B : C : D : E will be equal to—?",
+      "as": "যদি A : B = 1 : 2, B : C = 3 : 4, C : D = 6 : 9 আৰু D : E = 12 : 16 হয়, তেন্তে A : B : C : D : E সমান হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "1:3:6:12:16",
+        "2:4:6:9:16",
+        "3:4:8:12:16",
+        "3:6:8:12:16"
+      ],
+      "as": [
+        "1:3:6:12:16",
+        "2:4:6:9:16",
+        "3:4:8:12:16",
+        "3:6:8:12:16"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Simplifying C : D = 6 : 9 = 2 : 3 and D : E = 12 : 16 = 3 : 4 gives C : D : E = 2 : 3 : 4 = 8 : 12 : 16. Since B : C = 3 : 4 = 6 : 8 and A : B = 1 : 2 = 3 : 6, combining all gives A : B : C : D : E = 3 : 6 : 8 : 12 : 16.",
+      "as": "সৰল কৰিলে C : D = 2 : 3 আৰু D : E = 3 : 4, অৰ্থাৎ C : D : E = 8 : 12 : 16। আকৌ B : C = 3 : 4 = 6 : 8 আৰু A : B = 1 : 2 = 3 : 6। গতিকে A : B : C : D : E = 3 : 6 : 8 : 12 : 16।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001976",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 2A = 3B = 4C, then A : B : C will be—?",
+      "as": "যদি 2A = 3B = 4C হয়, তেন্তে A : B : C হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "2:3:4",
+        "4:3:2",
+        "6:4:3",
+        "3:4:6"
+      ],
+      "as": [
+        "2:3:4",
+        "4:3:2",
+        "6:4:3",
+        "3:4:6"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let 2A = 3B = 4C = 12 (the LCM of 2, 3, and 4). Then A = 12 / 2 = 6, B = 12 / 3 = 4, and C = 12 / 4 = 3. Therefore, A : B : C = 6 : 4 : 3.",
+      "as": "ধৰা হ'ল 2A = 3B = 4C = 12 (2, 3 আৰু 4-ৰ ল.সা.গু.)। তেন্তে A = 12 / 2 = 6, B = 12 / 3 = 4 আৰু C = 12 / 4 = 3। গতিকে A : B : C = 6 : 4 : 3।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001977",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a / (b + c) = b / (c + a) = c / (a + b) and a > 0, b > 0, c > 0, then what is each ratio equal to?",
+      "as": "যদি a / (b + c) = b / (c + a) = c / (a + b) হয় আৰু যদি a > 0, b > 0, c > 0 হয়, তেন্তে প্ৰতিটো অনুপাত কিহৰ সমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/2",
+        "1/3",
+        "2/3",
+        "3/4"
+      ],
+      "as": [
+        "1/2",
+        "1/3",
+        "2/3",
+        "3/4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since a, b, c > 0, by adding all numerators and denominators (a + b + c ≠ 0), each ratio equals (a + b + c) / ((b + c) + (c + a) + (a + b)) = (a + b + c) / 2(a + b + c) = 1 / 2.",
+      "as": "যিহেতু a, b, c > 0, সেয়েহে সকলো লব আৰু হৰ যোগ কৰিলে প্ৰতিটো অনুপাত হ'ব (a + b + c) / ((b + c) + (c + a) + (a + b)) = (a + b + c) / 2(a + b + c) = 1 / 2।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001978",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 30% of (B − A) = 18% of (B + A), then the ratio A : B will be equal to—?",
+      "as": "যদি (B − A)-ৰ 30% = (B + A)-ৰ 18% হয়, তেন্তে A : B অনুপাত সমান হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "4:1",
+        "1:4",
+        "5:4",
+        "5:9"
+      ],
+      "as": [
+        "4:1",
+        "1:4",
+        "5:4",
+        "5:9"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Given 30(B − A) = 18(B + A), dividing both sides by 6 gives 5(B − A) = 3(B + A), or 5B − 5A = 3B + 3A. Rearranging gives 2B = 8A, so A / B = 2 / 8 = 1 / 4, which means A : B = 1 : 4.",
+      "as": "দিয়া আছে 30(B − A) = 18(B + A)। দুয়োপক্ষক 6-ৰে হৰণ কৰিলে 5B − 5A = 3B + 3A, অৰ্থাৎ 2B = 8A। ইয়াৰ পৰা A / B = 2 / 8 = 1 / 4, গতিকে A : B = 1 : 4।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001979",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x : y = y : z, then (x^2 : y^2) is equal to—?",
+      "as": "যদি x : y = y : z হয়, তেন্তে (x^2 : y^2) কিহৰ সমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "x:z",
+        "8x^3:z^3",
+        "x^2:4z^2",
+        "x^4:4z^4"
+      ],
+      "as": [
+        "x:z",
+        "8x^3:z^3",
+        "x^2:4z^2",
+        "x^4:4z^4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From x : y = y : z, we have y^2 = xz. Substituting y^2 = xz into the ratio x^2 : y^2 gives x^2 : xz. Dividing both terms by x gives x : z.",
+      "as": "x : y = y : z-ৰ পৰা আমি পাওঁ y^2 = xz। এতিয়া x^2 : y^2 অনুপাতত y^2-ৰ ঠাইত xz বহুৱালে পোৱা যায় x^2 : xz। দুয়োটা পদক x-ৰে হৰণ কৰিলে শুদ্ধ উত্তৰ হ'ব x : z।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001980",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The salaries of A, B, and C are in the ratio 1 : 3 : 4. If their salaries are increased by 5%, 10%, and 15% respectively, in what ratio will their increased salaries be?",
+      "as": "A, B আৰু C-ৰ দৰমহা 1 : 3 : 4 অনুপাতত আছে। যদি তেওঁলোকৰ দৰমহাত ক্ৰমে 5%, 10% আৰু 15% বৃদ্ধি কৰা হয়, তেন্তে তেওঁলোকৰ বঢ়া দৰমহা কি অনুপাতত হ'ব?"
+    },
+    "options": {
+      "en": [
+        "20:66:95",
+        "21:66:95",
+        "21:66:92",
+        "19:66:92"
+      ],
+      "as": [
+        "20:66:95",
+        "21:66:95",
+        "21:66:92",
+        "19:66:92"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the initial salaries be 100, 300, and 400. After increases of 5%, 10%, and 15%, the new salaries are 100 × 1.05 = 105, 300 × 1.10 = 330, and 400 × 1.15 = 460. Dividing all three by 5 gives the ratio 21 : 66 : 92.",
+      "as": "ধৰা হ'ল A, B আৰু C-ৰ পূৰ্বৰ দৰমহা ক্ৰমে 100, 300 আৰু 400। ক্ৰমে 5%, 10% আৰু 15% বৃদ্ধিৰ পিছত তেওঁলোকৰ নতুন দৰমহা হ'ব 105, 330 আৰু 460। এই তিনিওটা সংখ্যাক 5-ৰে হৰণ কৰিলে অনুপাত পোৱা যায় 21 : 66 : 92।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001981",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If W1 : W2 = 2 : 3 and W1 : W3 = 1 : 2, then W2 : W3 will be equal to—?",
+      "as": "যদি W1 : W2 = 2 : 3 আৰু W1 : W3 = 1 : 2 হয়, তেন্তে W2 : W3 সমান হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "3:4",
+        "4:3",
+        "2:3",
+        "4:5"
+      ],
+      "as": [
+        "3:4",
+        "4:3",
+        "2:3",
+        "4:5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "We are given W1 : W2 = 2 : 3 and W1 : W3 = 1 : 2 = 2 : 4. Since W1 is now 2 in both ratios, we directly get W2 : W3 = 3 : 4.",
+      "as": "ইয়াত W1 : W2 = 2 : 3 আৰু W1 : W3 = 1 : 2 = 2 : 4। দুয়োটা অনুপাততে W1-ৰ মান 2 সমান হোৱা বাবে W2 : W3 = 3 : 4 হ'ব। গতিকে সঠিক উত্তৰ বিকল্প (a) 3:4।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001982",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two numbers are in the ratio 1 : 3. If their sum is 240, what will be their difference?",
+      "as": "দুটা সংখ্যা 1 : 3 অনুপাতত আছে। যদি সিহঁতৰ যোগফল 240 হয়, তেন্তে সিহঁতৰ পাৰ্থক্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "120",
+        "108",
+        "100",
+        "96"
+      ],
+      "as": [
+        "120",
+        "108",
+        "100",
+        "96"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the two numbers be x and 3x. Their sum is x + 3x = 4x = 240, which gives x = 60. The difference between the two numbers is 3x − x = 2x = 2 × 60 = 120.",
+      "as": "ধৰা হ'ল সংখ্যা দুটা x আৰু 3x। সিহঁতৰ যোগফল x + 3x = 4x = 240, গতিকে x = 60। সংখ্যা দুটাৰ মাজৰ পাৰ্থক্য হ'ব 3x − x = 2x = 2 × 60 = 120।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001983",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of two numbers is 2 : 3. If 4 is added to each number, their ratio becomes 5 : 7. Accordingly, what is the difference between the numbers?",
+      "as": "দুটা সংখ্যাৰ অনুপাত 2 : 3। যদি প্ৰতিটো সংখ্যাত 4 যোগ কৰা হয়, তেন্তে সিহঁতৰ অনুপাত 5 : 7 হয়। সেই অনুসৰি সংখ্যা দুটাৰ মাজৰ পাৰ্থক্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "6",
+        "4",
+        "2"
+      ],
+      "as": [
+        "8",
+        "6",
+        "4",
+        "2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the two numbers be 2x and 3x. Adding 4 to each gives (2x + 4) / (3x + 4) = 5 / 7. Cross-multiplying gives 14x + 28 = 15x + 20, so x = 8. The difference between the numbers is 3x − 2x = x = 8.",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 2x আৰু 3x। প্ৰতিটোত 4 যোগ কৰিলে (2x + 4) / (3x + 4) = 5 / 7। সমাধান কৰিলে 14x + 28 = 15x + 20, অৰ্থাৎ x = 8। গতিকে সংখ্যা দুটাৰ পাৰ্থক্য = 3x − 2x = x = 8।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001984",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three numbers A, B, C are such that twice A is equal to thrice B, and four times B is equal to five times C. Then the ratio between A and C is—?",
+      "as": "তিনিটা সংখ্যা A, B, C এনেধৰণৰ যে A-ৰ দুগুণ B-ৰ তিনিগুণৰ সমান। B-ৰ চাৰিগুণ C-ৰ পাঁচগুণৰ সমান, তেন্তে A আৰু C-ৰ মাজৰ অনুপাত হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "3:4",
+        "8:15",
+        "15:8",
+        "4:3"
+      ],
+      "as": [
+        "3:4",
+        "8:15",
+        "15:8",
+        "4:3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Given 2A = 3B and 4B = 5C, we have A / B = 3 / 2 and B / C = 5 / 4. Multiplying the two fractions gives A / C = (3 / 2) × (5 / 4) = 15 / 8, so A : C = 15 : 8.",
+      "as": "দিয়া আছে 2A = 3B আৰু 4B = 5C, অৰ্থাৎ A / B = 3 / 2 আৰু B / C = 5 / 4। দুয়োটা পূৰণ কৰিলে পোৱা যায় A / C = (3 / 2) × (5 / 4) = 15 / 8, গতিকে A : C = 15 : 8।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001985",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The total number of students in two schools A and B is 990. If the number of students in school A decreases by 5% and the number of students in school B increases by 14%, the number of students in both schools will become equal. What is the ratio of the number of students in school A to the number of students in school B?",
+      "as": "দুখন বিদ্যালয় A আৰু B-ত মুঠ ছাত্ৰ-ছাত্ৰীৰ সংখ্যা 990। যদি বিদ্যালয় A-ৰ ছাত্ৰ-ছাত্ৰীৰ সংখ্যাত 5% হ্ৰাস পায় আৰু বিদ্যালয় B-ৰ ছাত্ৰ-ছাত্ৰীৰ সংখ্যাত 14% বৃদ্ধি হয়, তেন্তে দুয়োখন বিদ্যালয়ত ছাত্ৰ-ছাত্ৰীৰ সংখ্যা সমান হ'ব। বিদ্যালয় A আৰু B-ৰ ছাত্ৰ-ছাত্ৰীৰ সংখ্যাৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "115:83",
+        "56:43",
+        "5:4",
+        "6:5"
+      ],
+      "as": [
+        "115:83",
+        "56:43",
+        "5:4",
+        "6:5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "According to the question, 95% of A equals 114% of B, i.e., A × (95 / 100) = B × (114 / 100). Simplifying gives 95A = 114B, so A / B = 114 / 95 = 6 / 5 (dividing both by 19). Thus, A : B = 6 : 5.",
+      "as": "প্ৰশ্ন অনুসৰি A-ৰ 95% = B-ৰ 114%, অৰ্থাৎ 95A = 114B। ইয়াৰ পৰা A / B = 114 / 95। 19-ৰে দুয়োটাকে হৰণ কৰিলে পোৱা যায় A / B = 6 / 5, গতিকে অনুপাত হ'ব 6 : 5।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001986",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The average marks in Mathematics in the annual examination of two sections A and B of Class IX is 74. In it, the average marks in section A is 77.5 and the average marks in section B is 70. Accordingly, what is the ratio of the number of students in sections A and B?",
+      "as": "নৱম শ্ৰেণীৰ দুটা শাখা A আৰু B-ৰ বাৰ্ষিক পৰীক্ষাত গণিতৰ গড় নম্বৰ 74। ইয়াত শাখা A-ৰ নম্বৰৰ গড় 77.5 আৰু শাখা B-ৰ নম্বৰৰ গড় 70। সেই অনুসৰি শাখা A আৰু B-ত ছাত্ৰ-ছাত্ৰীৰ সংখ্যাৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "7:8",
+        "7:5",
+        "8:7",
+        "8:5"
+      ],
+      "as": [
+        "7:8",
+        "7:5",
+        "8:7",
+        "8:5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the alligation rule with section A average 77.5, section B average 70, and combined average 74: the ratio of students A : B is (74 − 70) : (77.5 − 74) = 4 : 3.5 = 8 : 7.",
+      "as": "মিশ্ৰণ নিয়ম (alligation) ব্যৱহাৰ কৰিলে, য'ত শাখা A-ৰ গড় 77.5, শাখা B-ৰ গড় 70 আৰু মুঠ গড় 74: ছাত্ৰ-ছাত্ৰীৰ সংখ্যাৰ অনুপাত A : B হ'ব (74 − 70) : (77.5 − 74) = 4 : 3.5 = 8 : 7।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001987",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three persons walk from place A to place B. Their speeds are in the ratio 4 : 3 : 5. What will be the ratio of the times taken by them to reach B?",
+      "as": "তিনিজন ব্যক্তিয়ে স্থান A-ৰ পৰা স্থান B-লৈ খোজকাঢ়ি যায়। তেওঁলোকৰ গতিবেগ 4 : 3 : 5 অনুপাতত আছে। B-ত পাবলৈ তেওঁলোকে লোৱা সময়ৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "10:15:13",
+        "2:3:4",
+        "15:20:12",
+        "16:18:15"
+      ],
+      "as": [
+        "10:15:13",
+        "2:3:4",
+        "15:20:12",
+        "16:18:15"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "For a fixed distance, time is inversely proportional to speed. Since the speeds are in the ratio 4 : 3 : 5, the times taken are in the ratio 1/4 : 1/3 : 1/5. Multiplying by 60 (LCM of 4, 3, and 5) gives 15 : 20 : 12.",
+      "as": "নিৰ্দিষ্ট দূৰত্বৰ বাবে সময় গতিবেগৰ ব্যস্তানুপাতিক। গতিবেগৰ অনুপাত 4 : 3 : 5 হোৱাত সময়ৰ অনুপাত হ'ব 1/4 : 1/3 : 1/5। 4, 3 আৰু 5-ৰ ল.সা.গু. 60-ৰে পূৰণ কৰিলে অনুপাত হ'ব 15 : 20 : 12।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001988",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of income and expenditure of a family is 10 : 7. If the expenditure of that family is ₹10,500, what is its savings?",
+      "as": "এটা পৰিয়ালৰ আয় আৰু ব্যয়ৰ অনুপাত 10 : 7। যদি সেই পৰিয়ালটোৰ ব্যয় ₹10,500 হয়, তেন্তে তাৰ সঞ্চয় কিমান?"
+    },
+    "options": {
+      "en": [
+        "4,500",
+        "10,000",
+        "4,000",
+        "5,000"
+      ],
+      "as": [
+        "4,500",
+        "10,000",
+        "4,000",
+        "5,000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let income be 10x and expenditure be 7x, so savings = 10x − 7x = 3x. Given 7x = 10,500, we get x = 10,500 / 7 = 1,500. Therefore, the family's savings = 3 × 1,500 = ₹4,500.",
+      "as": "ধৰা হ'ল আয় 10x আৰু ব্যয় 7x, গতিকে সঞ্চয় = 10x − 7x = 3x। দিয়া আছে 7x = 10,500, অৰ্থাৎ x = 10,500 / 7 = 1,500। সেয়েহে পৰিয়ালটোৰ সঞ্চয় = 3 × 1,500 = ₹4,500।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001989",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of two numbers is 3 : 4. If each number is increased by 6, the ratio becomes 4 : 5. What is the difference between the numbers?",
+      "as": "দুটা সংখ্যাৰ অনুপাত 3 : 4। যদি প্ৰতিটো সংখ্যাক 6 বঢ়োৱা হয়, তেন্তে অনুপাত 4 : 5 হয়। সংখ্যা দুটাৰ মাজৰ পাৰ্থক্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "3",
+        "6",
+        "8"
+      ],
+      "as": [
+        "1",
+        "3",
+        "6",
+        "8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the two numbers be 3x and 4x. Adding 6 to each gives (3x + 6) / (4x + 6) = 4 / 5. Cross-multiplying gives 15x + 30 = 16x + 24, so x = 6. Therefore, the difference between the two numbers is 4x − 3x = x = 6.",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 3x আৰু 4x। প্ৰতিটোত 6 যোগ কৰিলে (3x + 6) / (4x + 6) = 4 / 5। সমাধান কৰিলে 15x + 30 = 16x + 24, অৰ্থাৎ x = 6। গতিকে সংখ্যা দুটাৰ পাৰ্থক্য = 4x − 3x = x = 6।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001990",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of two numbers is 1 1/2 : 2 2/3. If each of these is increased by 15, their ratio becomes 1 2/3 : 2 1/2. The larger of these numbers is—?",
+      "as": "দুটা সংখ্যাৰ অনুপাত 1 1/2 : 2 2/3। যদি ইয়াৰে প্ৰতিটোতে 15 বঢ়োৱা হয়, তেন্তে সিহঁতৰ অনুপাত 1 2/3 : 2 1/2 হয়। এই সংখ্যা দুটাৰ ভিতৰত ডাঙৰ সংখ্যাটো হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "27",
+        "36",
+        "48",
+        "64"
+      ],
+      "as": [
+        "27",
+        "36",
+        "48",
+        "64"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The initial ratio 3/2 : 8/3 simplifies to 9 : 16, and the new ratio 5/3 : 5/2 simplifies to 2 : 3. Let the numbers be 9x and 16x. Then (9x + 15) / (16x + 15) = 2 / 3, which gives 27x + 45 = 32x + 30, so 5x = 15 and x = 3. Thus, the larger number is 16 × 3 = 48.",
+      "as": "প্ৰাৰম্ভিক অনুপাত 3/2 : 8/3 = 9 : 16 আৰু নতুন অনুপাত 5/3 : 5/2 = 2 : 3। ধৰা হ'ল সংখ্যা দুটা 9x আৰু 16x। তেন্তে (9x + 15) / (16x + 15) = 2 / 3 সমাধান কৰিলে 5x = 15 অৰ্থাৎ x = 3 পোৱা যায়। গতিকে ডাঙৰ সংখ্যাটো হ'ব 16 × 3 = 48।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001991",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What number should be added to each of the numbers 6, 7, 15, 17 so that the resulting numbers become proportional?",
+      "as": "6, 7, 15, 17 সংখ্যাবোৰৰ প্ৰতিটোতে কোনটো সংখ্যা যোগ কৰিলে পৰিণামী সংখ্যাবোৰ সমানুপাতী হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "5",
+        "4",
+        "3"
+      ],
+      "as": [
+        "6",
+        "5",
+        "4",
+        "3"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let x be added to each number so that (6 + x) / (7 + x) = (15 + x) / (17 + x). Cross-multiplying gives (6 + x)(17 + x) = (7 + x)(15 + x), which simplifies to 102 + 23x + x^2 = 105 + 22x + x^2. Solving gives x = 105 − 102 = 3.",
+      "as": "ধৰা হ'ল প্ৰতিটোত x যোগ কৰা হ'ল যাতে (6 + x) / (7 + x) = (15 + x) / (17 + x) হয়। সমাধান কৰিলে 102 + 23x + x^2 = 105 + 22x + x^2 পোৱা যায়, অৰ্থাৎ x = 105 − 102 = 3।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001992",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the cost price and selling price of an article are in the ratio 10 : 11, then the profit percentage will be—?",
+      "as": "যদি কোনো বস্তুৰ ক্ৰয় মূল্য আৰু বিক্ৰয় মূল্য 10 : 11 অনুপাতত থাকে, তেন্তে লাভৰ শতাংশ হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "9",
+        "3",
+        "1"
+      ],
+      "as": [
+        "10",
+        "9",
+        "3",
+        "1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the cost price of the article be 10x and the selling price be 11x. Since the selling price is greater than the cost price, the profit earned is 11x − 10x = x. Therefore, the profit percentage is (x / 10x) × 100 = 10%.",
+      "as": "ধৰা হ'ল বস্তুটোৰ ক্ৰয় মূল্য 10x আৰু বিক্ৰয় মূল্য 11x। তেন্তে লাভ হ'ব 11x − 10x = x। সেয়েহে লাভৰ শতাংশ হ'ব (x / 10x) × 100 = 10%। গতিকে সঠিক উত্তৰ বিকল্প (a) 10।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001993",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What number should be added to each term of the ratio 7 : 11 so that the ratio becomes 3 : 4?",
+      "as": "7 : 11 অনুপাতৰ প্ৰতিটো পদত কি সংখ্যা যোগ কৰিলে অনুপাতটো 3 : 4 হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "7.5",
+        "6.5",
+        "5"
+      ],
+      "as": [
+        "8",
+        "7.5",
+        "6.5",
+        "5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the number added to each term be x. Then (7 + x) / (11 + x) = 3 / 4. Cross-multiplying gives 28 + 4x = 33 + 3x, which simplifies to x = 33 − 28 = 5.",
+      "as": "ধৰা হ'ল প্ৰতিটো পদত x যোগ কৰা হ'ল। তেন্তে (7 + x) / (11 + x) = 3 / 4। বজ্ৰগুণন কৰিলে পোৱা যায় 28 + 4x = 33 + 3x, অৰ্থাৎ x = 33 − 28 = 5।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001994",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The income and expenditure of a person are in the ratio 11 : 10. If he saves ₹9000 every year, what is his monthly income?",
+      "as": "এজন ব্যক্তিৰ আয় আৰু ব্যয় 11 : 10 অনুপাতত আছে। যদি তেওঁ প্ৰতি বছৰে ₹9000 সঞ্চয় কৰে, তেন্তে তেওঁৰ মাহিলী আয় কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹8000",
+        "₹8800",
+        "₹8500",
+        "₹8250"
+      ],
+      "as": [
+        "₹8000",
+        "₹8800",
+        "₹8500",
+        "₹8250"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let annual income be 11x and annual expenditure be 10x. Annual savings = 11x − 10x = x = ₹9000. Thus, annual income = 11 × 9000 = ₹99,000, and monthly income = 99,000 / 12 = ₹8250.",
+      "as": "ধৰা হ'ল বাৰ্ষিক আয় 11x আৰু ব্যয় 10x। বাৰ্ষিক সঞ্চয় = 11x − 10x = x = ₹9000। সেয়েহে বাৰ্ষিক আয় = 11 × 9000 = ₹99,000, আৰু মাহিলী আয় = 99,000 / 12 = ₹8250।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001995",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The train fares of first class and second class between two stations are in the ratio 3 : 1. The number of passengers travelling in first class and second class between those stations is in the ratio 1 : 50. If on a particular day, a total train fare of ₹1325 was collected from the passengers travelling between those two stations, how much train fare was collected from the second-class passengers?",
+      "as": "দুটা ষ্টেচনৰ মাজত প্ৰথম শ্ৰেণী আৰু দ্বিতীয় শ্ৰেণীৰ ৰে'ল ভাড়াৰ অনুপাত 3 : 1। সেই ষ্টেচন দুটাৰ মাজত যাত্ৰা কৰা প্ৰথম আৰু দ্বিতীয় শ্ৰেণীৰ যাত্ৰীৰ সংখ্যাৰ অনুপাত 1 : 50। যদি কোনো এটা বিশেষ দিনা যাত্ৰীসকলৰ পৰা মুঠ ₹1325 ৰে'ল ভাড়া সংগ্ৰহ কৰা হয়, তেন্তে দ্বিতীয় শ্ৰেণীৰ যাত্ৰীসকলৰ পৰা কিমান ভাড়া সংগ্ৰহ কৰা হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "1250",
+        "1000",
+        "850",
+        "750"
+      ],
+      "as": [
+        "1250",
+        "1000",
+        "850",
+        "750"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the fares of first and second class be 3x and x, and the numbers of passengers be 1 and 50 respectively. Total fare collected is (3x × 1) + (x × 50) = 53x = 1325, giving x = 25. Thus, fare collected from second-class passengers = 50 × 25 = ₹1250.",
+      "as": "ধৰা হ'ল প্ৰথম আৰু দ্বিতীয় শ্ৰেণীৰ ভাড়া ক্ৰমে 3x আৰু x, আৰু যাত্ৰীৰ সংখ্যা ক্ৰমে 1 আৰু 50। মুঠ ভাড়া = 3x×1 + x×50 = 53x = 1325, অৰ্থাৎ x = 25। গতিকে দ্বিতীয় শ্ৰেণীৰ মুঠ ভাড়া = 50 × 25 = ₹1250।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001996",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B are two alloys made by mixing gold and copper in the ratios 5 : 3 and 5 : 11 respectively. A third alloy C is made by melting equal quantities of these two alloys. What will be the ratio of gold to copper in alloy C?",
+      "as": "A আৰু B দুটা সংকৰ ধাতু যিবোৰ ক্ৰমে 5 : 3 আৰু 5 : 11 অনুপাতত সোণ আৰু তাম মিহলাই তৈয়াৰ কৰা হৈছে। এই দুয়োটা ধাতুৰ সমান পৰিমাণ গলাই এটা তৃতীয় সংকৰ ধাতু C তৈয়াৰ কৰা হ'ল। সংকৰ ধাতু C-ত সোণ আৰু তামৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "25:33",
+        "33:25",
+        "15:17",
+        "17:15"
+      ],
+      "as": [
+        "25:33",
+        "33:25",
+        "15:17",
+        "17:15"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Take 1 kg of each alloy. In alloy A, gold = 5/8 kg and copper = 3/8 kg. In alloy B, gold = 5/16 kg and copper = 11/16 kg. In alloy C, total gold = 5/8 + 5/16 = 15/16 kg, and total copper = 3/8 + 11/16 = 17/16 kg. Thus, gold : copper = 15 : 17.",
+      "as": "প্ৰতিটো সংকৰ ধাতুৰ 1 কিগ্ৰাকৈ ল'লে, A-ত সোণ 5/8 আৰু তাম 3/8 থাকে, আনহাতে B-ত সোণ 5/16 আৰু তাম 11/16 থাকে। C-ত মুঠ সোণ = 5/8 + 5/16 = 15/16 আৰু মুঠ তাম = 3/8 + 11/16 = 17/16। গতিকে অনুপাত হ'ব 15 : 17।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001997",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A trader earns a 15% profit after giving a 10% discount on the marked price of an article. What is the ratio of the cost price of the article to its marked price?",
+      "as": "এজন ব্যৱসায়ীয়ে কোনো বস্তুৰ অংকিত মূল্যত 10% ৰেহাই দি বিক্ৰী কৰাৰ পিছতো 15% লাভ কৰে। বস্তুটোৰ ক্ৰয় মূল্য আৰু ইয়াৰ অংকিত মূল্যৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "18:23",
+        "17:18",
+        "17:23",
+        "18:25"
+      ],
+      "as": [
+        "18:23",
+        "17:18",
+        "17:23",
+        "18:25"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the cost price be x and the marked price be y. Since a 10% discount on the marked price gives a 15% profit on the cost price, we have 0.90y = 1.15x. Thus, x / y = 0.90 / 1.15 = 90 / 115 = 18 / 23, so CP : MP = 18 : 23.",
+      "as": "ধৰা হ'ল ক্ৰয় মূল্য x আৰু অংকিত মূল্য y। প্ৰশ্ন অনুসৰি y-ৰ 90% = x-ৰ 115%, অৰ্থাৎ 0.90y = 1.15x। ইয়াৰ পৰা x / y = 90 / 115 = 18 / 23, গতিকে ক্ৰয় মূল্য : অংকিত মূল্য = 18 : 23।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001998",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The weights of Mr. Gupta and Mrs. Gupta are in the ratio 7 : 8 and their total weight is 120 kg. After taking a dieting course, Mr. Gupta's weight decreased by 6 kg and the ratio of their weights became 5 : 6. By how much did Mrs. Gupta's weight decrease?",
+      "as": "শ্ৰীগুপ্তা আৰু শ্ৰীমতী গুপ্তাৰ ওজন 7 : 8 অনুপাতত আছে আৰু তেওঁলোকৰ মুঠ ওজন 120 কিগ্ৰা। ডায়েটিং কোৰ্চ কৰাৰ পিছত শ্ৰীগুপ্তাৰ ওজন 6 কিগ্ৰা কমি গ'ল আৰু তেওঁলোকৰ ওজনৰ অনুপাত 5 : 6 হ'ল। শ্ৰীমতী গুপ্তাৰ ওজন কিমান কমিল?"
+    },
+    "options": {
+      "en": [
+        "2 kg",
+        "4 kg",
+        "3 kg",
+        "5 kg"
+      ],
+      "as": [
+        "2 কিগ্ৰা",
+        "4 কিগ্ৰা",
+        "3 কিগ্ৰা",
+        "5 কিগ্ৰা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "With total weight 120 kg in the ratio 7 : 8, Mr. Gupta's initial weight is (7 / 15) × 120 = 56 kg and Mrs. Gupta's is 64 kg. After Mr. Gupta loses 6 kg, his weight becomes 50 kg. Let Mrs. Gupta lose y kg: 50 / (64 − y) = 5 / 6, giving 300 = 320 − 5y, so y = 4 kg.",
+      "as": "মুঠ ওজন 120 কিগ্ৰা হোৱাত শ্ৰীগুপ্তাৰ পূৰ্বৰ ওজন (7/15)×120 = 56 কিগ্ৰা আৰু শ্ৰীমতী গুপ্তাৰ ওজন 64 কিগ্ৰা। শ্ৰীগুপ্তাৰ ওজন 6 কিগ্ৰা কমি 50 কিগ্ৰা হোৱাৰ পিছত 50 / (64 − y) = 5 / 6। সমাধান কৰিলে y = 4 কিগ্ৰা।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-001999",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the volumes of two cylinders is 3 : 8 and the ratio of their lengths (heights) is 2 : 3. Accordingly, what is the ratio of their diameters?",
+      "as": "দুটা চুঙাৰ আয়তনৰ অনুপাত 3 : 8 আৰু সিহঁতৰ দৈৰ্ঘ্যৰ অনুপাত 2 : 3। সেই অনুসৰি সিহঁতৰ ব্যাসৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "3:8",
+        "4:3",
+        "3:4",
+        "2:3"
+      ],
+      "as": [
+        "3:8",
+        "4:3",
+        "3:4",
+        "2:3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Volume of a cylinder is πr^2h. Given (r1^2 × 2) / (r2^2 × 3) = 3 / 8, we get (r1 / r2)^2 = 9 / 16, so r1 : r2 = 3 : 4. Since diameter is twice the radius, the ratio of their diameters is also 3 : 4.",
+      "as": "চুঙাৰ আয়তন = πr^2h। প্ৰশ্ন অনুসৰি (r1^2 × 2) / (r2^2 × 3) = 3 / 8, অৰ্থাৎ (r1 / r2)^2 = 9 / 16। ইয়াৰ পৰা r1 : r2 = 3 : 4। যিহেতু ব্যাস ব্যাসাৰ্ধৰ দুগুণ, গতিকে ব্যাসৰ অনুপাতো হ'ব 3 : 4।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002000",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The radius of a cylinder is twice the radius of a cone and the height of the cone is twice the height of the cylinder. Accordingly, what is the ratio of the volume of the cylinder to the volume of the cone?",
+      "as": "এটা চুঙাৰ ব্যাসাৰ্ধ এটা শংকুৰ ব্যাসাৰ্ধৰ দুগুণ আৰু শংকুৰ উচ্চতা চুঙাৰ উচ্চতাৰ দুগুণ। সেই অনুসৰি চুঙাৰ আয়তন আৰু শংকুৰ আয়তনৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "3:1",
+        "1:3",
+        "6:1",
+        "1:6"
+      ],
+      "as": [
+        "3:1",
+        "1:3",
+        "6:1",
+        "1:6"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the radius of the cone be r and the height of the cylinder be h. Then the cylinder's radius is 2r and the cone's height is 2h. Volume of cylinder = π(2r)^2 h = 4πr^2h. Volume of cone = (1/3)πr^2(2h) = (2/3)πr^2h. Their ratio is 4 : 2/3 = 6 : 1.",
+      "as": "ধৰা হ'ল শংকুৰ ব্যাসাৰ্ধ r আৰু চুঙাৰ উচ্চতা h। তেন্তে চুঙাৰ ব্যাসাৰ্ধ 2r আৰু শংকুৰ উচ্চতা 2h। চুঙাৰ আয়তন = π(2r)^2 h = 4πr^2h, আৰু শংকুৰ আয়তন = (1/3)πr^2(2h) = (2/3)πr^2h। গতিকে অনুপাত = 4 : 2/3 = 6 : 1।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002001",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "P and Q share their profit in the ratio 5 : 3. Thus, P gives 1/5 of his share and Q gives 1/3 of his share to a new partner R. Accordingly, what will be the ratio of the shares of P, Q, and R?",
+      "as": "P আৰু Q-এ নিজৰ লাভ 5 : 3 অনুপাতত ভগাই লয়। P-এ নিজৰ অংশৰ 1/5 আৰু Q-এ নিজৰ অংশৰ 1/3 এজন নতুন অংশীদাৰ R-ক দিয়ে। সেই অনুসৰি P, Q আৰু R-ৰ অংশৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1:1:1",
+        "1:2:1",
+        "2:1:1",
+        "1:1:2"
+      ],
+      "as": [
+        "1:1:1",
+        "1:2:1",
+        "2:1:1",
+        "1:1:2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the profits of P and Q be 5x and 3x. P gives 5x × (1/5) = x to R, leaving 4x for P. Q gives 3x × (1/3) = x to R, leaving 2x for Q. Thus, R receives x + x = 2x, so P : Q : R = 4x : 2x : 2x = 2 : 1 : 1.",
+      "as": "ধৰা হ'ল P আৰু Q-ৰ লাভ ক্ৰমে 5x আৰু 3x। P-এ দিয়ে 5x × (1/5) = x (বাকী থাকে 4x), আৰু Q-এ দিয়ে 3x × (1/3) = x (বাকী থাকে 2x)। R-এ পায় x + x = 2x। গতিকে P : Q : R = 4x : 2x : 2x = 2 : 1 : 1।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002002",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Distances covered by three cars are in the ratio 1 : 2 : 3. If the ratio of travel times is 3 : 2 : 1, what is the ratio of their speeds?",
+      "as": "তিনিখন গাড়ীয়ে অতিক্ৰম কৰা দূৰত্বৰ অনুপাত 1 : 2 : 3। যদি যাত্ৰাৰ সময়ৰ অনুপাত 3 : 2 : 1 হয়, তেন্তে সিহঁতৰ গতিবেগৰ অনুপাত হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "3:9:1",
+        "1:3:9",
+        "1:2:4",
+        "4:3:2"
+      ],
+      "as": [
+        "3:9:1",
+        "1:3:9",
+        "1:2:4",
+        "4:3:2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Speed equals distance divided by time. With distances in the ratio 1 : 2 : 3 and times in the ratio 3 : 2 : 1, the ratio of speeds is (1/3) : (2/2) : (3/1) = 1/3 : 1 : 3. Multiplying all terms by 3 gives 1 : 3 : 9.",
+      "as": "গতিবেগ = দূৰত্ব / সময়। দূৰত্বৰ অনুপাত 1 : 2 : 3 আৰু সময়ৰ অনুপাত 3 : 2 : 1 হোৱাত গতিবেগৰ অনুপাত হ'ব (1/3) : (2/2) : (3/1) = 1/3 : 1 : 3। সকলোকে 3-ৰে পূৰণ কৰিলে পোৱা যায় 1 : 3 : 9।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002003",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The sides of a triangle are in the ratio 1/3 : 1/4 : 1/5 and its perimeter is 94 cm. The length of the smallest side of the triangle is—?",
+      "as": "এটা ত্ৰিভুজৰ বাহুবোৰ 1/3 : 1/4 : 1/5 অনুপাতত আছে আৰু ইয়াৰ পৰিসীমা 94 ছেমি। ত্ৰিভুজটোৰ আটাইতকৈ সৰু বাহুটোৰ দৈৰ্ঘ্য হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "18 cm",
+        "22.4 cm",
+        "24 cm",
+        "27 cm"
+      ],
+      "as": [
+        "18 ছেমি",
+        "22.4 ছেমি",
+        "24 ছেমি",
+        "27 ছেমি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Multiplying the ratio 1/3 : 1/4 : 1/5 by 60 (LCM of 3, 4, 5) gives 20 : 15 : 12. The sum of the ratio parts is 20 + 15 + 12 = 47. Since the perimeter is 94 cm, the smallest side is (12 / 47) × 94 = 24 cm.",
+      "as": "1/3 : 1/4 : 1/5 অনুপাতটোক 60-ৰে পূৰণ কৰিলে পোৱা যায় 20 : 15 : 12। অনুপাতৰ যোগফল = 20 + 15 + 12 = 47। যিহেতু পৰিসীমা 94 ছেমি, গতিকে আটাইতকৈ সৰু বাহুৰ দৈৰ্ঘ্য = (12 / 47) × 94 = 24 ছেমি।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002004",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The sides of a triangle are in the ratio 2 : 3 : 4 and its perimeter is 18 cm. Accordingly, what will be the area of the triangle in sq cm?",
+      "as": "এটা ত্ৰিভুজৰ বাহুবোৰ 2 : 3 : 4 অনুপাতত আছে আৰু তাৰ পৰিসীমা 18 ছেমি। সেই অনুসৰি ত্ৰিভুজটোৰ কালি কিমান বৰ্গ ছেমি হ'ব?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "36",
+        "√42",
+        "3√15"
+      ],
+      "as": [
+        "9",
+        "36",
+        "√42",
+        "3√15"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 2x + 3x + 4x = 9x = 18, we get x = 2, so the sides are 4 cm, 6 cm, and 8 cm. The semi-perimeter s = 18 / 2 = 9 cm. By Heron's formula, Area = √(9 × (9−4) × (9−6) × (9−8)) = √(9 × 5 × 3 × 1) = 3√15 sq cm.",
+      "as": "ইয়াত 2x + 3x + 4x = 9x = 18, গতিকে x = 2, অৰ্থাৎ বাহুবোৰ 4 ছেমি, 6 ছেমি আৰু 8 ছেমি। অৰ্ধ-পৰিসীমা s = 18 / 2 = 9 ছেমি। হিৰ'নৰ সূত্ৰ মতে কালি = √(9 × 5 × 3 × 1) = 3√15 বৰ্গ ছেমি।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002005",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A cone, a hemisphere, and a cylinder stand on equal bases and also have the same height. Accordingly, what will be the ratio of the volumes of those three?",
+      "as": "এটা শংকু, এটা অৰ্ধগোলক আৰু এটা চুঙা একে ভূমিৰ ওপৰত অৱস্থিত আৰু সিহঁতৰ উচ্চতাও একে। সেই অনুসৰি সেই তিনিওটাৰ আয়তনৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2:3:1",
+        "3:2:1",
+        "1:2:3",
+        "None of these"
+      ],
+      "as": [
+        "2:3:1",
+        "3:2:1",
+        "1:2:3",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since the hemisphere's height equals its radius r, all three solids have radius r and height h = r. Their volumes are: cone = (1/3)πr^3, hemisphere = (2/3)πr^3, and cylinder = πr^3. Multiplying by 3 / πr^3 gives the ratio 1 : 2 : 3.",
+      "as": "অৰ্ধগোলকৰ উচ্চতা ইয়াৰ ব্যাসাৰ্ধ r-ৰ সমান হোৱাত তিনিওটাৰে ব্যাসাৰ্ধ r আৰু উচ্চতা h = r। সিহঁতৰ আয়তন ক্ৰমে (1/3)πr^3, (2/3)πr^3 আৰু πr^3। গতিকে অনুপাত হ'ব 1/3 : 2/3 : 1 = 1 : 2 : 3।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002006",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the ratio of the number of boys to girls in a class is 7 : 5, which of the following numbers cannot be equal to the total number of students in the class?",
+      "as": "যদি এটা শ্ৰেণীত ল'ৰা আৰু ছোৱালীৰ সংখ্যাৰ অনুপাত 7 : 5 হয়, তেন্তে তলৰ কোনটো সংখ্যা শ্ৰেণীটোৰ মুঠ ছাত্ৰ-ছাত্ৰীৰ সংখ্যাৰ সমান হ'ব নোৱাৰে?"
+    },
+    "options": {
+      "en": [
+        "36",
+        "50",
+        "60",
+        "120"
+      ],
+      "as": [
+        "36",
+        "50",
+        "60",
+        "120"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since the ratio of boys to girls is 7 : 5, the total number of students must be a multiple of 7 + 5 = 12. Among the options, 36, 60, and 120 are divisible by 12, whereas 50 is not divisible by 12. Hence, 50 cannot be the total number of students.",
+      "as": "ল'ৰা আৰু ছোৱালীৰ অনুপাত 7 : 5 হোৱাত মুঠ ছাত্ৰ-ছাত্ৰীৰ সংখ্যা 7 + 5 = 12-ৰ গুণিতক হ'ব লাগিব। বিকল্পসমূহৰ ভিতৰত 36, 60 আৰু 120 সংখ্যাকেইটা 12-ৰে বিভাজ্য, কিন্তু 50 সংখ্যাটো 12-ৰে বিভাজ্য নহয়। গতিকে 50 মুঠ সংখ্যা হ'ব নোৱাৰে।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002007",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the ratio of the measures of an interior angle and an exterior angle of a regular hexagon?",
+      "as": "এটা সুষম ষড়ভুজৰ অন্তঃকোণ আৰু তাৰ বহিঃকোণৰ মাপৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2:1",
+        "1:2",
+        "3:2",
+        "3:1"
+      ],
+      "as": [
+        "2:1",
+        "1:2",
+        "3:2",
+        "3:1"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A regular hexagon has n = 6 sides. Each exterior angle = 360° / 6 = 60°, and each interior angle = 180° − 60° = 120°. Therefore, the ratio of an interior angle to an exterior angle is 120° : 60° = 2 : 1.",
+      "as": "সুষম ষড়ভুজৰ বাহুৰ সংখ্যা n = 6। ইয়াৰ প্ৰতিটো বহিঃকোণ = 360° / 6 = 60° আৰু প্ৰতিটো অন্তঃকোণ = 180° − 60° = 120°। গতিকে অন্তঃকোণ আৰু বহিঃকোণৰ অনুপাত হ'ব 120° : 60° = 2 : 1।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002008",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A right circular cylinder, a hemisphere, and a right circular cone stand on the same base and their height is equal. The ratio of their volumes is—?",
+      "as": "এটা লম্ব বৃত্তীয় চুঙা, এটা অৰ্ধগোলক আৰু এটা লম্ব বৃত্তীয় শংকু একেটা ভূমিৰ ওপৰত অৱস্থিত আৰু সিহঁতৰ উচ্চতা সমান। সিহঁতৰ আয়তনৰ অনুপাত হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "3:6:1",
+        "3:4:1",
+        "3:2:1",
+        "4:3:1"
+      ],
+      "as": [
+        "3:6:1",
+        "3:4:1",
+        "3:2:1",
+        "4:3:1"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since they stand on the same base of radius r and have equal height h = r (the height of the hemisphere), their volumes are πr^3, (2/3)πr^3, and (1/3)πr^3 respectively. Multiplying by 3 / πr^3 gives the ratio 3 : 2 : 1.",
+      "as": "সমান ভূমিৰ ব্যাসাৰ্ধ r আৰু উচ্চতা h = r হোৱা বাবে চুঙা, অৰ্ধগোলক আৰু শংকুৰ আয়তন ক্ৰমে πr^3, (2/3)πr^3 আৰু (1/3)πr^3। সকলোকে 3 / πr^3-ৰে পূৰণ কৰিলে অনুপাত পোৱা যায় 3 : 2 : 1।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002009",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "An equilateral triangle is constructed on the diagonal of a square. What is the ratio of the area of the square to the area of the triangle?",
+      "as": "কোনো বৰ্গৰ কৰ্ণৰ ওপৰত এটা সমবাহু ত্ৰিভুজ আঁকি দিয়া হ'ল। বৰ্গৰ কালিৰ সৈতে ত্ৰিভুজৰ কালিৰ অনুপাত হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "√3:2",
+        "√2:√3",
+        "2:√3",
+        "1:√2"
+      ],
+      "as": [
+        "√3:2",
+        "√2:√3",
+        "2:√3",
+        "1:√2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the side of the square be a. Its area is a^2, and its diagonal is √2a. The area of an equilateral triangle with side √2a is (√3 / 4) × (√2a)^2 = (√3 / 2)a^2. Thus, the ratio of the areas is a^2 : (√3 / 2)a^2 = 2 : √3.",
+      "as": "ধৰা হ'ল বৰ্গৰ বাহু a। ইয়াৰ কালি a^2 আৰু কৰ্ণ √2a। √2a বাহুযুক্ত সমবাহু ত্ৰিভুজৰ কালি = (√3 / 4) × (√2a)^2 = (√3 / 2)a^2। গতিকে বৰ্গ আৰু ত্ৰিভুজৰ কালিৰ অনুপাত হ'ব a^2 : (√3 / 2)a^2 = 2 : √3।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002010",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ram, Shyam, and Kamal together started a business in partnership in which their capitals were in the ratio 3 : 4 : 7 respectively. If their annual profit is ₹21,000, what will be Kamal's share of profit?",
+      "as": "ৰাম, শ্যাম আৰু কমলে মিলি অংশীদাৰিত্বত এটা ব্যৱসায় আৰম্ভ কৰিলে য'ত মূলধনত তেওঁলোকৰ অনুপাত ক্ৰমে 3 : 4 : 7। যদি তেওঁলোকৰ বাৰ্ষিক লাভ ₹21,000 হয়, তেন্তে কমলৰ লাভৰ অংশ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "15000",
+        "12600",
+        "1000",
+        "10500"
+      ],
+      "as": [
+        "15000",
+        "12600",
+        "1000",
+        "10500"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The capitals of Ram, Shyam, and Kamal are in the ratio 3 : 4 : 7, so the sum of the ratio parts is 3 + 4 + 7 = 14. Since the total annual profit is ₹21,000, Kamal's share is (7 / 14) × 21,000 = ₹10,500.",
+      "as": "ৰাম, শ্যাম আৰু কমলৰ মূলধনৰ অনুপাত 3 : 4 : 7, অৰ্থাৎ অনুপাতৰ যোগফল = 3 + 4 + 7 = 14। মুঠ বাৰ্ষিক লাভ ₹21,000 হোৱাত কমলৰ লাভৰ অংশ হ'ব (7 / 14) × 21,000 = ₹10,500।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002011",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the ages of Vicky and Sumi is 2 : 3. After 12 years, the ratio of their ages becomes 11 : 15. The present age of Sumi is—?",
+      "as": "বিকি আৰু সুমীৰ বয়সৰ অনুপাত 2 : 3। 12 বছৰ পিছত দুয়োৰে বয়সৰ অনুপাত 11 : 15 হয়। সুমীৰ বৰ্তমান বয়স হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "56 years",
+        "32 years",
+        "42 years",
+        "48 years"
+      ],
+      "as": [
+        "56 বছৰ",
+        "32 বছৰ",
+        "42 বছৰ",
+        "48 বছৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the present ages of Vicky and Sumi be 2x and 3x. After 12 years, (2x + 12) / (3x + 12) = 11 / 15. Cross-multiplying gives 30x + 180 = 33x + 132, so 3x = 48. Since Sumi's present age is 3x, Sumi is 48 years old.",
+      "as": "ধৰা হ'ল বিকি আৰু সুমীৰ বৰ্তমান বয়স ক্ৰমে 2x আৰু 3x। 12 বছৰ পিছত (2x + 12) / (3x + 12) = 11 / 15। সমাধান কৰিলে 30x + 180 = 33x + 132, অৰ্থাৎ 3x = 48। গতিকে সুমীৰ বৰ্তমান বয়স 48 বছৰ।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002012",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the radii of two cylinders is 2 : 3 and the ratio of their heights is 5 : 3. What will be the ratio of their volumes?",
+      "as": "দুটা চুঙাৰ ব্যাসাৰ্ধৰ অনুপাত 2 : 3 আৰু সিহঁতৰ উচ্চতাৰ অনুপাত 5 : 3। তেন্তে সিহঁতৰ আয়তনৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "9:4",
+        "4:9",
+        "20:27",
+        "27:20"
+      ],
+      "as": [
+        "9:4",
+        "4:9",
+        "20:27",
+        "27:20"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The volume of a cylinder is πr^2h. Given r1 : r2 = 2 : 3 and h1 : h2 = 5 : 3, the ratio of their volumes is (r1^2 × h1) : (r2^2 × h2) = (2^2 × 5) : (3^2 × 3) = (4 × 5) : (9 × 3) = 20 : 27.",
+      "as": "চুঙাৰ আয়তন = πr^2h। ব্যাসাৰ্ধৰ অনুপাত 2 : 3 আৰু উচ্চতাৰ অনুপাত 5 : 3 হোৱাত সিহঁতৰ আয়তনৰ অনুপাত হ'ব (2^2 × 5) : (3^2 × 3) = (4 × 5) : (9 × 3) = 20 : 27।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002013",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the ratio of the LCM and HCF of 270 and 405?",
+      "as": "270 আৰু 405-ৰ ল.সা.গু. আৰু গ.সা.উ.-ৰ অনুপাত নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "6:1",
+        "2:3",
+        "3:2",
+        "1:6"
+      ],
+      "as": [
+        "6:1",
+        "2:3",
+        "3:2",
+        "1:6"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Factorizing the numbers: 270 = 135 × 2 and 405 = 135 × 3. Therefore, their HCF is 135 and their LCM is 135 × 2 × 3 = 810. The ratio of LCM to HCF is 810 : 135 = 6 : 1.",
+      "as": "270 = 135 × 2 আৰু 405 = 135 × 3। গতিকে ইহঁতৰ গ.সা.উ. = 135 আৰু ল.সা.গু. = 135 × 2 × 3 = 810। সেয়েহে ল.সা.গু. আৰু গ.সা.উ.-ৰ অনুপাত হ'ব 810 : 135 = 6 : 1।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002014",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the incomes of Ram and Shyam is 7 : 17 and the ratio of the incomes of Shyam and Sohan is 7 : 17. If Ram's income is ₹490, what is Sohan's income?",
+      "as": "ৰাম আৰু শ্যামৰ আয়ৰ অনুপাত 7 : 17 আৰু শ্যাম তথা সোহনৰ আয়ৰ অনুপাত 7 : 17। যদি ৰামৰ আয় ₹490 হয়, তেন্তে সোহনৰ আয় কিমান?"
+    },
+    "options": {
+      "en": [
+        "490",
+        "2890",
+        "2790",
+        "1190"
+      ],
+      "as": [
+        "490",
+        "2890",
+        "2790",
+        "1190"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Combining Ram : Shyam = 7 : 17 and Shyam : Sohan = 7 : 17 gives Ram : Shyam : Sohan = (7 × 7) : (17 × 7) : (17 × 17) = 49 : 119 : 289. Since Ram's income of 49 units equals ₹490 (1 unit = ₹10), Sohan's income is 289 × 10 = ₹2890.",
+      "as": "ৰাম : শ্যাম = 7 : 17 আৰু শ্যাম : সোহন = 7 : 17-ক সংযুক্ত কৰিলে পোৱা যায় ৰাম : শ্যাম : সোহন = 49 : 119 : 289। যিহেতু ৰামৰ আয় 49 অংশ = ₹490 (1 অংশ = ₹10), গতিকে সোহনৰ আয় হ'ব 289 × 10 = ₹2890।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002015",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The speeds of three cars are in the ratio 2 : 3 : 4. What is the ratio of the times taken by these cars to cover the same distance?",
+      "as": "তিনিখন গাড়ীৰ গতিবেগ 2 : 3 : 4 অনুপাতত আছে। এই গাড়ীকেইখনে সমান দূৰত্ব অতিক্ৰম কৰিবলৈ লোৱা সময়ৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "6:4:3",
+        "3:4:2",
+        "2:4:3",
+        "4:3:2"
+      ],
+      "as": [
+        "6:4:3",
+        "3:4:2",
+        "2:4:3",
+        "4:3:2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For a fixed distance, time is inversely proportional to speed. Since the speeds are in the ratio 2 : 3 : 4, the ratio of the times taken is 1/2 : 1/3 : 1/4. Multiplying by 12 (the LCM of 2, 3, and 4) gives 6 : 4 : 3.",
+      "as": "সমান দূৰত্বৰ বাবে সময় গতিবেগৰ ব্যস্তানুপাতিক। গতিবেগৰ অনুপাত 2 : 3 : 4 হোৱাত সময়ৰ অনুপাত হ'ব 1/2 : 1/3 : 1/4। 2, 3 আৰু 4-ৰ ল.সা.গু. 12-ৰে পূৰণ কৰিলে পোৱা যায় 6 : 4 : 3।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002016",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A company mixes tea costing ₹20 per kg with tea costing ₹25 per kg in the ratio 5 : 4 and sells the mixture at ₹23 per kg. From this, the company gets—?",
+      "as": "এটা কোম্পানীয়ে ₹20 প্ৰতি কিগ্ৰা চাহক ₹25 প্ৰতি কিগ্ৰা চাহৰ সৈতে 5 : 4 অনুপাতত মিহলাই মিশ্ৰণটো ₹23 প্ৰতি কিগ্ৰাত বিক্ৰী কৰে। ইয়াৰ পৰা কোম্পানীটোৰ কি হয়—?"
+    },
+    "options": {
+      "en": [
+        "3.5% profit",
+        "5% profit",
+        "No profit no loss",
+        "5% loss"
+      ],
+      "as": [
+        "3.5% লাভ",
+        "5% লাভ",
+        "লাভো নহয় লোকচানো নহয়",
+        "5% লোকচান"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Take 5 kg of the ₹20/kg tea and 4 kg of the ₹25/kg tea, totaling 9 kg. Total cost price = (5 × 20) + (4 × 25) = 100 + 100 = ₹200. Total selling price = 9 × 23 = ₹207. Profit = ₹7, so profit percentage = (7 / 200) × 100 = 3.5% profit.",
+      "as": "5 কিগ্ৰা (₹20/কিগ্ৰা) আৰু 4 কিগ্ৰা (₹25/কিগ্ৰা) চাহ মিহলালে মুঠ 9 কিগ্ৰা হয়। মুঠ ক্ৰয় মূল্য = (5 × 20) + (4 × 25) = ₹200। মুঠ বিক্ৰয় মূল্য = 9 × 23 = ₹207। গতিকে লাভ = ₹7, আৰু লাভৰ শতাংশ = (7 / 200) × 100 = 3.5% লাভ।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002017",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a school, the ratio of boys to girls is 4 : 1. If 75% of the boys and 70% of the girls receive scholarships, what percentage of students do not receive scholarships?",
+      "as": "এখন বিদ্যালয়ত ল'ৰা আৰু ছোৱালীৰ অনুপাত 4 : 1। যদি ইয়াৰে 75% ল'ৰা আৰু 70% ছোৱালীয়ে বৃত্তি পায়, তেন্তে কিমান শতাংশ ছাত্ৰ-ছাত্ৰীয়ে বৃত্তি নাপায়?"
+    },
+    "options": {
+      "en": [
+        "26%",
+        "28%",
+        "50%",
+        "75%"
+      ],
+      "as": [
+        "26%",
+        "28%",
+        "50%",
+        "75%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the number of boys be 400 and girls be 100, totaling 500 students. Boys without scholarship = 25% of 400 = 100. Girls without scholarship = 30% of 100 = 30. Total students without scholarship = 100 + 30 = 130, which is (130 / 500) × 100 = 26%.",
+      "as": "ধৰা হ'ল ল'ৰা 400 আৰু ছোৱালী 100, মুঠ ছাত্ৰ-ছাত্ৰী 500। বৃত্তি নোপোৱা ল'ৰা = 400-ৰ 25% = 100, আৰু বৃত্তি নোপোৱা ছোৱালী = 100-ৰ 30% = 30। মুঠ বৃত্তি নোপোৱা = 130 জন, গতিকে শতাংশ = (130 / 500) × 100 = 26%।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002018",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In one alloy, the ratio of zinc to copper is 5 : 8, and in a second alloy, this ratio is 5 : 3. Find the ratio of zinc to copper in the mixture formed by mixing equal quantities of both alloys?",
+      "as": "এটা সংকৰ ধাতুত দস্তা আৰু তামৰ অনুপাত 5 : 8 আৰু দ্বিতীয়টো ধাতুত এই অনুপাত 5 : 3। দুয়োটা ধাতুৰ সমান পৰিমাণ মিহলাই তৈয়াৰ কৰা মিশ্ৰণত দস্তা আৰু তামৰ অনুপাত নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "25:24",
+        "3:8",
+        "105:103",
+        "103:105"
+      ],
+      "as": [
+        "25:24",
+        "3:8",
+        "105:103",
+        "103:105"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Take 1 unit of each alloy. In the first alloy, zinc = 5/13 and copper = 8/13. In the second alloy, zinc = 5/8 and copper = 3/8. Mixing them gives total zinc = 5/13 + 5/8 = 105/104 and total copper = 8/13 + 3/8 = 103/104. Thus, zinc : copper = 105 : 103.",
+      "as": "প্ৰতিটো ধাতুৰ 1 একককৈ ল'লে প্ৰথমটোত দস্তা 5/13, তাম 8/13 আৰু দ্বিতীয়টোত দস্তা 5/8, তাম 3/8 থাকে। মিশ্ৰণত মুঠ দস্তা = 5/13 + 5/8 = 105/104 আৰু মুঠ তাম = 8/13 + 3/8 = 103/104। গতিকে অনুপাত = 105 : 103।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002019",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Gold is 19 times heavier than water and copper is 9 times heavier than water. In what ratio should these be mixed so that an alloy is obtained that is 16 times heavier than water?",
+      "as": "সোণ পানীতকৈ 19 গুণ গধুৰ আৰু তাম পানীতকৈ 9 গুণ গধুৰ। ইহঁতক কি অনুপাতত মিহলালে এনে এটা ধাতু পোৱা যাব যিটো পানীতকৈ 16 গুণ গধুৰ?"
+    },
+    "options": {
+      "en": [
+        "4:5",
+        "5:4",
+        "3:7",
+        "7:3"
+      ],
+      "as": [
+        "4:5",
+        "5:4",
+        "3:7",
+        "7:3"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Using the alligation rule with gold being 19 times heavier than water, copper being 9 times heavier than water, and the desired alloy being 16 times heavier than water: the required ratio of gold to copper is (16 − 9) : (19 − 16) = 7 : 3.",
+      "as": "মিশ্ৰণ নিয়ম (alligation) ব্যৱহাৰ কৰিলে, য'ত সোণ 19, তাম 9 আৰু মিশ্ৰণটো 16: সোণ আৰু তামৰ অনুপাত হ'ব (16 − 9) : (19 − 16) = 7 : 3। গতিকে সঠিক উত্তৰ হৈছে বিকল্প (d) 7:3।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002020",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Smith receives double the profit share of each of his three partners. The profit shares of the three partners are equal. What is Smith's profit share?",
+      "as": "স্মিথে নিজৰ তিনিজন অংশীদাৰৰ প্ৰত্যেকতকৈ দুগুণ লাভৰ অংশ পায়। তিনিওজন অংশীদাৰৰ লাভৰ অংশ সমান। স্মিথৰ লাভৰ অংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "1/3",
+        "2/3",
+        "1/5",
+        "2/5"
+      ],
+      "as": [
+        "1/3",
+        "2/3",
+        "1/5",
+        "2/5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let each of the three partners receive a share of x, so their combined share is 3x. Since Smith receives double the share of each partner, Smith's share is 2x. Total profit = 2x + 3x = 5x, so Smith's share is 2x / 5x = 2 / 5.",
+      "as": "ধৰা হ'ল তিনিওজন অংশীদাৰৰ প্ৰত্যেকৰ অংশ x, গতিকে সিহঁতৰ মুঠ অংশ 3x। স্মিথে প্ৰত্যেকতকৈ দুগুণ অৰ্থাৎ 2x অংশ পায়। মুঠ লাভ = 2x + 3x = 5x হোৱাত স্মিথৰ অংশ হ'ব 2x / 5x = 2 / 5।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002021",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In girls' school A there are 30 female teachers, and in boys' school B there are 50 male teachers. 15 male teachers and 15 female teachers from these two schools are transferred to a co-educational school 'C'. What is the ratio between the remaining female teachers in school A and male teachers in school B?",
+      "as": "A ছোৱালী বিদ্যালয়ত 30 গৰাকী মহিলা শিক্ষয়িত্ৰী আছে আৰু B ল'ৰা বিদ্যালয়ত 50 জন পুৰুষ শিক্ষক আছে। এই দুয়োখন বিদ্যালয়ৰ পৰা 15 জন পুৰুষ শিক্ষক আৰু 15 গৰাকী মহিলা শিক্ষয়িত্ৰীক এখন সহ-শিক্ষা বিদ্যালয় 'C'-লৈ বদলি কৰা হ'ল। A আৰু B বিদ্যালয়ত বাকী থকা মহিলা শিক্ষয়িত্ৰী আৰু পুৰুষ শিক্ষকৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "5:5",
+        "7:3",
+        "3:5",
+        "3:7"
+      ],
+      "as": [
+        "5:5",
+        "7:3",
+        "3:5",
+        "3:7"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "After transferring 15 female teachers from school A, the remaining female teachers in A = 30 − 15 = 15. After transferring 15 male teachers from school B, the remaining male teachers in B = 50 − 15 = 35. The ratio is 15 : 35 = 3 : 7.",
+      "as": "A বিদ্যালয়ত বাকী থকা মহিলা শিক্ষয়িত্ৰী = 30 − 15 = 15 গৰাকী। B বিদ্যালয়ত বাকী থকা পুৰুষ শিক্ষক = 50 − 15 = 35 জন। গতিকে সিহঁতৰ মাজৰ অনুপাত হ'ব 15 : 35 = 3 : 7।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002022",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 3/4 of a number is equal to 4/3 of another number, what will be the ratio between them?",
+      "as": "যদি কোনো এটা সংখ্যাৰ 3/4 অংশ আন এটা সংখ্যাৰ 4/3 অংশৰ সমান হয়, তেন্তে সিহঁতৰ মাজত কি অনুপাত হ'ব?"
+    },
+    "options": {
+      "en": [
+        "7:12",
+        "16:9",
+        "9:16",
+        "6:8"
+      ],
+      "as": [
+        "7:12",
+        "16:9",
+        "9:16",
+        "6:8"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the two numbers be x and y. Given (3/4)x = (4/3)y, dividing both sides by y and multiplying by 4/3 gives x / y = (4/3) × (4/3) = 16 / 9. Therefore, the ratio between them is 16 : 9.",
+      "as": "ধৰা হ'ল সংখ্যা দুটা x আৰু y। প্ৰশ্ন অনুসৰি প্ৰথম সংখ্যাৰ 3/4 অংশ দ্বিতীয় সংখ্যাৰ 4/3 অংশৰ সমান, অৰ্থাৎ (3/4)x = (4/3)y। ইয়াৰ পৰা x / y = (4/3) × (4/3) = 16 / 9। গতিকে সংখ্যা দুটাৰ অনুপাত হ'ব 16 : 9।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002023",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 3/4 of a number is equal to 2/3 of a second number, what is the ratio between the two numbers in this situation?",
+      "as": "যদি এটা সংখ্যাৰ 3/4 অংশ দ্বিতীয় এটা সংখ্যাৰ 2/3 অংশৰ সমান হয়, তেন্তে এই অৱস্থাত দুয়োটা সংখ্যাৰ মাজৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "3:4",
+        "5:6",
+        "8:9",
+        "9:10"
+      ],
+      "as": [
+        "3:4",
+        "5:6",
+        "8:9",
+        "9:10"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the first number be x and the second number be y. Given (3/4)x = (2/3)y, solving for x / y gives x / y = (2/3) × (4/3) = 8 / 9. Thus, the ratio between the two numbers is 8 : 9.",
+      "as": "ধৰা হ'ল প্ৰথম সংখ্যা x আৰু দ্বিতীয় সংখ্যা y। প্ৰশ্ন অনুসৰি (3/4)x = (2/3)y। ইয়াৰ পৰা x / y = (2/3) × (4/3) = 8 / 9। গতিকে দুয়োটা সংখ্যাৰ অনুপাত হ'ব 8 : 9।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002024",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A man left half of his property in his will for his wife, one-third for his son, and the remaining for his daughter. If the daughter's share is ₹15,000, tell how much total property he left behind?",
+      "as": "এজন মানুহে নিজৰ উইলত সম্পত্তিৰ আধা অংশ পত্নীৰ বাবে, এক-তৃতীয়াংশ অংশ পুতেকৰ বাবে আৰু বাকী অংশ জীয়েকৰ বাবে এৰি থৈ গ'ল। যদি জীয়েকৰ অংশ ₹15,000 হয়, তেন্তে তেওঁ মুঠ কিমান সম্পত্তি এৰি থৈ গৈছিল?"
+    },
+    "options": {
+      "en": [
+        "75000",
+        "45000",
+        "90000",
+        "37000"
+      ],
+      "as": [
+        "75000",
+        "45000",
+        "90000",
+        "37000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the total property be x. The wife gets x/2 and the son gets x/3. The daughter's remaining share is x − (x/2 + x/3) = x − 5x/6 = x/6. Given x/6 = ₹15,000, the total property is x = 15,000 × 6 = ₹90,000.",
+      "as": "ধৰা হ'ল মুঠ সম্পত্তি x। পত্নীৰ অংশ x/2 আৰু পুতেকৰ অংশ x/3। গতিকে জীয়েকৰ অংশ = x − (x/2 + x/3) = x/6। প্ৰশ্ন অনুসৰি x/6 = 15,000, অৰ্থাৎ মুঠ সম্পত্তি x = 15,000 × 6 = ₹90,000।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002025",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What number should be added to each term of the ratio 2 : 5 so that it becomes equal to 5 : 6?",
+      "as": "2 : 5 অনুপাতৰ প্ৰতিটো পদত কি সংখ্যা যোগ কৰিব লাগে যাতে এইটো 5 : 6-ৰ সমান হয়?"
+    },
+    "options": {
+      "en": [
+        "13",
+        "12",
+        "65",
+        "68"
+      ],
+      "as": [
+        "13",
+        "12",
+        "65",
+        "68"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the number added to each term be y. Then (2 + y) / (5 + y) = 5 / 6. Cross-multiplying gives 12 + 6y = 25 + 5y, which simplifies to 6y − 5y = 25 − 12, so y = 13.",
+      "as": "ধৰা হ'ল প্ৰতিটো পদত y যোগ কৰা হ'ল। তেন্তে (2 + y) / (5 + y) = 5 / 6। বজ্ৰগুণন কৰিলে পোৱা যায় 12 + 6y = 25 + 5y, অৰ্থাৎ y = 25 − 12 = 13। গতিকে সঠিক উত্তৰ বিকল্প (a) 13।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002026",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the ratio of A and B is 4 : 5 and the difference of their squares is 81, then what is the value of A?",
+      "as": "যদি A আৰু B-ৰ অনুপাত 4 : 5 হয় আৰু সিহঁতৰ বৰ্গৰ পাৰ্থক্য 81 হয়, তেন্তে A-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "36",
+        "45",
+        "15",
+        "12"
+      ],
+      "as": [
+        "36",
+        "45",
+        "15",
+        "12"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let A = 4x and B = 5x. The difference of their squares is (5x)^2 − (4x)^2 = 25x^2 − 16x^2 = 9x^2 = 81, which gives x^2 = 9 and x = 3. Therefore, A = 4 × 3 = 12.",
+      "as": "ধৰা হ'ল A = 4x আৰু B = 5x। সিহঁতৰ বৰ্গৰ পাৰ্থক্য (5x)^2 − (4x)^2 = 25x^2 − 16x^2 = 9x^2 = 81। ইয়াৰ পৰা x^2 = 9 অৰ্থাৎ x = 3। গতিকে A-ৰ মান = 4 × 3 = 12।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002027",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x / y = 3 / 4, then what is the ratio of (2x + 3y) to (3y − 2x)?",
+      "as": "যদি x / y = 3 / 4 হয়, তেন্তে (2x + 3y) আৰু (3y − 2x)-ৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "3:1",
+        "1:1",
+        "2:1",
+        "3:2"
+      ],
+      "as": [
+        "3:1",
+        "1:1",
+        "2:1",
+        "3:2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Given x / y = 3 / 4, let x = 3 and y = 4. Substituting these into (2x + 3y) : (3y − 2x) gives (2×3 + 3×4) : (3×4 − 2×3) = (6 + 12) : (12 − 6) = 18 : 6 = 3 : 1.",
+      "as": "দিয়া আছে x / y = 3 / 4, গতিকে x = 3 আৰু y = 4 ধৰিলে (2x + 3y) : (3y − 2x) = (2×3 + 3×4) : (3×4 − 2×3) = (6 + 12) : (12 − 6) = 18 : 6 = 3 : 1।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002028",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The measures of two angles of a triangle are in the ratio 4 : 5. If the sum of these two measures is equal to the measure of the third angle, find the smallest angle?",
+      "as": "এটা ত্ৰিভুজৰ দুটা কোণৰ মাপৰ অনুপাত 4 : 5। যদি এই দুয়োটা মাপৰ যোগফল তৃতীয় কোণৰ মাপৰ সমান হয়, তেন্তে আটাইতকৈ সৰু কোণটো নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "40",
+        "90",
+        "50"
+      ],
+      "as": [
+        "10",
+        "40",
+        "90",
+        "50"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the two angles be 4x and 5x. Since their sum equals the third angle, the third angle is 4x + 5x = 9x. The sum of all angles in a triangle is 180°, so 4x + 5x + 9x = 18x = 180°, giving x = 10°. Thus, the smallest angle is 4 × 10° = 40°.",
+      "as": "ধৰা হ'ল কোণ দুটা 4x আৰু 5x, গতিকে তৃতীয় কোণটো হ'ব 4x + 5x = 9x। ত্ৰিভুজৰ তিনিটা কোণৰ যোগফল 180° হোৱাত 4x + 5x + 9x = 18x = 180°, অৰ্থাৎ x = 10°। গতিকে আটাইতকৈ সৰু কোণটো = 4 × 10° = 40°।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002029",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of each interior angle to each exterior angle of a regular polygon is 3 : 1. How many sides does the polygon have?",
+      "as": "এটা সুষম বহুভুজৰ প্ৰতিটো অন্তঃকোণ আৰু বহিঃকোণৰ অনুপাত 3 : 1। বহুভুজটোৰ কিমানটা বাহু আছে?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "9",
+        "6",
+        "7"
+      ],
+      "as": [
+        "8",
+        "9",
+        "6",
+        "7"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the interior and exterior angles be 3x and x. Since an interior and exterior angle form a straight line, 3x + x = 180°, so 4x = 180° and x = 45°. The number of sides of a regular polygon is 360° / exterior angle = 360° / 45° = 8 sides.",
+      "as": "ধৰা হ'ল অন্তঃকোণ 3x আৰু বহিঃকোণ x। যিহেতু দুয়োটাৰ যোগফল 180°, গতিকে 3x + x = 4x = 180°, অৰ্থাৎ x = 45°। বহুভুজৰ বাহুৰ সংখ্যা = 360° / বহিঃকোণ = 360° / 45° = 8 টা বাহু।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002030",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a bag, one-rupee coins, fifty-paise coins, and twenty-five-paise coins are in the ratio 5 : 6 : 8. If the total amount is ₹210, what is the number of twenty-five-paise coins?",
+      "as": "এটা মোনাত এটকীয়া মুদ্ৰা, পঞ্চাশ পইচাৰ মুদ্ৰা আৰু পঁচিশ পইচাৰ মুদ্ৰা 5 : 6 : 8 অনুপাতত আছে। যদি মুঠ ধনৰাশি ₹210 হয়, তেন্তে পঁচিশ পইচাৰ মুদ্ৰাৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "168",
+        "105",
+        "126",
+        "110"
+      ],
+      "as": [
+        "168",
+        "105",
+        "126",
+        "110"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the counts of ₹1, 50p, and 25p coins be 5x, 6x, and 8x. Their total value in rupees is 5x(1) + 6x(0.50) + 8x(0.25) = 5x + 3x + 2x = 10x = 210, so x = 21. Thus, the number of 25-paise coins is 8 × 21 = 168.",
+      "as": "ধৰা হ'ল মুদ্ৰাৰ সংখ্যা ক্ৰমে 5x, 6x আৰু 8x। টকাত মুঠ মূল্য হ'ব 5x(1) + 6x(0.50) + 8x(0.25) = 5x + 3x + 2x = 10x = 210, গতিকে x = 21। সেয়েহে পঁচিশ পইচাৰ মুদ্ৰাৰ সংখ্যা = 8 × 21 = 168।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002031",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a business, three partners A, B, and C invested money in such a way that 6 × (A's capital) = 8 × (B's capital) = 10 × (C's capital). What is the ratio of their capitals?",
+      "as": "এটা ব্যৱসায়ত A, B আৰু C তিনিজন অংশীদাৰে এনেদৰে ধন বিনিয়োগ কৰিলে যে 6 × (A-ৰ মূলধন) = 8 × (B-ৰ মূলধন) = 10 × (C-ৰ মূলধন)। তেন্তে তেওঁলোকৰ মূলধনৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "3:4:5",
+        "12:15:20",
+        "20:15:12",
+        "6:8:10"
+      ],
+      "as": [
+        "3:4:5",
+        "12:15:20",
+        "20:15:12",
+        "6:8:10"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Given 6A = 8B = 10C, let this common value be 120 (the LCM of 6, 8, and 10). Then A = 120 / 6 = 20, B = 120 / 8 = 15, and C = 120 / 10 = 12. Thus, A : B : C = 20 : 15 : 12.",
+      "as": "দিয়া আছে 6A = 8B = 10C। ধৰা হ'ল এই সমান মানটো 120 (6, 8 আৰু 10-ৰ ল.সা.গু.)। তেন্তে A = 120 / 6 = 20, B = 120 / 8 = 15 আৰু C = 120 / 10 = 12। গতিকে অনুপাত হ'ব 20 : 15 : 12।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002032",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a village, the ratio of the number of boys to girls is 3 : 2. If 30% of the boys and 70% of the girls appeared in an examination, what will be the ratio of the number of villagers who appeared in the examination to those who did not appear?",
+      "as": "এখন গাঁৱত ল'ৰা আৰু ছোৱালীৰ সংখ্যাৰ অনুপাত 3 : 2। যদি 30% ল'ৰা আৰু 70% ছোৱালী কোনো পৰীক্ষাত বহে, তেন্তে সেই পৰীক্ষাত বহা আৰু নবহা গাঁওবাসীৰ সংখ্যাৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1:1",
+        "9:14",
+        "27:23",
+        "23:27"
+      ],
+      "as": [
+        "1:1",
+        "9:14",
+        "27:23",
+        "23:27"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the number of boys be 300 and girls be 200 (ratio 3 : 2), totaling 500. Appeared = 30% of 300 + 70% of 200 = 90 + 140 = 230. Did not appear = 500 − 230 = 270. Therefore, the required ratio is 230 : 270 = 23 : 27.",
+      "as": "ধৰা হ'ল ল'ৰা 300 আৰু ছোৱালী 200, মুঠ 500। পৰীক্ষাত বহা সংখ্যা = 300-ৰ 30% + 200-ৰ 70% = 90 + 140 = 230। নবহা সংখ্যা = 500 − 230 = 270। গতিকে অনুপাত হ'ব 230 : 270 = 23 : 27।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002033",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find three such numbers whose ratio is 4 : 5 : 6 and the sum of their squares is 1232—?",
+      "as": "এনে তিনিটা সংখ্যা নিৰ্ণয় কৰক যাৰ অনুপাত 4 : 5 : 6 আৰু সিহঁতৰ বৰ্গৰ যোগফল 1232—?"
+    },
+    "options": {
+      "en": [
+        "8, 10, 12",
+        "12, 15, 18",
+        "16, 20, 24",
+        "20, 25, 30"
+      ],
+      "as": [
+        "8, 10, 12",
+        "12, 15, 18",
+        "16, 20, 24",
+        "20, 25, 30"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the three numbers be 4x, 5x, and 6x. The sum of their squares is (4x)^2 + (5x)^2 + (6x)^2 = 16x^2 + 25x^2 + 36x^2 = 77x^2 = 1232. Dividing by 77 gives x^2 = 16, so x = 4. Thus, the numbers are 16, 20, and 24.",
+      "as": "ধৰা হ'ল সংখ্যা তিনিটা 4x, 5x আৰু 6x। সিহঁতৰ বৰ্গৰ যোগফল 16x^2 + 25x^2 + 36x^2 = 77x^2 = 1232। ইয়াৰ পৰা x^2 = 16 অৰ্থাৎ x = 4। গতিকে সংখ্যা তিনিটা হ'ব 4×4 = 16, 5×4 = 20 আৰু 6×4 = 24।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002034",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a bag, there are coins of ₹5, ₹2, and ₹1 in the ratio 4 : 5 : 6. If the total money in the bag is ₹216, what is the number of ₹5 coins in the bag?",
+      "as": "এটা মোনাত ₹5, ₹2 আৰু ₹1-ৰ মুদ্ৰা ক্ৰমে 4 : 5 : 6 অনুপাতত আছে। যদি মোনাটোত মুঠ ₹216 আছে, তেন্তে মোনাটোত ₹5-ৰ মুদ্ৰাৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "22",
+        "24",
+        "26"
+      ],
+      "as": [
+        "20",
+        "22",
+        "24",
+        "26"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the numbers of ₹5, ₹2, and ₹1 coins be 4x, 5x, and 6x. The total value is 5(4x) + 2(5x) + 1(6x) = 20x + 10x + 6x = 36x = 216, which gives x = 6. Therefore, the number of ₹5 coins is 4 × 6 = 24.",
+      "as": "ধৰা হ'ল ₹5, ₹2 আৰু ₹1-ৰ মুদ্ৰাৰ সংখ্যা 4x, 5x আৰু 6x। মুঠ মূল্য = 5(4x) + 2(5x) + 1(6x) = 20x + 10x + 6x = 36x = 216, গতিকে x = 6। সেয়েহে ₹5-ৰ মুদ্ৰাৰ সংখ্যা হ'ব 4 × 6 = 24।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002035",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The sum of three numbers is 392. The ratio of the first and second numbers is 2 : 3, and the ratio of the second and third numbers is 5 : 8. What is the first number?",
+      "as": "তিনিটা সংখ্যাৰ যোগফল 392। প্ৰথম আৰু দ্বিতীয় সংখ্যাৰ অনুপাত 2 : 3 আৰু দ্বিতীয় তথা তৃতীয় সংখ্যাৰ অনুপাত 5 : 8, তেন্তে প্ৰথম সংখ্যাটো হ'ল—?"
+    },
+    "options": {
+      "en": [
+        "60",
+        "80",
+        "100",
+        "120"
+      ],
+      "as": [
+        "60",
+        "80",
+        "100",
+        "120"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Combining First : Second = 2 : 3 = 10 : 15 and Second : Third = 5 : 8 = 15 : 24 gives the combined ratio 10 : 15 : 24. The sum of the ratio parts is 10 + 15 + 24 = 49. Thus, the first number is (10 / 49) × 392 = 10 × 8 = 80.",
+      "as": "প্ৰথম : দ্বিতীয় = 2 : 3 = 10 : 15 আৰু দ্বিতীয় : তৃতীয় = 5 : 8 = 15 : 24 হোৱাত মুঠ অনুপাত = 10 : 15 : 24। অনুপাতৰ যোগফল = 49। গতিকে প্ৰথম সংখ্যাটো হ'ব (10 / 49) × 392 = 80।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002036",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If (x + y) : (y + z) : (z + x) = 2 : 3 : 4 and x + y + z = 27, then z = ?",
+      "as": "যদি (x + y) : (y + z) : (z + x) = 2 : 3 : 4 আৰু x + y + z = 27 হয়, তেন্তে z = ?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "10",
+        "15",
+        "18"
+      ],
+      "as": [
+        "9",
+        "10",
+        "15",
+        "18"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let x + y = 2a, y + z = 3a, and z + x = 4a. Adding all three gives 2(x + y + z) = 9a. Since x + y + z = 27, we get 54 = 9a, so a = 6. Thus, x + y = 2 × 6 = 12, and z = (x + y + z) − (x + y) = 27 − 12 = 15.",
+      "as": "ধৰা হ'ল x + y = 2a, y + z = 3a আৰু z + x = 4a। তিনিওটা যোগ কৰিলে 2(x + y + z) = 9a। যিহেতু x + y + z = 27, গতিকে 54 = 9a, অৰ্থাৎ a = 6। সেয়েহে x + y = 12, আৰু z = 27 − 12 = 15।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002037",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The prices of an air conditioner and a television are in the ratio 7 : 9. If the price of the television is ₹8000 more than the price of the air conditioner, what will be the price of the television?",
+      "as": "এটা এয়াৰ কণ্ডিচনাৰ আৰু টেলিভিছনৰ দামৰ অনুপাত 7 : 9। যদি টেলিভিছনৰ দাম এয়াৰ কণ্ডিচনাৰৰ দামতকৈ ₹8000 বেছি হয়, তেন্তে টেলিভিছনৰ দাম কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "27000",
+        "36000",
+        "45000",
+        "54000"
+      ],
+      "as": [
+        "27000",
+        "36000",
+        "45000",
+        "54000"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the prices of the AC and TV be 7x and 9x. The difference is 9x − 7x = 2x = ₹8000, so x = ₹4000. Therefore, the price of the television is 9 × 4000 = ₹36,000.",
+      "as": "ধৰা হ'ল এয়াৰ কণ্ডিচনাৰ আৰু টেলিভিছনৰ দাম ক্ৰমে 7x আৰু 9x। প্ৰশ্ন অনুসৰি দামৰ পাৰ্থক্য 9x − 7x = 2x = ₹8000, গতিকে x = ₹4000। সেয়েহে টেলিভিছনটোৰ মুঠ দাম হ'ব 9 × 4000 = ₹36,000। গতিকে সঠিক উত্তৰ বিকল্প (b) 36000।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002038",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two equal glasses are filled with 1/4 and 3/5 of milk respectively. They are completely filled with water and the mixture from both is poured into a vessel. What will be the ratio of milk to water in the new mixture?",
+      "as": "দুটা সমান গিলাচত ক্ৰমে 1/4 আৰু 3/5 গাখীৰ আছে। এই দুটা পানীৰে সম্পূৰ্ণ ভৰ্তি কৰা হ'ল আৰু দুয়োটাৰে মিশ্ৰণ এটা পাত্ৰত ঢালি দিয়া হ'ল। নতুন মিশ্ৰণত গাখীৰ আৰু পানীৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "7:16",
+        "9:17",
+        "17:23",
+        "19:26"
+      ],
+      "as": [
+        "7:16",
+        "9:17",
+        "17:23",
+        "19:26"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In the first glass, milk = 1/4 and water = 3/4. In the second glass, milk = 3/5 and water = 2/5. When mixed, total milk = 1/4 + 3/5 = 17/20, and total water = 3/4 + 2/5 = 23/20. Thus, the ratio of milk to water is 17 : 23.",
+      "as": "প্ৰথম গিলাচত গাখীৰ 1/4 আৰু পানী 3/4, দ্বিতীয়টোত গাখীৰ 3/5 আৰু পানী 2/5। মিশ্ৰণত মুঠ গাখীৰ = 1/4 + 3/5 = 17/20 আৰু মুঠ পানী = 3/4 + 2/5 = 23/20। গতিকে গাখীৰ আৰু পানীৰ অনুপাত হ'ব 17 : 23।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002039",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The average age of Ram, Shyam, and Ghanshyam is 20 years, and the ratio of their ages is 2 : 3 : 5 respectively. What is Ram's age?",
+      "as": "ৰাম, শ্যাম আৰু ঘনশ্যামৰ গড় বয়স 20 বছৰ আৰু তেওঁলোকৰ বয়সৰ অনুপাত ক্ৰমে 2 : 3 : 5, তেন্তে ৰামৰ বয়স কিমান?"
+    },
+    "options": {
+      "en": [
+        "10 years",
+        "12 years",
+        "15 years",
+        "20 years"
+      ],
+      "as": [
+        "10 বছৰ",
+        "12 বছৰ",
+        "15 বছৰ",
+        "20 বছৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since the average age of the three people is 20 years, the sum of their ages is 20 × 3 = 60 years. The sum of the ratio parts is 2 + 3 + 5 = 10. Therefore, Ram's age is (2 / 10) × 60 = 12 years.",
+      "as": "তিনিওজনৰ গড় বয়স 20 বছৰ হোৱাত মুঠ বয়স হ'ব 20 × 3 = 60 বছৰ। বয়সৰ অনুপাতৰ যোগফল = 2 + 3 + 5 = 10। সেয়েহে ৰামৰ বয়স হ'ব (2 / 10) × 60 = 12 বছৰ।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002040",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a 42-litre mixture of milk and water, the ratio of milk to water is 5 : 2. If 3 litres of water is added to this mixture, what will be the ratio of milk to water in the new mixture?",
+      "as": "গাখীৰ আৰু পানীৰ 42 লিটাৰ মিশ্ৰণত গাখীৰ আৰু পানীৰ অনুপাত 5 : 2। যদি এই মিশ্ৰণত 3 লিটাৰ পানী আৰু যোগ কৰা হয়, তেন্তে নতুন মিশ্ৰণত গাখীৰ আৰু পানীৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1:2",
+        "2:1",
+        "2:3",
+        "3:2"
+      ],
+      "as": [
+        "1:2",
+        "2:1",
+        "2:3",
+        "3:2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In 42 litres with ratio 5 : 2, milk = (5 / 7) × 42 = 30 litres and water = (2 / 7) × 42 = 12 litres. After adding 3 litres of water, water becomes 12 + 3 = 15 litres. Thus, the new ratio of milk to water is 30 : 15 = 2 : 1.",
+      "as": "42 লিটাৰ মিশ্ৰণত গাখীৰ = (5 / 7) × 42 = 30 লিটাৰ আৰু পানী = (2 / 7) × 42 = 12 লিটাৰ। 3 লিটাৰ পানী যোগ কৰিলে পানী হয় 12 + 3 = 15 লিটাৰ। গতিকে নতুন অনুপাত হ'ব 30 : 15 = 2 : 1।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002041",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 2A = 3B and 4B = 5C, then what will be the value of A : C?",
+      "as": "যদি 2A = 3B আৰু 4B = 5C হয়, তেন্তে A : C-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4:3",
+        "8:15",
+        "3:4",
+        "15:8"
+      ],
+      "as": [
+        "4:3",
+        "8:15",
+        "3:4",
+        "15:8"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From 2A = 3B, we get A / B = 3 / 2. From 4B = 5C, we get B / C = 5 / 4. Multiplying the two ratios gives A / C = (3 / 2) × (5 / 4) = 15 / 8, so A : C = 15 : 8.",
+      "as": "2A = 3B-ৰ পৰা A / B = 3 / 2 আৰু 4B = 5C-ৰ পৰা B / C = 5 / 4 পোৱা যায়। দুয়োটা পূৰণ কৰিলে A / C = (3 / 2) × (5 / 4) = 15 / 8, গতিকে A : C = 15 : 8।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002042",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a / 3 = b / 4 = c / 7, then what will be the value of (a + b + c) / c?",
+      "as": "যদি a / 3 = b / 4 = c / 7 হয়, তেন্তে (a + b + c) / c-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "2",
+        "1/2",
+        "1/7"
+      ],
+      "as": [
+        "7",
+        "2",
+        "1/2",
+        "1/7"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let a / 3 = b / 4 = c / 7 = k, so a = 3k, b = 4k, and c = 7k. Substituting these into (a + b + c) / c gives (3k + 4k + 7k) / 7k = 14k / 7k = 2.",
+      "as": "ধৰা হ'ল a / 3 = b / 4 = c / 7 = k, গতিকে a = 3k, b = 4k আৰু c = 7k। এই মানসমূহ বহুৱালে (a + b + c) / c = (3k + 4k + 7k) / 7k = 14k / 7k = 2।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002043",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a bag, coins of 25 paise, 10 paise, and 5 paise are in the ratio 1 : 2 : 3. If the bag contains ₹30 in total, how many 5-paise coins are there?",
+      "as": "এটা মোনাত 25 পইচা, 10 পইচা আৰু 5 পইচাৰ মুদ্ৰা 1 : 2 : 3 অনুপাতত আছে। যদি মোনাটোত মুঠ ₹30 থাকে, তেন্তে তাত 5 পইচাৰ মুদ্ৰাৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "50",
+        "100",
+        "150",
+        "200"
+      ],
+      "as": [
+        "50",
+        "100",
+        "150",
+        "200"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the counts of 25p, 10p, and 5p coins be x, 2x, and 3x. Their total value in paise is 25(x) + 10(2x) + 5(3x) = 25x + 20x + 15x = 60x paise. Since ₹30 = 3000 paise, 60x = 3000 gives x = 50. Thus, the number of 5-paise coins is 3 × 50 = 150.",
+      "as": "ধৰা হ'ল মুদ্ৰাৰ সংখ্যা ক্ৰমে x, 2x আৰু 3x। পইচাত মুঠ মূল্য = 25x + 20x + 15x = 60x পইচা। যিহেতু ₹30 = 3000 পইচা, গতিকে 60x = 3000 অৰ্থাৎ x = 50। সেয়েহে 5 পইচাৰ মুদ্ৰাৰ সংখ্যা = 3 × 50 = 150।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002044",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What should be subtracted from each term of 15 : 19 so that the new numbers are in the ratio 3 : 4?",
+      "as": "15 : 19-ৰ প্ৰতিটো পদৰ পৰা কি বিয়োগ কৰিলে নতুন সংখ্যাবোৰ 3 : 4 অনুপাতত হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "5",
+        "6",
+        "9"
+      ],
+      "as": [
+        "3",
+        "5",
+        "6",
+        "9"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let x be subtracted from each term so that (15 − x) / (19 − x) = 3 / 4. Cross-multiplying gives 60 − 4x = 57 − 3x, which simplifies to x = 60 − 57 = 3.",
+      "as": "ধৰা হ'ল প্ৰতিটো পদৰ পৰা x বিয়োগ কৰা হ'ল। তেন্তে (15 − x) / (19 − x) = 3 / 4। বজ্ৰগুণন কৰিলে 60 − 4x = 57 − 3x পোৱা যায়, অৰ্থাৎ x = 60 − 57 = 3।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002045",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A, B, and C started a business in partnership and invested ₹3,60,000, ₹3,78,000, and ₹4,14,000 respectively. What will be C's share out of a total profit of ₹3,84,000 at the end of the year?",
+      "as": "A, B, C-এ মিলি অংশীদাৰিত্বত ব্যৱসায় কৰি ক্ৰমে ₹3,60,000, ₹3,78,000 আৰু ₹4,14,000 বিনিয়োগ কৰিলে। বছৰৰ শেষত মুঠ লাভ ₹3,84,000 হ'লে C-ৰ অংশ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹1,38,000",
+        "₹1,25,000",
+        "₹1,32,000",
+        "₹1,84,000"
+      ],
+      "as": [
+        "₹1,38,000",
+        "₹1,25,000",
+        "₹1,32,000",
+        "₹1,84,000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The ratio of their investments is 360 : 378 : 414. Dividing by 2 gives 180 : 189 : 207 (and further by 9 gives 20 : 21 : 23). The sum of the ratio parts is 20 + 21 + 23 = 64. Thus, C's share of the profit is (23 / 64) × 3,84,000 = 23 × 6000 = ₹1,38,000.",
+      "as": "বিনিয়োগৰ অনুপাত = 360 : 378 : 414 = 20 : 21 : 23। অনুপাতৰ যোগফল = 20 + 21 + 23 = 64। গতিকে ₹3,84,000 মুঠ লাভত C-ৰ অংশ হ'ব (23 / 64) × 3,84,000 = 23 × 6000 = ₹1,38,000।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002046",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If X : Y = 3 : 4, then what will be the value of (7x + 3y) : (7x − 3y)?",
+      "as": "যদি X : Y = 3 : 4 হয়, তেন্তে (7x + 3y) : (7x − 3y)-ৰ মান হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "5:2",
+        "4:3",
+        "11:3",
+        "37:19"
+      ],
+      "as": [
+        "5:2",
+        "4:3",
+        "11:3",
+        "37:19"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Given X : Y = 3 : 4, let x = 3 and y = 4. Substituting these into (7x + 3y) : (7x − 3y) gives (7×3 + 3×4) : (7×3 − 3×4) = (21 + 12) : (21 − 12) = 33 : 9 = 11 : 3.",
+      "as": "দিয়া আছে X : Y = 3 : 4, গতিকে x = 3 আৰু y = 4 ধৰিলে (7x + 3y) : (7x − 3y) = (7×3 + 3×4) : (7×3 − 3×4) = (21 + 12) : (21 − 12) = 33 : 9 = 11 : 3।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002047",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a, b, and c are three real numbers and a / 2 = b / 3 = c / 4 = (2a − 3b + 5c) / A, then find the value of A?",
+      "as": "যদি a, b আৰু c তিনিটা বাস্তৱ সংখ্যা হয় আৰু a / 2 = b / 3 = c / 4 = (2a − 3b + 5c) / A হয়, তেন্তে A-ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "9",
+        "11",
+        "15"
+      ],
+      "as": [
+        "7",
+        "9",
+        "11",
+        "15"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let a / 2 = b / 3 = c / 4 = k, so a = 2k, b = 3k, and c = 4k. Substituting these into (2a − 3b + 5c) / A = k gives (2(2k) − 3(3k) + 5(4k)) / A = k, which simplifies to (4k − 9k + 20k) / A = 15k / A = k, so A = 15.",
+      "as": "ধৰা হ'ল a / 2 = b / 3 = c / 4 = k, গতিকে a = 2k, b = 3k আৰু c = 4k। এই মানসমূহ (2a − 3b + 5c) / A = k-ত বহুৱালে পোৱা যায় (4k − 9k + 20k) / A = k, অৰ্থাৎ 15k / A = k, গতিকে A = 15।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002048",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person has a total of ₹210. His coins are in ₹1, 50 paise, and 25 paise, whose ratio is 5 : 6 : 8. Tell the number of ₹1 coins?",
+      "as": "এজন ব্যক্তিৰ ওচৰত মুঠ ₹210 আছে। তেওঁৰ ওচৰত থকা মুদ্ৰাবোৰ ₹1, 50 পইচা আৰু 25 পইচাৰ, যাৰ অনুপাত 5 : 6 : 8। ₹1-ৰ মুদ্ৰাৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "41",
+        "42",
+        "103",
+        "105"
+      ],
+      "as": [
+        "41",
+        "42",
+        "103",
+        "105"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the numbers of ₹1, 50p, and 25p coins be 5x, 6x, and 8x. Their total value in rupees is 5x(1) + 6x(1/2) + 8x(1/4) = 5x + 3x + 2x = 10x = 210, so x = 21. Therefore, the number of ₹1 coins is 5 × 21 = 105.",
+      "as": "ধৰা হ'ল ₹1, 50 পইচা আৰু 25 পইচাৰ মুদ্ৰাৰ সংখ্যা ক্ৰমে 5x, 6x আৰু 8x। মুঠ মূল্য = 5x + 3x + 2x = 10x = 210, গতিকে x = 21। সেয়েহে ₹1-ৰ মুদ্ৰাৰ সংখ্যা হ'ব 5 × 21 = 105।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002049",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x : y = 3 : 4, then find the value of (2x + 3y) / (3x + 4y)?",
+      "as": "যদি x : y = 3 : 4 হয়, তেন্তে (2x + 3y) / (3x + 4y)-ৰ মান নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "9/25",
+        "18/25",
+        "7/18",
+        "17/25"
+      ],
+      "as": [
+        "9/25",
+        "18/25",
+        "7/18",
+        "17/25"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Given x / y = 3 / 4, let x = 3 and y = 4. Substituting these into (2x + 3y) / (3x + 4y) gives (2×3 + 3×4) / (3×3 + 4×4) = (6 + 12) / (9 + 16) = 18 / 25.",
+      "as": "দিয়া আছে x / y = 3 / 4, গতিকে x = 3 আৰু y = 4 ধৰিলে (2x + 3y) / (3x + 4y) = (2×3 + 3×4) / (3×3 + 4×4) = (6 + 12) / (9 + 16) = 18 / 25।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002050",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If P : Q = 5 : 8, Q : R = 12 : 7, and R : S = 14 : 15, then what will be the value of P : S?",
+      "as": "যদি P : Q = 5 : 8, Q : R = 12 : 7 আৰু R : S = 14 : 15 হয়, তেন্তে P : S-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1:1",
+        "1:2",
+        "1:3",
+        "1:4"
+      ],
+      "as": [
+        "1:1",
+        "1:2",
+        "1:3",
+        "1:4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Multiplying the three ratios together gives P / S = (P / Q) × (Q / R) × (R / S) = (5 / 8) × (12 / 7) × (14 / 15). Simplifying: (5 × 12 × 14) / (8 × 7 × 15) = 840 / 840 = 1 / 1, so P : S = 1 : 1.",
+      "as": "তিনিওটা অনুপাত পূৰণ কৰিলে পোৱা যায় P / S = (5 / 8) × (12 / 7) × (14 / 15) = 840 / 840 = 1 / 1। গতিকে P : S-ৰ মান হ'ব 1 : 1। সেয়েহে সঠিক উত্তৰ বিকল্প (a) 1:1।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002051",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The seats for Mathematics, Physics, and Biology in a school are in the ratio 5 : 7 : 8. If the number of seats in these subjects is increased by 40%, 50%, and 75% respectively, what will be the new ratio of seats in the subjects?",
+      "as": "কোনো এখন বিদ্যালয়ত গণিত, পদাৰ্থ বিজ্ঞান আৰু জীৱ বিজ্ঞানৰ আসনৰ অনুপাত 5 : 7 : 8। যদি এই তিনিওটা বিষয়ত আসনৰ সংখ্যা ক্ৰমে 40%, 50% আৰু 75% বঢ়োৱা হয়, তেন্তে বিষয়সমূহৰ আসনৰ নতুন অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2:3:4",
+        "6:7:8",
+        "6:8:9",
+        "None of these"
+      ],
+      "as": [
+        "2:3:4",
+        "6:7:8",
+        "6:8:9",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the initial seats be 500, 700, and 800. After increases of 40%, 50%, and 75%, the new seats become 500 × 1.40 = 700, 700 × 1.50 = 1050, and 800 × 1.75 = 1400. Dividing all three by 350 gives the new ratio 2 : 3 : 4.",
+      "as": "ধৰা হ'ল পূৰ্বৰ আসন ক্ৰমে 500, 700 আৰু 800। ক্ৰমে 40%, 50% আৰু 75% বৃদ্ধিৰ পিছত নতুন আসন হ'ব 700, 1050 আৰু 1400। সকলোকে 350-ৰে হৰণ কৰিলে নতুন অনুপাত পোৱা যায় 2 : 3 : 4।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002052",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Distribute ₹13,260 between Ram and Shyam such that if Ram gets ₹11, Shyam gets ₹15. How much will Ram and Shyam receive respectively?",
+      "as": "₹13,260-ক ৰাম আৰু শ্যামৰ মাজত এনেদৰে ভগাই দিয়ক যাতে ৰামে ₹11 পালে শ্যামে ₹15 পায়। ৰাম আৰু শ্যামে ক্ৰমে কিমান ধন পাব?"
+    },
+    "options": {
+      "en": [
+        "₹7650, ₹5610",
+        "₹5610, ₹7650",
+        "₹5100, ₹8160",
+        "₹8160, ₹5100"
+      ],
+      "as": [
+        "₹7650, ₹5610",
+        "₹5610, ₹7650",
+        "₹5100, ₹8160",
+        "₹8160, ₹5100"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The ratio of Ram's share to Shyam's share is 11 : 15, so the sum of ratio parts is 11 + 15 = 26. Ram's share = (11 / 26) × 13,260 = 11 × 510 = ₹5610, and Shyam's share = (15 / 26) × 13,260 = 15 × 510 = ₹7650.",
+      "as": "ৰাম আৰু শ্যামৰ অংশৰ অনুপাত 11 : 15, অৰ্থাৎ অনুপাতৰ যোগফল = 11 + 15 = 26। গতিকে ৰামৰ অংশ = (11 / 26) × 13,260 = ₹5610, আৰু শ্যামৰ অংশ = (15 / 26) × 13,260 = ₹7650। গতিকে সঠিক উত্তৰ বিকল্প (b)।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002053",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a false statement?",
+      "as": "তলৰ কোনটো অসত্য উক্তি?"
+    },
+    "options": {
+      "en": [
+        "If 4 numbers a, b, c, d are proportional, then a × d = b × c",
+        "If a, b, c, d are proportional, then ac = db",
+        "The inverse ratio of a : b is b : a",
+        "If three numbers a, b, c are in continued proportion, then b^2 = ac"
+      ],
+      "as": [
+        "যদি 4 টা সংখ্যা a, b, c, d সমানুপাতী হয়, তেন্তে a × d = b × c",
+        "যদি a, b, c, d সমানুপাতী হয়, তেন্তে ac = db",
+        "a : b-ৰ ব্যস্তানুপাত হ'ল b : a",
+        "যদি তিনিটা সংখ্যা a, b, c ক্ৰমিক সমানুপাতত থাকে, তেন্তে b^2 = ac"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "When four numbers a, b, c, d are proportional (a : b :: c : d), the product of the extremes equals the product of the means, i.e., a × d = b × c. Statement (b) claims ac = db, which is false.",
+      "as": "যেতিয়া চাৰিটা সংখ্যা a, b, c, d সমানুপাতী হয় (a : b :: c : d), তেতিয়া প্ৰান্তীয় পদ দুটাৰ পূৰণফল মধ্য পদ দুটাৰ পূৰণফলৰ সমান হয়, অৰ্থাৎ ad = bc। কিন্তু বিকল্প (b)-ত ac = db বুলি লিখা আছে, যিটো এটা অসত্য উক্তি।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002054",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The respective ratio of 52% of x and 30% of y is 12 : 5. If x is 50 more than y, what is the value of (2x + y)?",
+      "as": "x-ৰ 52% আৰু y-ৰ 30%-ৰ অনুপাত 12 : 5। যদি x, y-তকৈ 50 বেছি হয়, তেন্তে (2x + y)-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "260",
+        "230",
+        "330",
+        "490"
+      ],
+      "as": [
+        "260",
+        "230",
+        "330",
+        "490"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Given (0.52x) / (0.30y) = 12 / 5, simplifying gives 52x / 30y = 12 / 5, so 13x / 6y = 3, or 13x = 18y. Since x = y + 50, substituting gives 13(y + 50) = 18y, so 5y = 650 and y = 130. Thus, x = 180, and 2x + y = 2(180) + 130 = 490.",
+      "as": "দিয়া আছে (0.52x) / (0.30y) = 12 / 5, যাক সৰল কৰিলে পোৱা যায় 13x = 18y। যিহেতু x = y + 50, গতিকে 13(y + 50) = 18y, অৰ্থাৎ 5y = 650 বা y = 130। ইয়াৰ পৰা x = 180, সেয়েহে 2x + y = 360 + 130 = 490।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002055",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the year 1998, the respective ratio of the ages of father, mother, and their only son was 6 : 5 : 2. In the year 2002, a daughter was born. If in the year 2003, the average age of the 4-member family was 30 years, what will be the age (in years) of the son in 2021?",
+      "as": "1998 চনত পিতৃ, মাতৃ আৰু তেওঁলোকৰ একমাত্ৰ পুত্ৰৰ বয়সৰ অনুপাত 6 : 5 : 2 আছিল। 2002 চনত এজনী ছোৱালীৰ জন্ম হ'ল। যদি 2003 চনত চাৰিজনীয়া পৰিয়ালটোৰ গড় বয়স 30 বছৰ আছিল, তেন্তে 2021 চনত পুত্ৰৰ বয়স (বছৰত) কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "39",
+        "41",
+        "43",
+        "45"
+      ],
+      "as": [
+        "39",
+        "41",
+        "43",
+        "45"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In 1998, let the ages of father, mother, and son be 6x, 5x, and 2x. In 2003 (5 years later), their ages are 6x+5, 5x+5, and 2x+5, and the daughter (born in 2002) is 1 year old. Total age in 2003 = 13x + 16 = 4 × 30 = 120, giving 13x = 104, so x = 8. The son's age in 1998 was 2 × 8 = 16 years, so in 2021 (23 years later) he will be 16 + 23 = 39 years old.",
+      "as": "1998 চনত পিতৃ, মাতৃ আৰু পুত্ৰৰ বয়স ক্ৰমে 6x, 5x আৰু 2x। 2003 চনত (5 বছৰ পিছত) ছোৱালীজনীৰ বয়স 1 বছৰ। গতিকে মুঠ বয়স 13x + 16 = 4 × 30 = 120, অৰ্থাৎ 13x = 104 বা x = 8। 1998-ত পুত্ৰৰ বয়স আছিল 16 বছৰ, গতিকে 2021-ত হ'ব 16 + 23 = 39 বছৰ।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002056",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Out of her total income, Dhara spends 1/8 on rent and 1/4 on other items. Out of the remaining income, she deposits ₹x in her bank account and keeps the remaining amount as cash. Out of her total income, Amu spends 1/6 on rent and 1/3 on other items. Out of the remaining income, she deposits ₹x in her bank account and keeps the remaining amount as cash. The cash amounts with Dhara and Amu are equal. What is the respective ratio of the incomes of Dhara and Amu?",
+      "as": "নিজৰ মুঠ আয়ৰ পৰা ধাৰাই 1/8 অংশ ভাড়াত আৰু 1/4 অংশ অন্যান্য শিতানত খৰচ কৰে। বাকী আয়ৰ পৰা তাই ₹x বেংক একাউণ্টত জমা কৰে আৰু বাকী ধন নগদ ৰূপত নিজৰ ওচৰত ৰাখে। অমুৱে নিজৰ মুঠ আয়ৰ পৰা 1/6 অংশ ভাড়াত আৰু 1/3 অংশ অন্যান্য শিতানত খৰচ কৰে। বাকী আয়ৰ পৰা তাই ₹x বেংক একাউণ্টত জমা কৰে আৰু বাকী ধন নগদ ৰূপত ৰাখে। ধাৰা আৰু অমুৰ ওচৰত থকা নগদ ধনৰাশি সমান। ধাৰা আৰু অমুৰ আয়ৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "2:5",
+        "4:5",
+        "5:6",
+        "None of these"
+      ],
+      "as": [
+        "2:5",
+        "4:5",
+        "5:6",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let Dhara's income be a and Amu's income be b. Dhara spends (1/8 + 1/4)a = 3a/8, leaving cash = 5a/8 − x. Amu spends (1/6 + 1/3)b = b/2, leaving cash = b/2 − x. Since their cash amounts are equal, 5a/8 − x = b/2 − x, which gives 5a/8 = b/2, so a / b = 4 / 5, or 4 : 5.",
+      "as": "ধৰা হ'ল ধাৰাৰ আয় a আৰু অমুৰ আয় b। ধাৰাৰ নগদ ধন = 5a/8 − x আৰু অমুৰ নগদ ধন = b/2 − x। দুয়োৰে নগদ ধন সমান হোৱাত 5a/8 − x = b/2 − x, অৰ্থাৎ 5a/8 = b/2। ইয়াৰ পৰা a / b = 4 / 5, গতিকে আয়ৰ অনুপাত 4 : 5।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002057",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "2/11 of x is equal to y, and the respective ratio of (x + 16) and y is 37 : 6. What is the value of x?",
+      "as": "x-ৰ 2/11 অংশ y-ৰ সমান আৰু (x + 16) তথা y-ৰ অনুপাত 37 : 6। x-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "121",
+        "132",
+        "110",
+        "108"
+      ],
+      "as": [
+        "121",
+        "132",
+        "110",
+        "108"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Given y = 2x / 11 and (x + 16) / y = 37 / 6. Substituting y gives (x + 16) / (2x / 11) = 37 / 6, which simplifies to (11x + 176) / 2x = 37 / 6, or (11x + 176) / x = 37 / 3. Cross-multiplying gives 33x + 528 = 37x, so 4x = 528 and x = 132.",
+      "as": "দিয়া আছে y = 2x / 11 আৰু (x + 16) / y = 37 / 6। y-ৰ মান বহুৱালে (11x + 176) / 2x = 37 / 6 অৰ্থাৎ (11x + 176) / x = 37 / 3। সমাধান কৰিলে 33x + 528 = 37x, অৰ্থাৎ 4x = 528, গতিকে x = 132।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002058",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "An amount of ₹3392 is divided among A, B, C, and D such that the ratio of the shares of A and B is 2 : 5, the ratio of B and C is 3 : 7, and the ratio of C and D is 5 : 8. What is C's share?",
+      "as": "₹3392-ৰ এটা ধনৰাশি A, B, C আৰু D-ৰ মাজত এনেদৰে ভগোৱা হয় যাতে A আৰু B-ৰ অংশৰ অনুপাত 2 : 5, B আৰু C-ৰ অনুপাত 3 : 7, C আৰু D-ৰ অনুপাত 5 : 8 হয়, তেন্তে C-ৰ অংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "840",
+        "1060",
+        "1696",
+        "848"
+      ],
+      "as": [
+        "840",
+        "1060",
+        "1696",
+        "848"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Combining A : B = 2 : 5, B : C = 3 : 7, and C : D = 5 : 8 gives A : B : C : D = 6 : 15 : 35 : 56. The sum of the ratio parts is 6 + 15 + 35 + 56 = 112. Therefore, C's share is (35 / 112) × 3392 = ₹1060.",
+      "as": "A : B = 2 : 5, B : C = 3 : 7 আৰু C : D = 5 : 8 সংযুক্ত কৰিলে পোৱা যায় A : B : C : D = 6 : 15 : 35 : 56। অনুপাতৰ যোগফল = 112। গতিকে C-ৰ অংশ হ'ব (35 / 112) × 3392 = ₹1060।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002059",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If ₹3800 is distributed among A, B, C in the form A : B = 1 : 2 and B : C = 3 : 5, find the share of B?",
+      "as": "যদি A, B, C-ক A : B = 1 : 2 আৰু B : C = 3 : 5 ৰূপত ₹3800 বিতৰণ কৰা হয়, তেন্তে B-ৰ অংশ নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "600",
+        "2000",
+        "1200",
+        "1400"
+      ],
+      "as": [
+        "600",
+        "2000",
+        "1200",
+        "1400"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Combining A : B = 1 : 2 = 3 : 6 and B : C = 3 : 5 = 6 : 10 gives A : B : C = 3 : 6 : 10. The sum of the ratio parts is 3 + 6 + 10 = 19. Thus, B's share is (6 / 19) × 3800 = ₹1200.",
+      "as": "A : B = 1 : 2 = 3 : 6 আৰু B : C = 3 : 5 = 6 : 10 হোৱাত A : B : C = 3 : 6 : 10। অনুপাতৰ যোগফল = 3 + 6 + 10 = 19। গতিকে B-ৰ অংশ হ'ব (6 / 19) × 3800 = ₹1200।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002060",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two numbers are in the ratio 2 : 3. If 50 is subtracted from the first and 50 is added to the second, the ratio becomes 1 : 4. Find the sum of the original numbers?",
+      "as": "দুটা সংখ্যা 2 : 3 অনুপাতত আছে। যদি প্ৰথমটোৰ পৰা 50 বিয়োগ কৰা হয় আৰু দ্বিতীয়টোত 50 যোগ কৰা হয়, তেন্তে অনুপাত 1 : 4 হৈ যায়। মূল সংখ্যা দুটাৰ যোগফল নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "250",
+        "400",
+        "450",
+        "100"
+      ],
+      "as": [
+        "250",
+        "400",
+        "450",
+        "100"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the two numbers be 2x and 3x. According to the question, (2x − 50) / (3x + 50) = 1 / 4. Cross-multiplying gives 8x − 200 = 3x + 50, so 5x = 250 and x = 50. Thus, the sum of the original numbers is 2x + 3x = 5 × 50 = 250.",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 2x আৰু 3x। প্ৰশ্ন অনুসৰি (2x − 50) / (3x + 50) = 1 / 4। সমাধান কৰিলে 8x − 200 = 3x + 50, অৰ্থাৎ 5x = 250 বা x = 50। গতিকে মূল সংখ্যা দুটাৰ যোগফল = 2x + 3x = 5 × 50 = 250।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002061",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a school, the number of students studying Science, Mathematics, and Language is in the ratio 2 : 4 : 9. If the number of students in Science, Mathematics, and Language increases by 10%, 20%, and 40% respectively, what will be the new ratio?",
+      "as": "এখন বিদ্যালয়ত বিজ্ঞান, গণিত আৰু ভাষা অধ্যয়ন কৰা ছাত্ৰ-ছাত্ৰীৰ সংখ্যা 2 : 4 : 9 অনুপাতত আছে। যদি বিজ্ঞান, গণিত আৰু ভাষাৰ ছাত্ৰ-ছাত্ৰীৰ সংখ্যাত ক্ৰমে 10%, 20% আৰু 40% বৃদ্ধি হয়, তেন্তে নতুন অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "24:11:63",
+        "63:11:24",
+        "11:24:63",
+        "12:23:63"
+      ],
+      "as": [
+        "24:11:63",
+        "63:11:24",
+        "11:24:63",
+        "12:23:63"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the initial numbers be 200, 400, and 900. After increases of 10%, 20%, and 40%, the new numbers are 200 × 1.10 = 220, 400 × 1.20 = 480, and 900 × 1.40 = 1260. Dividing all three by 20 gives the new ratio 11 : 24 : 63.",
+      "as": "ধৰা হ'ল পূৰ্বৰ সংখ্যা ক্ৰমে 200, 400 আৰু 900। ক্ৰমে 10%, 20% আৰু 40% বৃদ্ধিৰ পিছত নতুন সংখ্যা হ'ব 220, 480 আৰু 1260। সকলোকে 20-ৰে হৰণ কৰিলে নতুন অনুপাত পোৱা যায় 11 : 24 : 63।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002062",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two numbers are 20% and 40% more than a third number respectively. What is the ratio of the first and second numbers?",
+      "as": "দুটা সংখ্যা, তৃতীয় এটা সংখ্যাতকৈ ক্ৰমে 20% আৰু 40% বেছি। প্ৰথম আৰু দ্বিতীয় সংখ্যাৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "7:6",
+        "7:5",
+        "6:7",
+        "5:7"
+      ],
+      "as": [
+        "7:6",
+        "7:5",
+        "6:7",
+        "5:7"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the third number be 100. Since the first number is 20% more, it is 120. Since the second number is 40% more, it is 140. Therefore, the ratio of the first number to the second number is 120 : 140 = 6 : 7.",
+      "as": "ধৰা হ'ল তৃতীয় সংখ্যাটো 100। যিহেতু প্ৰথম সংখ্যাটো তৃতীয় সংখ্যাতকৈ 20% বেছি আৰু দ্বিতীয় সংখ্যাটো 40% বেছি, গতিকে প্ৰথম সংখ্যাটো 120 আৰু দ্বিতীয় সংখ্যাটো 140 হ'ব। সেয়েহে প্ৰথম আৰু দ্বিতীয় সংখ্যাৰ অনুপাত হ'ব 120 : 140 = 6 : 7।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002063",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x, 36, 48, and 15 are in fourth proportion and 4.2, y, 9, and 13.5 are in proportion, then what is the difference between y and x?",
+      "as": "যদি x, 36, 48 আৰু 15 চতুৰ্থ সমানুপাতী হয় আৰু 4.2, y, 9 আৰু 13.5 অনুপাতত থাকে, তেন্তে y আৰু x-ৰ মাজৰ পাৰ্থক্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "15.6",
+        "16.4",
+        "13.7",
+        "14.8"
+      ],
+      "as": [
+        "15.6",
+        "16.4",
+        "13.7",
+        "14.8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From the first proportion 36 : 48 :: 15 : x (as solved in the standard key), we get x = (48 × 15) / 36 = 20. From the second proportion 4.2 : y :: 9 : 13.5, we get y = (4.2 × 13.5) / 9 = 6.3. Therefore, the difference between x and y is 20 − 6.3 = 13.7.",
+      "as": "প্ৰথম অৱস্থাত 36 : 48 :: 15 : x হিচাপে সমাধান কৰিলে x = (48 × 15) / 36 = 20। দ্বিতীয় অৱস্থাত 4.2 : y :: 9 : 13.5-ৰ পৰা y = (4.2 × 13.5) / 9 = 6.3। গতিকে দুয়োটাৰ মাজৰ পাৰ্থক্য = 20 − 6.3 = 13.7।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002064",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the present ages of A and B is 15 : 8. After 8 years, the ratio of their ages will be 17 : 10. What will be the ratio of the ages of A and B 10 years from now?",
+      "as": "A আৰু B-ৰ বৰ্তমান বয়সৰ অনুপাত 15 : 8। 8 বছৰ পিছত তেওঁলোকৰ বয়সৰ অনুপাত 17 : 10 হ'ব। এতিয়াৰ পৰা 10 বছৰ পিছত A আৰু B-ৰ বয়সৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "7:4",
+        "8:5",
+        "10:7",
+        "5:3"
+      ],
+      "as": [
+        "7:4",
+        "8:5",
+        "10:7",
+        "5:3"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the present ages of A and B be 15x and 8x. After 8 years, (15x + 8) / (8x + 8) = 17 / 10. Cross-multiplying gives 150x + 80 = 136x + 136, so 14x = 56 and x = 4. Present ages are A = 60 and B = 32. After 10 years, the ratio is (60 + 10) : (32 + 10) = 70 : 42 = 5 : 3.",
+      "as": "ধৰা হ'ল বৰ্তমান বয়স 15x আৰু 8x। 8 বছৰ পিছত (15x + 8) / (8x + 8) = 17 / 10 সমাধান কৰিলে 14x = 56 অৰ্থাৎ x = 4। গতিকে বৰ্তমান বয়স A = 60 আৰু B = 32। 10 বছৰ পিছত অনুপাত হ'ব 70 : 42 = 5 : 3।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002065",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 12, x, 8, and 14 are in proportion, then what is the mean proportional between (x − 12) and (x + 4)?",
+      "as": "যদি 12, x, 8 আৰু 14 সমানুপাতত থাকে, তেন্তে (x − 12) আৰু (x + 4)-ৰ মাজৰ মধ্য সমানুপাতী কিমান?"
+    },
+    "options": {
+      "en": [
+        "15",
+        "12",
+        "16",
+        "11"
+      ],
+      "as": [
+        "15",
+        "12",
+        "16",
+        "11"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since 12 : x :: 8 : 14, we have 8x = 12 × 14, so x = (12 × 14) / 8 = 21. Now, x − 12 = 21 − 12 = 9, and x + 4 = 21 + 4 = 25. The mean proportional between 9 and 25 is √(9 × 25) = √225 = 15.",
+      "as": "12 : x :: 8 : 14 হোৱাত x = (12 × 14) / 8 = 21। এতিয়া x − 12 = 21 − 12 = 9 আৰু x + 4 = 21 + 4 = 25। 9 আৰু 25-ৰ মধ্য সমানুপাতী হ'ব √(9 × 25) = √225 = 15।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002066",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "An amount of ₹4107 is divided among A, B, C, and D such that the ratio of the shares of A and B is 3 : 4, the ratio of the shares of B and C is 2 : 1, and the ratio of the shares of C and D is 3 : 5. How much is B's share?",
+      "as": "₹4107-ৰ ধনৰাশি A, B, C আৰু D-ৰ মাজত এনেদৰে বিভাজিত কৰা হয় যাতে A আৰু B-ৰ অংশৰ অনুপাত 3 : 4, B আৰু C-ৰ অংশৰ অনুপাত 2 : 1 আৰু C তথা D-ৰ অংশৰ অনুপাত 3 : 5 হয়, তেন্তে B-ৰ অংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "1332",
+        "1443",
+        "1003",
+        "1223"
+      ],
+      "as": [
+        "1332",
+        "1443",
+        "1003",
+        "1223"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Combining A : B = 3 : 4, B : C = 2 : 1 = 4 : 2, and C : D = 3 : 5 gives A : B : C : D = 9 : 12 : 6 : 10. The sum of the ratio parts is 9 + 12 + 6 + 10 = 37. Therefore, B's share is (12 / 37) × 4107 = 12 × 111 = ₹1332.",
+      "as": "A : B = 3 : 4, B : C = 2 : 1 আৰু C : D = 3 : 5 সংযুক্ত কৰিলে পোৱা যায় A : B : C : D = 9 : 12 : 6 : 10। অনুপাতৰ যোগফল = 37। গতিকে B-ৰ অংশ হ'ব (12 / 37) × 4107 = ₹1332।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002067",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If ₹828 is divided into three parts in the ratio 1/2 : 2/3 : 3/4, then the second part is .....?",
+      "as": "যদি ₹828-ক তিনিটা ভাগত 1/2 : 2/3 : 3/4 অনুপাতত ভগোৱা হয়, তেন্তে দ্বিতীয় ভাগটো হ'ব .....?"
+    },
+    "options": {
+      "en": [
+        "388",
+        "364",
+        "288",
+        "280"
+      ],
+      "as": [
+        "388",
+        "364",
+        "288",
+        "280"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Multiplying the ratio 1/2 : 2/3 : 3/4 by 12 (the LCM of 2, 3, and 4) gives 6 : 8 : 9. The sum of the ratio parts is 6 + 8 + 9 = 23. Therefore, the second part is (8 / 23) × 828 = 8 × 36 = ₹288.",
+      "as": "1/2 : 2/3 : 3/4 অনুপাতটোক 12-ৰে পূৰণ কৰিলে পোৱা যায় 6 : 8 : 9। অনুপাতৰ যোগফল = 6 + 8 + 9 = 23। গতিকে দ্বিতীয় ভাগটো হ'ব (8 / 23) × 828 = 8 × 36 = ₹288।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002068",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a bag, there are coins of 25 paise, 10 paise, and 5 paise in the ratio 1 : 3 : 5. If the total amount is ₹40, how many 5-paise coins are there?",
+      "as": "এটা মোনাত 1 : 3 : 5 অনুপাতত 25 পইচা, 10 পইচা আৰু 5 পইচাৰ মুদ্ৰা আছে। যদি সকলো মিলাই ধনৰাশি ₹40 হয়, তেন্তে 5 পইচাৰ মুদ্ৰা কিমানটা আছে?"
+    },
+    "options": {
+      "en": [
+        "50",
+        "150",
+        "100",
+        "250"
+      ],
+      "as": [
+        "50",
+        "150",
+        "100",
+        "250"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the counts of 25p, 10p, and 5p coins be x, 3x, and 5x. Their total value in paise is 25x + 30x + 25x = 80x paise. Since ₹40 = 4000 paise, 80x = 4000 gives x = 50. Thus, the number of 5-paise coins is 5 × 50 = 250.",
+      "as": "ধৰা হ'ল মুদ্ৰাৰ সংখ্যা ক্ৰমে x, 3x আৰু 5x। পইচাত মুঠ মূল্য = 25x + 30x + 25x = 80x পইচা। যিহেতু ₹40 = 4000 পইচা, গতিকে 80x = 4000 অৰ্থাৎ x = 50। সেয়েহে 5 পইচাৰ মুদ্ৰাৰ সংখ্যা = 5 × 50 = 250।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002069",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If x : y = 2 : 3, then what will be the value of (3x + 2y) / (9x + 5y)?",
+      "as": "যদি x : y = 2 : 3 হয়, তেন্তে (3x + 2y) / (9x + 5y)-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "1/2",
+        "5/14",
+        "11/2",
+        "4/11"
+      ],
+      "as": [
+        "1/2",
+        "5/14",
+        "11/2",
+        "4/11"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Given x : y = 2 : 3, let x = 2 and y = 3. Substituting these values into (3x + 2y) / (9x + 5y) gives (3×2 + 2×3) / (9×2 + 5×3) = (6 + 6) / (18 + 15) = 12 / 33 = 4 / 11.",
+      "as": "দিয়া আছে x : y = 2 : 3, গতিকে x = 2 আৰু y = 3 ধৰিলে (3x + 2y) / (9x + 5y) = (3×2 + 2×3) / (9×2 + 5×3) = (6 + 6) / (18 + 15) = 12 / 33 = 4 / 11।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002070",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The incomes of A and B are in the ratio 5 : 3. The expenditures of A, B, and C are in the ratio 8 : 5 : 2. If C's expenditure is ₹2000 and B's savings is ₹700, what will be A's savings?",
+      "as": "A আৰু B-ৰ আয় 5 : 3 অনুপাতত আছে। A, B আৰু C-ৰ ব্যয়ৰ অনুপাত 8 : 5 : 2। যদি C-ৰ ব্যয় ₹2000 আৰু B-ৰ সঞ্চয় ₹700 হয়, তেন্তে A-ৰ সঞ্চয় কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "500",
+        "1500",
+        "1000",
+        "250"
+      ],
+      "as": [
+        "500",
+        "1500",
+        "1000",
+        "250"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "From the expenditure ratio 8 : 5 : 2, since C's expenditure (2 parts) is ₹2000 (1 part = ₹1000), A's expenditure = ₹8000 and B's expenditure = ₹5000. B's income = 5000 + 700 = ₹5700. Since A : B income is 5 : 3, A's income = 5700 × (5 / 3) = ₹9500. Thus, A's savings = 9500 − 8000 = ₹1500.",
+      "as": "ব্যয়ৰ অনুপাত 8 : 5 : 2 অনুসৰি C-ৰ ব্যয় ₹2000 হোৱাত A-ৰ ব্যয় ₹8000 আৰু B-ৰ ব্যয় ₹5000। B-ৰ আয় = 5000 + 700 = ₹5700। আয়ৰ অনুপাত 5 : 3 হোৱাত A-ৰ আয় = 5700 × (5/3) = ₹9500। গতিকে A-ৰ সঞ্চয় = 9500 − 8000 = ₹1500।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002071",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two numbers are in the ratio 5 : 6. If 16 is subtracted from each number, the numbers will be in the ratio 3 : 4. If 8 is added to the first number and 3 is subtracted from the second number, what will be the ratio?",
+      "as": "দুটা সংখ্যা 5 : 6 অনুপাতত আছে। যদি প্ৰতিটো সংখ্যাৰ পৰা 16 বিয়োগ কৰা হয়, তেন্তে সংখ্যা দুটা 3 : 4 অনুপাতত হ'ব। যদি প্ৰথম সংখ্যাত 8 যোগ কৰা হয় আৰু দ্বিতীয় সংখ্যাৰ পৰা 3 বিয়োগ কৰা হয়, তেন্তে অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "16:15",
+        "13:14",
+        "19:25",
+        "14:13"
+      ],
+      "as": [
+        "16:15",
+        "13:14",
+        "19:25",
+        "14:13"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the numbers be 5x and 6x. Then (5x − 16) / (6x − 16) = 3 / 4, giving 20x − 64 = 18x − 48, so 2x = 16 and x = 8. The numbers are 40 and 48. Adding 8 to the first and subtracting 3 from the second gives (40 + 8) : (48 − 3) = 48 : 45 = 16 : 15.",
+      "as": "ধৰা হ'ল সংখ্যা দুটা 5x আৰু 6x। (5x − 16) / (6x − 16) = 3 / 4 সমাধান কৰিলে 2x = 16 অৰ্থাৎ x = 8 পোৱা যায়। গতিকে সংখ্যা দুটা 40 আৰু 48। এতিয়া নতুন অনুপাত = (40 + 8) : (48 − 3) = 48 : 45 = 16 : 15।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002072",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A earns ₹40 per hour and works for 12 hours. B earns ₹60 per hour and works for 10 hours. Find the ratio of their daily wages?",
+      "as": "A-য়ে প্ৰতি ঘণ্টাত ₹40 উপাৰ্জন কৰে আৰু 12 ঘণ্টা কাম কৰে। B-য়ে প্ৰতি ঘণ্টাত ₹60 উপাৰ্জন কৰে আৰু 10 ঘণ্টা কাম কৰে। তেওঁলোকৰ দৈনিক মজুৰিৰ অনুপাত নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "15:4",
+        "4:5",
+        "5:4",
+        "6:5"
+      ],
+      "as": [
+        "15:4",
+        "4:5",
+        "5:4",
+        "6:5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A's daily wage is 40 × 12 = ₹480, and B's daily wage is 60 × 10 = ₹600. Dividing both amounts by 120 gives the ratio of their daily wages: 480 : 600 = 4 : 5.",
+      "as": "A-ৰ দৈনিক মুঠ উপাৰ্জন = 40 × 12 = ₹480, আৰু B-ৰ দৈনিক মুঠ উপাৰ্জন = 60 × 10 = ₹600। দুয়োটা ধনৰাশিক 120-ৰে হৰণ কৰিলে তেওঁলোকৰ মজুৰিৰ অনুপাত পোৱা যায় 480 : 600 = 4 : 5।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002073",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two numbers are in the ratio 5 : 11. If their HCF is 24, what is the sum of these two numbers?",
+      "as": "দুটা সংখ্যা 5 : 11 অনুপাতত আছে। যদি সিহঁতৰ গ.সা.উ. 24 হয়, তেন্তে এই সংখ্যা দুটাৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "120",
+        "384",
+        "408",
+        "264"
+      ],
+      "as": [
+        "120",
+        "384",
+        "408",
+        "264"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since the two numbers are in the ratio 5 : 11 and their HCF is 24, the numbers are 5 × 24 = 120 and 11 × 24 = 264. Therefore, the sum of the two numbers is 120 + 264 = 384.",
+      "as": "সংখ্যা দুটাৰ অনুপাত 5 : 11 আৰু গ.সা.উ. 24 হোৱা বাবে সংখ্যা দুটা হ'ব 5 × 24 = 120 আৰু 11 × 24 = 264। গতিকে সংখ্যা দুটাৰ যোগফল হ'ব 120 + 264 = 384।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002074",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a bag, coins of 50 paise, 25 paise, and 1 rupee are in the ratio 5 : 8 : 1. If the total value of all the coins is ₹55, how many 25-paise coins are there in the bag?",
+      "as": "এটা মোনাত 50 পইচা, 25 পইচা আৰু 1 টকাৰ মুদ্ৰা 5 : 8 : 1 অনুপাতত আছে। যদি সকলো মুদ্ৰাৰ মুঠ মূল্য ₹55 হয়, তেন্তে মোনাটোত 25 পইচাৰ কিমানটা মুদ্ৰা আছে?"
+    },
+    "options": {
+      "en": [
+        "25",
+        "10",
+        "50",
+        "80"
+      ],
+      "as": [
+        "25",
+        "10",
+        "50",
+        "80"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the counts of 50p, 25p, and ₹1 coins be 5x, 8x, and x. Their total value in rupees is 5x(0.50) + 8x(0.25) + x(1) = 2.5x + 2x + x = 5.5x = 55, so x = 10. Thus, the number of 25-paise coins is 8 × 10 = 80.",
+      "as": "ধৰা হ'ল মুদ্ৰাৰ সংখ্যা ক্ৰমে 5x, 8x আৰু x। টকাত মুঠ মূল্য = 2.5x + 2x + x = 5.5x = 55, গতিকে x = 10। সেয়েহে 25 পইচাৰ মুদ্ৰাৰ সংখ্যা হ'ব 8 × 10 = 80।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002075",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "7,80,516 is divided among A, B, C, D in the ratio 2 : 3 : 4 : 3, then what is C's share?",
+      "as": "7,80,516-ক 2 : 3 : 4 : 3 অনুপাতত A, B, C, D-ৰ মাজত ভগোৱা হৈছে, তেন্তে C-ৰ অংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "1,30,086",
+        "2,60,172",
+        "2,24,562",
+        "1,95,129"
+      ],
+      "as": [
+        "1,30,086",
+        "2,60,172",
+        "2,24,562",
+        "1,95,129"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The sum of the ratio parts 2 : 3 : 4 : 3 is 2 + 3 + 4 + 3 = 12. Since the total amount is 7,80,516, C's share (4 parts) is (4 / 12) × 7,80,516 = 7,80,516 / 3 = 2,60,172.",
+      "as": "2 : 3 : 4 : 3 অনুপাতসমূহৰ যোগফল = 2 + 3 + 4 + 3 = 12। মুঠ ধনৰাশি 7,80,516 হোৱাত C-ৰ অংশ (4 ভাগ) হ'ব (4 / 12) × 7,80,516 = 7,80,516 / 3 = 2,60,172।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002076",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of three numbers is 3 : 6 : 8. If their product is 9216, what is the sum of the three numbers?",
+      "as": "তিনিটা সংখ্যাৰ অনুপাত 3 : 6 : 8। যদি সিহঁতৰ পূৰণফল 9216 হয়, তেন্তে তিনিওটা সংখ্যাৰ যোগফল কিমান?"
+    },
+    "options": {
+      "en": [
+        "96",
+        "72",
+        "144",
+        "68"
+      ],
+      "as": [
+        "96",
+        "72",
+        "144",
+        "68"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the three numbers be 3x, 6x, and 8x. Their product is 3x × 6x × 8x = 144x^3 = 9216, which gives x^3 = 9216 / 144 = 64, so x = 4. Thus, the numbers are 12, 24, and 32, and their sum is 12 + 24 + 32 = 68.",
+      "as": "ধৰা হ'ল সংখ্যা তিনিটা 3x, 6x আৰু 8x। সিহঁতৰ পূৰণফল 3x × 6x × 8x = 144x^3 = 9216, গতিকে x^3 = 64 অৰ্থাৎ x = 4। সেয়েহে সংখ্যা তিনিটাৰ যোগফল = (3 + 6 + 8) × 4 = 17 × 4 = 68।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002077",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person has ₹1 and ₹2 coins. If he has a total of 50 coins and the total amount is ₹75, then the number of ₹1 and ₹2 coins with him will be respectively—?",
+      "as": "এজন ব্যক্তিৰ ওচৰত ₹1 আৰু ₹2-ৰ মুদ্ৰা আছে। যদি তেওঁৰ ওচৰত মুঠ 50 টা মুদ্ৰা আছে আৰু মুঠ ধনৰাশি ₹75 হয়, তেন্তে তেওঁৰ ওচৰত থকা ₹1 আৰু ₹2-ৰ মুদ্ৰাৰ সংখ্যা ক্ৰমে হ'ব—?"
+    },
+    "options": {
+      "en": [
+        "15 and 35",
+        "35 and 15",
+        "30 and 20",
+        "25 and 25"
+      ],
+      "as": [
+        "15 আৰু 35",
+        "35 আৰু 15",
+        "30 আৰু 20",
+        "25 আৰু 25"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the number of ₹1 coins be x and ₹2 coins be y. Then x + y = 50 and x + 2y = 75. Subtracting the first equation from the second gives y = 75 − 50 = 25, so x = 50 − 25 = 25. Thus, he has 25 and 25 coins respectively.",
+      "as": "ধৰা হ'ল ₹1-ৰ মুদ্ৰা x টা আৰু ₹2-ৰ মুদ্ৰা y টা। তেন্তে x + y = 50 আৰু x + 2y = 75। দ্বিতীয় সমীকৰণৰ পৰা প্ৰথমটো বিয়োগ কৰিলে y = 25 পোৱা যায়, গতিকে x = 50 − 25 = 25। সেয়েহে মুদ্ৰা দুবিধ ক্ৰমে 25 আৰু 25।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002078",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a pile of coins, there is one gold coin for every three non-gold coins. 10 more gold coins are added to the pile, and the ratio of gold to non-gold coins becomes 1 : 2. Based on this information, what will be the total number of coins in the pile now?",
+      "as": "মুদ্ৰাৰ এটা দ'মত প্ৰতি তিনিটা অ-সোণালী মুদ্ৰাত এটা সোণৰ মুদ্ৰা আছে। দ'মটোত আৰু 10 টা সোণৰ মুদ্ৰা যোগ কৰা হ'ল আৰু সোণৰ তথা অ-সোণালী মুদ্ৰাৰ অনুপাত 1 : 2 হৈ গ'ল। এই তথ্যৰ ভিত্তিত এতিয়া দ'মটোত মুঠ মুদ্ৰাৰ সংখ্যা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "90",
+        "80",
+        "60",
+        "50"
+      ],
+      "as": [
+        "90",
+        "80",
+        "60",
+        "50"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Initially, let gold coins be x and non-gold coins be 3x (total 4x). After adding 10 gold coins, (x + 10) / 3x = 1 / 2, which gives 2x + 20 = 3x, so x = 20. Initially there were 4 × 20 = 80 coins; after adding 10 coins, the total is 80 + 10 = 90.",
+      "as": "ধৰা হ'ল প্ৰথমে সোণৰ মুদ্ৰা x আৰু অ-সোণালী মুদ্ৰা 3x। 10 টা সোণৰ মুদ্ৰা যোগ কৰাৰ পিছত (x + 10) / 3x = 1 / 2, অৰ্থাৎ 2x + 20 = 3x, গতিকে x = 20। প্ৰথমে মুঠ মুদ্ৰা আছিল 4 × 20 = 80; 10 টা যোগ কৰাত এতিয়া মুঠ মুদ্ৰা = 80 + 10 = 90।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002079",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Out of 120 applicants for a post, 70 are male and 80 have a driving licence. What will be the ratio between the maximum and minimum number of male applicants having a driving licence?",
+      "as": "কোনো এটা পদৰ বাবে 120 জন আৱেদনকাৰীৰ ভিতৰত 70 জন পুৰুষ আৰু 80 জনৰ ড্ৰাইভিং লাইচেন্স আছে। ড্ৰাইভিং লাইচেন্স থকা পুৰুষৰ সৰ্বাধিক আৰু নূন্যতম সংখ্যাৰ মাজত কি অনুপাত হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2 to 1",
+        "3 to 2",
+        "7 to 3",
+        "7 to 5"
+      ],
+      "as": [
+        "2-ৰ পৰা 1",
+        "3-ৰ পৰা 2",
+        "7-ৰ পৰা 3",
+        "7-ৰ পৰা 5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Out of 120 applicants, 70 are male and 120 − 70 = 50 are female, and 80 have a driving licence. Maximum licensed males = 70 (if all 70 males have licences). Minimum licensed males occurs when all 50 females have licences, leaving 80 − 50 = 30 licensed males. Thus, the ratio is 70 : 30 = 7 : 3.",
+      "as": "120 জনৰ ভিতৰত 70 জন পুৰুষ আৰু 50 গৰাকী মহিলা। সৰ্বাধিক লাইচেন্সধাৰী পুৰুষ হ'ব 70 জন। নূন্যতম সংখ্যাৰ বাবে যদি সকলো 50 গৰাকী মহিলাৰ লাইচেন্স থাকে, তেন্তে বাকী 80 − 50 = 30 জন পুৰুষ লাইচেন্সধাৰী হ'ব। গতিকে অনুপাত = 70 : 30 = 7 : 3।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002080",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two identical glasses of the same capacity are filled with 1/3 and 1/4 of milk respectively. Both glasses are then completely filled with water, and the contents (mixture) from both glasses are poured into a vessel. What is the ratio of milk to water in this vessel?",
+      "as": "একেধৰণৰ সমান আয়তনৰ দুটা গিলাচ ক্ৰমে 1/3 আৰু 1/4 গাখীৰেৰে ভৰ্তি হৈ আছে। তাৰ পিছত এই গিলাচ দুটা পানীৰে সম্পূৰ্ণ ভৰ্তি কৰা হ'ল আৰু গিলাচ দুটাৰ মিশ্ৰণ এটা পাত্ৰত মিহলাই দিয়া হ'ল। এই পাত্ৰটোত গাখীৰ আৰু পানীৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "7:17",
+        "1:3",
+        "9:21",
+        "11:23"
+      ],
+      "as": [
+        "7:17",
+        "1:3",
+        "9:21",
+        "11:23"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In the first glass, milk = 1/3 and water = 2/3. In the second glass, milk = 1/4 and water = 3/4. Combining both into a single vessel gives total milk = 1/3 + 1/4 = 7/12, and total water = 2/3 + 3/4 = 17/12. Hence, milk : water = 7 : 17.",
+      "as": "প্ৰথম গিলাচত গাখীৰ 1/3 আৰু পানী 2/3; দ্বিতীয় গিলাচত গাখীৰ 1/4 আৰু পানী 3/4। মিশ্ৰণত মুঠ গাখীৰ = 1/3 + 1/4 = 7/12 আৰু মুঠ পানী = 2/3 + 3/4 = 17/12। গতিকে গাখীৰ আৰু পানীৰ অনুপাত হ'ব 7 : 17।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002081",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The monthly incomes of Peter and Paul are in the ratio 4 : 3. Their expenditures are in the ratio 3 : 2. If each saves ₹6,000 at the end of the month, what are their monthly incomes (in ₹) respectively?",
+      "as": "পিটাৰ আৰু পলৰ মাহিলী আয় 4 : 3 অনুপাতত আছে। তেওঁলোকৰ ব্যয় 3 : 2 অনুপাতত আছে। যদি মাহৰ শেষত প্ৰত্যেকে ₹6,000 সঞ্চয় কৰে, তেন্তে তেওঁলোকৰ মাহিলী আয় (₹-ত) ক্ৰমে কিমান?"
+    },
+    "options": {
+      "en": [
+        "24,000 and 18,000",
+        "28,000 and 21,000",
+        "32,000 and 24,000",
+        "34,000 and 26,000"
+      ],
+      "as": [
+        "24,000 আৰু 18,000",
+        "28,000 আৰু 21,000",
+        "32,000 আৰু 24,000",
+        "34,000 আৰু 26,000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the monthly incomes of Peter and Paul be 4x and 3x, and their expenditures be 3y and 2y. Since each saves ₹6,000, 4x − 3y = 6000 and 3x − 2y = 6000. Subtracting gives x − y = 0, so x = y = 6000. Thus, their incomes are 4 × 6000 = ₹24,000 and 3 × 6000 = ₹18,000.",
+      "as": "ধৰা হ'ল আয় 4x, 3x আৰু ব্যয় 3y, 2y। প্ৰশ্ন অনুসৰি 4x − 3y = 6000 আৰু 3x − 2y = 6000। সমাধান কৰিলে x = y = 6000 পোৱা যায়। গতিকে পিটাৰৰ আয় = 4 × 6000 = ₹24,000 আৰু পলৰ আয় = 3 × 6000 = ₹18,000।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002082",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The total emoluments of two persons are equal, but one gets allowances equal to 65% of his basic pay while the other gets allowances equal to 80% of his basic pay. What is the ratio of the basic pay of the first person to the basic pay of the second person?",
+      "as": "দুজন ব্যক্তিৰ মুঠ দৰমহা সমান, কিন্তু এজনে মূল দৰমহাৰ 65% ভাট্টা হিচাপে পায় আনহাতে আনজনে মূল দৰমহাৰ 80% ভাট্টা হিচাপে পায়। প্ৰথম ব্যক্তিজনৰ মূল দৰমহা আৰু দ্বিতীয় ব্যক্তিজনৰ মূল দৰমহাৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "16:13",
+        "5:4",
+        "7:5",
+        "12:11"
+      ],
+      "as": [
+        "16:13",
+        "5:4",
+        "7:5",
+        "12:11"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the basic pays of the two persons be x and y. Their total emoluments are x + 0.65x = 1.65x and y + 0.80y = 1.80y. Since their total emoluments are equal, 1.65x = 1.80y, so x / y = 1.80 / 1.65 = 180 / 165 = 12 / 11, or 12 : 11.",
+      "as": "ধৰা হ'ল ব্যক্তি দুজনৰ মূল দৰমহা ক্ৰমে x আৰু y। দুয়োৰে মুঠ দৰমহা সমান হোৱাত 1.65x = 1.80y। ইয়াৰ পৰা x / y = 1.80 / 1.65 = 180 / 165 = 12 / 11, অৰ্থাৎ অনুপাত হ'ব 12 : 11।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002083",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The monthly incomes of X and Y are in the ratio 4 : 3 and their monthly expenditures are in the ratio 3 : 2. However, each of them saves ₹6,000 per month. What is their total monthly income?",
+      "as": "X আৰু Y-ৰ মাহিলী আয় 4 : 3 অনুপাতত আছে আৰু তেওঁলোকৰ মাহিলী ব্যয় 3 : 2 অনুপাতত আছে। তথাপিও তেওঁলোকৰ প্ৰত্যেকে মাহে ₹6,000 সঞ্চয় কৰে। তেওঁলোকৰ মুঠ মাহিলী আয় কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹28,000",
+        "₹42,000",
+        "₹56,000",
+        "₹84,000"
+      ],
+      "as": [
+        "₹28,000",
+        "₹42,000",
+        "₹56,000",
+        "₹84,000"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the monthly incomes of X and Y be 4x and 3x. Since each saves ₹6,000, their expenditures are in the ratio (4x − 6000) / (3x − 6000) = 3 / 2. Cross-multiplying gives 8x − 12000 = 9x − 18000, so x = 6000. Total monthly income = 4x + 3x = 7 × 6000 = ₹42,000.",
+      "as": "ধৰা হ'ল X আৰু Y-ৰ মাহিলী আয় 4x আৰু 3x। গতিকে (4x − 6000) / (3x − 6000) = 3 / 2 সমাধান কৰিলে 8x − 12000 = 9x − 18000, অৰ্থাৎ x = 6000। সেয়েহে মুঠ মাহিলী আয় = (4 + 3) × 6000 = ₹42,000।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002084",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There is a two-digit number. The ratio of this number to the number formed by reversing its digits is 4 : 7. How many such pairs of numbers are there?",
+      "as": "দুটা অংকৰ এটা পূৰ্ণ সংখ্যা আছে। ইয়াৰ অংক দুটা ওলোটা কৰি পোৱা সংখ্যাৰ সৈতে ইয়াৰ অনুপাত 4 : 7। এনেধৰণৰ যোৰাৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "4",
+        "3",
+        "2"
+      ],
+      "as": [
+        "5",
+        "4",
+        "3",
+        "2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the two-digit number be 10x + y. Then (10x + y) / (10y + x) = 4 / 7, giving 70x + 7y = 40y + 4x, so 66x = 33y, or y = 2x. Since x and y are single digits (1 ≤ x, y ≤ 9), the valid pairs (x, y) are (1, 2), (2, 4), (3, 6), and (4, 8), giving 4 pairs: (12, 21), (24, 42), (36, 63), and (48, 84).",
+      "as": "ধৰা হ'ল সংখ্যাটো 10x + y। প্ৰশ্ন অনুসৰি (10x + y) / (10y + x) = 4 / 7, অৰ্থাৎ 66x = 33y বা y = 2x। যিহেতু x আৰু y একক অংক, গতিকে সম্ভৱপৰ সংখ্যাবোৰ হ'ল 12, 24, 36 আৰু 48। সেয়েহে এনে 4 টা যোৰা আছে।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002085",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Ratio and proportion",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "An amount of ₹2,500 is distributed among X, Y, and Z in the ratio 1/2 : 3/4 : 5/6. What is the difference between the maximum share and the minimum share?",
+      "as": "₹2,500-ৰ এটা ধনৰাশি X, Y আৰু Z-ৰ মাজত 1/2 : 3/4 : 5/6 অনুপাতত বিতৰণ কৰা হয়। সৰ্বাধিক অংশ আৰু নূন্যতম অংশৰ মাজৰ পাৰ্থক্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹300",
+        "₹350",
+        "₹400",
+        "₹450"
+      ],
+      "as": [
+        "₹300",
+        "₹350",
+        "₹400",
+        "₹450"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Multiplying the ratio 1/2 : 3/4 : 5/6 by 12 (the LCM of 2, 4, and 6) gives 6 : 9 : 10. The sum of the ratio parts is 6 + 9 + 10 = 25. The difference between the maximum and minimum ratio parts is 10 − 6 = 4. Thus, the difference in shares is (4 / 25) × 2,500 = ₹400.",
+      "as": "1/2 : 3/4 : 5/6 অনুপাতটোক 12-ৰে পূৰণ কৰিলে পোৱা যায় 6 : 9 : 10। অনুপাতৰ যোগফল = 6 + 9 + 10 = 25। সৰ্বাধিক আৰু নূন্যতম অনুপাতৰ পাৰ্থক্য = 10 − 6 = 4। গতিকে অংশৰ পাৰ্থক্য হ'ব (4 / 25) × 2,500 = ₹400।"
+    },
+    "source": "Ratio and proportion (ratio_and_proportion_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

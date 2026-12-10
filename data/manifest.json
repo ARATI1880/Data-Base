@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-10T11:15:24.934613+00:00",
-  "total": 3097,
-  "verified": 3097,
+  "updated": "2026-12-10T11:20:23.512060+00:00",
+  "total": 3147,
+  "verified": 3147,
   "chunk_size": 500,
   "total_pages": 7,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 3012,
+      "medium": 3062,
       "hard": 2
     },
     "language": {
-      "as": 3097,
-      "en": 3097
+      "as": 3147,
+      "en": 3147
     },
     "period": {
       "Medieval": 6,
-      "General": 3091
+      "General": 3141
     }
   },
   "health": {
@@ -31,10 +31,10 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 45.1,
+  "avg_words": 45.3,
   "subjects_count": 4,
   "topics": 10,
-  "subtopics": 23,
+  "subtopics": 24,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,8 +183,8 @@
     },
     {
       "name": "Mathematics",
-      "count": 2123,
-      "verified": 2123,
+      "count": 2173,
+      "verified": 2173,
       "first_page": 0,
       "first_index": 93,
       "topics": [
@@ -207,8 +207,8 @@
         },
         {
           "name": "Arithmetic",
-          "count": 2031,
-          "verified": 2031,
+          "count": 2081,
+          "verified": 2081,
           "first_page": 0,
           "first_index": 185,
           "subtopics": [
@@ -261,11 +261,19 @@
               "subsubtopics": []
             },
             {
+              "name": "Partnership",
+              "count": 50,
+              "verified": 50,
+              "first_page": 2,
+              "first_index": 1459,
+              "subsubtopics": []
+            },
+            {
               "name": "Percentage",
               "count": 169,
               "verified": 169,
-              "first_page": 2,
-              "first_index": 1459,
+              "first_page": 3,
+              "first_index": 1509,
               "subsubtopics": []
             },
             {
@@ -273,7 +281,7 @@
               "count": 38,
               "verified": 38,
               "first_page": 3,
-              "first_index": 1628,
+              "first_index": 1678,
               "subsubtopics": []
             },
             {
@@ -281,7 +289,7 @@
               "count": 183,
               "verified": 183,
               "first_page": 3,
-              "first_index": 1666,
+              "first_index": 1716,
               "subsubtopics": []
             },
             {
@@ -289,15 +297,15 @@
               "count": 132,
               "verified": 132,
               "first_page": 3,
-              "first_index": 1849,
+              "first_index": 1899,
               "subsubtopics": []
             },
             {
               "name": "Simplification",
               "count": 160,
               "verified": 160,
-              "first_page": 3,
-              "first_index": 1981,
+              "first_page": 4,
+              "first_index": 2031,
               "subsubtopics": []
             },
             {
@@ -305,7 +313,7 @@
               "count": 75,
               "verified": 75,
               "first_page": 4,
-              "first_index": 2141,
+              "first_index": 2191,
               "subsubtopics": []
             }
           ]
@@ -317,21 +325,21 @@
       "count": 881,
       "verified": 881,
       "first_page": 4,
-      "first_index": 2216,
+      "first_index": 2266,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
           "first_page": 4,
-          "first_index": 2216,
+          "first_index": 2266,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
               "first_page": 4,
-              "first_index": 2216,
+              "first_index": 2266,
               "subsubtopics": []
             },
             {
@@ -339,7 +347,7 @@
               "count": 541,
               "verified": 541,
               "first_page": 5,
-              "first_index": 2556,
+              "first_index": 2606,
               "subsubtopics": []
             }
           ]

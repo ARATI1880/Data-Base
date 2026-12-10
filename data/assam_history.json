@@ -84123,6 +84123,1906 @@
     "verified": true
   },
   {
+    "id": "MATH-002124",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Shyam and Ram invested ₹5000 and ₹3000 respectively in a business. If the net profit at the end of the year is ₹800, what is Shyam's share of the profit?",
+      "as": "শ্যাম আৰু ৰামে এটা ব্যৱসায়ত ক্ৰমে ₹5000 আৰু ₹3000 বিনিয়োগ কৰিলে। যদি বছৰৰ শেষত মুঠ লাভ ₹800 হয়, তেন্তে শ্যামৰ লাভৰ অংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹500",
+        "₹300",
+        "₹600",
+        "₹200"
+      ],
+      "as": [
+        "₹500",
+        "₹300",
+        "₹600",
+        "₹200"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since both Shyam and Ram invested for the same duration of one year, the profit is divided in the ratio of their investments. Ratio = 5000 : 3000 = 5 : 3. Total parts = 5 + 3 = 8. Therefore, Shyam's share = (5/8) × 800 = ₹500.",
+      "as": "যিহেতু শ্যাম আৰু ৰাম দুয়োজনে সমান সময় অৰ্থাৎ এবছৰৰ বাবে ধন বিনিয়োগ কৰিছে, সেয়েহে লাভ তেওঁলোকৰ মূলধনৰ অনুপাতত ভাগ হ'ব। অনুপাত = 5000 : 3000 = 5 : 3। মুঠ ভাগ = 5 + 3 = 8। গতিকে শ্যামৰ লাভ = (5/8) × 800 = ₹500।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002125",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Asha started a business by investing ₹3000. After 5 months Bina joined, and after 7 months Anju also joined the business by investing the same amount of capital. If there was a profit of ₹1200 at the end of the year, find Bina's profit?",
+      "as": "আশাই ₹3000 বিনিয়োগ কৰি এটা ব্যৱসায় আৰম্ভ কৰিলে। 5 মাহ পিছত বীনা আৰু 7 মাহ পিছত অঞ্জুও একে পৰিমাণৰ মূলধন বিনিয়োগ কৰি ব্যৱসায়ত অংশীদাৰ হ'ল। যদি বছৰৰ শেষত ₹1200 লাভ হয়, তেন্তে বীনাৰ লাভ নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "₹600",
+        "₹250",
+        "₹350",
+        "₹150"
+      ],
+      "as": [
+        "₹600",
+        "₹250",
+        "₹350",
+        "₹150"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since all three invested the same capital (₹3000), their profit ratio equals the ratio of their investment durations. Asha invested for 12 months, Bina for 12 − 5 = 7 months, and Anju for 12 − 7 = 5 months. Ratio = 12 : 7 : 5 (sum = 24). Bina's profit = (7/24) × 1200 = ₹350.",
+      "as": "যিহেতু তিনিওজনে সমান মূলধন (₹3000) বিনিয়োগ কৰিছে, সেয়েহে তেওঁলোকৰ লাভৰ অনুপাত সময়ৰ অনুপাতৰ সমান হ'ব। আশাই 12 মাহ, বীনাই 12 − 5 = 7 মাহ আৰু অঞ্জুৱে 12 − 7 = 5 মাহ ধন লগাইছে। অনুপাত = 12 : 7 : 5 (মুঠ 24)। গতিকে বীনাৰ লাভ = (7/24) × 1200 = ₹350।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002126",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Sudha and Rajni invested ₹3000 and ₹4000 respectively in a business. Sudha withdrew her money after 5 months and ended the partnership. If a profit of ₹840 occurred at the end of the year, find Sudha's share?",
+      "as": "সুধা আৰু ৰজনীয়ে ক্ৰমে ₹3000 আৰু ₹4000 ব্যৱসায়ত বিনিয়োগ কৰিলে। সুধাই 5 মাহ পিছত নিজৰ ধন উলিয়াই লৈ অংশীদাৰিত্ব শেষ কৰিলে। যদি বছৰৰ শেষত ₹840 লাভ হয়, তেন্তে সুধাৰ অংশ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹200",
+        "₹640",
+        "₹700",
+        "₹800"
+      ],
+      "as": [
+        "₹200",
+        "₹640",
+        "₹700",
+        "₹800"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Sudha invested ₹3000 for 5 months, while Rajni invested ₹4000 for the full 12 months. Ratio of their equivalent capitals = (3000 × 5) : (4000 × 12) = 15 : 48 = 5 : 16. Sum of ratio parts = 5 + 16 = 21. Thus, Sudha's share = (5/21) × 840 = ₹200.",
+      "as": "সুধাই ₹3000 মূলধন 5 মাহৰ বাবে আৰু ৰজনীয়ে ₹4000 মূলধন সম্পূৰ্ণ 12 মাহৰ বাবে বিনিয়োগ কৰিছে। তেওঁলোকৰ সমতুল্য মূলধনৰ অনুপাত = (3000 × 5) : (4000 × 12) = 15 : 48 = 5 : 16। মুঠ ভাগ = 5 + 16 = 21। গতিকে সুধাৰ অংশ = (5/21) × 840 = ₹200।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002127",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Abhinav and Arpan started a business by investing ₹2500 and ₹3500 respectively. At the end of the year, if Abhinav received a profit of ₹890, what will be Arpan's profit?",
+      "as": "অভিনৱ আৰু অৰ্পণে ক্ৰমে ₹2500 আৰু ₹3500 বিনিয়োগ কৰি ব্যৱসায় আৰম্ভ কৰিলে। বছৰৰ শেষত যদি অভিনৱে ₹890 লাভ পায়, তেন্তে অৰ্পণৰ লাভ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹1240",
+        "₹1346",
+        "₹1246",
+        "₹1446"
+      ],
+      "as": [
+        "₹1240",
+        "₹1346",
+        "₹1246",
+        "₹1446"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Both Abhinav and Arpan invested for the same period (1 year), so their profit ratio equals their capital ratio: 2500 : 3500 = 5 : 7. Since Abhinav's 5 parts correspond to ₹890, 1 part = 890 / 5 = ₹178. Therefore, Arpan's profit (7 parts) = 7 × 178 = ₹1246.",
+      "as": "অভিনৱ আৰু অৰ্পণ দুয়োজনে সমান সময় অৰ্থাৎ এবছৰৰ বাবে ধন লগাইছে, গতিকে লাভৰ অনুপাত = 2500 : 3500 = 5 : 7 হ'ব। যিহেতু অভিনৱৰ 5 ভাগৰ মান ₹890, সেয়েহে 1 ভাগ = 890 / 5 = ₹178। গতিকে অৰ্পণৰ লাভ (7 ভাগ) = 7 × 178 = ₹1246।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002128",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ram, Mohan, and Sohan together invested ₹6000 in a business. If Ram invested ₹1000 more than Mohan and Mohan invested ₹1000 more than Sohan, what will be Mohan's share in a profit of ₹150?",
+      "as": "ৰাম, মোহন আৰু সোহনে মিলি ব্যৱসায়ত ₹6000 বিনিয়োগ কৰিলে। যদি ৰামে মোহনতকৈ ₹1000 বেছি আৰু মোহনে সোহনতকৈ ₹1000 বেছি লগায়, তেন্তে ₹150 লাভত মোহনৰ অংশ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹75",
+        "₹50",
+        "₹25",
+        "₹100"
+      ],
+      "as": [
+        "₹75",
+        "₹50",
+        "₹25",
+        "₹100"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let Sohan's investment be x. Then Mohan's investment is x + 1000 and Ram's is x + 2000. Their sum is 3x + 3000 = 6000, giving x = 1000. Thus, Ram = ₹3000, Mohan = ₹2000, and Sohan = ₹1000, so their ratio is 3 : 2 : 1 (sum = 6). Mohan's profit = (2/6) × 150 = ₹50.",
+      "as": "ধৰা হ'ল সোহনৰ মূলধন x। তেন্তে মোহনৰ x + 1000 আৰু ৰামৰ x + 2000 হ'ব। মুঠ 3x + 3000 = 6000 হোৱাত x = 1000। অৰ্থাৎ ৰাম = ₹3000, মোহন = ₹2000 আৰু সোহন = ₹1000। অনুপাত = 3 : 2 : 1 (মুঠ 6)। মোহনৰ লাভ = (2/6) × 150 = ₹50।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002129",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Anil started a business by investing some capital. Four months later, Karim joined the business by investing some capital. If the profit was divided equally at the end of the year, what is the ratio of Anil's capital to Karim's capital?",
+      "as": "অনিলে কিছু মূলধন বিনিয়োগ কৰি এটা ব্যৱসায় আৰম্ভ কৰিলে। চাৰি মাহ পিছত কৰিমে কিছু মূলধন লগাই ব্যৱসায়ত অংশীদাৰ হ'ল। যদি বছৰৰ শেষত লাভ সমানে ভাগ কৰা হয়, তেন্তে অনিল আৰু কৰিমৰ মূলধনৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "3 : 2",
+        "2 : 3",
+        "3 : 4",
+        "4 : 3"
+      ],
+      "as": [
+        "3 : 2",
+        "2 : 3",
+        "3 : 4",
+        "4 : 3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let Anil's capital be x (for 12 months) and Karim's capital be y (for 12 − 4 = 8 months). Since their profits at the end of the year are equal, 12x = 8y. Therefore, the ratio of Anil's capital to Karim's capital is x / y = 8 / 12 = 2 / 3, or 2 : 3.",
+      "as": "ধৰা হ'ল অনিলৰ মূলধন x (12 মাহৰ বাবে) আৰু কৰিমৰ মূলধন y (12 − 4 = 8 মাহৰ বাবে)। যিহেতু বছৰৰ শেষত দুয়োৰে লাভ সমান, সেয়েহে 12x = 8y। গতিকে অনিল আৰু কৰিমৰ মূলধনৰ অনুপাত x / y = 8 / 12 = 2 / 3 অৰ্থাৎ 2 : 3।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002130",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Kumari Priyanka invested ₹2000 for 4 months and Radhe invested ₹4000 for 2 months. What is the ratio of their shares in the profit?",
+      "as": "কুমাৰী প্ৰিয়ংকাই ₹2000 মূলধন 4 মাহৰ বাবে আৰু ৰাধেই ₹4000 মূলধন 2 মাহৰ বাবে বিনিয়োগ কৰিলে। তেওঁলোকৰ লাভৰ অংশৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "1 : 2",
+        "2 : 1",
+        "1 : 1",
+        "3 : 1"
+      ],
+      "as": [
+        "1 : 2",
+        "2 : 1",
+        "1 : 1",
+        "3 : 1"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The profit ratio is equal to the ratio of the products of each partner's capital and investment duration. For Priyanka, capital × time = 2000 × 4 = 8000. For Radhe, capital × time = 4000 × 2 = 8000. Hence, the ratio of their profit shares is 8000 : 8000 = 1 : 1.",
+      "as": "লাভৰ অনুপাত প্ৰতিজন অংশীদাৰৰ মূলধন আৰু সময়ৰ গুণফলৰ অনুপাতৰ সমান হয়। প্ৰিয়ংকাৰ বাবে মূলধন × সময় = 2000 × 4 = 8000। ৰাধেৰ বাবে মূলধন × সময় = 4000 × 2 = 8000। গতিকে তেওঁলোকৰ লাভৰ অনুপাত = 8000 : 8000 = 1 : 1।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002131",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Veeresh started a business by investing ₹1000. Four months later, Rajesh joined the business by investing double the amount. What will be the ratio of Rajesh's and Veeresh's profit at the end of the year?",
+      "as": "বীৰেশে ₹1000 বিনিয়োগ কৰি এটা ব্যৱসায় আৰম্ভ কৰিলে। চাৰি মাহ পিছত ৰাজেশে দুগুণ ধন বিনিয়োগ কৰি ব্যৱসায়ত যোগ দিলে। বছৰৰ শেষত ৰাজেশ আৰু বীৰেশৰ লাভৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "4 : 3",
+        "2 : 5",
+        "3 : 4",
+        "5 : 2"
+      ],
+      "as": [
+        "4 : 3",
+        "2 : 5",
+        "3 : 4",
+        "5 : 2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Veeresh invested ₹1000 for 12 months, giving 1000 × 12 = 12000. Rajesh joined 4 months later with double the capital (₹2000) for 12 − 4 = 8 months, giving 2000 × 8 = 16000. Thus, the ratio of Rajesh's profit to Veeresh's profit is 16000 : 12000 = 4 : 3.",
+      "as": "বীৰেশে ₹1000 মূলধন 12 মাহৰ বাবে লগোৱাত সমতুল্য মূলধন = 1000 × 12 = 12000। ৰাজেশে 4 মাহ পিছত দুগুণ মূলধন (₹2000) 12 − 4 = 8 মাহৰ বাবে লগোৱাত সমতুল্য মূলধন = 2000 × 8 = 16000। গতিকে ৰাজেশ আৰু বীৰেশৰ লাভৰ অনুপাত = 16000 : 12000 = 4 : 3।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002132",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Manoj invested ₹3000 in a business for one year. Vinod was Manoj's partner for some months with ₹4000 and earned a profit equal to Manoj at the end of the year. Write Vinod's partnership duration?",
+      "as": "মনোজে এটা ব্যৱসায়ত এবছৰৰ বাবে ₹3000 বিনিয়োগ কৰিলে। বিনোদ ₹4000 লৈ কিছু মাহৰ বাবে মনোজৰ অংশীদাৰ আছিল আৰু বছৰৰ শেষত মনোজৰ সমান লাভ উপাৰ্জন কৰিলে। বিনোদৰ অংশীদাৰিত্বৰ সময়সীমা লিখক?"
+    },
+    "options": {
+      "en": [
+        "3 months",
+        "9 months",
+        "6 months",
+        "None of these"
+      ],
+      "as": [
+        "3 মাহ",
+        "9 মাহ",
+        "6 মাহ",
+        "ইয়াৰ কোনো এটা নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let Vinod's partnership duration be x months. Manoj invested ₹3000 for 12 months, while Vinod invested ₹4000 for x months. Since their profits at the end of the year are equal, 3000 × 12 = 4000 × x. Solving gives x = 36000 / 4000 = 9 months.",
+      "as": "ধৰা হ'ল বিনোদে x মাহৰ বাবে ধন বিনিয়োগ কৰিছিল। মনোজে ₹3000 মূলধন 12 মাহৰ বাবে আৰু বিনোদে ₹4000 মূলধন x মাহৰ বাবে লগাইছে। যিহেতু দুয়োৰে লাভ সমান, সেয়েহে 3000 × 12 = 4000 × x। ইয়াৰ পৰা x = 36000 / 4000 = 9 মাহ।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002133",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Smt. Rekha invested ₹500 in a business for 8 months. How much capital will she have to invest to earn the same profit in 5 months?",
+      "as": "শ্ৰীমতী ৰেখাই এটা ব্যৱসায়ত 8 মাহৰ বাবে ₹500 বিনিয়োগ কৰিলে। 5 মাহত একে লাভ পাবলৈ তেওঁ কিমান মূলধন বিনিয়োগ কৰিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "₹500",
+        "₹800",
+        "₹600",
+        "None of these"
+      ],
+      "as": [
+        "₹500",
+        "₹800",
+        "₹600",
+        "ইয়াৰ কোনো এটা নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "To earn the same profit in a shorter period, the product of capital and time must remain constant. Let the required capital for 5 months be x. Then 500 × 8 = x × 5, which gives 5x = 4000, so x = ₹800.",
+      "as": "সমান লাভ পাবলৈ হ'লে মূলধন আৰু সময়ৰ গুণফল একে থাকিব লাগিব। ধৰা হ'ল 5 মাহৰ বাবে প্ৰয়োজনীয় মূলধন x। তেন্তে 500 × 8 = x × 5 হ'ব। অৰ্থাৎ 5x = 4000, গতিকে x = ₹800।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002134",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ram started a business by investing ₹5000. After 5 months, Mohan also became his partner by investing ₹5000. If their total profit at the end of the year is ₹1235, what is Mohan's profit?",
+      "as": "ৰামে ₹5000 বিনিয়োগ কৰি ব্যৱসায় আৰম্ভ কৰিলে। 5 মাহ পিছত মোহনো ₹5000 লগাই তেওঁৰ অংশীদাৰ হ'ল। যদি বছৰৰ শেষত তেওঁলোকৰ মুঠ লাভ ₹1235 হয়, তেন্তে মোহনৰ লাভ কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹780",
+        "₹455",
+        "₹755",
+        "₹480"
+      ],
+      "as": [
+        "₹780",
+        "₹455",
+        "₹755",
+        "₹480"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Ram invested ₹5000 for 12 months, and Mohan invested ₹5000 for 12 − 5 = 7 months. Since their capitals are equal, the profit ratio equals their time ratio: Ram : Mohan = 12 : 7 (sum = 19). Therefore, Mohan's profit = (7/19) × 1235 = 7 × 65 = ₹455.",
+      "as": "ৰামে ₹5000 মূলধন 12 মাহৰ বাবে আৰু মোহনে ₹5000 মূলধন 12 − 5 = 7 মাহৰ বাবে লগাইছে। সমান মূলধন হোৱাত লাভৰ অনুপাত সময়ৰ অনুপাতৰ সমান হ'ব: ৰাম : মোহন = 12 : 7 (মুঠ 19)। গতিকে মোহনৰ লাভ = (7/19) × 1235 = 7 × 65 = ₹455।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002135",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Kamala and Vimala invested ₹3000 and ₹4000 respectively in a business. Kamala withdrew her money after 5 months and ended the partnership. If the profit at the end of the year is ₹840, what is Kamala's share?",
+      "as": "কমলা আৰু বিমলাই ক্ৰমে ₹3000 আৰু ₹4000 ব্যৱসায়ত বিনিয়োগ কৰিলে। কমলাই 5 মাহ পিছত নিজৰ ধন উলিয়াই লৈ অংশীদাৰিত্ব শেষ কৰিলে। যদি বছৰৰ শেষত ₹840 লাভ হয়, তেন্তে কমলাৰ অংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹200",
+        "₹640",
+        "₹600",
+        "₹240"
+      ],
+      "as": [
+        "₹200",
+        "₹640",
+        "₹600",
+        "₹240"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Kamala invested ₹3000 for 5 months, and Vimala invested ₹4000 for 12 months. The ratio of their profit shares is (3000 × 5) : (4000 × 12) = 15 : 48 = 5 : 16. Sum of parts = 5 + 16 = 21. Hence, Kamala's share = (5/21) × 840 = ₹200.",
+      "as": "কমলাই ₹3000 মূলধন 5 মাহৰ বাবে আৰু বিমলাই ₹4000 মূলধন 12 মাহৰ বাবে বিনিয়োগ কৰিছে। তেওঁলোকৰ লাভৰ অনুপাত = (3000 × 5) : (4000 × 12) = 15 : 48 = 5 : 16 (মুঠ 21)। গতিকে কমলাৰ অংশ = (5/21) × 840 = ₹200।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002136",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A, B, and C rented a pasture together. A grazed 25 cows for the entire year, B grazed 50 cows for 10 months, and C grazed 45 cows for 8 months. If A paid ₹120 as his share of the rent, what is the total rent of the pasture?",
+      "as": "A, B আৰু C-এ মিলি এখন চৰণীয়া পথাৰ ভাড়াত ল'লে। A-এ 25টা গৰু গোটেই বছৰ চৰালে, B-এ 50টা গৰু 10 মাহ চৰালে আৰু C-এ 45টা গৰু 8 মাহ চৰালে। যদি A-এ নিজৰ অংশৰ ভাড়া হিচাপে ₹120 দিয়ে, তেন্তে পথাৰখনৰ মুঠ ভাড়া কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹360",
+        "₹400",
+        "₹464",
+        "₹540"
+      ],
+      "as": [
+        "₹360",
+        "₹400",
+        "₹464",
+        "₹540"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The rent is shared in the ratio of (number of cows × months): A : B : C = (25 × 12) : (50 × 10) : (45 × 8) = 300 : 500 : 360 = 15 : 25 : 18. Sum of ratio parts = 15 + 25 + 18 = 58. Since A's 15 parts equal ₹120, 1 part = ₹8, so total rent = 58 × 8 = ₹464.",
+      "as": "ভাড়াৰ অনুপাত গৰুৰ সংখ্যা আৰু মাহৰ গুণফলৰ অনুপাতত হ'ব: A : B : C = (25 × 12) : (50 × 10) : (45 × 8) = 300 : 500 : 360 = 15 : 25 : 18। মুঠ ভাগ = 15 + 25 + 18 = 58। A-ৰ 15 ভাগ = ₹120 হোৱাত 1 ভাগ = ₹8, গতিকে মুঠ ভাড়া = 58 × 8 = ₹464।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002137",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B invested ₹5000 and ₹6000 respectively in a business. If at the end of the year the total profit is ₹880 and A receives 12½% of the profit for active partnership, what is A's total share?",
+      "as": "A আৰু B-এ এটা ব্যৱসায়ত ক্ৰমে ₹5000 আৰু ₹6000 বিনিয়োগ কৰিলে। যদি বছৰৰ শেষত মুঠ লাভ ₹880 হয় আৰু A-এ সক্ৰিয় অংশীদাৰিত্বৰ বাবে লাভৰ 12½% পায়, তেন্তে A-ৰ মুঠ অংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹770",
+        "₹350",
+        "₹460",
+        "None of these"
+      ],
+      "as": [
+        "₹770",
+        "₹350",
+        "₹460",
+        "ইয়াৰ কোনো এটা নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A receives 12.5% of ₹880 = (1/8) × 880 = ₹110 for active partnership. Remaining profit = 880 − 110 = ₹770, which is shared in the capital ratio A : B = 5000 : 6000 = 5 : 6 (sum = 11). A's share from remaining profit = (5/11) × 770 = ₹350. Total share of A = 110 + 350 = ₹460.",
+      "as": "সক্ৰিয় অংশীদাৰিত্বৰ বাবে A-এ পায় ₹880-ৰ 12.5% = ₹110। বাকী থকা লাভ = 880 − 110 = ₹770, যিটো মূলধনৰ অনুপাত A : B = 5 : 6 (মুঠ 11)-ত ভাগ হ'ব। তাৰ পৰা A-ৰ অংশ = (5/11) × 770 = ₹350। গতিকে A-ৰ মুঠ অংশ = 110 + 350 = ₹460।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002138",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Rajeev started a business with a capital of ₹4000. After 5 months, Sanjeev joined the business by investing some capital. If at the end of the year the profit was divided in the ratio 10 : 7, how much capital did Sanjeev invest?",
+      "as": "ৰাজীৱে ₹4000 মূলধনেৰে এটা ব্যৱসায় আৰম্ভ কৰিলে। 5 মাহ পিছত সঞ্জীৱে কিছু মূলধন লগাই ব্যৱসায়ত অংশীদাৰ হ'ল। যদি বছৰৰ শেষত লাভ 10 : 7 অনুপাতত ভাগ কৰা হয়, তেন্তে সঞ্জীৱে কিমান মূলধন বিনিয়োগ কৰিছিল?"
+    },
+    "options": {
+      "en": [
+        "₹4200",
+        "₹4600",
+        "₹4800",
+        "₹4400"
+      ],
+      "as": [
+        "₹4200",
+        "₹4600",
+        "₹4800",
+        "₹4400"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let Sanjeev's capital be ₹x. Rajeev invested ₹4000 for 12 months, and Sanjeev invested ₹x for 12 − 5 = 7 months. Given the profit ratio is 10 : 7, we have (4000 × 12) / (x × 7) = 10 / 7. Cancelling 7 from both denominators gives 48000 / x = 10, so x = ₹4800.",
+      "as": "ধৰা হ'ল সঞ্জীৱৰ মূলধন ₹x। ৰাজীৱে ₹4000 মূলধন 12 মাহৰ বাবে আৰু সঞ্জীৱে ₹x মূলধন 12 − 5 = 7 মাহৰ বাবে লগাইছে। লাভৰ অনুপাত 10 : 7 হোৱাত (4000 × 12) / (x × 7) = 10 / 7 হ'ব। ইয়াৰ পৰা 48000 / x = 10, গতিকে x = ₹4800।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002139",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A, B, and C together start a business. A invests ₹20,000 for the whole year. B first invests ₹30,000, then increases it to ₹40,000 after 4 months. C first invests ₹40,000, then withdraws ₹10,000 after 9 months. How much money will C get in a profit of ₹84,750 at the end of the year?",
+      "as": "A, B, C-এ মিলি এটা ব্যৱসায় আৰম্ভ কৰিলে। A-এ গোটেই বছৰৰ বাবে ₹20,000 লগায়। B-এ প্ৰথমে ₹30,000 লগায় কিন্তু 4 মাহ পিছত বঢ়াই ₹40,000 কৰে। C-এ প্ৰথমে ₹40,000 লগায় কিন্তু 9 মাহ পিছত ₹10,000 উলিয়াই লয়। বছৰৰ শেষত ₹84,750 লাভত C-এ কিমান পাব?"
+    },
+    "options": {
+      "en": [
+        "₹18000",
+        "₹33000",
+        "₹33750",
+        "₹36000"
+      ],
+      "as": [
+        "₹18000",
+        "₹33000",
+        "₹33750",
+        "₹36000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Equivalent monthly capitals: A = 20000 × 12 = 240,000; B = (30000 × 4) + (40000 × 8) = 440,000; C = (40000 × 9) + (30000 × 3) = 450,000. Thus, A : B : C = 24 : 44 : 45 (sum = 113). C's share = (45/113) × 84750 = 45 × 750 = ₹33750.",
+      "as": "সমতুল্য মাহেকীয়া মূলধন: A = 20000 × 12 = 240,000; B = 30000 × 4 + 40000 × 8 = 440,000; C = 40000 × 9 + 30000 × 3 = 450,000। অনুপাত = 24 : 44 : 45 (মুঠ 113)। গতিকে C-ৰ অংশ = (45/113) × 84750 = ₹33750।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002140",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The ratio of the capitals of A, B, and C is 1/2 : 1/3 : 1/5. After 4 months from starting the business, B withdraws half of his capital. If a total profit of ₹4150 occurred at the end of the year, what is A's share in this profit?",
+      "as": "A, B, C-ৰ মূলধনৰ অনুপাত 1/2 : 1/3 : 1/5। ব্যৱসায় আৰম্ভ কৰাৰ 4 মাহ পিছত B-এ নিজৰ আধা মূলধন উলিয়াই লয়। বছৰৰ শেষত মুঠ ₹4150 লাভ হ'লে এই লাভত A-ৰ অংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹2000",
+        "₹2125",
+        "₹2250",
+        "₹2375"
+      ],
+      "as": [
+        "₹2000",
+        "₹2125",
+        "₹2250",
+        "₹2375"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Simplifying the initial capital ratio 1/2 : 1/3 : 1/5 by multiplying by 30 gives 15 : 10 : 6. Over 12 months, A = 15 × 12 = 180; B = (10 × 4) + (5 × 8) = 80; C = 6 × 12 = 72. Ratio = 180 : 80 : 72 = 45 : 20 : 18 (sum = 83). A's share = (45/83) × 4150 = ₹2250.",
+      "as": "প্ৰাৰম্ভিক মূলধনৰ অনুপাত 1/2 : 1/3 : 1/5 = 15 : 10 : 6। 12 মাহৰ হিচাপত A = 15 × 12 = 180; B = (10 × 4) + (5 × 8) = 80; C = 6 × 12 = 72। অনুপাত = 45 : 20 : 18 (মুঠ 83)। গতিকে A-ৰ অংশ = (45/83) × 4150 = ₹2250।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002141",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B together started a business by investing money in the ratio 4 : 5. After 3 months, A withdrew 1/4 of his capital and B withdrew 1/5 of his capital. What is A's share in the profit of ₹60,800 after 10 months from starting the business?",
+      "as": "A আৰু B-এ মিলি 4 : 5 অনুপাতত ধন বিনিয়োগ কৰি ব্যৱসায় আৰম্ভ কৰিলে। 3 মাহ পিছত A-এ নিজৰ মূলধনৰ 1/4 অংশ আৰু B-এ নিজৰ মূলধনৰ 1/5 অংশ উলিয়াই ল'লে। ব্যৱসায় আৰম্ভ কৰাৰ 10 মাহ পিছত ₹60,800 লাভত A-ৰ অংশ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹26400",
+        "₹34400",
+        "₹28400",
+        "₹32400"
+      ],
+      "as": [
+        "₹26400",
+        "₹34400",
+        "₹28400",
+        "₹32400"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let initial capitals of A and B be 4 and 5 units. After 3 months, A withdraws 1/4 of 4 (= 1), leaving 3 units for 7 months; B withdraws 1/5 of 5 (= 1), leaving 4 units for 7 months. Effective ratio: A = 4×3 + 3×7 = 33, B = 5×3 + 4×7 = 43 (sum = 76). A's share = (33/76) × 60800 = ₹26400.",
+      "as": "ধৰা হ'ল A আৰু B-ৰ মূলধন 4 আৰু 5। 3 মাহ পিছত A-এ 1 অংশ উলিয়াই লয় (বাকী 3 অংশ 7 মাহৰ বাবে) আৰু B-এ 1 অংশ উলিয়াই লয় (বাকী 4 অংশ 7 মাহৰ বাবে)। গতিকে A : B = (4×3 + 3×7) : (5×3 + 4×7) = 33 : 43 (মুঠ 76)। A-ৰ অংশ = (33/76) × 60800 = ₹26400।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002142",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B started a business by investing ₹6500 and ₹7800 respectively. It was decided to pay A ₹500 per annum for being an active partner. If the total profit at the end of the year is ₹1930, what is B's profit?",
+      "as": "A আৰু B-এ ক্ৰমে ₹6500 আৰু ₹7800 বিনিয়োগ কৰি ব্যৱসায় আৰম্ভ কৰিলে। A-ক সক্ৰিয় অংশীদাৰ হোৱাৰ বাবে বছৰি ₹500 দিয়াটো স্থিৰ হ'ল। যদি বছৰৰ শেষত মুঠ লাভ ₹1930 হয়, তেন্তে B-ৰ লাভ কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹500",
+        "₹1430",
+        "₹1150",
+        "₹780"
+      ],
+      "as": [
+        "₹500",
+        "₹1430",
+        "₹1150",
+        "₹780"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Out of the total profit of ₹1930, ₹500 is given to A as annual salary for active partnership. Remaining profit = 1930 − 500 = ₹1430. This is divided in the capital ratio A : B = 6500 : 7800 = 5 : 6 (sum = 11). Thus, B's share = (6/11) × 1430 = 6 × 130 = ₹780.",
+      "as": "মুঠ লাভ ₹1930-ৰ পৰা A-ক সক্ৰিয় অংশীদাৰিত্বৰ বাবে ₹500 বাদ দিলে বাকী থাকে 1930 − 500 = ₹1430। মূলধনৰ অনুপাত A : B = 6500 : 7800 = 5 : 6 (মুঠ 11)। গতিকে B-ৰ লাভ = (6/11) × 1430 = 6 × 130 = ₹780।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002143",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ajay, Vijay, and Sanjay invested a total capital of ₹87,000 in a business. If Ajay got ₹150 more profit than Vijay and Vijay got ₹250 more profit than Sanjay, and the total profit was ₹2900, what is the capital invested by Ajay?",
+      "as": "অজয়, বিজয় আৰু সঞ্জয়ে এটা ব্যৱসায়ত মুঠ ₹87,000 মূলধন বিনিয়োগ কৰিলে। যদি অজয়ে বিজয়তকৈ ₹150 বেছি আৰু বিজয়ে সঞ্জয়তকৈ ₹250 বেছি লাভ পায় তথা মুঠ লাভ ₹2900 হয়, তেন্তে অজয়ে বিনিয়োগ কৰা মূলধন কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹35400",
+        "₹54300",
+        "₹34500",
+        "None of these"
+      ],
+      "as": [
+        "₹35400",
+        "₹54300",
+        "₹34500",
+        "ইয়াৰ কোনো এটা নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let Sanjay's profit be x. Then Vijay's profit is x + 250 and Ajay's profit is x + 400. Total profit = 3x + 650 = 2900, giving x = 750. Profit shares (Ajay : Vijay : Sanjay) = 1150 : 1000 : 750 = 23 : 20 : 15 (sum = 58). Since time is equal, capital ratio is the same, so Ajay's capital = (23/58) × 87000 = ₹34500.",
+      "as": "ধৰা হ'ল সঞ্জয়ৰ লাভ x, বিজয়ৰ x + 250 আৰু অজয়ৰ x + 400। মুঠ 3x + 650 = 2900 হোৱাত x = 750। লাভৰ অনুপাত অজয় : বিজয় : সঞ্জয় = 1150 : 1000 : 750 = 23 : 20 : 15 (মুঠ 58)। গতিকে অজয়ৰ মূলধন = (23/58) × 87000 = ₹34500।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002144",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three farmers Ram, Mohan, and Shyam together rent a pasture for ₹3990. Ram grazes his 18 buffaloes for 4 months, Mohan grazes his 16 buffaloes for 6 months, and Shyam grazes his 14 buffaloes for 7 months. How much rent will Ram have to pay?",
+      "as": "তিনিজন কৃষক ৰাম, মোহন আৰু শ্যামে মিলি এখন চৰণীয়া পথাৰ ₹3990-ত ভাড়াত লয়। ৰামে নিজৰ 18টা ম'হ 4 মাহ, মোহনে 16টা ম'হ 6 মাহ আৰু শ্যামে 14টা ম'হ 7 মাহ চৰায়। তেন্তে ৰামে কিমান ভাড়া দিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "720",
+        "1080",
+        "1440",
+        "1470"
+      ],
+      "as": [
+        "720",
+        "1080",
+        "1440",
+        "1470"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The rent is shared in the ratio of (buffaloes × months): Ram : Mohan : Shyam = (18 × 4) : (16 × 6) : (14 × 7) = 72 : 96 : 98 = 36 : 48 : 49. Sum of ratio parts = 36 + 48 + 49 = 133. Therefore, Ram's rent = (36/133) × 3990 = 36 × 30 = ₹1080.",
+      "as": "ভাড়াৰ অনুপাত হ'ব (ম'হৰ সংখ্যা × মাহ): ৰাম : মোহন : শ্যাম = (18 × 4) : (16 × 6) : (14 × 7) = 72 : 96 : 98 = 36 : 48 : 49। অনুপাতৰ যোগফল = 36 + 48 + 49 = 133। গতিকে ৰামৰ ভাড়া = (36/133) × 3990 = 36 × 30 = ₹1080।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002145",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three partners A, B, and C together invested ₹50,000 in a business. If A invested ₹4000 more than B and B invested ₹5000 more than C, what will be A's share in a profit of ₹35,000 at the end of the year?",
+      "as": "তিনিজন অংশীদাৰ A, B, C-এ মিলি এটা ব্যৱসায়ত ₹50,000 বিনিয়োগ কৰিলে। যদি A-এ B-তকৈ ₹4000 বেছি আৰু B-এ C-তকৈ ₹5000 বেছি লগায়, তেন্তে বছৰৰ শেষত ₹35,000 লাভত A-ৰ অংশ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8400",
+        "11900",
+        "13600",
+        "14700"
+      ],
+      "as": [
+        "8400",
+        "11900",
+        "13600",
+        "14700"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let C's capital be x. Then B's capital = x + 5000 and A's capital = x + 9000. Total capital = 3x + 14000 = 50000, giving 3x = 36000, or x = 12000. Thus, A : B : C = 21000 : 17000 : 12000 = 21 : 17 : 12 (sum = 50). A's share = (21/50) × 35000 = ₹14700.",
+      "as": "ধৰা হ'ল C-ৰ ধন x, B-ৰ x + 5000 আৰু A-ৰ x + 9000। মুঠ 3x + 14000 = 50000 হোৱাত x = 12000। অৰ্থাৎ A : B : C = 21000 : 17000 : 12000 = 21 : 17 : 12 (মুঠ 50)। গতিকে লাভত A-ৰ অংশ = (21/50) × 35000 = ₹14700।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002146",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B started a partnership by investing ₹16,000 and ₹12,000 respectively. After 3 months, A withdrew ₹5000 and B invested ₹5000 more. Three months later, C joined the business with a capital of ₹21,000. After one year, by how much does B's share exceed C's share in a profit of ₹26,400?",
+      "as": "A আৰু B-এ ক্ৰমে ₹16,000 আৰু ₹12,000 বিনিয়োগ কৰি অংশীদাৰিত্ব আৰম্ভ কৰিলে। 3 মাহ পিছত A-এ ₹5000 উলিয়াই ল'লে আৰু B-এ ₹5000 অধিক বিনিয়োগ কৰিলে। তাৰ তিনি মাহ পিছত C-এ ₹21,000 মূলধনেৰে যোগ দিলে। এবছৰ পিছত ₹26,400 লাভত B-ৰ অংশ C-তকৈ কিমান বেছি?"
+    },
+    "options": {
+      "en": [
+        "₹4800",
+        "₹3600",
+        "₹1200",
+        "₹2400"
+      ],
+      "as": [
+        "₹4800",
+        "₹3600",
+        "₹1200",
+        "₹2400"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Equivalent investments over 12 months: A = 16000×3 + 11000×9 = 147,000; B = 12000×3 + 17000×9 = 189,000; C = 21000×6 = 126,000. Ratio = 147 : 189 : 126 (sum = 462). Difference between B's and C's share = ((189 − 126) / 462) × 26400 = (63/462) × 26400 = ₹3600.",
+      "as": "12 মাহৰ সমতুল্য মূলধন: A = 16000×3 + 11000×9 = 147,000; B = 12000×3 + 17000×9 = 189,000; C = 21000×6 = 126,000। অনুপাত = 147 : 189 : 126 (মুঠ 462)। গতিকে B আৰু C-ৰ অংশৰ পাৰ্থক্য = ((189 − 126) / 462) × 26400 = ₹3600।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002147",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a partnership business, A invests 1/6 of the total capital for 1/6 of the time, B invests 1/3 of the total capital for 1/3 of the time, and C invests the remaining capital for the entire time. What will be C's share in a total profit of ₹69,000?",
+      "as": "অংশীদাৰিত্বৰ এটা ব্যৱসায়ত A-এ মুঠ মূলধনৰ 1/6 অংশ, 1/6 সময়ৰ বাবে; B-এ মুঠ মূলধনৰ 1/3 অংশ, 1/3 সময়ৰ বাবে আৰু C-এ বাকী মূলধন সম্পূৰ্ণ সময়ৰ বাবে বিনিয়োগ কৰে। ₹69,000-ৰ মুঠ লাভত C-ৰ অংশ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "23000",
+        "54000",
+        "46000",
+        "12000"
+      ],
+      "as": [
+        "23000",
+        "54000",
+        "46000",
+        "12000"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Remaining capital for C = 1 − 1/6 − 1/3 = 1/2, invested for full time (1 unit). Profit ratio A : B : C = (1/6 × 1/6) : (1/3 × 1/3) : (1/2 × 1) = 1/36 : 1/9 : 1/2 = 1 : 4 : 18 (sum = 23). Thus, C's share = (18/23) × 69000 = ₹54000.",
+      "as": "C-ৰ বাকী মূলধন = 1 − 1/6 − 1/3 = 1/2 (সম্পূৰ্ণ সময় অৰ্থাৎ 1 এককৰ বাবে)। লাভৰ অনুপাত A : B : C = (1/6 × 1/6) : (1/3 × 1/3) : (1/2 × 1) = 1/36 : 1/9 : 1/2 = 1 : 4 : 18 (মুঠ 23)। গতিকে C-ৰ অংশ = (18/23) × 69000 = ₹54000।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002148",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A, B, and C together start a business. Initially, only A invests the entire amount. After 6 months B invests double the amount, and after 8 months C invests triple the amount. If the annual profit is ₹270,000, find B's profit?",
+      "as": "A, B, C-এ মিলি এটা ব্যৱসায় আৰম্ভ কৰে। আৰম্ভণিতে কেৱল A-এ মুঠ ধন লগায়। 6 মাহ পিছত B-এ দুগুণ ধন লগায়, 8 মাহ পিছত C-এ তিনিগুণ ধন লগায়। যদি বাৰ্ষিক লাভ ₹270,000 হয়, তেন্তে B-ৰ লাভ নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "90000",
+        "18000",
+        "22000",
+        "30000"
+      ],
+      "as": [
+        "90000",
+        "18000",
+        "22000",
+        "30000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let A's initial capital be 1 unit for 12 months. After 6 months, B invests 2 units for 12 − 6 = 6 months. After 8 months, C invests 3 units for 12 − 8 = 4 months. Profit ratio A : B : C = (1×12) : (2×6) : (3×4) = 12 : 12 : 12 = 1 : 1 : 1. Thus, B's profit = (1/3) × 270000 = ₹90000.",
+      "as": "ধৰা হ'ল A-ৰ মূলধন 1 একক (12 মাহৰ বাবে), B-ৰ 2 একক (6 মাহৰ বাবে) আৰু C-ৰ 3 একক (4 মাহৰ বাবে)। লাভৰ অনুপাত A : B : C = (1×12) : (2×6) : (3×4) = 12 : 12 : 12 = 1 : 1 : 1। গতিকে B-ৰ লাভ = (1/3) × 270000 = ₹90000।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002149",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B are partners in a business. A invests 1/4 of the total capital for 15 months. B gets 2/3 of the total profit. For how long did B invest his money?",
+      "as": "A আৰু B এটা ব্যৱসায়ত অংশীদাৰ। A-এ মুঠ মূলধনৰ 1/4 অংশ 15 মাহৰ বাবে লগায়। B-এ মুঠ লাভৰ 2/3 অংশ পায়। B-এ কিমান সময়ৰ বাবে ধন লগালে?"
+    },
+    "options": {
+      "en": [
+        "6 months",
+        "9 months",
+        "10 months",
+        "12 months"
+      ],
+      "as": [
+        "6 মাহ",
+        "9 মাহ",
+        "10 মাহ",
+        "12 মাহ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since A invests 1/4 of the capital, B invests 3/4, so capital ratio A : B = 1 : 3. Since B gets 2/3 of the profit, A gets 1/3, so profit ratio A : B = 1 : 2. Let B's time be x months. Then (1 × 15) / (3 × x) = 1 / 2, giving 3x = 30, so x = 10 months.",
+      "as": "A-ৰ মূলধন 1/4 হোৱাত B-ৰ মূলধন 3/4 হ'ব, অৰ্থাৎ মূলধনৰ অনুপাত 1 : 3। B-এ 2/3 লাভ পালে A-এ 1/3 লাভ পাব, অৰ্থাৎ লাভৰ অনুপাত 1 : 2। ধৰা হ'ল B-ৰ সময় x মাহ। তেন্তে (1 × 15) / (3 × x) = 1 / 2, যাৰ পৰা 3x = 30, অৰ্থাৎ x = 10 মাহ।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002150",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Baldev started a business by investing ₹210,000. After some time, Krishna became his partner with ₹360,000. If at the end of the year the profits of both are equal, after how many months did Krishna join the business?",
+      "as": "বলদেৱে ₹210,000 বিনিয়োগ কৰি এটা ব্যৱসায় আৰম্ভ কৰিলে। কিছু সময় পিছত কৃষ্ণ ₹360,000 লৈ তেওঁৰ অংশীদাৰ হ'ল। যদি বছৰৰ শেষত দুয়োৰে লাভ সমান হয়, তেন্তে কৃষ্ণ কিমান মাহ পিছত ব্যৱসায়ত যোগ দিলে?"
+    },
+    "options": {
+      "en": [
+        "3 months",
+        "4 months",
+        "5 months",
+        "6 months"
+      ],
+      "as": [
+        "3 মাহ",
+        "4 মাহ",
+        "5 মাহ",
+        "6 মাহ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Suppose Krishna joined after x months, so his capital remained invested for (12 − x) months while Baldev's stayed for 12 months. Since their profits are equal, 210000 × 12 = 360000 × (12 − x). Simplifying gives 7 × 12 = 12 × (12 − x), so 12 − x = 7 and x = 5 months.",
+      "as": "ধৰা হ'ল কৃষ্ণ x মাহ পিছত যোগ দিলে, অৰ্থাৎ তেওঁৰ ধন (12 − x) মাহৰ বাবে লগোৱা আছিল। দুয়োৰে লাভ সমান হোৱাত 210000 × 12 = 360000 × (12 − x) হ'ব। সৰল কৰিলে 12 − x = 7, গতিকে x = 5 মাহ।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002151",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B together started a business by investing capital in the ratio 6 : 5. After 7 months, A withdraws his entire capital, whereas B withdraws half of his capital. If at the end the ratio of their profit shares is 4 : 5, for how long did B's money remain in the business?",
+      "as": "A আৰু B-এ মিলি 6 : 5 অনুপাতত মূলধন বিনিয়োগ কৰি ব্যৱসায় আৰম্ভ কৰিলে। 7 মাহ পিছত A-এ নিজৰ সম্পূৰ্ণ মূলধন উলিয়াই লয়, আনহাতে B-এ আধা মূলধন উলিয়াই লয়। যদি শেষত লাভৰ অংশৰ অনুপাত 4 : 5 হয়, তেন্তে B-ৰ ধন কিমান সময় ব্যৱসায়ত আছিল?"
+    },
+    "options": {
+      "en": [
+        "12 months",
+        "9 months",
+        "14 months",
+        "16 months"
+      ],
+      "as": [
+        "12 মাহ",
+        "9 মাহ",
+        "14 মাহ",
+        "16 মাহ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let A and B invest 6 and 5 units initially. A stays for 7 months (6 × 7 = 42). B stays for 7 months with 5 units and then x more months with 2.5 units (35 + 2.5x). Given profit ratio 4 : 5, we get 42 / (35 + 2.5x) = 4 / 5, so 210 = 140 + 10x, giving x = 7. Total time for B = 7 + 7 = 14 months.",
+      "as": "A-ৰ মূলধন 6 × 7 = 42। B-এ 7 মাহৰ বাবে 5 একক আৰু বাকী x মাহৰ বাবে 2.5 একক লগাইছে। লাভৰ অনুপাত 4 : 5 হোৱাত (6×7) / (5×7 + 2.5x) = 4 / 5, যাৰ পৰা 210 = 140 + 10x অৰ্থাৎ x = 7। গতিকে B-ৰ মুঠ সময় = 7 + 7 = 14 মাহ।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002152",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A, B, and C contracted to complete a work for ₹1650. A and B together did 7/11 of the total work, and C did the remaining work. What will be C's share in this money?",
+      "as": "A, B আৰু C-এ এটা কাম ₹1650-ত কৰাৰ ঠিকা ল'লে। A আৰু B-এ মিলি মুঠ কামৰ 7/11 অংশ কৰিলে আৰু বাকী কাম C-এ কৰিলে। এই ধনত C-ৰ অংশ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "₹720",
+        "₹640",
+        "₹600",
+        "₹840"
+      ],
+      "as": [
+        "₹720",
+        "₹640",
+        "₹600",
+        "₹840"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since A and B together completed 7/11 of the total work, the fraction of work completed by C is 1 − 7/11 = 4/11. Payment is distributed in proportion to the work done, so C's share = (4/11) × 1650 = 4 × 150 = ₹600.",
+      "as": "যিহেতু A আৰু B-এ মিলি মুঠ কামৰ 7/11 অংশ কৰিছে, সেয়েহে C-এ কৰা কামৰ পৰিমাণ = 1 − 7/11 = 4/11 অংশ। কামৰ অনুপাতত ধন ভাগ হোৱাত C-ৰ অংশ = (4/11) × 1650 = 4 × 150 = ₹600।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002153",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three partners divided the profit in their business in the ratio 4 : 3 : 7. If their partnership lasted for 15 months, 9 months, and 21 months respectively, what was the ratio of their investments?",
+      "as": "তিনিজন অংশীদাৰে তেওঁলোকৰ ব্যৱসায়ত লাভ 4 : 3 : 7 অনুপাতত ভাগ কৰিলে। যদি তেওঁলোকৰ অংশীদাৰিত্ব ক্ৰমে 15 মাহ, 9 মাহ আৰু 21 মাহ আছিল, তেন্তে তেওঁলোকৰ বিনিয়োগৰ অনুপাত কি আছিল?"
+    },
+    "options": {
+      "en": [
+        "4:5:5",
+        "5:4:6",
+        "7:2:4",
+        "4:3:4"
+      ],
+      "as": [
+        "4:5:5",
+        "5:4:6",
+        "7:2:4",
+        "4:3:4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Capital is proportional to Profit divided by Time. Thus, the ratio of their investments is (4/15) : (3/9) : (7/21) = (4/15) : (1/3) : (1/3). Multiplying all terms by 15 gives 4 : 5 : 5.",
+      "as": "মূলধনৰ অনুপাত হ'ল লাভৰ অনুপাতক সময়ৰ অনুপাতেৰে হৰণ কৰাৰ ফল। গতিকে বিনিয়োগৰ অনুপাত = (4/15) : (3/9) : (7/21) = (4/15) : (1/3) : (1/3)। প্ৰতিটো পদক 15-এৰে পূৰণ কৰিলে অনুপাত 4 : 5 : 5 পোৱা যায়।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002154",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Sachin, Anil, and Ankur invested ₹26,400, ₹27,600, and ₹28,800 respectively in a business. Find Ankur's share in the total profit of ₹69,000 at the end of the year?",
+      "as": "শচীন, অনিল আৰু অংকুৰে এটা ব্যৱসায়ত ক্ৰমে ₹26,400, ₹27,600, ₹28,800 বিনিয়োগ কৰিলে। বছৰৰ শেষত ₹69,000-ৰ মুঠ লাভত অংকুৰৰ অংশ নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "22000",
+        "23000",
+        "24000",
+        "25000"
+      ],
+      "as": [
+        "22000",
+        "23000",
+        "24000",
+        "25000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since all three invested for one year, the profit ratio equals their capital ratio: 26400 : 27600 : 28800. Dividing by 400 gives 66 : 69 : 72 (or 22 : 23 : 24), whose sum is 207 (or 69). Ankur's share = (72/207) × 69000 = ₹24000.",
+      "as": "যিহেতু শচীন, অনিল আৰু অংকুৰ তিনিওজনে সমান সময় অৰ্থাৎ এবছৰৰ বাবে ধন লগাইছে, সেয়েহে লাভৰ অনুপাত মূলধনৰ অনুপাতৰ সমান হ'ব: 26400 : 27600 : 28800 = 66 : 69 : 72 (মুঠ 207 ভাগ)। গতিকে অংকুৰৰ অংশ = (72/207) × 69000 = ₹24000।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002155",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Hari, Ram, and Shyam start a business in which each invests ₹10,000. After 5 months, Hari withdraws ₹5000, Ram withdraws ₹4000, while Shyam invests ₹6000 more. What is Ram's share in the total profit of ₹33,900 at the end of the year?",
+      "as": "হৰি, ৰাম আৰু শ্যামে এটা ব্যৱসায় আৰম্ভ কৰে য'ত প্ৰত্যেকে ₹10,000 বিনিয়োগ কৰে। 5 মাহ পিছত হৰিয়ে ₹5000 উলিয়াই লয়, ৰামে ₹4000 উলিয়াই লয়, কিন্তু শ্যামে ₹6000 আৰু অধিক লগায়। বছৰৰ শেষত ₹33,900-ৰ মুঠ লাভত ৰামৰ অংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "7200",
+        "8200",
+        "9200",
+        "9800"
+      ],
+      "as": [
+        "7200",
+        "8200",
+        "9200",
+        "9800"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Equivalent monthly investments for 12 months: Hari = 10000×12 − 5000×7 = 85,000; Ram = 10000×12 − 4000×7 = 92,000; Shyam = 10000×12 + 6000×7 = 162,000. Ratio = 85 : 92 : 162 (sum = 339). Ram's share = (92/339) × 33900 = ₹9200.",
+      "as": "12 মাহৰ সমতুল্য বিনিয়োগ: হৰি = 10000×12 − 5000×7 = 85,000; ৰাম = 10000×12 − 4000×7 = 92,000; শ্যাম = 10000×12 + 6000×7 = 162,000। অনুপাত = 85 : 92 : 162 (মুঠ 339)। ৰামৰ অংশ = (92/339) × 33900 = ₹9200।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002156",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ram started a business by investing ₹5500. After some time, Hari also joined the business by investing ₹6600. If at the end of the year the total profit was divided in the ratio 2 : 1, after how long did he join the business?",
+      "as": "ৰামে ₹5500 বিনিয়োগ কৰি এটা ব্যৱসায় আৰম্ভ কৰিলে। কিছু সময় পিছত হৰিও ₹6600 লগাই ব্যৱসায়ত যোগ দিলে। যদি বছৰৰ শেষত মুঠ লাভ 2 : 1 অনুপাতত ভাগ কৰা হয়, তেন্তে তেওঁ কিমান সময় পিছত ব্যৱসায়ত অংশীদাৰ হ'ল?"
+    },
+    "options": {
+      "en": [
+        "5 months",
+        "6 months",
+        "7 months",
+        "8 months"
+      ],
+      "as": [
+        "5 মাহ",
+        "6 মাহ",
+        "7 মাহ",
+        "8 মাহ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let Hari's money remain in the business for x months. Ram invested ₹5500 for 12 months. Given the profit ratio is 2 : 1, (5500 × 12) / (6600 × x) = 2 / 1, which simplifies to 66000 / 6600x = 2, giving x = 5 months. Therefore, Hari joined after 12 − 5 = 7 months.",
+      "as": "ধৰা হ'ল হৰিৰ ধন x মাহৰ বাবে ব্যৱসায়ত আছিল। ৰামে ₹5500 মূলধন 12 মাহৰ বাবে লগাইছে। লাভৰ অনুপাত 2 : 1 হোৱাত (5500 × 12) / (6600 × x) = 2 / 1, যাৰ পৰা x = 5 মাহ। গতিকে হৰি 12 − 5 = 7 মাহ পিছত যোগ দিছিল।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002157",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a business, Mohan invested ₹5000 for 4 months, Sohan invested ₹4000 for 8 months, and Ram invested ₹6000 for 6 months. What will be the ratio of the profits of these three?",
+      "as": "এটা ব্যৱসায়ত মোহনে ₹5000 মূলধন 4 মাহৰ বাবে, সোহনে ₹4000 মূলধন 8 মাহৰ বাবে আৰু ৰামে ₹6000 মূলধন 6 মাহৰ বাবে লগালে। এই তিনিজনৰ লাভৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2:3:4",
+        "3:5:6",
+        "5:6:7",
+        "5:8:9"
+      ],
+      "as": [
+        "2:3:4",
+        "3:5:6",
+        "5:6:7",
+        "5:8:9"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The profit ratio equals the ratio of (investment × duration) for each partner. Mohan : Sohan : Ram = (5000 × 4) : (4000 × 8) : (6000 × 6) = 20000 : 32000 : 36000. Dividing each term by 4000 gives 5 : 8 : 9.",
+      "as": "লাভৰ অনুপাত প্ৰতিজন অংশীদাৰৰ (বিনিয়োগ × সময়)-ৰ অনুপাতৰ সমান। মোহন : সোহন : ৰাম = (5000 × 4) : (4000 × 8) : (6000 × 6) = 20000 : 32000 : 36000। প্ৰতিটো পদক 4000-এৰে হৰণ কৰিলে অনুপাত 5 : 8 : 9 পোৱা যায়।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002158",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 4 × (A's capital) = 6 × (B's capital) = 10 × (C's capital), then what is C's share in a total profit of ₹4650?",
+      "as": "যদি 4 × (A-ৰ মূলধন) = 6 × (B-ৰ মূলধন) = 10 × (C-ৰ মূলধন) হয়, তেন্তে ₹4650-ৰ মুঠ লাভত C-ৰ অংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹470",
+        "₹900",
+        "₹1500",
+        "₹1750"
+      ],
+      "as": [
+        "₹470",
+        "₹900",
+        "₹1500",
+        "₹1750"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Given 4A = 6B = 10C, the ratio A : B : C equals 1/4 : 1/6 : 1/10. Multiplying by the LCM 60 gives A : B : C = 15 : 10 : 6, whose sum is 15 + 10 + 6 = 31. Therefore, C's share in the profit = (6/31) × 4650 = 6 × 150 = ₹900.",
+      "as": "দিয়া আছে 4A = 6B = 10C। গতিকে মূলধনৰ অনুপাত A : B : C = 1/4 : 1/6 : 1/10 হ'ব। 4, 6 আৰু 10-ৰ ল.সা.গু. 60-এৰে পূৰণ কৰিলে অনুপাত 15 : 10 : 6 (মুঠ 31) পোৱা যায়। গতিকে C-ৰ অংশ = (6/31) × 4650 = ₹900।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002159",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Aman started a business by investing ₹40,000. 6 months later, Kishan invested ₹60,000 and 3 months after that, Babu joined as a partner by investing ₹50,000. What will be the ratio of their profits after 2 years?",
+      "as": "আমনে ₹40,000 বিনিয়োগ কৰি এটা ব্যৱসায় আৰম্ভ কৰিলে। 6 মাহ পিছত কিষাণে ₹60,000 লগাই আৰু তাৰ 3 মাহ পিছত বাবুৱে ₹50,000 লগাই অংশীদাৰ হ'ল। 2 বছৰ পিছত তেওঁলোকৰ লাভৰ অনুপাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5:8:9",
+        "25:32:36",
+        "36:32:25",
+        "32:36:25"
+      ],
+      "as": [
+        "5:8:9",
+        "25:32:36",
+        "36:32:25",
+        "32:36:25"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Over 2 years (24 months): Aman invests ₹40,000 for 24 months; Kishan invests ₹60,000 for 24 − 6 = 18 months; Babu invests ₹50,000 for 24 − 6 − 3 = 15 months. Profit ratio = (40000×24) : (60000×18) : (50000×15) = 960 : 1080 : 750 = 32 : 36 : 25. (Note: the book's answer key prints (b) by mistake while its own solution clearly arrives at 32 : 36 : 25, which is option d.)",
+      "as": "2 বছৰ অৰ্থাৎ 24 মাহত: আমনে ₹40,000 (24 মাহ), কিষাণে ₹60,000 (18 মাহ) আৰু বাবুৱে ₹50,000 (15 মাহ) বিনিয়োগ কৰে। লাভৰ অনুপাত = (40000×24) : (60000×18) : (50000×15) = 960 : 1080 : 750 = 32 : 36 : 25 (বিকল্প d; কিতাপৰ উত্তৰমালাত ভুলতে b ছপা হৈছে যদিও সমাধানত 32:36:25 আছে)।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002160",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Sunaina invests 30% of her monthly income in a Gold Scheme and spends 15% on house rent. She spends the remaining monthly income on grocery items and bill payments in the ratio 5 : 6 respectively. If her total annual expenditure on grocery items is ₹96,000, how much money does she invest in the Gold Scheme every month?",
+      "as": "সুনয়নাই প্ৰতি মাহে নিজৰ মাহেকীয়া আয়ৰ 30% স্বৰ্ণ যোজনাত বিনিয়োগ কৰে আৰু 15% ঘৰ ভাড়াত খৰচ কৰে। বাকী মাহেকীয়া আয়ৰ পৰা গেলামালৰ সামগ্ৰী আৰু বিল পৰিশোধত ক্ৰমে 5 : 6 অনুপাতত খৰচ কৰে। যদি এবছৰত গেলামালৰ মুঠ ব্যয় ₹96,000 হয়, তেন্তে স্বৰ্ণ যোজনাত প্ৰতি মাহে কিমান বিনিয়োগ কৰে?"
+    },
+    "options": {
+      "en": [
+        "₹8400",
+        "₹7200",
+        "₹10800",
+        "₹9600"
+      ],
+      "as": [
+        "₹8400",
+        "₹7200",
+        "₹10800",
+        "₹9600"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Monthly grocery expense = 96000 / 12 = ₹8000. Since grocery : bill = 5 : 6, bill payment = (6/5) × 8000 = ₹9600, so combined grocery + bill = ₹17,600. Remaining income after 30% gold + 15% rent is 55%, so 55% of income = 17600, giving monthly income = ₹32,000. Gold investment = 30% of 32000 = ₹9600.",
+      "as": "মাহেকীয়া গেলামাল খৰচ = 96000 / 12 = ₹8000। গেলামাল : বিল = 5 : 6 হোৱাত বিল খৰচ = (6/5) × 8000 = ₹9600, অৰ্থাৎ মুঠ = ₹17,600। 30% + 15% = 45% বাদ দি বাকী 55% আয় = ₹17,600 হোৱাত মাহেকীয়া আয় = ₹32,000। গতিকে স্বৰ্ণ যোজনাত বিনিয়োগ = 32000-ৰ 30% = ₹9600।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002161",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B started a business. B's investment was 2.5 times A's investment. The corresponding ratio of investment durations of A and B was 3 : 1. If the total investment of A and B together was ₹28,000 and the total annual profit earned was ₹2500 less than A's investment, what was the difference between A's and B's profit shares in the annual profit?",
+      "as": "A আৰু B-এ এটা ব্যৱসায় আৰম্ভ কৰিলে। B-ৰ বিনিয়োগ A-ৰ বিনিয়োগৰ 2.5 গুণ আছিল। A আৰু B-ৰ বিনিয়োগৰ সময়সীমাৰ অনুপাত 3 : 1। যদি A আৰু B-ৰ মুঠ বিনিয়োগ ₹28,000 আৰু মুঠ বাৰ্ষিক লাভ A-ৰ বিনিয়োগতকৈ ₹2500 কম আছিল, তেন্তে বাৰ্ষিক লাভত A আৰু B-ৰ অংশৰ পাৰ্থক্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹200",
+        "₹800",
+        "₹500",
+        "₹400"
+      ],
+      "as": [
+        "₹200",
+        "₹800",
+        "₹500",
+        "₹400"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let A's investment be x, so B's is 2.5x. Thus, 3.5x = 28000, giving A = ₹8000 and B = ₹20,000. With time ratio 3 : 1, profit ratio A : B = (8000 × 3) : (20000 × 1) = 6 : 5 (sum = 11). Annual profit = 8000 − 2500 = ₹5500. Difference = ((6 − 5) / 11) × 5500 = ₹500.",
+      "as": "ধৰা হ'ল A-ৰ বিনিয়োগ x, তেন্তে B = 2.5x। মুঠ 3.5x = 28000 হোৱাত A = ₹8000 আৰু B = ₹20,000। সময়ৰ অনুপাত 3 : 1 হোৱাত লাভৰ অনুপাত A : B = (8000×3) : (20000×1) = 6 : 5 (মুঠ 11)। বাৰ্ষিক লাভ = 8000 − 2500 = ₹5500। পাৰ্থক্য = (1/11) × 5500 = ₹500।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002162",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A starts a business with a sum of ₹4000. After 3 months from the start, B joins the business with ₹500 more than A's investment. After 9 months from the start, B leaves and C joins the business with ₹1500 more than B's amount. If B's share in the total annual profit is ₹18,000, what is the total annual profit earned?",
+      "as": "A-এ ₹4000 ধনেৰে এটা ব্যৱসায় আৰম্ভ কৰে। 3 মাহ পিছত B-এ A-তকৈ ₹500 বেছি ধনেৰে ব্যৱসায়ত যোগ দিয়ে। 9 মাহ পিছত B আঁতৰি যায় আৰু C-এ B-ৰ ধনতকৈ ₹1500 বেছি ধনেৰে যোগ দিয়ে। যদি মুঠ বাৰ্ষিক লাভত B-ৰ অংশ ₹18,000 হয়, তেন্তে মুঠ বাৰ্ষিক লাভ কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹64,000",
+        "₹72,000",
+        "₹62,000",
+        "₹54,000"
+      ],
+      "as": [
+        "₹64,000",
+        "₹72,000",
+        "₹62,000",
+        "₹54,000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A invests ₹4000 for 12 months. B invests ₹4500 for 9 − 3 = 6 months. C invests ₹4500 + ₹1500 = ₹6000 for 12 − 9 = 3 months. Profit ratio A : B : C = (4000×12) : (4500×6) : (6000×3) = 48 : 27 : 18 = 16 : 9 : 6 (sum = 31). Since 9 parts = ₹18,000, 1 part = ₹2000, so total profit = 31 × 2000 = ₹62,000.",
+      "as": "A-এ ₹4000 (12 মাহ), B-এ ₹4500 (6 মাহ) আৰু C-এ ₹6000 (3 মাহ) লগাইছে। লাভৰ অনুপাত A : B : C = (4000×12) : (4500×6) : (6000×3) = 48 : 27 : 18 = 16 : 9 : 6 (মুঠ 31)। B-ৰ 9 ভাগ = ₹18,000 হোৱাত 1 ভাগ = ₹2000, গতিকে মুঠ লাভ = 31 × 2000 = ₹62,000।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002163",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B started a partnership business with different investments. At the start of each of the second, third, and fourth quarters, A and B made additional investments of ₹300 and ₹200 respectively, such that in the fourth quarter their invested amounts became equal. If the annual profit was divided in the ratio 5 : 6, with how much amount did A start the business?",
+      "as": "A আৰু B-এ ভিন্ন বিনিয়োগেৰে এটা অংশীদাৰিত্বৰ ব্যৱসায় আৰম্ভ কৰিলে। দ্বিতীয়, তৃতীয় আৰু চতুৰ্থ ত্ৰৈমাসিকৰ আৰম্ভণিতে A আৰু B-এ ক্ৰমে ₹300 আৰু ₹200 অতিৰিক্ত বিনিয়োগ কৰে যাৰ ফলত চতুৰ্থ ত্ৰৈমাসিকত দুয়োৰে ধন সমান হয়। যদি বাৰ্ষিক লাভ 5 : 6 অনুপাতত ভাগ কৰা হয়, তেন্তে A-এ কিমান ধনেৰে ব্যৱসায় আৰম্ভ কৰিছিল?"
+    },
+    "options": {
+      "en": [
+        "₹600",
+        "₹400",
+        "₹300",
+        "₹800"
+      ],
+      "as": [
+        "₹600",
+        "₹400",
+        "₹300",
+        "₹800"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let initial investments be x and y. In the 4th quarter, x + 900 = y + 600, so y = x + 300. Over 12 months, A's equivalent investment = 12x + 300×9 + 300×6 + 300×3 = 12x + 5400, and B's = 12(x+300) + 200×9 + 200×6 + 200×3 = 12x + 7200. Ratio (x + 450) / (x + 600) = 5 / 6 gives 6x + 2700 = 5x + 3000, so x = ₹300.",
+      "as": "ধৰা হ'ল প্ৰাৰম্ভিক বিনিয়োগ x আৰু y। চতুৰ্থ ত্ৰৈমাসিকত x + 900 = y + 600, অৰ্থাৎ y = x + 300। 12 মাহৰ সমতুল্য মূলধন A = 12x + 5400 আৰু B = 12x + 7200। অনুপাত (x + 450) / (x + 600) = 5 / 6 হোৱাত 6x + 2700 = 5x + 3000, গতিকে x = ₹300।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002164",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A (with an investment of ₹899) and B started a business. 8 months after starting the business, B left the business and C joined with an investment double that of B. If A's share in the total annual profit of ₹14,005 is ₹5039.5, what was C's approximate investment (in ₹)?",
+      "as": "A (₹899-ৰ বিনিয়োগেৰে) আৰু B-এ এটা ব্যৱসায় আৰম্ভ কৰিলে। ব্যৱসায় আৰম্ভ হোৱাৰ 8 মাহ পিছত B আঁতৰি যায় আৰু B-ৰ বিনিয়োগতকৈ দুগুণ বিনিয়োগেৰে C চামিল হয়। যদি ₹14,005-ৰ মুঠ বাৰ্ষিক লাভত A-ৰ অংশ ₹5039.5 হয়, তেন্তে C-ৰ আনুমানিক বিনিয়োগ (₹-ত) কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "₹3000",
+        "₹1600",
+        "₹1200",
+        "₹2400"
+      ],
+      "as": [
+        "₹3000",
+        "₹1600",
+        "₹1200",
+        "₹2400"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let B's investment be x (for 8 months), so C's is 2x (for 4 months). Ratio A : B : C = (899 × 12) : 8x : 8x = 1348.5 : x : x (sum = 2x + 1348.5). Using A's share: 1348.5 / (2x + 1348.5) = 5039.5 / 14005, giving 2x + 1348.5 ≈ 3746.2 (or 3750 in the book), so C's investment 2x ≈ ₹2400.",
+      "as": "ধৰা হ'ল B-ৰ বিনিয়োগ x (8 মাহৰ বাবে), তেন্তে C-ৰ 2x (4 মাহৰ বাবে)। অনুপাত A : B : C = (899×12) : 8x : 8x ≈ 1350 : x : x। A-ৰ অংশ 1350 / (2x + 1350) × 14000 ≈ 5040 হোৱাত 2x + 1350 ≈ 3750, গতিকে C-ৰ বিনিয়োগ 2x ≈ ₹2400।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002165",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A, B, and C started a partnership business with investments of ₹8000, ₹12,800, and ₹16,000 respectively. After 6 months from the start, B and C withdrew half of their respective investments. If the difference between the annual profit shares of B and C is ₹900, what is the total annual profit earned by them?",
+      "as": "A, B আৰু C-এ ক্ৰমে ₹8000, ₹12,800 আৰু ₹16,000 বিনিয়োগেৰে এটা অংশীদাৰিত্ব ব্যৱসায় আৰম্ভ কৰিলে। 6 মাহ পিছত B আৰু C-এ নিজৰ মূলধনৰ আধা উলিয়াই ল'লে। যদি B আৰু C-ৰ বাৰ্ষিক লাভৰ অংশৰ পাৰ্থক্য ₹900 হয়, তেন্তে তেওঁলোকে অৰ্জন কৰা মুঠ বাৰ্ষিক লাভ কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹12,900",
+        "₹14,800",
+        "₹11,100",
+        "₹18,500"
+      ],
+      "as": [
+        "₹12,900",
+        "₹14,800",
+        "₹11,100",
+        "₹18,500"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Equivalent monthly investments: A = 8000×12 = 96,000; B = 12800×6 + 6400×6 = 115,200; C = 16000×6 + 8000×6 = 144,000. Ratio A : B : C = 960 : 1152 : 1440 = 10 : 12 : 15 (sum = 37). Difference between C and B = 15 − 12 = 3 parts = ₹900, so 1 part = ₹300 and total profit = 37 × 300 = ₹11,100.",
+      "as": "সমতুল্য মাহেকীয়া মূলধন: A = 8000×12 = 96,000; B = 12800×6 + 6400×6 = 115,200; C = 16000×6 + 8000×6 = 144,000। অনুপাত = 10 : 12 : 15 (মুঠ 37)। C আৰু B-ৰ পাৰ্থক্য = 3 ভাগ = ₹900, অৰ্থাৎ 1 ভাগ = ₹300। গতিকে মুঠ লাভ = 37 × 300 = ₹11,100।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002166",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three partners P, Q, and R run a partnership business by investing ₹30,000, ₹40,000, and ₹50,000 respectively. P stays for the whole year, Q leaves after two months and rejoins after another 4 months with only 3/4 of his initial capital. R leaves after three months and rejoins after another 5 months with only 4/5 of his initial capital. If there is a total profit of ₹27,900 at the end of the year, how much more did R get than Q?",
+      "as": "তিনিজন অংশীদাৰ P, Q আৰু R-এ ক্ৰমে ₹30,000, ₹40,000 আৰু ₹50,000 বিনিয়োগ কৰি এটা অংশীদাৰিত্ব ব্যৱসায় চলায়। P গোটেই বছৰ থাকে, Q দুমাহ পিছত আঁতৰি গৈ 4 মাহ পিছত প্ৰাৰম্ভিক মূলধনৰ 3/4 অংশৰে পুনৰ যোগ দিয়ে। R তিনিমাহ পিছত গৈ 5 মাহ পিছত 4/5 অংশৰে পুনৰ যোগ দিয়ে। বছৰৰ শেষত ₹27,900 লাভ হ'লে R-এ Q-তকৈ কিমান বেছি পালে?"
+    },
+    "options": {
+      "en": [
+        "₹2,000",
+        "₹1,250",
+        "₹1,500",
+        "₹1,000"
+      ],
+      "as": [
+        "₹2,000",
+        "₹1,250",
+        "₹1,500",
+        "₹1,000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "P invests ₹30,000 for 12 months (= 360,000). Q invests ₹40,000 for 2 months, leaves for 4 months, then invests ₹30,000 for 6 months (= 260,000). R invests ₹50,000 for 3 months, leaves for 5 months, then invests ₹40,000 for 4 months (= 310,000). Ratio = 36 : 26 : 31 (sum = 93). R − Q = ((31 − 26) / 93) × 27900 = ₹1,500.",
+      "as": "সমতুল্য মূলধন: P = 30000×12 = 360,000; Q = 40000×2 + 30000×6 = 260,000; R = 50000×3 + 40000×4 = 310,000। অনুপাত = 36 : 26 : 31 (মুঠ 93)। গতিকে R আৰু Q-ৰ পাৰ্থক্য = ((31 − 26) / 93) × 27900 = ₹1,500।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002167",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A started a business with a capital of ₹40,000. After 2 months, B joined him with a capital of ₹60,000. Some time after that, C joined with a capital of ₹1,20,000. At the end of the year, out of a total profit of ₹3,75,000, C received ₹1,50,000 as his share. How many months after B joined did C join the business?",
+      "as": "A-এ ₹40,000 মূলধনেৰে এটা ব্যৱসায় আৰম্ভ কৰিলে। 2 মাহ পিছত B ₹60,000 লৈ যোগ দিলে। তাৰ কিছু সময় পিছত C ₹1,20,000 লৈ চামিল হ'ল। বছৰৰ শেষত মুঠ ₹3,75,000 লাভৰ পৰা C-এ ₹1,50,000 পালে। B চামিল হোৱাৰ কিমান মাহ পিছত C ব্যৱসায়ত চামিল হ'ল?"
+    },
+    "options": {
+      "en": [
+        "4 months",
+        "6 months",
+        "3 months",
+        "5 months"
+      ],
+      "as": [
+        "4 মাহ",
+        "6 মাহ",
+        "3 মাহ",
+        "5 মাহ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A invests ₹40,000 for 12 months (= 480,000) and B invests ₹60,000 for 10 months (= 600,000). Let C stay for x months (= 120,000x). Ratio A : B : C = 4 : 5 : x. C's share = (x / (9 + x)) × 375000 = 150000, giving 375x = 1350 + 150x, so x = 6 months. Since B stayed 10 months and C stayed 6 months, C joined 10 − 6 = 4 months after B.",
+      "as": "A-ৰ মূলধন 40000×12, B-ৰ 60000×10 আৰু ধৰা হ'ল C-ৰ 120000×x। অনুপাত = 4 : 5 : x। C-ৰ অংশ (x / (9 + x)) × 375000 = 150000 হোৱাত 225x = 1350, অৰ্থাৎ x = 6 মাহ। B-এ 10 মাহ আৰু C-এ 6 মাহ থকাৰ বাবে C, B-তকৈ 10 − 6 = 4 মাহ পিছত যোগ দিছে।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002168",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B started a business with their initial investments in the ratio 3 : 2. After x months from the start, B left and C joined. The corresponding ratio of initial investments of B and C is 1 : 2. Out of the total annual profit of ₹5700, B's profit share is ₹600. For how many months did C invest?",
+      "as": "A আৰু B-এ 3 : 2 অনুপাতত প্ৰাৰম্ভিক বিনিয়োগেৰে এটা ব্যৱসায় আৰম্ভ কৰিলে। আৰম্ভণিৰ x মাহ পিছত B আঁতৰি গ'ল আৰু C চামিল হ'ল। B আৰু C-ৰ প্ৰাৰম্ভিক বিনিয়োগৰ অনুপাত 1 : 2। মুঠ ₹5700 বাৰ্ষিক লাভত B-ৰ অংশ ₹600 হ'লে C-এ কিমান মাহৰ বাবে বিনিয়োগ কৰিছিল?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "8",
+        "3",
+        "None of these"
+      ],
+      "as": [
+        "4",
+        "8",
+        "3",
+        "ইয়াৰ কোনো এটা নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since A : B = 3 : 2 and B : C = 1 : 2 = 2 : 4, the initial capitals are 3y, 2y and 4y. Over 12 months A = 36y, B = 2yx and C = 4y(12 − x), so the ratio is 18 : x : (24 − 2x) and the sum of parts is 42 − x. B's share gives x / (42 − x) × 5700 = 600, hence 19x = 84 − 2x and x = 4. C therefore invested for 12 − 4 = 8 months, and option (b) 8 is correct.",
+      "as": "A : B = 3 : 2 আৰু B : C = 1 : 2 = 2 : 4, গতিকে আৰম্ভণিৰ মূলধন 3y, 2y আৰু 4y। 12 মাহত A = 36y, B = 2yx আৰু C = 4y(12 − x), গতিকে অনুপাত 18 : x : (24 − 2x) আৰু মুঠ অংশ 42 − x। B-ৰ অংশৰ পৰা x / (42 − x) × 5700 = 600, অৰ্থাৎ 19x = 84 − 2x আৰু x = 4। সেয়ে C-য়ে 12 − 4 = 8 মাহ বিনিয়োগ কৰিছিল, গতিকে সঠিক উত্তৰ (b) 8।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002169",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A, B, and C invested different amounts in a business for 4 months, 6 months, and 12 months respectively. B's investment was double A's investment, and C's investment was 2.5 times A's investment. If at the end of the year they earned a total profit of ₹5819, what is B's profit share?",
+      "as": "A, B আৰু C-এ এটা ব্যৱসায়ত ভিন্ন ৰাশি ক্ৰমে 4 মাহ, 6 মাহ আৰু 12 মাহৰ বাবে বিনিয়োগ কৰিলে। B-ৰ বিনিয়োগ A-ৰ দুগুণ আৰু C-ৰ বিনিয়োগ A-ৰ 2.5 গুণ আছিল। যদি বছৰৰ শেষত তেওঁলোকে মুঠ ₹5819 লাভ অৰ্জন কৰে, তেন্তে B-ৰ লাভৰ অংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹1,404",
+        "₹1,428",
+        "₹1,518",
+        "₹1,536"
+      ],
+      "as": [
+        "₹1,404",
+        "₹1,428",
+        "₹1,518",
+        "₹1,536"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let A's investment be x, so B's is 2x and C's is 2.5x. Multiplying by their respective durations (4, 6, and 12 months), the profit ratio A : B : C = 4x : 12x : 30x = 2 : 6 : 15 (sum = 23). Therefore, B's profit share = (6/23) × 5819 = 6 × 253 = ₹1,518.",
+      "as": "ধৰা হ'ল A-ৰ বিনিয়োগ x, B-ৰ 2x আৰু C-ৰ 2.5x। সময়ৰ সৈতে পূৰণ কৰিলে লাভৰ অনুপাত A : B : C = 4x : 12x : 30x = 2 : 6 : 15 (মুঠ 23)। গতিকে B-ৰ লাভৰ অংশ = (6/23) × 5819 = 6 × 253 = ₹1,518।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002170",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A started a business by investing ₹12,000. 7 months after the start, B also became a partner with A with a certain investment. After one year, the total profit was divided equally between them. Find B's investment?",
+      "as": "A-এ ₹12,000 বিনিয়োগেৰে এটা ব্যৱসায় আৰম্ভ কৰিলে। আৰম্ভণিৰ 7 মাহ পিছত B-ও এক নিৰ্দিষ্ট বিনিয়োগেৰে A-ৰ অংশীদাৰ হ'ল। এবছৰ পিছত মুঠ লাভ দুয়োৰে মাজত সমানে ভাগ কৰা হ'ল। B-ৰ বিনিয়োগ নিৰ্ণয় কৰক?"
+    },
+    "options": {
+      "en": [
+        "₹20880",
+        "₹24400",
+        "₹12800",
+        "₹28800"
+      ],
+      "as": [
+        "₹20880",
+        "₹24400",
+        "₹12800",
+        "₹28800"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "A invested ₹12,000 for 12 months. B joined after 7 months, so B's investment x remained for 12 − 7 = 5 months. Since the total profit after one year is divided equally, 12000 × 12 = 5x, which gives 5x = 144000, so B's investment x = ₹28,800.",
+      "as": "A-এ ₹12,000 মূলধন 12 মাহৰ বাবে লগাইছে। B-এ 7 মাহ পিছত যোগ দিয়াত তেওঁৰ মূলধন x কেৱল 12 − 7 = 5 মাহৰ বাবে আছিল। দুয়োৰে লাভ সমান হোৱাত 12000 × 12 = 5x, গতিকে B-ৰ বিনিয়োগ x = 144000 / 5 = ₹28,800।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002171",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A, B, and C invested in a business in the ratio 6 : 8 : 9 respectively. The ratio of their investment durations was 4 : 3 : 4. If at the end of the year B's profit share is ₹16,750, what is C's profit share?",
+      "as": "A, B আৰু C-এ এটা ব্যৱসায়ত ক্ৰমে 6 : 8 : 9 অনুপাতত বিনিয়োগ কৰিলে। তেওঁলোকৰ বিনিয়োগৰ সময়সীমাৰ অনুপাত 4 : 3 : 4 আছিল। যদি বছৰৰ শেষত B-ৰ লাভৰ অংশ ₹16,750 হয়, তেন্তে C-ৰ লাভৰ অংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "₹20225",
+        "₹22125",
+        "₹25225",
+        "₹25125"
+      ],
+      "as": [
+        "₹20225",
+        "₹22125",
+        "₹25225",
+        "₹25125"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Multiplying the capital ratio (6 : 8 : 9) by the time ratio (4 : 3 : 4) gives the profit ratio A : B : C = (6×4) : (8×3) : (9×4) = 24 : 24 : 36 = 2 : 2 : 3. Since B's 2 parts equal ₹16,750, C's 3 parts = (3/2) × 16750 = ₹25,125.",
+      "as": "মূলধন আৰু সময়ৰ অনুপাত পূৰণ কৰিলে লাভৰ অনুপাত A : B : C = (6×4) : (8×3) : (9×4) = 24 : 24 : 36 = 2 : 2 : 3 পোৱা যায়। B-ৰ 2 ভাগ = ₹16,750 হোৱাত C-ৰ 3 ভাগ = (3/2) × 16750 = ₹25,125।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002172",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B start a partnership business by investing ₹3000 and ₹P respectively. After 6 months from the start, B leaves and C becomes A's partner with a certain investment. At the end of one year, their profit shares in the annual profit were in the ratio 5 : 4 : 3. How much money did C invest?",
+      "as": "A আৰু B-এ ক্ৰমে ₹3000 আৰু ₹P বিনিয়োগ কৰি এটা অংশীদাৰিত্ব ব্যৱসায় আৰম্ভ কৰে। 6 মাহ পিছত B আঁতৰি যায় আৰু C এক নিৰ্দিষ্ট বিনিয়োগেৰে A-ৰ অংশীদাৰ হয়। এবছৰৰ শেষত বাৰ্ষিক লাভত তেওঁলোকৰ অংশৰ অনুপাত 5 : 4 : 3 আছিল। C-এ কিমান ধন বিনিয়োগ কৰিছিল?"
+    },
+    "options": {
+      "en": [
+        "₹3600",
+        "₹4800",
+        "₹4200",
+        "₹3000"
+      ],
+      "as": [
+        "₹3600",
+        "₹4800",
+        "₹4200",
+        "₹3000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A invests ₹3000 for 12 months, and C invests ₹x for 12 − 6 = 6 months. From the profit ratio A : B : C = 5 : 4 : 3, we have A's share / C's share = 5 / 3. Therefore, (3000 × 12) / (x × 6) = 5 / 3, which gives 6000 / x = 5 / 3, so x = ₹3600.",
+      "as": "A-এ ₹3000 (12 মাহ) আৰু C-এ ₹x (6 মাহ) বিনিয়োগ কৰিছে। লাভৰ অনুপাত A : B : C = 5 : 4 : 3 হোৱাত (3000 × 12) / (x × 6) = 5 / 3 হ'ব। ইয়াৰ পৰা 6000 / x = 5 / 3, গতিকে C-ৰ বিনিয়োগ x = ₹3600।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-002173",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Partnership",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B invested in a business in the ratio 4 : 5. After 10 months, B withdrew his investment and ended his partnership. In the first year, there was a profit of ₹49,000 in the business. What was B's share (in rupees) in this profit?",
+      "as": "A আৰু B-এ এটা ব্যৱসায়ত 4 : 5 অনুপাতত বিনিয়োগ কৰিলে। 10 মাহ পিছত B-এ নিজৰ বিনিয়োগ ঘূৰাই লৈ অংশীদাৰিত্ব শেষ কৰিলে। প্ৰথম বছৰত ব্যৱসায়ত ₹49,000 লাভ হ'ল। এই লাভত B-ৰ অংশ (টকাত) কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "25000",
+        "20000",
+        "18000",
+        "22000"
+      ],
+      "as": [
+        "25000",
+        "20000",
+        "18000",
+        "22000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A invested 4 units for 12 months and B invested 5 units for 10 months. Their profit ratio A : B = (4 × 12) : (5 × 10) = 48 : 50 = 24 : 25, whose sum is 24 + 25 = 49. Therefore, B's share in the profit of ₹49,000 = (25/49) × 49000 = ₹25,000.",
+      "as": "A-এ 4 একক 12 মাহৰ বাবে আৰু B-এ 5 একক 10 মাহৰ বাবে বিনিয়োগ কৰিছে। তেওঁলোকৰ লাভৰ অনুপাত A : B = (4×12) : (5×10) = 48 : 50 = 24 : 25 (মুঠ 49)। গতিকে ₹49,000 লাভত B-ৰ অংশ = (25/49) × 49000 = ₹25,000।"
+    },
+    "source": "Partnership (partnership_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

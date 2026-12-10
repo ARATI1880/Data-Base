@@ -167533,6 +167533,1070 @@
     "verified": true
   },
   {
+    "id": "MATH-004319",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "From the top of a 75 m high tower, the angles of elevation of the tower from two points P and Q on opposite sides on the ground are θ and φ, where tan θ = 3/4 and tan φ = 5/8. What will be the distance between points P and Q?",
+      "as": "75 মিটাৰ ওখ এটা টাৱাৰৰ শীৰ্ষৰ পৰা ভূমিৰ বিপৰীত দিশত অৱস্থিত দুটা বিন্দু P আৰু Q-ৰ পৰা টাৱাৰটোৰ উন্নতি কোণ ক্ৰমে θ আৰু φ, য'ত tan θ = 3/4 আৰু tan φ = 5/8। P আৰু Q বিন্দু দুটাৰ মাজৰ দূৰত্ব কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "200 m",
+        "220 m",
+        "180 m",
+        "190 m"
+      ],
+      "as": [
+        "200 মি.",
+        "220 মি.",
+        "180 মি.",
+        "190 মি."
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let AB = 75 m be the height of the tower, with P and Q on opposite sides of its base B. In right triangle ABP, tan θ = AB / PB = 3/4, so 75 / PB = 3/4, giving PB = (75 × 4) / 3 = 100 m. In right triangle ABQ, tan φ = AB / BQ = 5/8, so 75 / BQ = 5/8, giving BQ = (75 × 8) / 5 = 120 m. Therefore, the total distance PQ = PB + BQ = 100 + 120 = 220 m.",
+      "as": "ধৰা হ'ল টাৱাৰটোৰ উচ্চতা AB = 75 মিটাৰ আৰু ইয়াৰ ভূমি B-ৰ বিপৰীত দিশত P আৰু Q বিন্দু দুটা অৱস্থিত। সমকোণী ত্ৰিভুজ ABP-ত tan θ = AB / PB = 3/4, অৰ্থাৎ 75 / PB = 3/4, গতিকে PB = (75 × 4) / 3 = 100 মিটাৰ। আকৌ সমকোণী ত্ৰিভুজ ABQ-ত tan φ = AB / BQ = 5/8, অৰ্থাৎ 75 / BQ = 5/8, গতিকে BQ = (75 × 8) / 5 = 120 মিটাৰ। সেয়েহে P আৰু Q বিন্দুৰ মাজৰ মুঠ দূৰত্ব = PB + BQ = 100 + 120 = 220 মিটাৰ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004320",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "From a point P on the ground, the angle of elevation of the top of a tower is θ such that tan θ = 12/5. If the distance of point P from the foot of the tower is 75 m, what will be the height of the tower?",
+      "as": "ভূমিত অৱস্থিত এটা বিন্দু P-ৰ পৰা এটা টাৱাৰৰ শীৰ্ষৰ উন্নতি কোণ θ এনেধৰণৰ যে tan θ = 12/5। যদি টাৱাৰটোৰ পাদবিন্দুৰ পৰা P বিন্দুৰ দূৰত্ব 75 মিটাৰ হয়, তেন্তে টাৱাৰটোৰ উচ্চতা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "180 m",
+        "160 m",
+        "200 m",
+        "190 m"
+      ],
+      "as": [
+        "180 মি.",
+        "160 মি.",
+        "200 মি.",
+        "190 মি."
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let AB be the height of the tower and B be its foot on the ground, so the horizontal distance PB = 75 m. In right-angled triangle ABP, tan θ = perpendicular / base = AB / PB. Substituting tan θ = 12/5 and PB = 75 m, we get 12/5 = AB / 75. Solving for AB gives AB = (12 × 75) / 5 = 12 × 15 = 180 m. Hence, the height of the tower is 180 m.",
+      "as": "ধৰা হ'ল টাৱাৰটোৰ উচ্চতা AB আৰু ভূমিত ইয়াৰ পাদবিন্দু B, গতিকে অনুভূমিক দূৰত্ব PB = 75 মিটাৰ। সমকোণী ত্ৰিভুজ ABP-ত tan θ = লম্ব / ভূমি = AB / PB। ইয়াত tan θ = 12/5 আৰু PB = 75 মিটাৰ বহুৱালে 12/5 = AB / 75 পোৱা যায়। গতিকে AB = (12 × 75) / 5 = 12 × 15 = 180 মিটাৰ। সেয়েহে টাৱাৰটোৰ উচ্চতা 180 মিটাৰ হ'ব।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004321",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When the sun's angle of depression changes from 30° to 60°, the length of the shadow of a tower decreases by 70 m. What is the height of the tower?",
+      "as": "যেতিয়া সূৰ্যৰ অৱনতি কোণ 30°-ৰ পৰা 60°-লৈ সলনি হয়, তেতিয়া এটা টাৱাৰৰ ছাঁৰ দৈৰ্ঘ্য 70 মিটাৰ কমি যায়। টাৱাৰটোৰ উচ্চতা কিমান?"
+    },
+    "options": {
+      "en": [
+        "60.62",
+        "65.55",
+        "36.55",
+        "45.65"
+      ],
+      "as": [
+        "60.62",
+        "65.55",
+        "36.55",
+        "45.65"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the height of the tower be x m and the shorter shadow at 60° be y m. At 60°, tan 60° = x / y = √3, so y = x / √3. At 30°, the shadow is (y + 70) m, so tan 30° = x / (y + 70) = 1 / √3, giving y + 70 = x√3. Substituting y = x / √3 gives x / √3 + 70 = x√3, so (3x - x) / √3 = 70, which yields 2x = 70√3 and x = 35√3 ≈ 35 × 1.732 = 60.62 m.",
+      "as": "ধৰা হ'ল টাৱাৰটোৰ উচ্চতা x মিটাৰ আৰু 60° কোণত ছাঁৰ দৈৰ্ঘ্য y মিটাৰ। 60° কোণত tan 60° = x / y = √3, গতিকে y = x / √3। 30° কোণত ছাঁৰ দৈৰ্ঘ্য (y + 70) মিটাৰ হয়, গতিকে tan 30° = x / (y + 70) = 1 / √3, অৰ্থাৎ y + 70 = x√3। ইয়াত y = x / √3 বহুৱালে x / √3 + 70 = x√3 বা (3x - x) / √3 = 70 পোৱা যায়। গতিকে 2x = 70√3 অৰ্থাৎ x = 35√3 ≈ 35 × 1.732 = 60.62 মিটাৰ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004322",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The tops of two poles of heights 60 m and 35 m are joined by a rope. If the rope makes an angle with the horizontal whose tangent is 5/9, what is the distance (in metres) between the two poles?",
+      "as": "60 মিটাৰ আৰু 35 মিটাৰ উচ্চতাৰ দুটা খুঁটাৰ শীৰ্ষভাগ এডাল ৰছীৰে সংযোগ কৰা হৈছে। যদি ৰছীডালে অনুভূমিকৰ সৈতে এনে এটা কোণ উৎপন্ন কৰে যাৰ স্পৰ্শক (tan) 5/9 হয়, তেন্তে খুঁটা দুটাৰ মাজৰ দূৰত্ব (মিটাৰত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "63",
+        "30",
+        "25",
+        "45"
+      ],
+      "as": [
+        "63",
+        "30",
+        "25",
+        "45"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the distance between the two poles be x m. The difference in heights between the taller pole (60 m) and the shorter pole (35 m) forms the vertical side of a right triangle: 60 - 35 = 25 m. The horizontal distance between the poles is the base x, and the rope forms the hypotenuse. Since tan θ = 5/9 = vertical height / horizontal distance = 25 / x, we get x = (25 × 9) / 5 = 45 m.",
+      "as": "ধৰা হ'ল খুঁটা দুটাৰ মাজৰ অনুভূমিক দূৰত্ব x মিটাৰ। ওখ খুঁটা (60 মিটাৰ) আৰু চাপৰ খুঁটাটোৰ (35 মিটাৰ) উচ্চতাৰ পাৰ্থক্যই সমকোণী ত্ৰিভুজটোৰ লম্ব গঠন কৰে, যি 60 - 35 = 25 মিটাৰ। খুঁটা দুটাৰ মাজৰ দূৰত্ব x হ'ল ভূমি আৰু ৰছীডাল অতিভুজ। যিহেতু tan θ = 5/9 = লম্ব / ভূমি = 25 / x, গতিকে x = (25 × 9) / 5 = 45 মিটাৰ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004323",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "P and Q are two points at distances x and y respectively (where y > x) from the base of a building and lie on a straight line. If the angles of elevation of the top of the building from points P and Q are complementary, what is the height of the building?",
+      "as": "P আৰু Q দুটা বিন্দু এটা অট্টালিকাৰ আধাৰৰ পৰা ক্ৰমে x আৰু y দূৰত্বত (য'ত y > x) এডাল সৰলৰেখাত অৱস্থিত। যদি P আৰু Q বিন্দুৰ পৰা অট্টালিকাটোৰ শীৰ্ষৰ উন্নতি কোণ দুটা পূৰক হয়, তেন্তে অট্টালিকাটোৰ উচ্চতা কিমান?"
+    },
+    "options": {
+      "en": [
+        "xy",
+        "√(y/x)",
+        "√(x/y)",
+        "√(xy)"
+      ],
+      "as": [
+        "xy",
+        "√(y/x)",
+        "√(x/y)",
+        "√(xy)"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the height of the building be h, and let the angle of elevation from point P (at distance x) be θ. Since the angles of elevation from P and Q are complementary, the angle from point Q (at distance y) is (90° - θ). From the two right triangles, tan θ = h / x and tan(90° - θ) = cot θ = h / y. Multiplying both equations gives tan θ · cot θ = (h / x)(h / y), so 1 = h² / (xy), giving h = √(xy).",
+      "as": "ধৰা হ'ল অট্টালিকাটোৰ উচ্চতা h আৰু P বিন্দুৰ (x দূৰত্বত) পৰা উন্নতি কোণ θ। যিহেতু P আৰু Q-ৰ পৰা উন্নতি কোণ দুটা পূৰক, সেয়ে Q বিন্দুৰ (y দূৰত্বত) পৰা উন্নতি কোণ (90° - θ) হ'ব। দুয়োটা সমকোণী ত্ৰিভুজৰ পৰা tan θ = h / x আৰু tan(90° - θ) = cot θ = h / y। দুয়োটা সমীকৰণ পূৰণ কৰিলে 1 = h² / (xy) পোৱা যায়, অৰ্থাৎ h = √(xy)।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004324",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "An aeroplane flying at a height of 1500 metres from the earth has an angle of elevation of 60° from an airport. Find the horizontal distance of the aeroplane from the airport?",
+      "as": "পৃথিৱীৰ পৰা 1500 মিটাৰ উচ্চতাত উৰি থকা এখন উৰাজাহাজৰ বিমানবন্দৰৰ পৰা উন্নতি কোণ 60°। বিমানবন্দৰৰ পৰা উৰাজাহাজখনৰ অনুভূমিক দূৰত্ব নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "1000 m",
+        "1200 m",
+        "866 m",
+        "750 m"
+      ],
+      "as": [
+        "1000 মিটাৰ",
+        "1200 মিটাৰ",
+        "866 মিটাৰ",
+        "750 মিটাৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the horizontal distance of the aeroplane from the airport be x metres. The vertical height of the aeroplane is 1500 metres, and the angle of elevation from the airport is 60°. In the resulting right-angled triangle, tan 60° = height / horizontal distance = 1500 / x. Since tan 60° = √3, we get √3 = 1500 / x, so x = 1500 / √3 = (1500√3) / 3 = 500√3 ≈ 500 × 1.732 = 866 metres.",
+      "as": "ধৰা হ'ল বিমানবন্দৰৰ পৰা উৰাজাহাজখনৰ অনুভূমিক দূৰত্ব x মিটাৰ। উৰাজাহাজখনৰ উলম্ব উচ্চতা 1500 মিটাৰ আৰু উন্নতি কোণ 60°। সমকোণী ত্ৰিভুজটোত tan 60° = উচ্চতা / অনুভূমিক দূৰত্ব = 1500 / x। যিহেতু tan 60° = √3, গতিকে √3 = 1500 / x, অৰ্থাৎ x = 1500 / √3 = 500√3 ≈ 500 × 1.732 = 866 মিটাৰ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004325",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "From a 50 m high bridge, the angle of depression of a boat is 30°. Find the horizontal distance of the boat from the bridge?",
+      "as": "50 মিটাৰ ওখ এখন দলঙৰ পৰা এখন নাৱৰ অৱনতি কোণ 30°। দলঙৰ পৰা নাওখনৰ অনুভূমিক দূৰত্ব নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "17.3 m",
+        "86.6 m",
+        "100 m",
+        "60 m"
+      ],
+      "as": [
+        "17.3 মি.",
+        "86.6 মি.",
+        "100 মি.",
+        "60 মি."
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the horizontal distance of the boat from the bridge be x m. The height of the bridge is 50 m and the angle of depression is 30°, which equals the alternate interior angle of elevation from the boat. In the right triangle, tan 30° = 50 / x. Since tan 30° = 1 / √3, we get 1 / √3 = 50 / x, so x = 50√3 ≈ 50 × 1.732 = 86.6 m.",
+      "as": "ধৰা হ'ল দলঙৰ পৰা নাওখনৰ অনুভূমিক দূৰত্ব x মিটাৰ। দলঙৰ উচ্চতা 50 মিটাৰ আৰু অৱনতি কোণ 30°, যি নাওখনৰ পৰা উন্নতি কোণৰ সমান। সমকোণী ত্ৰিভুজটোত tan 30° = 50 / x। যিহেতু tan 30° = 1 / √3, গতিকে 1 / √3 = 50 / x, অৰ্থাৎ x = 50√3 ≈ 50 × 1.732 = 86.6 মিটাৰ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004326",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The angle of elevation of the top of a pillar from a point on a level plane is 15°. On walking 100 m towards the pillar, the angle of elevation becomes 30°. Find the height of the pillar?",
+      "as": "সমান্তৰাল ভূমিত থকা এটা বিন্দুৰ পৰা এটা স্তম্ভৰ শীৰ্ষৰ উন্নতি কোণ 15°। স্তম্ভটোৰ ফালে 100 মিটাৰ আগবাঢ়ি গ'লে উন্নতি কোণ 30° হয়। স্তম্ভটোৰ উচ্চতা নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "50 m",
+        "173.2 m",
+        "141.4 m",
+        "Cannot be determined"
+      ],
+      "as": [
+        "50 মিটাৰ",
+        "173.2 মিটাৰ",
+        "141.4 মিটাৰ",
+        "নিৰ্ণয় কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let AB be the pillar of height x m, D be the initial point (angle ADB = 15°), and C be the second point 100 m closer (angle ACB = 30°, DC = 100 m). Since exterior angle ACB = angle ADB + angle CAD, we have 30° = 15° + angle CAD, so angle CAD = 15°. Thus triangle ACD is isosceles with CA = DC = 100 m. In right triangle ABC, sin 30° = AB / AC = x / 100, giving 1/2 = x / 100 and x = 50 m.",
+      "as": "ধৰা হ'ল স্তম্ভ AB-ৰ উচ্চতা x মিটাৰ, প্ৰথম বিন্দু D (কোণ ADB = 15°) আৰু 100 মিটাৰ আগৰ বিন্দু C (কোণ ACB = 30°, DC = 100 মিটাৰ)। বহিঃকোণ ACB = 15° + কোণ CAD = 30° হোৱা বাবে কোণ CAD = 15°। গতিকে ত্ৰিভুজ ACD সমদ্বিবাহু আৰু CA = DC = 100 মিটাৰ। সমকোণী ত্ৰিভুজ ABC-ত sin 30° = x / 100, অৰ্থাৎ 1/2 = x / 100 বা x = 50 মিটাৰ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004327",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "There is a small island in the middle of a 100 m wide river. A tall tree stands on this island. Two points A and B lie on opposite banks of the river such that A, B, and the tree are in a straight line. If the angles of elevation of the top of the tree from A and B are 30° and 45°, find the height of the tree?",
+      "as": "100 মিটাৰ বহল এখন নদীৰ মাজত এটা সৰু দ্বীপ আছে। এই দ্বীপটোত এডাল ওখ গছ আছে। নদীৰ বিপৰীত পাৰত A আৰু B দুটা বিন্দু এনেদৰে অৱস্থিত যে A, B আৰু গছডাল একেটা সৰলৰেখাত আছে। যদি A আৰু B-ৰ পৰা গছডালৰ শীৰ্ষৰ উন্নতি কোণ ক্ৰমে 30° আৰু 45° হয়, তেন্তে গছডালৰ উচ্চতা নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "50 m",
+        "36.6 m",
+        "136.6 m",
+        "100 m"
+      ],
+      "as": [
+        "50 মিটাৰ",
+        "36.6 মিটাৰ",
+        "136.6 মিটাৰ",
+        "100 মিটাৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let OC be the tree of height h m on the island between banks A and B, with AB = 100 m. From right triangle OAC, tan 30° = h / OA = 1 / √3, so OA = h√3. From right triangle OBC, tan 45° = h / OB = 1, so OB = h. Since OA + OB = AB = 100, we get h√3 + h = 100, or h(√3 + 1) = 100. Rationalizing gives h = 100(√3 - 1) / 2 = 50(1.732 - 1) = 50 × 0.732 = 36.6 m.",
+      "as": "ধৰা হ'ল দ্বীপটোত থকা গছ OC-ৰ উচ্চতা h মিটাৰ আৰু AB = 100 মিটাৰ। ত্ৰিভুজ OAC-ত tan 30° = h / OA = 1 / √3, গতিকে OA = h√3। ত্ৰিভুজ OBC-ত tan 45° = h / OB = 1, গতিকে OB = h। যিহেতু OA + OB = 100, সেয়ে h(√3 + 1) = 100। পৰিমেয়কৰণ কৰিলে h = 100(√3 - 1) / 2 = 50(1.732 - 1) = 50 × 0.732 = 36.6 মিটাৰ পোৱা যায়।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004328",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A kite whose string makes an angle of 30° with the horizontal plane is flying at a height of 50 m. What will be the length of the string, assuming there is no slack in the string?",
+      "as": "এটা চিলা যাৰ সূতাডালে অনুভূমিক তলৰ সৈতে 30° কোণ উৎপন্ন কৰে, সেয়া 50 মিটাৰ উচ্চতাত উৰি আছে। সূতাডালত কোনো ঢিলা নাথাকিলে সূতাডালৰ দৈৰ্ঘ্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "100 m",
+        "60 m",
+        "50 m",
+        "40 m"
+      ],
+      "as": [
+        "100 মিটাৰ",
+        "60 মিটাৰ",
+        "50 মিটাৰ",
+        "40 মিটাৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "With no slack the string is the hypotenuse of a right triangle whose opposite side is the kite's height, 50 m, and whose angle with the ground is 30°. Since sin 30° = height / string length, the string length is 50 / sin 30° = 50 × 2 = 100 m, which is option (a).",
+      "as": "সূতাডালত ঢিলা নাথাকিলে সূতাডালৰ দৈৰ্ঘ্যই সমকোণী ত্ৰিভুজৰ অতিভুজ হয়, য'ত বিপৰীত বাহু হ'ল চিলাটোৰ উচ্চতা 50 মিটাৰ আৰু ভূমিৰ সৈতে কোণ 30°। sin 30° = বিপৰীত বাহু / অতিভুজ = 50 / সূতাডালৰ দৈৰ্ঘ্য, গতিকে দৈৰ্ঘ্য = 50 / sin 30° = 50 × 2 = 100 মিটাৰ, অৰ্থাৎ বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004329",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A ladder rests against a vertical wall and makes an angle of 60° with the ground. The foot of the ladder is 4.5 m away from the wall. What will be the length of the ladder?",
+      "as": "এটা জখলা উলম্ব বেৰ এখনত ভেজা দি থোৱা আছে আৰু ই মাটিৰ সৈতে 60° কোণ উৎপন্ন কৰে। জখলাটোৰ তলৰ অংশ বেৰখনৰ পৰা 4.5 মিটাৰ আঁতৰত আছে। জখলাটোৰ দৈৰ্ঘ্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2.25 m",
+        "3 m",
+        "9 m",
+        "6 m"
+      ],
+      "as": [
+        "2.25 মি.",
+        "3 মি.",
+        "9 মি.",
+        "6 মি."
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the length of the ladder be x m, and the distance from the foot of the ladder to the wall (base) be 4.5 m. Since the ladder makes an angle of 60° with the horizontal ground, in the right triangle we have cos 60° = base / hypotenuse = 4.5 / x. Because cos 60° = 1/2, we get 1/2 = 4.5 / x, so x = 4.5 × 2 = 9 m. Thus, the length of the ladder is 9 m.",
+      "as": "ধৰা হ'ল জখলাটোৰ দৈৰ্ঘ্য x মিটাৰ আৰু বেৰৰ পৰা জখলাটোৰ তলৰ অংশৰ দূৰত্ব (ভূমি) 4.5 মিটাৰ। যিহেতু জখলাটোৱে অনুভূমিক মাটিৰ সৈতে 60° কোণ উৎপন্ন কৰে, গতিকে সমকোণী ত্ৰিভুজটোত cos 60° = ভূমি / অতিভুজ = 4.5 / x। যিহেতু cos 60° = 1/2, গতিকে 1/2 = 4.5 / x, অৰ্থাৎ x = 4.5 × 2 = 9 মিটাৰ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004330",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A flagstaff stands on a 20 m high tower. From a point on the ground, the angles of elevation of the foot and the top of the flagstaff are 30° and 60° respectively. Find the length of the flagstaff?",
+      "as": "20 মিটাৰ ওখ এটা মিনাৰৰ ওপৰত এটা পতাকা খুঁটা থিয় হৈ আছে। মাটিত থকা এটা বিন্দুৰ পৰা পতাকা খুঁটাটোৰ পাদদেশ আৰু শীৰ্ষৰ উন্নতি কোণ ক্ৰমে 30° আৰু 60°। পতাকা খুঁটাটোৰ দৈৰ্ঘ্য নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "20 m",
+        "30 m",
+        "45 m",
+        "40 m"
+      ],
+      "as": [
+        "20 মিটাৰ",
+        "30 মিটাৰ",
+        "45 মিটাৰ",
+        "40 মিটাৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the length of the flagstaff be x m and the horizontal distance from the tower to the observation point be y m. In the lower right triangle (to the foot of the flagstaff), tan 30° = 20 / y = 1 / √3, so y = 20√3 m. In the larger right triangle (to the top of the flagstaff), tan 60° = (x + 20) / y = √3. Substituting y = 20√3 gives x + 20 = √3 × 20√3 = 60, so x = 60 - 20 = 40 m.",
+      "as": "ধৰা হ'ল পতাকা খুঁটাটোৰ দৈৰ্ঘ্য x মিটাৰ আৰু মিনাৰৰ পৰা পৰ্যবেক্ষণ বিন্দুৰ অনুভূমিক দূৰত্ব y মিটাৰ। সৰু সমকোণী ত্ৰিভুজটোত tan 30° = 20 / y = 1 / √3, গতিকে y = 20√3 মিটাৰ। ডাঙৰ সমকোণী ত্ৰিভুজটোত tan 60° = (x + 20) / y = √3। ইয়াত y = 20√3 বহুৱালে x + 20 = 20√3 × √3 = 60, অৰ্থাৎ x = 60 - 20 = 40 মিটাৰ পোৱা যায়।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004331",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "To cross a river, a person has to travel a distance of 200 m along a straight bridge from one bank to the other. If the bridge makes an angle of 60° with the river bank, find the width of the river?",
+      "as": "নদী এখন পাৰ হ'বলৈ এজন ব্যক্তিয়ে এখন পোন দলঙেৰে এটা পাৰৰ পৰা আনটো পাৰলৈ 200 মিটাৰ দূৰত্ব অতিক্ৰম কৰিব লাগে। যদি দলংখনে নদীৰ পাৰৰ সৈতে 60° কোণ উৎপন্ন কৰে, তেন্তে নদীখনৰ প্ৰস্থ নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "100 m",
+        "173.2 m",
+        "141.4 m",
+        "273.2 m"
+      ],
+      "as": [
+        "100 মি.",
+        "173.2 মি.",
+        "141.4 মি.",
+        "273.2 মি."
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the width of the river (perpendicular between the two parallel banks) be x m. The length of the bridge forms the hypotenuse AC = 200 m, and it makes an angle of 60° with the river bank. In right triangle ABC, sin 60° = width / bridge length = x / 200. Since sin 60° = √3 / 2, we get √3 / 2 = x / 200, so x = 100√3 ≈ 100 × 1.732 = 173.2 m.",
+      "as": "ধৰা হ'ল নদীখনৰ প্ৰস্থ x মিটাৰ। দলংখনৰ দৈৰ্ঘ্য AC = 200 মিটাৰ, যিয়ে সমকোণী ত্ৰিভুজৰ অতিভুজ গঠন কৰে আৰু নদীৰ পাৰৰ সৈতে 60° কোণ কৰে। সমকোণী ত্ৰিভুজ ABC-ত sin 60° = প্ৰস্থ / দলঙৰ দৈৰ্ঘ্য = x / 200। যিহেতু sin 60° = √3 / 2, গতিকে √3 / 2 = x / 200, অৰ্থাৎ x = 100√3 ≈ 100 × 1.732 = 173.2 মিটাৰ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004332",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "From a point on the ground, the angle of elevation of the top of a tower is 45°. On moving 20 m towards the tower, the angle of elevation of the top becomes 60°. Find the height of the tower?",
+      "as": "ভূমিৰ এটা বিন্দুৰ পৰা এটা মিনাৰৰ শীৰ্ষৰ উন্নতি কোণ 45°। মিনাৰটোৰ ফালে 20 মিটাৰ আগবাঢ়ি গ'লে সেই বিন্দুৰ পৰা শীৰ্ষৰ উন্নতি কোণ 60° হয়। মিনাৰটোৰ উচ্চতা নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "30 m",
+        "37.32 m",
+        "47.32 m",
+        "57.32 m"
+      ],
+      "as": [
+        "30 মিটাৰ",
+        "37.32 মিটাৰ",
+        "47.32 মিটাৰ",
+        "57.32 মিটাৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the height of the tower be h m and the distance from the 60° point to the tower base be x m. At 60°, tan 60° = h / x = √3, so x = h / √3. At 45°, tan 45° = h / (x + 20) = 1, giving h = x + 20 = h / √3 + 20. Thus h(√3 - 1) / √3 = 20, so h = (20√3) / (√3 - 1) = 10√3(√3 + 1) = 30 + 10√3 ≈ 30 + 17.32 = 47.32 m.",
+      "as": "ধৰা হ'ল মিনাৰটোৰ উচ্চতা h মিটাৰ আৰু 60° বিন্দুৰ পৰা মিনাৰৰ পাদদেশৰ দূৰত্ব x মিটাৰ। 60° কোণত tan 60° = h / x = √3, গতিকে x = h / √3। 45° কোণত tan 45° = h / (x + 20) = 1, অৰ্থাৎ h = x + 20 = h / √3 + 20। গতিকে h(√3 - 1) / √3 = 20, যাৰ পৰা h = 10√3(√3 + 1) = 30 + 10√3 ≈ 30 + 17.32 = 47.32 মিটাৰ পোৱা যায়।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004333",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Find the length of the string of a kite that makes an angle of 45° with the horizontal plane. The height of the kite from the earth is 100 m (assuming there is no slack in the string)?",
+      "as": "এটা চিলাৰ সূতাৰ দৈৰ্ঘ্য নিৰ্ণয় কৰা, যিয়ে অনুভূমিক তলৰ সৈতে 45° কোণ উৎপন্ন কৰে। পৃথিৱীৰ পৰা চিলাটোৰ উচ্চতা 100 মিটাৰ (ধৰি লোৱা হৈছে যে সূতাডালত কোনো ঢিলা নাই)?"
+    },
+    "options": {
+      "en": [
+        "141.4 m",
+        "173.2 m",
+        "70.7 m",
+        "100 m"
+      ],
+      "as": [
+        "141.4 মি.",
+        "173.2 মি.",
+        "70.7 মি.",
+        "100 মি."
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the length of the kite string be x m. The vertical height of the kite is 100 m, and the string makes a 45° angle with the horizontal ground. In the right triangle formed, sin 45° = vertical height / string length = 100 / x. Since sin 45° = 1 / √2, we have 1 / √2 = 100 / x, so x = 100√2 ≈ 100 × 1.414 = 141.4 m.",
+      "as": "ধৰা হ'ল চিলাৰ সূতাডালৰ দৈৰ্ঘ্য x মিটাৰ। চিলাটোৰ উলম্ব উচ্চতা 100 মিটাৰ আৰু সূতাডালে অনুভূমিক ভূমিৰ সৈতে 45° কোণ উৎপন্ন কৰে। সমকোণী ত্ৰিভুজটোত sin 45° = উলম্ব উচ্চতা / সূতাৰ দৈৰ্ঘ্য = 100 / x। যিহেতু sin 45° = 1 / √2, গতিকে 1 / √2 = 100 / x, অৰ্থাৎ x = 100√2 ≈ 100 × 1.414 = 141.4 মিটাৰ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004334",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A kite is flying at a height of 75 m from the ground, and its string makes an angle θ with the ground level (where cot θ = 8/15). Assuming there is no slack in the string, what is the length of the string?",
+      "as": "এটা চিলা মাটিৰ পৰা 75 মিটাৰ উচ্চতাত উৰি আছে আৰু ইয়াৰ সূতাডালে ভূমি স্তৰৰ সৈতে θ কোণ উৎপন্ন কৰিছে (য'ত cot θ = 8/15)। ধৰি লোৱা হ'ল সূতাডালত কোনো ঢিলা নাই, তেন্তে সূতাডালৰ দৈৰ্ঘ্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "40 m",
+        "65 m",
+        "85 m",
+        "75 m"
+      ],
+      "as": [
+        "40 মি.",
+        "65 মি.",
+        "85 মি.",
+        "75 মি."
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "We are given cot θ = Base / Perpendicular = 8 / 15. Since the perpendicular (height of the kite) is 75 m, which corresponds to 15 parts (1 part = 75 / 15 = 5 m), the base is 8 × 5 = 40 m. By the Pythagorean theorem, the length of the string (hypotenuse) = √(75² + 40²) = √(5625 + 1600) = √7225 = 85 m.",
+      "as": "দিয়া আছে যে cot θ = ভূমি / লম্ব = 8 / 15। যিহেতু লম্ব অৰ্থাৎ চিলাটোৰ উচ্চতা 75 মিটাৰ, যি 15 ভাগৰ সমান (1 ভাগ = 75 / 15 = 5 মিটাৰ), গতিকে ভূমি হ'ব 8 × 5 = 40 মিটাৰ। পাইথাগোৰাছৰ উপপাদ্য অনুসৰি সূতাডালৰ দৈৰ্ঘ্য (অতিভুজ) = √(75² + 40²) = √(5625 + 1600) = √7225 = 85 মিটাৰ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004335",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The angle of elevation of a tower from a distance of 100 m from its base is 30°, then the height of the tower is?",
+      "as": "এটা মিনাৰৰ পাদদেশৰ পৰা 100 মিটাৰ দূৰত্বত ইয়াৰ উন্নতি কোণ 30° হ'লে মিনাৰটোৰ উচ্চতা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "50/√3 m",
+        "50√3 m",
+        "100/√3 m",
+        "100√3 m"
+      ],
+      "as": [
+        "50/√3 মি.",
+        "50√3 মি.",
+        "100/√3 মি.",
+        "100√3 মি."
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the height of the tower be h m. The horizontal distance from the base of the tower to the point of observation is 100 m, and the angle of elevation is 30°. In the right triangle, tan 30° = h / 100. Since tan 30° = 1 / √3, we have 1 / √3 = h / 100, which gives h = 100 / √3 m, matching option (c).",
+      "as": "ধৰা হ'ল মিনাৰটোৰ উচ্চতা h মিটাৰ। মিনাৰটোৰ পাদদেশৰ পৰা পৰ্যবেক্ষণ বিন্দুৰ অনুভূমিক দূৰত্ব 100 মিটাৰ আৰু উন্নতি কোণ 30°। সমকোণী ত্ৰিভুজটোত tan 30° = h / 100। যিহেতু tan 30° = 1 / √3, গতিকে 1 / √3 = h / 100, অৰ্থাৎ h = 100 / √3 মিটাৰ, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004336",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person whose height is 6 feet wants to pluck a fruit from a 26/3 feet tall tree. If the person is standing 8/√3 feet away from the base of the tree, at what angle should he throw a stone so that it hits the fruit?",
+      "as": "6 ফুট ওখ এজন ব্যক্তিয়ে 26/3 ফুট ওখ গছ এডালৰ পৰা ফল ছিঙিব বিচাৰে। যদি ব্যক্তিজন গছডালৰ গুৰিৰ পৰা 8/√3 ফুট দূৰত্বত থিয় হৈ আছে, তেন্তে ফলটোত লগাকৈ তেওঁ কিমান কোণত শিলগুটি দলিয়াব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "60°",
+        "75°",
+        "30°",
+        "45°"
+      ],
+      "as": [
+        "60°",
+        "75°",
+        "30°",
+        "45°"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The vertical height above the person's height (6 feet) to the top of the tree (26/3 feet) is h = 26/3 - 6 = (26 - 18)/3 = 8/3 feet. The horizontal distance from the person to the tree is 8/√3 feet. Therefore, tan θ = vertical height / horizontal distance = (8/3) / (8/√3) = √3 / 3 = 1 / √3, which gives θ = 30°.",
+      "as": "ব্যক্তিজনৰ উচ্চতা (6 ফুট) বাদ দি গছডালৰ শীৰ্ষলৈ উলম্ব উচ্চতা h = 26/3 - 6 = (26 - 18)/3 = 8/3 ফুট। গছডালৰ পৰা ব্যক্তিজনৰ অনুভূমিক দূৰত্ব 8/√3 ফুট। গতিকে tan θ = (8/3) / (8/√3) = √3 / 3 = 1 / √3, যাৰ পৰা θ = 30° পোৱা যায়।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004337",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "After sailing 12 km south from a particular place, a ship also travels 5 km east. What is the straight-line distance of the ship from that place?",
+      "as": "এটা নিৰ্দিষ্ট ঠাইৰ পৰা দক্ষিণ দিশে 12 কিমি জলযাত্ৰা কৰাৰ পিছত এখন জাহাজে পূব দিশেও 5 কিমি যাত্ৰা কৰে। সেই ঠাইৰ পৰা জাহাজখনৰ পোনপটীয়া দূৰত্ব কিমান?"
+    },
+    "options": {
+      "en": [
+        "18 km",
+        "15 km",
+        "13 km",
+        "11 km"
+      ],
+      "as": [
+        "18 কিমি.",
+        "15 কিমি.",
+        "13 কিমি.",
+        "11 কিমি."
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The ship first travels 12 km south and then 5 km east, which are perpendicular directions forming a right-angled triangle. The straight-line distance from the starting point to the final position is the hypotenuse of this triangle. Using the Pythagorean theorem, distance = √(12² + 5²) = √(144 + 25) = √169 = 13 km.",
+      "as": "জাহাজখনে প্ৰথমে দক্ষিণ দিশে 12 কিমি আৰু তাৰ পিছত পূব দিশে 5 কিমি যাত্ৰা কৰে, যি দুটা পৰস্পৰ লম্ব দিশ। ইয়াৰ ফলত এটা সমকোণী ত্ৰিভুজ গঠন হয়। আৰম্ভণি বিন্দুৰ পৰা পোনপটীয়া দূৰত্ব হ'ল এই ত্ৰিভুজটোৰ অতিভুজ। পাইথাগোৰাছৰ উপপাদ্য অনুসৰি দূৰত্ব = √(12² + 5²) = √(144 + 25) = √169 = 13 কিমি।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004338",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two poles of lengths 7 m and 12 m stand on a level ground. If the distance between their feet is 12 m, what will be the distance between their tops?",
+      "as": "সমান্তৰাল ভূমিত 7 মিটাৰ আৰু 12 মিটাৰ দৈৰ্ঘ্যৰ দুটা খুঁটা লগোৱা আছে। যদি সিহঁতৰ তলৰ মাজৰ দূৰত্ব 12 মিটাৰ হয়, তেন্তে সিহঁতৰ শীৰ্ষ দুটাৰ মাজৰ দূৰত্ব কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "13 m",
+        "19 m",
+        "17 m",
+        "15 m"
+      ],
+      "as": [
+        "13 মি.",
+        "19 মি.",
+        "17 মি.",
+        "15 মি."
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The difference in heights of the two poles is 12 - 7 = 5 m, which forms the vertical side of a right triangle, while the horizontal distance between their bases is 12 m. The straight-line distance between their tops is the hypotenuse of this right triangle. By the Pythagorean theorem, distance = √(12² + 5²) = √(144 + 25) = √169 = 13 m.",
+      "as": "খুঁটা দুটাৰ উচ্চতাৰ পাৰ্থক্য = 12 - 7 = 5 মিটাৰ, যিয়ে সমকোণী ত্ৰিভুজটোৰ লম্ব গঠন কৰে আৰু সিহঁতৰ তলৰ অনুভূমিক দূৰত্ব 12 মিটাৰ। সিহঁতৰ শীৰ্ষ দুটাৰ মাজৰ দূৰত্ব হ'ল এই ত্ৰিভুজটোৰ অতিভুজ। পাইথাগোৰাছৰ উপপাদ্য অনুসৰি দূৰত্ব = √(12² + 5²) = √(144 + 25) = √169 = 13 মিটাৰ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004339",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A 10 m long ladder is placed against a wall. It is inclined at an angle of 30° to the ground. What is the distance (in m) of the foot of the ladder from the wall? (Take √3 = 1.732)?",
+      "as": "10 মিটাৰ দীঘল এটা জখলা বেৰ এখনত ভেজা দি থিয় কৰোৱা হৈছে। ই মাটিৰ সৈতে 30° কোণত হেলনীয়া হৈ আছে। বেৰৰ পৰা জখলাটোৰ তলৰ অংশৰ দূৰত্ব (মিটাৰত) কিমান? (ধৰি লোৱা √3 = 1.732)?"
+    },
+    "options": {
+      "en": [
+        "7.32",
+        "8.26",
+        "8.66",
+        "8.16"
+      ],
+      "as": [
+        "7.32",
+        "8.26",
+        "8.66",
+        "8.16"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the distance of the foot of the ladder from the wall be x m. The ladder acts as the hypotenuse of length 10 m and makes a 30° angle with the horizontal ground. In the right triangle, cos 30° = base / hypotenuse = x / 10. Since cos 30° = √3 / 2, we get √3 / 2 = x / 10, so x = 5√3 = 5 × 1.732 = 8.66 m.",
+      "as": "ধৰা হ'ল বেৰৰ পৰা জখলাটোৰ তলৰ অংশৰ দূৰত্ব x মিটাৰ। 10 মিটাৰ দীঘল জখলাডালে অতিভুজ গঠন কৰে আৰু মাটিৰ সৈতে 30° কোণ উৎপন্ন কৰে। সমকোণী ত্ৰিভুজটোত cos 30° = ভূমি / অতিভুজ = x / 10। যিহেতু cos 30° = √3 / 2, গতিকে √3 / 2 = x / 10, অৰ্থাৎ x = 5√3 = 5 × 1.732 = 8.66 মিটাৰ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004340",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "At a certain time, the length of the shadow of a pole is √3 times the length of the pole. What is the angle of elevation of the sun at that time?",
+      "as": "কোনো এটা সময়ত এটা খুঁটাৰ ছাঁৰ দৈৰ্ঘ্য খুঁটাটোৰ দৈৰ্ঘ্যৰ √3 গুণ হয়। সেই সময়ত সূৰ্যৰ উন্নতি কোণ কিমান?"
+    },
+    "options": {
+      "en": [
+        "30°",
+        "45°",
+        "60°",
+        "75°"
+      ],
+      "as": [
+        "30°",
+        "45°",
+        "60°",
+        "75°"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let the height of the pole be 1 unit. Then, according to the question, the length of its shadow is √3 units. If θ is the angle of elevation of the sun, then in the right-angled triangle formed by the pole and its shadow, tan θ = height / shadow = 1 / √3. Since tan 30° = 1 / √3, we get θ = 30°.",
+      "as": "ধৰা হ'ল খুঁটাটোৰ উচ্চতা 1 একক। তেন্তে প্ৰশ্ন অনুসৰি ইয়াৰ ছাঁৰ দৈৰ্ঘ্য হ'ব √3 একক। যদি সূৰ্যৰ উন্নতি কোণ θ হয়, তেন্তে খুঁটা আৰু ছাঁই গঠন কৰা সমকোণী ত্ৰিভুজত tan θ = উচ্চতা / ছাঁৰ দৈৰ্ঘ্য = 1 / √3। যিহেতু tan 30° = 1 / √3, গতিকে θ = 30° হ'ব।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004341",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A kite is flying at a vertical height of 75 m from the earth, and the string of the kite makes an angle of 60° with the ground level. What is the length of this string?",
+      "as": "এটা চিলা পৃথিৱীৰ পৰা 75 মিটাৰ পোন উচ্চতাত উৰি আছে আৰু চিলাৰ সূতাডালে মাটিৰ তলৰ সৈতে 60° কোণ উৎপন্ন কৰিছে। এই সূতাডালৰ দৈৰ্ঘ্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "50/√2 m",
+        "50/√3 m",
+        "50√2 m",
+        "50√3 m"
+      ],
+      "as": [
+        "50/√2 মি.",
+        "50/√3 মি.",
+        "50√2 মি.",
+        "50√3 মি."
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let the length of the kite string be x m. The vertical height is 75 m and the angle with the horizontal ground is 60°. In the right triangle, sin 60° = perpendicular / hypotenuse = 75 / x. Since sin 60° = √3 / 2, we get √3 / 2 = 75 / x, so x = 150 / √3 = (150√3) / 3 = 50√3 m.",
+      "as": "ধৰা হ'ল চিলাৰ সূতাডালৰ দৈৰ্ঘ্য x মিটাৰ। উলম্ব উচ্চতা 75 মিটাৰ আৰু মাটিৰ সৈতে উৎপন্ন কোণ 60°। সমকোণী ত্ৰিভুজটোত sin 60° = লম্ব / অতিভুজ = 75 / x। যিহেতু sin 60° = √3 / 2, গতিকে √3 / 2 = 75 / x, অৰ্থাৎ x = 150 / √3 = (150√3) / 3 = 50√3 মিটাৰ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004342",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "From the top of a 90 m high tower, the angles of depression of the top and the bottom of a pole are 30° and 60° respectively. What is the height of the pole?",
+      "as": "90 মিটাৰ ওখ এটা মিনাৰৰ শীৰ্ষৰ পৰা এটা খুঁটাৰ ওপৰৰ মূৰ আৰু তলৰ মূৰৰ অৱনতি কোণ ক্ৰমে 30° আৰু 60°। খুঁটাটোৰ উচ্চতা কিমান?"
+    },
+    "options": {
+      "en": [
+        "40 m",
+        "50 m",
+        "60 m",
+        "75 m"
+      ],
+      "as": [
+        "40 মিটাৰ",
+        "50 মিটাৰ",
+        "60 মিটাৰ",
+        "75 মিটাৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the horizontal distance between the tower and the pole be y m, and the height of the pole be x m. From the 60° angle of depression to the bottom of the pole, tan 60° = 90 / y = √3, so y = 90 / √3 = 30√3 m. From the 30° angle of depression to the top of the pole, the vertical difference z = 90 - x satisfies tan 30° = z / (30√3) = 1 / √3, giving z = 30 m. Thus, the height of the pole is x = 90 - 30 = 60 m.",
+      "as": "ধৰা হ'ল মিনাৰ আৰু খুঁটাটোৰ মাজৰ অনুভূমিক দূৰত্ব y মিটাৰ আৰু খুঁটাটোৰ উচ্চতা x মিটাৰ। খুঁটাটোৰ তলৰ মূৰলৈ 60° অৱনতি কোণৰ পৰা tan 60° = 90 / y = √3, অৰ্থাৎ y = 90 / √3 = 30√3 মিটাৰ। ওপৰৰ মূৰলৈ 30° কোণৰ পৰা উচ্চতাৰ পাৰ্থক্য z = 90 - x-ৰ বাবে tan 30° = z / (30√3) = 1 / √3, গতিকে z = 30 মিটাৰ। সেয়েহে খুঁটাটোৰ উচ্চতা x = 90 - 30 = 60 মিটাৰ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004343",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "An observer whose height is 1.5 m is standing at a distance of 22√3 m from a tower. Looking at the peak of the tower, an angle of elevation of 60° is formed. What is the height of the tower?",
+      "as": "1.5 মিটাৰ উচ্চতাৰ এজন পৰ্যবেক্ষক এটা মিনাৰৰ পৰা 22√3 মিটাৰ দূৰত্বত থিয় হৈ আছে। মিনাৰটোৰ শীৰ্ষলৈ চাওঁতে 60° উন্নতি কোণ উৎপন্ন হয়। মিনাৰটোৰ উচ্চতা কিমান?"
+    },
+    "options": {
+      "en": [
+        "66 m",
+        "67 m",
+        "67.5 m",
+        "68 m"
+      ],
+      "as": [
+        "66 মিটাৰ",
+        "67 মিটাৰ",
+        "67.5 মিটাৰ",
+        "68 মিটাৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the height of the tower above the observer's eye level (1.5 m) be L m. The horizontal distance to the tower is 22√3 m and the angle of elevation is 60°. In the right triangle, tan 60° = L / (22√3) = √3, which gives L = 22√3 × √3 = 22 × 3 = 66 m. Adding the observer's height, the total height of the tower is h = 66 + 1.5 = 67.5 m.",
+      "as": "ধৰা হ'ল পৰ্যবেক্ষকজনৰ চকুৰ স্তৰৰ (1.5 মিটাৰ) ওপৰত মিনাৰটোৰ উচ্চতা L মিটাৰ। মিনাৰলৈ অনুভূমিক দূৰত্ব 22√3 মিটাৰ আৰু উন্নতি কোণ 60°। সমকোণী ত্ৰিভুজটোত tan 60° = L / (22√3) = √3, অৰ্থাৎ L = 22√3 × √3 = 22 × 3 = 66 মিটাৰ। পৰ্যবেক্ষকৰ উচ্চতা যোগ কৰিলে মিনাৰটোৰ মুঠ উচ্চতা h = 66 + 1.5 = 67.5 মিটাৰ হয়।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004344",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "From a 50√3 m high tower, the angle of depression of a bicycle standing in a field is 30°. What will be the distance of the bicycle from the foot of the tower?",
+      "as": "50√3 মিটাৰ ওখ এটা মিনাৰৰ পৰা পথাৰত থকা এখন চাইকেলৰ অৱনতি কোণ 30°। মিনাৰটোৰ পাদদেশৰ পৰা চাইকেলখনৰ দূৰত্ব কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "50√3 m",
+        "150 m",
+        "100 m",
+        "100√3 m"
+      ],
+      "as": [
+        "50√3 মি.",
+        "150 মি.",
+        "100 মি.",
+        "100√3 মি."
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the distance of the bicycle from the foot of the tower be x m. The height of the tower is 50√3 m and the angle of depression is 30°, which equals the angle of elevation from the bicycle. In the right triangle, tan 30° = (50√3) / x = 1 / √3. Cross-multiplying gives x = 50√3 × √3 = 50 × 3 = 150 m.",
+      "as": "ধৰা হ'ল মিনাৰটোৰ পাদদেশৰ পৰা চাইকেলখনৰ দূৰত্ব x মিটাৰ। মিনাৰটোৰ উচ্চতা 50√3 মিটাৰ আৰু অৱনতি কোণ 30°। সমকোণী ত্ৰিভুজটোত tan 30° = (50√3) / x = 1 / √3। বজ্ৰগুণন কৰিলে x = 50√3 × √3 = 50 × 3 = 150 মিটাৰ পোৱা যায়।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004345",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The slope of a hill makes an angle of 60° with the horizontal. If one has to walk 500 m to reach the peak, then the height of the hill will be?",
+      "as": "এখন পাহাৰৰ ঢালে অনুভূমিকৰ সৈতে 60° কোণ উৎপন্ন কৰে। যদি শীৰ্ষত উপনীত হ'বলৈ 500 মিটাৰ খোজ কাঢ়িব লগা হয়, তেন্তে পাহাৰখনৰ উচ্চতা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "500√3 m",
+        "500/√3 m",
+        "250√3 m",
+        "250/√3 m"
+      ],
+      "as": [
+        "500√3 মি.",
+        "500/√3 মি.",
+        "250√3 মি.",
+        "250/√3 মি."
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the vertical height of the hill be h m. Walking 500 m along the slope to the peak represents the hypotenuse of a right triangle, and the slope makes a 60° angle with the horizontal. Using the sine ratio, sin 60° = h / 500. Since sin 60° = √3 / 2, we get h / 500 = √3 / 2, so h = (500√3) / 2 = 250√3 m.",
+      "as": "ধৰা হ'ল পাহাৰখনৰ উলম্ব উচ্চতা h মিটাৰ। ঢালেৰে 500 মিটাৰ খোজ কঢ়া পথটোৱে সমকোণী ত্ৰিভুজৰ অতিভুজ গঠন কৰে আৰু অনুভূমিকৰ সৈতে 60° কোণ উৎপন্ন কৰে। গতিকে sin 60° = h / 500। যিহেতু sin 60° = √3 / 2, সেয়ে h / 500 = √3 / 2, অৰ্থাৎ h = (500√3) / 2 = 250√3 মিটাৰ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004346",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "subtopic": "Height and distance",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "AB is the vertical trunk of a huge tree and A is the point where the base of the trunk touches the ground. Due to a storm, the trunk breaks at point C, which is at a height of 12 m. The broken part remains partially attached to the vertical part of the trunk at C. If the tip B of the broken part touches the ground at D, which is 5 m away from point A, what is the original height of the trunk?",
+      "as": "AB এটা বিশাল গছৰ উলম্ব কাণ্ড আৰু A হ'ল সেই বিন্দু য'ত কাণ্ডৰ গুৰি মাটিত লাগি থাকে। ধুমুহাৰ বাবে কাণ্ডডাল 12 মিটাৰ উচ্চতাত থকা C বিন্দুত ভাগি যায়। ভগা অংশটো C বিন্দুত কাণ্ডৰ উলম্ব অংশৰ সৈতে আংশিকভাৱে লাগি থাকে। যদি ভগা অংশটোৰ মূৰ B-য়ে A বিন্দুৰ পৰা 5 মিটাৰ দূৰত্বত থকা D বিন্দুত মাটি স্পৰ্শ কৰে, তেন্তে কাণ্ডটোৰ মূল উচ্চতা কিমান?"
+    },
+    "options": {
+      "en": [
+        "20 m",
+        "25 m",
+        "30 m",
+        "35 m"
+      ],
+      "as": [
+        "20 মিটাৰ",
+        "25 মিটাৰ",
+        "30 মিটাৰ",
+        "35 মিটাৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The unbroken vertical part is AC = 12 m, and the horizontal distance from the base A to point D where the tip touches the ground is AD = 5 m. By the Pythagorean theorem in right triangle CAD, the broken part CD = √(AD² + AC²) = √(5² + 12²) = √(25 + 144) = √169 = 13 m. Since CD was originally part CB of the trunk, the original height AB = AC + CD = 12 + 13 = 25 m.",
+      "as": "অভগ্ন উলম্ব অংশ AC = 12 মিটাৰ আৰু গুৰি A-ৰ পৰা ভগা মূৰটোৱে মাটি স্পৰ্শ কৰা D বিন্দুলৈ অনুভূমিক দূৰত্ব AD = 5 মিটাৰ। সমকোণী ত্ৰিভুজ CAD-ত পাইথাগোৰাছৰ উপপাদ্য অনুসৰি ভগা অংশ CD = √(AD² + AC²) = √(5² + 12²) = √(25 + 144) = √169 = 13 মিটাৰ। গতিকে কাণ্ডটোৰ মূল উচ্চতা AB = AC + CD = 12 + 13 = 25 মিটাৰ।"
+    },
+    "source": "Height and distance (height_and_distance_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

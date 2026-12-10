@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-10T18:03:04.468895+00:00",
-  "total": 5292,
-  "verified": 5292,
+  "updated": "2026-12-10T18:05:30.794950+00:00",
+  "total": 5320,
+  "verified": 5320,
   "chunk_size": 500,
   "total_pages": 11,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 224,
-      "medium": 5066,
+      "medium": 5094,
       "hard": 2
     },
     "language": {
-      "as": 5292,
-      "en": 5292
+      "as": 5320,
+      "en": 5320
     },
     "period": {
       "Medieval": 6,
-      "General": 5286
+      "General": 5314
     }
   },
   "health": {
@@ -31,10 +31,10 @@
     "bad_answer": 0,
     "dup": 0
   },
-  "avg_words": 46.2,
+  "avg_words": 46.3,
   "subjects_count": 4,
   "topics": 11,
-  "subtopics": 51,
+  "subtopics": 52,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,8 +183,8 @@
     },
     {
       "name": "Mathematics",
-      "count": 4318,
-      "verified": 4318,
+      "count": 4346,
+      "verified": 4346,
       "first_page": 0,
       "first_index": 93,
       "topics": [
@@ -464,8 +464,8 @@
         },
         {
           "name": "Geometry",
-          "count": 925,
-          "verified": 925,
+          "count": 953,
+          "verified": 953,
           "first_page": 6,
           "first_index": 3486,
           "subtopics": [
@@ -502,11 +502,19 @@
               "subsubtopics": []
             },
             {
+              "name": "Height and distance",
+              "count": 28,
+              "verified": 28,
+              "first_page": 7,
+              "first_index": 3819,
+              "subsubtopics": []
+            },
+            {
               "name": "Lines and angles",
               "count": 76,
               "verified": 76,
               "first_page": 7,
-              "first_index": 3819,
+              "first_index": 3847,
               "subsubtopics": []
             },
             {
@@ -514,7 +522,7 @@
               "count": 147,
               "verified": 147,
               "first_page": 7,
-              "first_index": 3895,
+              "first_index": 3923,
               "subsubtopics": []
             },
             {
@@ -522,7 +530,7 @@
               "count": 73,
               "verified": 73,
               "first_page": 8,
-              "first_index": 4042,
+              "first_index": 4070,
               "subsubtopics": []
             },
             {
@@ -530,7 +538,7 @@
               "count": 151,
               "verified": 151,
               "first_page": 8,
-              "first_index": 4115,
+              "first_index": 4143,
               "subsubtopics": []
             },
             {
@@ -538,7 +546,7 @@
               "count": 145,
               "verified": 145,
               "first_page": 8,
-              "first_index": 4266,
+              "first_index": 4294,
               "subsubtopics": []
             }
           ]
@@ -550,21 +558,21 @@
       "count": 881,
       "verified": 881,
       "first_page": 8,
-      "first_index": 4411,
+      "first_index": 4439,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
           "first_page": 8,
-          "first_index": 4411,
+          "first_index": 4439,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
               "first_page": 8,
-              "first_index": 4411,
+              "first_index": 4439,
               "subsubtopics": []
             },
             {
@@ -572,7 +580,7 @@
               "count": 541,
               "verified": 541,
               "first_page": 9,
-              "first_index": 4751,
+              "first_index": 4779,
               "subsubtopics": []
             }
           ]

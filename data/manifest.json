@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated": "2026-12-10T12:06:32.077625+00:00",
-  "total": 3511,
-  "verified": 3511,
+  "updated": "2026-12-10T12:08:17.378581+00:00",
+  "total": 3523,
+  "verified": 3523,
   "chunk_size": 500,
   "total_pages": 8,
   "languages": [
@@ -12,16 +12,16 @@
   "counts": {
     "difficulty": {
       "easy": 83,
-      "medium": 3426,
+      "medium": 3438,
       "hard": 2
     },
     "language": {
-      "as": 3511,
-      "en": 3511
+      "as": 3523,
+      "en": 3523
     },
     "period": {
       "Medieval": 6,
-      "General": 3505
+      "General": 3517
     }
   },
   "health": {
@@ -34,7 +34,7 @@
   "avg_words": 45.5,
   "subjects_count": 4,
   "topics": 10,
-  "subtopics": 28,
+  "subtopics": 29,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,8 +183,8 @@
     },
     {
       "name": "Mathematics",
-      "count": 2537,
-      "verified": 2537,
+      "count": 2549,
+      "verified": 2549,
       "first_page": 0,
       "first_index": 93,
       "topics": [
@@ -207,8 +207,8 @@
         },
         {
           "name": "Arithmetic",
-          "count": 2445,
-          "verified": 2445,
+          "count": 2457,
+          "verified": 2457,
           "first_page": 0,
           "first_index": 185,
           "subtopics": [
@@ -347,6 +347,14 @@
               "first_page": 5,
               "first_index": 2555,
               "subsubtopics": []
+            },
+            {
+              "name": "Work and wages",
+              "count": 12,
+              "verified": 12,
+              "first_page": 5,
+              "first_index": 2630,
+              "subsubtopics": []
             }
           ]
         }
@@ -357,21 +365,21 @@
       "count": 881,
       "verified": 881,
       "first_page": 5,
-      "first_index": 2630,
+      "first_index": 2642,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
           "first_page": 5,
-          "first_index": 2630,
+          "first_index": 2642,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
               "first_page": 5,
-              "first_index": 2630,
+              "first_index": 2642,
               "subsubtopics": []
             },
             {
@@ -379,7 +387,7 @@
               "count": 541,
               "verified": 541,
               "first_page": 5,
-              "first_index": 2970,
+              "first_index": 2982,
               "subsubtopics": []
             }
           ]

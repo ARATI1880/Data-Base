@@ -154917,6 +154917,3046 @@
     "verified": true
   },
   {
+    "id": "MATH-003987",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many meters are there in 3 km?",
+      "as": "3 কি.মি.-ত কিমান মিটাৰ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "30",
+        "300",
+        "3000",
+        "3"
+      ],
+      "as": [
+        "30",
+        "300",
+        "3000",
+        "3"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In the metric system, 1 kilometer is equal to 1000 meters. To convert kilometers into meters, we multiply the given value in kilometers by 1000. Therefore, 3 km = 3 × 1000 = 3000 meters, which matches option (c).",
+      "as": "মেট্ৰিক পদ্ধতিত 1 কিলোমিটাৰ মানে 1000 মিটাৰ হয়। গতিকে কিলোমিটাৰত দিয়া কোনো জোখ মিটাৰলৈ ৰূপান্তৰ কৰিবলৈ দিয়া মানটোক 1000-ৰে পূৰণ কৰিব লাগে। সেয়েহে 3 কি.মি. = 3 × 1000 = 3000 মিটাৰ হ'ব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003988",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many centimeters are there in 5 meters?",
+      "as": "5 মিটাৰত কিমান ছে.মি. হ'ব?"
+    },
+    "options": {
+      "en": [
+        "50",
+        "500",
+        "5000",
+        "5"
+      ],
+      "as": [
+        "50",
+        "500",
+        "5000",
+        "5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 1 meter equals 100 centimeters, converting a length from meters to centimeters requires multiplying by 100. Thus, 5 meters = 5 × 100 = 500 centimeters. Hence, the correct answer is 500, which matches option (b).",
+      "as": "যিহেতু 1 মিটাৰ সমান 100 ছেণ্টিমিটাৰ হয়, সেয়েহে মিটাৰত দিয়া কোনো দৈৰ্ঘ্য ছেণ্টিমিটাৰলৈ পৰিৱৰ্তন কৰিবলৈ 100-ৰে পূৰণ কৰিব লাগে। গতিকে 5 মিটাৰ = 5 × 100 = 500 ছেণ্টিমিটাৰ হ'ব। এই শুদ্ধ উত্তৰটো বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003989",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many millimeters are there in 8 cm?",
+      "as": "8 ছে.মি.-ত কিমান মি.মি. হ'ব?"
+    },
+    "options": {
+      "en": [
+        "80",
+        "800",
+        "8000",
+        "8"
+      ],
+      "as": [
+        "80",
+        "800",
+        "8000",
+        "8"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "One centimeter is equal to 10 millimeters. To convert a measurement given in centimeters into millimeters, we multiply the value by 10. Therefore, 8 cm = 8 × 10 = 80 millimeters, which directly matches option (a).",
+      "as": "1 ছেণ্টিমিটাৰ সমান 10 মিলিমিটাৰ হয়। ছেণ্টিমিটাৰত দিয়া জোখ এটা মিলিমিটাৰলৈ ৰূপান্তৰ কৰিবলৈ মানটোক 10-ৰে পূৰণ কৰা হয়। গতিকে 8 ছে.মি. = 8 × 10 = 80 মিলিমিটাৰ হ'ব, যি পোনপটীয়াকৈ বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003990",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many kilometers are there in 400 meters?",
+      "as": "400 মিটাৰত কিমান কি.মি. হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0.4",
+        "4",
+        "40",
+        "400,000"
+      ],
+      "as": [
+        "0.4",
+        "4",
+        "40",
+        "400,000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since 1 kilometer = 1000 meters, converting meters to kilometers requires dividing the number of meters by 1000. Dividing 400 by 1000 gives 400 / 1000 = 0.4 kilometers. Thus, 400 meters equals 0.4 km, matching option (a).",
+      "as": "যিহেতু 1 কিলোমিটাৰ = 1000 মিটাৰ হয়, সেয়েহে মিটাৰক কিলোমিটাৰলৈ ৰূপান্তৰ কৰিবলৈ মিটাৰৰ মানক 1000-ৰে হৰণ কৰিব লাগে। ইয়াত 400-ক 1000-ৰে হৰণ কৰিলে 400 / 1000 = 0.4 কি.মি. পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003991",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many meters are there in 50 cm?",
+      "as": "50 ছে.মি.-ত কিমান মিটাৰ হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0.5",
+        "5",
+        "50",
+        "500,000"
+      ],
+      "as": [
+        "0.5",
+        "5",
+        "50",
+        "500,000"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Because 1 meter equals 100 centimeters, to convert centimeters into meters we divide the given value by 100. Here, 50 cm = 50 / 100 = 0.5 meters. Therefore, 50 cm equals 0.5 m, which matches option (a).",
+      "as": "কাৰণ 1 মিটাৰ সমান 100 ছেণ্টিমিটাৰ হয়, গতিকে ছেণ্টিমিটাৰত দিয়া কোনো জোখ মিটাৰলৈ ৰূপান্তৰ কৰিবলৈ দিয়া মানটোক 100-ৰে হৰণ কৰিব লাগে। ইয়াত 50 ছে.মি. = 50 / 100 = 0.5 মিটাৰ হ'ব, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003992",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many centimeters are there in 800 mm?",
+      "as": "800 মি.মি.-ত কিমান ছে.মি. হ'ব?"
+    },
+    "options": {
+      "en": [
+        "0.8",
+        "8",
+        "80",
+        "800,000"
+      ],
+      "as": [
+        "0.8",
+        "8",
+        "80",
+        "800,000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since 1 centimeter is equal to 10 millimeters, we convert millimeters into centimeters by dividing by 10. Dividing 800 mm by 10 yields 800 / 10 = 80 cm. Hence, 800 mm equals 80 cm, matching option (c).",
+      "as": "যিহেতু 1 ছেণ্টিমিটাৰ সমান 10 মিলিমিটাৰ হয়, সেয়েহে মিলিমিটাৰক ছেণ্টিমিটাৰলৈ ৰূপান্তৰ কৰিবলৈ 10-ৰে হৰণ কৰিব লাগে। ইয়াত 800 মি.মি.-ক 10-ৰে হৰণ কৰিলে 800 / 10 = 80 ছে.মি. পোৱা যায়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003993",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many centimeters are there in 6 km?",
+      "as": "6 কি.মি.-ত কিমান ছে.মি. হ'ব?"
+    },
+    "options": {
+      "en": [
+        "60",
+        "600",
+        "6000",
+        "600,000"
+      ],
+      "as": [
+        "60",
+        "600",
+        "6000",
+        "600,000"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "First convert 6 km to meters by multiplying by 1000: 6 × 1000 = 6000 meters. Then convert meters to centimeters by multiplying by 100: 6000 × 100 = 600,000 cm. Thus, 6 km = 600,000 cm, matching option (d).",
+      "as": "প্ৰথমে 6 কি.মি.-ক 1000-ৰে পূৰণ কৰি মিটাৰলৈ নিলে 6 × 1000 = 6000 মিটাৰ হয়। তাৰ পিছত মিটাৰক 100-ৰে পূৰণ কৰি ছেণ্টিমিটাৰলৈ নিলে 6000 × 100 = 600,000 ছে.মি. পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003994",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many millimeters are there in 7 meters?",
+      "as": "7 মিটাৰত কিমান মি.মি. হ'ব?"
+    },
+    "options": {
+      "en": [
+        "70",
+        "700",
+        "7000",
+        "700,000"
+      ],
+      "as": [
+        "70",
+        "700",
+        "7000",
+        "700,000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "One meter equals 100 centimeters, and 1 centimeter equals 10 millimeters, so 1 meter = 100 × 10 = 1000 millimeters. Multiplying 7 meters by 1000 gives 7 × 100 × 10 = 7000 millimeters, which matches option (c).",
+      "as": "1 মিটাৰ মানে 100 ছেণ্টিমিটাৰ আৰু 1 ছেণ্টিমিটাৰ মানে 10 মিলিমিটাৰ, গতিকে 1 মিটাৰ = 100 × 10 = 1000 মিলিমিটাৰ। সেয়েহে 7 মিটাৰ = 7 × 100 × 10 = 7000 মিলিমিটাৰ হ'ব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003995",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "6 km 5 meters is equal to?",
+      "as": "6 কি.মি. 5 মিটাৰ কিমানৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "6500 meters",
+        "650 meters",
+        "6050 meters",
+        "6005 meters"
+      ],
+      "as": [
+        "6500 মিটাৰ",
+        "650 মিটাৰ",
+        "6050 মিটাৰ",
+        "6005 মিটাৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Convert 6 km into meters by multiplying by 1000: 6 × 1000 = 6000 meters. Adding the remaining 5 meters gives 6000 + 5 = 6005 meters. Therefore, 6 km 5 m equals 6005 meters, matching option (d).",
+      "as": "প্ৰথমে 6 কি.মি.-ক 1000-ৰে পূৰণ কৰি মিটাৰলৈ নিলে 6 × 1000 = 6000 মিটাৰ হয়। এতিয়া ইয়াৰ সৈতে বাকী 5 মিটাৰ যোগ কৰিলে 6000 + 5 = 6005 মিটাৰ পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003996",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "408 cm is equal to?",
+      "as": "408 ছে.মি. কিমানৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "4.08 meters",
+        "4.8 meters",
+        "40.8 meters",
+        "0.408 meters"
+      ],
+      "as": [
+        "4.08 মিটাৰ",
+        "4.8 মিটাৰ",
+        "40.8 মিটাৰ",
+        "0.408 মিটাৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Since 1 meter equals 100 centimeters, converting centimeters to meters requires dividing by 100. Dividing 408 by 100 gives 408 / 100 = 4.08 meters. Therefore, 408 cm is equal to 4.08 meters, matching option (a).",
+      "as": "যিহেতু 1 মিটাৰ সমান 100 ছেণ্টিমিটাৰ হয়, সেয়েহে ছেণ্টিমিটাৰক মিটাৰলৈ পৰিৱৰ্তন কৰিবলৈ দিয়া মানটোক 100-ৰে হৰণ কৰিব লাগে। 408-ক 100-ৰে হৰণ কৰিলে 408 / 100 = 4.08 মিটাৰ পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003997",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "97 mm is equal to?",
+      "as": "97 মি.মি. কিমানৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "0.97 cm",
+        "9.7 cm",
+        "0.097 cm",
+        "0.0097 cm"
+      ],
+      "as": [
+        "0.97 ছে.মি.",
+        "9.7 ছে.মি.",
+        "0.097 ছে.মি.",
+        "0.0097 ছে.মি."
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Because 1 centimeter equals 10 millimeters, converting millimeters to centimeters involves dividing the value by 10. Thus, 97 mm = 97 / 10 = 9.7 cm. Hence, the correct option is 9.7 cm, which matches option (b).",
+      "as": "কাৰণ 1 ছেণ্টিমিটাৰ সমান 10 মিলিমিটাৰ হয়, গতিকে মিলিমিটাৰত দিয়া কোনো জোখ ছেণ্টিমিটাৰলৈ ৰূপান্তৰ কৰিবলৈ মানটোক 10-ৰে হৰণ কৰিব লাগে। ইয়াত 97 মি.মি. = 97 / 10 = 9.7 ছে.মি. পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003998",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A girl has 16 cm 8 mm of black ribbon and 23 cm 6 mm of white ribbon. What is the total length of both ribbons?",
+      "as": "এজনী ছোৱালীৰ ওচৰত 16 ছে.মি. 8 মি.মি. ক'লা ফিটা আৰু 23 ছে.মি. 6 মি.মি. বগা ফিটা আছে। দুয়োডাল ফিটাৰ মুঠ দৈৰ্ঘ্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "40.4 cm",
+        "40.04 cm",
+        "40.14 cm",
+        "None of these"
+      ],
+      "as": [
+        "40.4 ছে.মি.",
+        "40.04 ছে.মি.",
+        "40.14 ছে.মি.",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "First convert both lengths into centimeters: 16 cm 8 mm = 16.8 cm and 23 cm 6 mm = 23.6 cm. Adding them together gives 16.8 + 23.6 = 40.4 cm. Therefore, the total length is 40.4 cm, matching option (a).",
+      "as": "প্ৰথমে দুয়োডাল ফিটাৰ দৈৰ্ঘ্য ছেণ্টিমিটাৰলৈ নিলে: 16 ছে.মি. 8 মি.মি. = 16.8 ছে.মি. আৰু 23 ছে.মি. 6 মি.মি. = 23.6 ছে.মি.। দুয়োটা যোগ কৰিলে 16.8 + 23.6 = 40.4 ছে.মি. পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-003999",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A 10 m 80 cm long rope is to be divided equally among 8 children. How long a rope will each child get?",
+      "as": "10 মিটাৰ 80 ছে.মি. দীঘল ৰছী এডাল 8 টা শিশুৰ মাজত সমানে ভগাই দিব লাগে। প্ৰতিটো শিশুৱে কিমান দীঘল ৰছী পাব?"
+    },
+    "options": {
+      "en": [
+        "13.5 m",
+        "1.35 m",
+        "1.80 m",
+        "2.25 m"
+      ],
+      "as": [
+        "13.5 মিটাৰ",
+        "1.35 মিটাৰ",
+        "1.80 মিটাৰ",
+        "2.25 মিটাৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert the total length of the rope into meters: 10 m 80 cm = 10.80 meters. Dividing this total length equally among 8 children gives 10.80 / 8 = 1.35 meters per child. Thus, each gets 1.35 m, matching option (b).",
+      "as": "প্ৰথমে ৰছীডালৰ মুঠ দৈৰ্ঘ্য মিটাৰলৈ নিলে 10 মিটাৰ 80 ছে.মি. = 10.80 মিটাৰ হয়। এই মুঠ দৈৰ্ঘ্যক 8 টা শিশুৰ মাজত সমানে ভগালে প্ৰতিজনে পাব 10.80 / 8 = 1.35 মিটাৰ, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004000",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "3 m 50 cm of cloth is required for one student's uniform. How much cloth is needed for 8 students?",
+      "as": "এজন ছাত্ৰৰ ইউনিফৰ্মৰ বাবে 3 মিটাৰ 50 ছে.মি. কাপোৰ লাগে। 8 জন ছাত্ৰৰ বাবে কিমান কাপোৰ লাগিব?"
+    },
+    "options": {
+      "en": [
+        "24.4 m",
+        "28 m",
+        "26 m",
+        "11.50 m"
+      ],
+      "as": [
+        "24.4 মিটাৰ",
+        "28 মিটাৰ",
+        "26 মিটাৰ",
+        "11.50 মিটাৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert the cloth required for one student into meters: 3 m 50 cm = 3.50 meters. To find the total cloth needed for 8 students, multiply by 8: 3.50 × 8 = 28.00 meters, which matches option (b).",
+      "as": "এজন ছাত্ৰৰ বাবে লগা কাপোৰ মিটাৰত লিখিলে 3 মিটাৰ 50 ছে.মি. = 3.50 মিটাৰ হয়। এতিয়া 8 জন ছাত্ৰৰ বাবে মুঠ কাপোৰ উলিয়াবলৈ 8-ৰে পূৰণ কৰিলে 3.50 × 8 = 28.00 মিটাৰ পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004001",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Five equal bundles of wire contain 127 m 50 cm of wire in total. How much wire will be there in one bundle?",
+      "as": "তাঁৰৰ পাঁচটা সমান বাণ্ডিলত মুঠ 127 মিটাৰ 50 ছে.মি. তাঁৰ আছে। তেন্তে এটা বাণ্ডিলত কিমান তাঁৰ থাকিব?"
+    },
+    "options": {
+      "en": [
+        "25 m",
+        "25.5 m",
+        "25.25 m",
+        "None of these"
+      ],
+      "as": [
+        "25 মিটাৰ",
+        "25.5 মিটাৰ",
+        "25.25 মিটাৰ",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Express the total length of wire in meters: 127 m 50 cm = 127.50 meters. Since this total length is divided equally among 5 bundles, one bundle contains 127.50 / 5 = 25.50 meters of wire, matching option (b).",
+      "as": "মুঠ তাঁৰৰ দৈৰ্ঘ্য মিটাৰত প্ৰকাশ কৰিলে 127 মিটাৰ 50 ছে.মি. = 127.50 মিটাৰ হয়। যিহেতু এই মুঠ তাঁৰ 5 টা সমান বাণ্ডিলত আছে, গতিকে এটা বাণ্ডিলত থাকিব 127.50 / 5 = 25.50 মিটাৰ তাঁৰ, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004002",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One weaver weaves 2 m 25 cm of cloth in one day. How much cloth will five weavers weave in five days?",
+      "as": "এজন শিপিনীয়ে এদিনত 2 মিটাৰ 25 ছে.মি. কাপোৰ বয়। তেন্তে পাঁচজন শিপিনীয়ে পাঁচ দিনত কিমান কাপোৰ ব'ব?"
+    },
+    "options": {
+      "en": [
+        "11.25 m",
+        "86.25 m",
+        "56.25 m",
+        "56.52 m"
+      ],
+      "as": [
+        "11.25 মিটাৰ",
+        "86.25 মিটাৰ",
+        "56.25 মিটাৰ",
+        "56.52 মিটাৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "One weaver weaves 2 m 25 cm = 2.25 meters per day. Therefore, 5 weavers weave 2.25 × 5 = 11.25 meters in 1 day. In 5 days, they will weave 11.25 × 5 = 56.25 meters of cloth, matching option (c).",
+      "as": "এজন শিপিনীয়ে এদিনত 2 মিটাৰ 25 ছে.মি. = 2.25 মিটাৰ কাপোৰ বয়। গতিকে 5 জন শিপিনীয়ে এদিনত 2.25 × 5 = 11.25 মিটাৰ কাপোৰ ব'ব। সেইদৰে 5 দিনত মুঠ 11.25 × 5 = 56.25 মিটাৰ কাপোৰ ব'ব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004003",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Out of a 3 km road, 950 meters have been constructed. How much road still remains to be constructed?",
+      "as": "3 কি.মি. ৰাস্তাৰ ভিতৰত 950 মিটাৰ নিৰ্মাণ কৰা হৈছে। এতিয়াও কিমান ৰাস্তা নিৰ্মাণ কৰিবলৈ বাকী আছে?"
+    },
+    "options": {
+      "en": [
+        "2.5 km",
+        "2.25 km",
+        "2.05 km",
+        "22.5 m"
+      ],
+      "as": [
+        "2.5 কি.মি.",
+        "2.25 কি.মি.",
+        "2.05 কি.মি.",
+        "22.5 মিটাৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Convert 3 km to meters: 3 × 1000 = 3000 meters. Subtracting the constructed 950 meters leaves 3000 - 950 = 2050 meters. Converting 2050 meters back into kilometers by dividing by 1000 gives 2.05 km, matching option (c).",
+      "as": "3 কি.মি.-ক মিটাৰলৈ নিলে 3 × 1000 = 3000 মিটাৰ হয়। ইয়াৰ পৰা নিৰ্মাণ হোৱা 950 মিটাৰ বিয়োগ কৰিলে বাকী থাকে 3000 - 950 = 2050 মিটাৰ। ইয়াক 1000-ৰে হৰণ কৰি কি.মি.-লৈ নিলে 2.05 কি.মি. হয়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004004",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Out of a distance of 45 km, Vandana walked 5 km on foot and covered the remaining distance by bicycle in 8 hours. What distance did she cover per hour by bicycle?",
+      "as": "বন্দনাই 45 কি.মি. দূৰত্বৰ ভিতৰত 5 কি.মি. খোজকাঢ়ি আৰু বাকী দূৰত্ব 8 ঘণ্টাত চাইকেলেৰে অতিক্ৰম কৰিলে। তেওঁ চাইকেলেৰে প্ৰতি ঘণ্টাত কিমান দূৰত্ব অতিক্ৰম কৰিলে?"
+    },
+    "options": {
+      "en": [
+        "4 km",
+        "5 km",
+        "6 km",
+        "3 m"
+      ],
+      "as": [
+        "4 কি.মি.",
+        "5 কি.মি.",
+        "6 কি.মি.",
+        "3 মিটাৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The distance covered by bicycle is 45 - 5 = 40 km. Since she took 8 hours to cover these 40 km on the bicycle, the distance covered per hour is 40 / 8 = 5 km, which matches option (b).",
+      "as": "চাইকেলেৰে অতিক্ৰম কৰা দূৰত্ব = 45 - 5 = 40 কি.মি.। যিহেতু তেওঁ এই 40 কি.মি. দূৰত্ব 8 ঘণ্টাত চাইকেলেৰে গৈছে, সেয়েহে প্ৰতি ঘণ্টাত অতিক্ৰম কৰা দূৰত্ব হ'ব 40 / 8 = 5 কি.মি., যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004005",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Jasbir had 20 meters of cloth. He cut 25 pieces of 70 cm each and sold them. How much cloth is left with him?",
+      "as": "জছবীৰৰ ওচৰত 20 মিটাৰ কাপোৰ আছিল। তেওঁ 70 ছে.মি.কৈ 25 টুকুৰা কাটি বিক্ৰী কৰিলে। এতিয়া তেওঁৰ ওচৰত কিমান কাপোৰ বাকী থাকিল?"
+    },
+    "options": {
+      "en": [
+        "2 m",
+        "2.05 m",
+        "2.50 m",
+        "17.50 m"
+      ],
+      "as": [
+        "2 মিটাৰ",
+        "2.05 মিটাৰ",
+        "2.50 মিটাৰ",
+        "17.50 মিটাৰ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "One piece measures 70 cm = 0.70 meters. The total length of 25 such pieces is 25 × 0.70 = 17.50 meters. Subtracting this from the original 20 meters leaves 20 - 17.50 = 2.50 meters of cloth, matching option (c).",
+      "as": "এটুকুৰা কাপোৰৰ দৈৰ্ঘ্য = 70 ছে.মি. = 0.70 মিটাৰ। তেন্তে 25 টুকুৰা কাপোৰৰ মুঠ দৈৰ্ঘ্য হ'ব 25 × 0.70 = 17.50 মিটাৰ। প্ৰাৰম্ভিক 20 মিটাৰৰ পৰা এইটো বিয়োগ কৰিলে 20 - 17.50 = 2.50 মিটাৰ বাকী থাকে, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004006",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One bale (thaan) of cloth contains 49 m 50 cm of cloth. How much cloth will come in 3 such bales?",
+      "as": "এটা থানত 49 মিটাৰ 50 ছে.মি. কাপোৰ থাকে। তেনেহ'লে তেনেকুৱা 3 টা থানত কিমান কাপোৰ থাকিব?"
+    },
+    "options": {
+      "en": [
+        "148 m",
+        "148.5 m",
+        "148.05 m",
+        "52.50 m"
+      ],
+      "as": [
+        "148 মিটাৰ",
+        "148.5 মিটাৰ",
+        "148.05 মিটাৰ",
+        "52.50 মিটাৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert the length of cloth in one bale into meters: 49 m 50 cm = 49.5 meters. To find the total length in 3 identical bales, multiply by 3: 49.5 × 3 = 148.5 meters, which matches option (b).",
+      "as": "এটা থানত থকা কাপোৰৰ দৈৰ্ঘ্য মিটাৰত লিখিলে 49 মিটাৰ 50 ছে.মি. = 49.5 মিটাৰ হয়। তেনেকুৱা 3 টা থানত থকা মুঠ কাপোৰৰ দৈৰ্ঘ্য উলিয়াবলৈ 3-ৰে পূৰণ কৰিলে 49.5 × 3 = 148.5 মিটাৰ পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004007",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Zarina requires 2 m 85 cm of cloth for her salwar and 2 m 40 cm for her kurta. If she bought 5 meters of cloth, how much more cloth does she need to get the suit stitched?",
+      "as": "জৰিনাৰ ছালোৱাৰত 2 মিটাৰ 85 ছে.মি. আৰু কুৰ্তাত 2 মিটাৰ 40 ছে.মি. কাপোৰ লাগে। যদি তেওঁ 5 মিটাৰ কাপোৰ কিনিলে, তেন্তে চুট চিলাবলৈ আৰু কিমান কাপোৰ লাগিব?"
+    },
+    "options": {
+      "en": [
+        "25 cm",
+        "2.5 cm",
+        "2.5 m",
+        "25 m"
+      ],
+      "as": [
+        "25 ছে.মি.",
+        "2.5 ছে.মি.",
+        "2.5 মিটাৰ",
+        "25 মিটাৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total cloth required = 2.85 m + 2.40 m = 5.25 meters. Since Zarina already bought 5 meters, the additional cloth needed is 5.25 - 5 = 0.25 meters. Converting 0.25 m to centimeters gives 0.25 × 100 = 25 cm, matching option (a).",
+      "as": "মুঠ প্ৰয়োজনীয় কাপোৰ = 2.85 + 2.40 = 5.25 মিটাৰ। যিহেতু জৰিনাই 5 মিটাৰ কাপোৰ কিনিছে, গতিকে আৰু অতিৰিক্ত কাপোৰ লাগিব 5.25 - 5 = 0.25 মিটাৰ = 25 ছে.মি., যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004008",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Gafoor's farm produced 25 kg 800 g of potatoes and 28 kg 700 g of tomatoes. What is the total weight of vegetables produced in the farm?",
+      "as": "গফুৰৰ খেতিত 25 কি.গ্ৰা. 800 গ্ৰাম আলু আৰু 28 কি.গ্ৰা. 700 গ্ৰাম বিলাহী উৎপাদন হ'ল। খেতিত মুঠ কিমান শাক-পাচলি উৎপাদন হ'ল?"
+    },
+    "options": {
+      "en": [
+        "53 kg 100 g",
+        "3 kg 300 g",
+        "54 kg 700 g",
+        "54 kg 500 g"
+      ],
+      "as": [
+        "53 কি.গ্ৰা. 100 গ্ৰাম",
+        "3 কি.গ্ৰা. 300 গ্ৰাম",
+        "54 কি.গ্ৰা. 700 গ্ৰাম",
+        "54 কি.গ্ৰা. 500 গ্ৰাম"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Convert both weights into kilograms: 25 kg 800 g = 25.800 kg and 28 kg 700 g = 28.700 kg. Adding them gives 25.800 + 28.700 = 54.500 kg, which equals 54 kg 500 g, matching option (d).",
+      "as": "প্ৰথমে দুয়োটা ওজন কিলোগ্ৰামত লিখিলে: 25 কি.গ্ৰা. 800 গ্ৰাম = 25.800 কি.গ্ৰা. আৰু 28 কি.গ্ৰা. 700 গ্ৰাম = 28.700 কি.গ্ৰা.। এতিয়া দুয়োটা যোগ কৰিলে 25.800 + 28.700 = 54.500 কি.গ্ৰা. অৰ্থাৎ 54 কি.গ্ৰা. 500 গ্ৰাম পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004009",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Urmila took 15 kg 250 g of peanuts to the market and sold 12 kg 750 g during the day. How many peanuts are left with her now?",
+      "as": "উৰ্মিলাই 15 কি.গ্ৰা. 250 গ্ৰাম বাদাম লৈ বজাৰলৈ গৈ দিনটোত 12 কি.গ্ৰা. 750 গ্ৰাম বাদাম বিক্ৰী কৰিলে। এতিয়া তেওঁৰ ওচৰত কিমান বাদাম বাকী থাকিল?"
+    },
+    "options": {
+      "en": [
+        "28 kg",
+        "2 kg 500 g",
+        "2 kg 900 g",
+        "None of these"
+      ],
+      "as": [
+        "28 কি.গ্ৰা.",
+        "2 কি.গ্ৰা. 500 গ্ৰাম",
+        "2 কি.গ্ৰা. 900 গ্ৰাম",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Express the weights in kilograms: initial quantity = 15.250 kg and sold quantity = 12.750 kg. Subtracting the sold quantity from the initial quantity gives 15.250 - 12.750 = 2.500 kg, which is 2 kg 500 g, matching option (b).",
+      "as": "ওজনবোৰ কিলোগ্ৰামত লিখিলে: মুঠ বাদাম = 15.250 কি.গ্ৰা. আৰু বিক্ৰী কৰা বাদাম = 12.750 কি.গ্ৰা.। বিয়োগ কৰিলে বাকী থকা বাদাম হ'ব 15.250 - 12.750 = 2.500 কি.গ্ৰা. অৰ্থাৎ 2 কি.গ্ৰা. 500 গ্ৰাম, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004010",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One packet contains 500 grams of pure ghee. How much ghee will be there in 5 such packets in total?",
+      "as": "এটা পেকেটত 500 গ্ৰাম বিশুদ্ধ ঘিউ থাকে। তেনেকুৱা 5 টা পেকেটত মুঠ কিমান ঘিউ থাকিব?"
+    },
+    "options": {
+      "en": [
+        "505 g",
+        "1 kg 500 g",
+        "2 kg 500 g",
+        "None of these"
+      ],
+      "as": [
+        "505 গ্ৰাম",
+        "1 কি.গ্ৰা. 500 গ্ৰাম",
+        "2 কি.গ্ৰা. 500 গ্ৰাম",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Each packet weighs 500 grams. Therefore, the total weight of 5 packets is 500 × 5 = 2500 grams. Since 1 kg = 1000 grams, 2500 grams equals 2 kg 500 g, which matches option (c).",
+      "as": "এটা পেকেটত 500 গ্ৰাম ঘিউ থাকে। গতিকে তেনেকুৱা 5 টা পেকেটত মুঠ ঘিউ থাকিব 500 × 5 = 2500 গ্ৰাম। যিহেতু 1 কি.গ্ৰা. = 1000 গ্ৰাম, সেয়েহে 2500 গ্ৰাম মানে 2 কি.গ্ৰা. 500 গ্ৰাম, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004011",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "1 kg 800 g of turmeric is to be filled equally into 9 packets. How much turmeric will go into each packet?",
+      "as": "1 কি.গ্ৰা. 800 গ্ৰাম হালধি 9 টা পেকেটত সমানে ভৰাব লাগে। প্ৰতিটো পেকেটত কিমান হালধি ভৰোৱা হ'ব?"
+    },
+    "options": {
+      "en": [
+        "100 g",
+        "200 g",
+        "400 g",
+        "800 g"
+      ],
+      "as": [
+        "100 গ্ৰাম",
+        "200 গ্ৰাম",
+        "400 গ্ৰাম",
+        "800 গ্ৰাম"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert 1 kg 800 g completely into grams: 1000 + 800 = 1800 grams. Dividing this total quantity equally into 9 packets gives 1800 / 9 = 200 grams per packet, which matches option (b).",
+      "as": "প্ৰথমে 1 কি.গ্ৰা. 800 গ্ৰামক সম্পূৰ্ণকৈ গ্ৰামলৈ নিলে 1000 + 800 = 1800 গ্ৰাম হয়। এই মুঠ পৰিমাণক 9 টা পেকেটত সমানে ভাগ কৰিলে প্ৰতিটো পেকেটত হ'ব 1800 / 9 = 200 গ্ৰাম, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004012",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Three heaps contain 20 quintal 15 kg, 15 quintal 38 kg, and 18 quintal 87 kg of maize respectively. How many sacks of 40 kg each will be filled from this maize?",
+      "as": "তিনিটা দমত ক্ৰমে 20 কুইণ্টল 15 কি.গ্ৰা., 15 কুইণ্টল 38 কি.গ্ৰা. আৰু 18 কুইণ্টল 87 কি.গ্ৰা. মাকৈ আছে। এই মাকৈৰে 40 কি.গ্ৰা.কৈ কিমানটা বস্তা ভৰাব পৰা যাব?"
+    },
+    "options": {
+      "en": [
+        "125",
+        "544",
+        "136",
+        "236"
+      ],
+      "as": [
+        "125",
+        "544",
+        "136",
+        "236"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since 1 quintal = 100 kg, the three heaps weigh 2015 kg, 1538 kg, and 1887 kg respectively. Their total weight is 2015 + 1538 + 1887 = 5440 kg. Dividing by 40 kg per sack gives 5440 / 40 = 136 sacks, matching option (c).",
+      "as": "যিহেতু 1 কুইণ্টল = 100 কি.গ্ৰা., সেয়েহে দম তিনিটাৰ ওজন ক্ৰমে 2015 কি.গ্ৰা., 1538 কি.গ্ৰা. আৰু 1887 কি.গ্ৰা.। মুঠ মাকৈ = 2015 + 1538 + 1887 = 5440 কি.গ্ৰা.। 40 কি.গ্ৰা.কৈ বস্তাৰ সংখ্যা হ'ব 5440 / 40 = 136, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004013",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A trader had 80 metric tonnes, 65 metric tonnes, and 48 metric tonnes of rice in three godowns respectively. Out of this, 53 quintals of rice got spoiled. How much good rice is left in the godowns?",
+      "as": "এজন ব্যৱসায়ীৰ তিনিটা গুদামত ক্ৰমে 80 মেট্ৰিক টন, 65 মেট্ৰিক টন আৰু 48 মেট্ৰিক টন চাউল আছিল। ইয়াৰে 53 কুইণ্টল চাউল নষ্ট হ'ল। গুদামত কিমান ভাল চাউল বাকী থাকিল?"
+    },
+    "options": {
+      "en": [
+        "187.7 metric tonnes",
+        "18.77 metric tonnes",
+        "18.27 metric tonnes",
+        "None of these"
+      ],
+      "as": [
+        "187.7 মেট্ৰিক টন",
+        "18.77 মেট্ৰিক টন",
+        "18.27 মেট্ৰিক টন",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total rice in the three godowns = 80 + 65 + 48 = 193 metric tonnes. Since 1 metric tonne = 10 quintals, 53 quintals = 5.3 metric tonnes. Subtracting the spoiled rice leaves 193 - 5.3 = 187.7 metric tonnes, matching option (a).",
+      "as": "তিনিটা গুদামত মুঠ চাউল = 80 + 65 + 48 = 193 মেট্ৰিক টন। যিহেতু 1 মেট্ৰিক টন = 10 কুইণ্টল, সেয়েহে নষ্ট হোৱা 53 কুইণ্টল = 5.3 মেট্ৰিক টন। গতিকে ভাল চাউল বাকী থাকিল 193 - 5.3 = 187.7 মেট্ৰিক টন, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004014",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A mill sent 5 trucks of sugar to a trader, with 16 metric tonnes of sugar in each truck. However, the trader kept only 60 metric tonnes 8 quintals of sugar and returned the rest. How much sugar did the trader return?",
+      "as": "এটা মিলে 5 ট্ৰাক চেনি ব্যৱসায়ীলৈ পঠিয়ালে, প্ৰতিখন ট্ৰাকত 16 মেট্ৰিক টন চেনি আছিল। কিন্তু ব্যৱসায়ীজনে কেৱল 60 মেট্ৰিক টন 8 কুইণ্টল চেনি ৰাখি বাকীখিনি ঘূৰাই দিলে। ব্যৱসায়ীজনে কিমান চেনি ঘূৰাই দিলে?"
+    },
+    "options": {
+      "en": [
+        "208 quintals",
+        "192 quintals",
+        "222 quintals",
+        "19.2 quintals"
+      ],
+      "as": [
+        "208 কুইণ্টল",
+        "192 কুইণ্টল",
+        "222 কুইণ্টল",
+        "19.2 কুইণ্টল"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total sugar sent = 5 × 16 = 80 metric tonnes. The trader kept 60 metric tonnes 8 quintals = 60.8 metric tonnes. The returned sugar is 80 - 60.8 = 19.2 metric tonnes, which equals 19.2 × 10 = 192 quintals, matching option (b).",
+      "as": "মুঠ পঠিওৱা চেনি = 5 × 16 = 80 মেট্ৰিক টন। ব্যৱসায়ীজনে ৰখা চেনি = 60.8 মেট্ৰিক টন। গতিকে ঘূৰাই দিয়া চেনি = 80 - 60.8 = 19.2 মেট্ৰিক টন, যাক 10-ৰে পূৰণ কৰিলে 192 কুইণ্টল পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004015",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Four traders jointly ordered 8 trucks of rice. Each truck has 15 metric tonnes 5 quintals of rice. If the four traders divide the rice equally, how much rice will each get?",
+      "as": "চাৰিজন ব্যৱসায়ীয়ে মিলি 8 ট্ৰাক চাউল অৰ্ডাৰ কৰিলে। প্ৰতিখন ট্ৰাকত 15 মেট্ৰিক টন 5 কুইণ্টল চাউল আছে। যদি চাৰিওজনে চাউলখিনি সমানে ভগাই লয়, তেন্তে প্ৰত্যেকে কিমান চাউল পাব?"
+    },
+    "options": {
+      "en": [
+        "31 metric tonnes",
+        "32 metric tonnes",
+        "35 metric tonnes",
+        "None of these"
+      ],
+      "as": [
+        "31 মেট্ৰিক টন",
+        "32 মেট্ৰিক টন",
+        "35 মেট্ৰিক টন",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Each truck carries 15 metric tonnes 5 quintals = 15.5 metric tonnes. The total rice in 8 trucks is 8 × 15.5 = 124 metric tonnes. Dividing this equally among 4 traders gives 124 / 4 = 31 metric tonnes each, matching option (a).",
+      "as": "প্ৰতিখন ট্ৰাকত 15 মেট্ৰিক টন 5 কুইণ্টল = 15.5 মেট্ৰিক টন চাউল আছে। গতিকে 8 খন ট্ৰাকত মুঠ চাউল = 8 × 15.5 = 124 মেট্ৰিক টন। 4 জন ব্যৱসায়ীৰ মাজত সমানে ভগালে প্ৰত্যেকে পাব 124 / 4 = 31 মেট্ৰিক টন, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004016",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 82 quintals 32 kg and 77 quintals 92 kg of wheat are divided equally among four persons, how much will each get?",
+      "as": "82 কুইণ্টল 32 কি.গ্ৰা. আৰু 77 কুইণ্টল 92 কি.গ্ৰা. ঘেঁহু চাৰিজন ব্যক্তিৰ মাজত সমানে ভগাই দিলে প্ৰত্যেকে কিমান পাব?"
+    },
+    "options": {
+      "en": [
+        "42 quintals 60 kg",
+        "46 quintals",
+        "40 quintals 6 kg",
+        "None of these"
+      ],
+      "as": [
+        "42 কুইণ্টল 60 কি.গ্ৰা.",
+        "46 কুইণ্টল",
+        "40 কুইণ্টল 6 কি.গ্ৰা.",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Adding the two quantities of wheat gives 82.32 + 77.92 = 160.24 quintals. Dividing 160.24 quintals equally among 4 persons gives 160.24 / 4 = 40.06 quintals, which is 40 quintals 6 kg, matching option (c).",
+      "as": "দুয়োটা ঘেঁহুৰ পৰিমাণ যোগ কৰিলে 82.32 + 77.92 = 160.24 কুইণ্টল হয়। ইয়াক 4 জনৰ মাজত সমানে ভগালে প্ৰত্যেকে পাব 160.24 / 4 = 40.06 কুইণ্টল, অৰ্থাৎ 40 কুইণ্টল 6 কি.গ্ৰা., যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004017",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A milkman has 20 liters 50 ml and 25 liters 200 ml of milk in two tanks respectively. What is the total quantity of milk with the milkman?",
+      "as": "এজন গোৱালৰ দুটা টেংকত ক্ৰমে 20 লিটাৰ 50 মি.লি. আৰু 25 লিটাৰ 200 মি.লি. গাখীৰ আছে। গোৱালজনৰ ওচৰত মুঠ কিমান গাখীৰ আছে?"
+    },
+    "options": {
+      "en": [
+        "45.025 liters",
+        "45.700 liters",
+        "45.250 liters",
+        "None of these"
+      ],
+      "as": [
+        "45.025 লিটাৰ",
+        "45.700 লিটাৰ",
+        "45.250 লিটাৰ",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since 1 liter equals 1000 milliliters, convert both quantities into liters: 20 L 50 mL = 20.050 liters and 25 L 200 mL = 25.200 liters. Adding them together gives 20.050 + 25.200 = 45.250 liters, which matches option (c).",
+      "as": "দুয়োটা পৰিমাণ লিটাৰত প্ৰকাশ কৰিলে: 20 লিটাৰ 50 মি.লি. = 20.050 লিটাৰ আৰু 25 লিটাৰ 200 মি.লি. = 25.200 লিটাৰ। দুয়োটা যোগ কৰিলে 20.050 + 25.200 = 45.250 লিটাৰ পোৱা যায়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004018",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Vandana filled 3 liters of petrol in her moped. After one week, 900 ml of petrol was left in the moped. How much petrol was consumed?",
+      "as": "বন্দনাই নিজৰ মপেডত 3 লিটাৰ পেট্ৰ'ল ভৰালে। এসপ্তাহৰ পিছত মপেডত 900 মি.লি. পেট্ৰ'ল বাকী থাকিল, তেন্তে কিমান পেট্ৰ'ল খৰচ হ'ল?"
+    },
+    "options": {
+      "en": [
+        "1 liter 100 ml",
+        "2 liters 100 ml",
+        "3 liters 900 ml",
+        "None of these"
+      ],
+      "as": [
+        "1 লিটাৰ 100 মি.লি.",
+        "2 লিটাৰ 100 মি.লি.",
+        "3 লিটাৰ 900 মি.লি.",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Convert 3 liters and 900 ml into liters: 3.000 liters and 0.900 liters. Subtracting the remaining petrol from the initial amount gives 3.000 - 0.900 = 2.100 liters, which is 2 liters 100 ml, matching option (b).",
+      "as": "3 লিটাৰ আৰু 900 মি.লি.-ক লিটাৰত লিখিলে ক্ৰমে 3.000 লিটাৰ আৰু 0.900 লিটাৰ হয়। প্ৰাৰম্ভিক পেট্ৰ'লৰ পৰা বাকী থকা পেট্ৰ'ল বিয়োগ কৰিলে 3.000 - 0.900 = 2.100 লিটাৰ অৰ্থাৎ 2 লিটাৰ 100 মি.লি. পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004019",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "One packet of edible oil contains 1 liter 80 ml of oil. Lakshmi bought 7 such packets. How much total oil did she buy?",
+      "as": "খোৱা তেলৰ এটা পেকেটত 1 লিটাৰ 80 মি.লি. তেল থাকে। লক্ষ্মীয়ে তেনেকুৱা 7 টা পেকেট কিনিলে। তেওঁ মুঠ কিমান তেল কিনিলে?"
+    },
+    "options": {
+      "en": [
+        "12 liters 600 ml",
+        "7 liters 560 ml",
+        "8 liters 80 ml",
+        "7 liters 56 ml"
+      ],
+      "as": [
+        "12 লিটাৰ 600 মি.লি.",
+        "7 লিটাৰ 560 মি.লি.",
+        "8 লিটাৰ 80 মি.লি.",
+        "7 লিটাৰ 56 মি.লি."
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Express the oil in one packet in liters: 1 liter 80 ml = 1.080 liters. Multiplying by 7 packets gives 1.080 × 7 = 7.560 liters, which is equal to 7 liters 560 ml, matching option (b).",
+      "as": "এটা পেকেটত থকা তেল লিটাৰত প্ৰকাশ কৰিলে 1 লিটাৰ 80 মি.লি. = 1.080 লিটাৰ হয়। এনেকুৱা 7 টা পেকেটৰ বাবে মুঠ তেল হ'ব 1.080 × 7 = 7.560 লিটাৰ অৰ্থাৎ 7 লিটাৰ 560 মি.লি., যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004020",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "8 liters 400 ml of milk was distributed equally among 8 wrestlers of an akhara. How much milk did each wrestler get?",
+      "as": "এটা আখৰাৰ 8 জন মল্লযুঁজাৰুৰ মাজত 8 লিটাৰ 400 মি.লি. গাখীৰ সমানে ভগাই দিয়া হ'ল। প্ৰতিজন মল্লযুঁজাৰুৱে কিমান গাখীৰ পালে?"
+    },
+    "options": {
+      "en": [
+        "1 liter 50 ml",
+        "1 liter 500 ml",
+        "2 liters 50 ml",
+        "None of these"
+      ],
+      "as": [
+        "1 লিটাৰ 50 মি.লি.",
+        "1 লিটাৰ 500 মি.লি.",
+        "2 লিটাৰ 50 মি.লি.",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Express the total milk in liters: 8 liters 400 ml = 8.400 liters. Dividing this quantity equally among 8 wrestlers gives 8.400 / 8 = 1.050 liters per wrestler, which equals 1 liter 50 ml, matching option (a).",
+      "as": "মুঠ গাখীৰ লিটাৰত লিখিলে 8 লিটাৰ 400 মি.লি. = 8.400 লিটাৰ হয়। এই গাখীৰ 8 জন মল্লযুঁজাৰুৰ মাজত সমানে ভগাই দিলে প্ৰতিজনে পাব 8.400 / 8 = 1.050 লিটাৰ অৰ্থাৎ 1 লিটাৰ 50 মি.লি., যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004021",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A tank contains 400 liters of water. After using 12 liters 500 ml of water, the remaining water is filled into 25 cans of equal capacity. How much water will go into each can?",
+      "as": "এটা টেংকত 400 লিটাৰ পানী আছে। ইয়াৰে 12 লিটাৰ 500 মি.লি. পানী ব্যৱহাৰ কৰাৰ পিছত বাকী থকা পানী সমান ক্ষমতাৰ 25 টা ডব্বাত ভৰালে প্ৰতিটো ডব্বাত কিমান পানী থাকিব?"
+    },
+    "options": {
+      "en": [
+        "387.5 L",
+        "38.7 L",
+        "15.5 L",
+        "155 L"
+      ],
+      "as": [
+        "387.5 লি.",
+        "38.7 লি.",
+        "15.5 লি.",
+        "155 লি."
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Remaining water after using 12.5 liters = 400 - 12.5 = 387.5 liters. When this remaining water is divided equally into 25 cans, each can holds 387.5 / 25 = 15.5 liters, which matches option (c).",
+      "as": "12.5 লিটাৰ পানী ব্যৱহাৰ কৰাৰ পিছত বাকী থকা পানী = 400 - 12.5 = 387.5 লিটাৰ। এই বাকী পানী 25 টা ডব্বাত সমানে ভৰালে প্ৰতিটো ডব্বাত থাকিব 387.5 / 25 = 15.5 লিটাৰ, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004022",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Rohit the confectioner received 28 liters and 35 liters of milk from two milkmen respectively. Out of this, he used 40 liters 750 ml of milk to make mava. How much milk is left?",
+      "as": "ৰোহিত মৈৰাক দুজন গোৱালে ক্ৰমে 28 লিটাৰ আৰু 35 লিটাৰ গাখীৰ দিলে। ইয়াৰে তেওঁ 40 লিটাৰ 750 মি.লি. গাখীৰেৰে মাৱা বনালে, তেন্তে কিমান গাখীৰ বাকী থাকিল?"
+    },
+    "options": {
+      "en": [
+        "103.750 L",
+        "22.250 L",
+        "22.750 L",
+        "None of these"
+      ],
+      "as": [
+        "103.750 লিটাৰ",
+        "22.250 লিটাৰ",
+        "22.750 লিটাৰ",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total milk received by Rohit = 28 + 35 = 63 liters. Subtracting the 40 liters 750 ml (40.750 L) used for making mava gives 63 - 40.750 = 22.250 liters of milk remaining, which matches option (b).",
+      "as": "ৰোহিতে দুজন গোৱালৰ পৰা পোৱা মুঠ গাখীৰ = 28 + 35 = 63 লিটাৰ। মাৱা বনাবলৈ খৰচ কৰা 40 লিটাৰ 750 মি.লি. (40.750 লিটাৰ) গাখীৰ বিয়োগ কৰিলে বাকী থাকে 63 - 40.750 = 22.250 লিটাৰ গাখীৰ, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004023",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A drum contains 220 liters of kerosene. From it, 15 jerrycans of capacity 10 liters 500 ml each were filled. How much kerosene is left in the drum?",
+      "as": "এটা ড্ৰামত 220 লিটাৰ কেৰাচিন আছে। ইয়াৰে 10 লিটাৰ 500 মি.লি. ক্ষমতাৰ 15 টা জেৰিকেন ভৰ্তি কৰা হ'ল। ড্ৰামত কিমান কেৰাচিন বাকী থাকিল?"
+    },
+    "options": {
+      "en": [
+        "377.500 L",
+        "209.500 L",
+        "62.500 L",
+        "None of these"
+      ],
+      "as": [
+        "377.500 লিটাৰ",
+        "209.500 লিটাৰ",
+        "62.500 লিটাৰ",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Each jerrycan holds 10.5 liters. The total kerosene filled into 15 jerrycans is 15 × 10.5 = 157.5 liters. Subtracting this from 220 liters leaves 220 - 157.5 = 62.500 liters in the drum, matching option (c).",
+      "as": "প্ৰতিটো জেৰিকেনত 10.5 লিটাৰ কেৰাচিন ধৰে। গতিকে 15 টা জেৰিকেনত ভৰোৱা মুঠ কেৰাচিন = 15 × 10.5 = 157.5 লিটাৰ। 220 লিটাৰৰ পৰা এইখিনি বিয়োগ কৰিলে 220 - 157.5 = 62.500 লিটাৰ বাকী থাকে, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004024",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Amrita did sewing work for a total of 5 hours over two days. If she worked for 2 hours 53 minutes 20 seconds on the first day, for how long did she sew on the second day?",
+      "as": "অমৃতাই দুদিনত মুঠ 5 ঘণ্টা চিলাইৰ কাম কৰিলে। যদি তেওঁ প্ৰথম দিনা 2 ঘণ্টা 53 মিনিট 20 ছেকেণ্ড কাম কৰিলে, তেন্তে দ্বিতীয় দিনা কিমান সময় চিলাইৰ কাম কৰিলে?"
+    },
+    "options": {
+      "en": [
+        "2 hr 6 min 20 sec",
+        "2 hr 7 min 40 sec",
+        "2 hr 6 min 40 sec",
+        "None of these"
+      ],
+      "as": [
+        "2 ঘণ্টা 6 মিনিট 20 ছেকেণ্ড",
+        "2 ঘণ্টা 7 মিনিট 40 ছেকেণ্ড",
+        "2 ঘণ্টা 6 মিনিট 40 ছেকেণ্ড",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Write 5 hours as 4 hours 59 minutes 60 seconds so we can subtract easily. Subtracting 2 hours 53 minutes 20 seconds gives (4 - 2) hr (59 - 53) min (60 - 20) sec = 2 hours 6 minutes 40 seconds, matching option (c).",
+      "as": "বিয়োগ কৰাৰ সুবিধাৰ বাবে 5 ঘণ্টাক 4 ঘণ্টা 59 মিনিট 60 ছেকেণ্ড হিচাপে লিখি ল'ব পাৰি। ইয়াৰ পৰা 2 ঘণ্টা 53 মিনিট 20 ছেকেণ্ড বিয়োগ কৰিলে 2 ঘণ্টা 6 মিনিট 40 ছেকেণ্ড পোৱা যায়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004025",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A swimmer takes 2 hours 35 minutes 50 seconds to swim across a river and 3 hours 45 minutes 20 seconds to swim back. How much total time did the swimmer take for the round trip?",
+      "as": "এজন সাঁতোৰবিদে নদীৰ সিপাৰলৈ যাবলৈ 2 ঘণ্টা 35 মিনিট 50 ছেকেণ্ড আৰু উভতি আহিবলৈ 3 ঘণ্টা 45 মিনিট 20 ছেকেণ্ড সময় লয়। অহা-যোৱাত তেওঁৰ মুঠ কিমান সময় লাগিল?"
+    },
+    "options": {
+      "en": [
+        "5 hr 21 min 20 sec",
+        "6 hr 21 min 10 sec",
+        "6 hr 10 min 30 sec",
+        "None of these"
+      ],
+      "as": [
+        "5 ঘণ্টা 21 মিনিট 20 ছেকেণ্ড",
+        "6 ঘণ্টা 21 মিনিট 10 ছেকেণ্ড",
+        "6 ঘণ্টা 10 মিনিট 30 ছেকেণ্ড",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Add seconds: 50 + 20 = 70 sec = 1 min 10 sec. Add minutes: 35 + 45 + 1 = 81 min = 1 hr 21 min. Add hours: 2 + 3 + 1 = 6 hr. Thus, the total time is 6 hours 21 minutes 10 seconds, matching option (b).",
+      "as": "প্ৰথমে ছেকেণ্ড যোগ কৰিলে 50 + 20 = 70 ছেকেণ্ড = 1 মিনিট 10 ছেকেণ্ড। মিনিট যোগ কৰিলে 35 + 45 + 1 = 81 মিনিট = 1 ঘণ্টা 21 মিনিট। ঘণ্টা যোগ কৰিলে 2 + 3 + 1 = 6 ঘণ্টা। গতিকে মুঠ সময় = 6 ঘণ্টা 21 মিনিট 10 ছেকেণ্ড, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004026",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ravina reads a Hindi newspaper for 2 hours 45 minutes every day. What is the total time spent by her reading the newspaper in one week?",
+      "as": "ৰবীণাই প্ৰতিদিনে 2 ঘণ্টা 45 মিনিট হিন্দী বাতৰি কাকত পঢ়ে। তেন্তে এসপ্তাহত তেওঁ বাতৰি কাকত পঢ়োঁতে মুঠ কিমান সময় ব্যয় কৰে?"
+    },
+    "options": {
+      "en": [
+        "14 hr 15 min",
+        "17 hr 25 min",
+        "16 hr 25 min",
+        "19 hr 15 min"
+      ],
+      "as": [
+        "14 ঘণ্টা 15 মিনিট",
+        "17 ঘণ্টা 25 মিনিট",
+        "16 ঘণ্টা 25 মিনিট",
+        "19 ঘণ্টা 15 মিনিট"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In one week (7 days), total hours = 2 × 7 = 14 hours, and total minutes = 45 × 7 = 315 minutes. Since 315 minutes = 5 hours 15 minutes, the total reading time is 14 + 5 hr 15 min = 19 hours 15 minutes, matching option (d).",
+      "as": "এসপ্তাহ অৰ্থাৎ 7 দিনত মুঠ ঘণ্টা = 2 × 7 = 14 ঘণ্টা আৰু মিনিট = 45 × 7 = 315 মিনিট। যিহেতু 315 মিনিট = 5 ঘণ্টা 15 মিনিট, গতিকে মুঠ সময় হ'ব 14 + 5 ঘণ্টা 15 মিনিট = 19 ঘণ্টা 15 মিনিট, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004027",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A carpenter took 9 hours 30 minutes to make a table and a chair. If making the table took 6 hours 53 minutes 30 seconds, how much time was spent in making the chair?",
+      "as": "এজন কাঠমিস্ত্ৰীয়ে এখন টেবুল আৰু এখন চকী বনাবলৈ মুঠ 9 ঘণ্টা 30 মিনিট সময় ল'লে। যদি টেবুলখন বনাবলৈ 6 ঘণ্টা 53 মিনিট 30 ছেকেণ্ড লাগিছিল, তেন্তে চকীখন বনাবলৈ কিমান সময় লাগিল?"
+    },
+    "options": {
+      "en": [
+        "2 hr 26 min 30 sec",
+        "2 hr 36 min 30 sec",
+        "2 hr 16 min 30 sec",
+        "None of these"
+      ],
+      "as": [
+        "2 ঘণ্টা 26 মিনিট 30 ছেকেণ্ড",
+        "2 ঘণ্টা 36 মিনিট 30 ছেকেণ্ড",
+        "2 ঘণ্টা 16 মিনিট 30 ছেকেণ্ড",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rewrite 9 hours 30 minutes as 8 hours 89 minutes 60 seconds. Subtracting 6 hours 53 minutes 30 seconds gives (8 - 6) hr (89 - 53) min (60 - 30) sec = 2 hours 36 minutes 30 seconds, matching option (b).",
+      "as": "9 ঘণ্টা 30 মিনিটক 8 ঘণ্টা 89 মিনিট 60 ছেকেণ্ড হিচাপে লিখি তাৰ পৰা 6 ঘণ্টা 53 মিনিট 30 ছেকেণ্ড বিয়োগ কৰিলে 2 ঘণ্টা 36 মিনিট 30 ছেকেণ্ড পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004028",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train departs from Udaipur at 18:15 and reaches Jaipur at 5:50. What is the time taken for the journey?",
+      "as": "এখন ৰে'লগাড়ী উদয়পুৰৰ পৰা 18:15 বজাত যাত্ৰা আৰম্ভ কৰি জয়পুৰত 5:50 বজাত উপস্থিত হয়। যাত্ৰাত লগা সময় কিমান?"
+    },
+    "options": {
+      "en": [
+        "13 hr 25 min",
+        "11 hr 35 min",
+        "12 hr 25 min",
+        "None of these"
+      ],
+      "as": [
+        "13 ঘণ্টা 25 মিনিট",
+        "11 ঘণ্টা 35 মিনিট",
+        "12 ঘণ্টা 25 মিনিট",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "From 18:15 to 24:00 (midnight), the elapsed time is 24:00 - 18:15 = 5 hours 45 minutes. Adding the 5 hours 50 minutes after midnight gives 10 hours 95 minutes = 11 hours 35 minutes, matching option (b).",
+      "as": "18:15 বজাৰ পৰা নিশা 24:00 বজালৈ লগা সময় = 24:00 - 18:15 = 5 ঘণ্টা 45 মিনিট। ইয়াৰ পিছত পুৱা 5:50 বজালৈকে 5 ঘণ্টা 50 মিনিট যোগ কৰিলে মুঠ সময় = 11 ঘণ্টা 35 মিনিট হয়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004029",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A car departs from Udaipur at 17:00 and reaches Delhi at 7:00. What is the duration of the journey?",
+      "as": "এখন গাড়ী উদয়পুৰৰ পৰা 17:00 বজাত যাত্ৰা আৰম্ভ কৰি দিল্লীত 7:00 বজাত উপস্থিত হয়। যাত্ৰাৰ মুঠ সময় কিমান?"
+    },
+    "options": {
+      "en": [
+        "13 hr",
+        "14 hr",
+        "15 hr",
+        "10 hr"
+      ],
+      "as": [
+        "13 ঘণ্টা",
+        "14 ঘণ্টা",
+        "15 ঘণ্টা",
+        "10 ঘণ্টা"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "From 17:00 to 24:00 (midnight), the time elapsed is 24 - 17 = 7 hours. From midnight to 7:00, it takes another 7 hours. Therefore, the total duration of the journey is 7 + 7 = 14 hours, matching option (b).",
+      "as": "17:00 বজাৰ পৰা নিশা 24:00 বজালৈ সময় = 24 - 17 = 7 ঘণ্টা। তাৰ পিছত পুৱা 7:00 বজালৈকে আৰু 7 ঘণ্টা লাগে। সেয়েহে যাত্ৰাৰ মুঠ সময় হ'ব 7 + 7 = 14 ঘণ্টা, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004030",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A car departs from Dungarpur at 23:00 and reaches Ajmer after 8 hours. At what time does the car reach Ajmer?",
+      "as": "এখন গাড়ী ডুংগৰপুৰৰ পৰা 23:00 বজাত ৰাওনা হৈ 8 ঘণ্টাৰ পিছত আজমেৰত উপস্থিত হয়। গাড়ীখন আজমেৰত উপস্থিত হোৱাৰ সময় কিমান?"
+    },
+    "options": {
+      "en": [
+        "15:00",
+        "9:00",
+        "7:00",
+        "8:00"
+      ],
+      "as": [
+        "15:00 বজাত",
+        "9:00 বজাত",
+        "7:00 বজাত",
+        "8:00 বজাত"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From 23:00 to 24:00 (midnight) is 24 - 23 = 1 hour. Out of the 8-hour journey, 8 - 1 = 7 hours remain after midnight. Therefore, the car reaches Ajmer at 7:00 in the morning, matching option (c).",
+      "as": "23:00 বজাৰ পৰা নিশা 24:00 বজালৈ 1 ঘণ্টা হয়। মুঠ 8 ঘণ্টাৰ যাত্ৰাৰ ভিতৰত বাকী 8 - 1 = 7 ঘণ্টা মাজনিশাৰ পিছত চলিব। সেয়েহে গাড়ীখন আজমেৰত পুৱা 7:00 বজাত উপস্থিত হ'ব, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004031",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a person was born on 15 August 1947, what will be his age on 1 January 2011?",
+      "as": "এজন ব্যক্তিৰ জন্ম 15 আগষ্ট 1947 চনত হ'লে 1 জানুৱাৰী 2011 চনত তেওঁৰ বয়স কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "63 yr 8 mo 6 days",
+        "63 yr 2 mo 18 days",
+        "63 yr 4 mo 16 days",
+        "None of these"
+      ],
+      "as": [
+        "63 বছৰ 8 মাহ 6 দিন",
+        "63 বছৰ 2 মাহ 18 দিন",
+        "63 বছৰ 4 মাহ 16 দিন",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Subtracting 1947 yr 8 mo 15 days from 2011 yr 1 mo 1 day: borrow 1 month (30 days) and 1 year (12 months) to get 2010 yr 12 mo 31 days. Subtracting gives 63 years 4 months 16 days, matching option (c).",
+      "as": "2011 বছৰ 1 মাহ 1 দিনৰ পৰা 1947 বছৰ 8 মাহ 15 দিন বিয়োগ কৰিবলৈ 1 বছৰ (12 মাহ) আৰু 1 মাহ (30 দিন) ধাৰ লৈ 2010 বছৰ 12 মাহ 31 দিনৰ পৰা বিয়োগ কৰিলে 63 বছৰ 4 মাহ 16 দিন পোৱা যায়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004032",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a leap year?",
+      "as": "তলৰ কোনটো অধিবৰ্ষ (Leap year)?"
+    },
+    "options": {
+      "en": [
+        "1700",
+        "1800",
+        "1900",
+        "2000"
+      ],
+      "as": [
+        "1700",
+        "1800",
+        "1900",
+        "2000"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "A century year (ending in 00) is a leap year only if it is completely divisible by 400. Among 1700, 1800, 1900, and 2000, only 2000 is divisible by 400. Therefore, 2000 is a leap year, matching option (d).",
+      "as": "যিটো শতিকা বৰ্ষক (যাৰ শেষত 00 থাকে) 400-ৰে সম্পূৰ্ণকৈ হৰণ যায়, সেইটোহে অধিবৰ্ষ হয়। ইয়াত দিয়া 1700, 1800, 1900 আৰু 2000-ৰ ভিতৰত কেৱল 2000-কহে 400-ৰে সম্পূৰ্ণকৈ হৰণ যায়। গতিকে 2000 এটা অধিবৰ্ষ, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004033",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In which of the following years will February have 29 days?",
+      "as": "তলৰ কোনটো বছৰত ফেব্ৰুৱাৰী মাহত 29 দিন হ'ব?"
+    },
+    "options": {
+      "en": [
+        "2010",
+        "2011",
+        "2012",
+        "2009"
+      ],
+      "as": [
+        "2010",
+        "2011",
+        "2012",
+        "2009"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "February has 29 days only in a leap year, and a non-century year is a leap year if it is divisible by 4. Among the options, only 2012 is divisible by 4 (2012 / 4 = 503), matching option (c).",
+      "as": "ফেব্ৰুৱাৰী মাহ কেৱল অধিবৰ্ষতহে 29 দিনীয়া হয়। শতিকা বৰ্ষ নহ'লে যিবোৰ বছৰক 4-ৰে সম্পূৰ্ণকৈ হৰণ যায়, সেইবোৰ অধিবৰ্ষ হয়। ইয়াত দিয়া বিকল্পসমূহৰ ভিতৰত কেৱল 2012-কহে 4-ৰে সম্পূৰ্ণকৈ হৰণ যায় (2012 / 4 = 503), গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004034",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the number of days in a leap year?",
+      "as": "অধিবৰ্ষত দিনৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "364",
+        "365",
+        "366",
+        "367"
+      ],
+      "as": [
+        "364",
+        "365",
+        "366",
+        "367"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "An ordinary year has 365 days, with February having 28 days. In a leap year, February has 29 days instead of 28, adding one extra day to the calendar. Therefore, a leap year has 366 days, matching option (c).",
+      "as": "সাধাৰণ বছৰ এটাত 365 দিন থাকে আৰু ফেব্ৰুৱাৰী মাহ 28 দিনীয়া হয়। কিন্তু অধিবৰ্ষত ফেব্ৰুৱাৰী মাহত এদিন বেছি অৰ্থাৎ 29 দিন থাকে, যাৰ বাবে মুঠ দিন এদিন বাঢ়ি যায়। সেয়েহে অধিবৰ্ষত মুঠ দিনৰ সংখ্যা 366 হয়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004035",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the number of days from 8 March to 15 May (both days included)?",
+      "as": "8 মাৰ্চৰ পৰা 15 মে'লৈকে মুঠ দিনৰ সংখ্যা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "67",
+        "68",
+        "69",
+        "None of these"
+      ],
+      "as": [
+        "67",
+        "68",
+        "69",
+        "ইয়াৰ কোনো এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "March has 31 days, so from 8 March to 31 March there are 31 - 7 = 24 days. April has 30 days, and May contributes 15 days. Adding them gives 24 + 30 + 15 = 69 days, matching option (c).",
+      "as": "মাৰ্চ মাহত মুঠ 31 দিন থাকে, গতিকে 8 মাৰ্চৰ পৰা 31 মাৰ্চলৈ দিন = 31 - 7 = 24 দিন। এপ্ৰিল মাহত 30 দিন আৰু মে' মাহৰ 15 দিন যোগ কৰিলে 24 + 30 + 15 = 69 দিন হয়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004036",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many days are there from 26 January to 15 August in the year 2021 (both days included)?",
+      "as": "2021 চনত 26 জানুৱাৰীৰ পৰা 15 আগষ্টলৈকে মুঠ দিনৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "199",
+        "200",
+        "201",
+        "202"
+      ],
+      "as": [
+        "199",
+        "200",
+        "201",
+        "202"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In 2021 (a non-leap year), days from 26 Jan to 15 Aug are: Jan (6) + Feb (28) + Mar (31) + Apr (30) + May (31) + Jun (30) + Jul (31) + Aug (15) = 202 days, matching option (d).",
+      "as": "2021 চনটো অধিবৰ্ষ নোহোৱা বাবে 26 জানুৱাৰীৰ পৰা 15 আগষ্টলৈকে দিন হ'ব: জানুৱাৰী (6) + ফেব্ৰুৱাৰী (28) + মাৰ্চ (31) + এপ্ৰিল (30) + মে' (31) + জুন (30) + জুলাই (31) + আগষ্ট (15) = 202 দিন, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004037",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If in January 2020 my age will be 44 years 1 month, when was I born?",
+      "as": "যদি জানুৱাৰী 2020-ত মোৰ বয়স 44 বছৰ 1 মাহ হ'ব, তেন্তে মোৰ জন্ম কেতিয়া হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "December 75",
+        "November 75",
+        "December 76",
+        "November 76"
+      ],
+      "as": [
+        "ডিচেম্বৰ 75",
+        "নৱেম্বৰ 75",
+        "ডিচেম্বৰ 76",
+        "নৱেম্বৰ 76"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Subtracting 44 years 1 month from 2020 years 1 month (January 2020): 2020 - 44 = 1976, and subtracting 1 month from January 1976 takes us back to December 1975. Thus, the birth month is December 75, matching option (a).",
+      "as": "2020 বছৰ 1 মাহ (জানুৱাৰী 2020)-ৰ পৰা 44 বছৰ 1 মাহ বিয়োগ কৰিলে: 2020 - 44 = 1976 চন হয়, আৰু জানুৱাৰী 1976-ৰ পৰা 1 মাহ পিছুৱালে ডিচেম্বৰ 1975 পোৱা যায়। গতিকে জন্ম হৈছিল ডিচেম্বৰ 75-ত, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004038",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Harish started his journey at 18:40 and finished at 22:20. The time taken in completing the journey is?",
+      "as": "হৰিশে 18:40 বজাত নিজৰ যাত্ৰা আৰম্ভ কৰি 22:20 বজাত সমাপ্ত কৰিলে। যাত্ৰা সম্পূৰ্ণ কৰিবলৈ লগা সময় হ'ল?"
+    },
+    "options": {
+      "en": [
+        "3 hours 20 minutes",
+        "3 hours 40 minutes",
+        "3 hours 80 minutes",
+        "4 hours 40 minutes"
+      ],
+      "as": [
+        "3 ঘণ্টা 20 মিনিট",
+        "3 ঘণ্টা 40 মিনিট",
+        "3 ঘণ্টা 80 মিনিট",
+        "4 ঘণ্টা 40 মিনিট"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "To find the elapsed time, subtract 18:40 from 22:20. Borrow 1 hour (60 minutes) from 22 to rewrite 22:20 as 21:80. Subtracting 18:40 gives (21 - 18) hours (80 - 40) minutes = 3 hours 40 minutes, matching option (b).",
+      "as": "যাত্ৰা সম্পূৰ্ণ কৰিবলৈ লগা সময় উলিয়াবলৈ 22:20-ৰ পৰা 18:40 বিয়োগ কৰিব লাগিব। ইয়াৰ বাবে 22:20-ৰ পৰা 1 ঘণ্টা (60 মিনিট) ধাৰ লৈ 21:80 হিচাপে লিখি 18:40 বিয়োগ কৰিলে 3 ঘণ্টা 40 মিনিট পোৱা যায়, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004039",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A train leaves Hyderabad on Friday at 13:15 and reaches Bengaluru on Saturday at 07:30. The duration of the journey was?",
+      "as": "এখন ৰে'লগাড়ী হায়দৰাবাদৰ পৰা শুকুৰবাৰে 13:15 বজাত যাত্ৰা কৰি শনিবাৰে বেংগালুৰুত 07:30 বজাত উপস্থিত হ'ল। যাত্ৰাত লগা সময় আছিল?"
+    },
+    "options": {
+      "en": [
+        "18 hours 15 minutes",
+        "19 hours 45 minutes",
+        "5 hours 35 minutes",
+        "12 hours 45 minutes"
+      ],
+      "as": [
+        "18 ঘণ্টা 15 মিনিট",
+        "19 ঘণ্টা 45 মিনিট",
+        "5 ঘণ্টা 35 মিনিট",
+        "12 ঘণ্টা 45 মিনিট"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "On Friday, time from 13:15 to midnight (24:00) is 24:00 - 13:15 = 10 hours 45 minutes. On Saturday, it travels for 7 hours 30 minutes. Total duration = 10 hr 45 min + 7 hr 30 min = 18 hours 15 minutes, matching option (a).",
+      "as": "শুকুৰবাৰে 13:15-ৰ পৰা নিশা 24:00 বজালৈ সময় = 10 ঘণ্টা 45 মিনিট। শনিবাৰে লগা সময় = 7 ঘণ্টা 30 মিনিট। গতিকে মুঠ যাত্ৰাৰ সময় = 10 ঘণ্টা 45 মিনিট + 7 ঘণ্টা 30 মিনিট = 18 ঘণ্টা 15 মিনিট, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004040",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Rajdhani Express departs from a station at 7:29 pm and reaches the next destination after 17 hours 42 minutes. What is the time of reaching the next destination?",
+      "as": "ৰাজধানী এক্সপ্ৰেছ এটা ষ্টেচনৰ পৰা সন্ধিয়া 7:29 বজাত যাত্ৰা কৰি 17 ঘণ্টা 42 মিনিটৰ পিছত পৰৱৰ্তী গন্তব্য স্থানত উপস্থিত হয়। পৰৱৰ্তী গন্তব্য স্থানত উপস্থিত হোৱাৰ সময় কিমান?"
+    },
+    "options": {
+      "en": [
+        "1:29 pm",
+        "1:11 am",
+        "7:42 am",
+        "1:11 pm"
+      ],
+      "as": [
+        "বিয়লি 1:29",
+        "পুৱা 1:11",
+        "পুৱা 7:42",
+        "বিয়লি 1:11"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Adding 17 hours 42 minutes to 7:29 pm: 7 + 17 = 24 hours and 29 + 42 = 71 minutes = 1 hour 11 minutes. So total is 25 hours 11 minutes past noon, which means 1:11 pm the next day, matching option (d).",
+      "as": "সন্ধিয়া 7:29-ৰ সৈতে 17 ঘণ্টা 42 মিনিট যোগ কৰিলে 24 ঘণ্টা 71 মিনিট অৰ্থাৎ 25 ঘণ্টা 11 মিনিট হয়। 24 ঘণ্টাৰ পিছত সময় আকৌ আৰম্ভ হয়, গতিকে পিছদিনা দুপৰীয়াৰ পিছত 1:11 বজাত অৰ্থাৎ বিয়লি 1:11 বজাত উপস্থিত হ'ব, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004041",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A tank has 240 L 128 mL of milk, which is completely filled into 16 jars of the same size (measurement). How much milk will be there in 22 such jars?",
+      "as": "এটা টেংকত 240 লিটাৰ 128 মি.লি. গাখীৰ আছে, যাক একে মাপৰ 16 টা জাৰত সম্পূৰ্ণকৈ ভৰোৱা হয়। তেনেকুৱা 22 টা জাৰত কিমান গাখীৰ থাকিব?"
+    },
+    "options": {
+      "en": [
+        "330 L 176 mL",
+        "331 L 760 mL",
+        "330 L 167 mL",
+        "330 L 650 mL"
+      ],
+      "as": [
+        "330 লি. 176 মি.লি.",
+        "331 লি. 760 মি.লি.",
+        "330 লি. 167 মি.লি.",
+        "330 লি. 650 মি.লি."
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Convert 240 L 128 mL to milliliters: 240,128 mL. One jar holds 240,128 / 16 = 15,008 mL. Therefore, 22 jars hold 15,008 × 22 = 330,176 mL = 330 L 176 mL, matching option (a) (note: option (c) has the same printed text).",
+      "as": "240 লিটাৰ 128 মি.লি. = 240,128 মি.লি.। গতিকে এটা জাৰত গাখীৰ ধৰে = 240,128 / 16 = 15,008 মি.লি.। সেয়েহে 22 টা জাৰত গাখীৰ থাকিব 15,008 × 22 = 330,176 মি.লি. অৰ্থাৎ 330 লি. 176 মি.লি., যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004042",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A shopkeeper mixed 5.3 kg of almonds, 2100 g of raisins, and 2.2 kg of cashews and packed the mixture equally into two dozen packets. What will be the weight of each packet?",
+      "as": "এজন দোকানীয়ে 5.3 কি.গ্ৰা. বাদাম, 2100 গ্ৰাম কিচমিচ আৰু 2.2 কি.গ্ৰা. কাজু মিহলাই এই মিশ্ৰণখিনি সমান-সমান দুই ডজন পেকেটত ভৰালে। প্ৰতিটো পেকেটৰ ওজন কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "500 g",
+        "300 g",
+        "400 g",
+        "450 g"
+      ],
+      "as": [
+        "500 গ্ৰাম",
+        "300 গ্ৰাম",
+        "400 গ্ৰাম",
+        "450 গ্ৰাম"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Total weight in grams = 5300 + 2100 + 2200 = 9600 grams. Since 2 dozen = 2 × 12 = 24 packets, the weight of each packet is 9600 / 24 = 400 grams, which matches option (c).",
+      "as": "মিশ্ৰণটোৰ মুঠ ওজন গ্ৰামত = 5300 + 2100 + 2200 = 9600 গ্ৰাম। যিহেতু 2 ডজন = 2 × 12 = 24 টা পেকেট, গতিকে প্ৰতিটো পেকেটৰ ওজন হ'ব 9600 / 24 = 400 গ্ৰাম, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004043",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the time now is 2:17 pm, what will be the time exactly after 11 hours and 59 minutes?",
+      "as": "যদি এতিয়া সময় দিনৰ 2:17 বাজিছে, তেন্তে ইয়াৰ ঠিক 11 ঘণ্টা 59 মিনিটৰ পিছত কিমান বাজিব?"
+    },
+    "options": {
+      "en": [
+        "2:17 am",
+        "11:57 pm",
+        "9:59 pm",
+        "2:16 am"
+      ],
+      "as": [
+        "2:17 am",
+        "11:57 pm",
+        "9:59 pm",
+        "2:16 am"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Adding 12 hours to 2:17 pm gives 2:17 am. Since 11 hours 59 minutes is exactly 1 minute less than 12 hours, subtracting 1 minute from 2:17 am gives 2:16 am, which matches option (d).",
+      "as": "2:17 pm-ৰ লগত 12 ঘণ্টা যোগ কৰিলে 2:17 am হয়। যিহেতু 11 ঘণ্টা 59 মিনিট 12 ঘণ্টাতকৈ 1 মিনিট কম, সেয়েহে 2:17 am-ৰ পৰা 1 মিনিট কম কৰিলে 2:16 am পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004044",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many wheels are there in 9 tricycles?",
+      "as": "9 খন ট্ৰাইচাইকেলত মুঠ কিমানটা চকা থাকিব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "27",
+        "9",
+        "18"
+      ],
+      "as": [
+        "3",
+        "27",
+        "9",
+        "18"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A tricycle has 3 wheels. To find the total number of wheels in 9 tricycles, we multiply 9 by 3: 9 × 3 = 27 wheels. Therefore, the correct answer is 27, matching option (b).",
+      "as": "এখন ট্ৰাইচাইকেলত সাধাৰণতে 3 টা চকা থাকে। গতিকে 9 খন ট্ৰাইচাইকেলত থকা মুঠ চকাৰ সংখ্যা উলিয়াবলৈ 9-ক 3-ৰে পূৰণ কৰিব লাগিব: 9 × 3 = 27 টা চকা। সেয়েহে মুঠ 27 টা চকা হ'ব, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004045",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Subtract 3 kg 178 g from 8 kg 350 g?",
+      "as": "8 কি.গ্ৰা. 350 গ্ৰামৰ পৰা 3 কি.গ্ৰা. 178 গ্ৰাম বিয়োগ কৰা?"
+    },
+    "options": {
+      "en": [
+        "5 kg 172 g",
+        "4 kg 272 g",
+        "4 kg 172 g",
+        "4 kg 472 g"
+      ],
+      "as": [
+        "5 কি.গ্ৰা. 172 গ্ৰাম",
+        "4 কি.গ্ৰা. 272 গ্ৰাম",
+        "4 কি.গ্ৰা. 172 গ্ৰাম",
+        "4 কি.গ্ৰা. 472 গ্ৰাম"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Convert both weights to kilograms: 8 kg 350 g = 8.350 kg and 3 kg 178 g = 3.178 kg. Subtracting gives 8.350 - 3.178 = 5.172 kg, which equals 5 kg 172 g, matching option (a).",
+      "as": "দুয়োটা ওজন কিলোগ্ৰামত লিখিলে 8 কি.গ্ৰা. 350 গ্ৰাম = 8.350 কি.গ্ৰা. আৰু 3 কি.গ্ৰা. 178 গ্ৰাম = 3.178 কি.গ্ৰা. হয়। এতিয়া 8.350-ৰ পৰা 3.178 বিয়োগ কৰিলে 5.172 কি.গ্ৰা. অৰ্থাৎ 5 কি.গ্ৰা. 172 গ্ৰাম পোৱা যায়, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004046",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How many decimeters are there in 1 decameter?",
+      "as": "1 ডেকামিটাৰত কিমান ডেচিমিটাৰ থাকে?"
+    },
+    "options": {
+      "en": [
+        "0.01",
+        "10",
+        "100",
+        "1000"
+      ],
+      "as": [
+        "0.01",
+        "10",
+        "100",
+        "1000"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In the metric system, 1 decameter = 10 meters, and 1 meter = 10 decimeters. Therefore, 1 decameter = 10 × 10 = 100 decimeters. Thus, there are 100 decimeters in 1 decameter, matching option (c).",
+      "as": "মেট্ৰিক পদ্ধতিত আমি জানোঁ যে 1 ডেকামিটাৰ = 10 মিটাৰ আৰু 1 মিটাৰ = 10 ডেচিমিটাৰ। গতিকে 1 ডেকামিটাৰক ডেচিমিটাৰলৈ ৰূপান্তৰ কৰিলে 10 × 10 = 100 ডেচিমিটাৰ পোৱা যায়। এই শুদ্ধ উত্তৰটো বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004047",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What time was it 5 hours 28 minutes before 3:21 pm?",
+      "as": "আবেলি 3:21-ৰ 5 ঘণ্টা 28 মিনিট আগতে সময় কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "9:53 pm",
+        "9:49 am",
+        "9:07 pm",
+        "9:53 am"
+      ],
+      "as": [
+        "আবেলি 9:53",
+        "পুৱা 9:49",
+        "আবেলি 9:07",
+        "পুৱা 9:53"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Going back 3 hours 21 minutes from 3:21 pm brings us to 12:00 noon. The remaining time to go back is 5 hr 28 min - 3 hr 21 min = 2 hr 7 min. Subtracting 2 hr 7 min from 12:00 gives 9:53 am, matching option (d).",
+      "as": "আবেলি 3:21-ৰ পৰা 3 ঘণ্টা 21 মিনিট পিছুৱালে দুপৰীয়া 12:00 বাজে। এতিয়া বাকী থকা 5 ঘণ্টা 28 মিনিট - 3 ঘণ্টা 21 মিনিট = 2 ঘণ্টা 7 মিনিট 12:00 বজাৰ পৰা বিয়োগ কৰিলে পুৱা 9:53 পোৱা যায়, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004048",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is obtained by dividing 13 hours 1 minute 30 seconds by 6?",
+      "as": "13 ঘণ্টা 1 মিনিট 30 ছেকেণ্ডক 6-ৰে হৰণ কৰিলে কি পোৱা যায়?"
+    },
+    "options": {
+      "en": [
+        "2 hr 1 min 10 sec",
+        "2 hr 15 min 10 sec",
+        "2 hr 10 min 15 sec",
+        "2 hr 12 min 20 sec"
+      ],
+      "as": [
+        "2 ঘণ্টা 1 মিনিট 10 ছেকেণ্ড",
+        "2 ঘণ্টা 15 মিনিট 10 ছেকেণ্ড",
+        "2 ঘণ্টা 10 মিনিট 15 ছেকেণ্ড",
+        "2 ঘণ্টা 12 মিনিট 20 ছেকেণ্ড"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Convert 13 hours 1 minute 30 seconds entirely into seconds: (13 × 3600) + (1 × 60) + 30 = 46,800 + 60 + 30 = 46,890 seconds. Dividing by 6 gives 7815 seconds = 130 min 15 sec = 2 hours 10 minutes 15 seconds, matching option (c).",
+      "as": "13 ঘণ্টা 1 মিনিট 30 ছেকেণ্ডক ছেকেণ্ডলৈ নিলে (13 × 3600) + 60 + 30 = 46,890 ছেকেণ্ড হয়। ইয়াক 6-ৰে হৰণ কৰিলে 7815 ছেকেণ্ড পোৱা যায়, যি 2 ঘণ্টা 10 মিনিট 15 ছেকেণ্ডৰ সমান, অৰ্থাৎ বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004049",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Points A and B represent numbers on the number line shown below (25000 to 39000 divided into 7 equal intervals with A at the 2nd mark from 25000, and B midway between 39000 and 61000). What is the distance between points A and B?",
+      "as": "তলত দিয়া সংখ্যৰেখাত A আৰু B বিন্দু দুটাই সংখ্যাক প্ৰতিনিধিত্ব কৰে (25000-ৰ পৰা 39000-লৈ 7 টা সমান ভাগ য'ত A দ্বিতীয় চিহ্নত আছে, আৰু B হৈছে 39000 আৰু 61000-ৰ মাজত)। A আৰু B বিন্দুৰ মাজৰ দূৰত্ব কিমান?"
+    },
+    "options": {
+      "en": [
+        "14000 units",
+        "21000 units",
+        "84000 units",
+        "22 units"
+      ],
+      "as": [
+        "14000 একক",
+        "21000 একক",
+        "84000 একক",
+        "22 একক"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The interval between 25000 and 39000 has 7 equal parts, each of size (39000 - 25000) / 7 = 2000. Thus, A = 25000 + 2 × 2000 = 29000. B is midway between 39000 and 61000: B = (39000 + 61000) / 2 = 50000. Distance B - A = 50000 - 29000 = 21000 units, matching option (b).",
+      "as": "25000-ৰ পৰা 39000-লৈ প্ৰতিটো ভাগ = (39000 - 25000) / 7 = 2000। সেয়েহে A = 25000 + 2 × 2000 = 29000। B = (61000 + 39000) / 2 = 50000। গতিকে B - A = 50000 - 29000 = 21000 একক, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004050",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The normal temperature of a human body is 37°C. What is this temperature on the Fahrenheit scale?",
+      "as": "স্বাভাৱিক মানুহৰ শৰীৰৰ উষ্ণতা 37°C। ফাৰেনহাইট স্কেলত এই উষ্ণতা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "98°F",
+        "98.4°F",
+        "98.6°F",
+        "98.8°F"
+      ],
+      "as": [
+        "98°F",
+        "98.4°F",
+        "98.6°F",
+        "98.8°F"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the conversion formula °F = (°C × 9/5) + 32, substitute °C = 37: °F = (37 × 9/5) + 32 = (333 / 5) + 32 = 66.6 + 32 = 98.6°F. Therefore, 37°C equals 98.6°F, matching option (c).",
+      "as": "আমি জানোঁ যে °F = (°C × 9/5) + 32। ইয়াত °C = 37 বহুৱালে ফাৰেনহাইট স্কেলত উষ্ণতা হ'ব (37 × 9/5) + 32 = 66.6 + 32 = 98.6°F, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004051",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The number of minutes in 15 days is equal to the number of seconds in which of the following?",
+      "as": "15 দিনত থকা মিনিটৰ সংখ্যা তলৰ কোনটোত থকা ছেকেণ্ডৰ সংখ্যাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "6 hours",
+        "8 hours",
+        "4 hours",
+        "5 hours"
+      ],
+      "as": [
+        "6 ঘণ্টা",
+        "8 ঘণ্টা",
+        "4 ঘণ্টা",
+        "5 ঘণ্টা"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total minutes in 15 days = 15 × 24 × 60 = 21,600 minutes. Since 1 hour has 60 × 60 = 3600 seconds, the number of hours having 21,600 seconds is 21,600 / 3600 = 6 hours, matching option (a).",
+      "as": "15 দিনত মুঠ মিনিট = 15 × 24 × 60 = 21,600 মিনিট। 1 ঘণ্টাত মুঠ ছেকেণ্ড = 60 × 60 = 3600। গতিকে 21,600 ছেকেণ্ড থকা মুঠ ঘণ্টা = 21,600 / 3600 = 6 ঘণ্টা, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004052",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of 57 rupees and 75 paise in paise?",
+      "as": "57 টকা আৰু 75 পইচাৰ মান পইচাত কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "575 paise",
+        "775 paise",
+        "57.75 paise",
+        "5775 paise"
+      ],
+      "as": [
+        "575 পইচা",
+        "775 পইচা",
+        "57.75 পইচা",
+        "5775 পইচা"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 1 rupee equals 100 paise, 57 rupees = 57 × 100 = 5700 paise. Adding the remaining 75 paise gives a total of 5700 + 75 = 5775 paise. Thus, the correct value is 5775 paise, matching option (d).",
+      "as": "যিহেতু 1 টকা = 100 পইচা, সেয়েহে 57 টকা = 57 × 100 = 5700 পইচা। ইয়াৰ সৈতে 75 পইচা যোগ কৰিলে 57 টকা 75 পইচাৰ মুঠ মান হ'ব 5700 + 75 = 5775 পইচা, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004053",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following statements about weight and volume is not correct?",
+      "as": "ওজন আৰু আয়তন সম্পৰ্কীয় তলৰ কোনটো উক্তি শুদ্ধ নহয়?"
+    },
+    "options": {
+      "en": [
+        "2005 g = 2.005 kg",
+        "The volume of a cuboid of length 45 cm, breadth 15 cm, and height 40 cm is equal to the volume of a cube whose side is 0.3 m.",
+        "One-hundredth of 10 is 0.1",
+        "55 liters 55 milliliters = 55.55 liters"
+      ],
+      "as": [
+        "2005 গ্ৰাম = 2.005 কি.গ্ৰা.",
+        "45 ছে.মি. দীঘ, 15 ছে.মি. প্ৰস্থ আৰু 40 ছে.মি. উচ্চতাৰ ঘনাভৰ আয়তন 0.3 মিটাৰ বাহুযুক্ত ঘনকৰ আয়তনৰ সমান।",
+        "10-ৰ শতাংশ 0.1",
+        "55 লিটাৰ 55 মিলিলিটাৰ = 55.55 লিটাৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Checking each statement: 2005 g = 2.005 kg is true; cuboid volume 45 × 15 × 40 = 27,000 cm³ equals cube volume (30 cm)³ = 27,000 cm³; 10/100 = 0.1 is true. However, 55 L 55 mL = 55 + 55/1000 = 55.055 L, not 55.55 L, so option (d) is incorrect.",
+      "as": "2005 গ্ৰাম = 2.005 কি.গ্ৰা. সত্য; ঘনাভৰ আয়তন 27000 ঘন ছে.মি. = ঘনকৰ আয়তন সত্য; 10/100 = 0.1 সত্য। কিন্তু 55 লিটাৰ 55 মিলিলিটাৰ = 55 + 55/1000 = 55.055 লিটাৰহে হয়, 55.55 লিটাৰ নহয়। গতিকে বিকল্প (d) অশুদ্ধ।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004054",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "51 liters and 750 ml of milk is filled in 23 bottles of the same size. What is the quantity of milk in 16 such bottles?",
+      "as": "একে মাপৰ 23 টা বটলত 51 লিটাৰ আৰু 750 মি.লি. গাখীৰ ভৰোৱা হয়। তেনেকুৱা 16 টা বটলত গাখীৰৰ পৰিমাণ কিমান?"
+    },
+    "options": {
+      "en": [
+        "36 liters",
+        "37 liters 600 ml",
+        "34 liters 400 ml",
+        "35 liters"
+      ],
+      "as": [
+        "36 লিটাৰ",
+        "37 লিটাৰ 600 মি.লি.",
+        "34 লিটাৰ 400 মি.লি.",
+        "35 লিটাৰ"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total milk = 51,750 ml. Milk in 1 bottle = 51,750 / 23 = 2250 ml. Therefore, the quantity of milk in 16 such bottles is 2250 × 16 = 36,000 ml, which equals 36 liters, matching option (a).",
+      "as": "মুঠ গাখীৰ = 51,750 মি.লি.। গতিকে এটা বটলত থকা গাখীৰ = 51,750 / 23 = 2250 মি.লি.। সেয়েহে 16 টা বটলত থকা গাখীৰৰ পৰিমাণ হ'ব 2250 × 16 = 36,000 মি.লি. অৰ্থাৎ 36 লিটাৰ, যি বিকল্প (a)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004055",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The number of minutes in 10 days is equal to the number of seconds in which of the following hours?",
+      "as": "10 দিনত থকা মিনিটৰ সংখ্যা তলৰ কোনটো ঘণ্টাত থকা ছেকেণ্ডৰ সংখ্যাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "2 hours",
+        "3 hours",
+        "4 hours",
+        "5 hours"
+      ],
+      "as": [
+        "2 ঘণ্টা",
+        "3 ঘণ্টা",
+        "4 ঘণ্টা",
+        "5 ঘণ্টা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Number of minutes in 10 days = 10 × 24 × 60 = 14,400 minutes. Dividing 14,400 seconds by 3600 seconds per hour (60 × 60) gives the required hours: 14,400 / 3600 = 4 hours, matching option (c).",
+      "as": "10 দিনত থকা মুঠ মিনিট = 10 × 24 × 60 = 14,400 মিনিট। এতিয়া 14,400 ছেকেণ্ডত কিমান ঘণ্টা হয় উলিয়াবলৈ 3600-ৰে হৰণ কৰিলে 14,400 / 3600 = 4 ঘণ্টা পোৱা যায়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004056",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following relations is incorrect?",
+      "as": "তলৰ কোনটো সম্পৰ্ক অশুদ্ধ?"
+    },
+    "options": {
+      "en": [
+        "10⁻² decimeter = 1 millimeter",
+        "10⁻² decameter = 1 centimeter",
+        "10⁻² kilometer = 1 decameter",
+        "10⁻³ hectometer = 1 decimeter"
+      ],
+      "as": [
+        "10⁻² ডেচিমিটাৰ = 1 মিলিমিটাৰ",
+        "10⁻² ডেকামিটাৰ = 1 ছেণ্টিমিটাৰ",
+        "10⁻² কিলোমিটাৰ = 1 ডেকামিটাৰ",
+        "10⁻³ হেক্ট'মিটাৰ = 1 ডেচিমিটাৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 1 decameter = 10 m = 1000 cm, 10⁻² decameter = 1000 / 100 = 10 cm, not 1 cm (1 cm = 10⁻³ decameter). All other relations are mathematically accurate, so option (b) is the incorrect relation.",
+      "as": "যিহেতু 1 ডেকামিটাৰ = 10 মিটাৰ = 1000 ছে.মি., গতিকে 10⁻² ডেকামিটাৰ = 1000 / 100 = 10 ছে.মি. হে হয়, 1 ছে.মি. নহয় (1 ছে.মি. = 10⁻³ ডেকামিটাৰ)। আন তিনিওটা সম্পৰ্ক গাণিতিকভাৱে শুদ্ধ হোৱা বাবে বিকল্প (b) অশুদ্ধ।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004057",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The number of seconds in 6 hours is equal to the number of minutes in which of the following?",
+      "as": "6 ঘণ্টাত থকা ছেকেণ্ডৰ সংখ্যা তলৰ কোনটোত থকা মিনিটৰ সংখ্যাৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "12 days",
+        "15 days",
+        "16 days",
+        "10 days"
+      ],
+      "as": [
+        "12 দিন",
+        "15 দিন",
+        "16 দিন",
+        "10 দিন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Number of seconds in 6 hours = 6 × 60 × 60 = 21,600 seconds. Since 1 day has 24 × 60 = 1440 minutes, the number of days with 21,600 minutes is 21,600 / 1440 = 15 days, matching option (b).",
+      "as": "6 ঘণ্টাত মুঠ ছেকেণ্ড = 6 × 60 × 60 = 21,600 ছেকেণ্ড। এদিনত 24 × 60 = 1440 মিনিট থাকে। গতিকে 21,600 মিনিট থকা দিনৰ সংখ্যা হ'ব 21,600 / 1440 = 15 দিন, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004058",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "When the time in Delhi is 8:49 pm, then the time in Sydney is 1:19 am on the next day. If it is 11:19 am in Delhi, what will be the time in Sydney?",
+      "as": "যেতিয়া দিল্লীত সময় নিশা 8:49 বজে, তেতিয়া চিডনীত সময় পিছদিনা পুৱা 1:19 বজে। যদি দিল্লীত সময় পুৱা 11:19 বজে, তেন্তে চিডনীত কিমান বাজিব?"
+    },
+    "options": {
+      "en": [
+        "3:19 am",
+        "3:49 pm",
+        "6:29 pm",
+        "6:49 am"
+      ],
+      "as": [
+        "3:19 am",
+        "3:49 pm",
+        "6:29 pm",
+        "6:49 am"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Sydney is ahead of Delhi by 1:19 am (next day) - 8:49 pm = 4 hours 30 minutes. Therefore, when it is 11:19 am in Delhi, the time in Sydney is 11:19 + 4:30 = 15:49, which is 3:49 pm, matching option (b).",
+      "as": "দিল্লী আৰু চিডনীৰ সময়ৰ ব্যৱধান = 4 ঘণ্টা 30 মিনিট (চিডনী আগবঢ়া)। গতিকে দিল্লীত যেতিয়া 11:19 am বজে, তেতিয়া চিডনীত সময় হ'ব 11:19 + 4:30 = 15:49 অৰ্থাৎ বিয়লি 3:49 বাজিব, যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004059",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following unit-conversion statements is not correct?",
+      "as": "একক পৰিৱৰ্তন সম্পৰ্কীয় তলৰ কোনটো উক্তি শুদ্ধ নহয়?"
+    },
+    "options": {
+      "en": [
+        "3 hours 14 minutes = 194 minutes",
+        "2 kg 30 g = 2030 g",
+        "3 liters 80 ml = 380 ml",
+        "Area of a square of side 10 cm = Area of a rectangle of length 100 cm and breadth 0.01 m"
+      ],
+      "as": [
+        "3 ঘণ্টা 14 মিনিট = 194 মিনিট",
+        "2 কি.গ্ৰা. 30 গ্ৰাম = 2030 গ্ৰাম",
+        "3 লিটাৰ 80 মি.লি. = 380 মি.লি.",
+        "10 ছে.মি. বাহুযুক্ত বৰ্গৰ কালি = 100 ছে.মি. দৈৰ্ঘ্য আৰু 0.01 মি. প্ৰস্থৰ আয়তৰ কালি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "3 hr 14 min = 180 + 14 = 194 min (true), and 2 kg 30 g = 2000 + 30 = 2030 g (true). However, 3 liters 80 ml = 3 × 1000 + 80 = 3080 ml, not 380 ml. Thus, option (c) is incorrect.",
+      "as": "3 ঘণ্টা 14 মিনিট = 194 মিনিট (শুদ্ধ) আৰু 2 কি.গ্ৰা. 30 গ্ৰাম = 2030 গ্ৰাম (শুদ্ধ)। কিন্তু 3 লিটাৰ 80 মি.লি. = 3 × 1000 + 80 = 3080 মি.লি. হে হয়, 380 মি.লি. নহয়। গতিকে বিকল্প (c) অশুদ্ধ।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004060",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following statements about units and decimals is not correct?",
+      "as": "একক আৰু দশমিক সম্পৰ্কীয় তলৰ কোনটো উক্তি শুদ্ধ নহয়?"
+    },
+    "options": {
+      "en": [
+        "1 mm is one-tenth of 1 cm",
+        "1 kg 12 g = 1.012 kg",
+        "10 m 10 cm = 1010 cm",
+        "23 / 100 = 2.30"
+      ],
+      "as": [
+        "1 মি.মি. 1 ছে.মি.-ৰ এক দশমাংশ",
+        "1 কি.গ্ৰা. 12 গ্ৰাম = 1.012 কি.গ্ৰা.",
+        "10 মি. 10 ছে.মি. = 1010 ছে.মি.",
+        "23 / 100 = 2.30"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "1 mm = 1/10 cm (true), 1 kg 12 g = 1.012 kg (true), and 10 m 10 cm = 1000 + 10 = 1010 cm (true). However, 23 / 100 equals 0.23, not 2.30. Hence, option (d) is incorrect.",
+      "as": "বিকল্প (a) 1 মি.মি. = 1/10 ছে.মি., (b) 1 কি.গ্ৰা. 12 গ্ৰাম = 1.012 কি.গ্ৰা. আৰু (c) 10 মি. 10 ছে.মি. = 1010 ছে.মি. আটাইকেইটা গাণিতিকভাৱে শুদ্ধ। কিন্তু বিকল্প (d)-ত থকা 23 / 100-ৰ মান 0.23 হে হয়, 2.30 নহয়। সেয়েহে বিকল্প (d) অশুদ্ধ।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004061",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Choose the correct answer: 80 dm² = ............. mm² (where dm = decimeter, mm = millimeter)?",
+      "as": "শুদ্ধ উত্তৰ বাছি উলিওৱা: 80 dm² = ............. mm² (ইয়াত dm = ডেচিমিটাৰ, mm = মিলিমিটাৰ)?"
+    },
+    "options": {
+      "en": [
+        "0.08 mm²",
+        "0.00008 mm²",
+        "800 mm²",
+        "800000 mm²"
+      ],
+      "as": [
+        "0.08 mm²",
+        "0.00008 mm²",
+        "800 mm²",
+        "800000 mm²"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 1 meter = 10 decimeters and 1 meter = 1000 millimeters, 1 decimeter = 100 millimeters. Squaring both sides gives 1 dm² = 100² = 10,000 mm². Therefore, 80 dm² = 80 × 10,000 = 800,000 mm², matching option (d).",
+      "as": "যিহেতু 1 মিটাৰ = 10 ডেচিমিটাৰ আৰু 1 মিটাৰ = 1000 মিলিমিটাৰ, গতিকে 1 ডেচিমিটাৰ = 100 মিলিমিটাৰ। সেয়েহে 1 dm² = 100 × 100 = 10,000 mm²। গতিকে 80 dm² = 80 × 10,000 = 800,000 mm² হ'ব, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004062",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is different from the other three?",
+      "as": "তলৰ কোনটো আন তিনিটাতকৈ পৃথক?"
+    },
+    "options": {
+      "en": [
+        "Meter",
+        "Inch",
+        "Foot",
+        "Gram"
+      ],
+      "as": [
+        "মিটাৰ",
+        "ইঞ্চি",
+        "ফুট",
+        "গ্ৰাম"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Meter, inch, and foot are all standard units used to measure length or distance. In contrast, gram is a metric unit used to measure mass or weight. Therefore, gram is different from the other three, matching option (d).",
+      "as": "ইয়াত দিয়া মিটাৰ, ইঞ্চি আৰু ফুট আটাইকেইটা দৈৰ্ঘ্য বা দূৰত্ব জোখাৰ বাবে ব্যৱহাৰ কৰা একক। আনহাতে 'গ্ৰাম' হৈছে ভৰ বা ওজন জোখাৰ বাবে ব্যৱহাৰ কৰা এটা একক। গতিকে 'গ্ৰাম' আন তিনিটাতকৈ সম্পূৰ্ণ পৃথক, যি বিকল্প (d)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004063",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "500 cm + 50 m + 5 km is equal to?",
+      "as": "500 ছে.মি. + 50 মি. + 5 কি.মি. কিমানৰ সমান?"
+    },
+    "options": {
+      "en": [
+        "500 m",
+        "555 m",
+        "5055 m",
+        "55 m"
+      ],
+      "as": [
+        "500 মি.",
+        "555 মি.",
+        "5055 মি.",
+        "55 মি."
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Convert all quantities into meters: 500 cm = 5 m, 50 m = 50 m, and 5 km = 5000 m. Adding them together gives 5 + 50 + 5000 = 5055 meters. Thus, the sum equals 5055 m, matching option (c).",
+      "as": "সকলোবোৰ একক মিটাৰলৈ ৰূপান্তৰ কৰিলে: 500 ছে.মি. = 5 মি., 50 মি. = 50 মি., আৰু 5 কি.মি. = 5000 মি.। এই তিনিওটা যোগ কৰিলে 5 + 50 + 5000 = 5055 মিটাৰ পোৱা যায়, যি বিকল্প (c)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004064",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following equalities is not correct?",
+      "as": "তলৰ কোনটো সমতা শুদ্ধ নহয়?"
+    },
+    "options": {
+      "en": [
+        "1 mm = 0.1 cm",
+        "3 liters 30 ml = 300 ml",
+        "1 paisa = Rs. 0.01",
+        "One and a half dozen = 18"
+      ],
+      "as": [
+        "1 মি.মি. = 0.1 ছে.মি.",
+        "3 লিটাৰ 30 মি.লি. = 300 মি.লি.",
+        "1 পইচা = 0.01 টকা",
+        "ডেৰ ডজন = 18"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 1 liter = 1000 ml, 3 liters 30 ml = 3000 + 30 = 3030 ml, not 300 ml. All other options (1 mm = 0.1 cm, 1 paisa = Rs. 0.01, and 1.5 × 12 = 18) are true, so option (b) is incorrect.",
+      "as": "যিহেতু 1 লিটাৰ = 1000 মি.লি. হয়, সেয়েহে 3 লিটাৰ 30 মি.লি. = 3000 + 30 = 3030 মি.লি. হে হ'ব, 300 মি.লি. নহয়। আনহাতে বাকী তিনিওটা উক্তি গাণিতিকভাৱে সত্য হোৱা বাবে বিকল্প (b) অশুদ্ধ।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004065",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following measurement statements is false?",
+      "as": "মাপ সম্পৰ্কীয় তলৰ কোনটো উক্তি অসত্য?"
+    },
+    "options": {
+      "en": [
+        "0.10 and 0.1 are the same",
+        "56.7 kg = 5670 grams",
+        "A cube has 6 faces",
+        "1 mm = 0.1 cm"
+      ],
+      "as": [
+        "0.10 আৰু 0.1 একে",
+        "56.7 কি.গ্ৰা. = 5670 গ্ৰাম",
+        "এটা ঘনকৰ 6 খন পৃষ্ঠ থাকে",
+        "1 মি.মি. = 0.1 ছে.মি."
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 1 kilogram equals 1000 grams, converting 56.7 kg into grams requires multiplying by 1000: 56.7 × 1000 = 56,700 grams, which is not equal to 5670 grams. All other statements are true, so option (b) is incorrect.",
+      "as": "যিহেতু 1 কিলোগ্ৰাম = 1000 গ্ৰাম হয়, সেয়েহে 56.7 কি.গ্ৰা.-ক গ্ৰামলৈ নিবলৈ 1000-ৰে পূৰণ কৰিলে 56.7 × 1000 = 56,700 গ্ৰাম হ'ব লাগে, 5670 গ্ৰাম নহয়। বাকী তিনিওটা উক্তি সত্য হোৱা বাবে বিকল্প (b) অশুদ্ধ।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004066",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Measurement",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The scale of a map is 1 : 3 × 10⁶. Two cities are 9 cm apart on the map. The actual distance between the cities (in km) is?",
+      "as": "এখন মানচিত্ৰৰ স্কেল 1 : 3 × 10⁶। মানচিত্ৰত দুখন চহৰৰ মাজৰ দূৰত্ব 9 ছে.মি.। চহৰ দুখনৰ মাজৰ প্ৰকৃত দূৰত্ব (কি.মি.-ত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "180",
+        "270",
+        "360",
+        "135"
+      ],
+      "as": [
+        "180",
+        "270",
+        "360",
+        "135"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A scale of 1 : 3,000,000 means 1 cm on the map represents 3,000,000 cm = 30,000 m = 30 km in reality. Therefore, a map distance of 9 cm corresponds to an actual distance of 9 × 30 = 270 km, matching option (b).",
+      "as": "1 : 3,000,000 স্কেলৰ অৰ্থ হ'ল মানচিত্ৰত 1 ছে.মি. = 30,000 মিটাৰ = 30 কি.মি.। গতিকে মানচিত্ৰত 9 ছে.মি. দূৰত্বৰ বাবে চহৰ দুখনৰ মাজৰ প্ৰকৃত দূৰত্ব হ'ব 30 × 9 = 270 কি.মি., যি বিকল্প (b)-ৰ সৈতে মিলে।"
+    },
+    "source": "Measurement (measurement_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

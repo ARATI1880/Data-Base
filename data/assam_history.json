@@ -233327,6 +233327,5212 @@
     "verified": true
   },
   {
+    "id": "MATH-004938",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Basics of statistics",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Who is regarded as the father of 'Statistics'?",
+      "as": "'ষ্টেটিষ্টিকছ' (Statistics) শব্দটোৰ জন্মদাতা কোন?"
+    },
+    "options": {
+      "en": [
+        "James Bernoulli",
+        "Gottfried Achenwall",
+        "Webster",
+        "Galton"
+      ],
+      "as": [
+        "জেমছ বাৰ্নোলি",
+        "গটফ্ৰাইড একেনৱাল",
+        "ৱেবষ্টাৰ",
+        "গেল্টন"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The German scholar Gottfried Achenwall first coined and used the term 'Statistik' in 1749 in his work on political science, systematically defining it as the science of statecraft. Because of this foundational contribution, he is universally regarded as the father of statistics. Hence option (b) is correct.",
+      "as": "১৭৪৯ চনত জাৰ্মান পণ্ডিত গটফ্ৰাইড একেনৱালে পোনপ্ৰথমে 'Statistik' শব্দটো ব্যৱহাৰ কৰিছিল আৰু ইয়াক ৰাষ্ট্ৰ-বিজ্ঞান হিচাপে প্ৰণালীবদ্ধভাৱে সংজ্ঞায়িত কৰিছিল, য'ত ৰাজ্যৰ জনসংখ্যা, সম্পদ আৰু অৰ্থনৈতিক তথ্য সংগ্ৰহ আৰু বিশ্লেষণ কৰা হৈছিল। এই মৌলিক অৱদানৰ বাবেই তেওঁক সৰ্বসাধাৰণভাৱে পৰিসংখ্যা বিজ্ঞানৰ জনক বুলি গণ্য কৰা হয়। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004939",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Basics of statistics",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the primary function of statistics?",
+      "as": "পৰিসংখ্যা বিজ্ঞানৰ প্ৰাথমিক কাৰ্য কি?"
+    },
+    "options": {
+      "en": [
+        "Collection of facts",
+        "Collection and analysis of facts",
+        "Collection, analysis and interpretation (presentation) of facts",
+        "Collection, interpretation and implementation of facts"
+      ],
+      "as": [
+        "তথ্য সংগ্ৰহ",
+        "তথ্য সংগ্ৰহ আৰু বিশ্লেষণ",
+        "তথ্য সংগ্ৰহ, বিশ্লেষণ আৰু ব্যাখ্যা (উপস্থাপন)",
+        "তথ্য সংগ্ৰহ, ব্যাখ্যা আৰু কাৰ্যকৰীকৰণ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Statistics is a systematic scientific method that deals with the collection of numerical facts, their classification and presentation, statistical analysis, and logical interpretation to draw valid conclusions. Collecting or analyzing alone is incomplete without interpretation and presentation. Hence option (c) is correct.",
+      "as": "পৰিসংখ্যা বিজ্ঞান হৈছে এটা প্ৰণালীবদ্ধ বৈজ্ঞানিক পদ্ধতি য'ত সাংখ্যিক তথ্য সংগ্ৰহ, শ্ৰেণীবিভাজন আৰু উপস্থাপন, পৰিসাংখ্যিক বিশ্লেষণ আৰু সঠিক সিদ্ধান্তত উপনীত হ'বলৈ যুক্তিসংগত ব্যাখ্যা অন্তৰ্ভুক্ত থাকে। কেৱল সংগ্ৰহ বা বিশ্লেষণেই যথেষ্ট নহয়। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004940",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Basics of statistics",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is statistical data called?",
+      "as": "পৰিসাংখ্যিক তথ্য কাক বোলে?"
+    },
+    "options": {
+      "en": [
+        "A single number",
+        "A single fact",
+        "Heterogeneous facts and numbers",
+        "An aggregate of homogeneous facts and numbers"
+      ],
+      "as": [
+        "এটা অকলশৰীয়া সংখ্যা",
+        "এটা অকলশৰীয়া তথ্য",
+        "অসজাতীয় তথ্য আৰু সংখ্যা",
+        "সমজাতীয় তথ্য আৰু সংখ্যাৰ সমষ্টি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "A single isolated number or fact cannot be compared and therefore does not constitute statistical data. Similarly, unrelated or heterogeneous figures cannot be meaningfully grouped. Statistical data must be an aggregate of homogeneous, comparable numerical facts. Hence option (d) is correct.",
+      "as": "এটা অকলশৰীয়া সংখ্যা বা তথ্যক তুলনা কৰিব নোৱাৰি বাবে ইয়াক পৰিসাংখ্যিক তথ্য বোলা নহয়। একেদৰে অসজাতীয় তথ্যকো অৰ্থপূৰ্ণভাৱে গোটাব নোৱাৰি। পৰিসংখ্যিক তথ্য সদায় সমজাতীয় আৰু তুলনাযোগ্য সাংখ্যিক তথ্যৰ সমষ্টি হ'ব লাগিব। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004941",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Basics of statistics",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is NOT statistical data?",
+      "as": "তলৰ কোনটো পৰিসাংখ্যিক তথ্য নহয়?"
+    },
+    "options": {
+      "en": [
+        "Monthly income of Sohan and Suresh is ₹10,000 and ₹13,000.",
+        "Mahesh and Ramesh scored 55% and 65% marks in the exam.",
+        "Population of a city was 70,000 in 1981 and 90,000 in 1991.",
+        "Sohan's age is 20 years and he scored 62% marks in B.Com."
+      ],
+      "as": [
+        "চোহন আৰু সুৰেশৰ মাহিলী আয় ₹১০,০০০ আৰু ₹১৩,০০০।",
+        "মহেশ আৰু ৰমেশে পৰীক্ষাত ৫৫% আৰু ৬৫% নম্বৰ পাইছে।",
+        "এখন নগৰৰ জনসংখ্যা ১৯৮১ চনত ৭০,০০০ আৰু ১৯৯১ চনত ৯০,০০০ আছিল।",
+        "চোহনৰ বয়স ২০ বছৰ আৰু তেওঁ বি.কম-ত ৬২% নম্বৰ পাইছে।"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Options (a), (b), and (c) present comparable pairs of homogeneous figures (two incomes, two exam scores, and two population counts). Option (d) combines two completely unrelated facts—age (20 years) and marks (62%)—for a single person, which cannot be compared and is not data. Hence option (d) is correct.",
+      "as": "বিকল্প (a), (b), আৰু (c)-ত সমজাতীয় আৰু তুলনাযোগ্য তথ্য (দুজনৰ আয়, দুজনৰ নম্বৰ, দুটা বছৰৰ জনসংখ্যা) দিয়া হৈছে। কিন্তু বিকল্প (d)-ত এজন ব্যক্তিৰ দুটা সম্পূৰ্ণ ভিন্ন তথ্য—বয়স (২০ বছৰ) আৰু নম্বৰ (৬২%) দিয়া হৈছে, যিটো তুলনাযোগ্য নহয়। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004942",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Basics of statistics",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Data are mostly obtained from which source?",
+      "as": "তথ্যসমূহ বেছিভাগ ক্ষেত্ৰত ক'ৰ পৰা সংগ্ৰহ কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "Primary sources",
+        "Secondary sources",
+        "Both primary and secondary sources",
+        "Collection of information by enumerators"
+      ],
+      "as": [
+        "প্ৰাথমিক উৎসৰ পৰা",
+        "গৌণ উৎসৰ পৰা",
+        "প্ৰাথমিক আৰু গৌণ দুয়োটা উৎসৰ পৰা",
+        "গণকৰ দ্বাৰা তথ্য সংগ্ৰহ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In practical research, government planning, and business studies, collecting primary data from scratch is expensive and time-consuming. Consequently, investigators most frequently rely on already published or compiled secondary sources such as reports, journals, and official records. Hence option (b) is correct.",
+      "as": "ব্যাৱহাৰিক গৱেষণা, চৰকাৰী পৰিকল্পনা আৰু ব্যৱসায়িক অধ্যয়নত নতুনকৈ প্ৰাথমিক তথ্য সংগ্ৰহ কৰাটো ব্যয়বহুল আৰু সময়সাপেক্ষ। সেয়েহে অনুসন্ধানকাৰীসকলে বেছিভাগ ক্ষেত্ৰতে ইতিমধ্যে প্ৰকাশিত বা সংকলিত গৌণ উৎস যেনে চৰকাৰী প্ৰতিবেদন আৰু পত্ৰিকাৰ ওপৰত নিৰ্ভৰ কৰে। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004943",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Basics of statistics",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is a method of obtaining secondary data?",
+      "as": "গৌণ তথ্য সংগ্ৰহ কৰাৰ পদ্ধতি কোনটো?"
+    },
+    "options": {
+      "en": [
+        "Direct personal investigation",
+        "Published material",
+        "Indirect oral investigation",
+        "Collection of information through enumerators"
+      ],
+      "as": [
+        "প্ৰত্যক্ষ ব্যক্তিগত অনুসন্ধান",
+        "প্ৰকাশিত সামগ্ৰী",
+        "পৰোক্ষ মৌখিক অনুসন্ধান",
+        "গণকৰ দ্বাৰা তথ্য সংগ্ৰহ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Direct personal investigation, indirect oral investigation, and collection through enumerators are all methods of collecting primary data directly from the field. Published material—such as government reports, journals, and books—provides already collected data, making it a secondary source. Hence option (b) is correct.",
+      "as": "প্ৰত্যক্ষ ব্যক্তিগত অনুসন্ধান, পৰোক্ষ মৌখিক অনুসন্ধান আৰু গণকৰ দ্বাৰা তথ্য সংগ্ৰহ—এই আটাইবোৰ প্ৰাথমিক তথ্য সংগ্ৰহৰ পদ্ধতি। আনহাতে, চৰকাৰী প্ৰতিবেদন বা কিতাপৰ দৰে প্ৰকাশিত সামগ্ৰীৰ পৰা পূৰ্বে সংগৃহীত তথ্য পোৱা যায়, গতিকে ই গৌণ তথ্যৰ পদ্ধতি। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004944",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Basics of statistics",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is NOT a numerical fact?",
+      "as": "তলৰ কোনটো সাংখ্যিক তথ্য নহয়?"
+    },
+    "options": {
+      "en": [
+        "Unmarried",
+        "Age",
+        "Height",
+        "Production"
+      ],
+      "as": [
+        "অবিবাহিত",
+        "বয়স",
+        "উচ্চতা",
+        "উৎপাদন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Age, height, and production can all be measured and expressed directly in numbers (e.g., 25 years, 170 cm, 500 tonnes). 'Unmarried' describes a qualitative marital status attribute rather than a numerical measurement, so it is not a numerical fact. Hence option (a) is correct.",
+      "as": "বয়স, উচ্চতা আৰু উৎপাদন—এই সকলোবোৰ সংখ্যাৰ জৰিয়তে জোখিব আৰু প্ৰকাশ কৰিব পাৰি (যেনে ২৫ বছৰ, ১৭০ ছেঃমিঃ, ৫০০ টন)। আনহাতে 'অবিবাহিত' শব্দটোৱে এটা গুণগত বৈশিষ্ট্যহে বুজায়, ই কোনো সাংখ্যিক তথ্য নহয়। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004945",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Basics of statistics",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is done using diagrams and graphs?",
+      "as": "চিত্ৰ আৰু লেখচিত্ৰৰ দ্বাৰা কি কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "Collection of data",
+        "Editing of data",
+        "Presentation of data",
+        "Analysis and production of data"
+      ],
+      "as": [
+        "তথ্য সংগ্ৰহ",
+        "তথ্য সম্পাদনা",
+        "তথ্য উপস্থাপন",
+        "তথ্য বিশ্লেষণ আৰু উৎপাদন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Diagrams (such as bar charts and pie charts) and graphs (such as histograms and line graphs) are visual tools used to display complex numerical data clearly and attractively. This step falls under the presentation of data. Hence option (c) is correct.",
+      "as": "স্তম্ভচিত্ৰ, বৃত্তচিত্ৰ আদি চিত্ৰ আৰু হিষ্ট'গ্ৰাম, ৰেখাচিত্ৰ আদি লেখচিত্ৰ জটিল সাংখ্যিক তথ্যসমূহ সহজ, স্পষ্ট আৰু আকৰ্ষণীয়কৈ দেখুৱাবলৈ ব্যৱহাৰ কৰা হয়। এই কাৰ্যক তথ্যৰ উপস্থাপন বুলি কোৱা হয়। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল তথ্য উপস্থাপন। গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004946",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Range",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "20 students scored the following marks out of 100 in Mathematics: 23, 75, 56, 42, 70, 84, 92, 51, 40, 63, 87, 98, 35, 80, 14, 63, 49, 72, 66, 61. What is the range of these data?",
+      "as": "২০ জন ছাত্ৰ-ছাত্ৰীয়ে গণিতত ১০০-ৰ ভিতৰত এই নম্বৰবোৰ পাইছে: 23, 75, 56, 42, 70, 84, 92, 51, 40, 63, 87, 98, 35, 80, 14, 63, 49, 72, 66, 61। এই তথ্যৰ পৰিসৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "84",
+        "92",
+        "78",
+        "50"
+      ],
+      "as": [
+        "84",
+        "92",
+        "78",
+        "50"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The range of a dataset is the difference between its maximum and minimum values. Scanning the given 20 marks, the highest mark is 98 and the lowest mark is 14. Therefore, Range = 98 - 14 = 84. Hence option (a) is correct.",
+      "as": "তথ্যৰ পৰিসৰ (Range) হ'ল সৰ্বোচ্চ মান আৰু সৰ্বনিম্ন মানৰ পাৰ্থক্য। প্ৰদত্ত ২০ টা নম্বৰৰ ভিতৰত সৰ্বোচ্চ নম্বৰ 98 আৰু সৰ্বনিম্ন নম্বৰ 14। সেয়েহে পৰিসৰ = 98 - 14 = 84। সেয়েহে বিকল্প (a) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 84। গতিকে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004947",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Range",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the range of the distribution 2, 3, 8, 4, 3, 8, 9, 3, 2, 1, 6?",
+      "as": "বণ্টন 2, 3, 8, 4, 3, 8, 9, 3, 2, 1, 6-ৰ পৰিসৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "8",
+        "6",
+        "4"
+      ],
+      "as": [
+        "7",
+        "8",
+        "6",
+        "4"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In the given distribution 2, 3, 8, 4, 3, 8, 9, 3, 2, 1, 6, the largest observation is 9 and the smallest observation is 1. Subtracting the minimum from the maximum gives Range = 9 - 1 = 8. Hence option (b) is correct.",
+      "as": "প্ৰদত্ত বণ্টন 2, 3, 8, 4, 3, 8, 9, 3, 2, 1, 6-ত আটাইতকৈ ডাঙৰ মানটো হ'ল 9 আৰু আটাইতকৈ সৰু মানটো হ'ল 1। সৰ্বোচ্চ মানৰ পৰা সৰ্বনিম্ন মান বিয়োগ কৰিলে পৰিসৰ = 9 - 1 = 8 পোৱা যায়। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004948",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Range",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the range of the distribution 24, 28, 30, 15, 18, 29, 36?",
+      "as": "বণ্টন 24, 28, 30, 15, 18, 29, 36-ৰ পৰিসৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "21",
+        "28",
+        "24",
+        "30"
+      ],
+      "as": [
+        "21",
+        "28",
+        "24",
+        "30"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From the given list of numbers 24, 28, 30, 15, 18, 29, 36, the maximum value is 36 and the minimum value is 15. Thus, the range is calculated as 36 - 15 = 21. Hence option (a) is correct.",
+      "as": "প্ৰদত্ত সংখ্যাবোৰ 24, 28, 30, 15, 18, 29, 36-ৰ ভিতৰত সৰ্বোচ্চ মান হ'ল 36 আৰু সৰ্বনিম্ন মান হ'ল 15। গতিকে বণ্টনটোৰ পৰিসৰ হ'ব 36 - 15 = 21। সেয়েহে বিকল্প (a) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 21। গতিকে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004949",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Range",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the range of 0, 1, 3, 5, 7, 10?",
+      "as": "0, 1, 3, 5, 7, 10-ৰ পৰিসৰ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "10",
+        "Zero",
+        "4"
+      ],
+      "as": [
+        "5",
+        "10",
+        "শূন্য",
+        "4"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In the given dataset 0, 1, 3, 5, 7, 10, the highest value is 10 and the lowest value is 0. Therefore, Range = Maximum - Minimum = 10 - 0 = 10. Hence option (b) is correct.",
+      "as": "প্ৰদত্ত সংখ্যাবোৰ 0, 1, 3, 5, 7, 10-ৰ ভিতৰত সৰ্বোচ্চ মান 10 আৰু সৰ্বনিম্ন মান 0। গতিকে পৰিসৰ = সৰ্বোচ্চ মান - সৰ্বনিম্ন মান = 10 - 0 = 10। সেয়েহে বিকল্প (b) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 10। গতিকে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004950",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Range",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the range of the distribution 2, 4, 8, 30, 14, 0, 30, 40?",
+      "as": "বণ্টন 2, 4, 8, 30, 14, 0, 30, 40-ৰ পৰিসৰ নিৰ্ণয় কৰা?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "30",
+        "40",
+        "50"
+      ],
+      "as": [
+        "20",
+        "30",
+        "40",
+        "50"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Looking at the given distribution 2, 4, 8, 30, 14, 0, 30, 40, the greatest observation is 40 and the smallest observation is 0. Subtracting them yields Range = 40 - 0 = 40. Hence option (c) is correct.",
+      "as": "প্ৰদত্ত বণ্টন 2, 4, 8, 30, 14, 0, 30, 40-ত আটাইতকৈ ডাঙৰ সংখ্যাটো হ'ল 40 আৰু আটাইতকৈ সৰু সংখ্যাটো হ'ল 0। দুয়োটাৰ পাৰ্থক্য হ'ল 40 - 0 = 40, যিটোৱে পৰিসৰ নিৰ্ণয় কৰে। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004951",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Range",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "20 students scored the following marks out of 100 in Mathematics: 23, 75, 56, 42, 70, 84, 92, 51, 40, 63, 87, 58, 35, 80, 14, 63, 49, 72, 66, 61. What is the range of these data?",
+      "as": "২০ জন ছাত্ৰ-ছাত্ৰীয়ে গণিতত ১০০-ৰ ভিতৰত এই নম্বৰবোৰ পাইছে: 23, 75, 56, 42, 70, 84, 92, 51, 40, 63, 87, 58, 35, 80, 14, 63, 49, 72, 66, 61। এই তথ্যৰ পৰিসৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "14",
+        "92",
+        "78",
+        "68"
+      ],
+      "as": [
+        "14",
+        "92",
+        "78",
+        "68"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Among the 20 marks listed, the maximum mark is 92 and the minimum mark is 14. The range is the difference between the highest and lowest marks, which equals 92 - 14 = 78. Hence option (c) is correct.",
+      "as": "প্ৰদত্ত ২০ টা নম্বৰৰ ভিতৰত সৰ্বোচ্চ নম্বৰ হ'ল 92 আৰু সৰ্বনিম্ন নম্বৰ হ'ল 14। সৰ্বোচ্চ আৰু সৰ্বনিম্ন নম্বৰৰ পাৰ্থক্য হ'ল 92 - 14 = 78, যিটো এই তথ্যৰ পৰিসৰ। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 78। গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004952",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Tally marks and frequency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is a tally mark used to find?",
+      "as": "মিলান চিহ্ন কি নিৰ্ণয় কৰিবলৈ ব্যৱহাৰ কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "Class interval",
+        "Range",
+        "Frequency",
+        "Upper limit"
+      ],
+      "as": [
+        "শ্ৰেণী ব্যৱধান",
+        "পৰিসৰ",
+        "বাৰংবাৰতা",
+        "উচ্চ সীমা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Tally marks are vertical strokes grouped in sets of five (four vertical bars crossed by one diagonal bar) used while counting observations in raw data to quickly and accurately determine the frequency of each value or class. Hence option (c) is correct.",
+      "as": "অসংগঠিত তথ্য গণনা কৰোঁতে প্ৰতিটো মান বা শ্ৰেণীৰ বাৰংবাৰতা দ্ৰুত আৰু নিখুঁতভাৱে নিৰ্ণয় কৰিবলৈ চাৰিডাল উলম্ব ৰেখা আৰু এডাল হেলনীয়া ৰেখাৰে পাঁচটাৰ গোটত মিলান চিহ্ন (tally mark) ব্যৱহাৰ কৰা হয়। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল বাৰংবাৰতা। গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004953",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Tally marks and frequency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the symbol || called?",
+      "as": "চিহ্ন ||-ক কি বোলা হয়?"
+    },
+    "options": {
+      "en": [
+        "Tally mark",
+        "Frequency",
+        "Pie chart",
+        "Bar symbol"
+      ],
+      "as": [
+        "মিলান চিহ্ন",
+        "বাৰংবাৰতা",
+        "বৃত্তচিত্ৰ",
+        "দণ্ড চিহ্ন"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The symbol || consists of two vertical strokes used during statistical counting to record two occurrences of an observation. Such counting strokes are called tally marks in statistics. Hence option (a) is correct. Verifying each step of the calculation confirms the result matches Tally mark. Therefore, option (a) is correct.",
+      "as": "পৰিসংখ্যা বিজ্ঞানত গণনা কৰোঁতে এটা মান দুবাৰ অহাটো বুজাবলৈ || চিহ্ন ব্যৱহাৰ কৰা হয়। তথ্যৰ বাৰংবাৰতা গণনা কৰিবলৈ ব্যৱহাৰ কৰা এনে উলম্ব ৰেখাবোৰক মিলান চিহ্ন (tally mark) বুলি কোৱা হয়। সেয়েহে বিকল্প (a) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল মিলান চিহ্ন। গতিকে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004954",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Tally marks and frequency",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which is the correct way to represent frequency 11 using tally marks?",
+      "as": "মিলান চিহ্নৰ সহায়ত বাৰংবাৰতা ১১ প্ৰকাশ কৰাৰ শুদ্ধ উপায় কোনটো?"
+    },
+    "options": {
+      "en": [
+        "Two bundles of 5 and 1 vertical bar",
+        "Two bundles of 5 with 2 extra bars",
+        "11",
+        "None of these"
+      ],
+      "as": [
+        "৫-ৰ দুটা গোট আৰু ১ ডাল উলম্ব ৰেখা",
+        "৫-ৰ দুটা গোট আৰু ২ ডাল অতিৰিক্ত ৰেখা",
+        "11",
+        "ইয়াৰে এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In standard tally notation, every group of 5 is written as four vertical bars crossed by a diagonal fifth bar. Therefore, 11 = 5 + 5 + 1 is represented by two complete bundles of 5 followed by 1 single vertical bar. Hence option (a) is correct.",
+      "as": "প্ৰচলিত মিলান চিহ্ন পদ্ধতিত প্ৰতি ৫ টা সংখ্যাৰ বাবে চাৰিডাল উলম্ব ৰেখা কাটি এডাল হেলনীয়া ৰেখা দিয়া হয়। গতিকে ১১ = ৫ + ৫ + ১ বুজাবলৈ ৫-ৰ দুটা সম্পূৰ্ণ গোট আৰু ১ ডাল উলম্ব ৰেখা ব্যৱহাৰ কৰা হয়। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004955",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Tally marks and frequency",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the value of two complete five-bar tally bundles?",
+      "as": "পাঁচটা ৰেখাৰ দুটা সম্পূৰ্ণ মিলান চিহ্ন গোটৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "5",
+        "10",
+        "0"
+      ],
+      "as": [
+        "6",
+        "5",
+        "10",
+        "0"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Each bundle of four vertical strokes crossed by one diagonal stroke represents a count of 5. Since there are two such complete bundles shown side by side, their total value is 5 + 5 = 10. Hence option (c) is correct.",
+      "as": "চাৰিডাল উলম্ব ৰেখা আৰু এডাল হেলনীয়া ৰেখাৰে গঠিত প্ৰতিটো গোটে ৫ বুজায়। যিহেতু এনে দুটা সম্পূৰ্ণ গোট কাষা-কাষিকৈ আছে, সেয়ে ইয়াৰ মুঠ মান হ'ব ৫ + ৫ = ১০। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 10। গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004956",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Tally marks and frequency",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A die was thrown 30 times and the outcomes were: 2, 1, 2, 4, 6, 1, 2, 3, 6, 5, 4, 4, 3, 1, 1, 3, 1, 1, 5, 6, 6, 2, 2, 3, 4, 2, 5, 5, 6, 4. What is the frequency of getting 6?",
+      "as": "এটা লুডু গুটি ৩০ বাৰ দলিওৱা হ'ল আৰু ফলাফল হ'ল: 2, 1, 2, 4, 6, 1, 2, 3, 6, 5, 4, 4, 3, 1, 1, 3, 1, 1, 5, 6, 6, 2, 2, 3, 4, 2, 5, 5, 6, 4। ইয়াত ৬ পোৱাৰ বাৰংবাৰতা কিমান?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "6",
+        "7",
+        "None of these"
+      ],
+      "as": [
+        "5",
+        "6",
+        "7",
+        "ইয়াৰে এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Counting every occurrence of the number 6 in the 30 recorded throws: row 1 has two 6s, row 2 has zero 6s, row 3 has two 6s, and row 4 has one 6. Summing them gives 2 + 0 + 2 + 1 = 5. Hence option (a) is correct.",
+      "as": "৩০ বাৰ লুডু গুটি দলিওৱাত পোৱা ফলাফলসমূহত ৬ সংখ্যাটো কিমানবাৰ আহিছে গণনা কৰিলে: ১ম শাৰীত ২ বাৰ, ২য় শাৰীত ০ বাৰ, ৩য় শাৰীত ২ বাৰ আৰু ৪ৰ্থ শাৰীত ১ বাৰ। মুঠ বাৰংবাৰতা = ২ + ০ + ২ + ১ = ৫। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004957",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Tally marks and frequency",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a distribution of a variate is 4, 5, 6, 3, 2, 5, 15, what will be the frequency of 5?",
+      "as": "যদি এটা চলকৰ বণ্টন 4, 5, 6, 3, 2, 5, 15 হয়, তেন্তে ৫-ৰ বাৰংবাৰতা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "as": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Inspecting the given 7 observations 4, 5, 6, 3, 2, 5, 15, the number 5 appears at the 2nd position and again at the 6th position. Thus, 5 occurs 2 times, so its frequency is 2. Hence option (c) is correct.",
+      "as": "প্ৰদত্ত ৭ টা মান 4, 5, 6, 3, 2, 5, 15 পৰীক্ষা কৰিলে দেখা যায় যে 5 সংখ্যাটো ২য় স্থানত এবাৰ আৰু ৬ষ্ঠ স্থানত এবাৰ আছে। অৰ্থাৎ 5 মুঠ ২ বাৰ আহিছে, গতিকে ইয়াৰ বাৰংবাৰতা ২। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004958",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Tally marks and frequency",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A die was thrown 30 times resulting in: 2, 1, 2, 4, 6, 1, 2, 3, 6, 5, 4, 4, 3, 1, 1, 3, 1, 1, 5, 6, 6, 2, 2, 3, 4, 2, 5, 5, 6, 4. Based on these data, what is the frequency of getting the number 6?",
+      "as": "এটা লুডু গুটি ৩০ বাৰ দলিওৱাৰ ফলাফল হ'ল: 2, 1, 2, 4, 6, 1, 2, 3, 6, 5, 4, 4, 3, 1, 1, 3, 1, 1, 5, 6, 6, 2, 2, 3, 4, 2, 5, 5, 6, 4। এই তথ্যৰ ভিত্তিত ৬ সংখ্যাটো পোৱাৰ বাৰংবাৰতা কিমান?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "6",
+        "7",
+        "4"
+      ],
+      "as": [
+        "5",
+        "6",
+        "7",
+        "4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Counting the occurrences of 6 across the 30 throws: 6 appears at positions 5, 9, 20, 21, and 29. That gives a total of 5 times. Thus, the frequency of 6 is 5. Hence option (a) is correct.",
+      "as": "৩০ বাৰ লুডু গুটি দলিওৱাৰ ফলাফলত ৬ সংখ্যাটো ৫ম, ৯ম, ২০তম, ২১তম আৰু ২৯তম স্থানত আহিছে। অৰ্থাৎ ৬ সংখ্যাটো মুঠ ৫ বাৰ আহিছে, সেয়েহে ইয়াৰ বাৰংবাৰতা ৫। সেয়েহে বিকল্প (a) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 5। গতিকে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004959",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Tally marks and frequency",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If a distribution is 4, 1, 5, 7, 2, 6, 9, 2, 3, 5, 11, 5, 2, 4, 13, what will be the frequency of the class interval 3-6 (excluding 6)?",
+      "as": "যদি এটা বণ্টন 4, 1, 5, 7, 2, 6, 9, 2, 3, 5, 11, 5, 2, 4, 13 হয়, তেন্তে ৩-৬ শ্ৰেণী ব্যৱধানৰ (৬ বাদ দি) বাৰংবাৰতা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "3",
+        "4",
+        "5"
+      ],
+      "as": [
+        "6",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "In a continuous class interval 3-6, the lower limit 3 is included and the upper limit 6 is excluded, so we count values 3, 4, and 5. In the list, these are 4, 5, 3, 5, 5, and 4—a total of 6 values. Hence option (a) is correct.",
+      "as": "অবিচ্ছিন্ন শ্ৰেণী ব্যৱধান 3-6-ত নিম্ন সীমা 3 অন্তৰ্ভুক্ত হয় কিন্তু উচ্চ সীমা 6 বাদ পৰে, গতিকে আমি 3, 4, আৰু 5 মানবোৰ গণনা কৰিম। তালিকাত থকা এই মানবোৰ হ'ল 4, 5, 3, 5, 5, আৰু 4—অৰ্থাৎ মুঠ ৬ টা মান। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004960",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Tally marks and frequency",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a cricket semi-final match, players scored: 4, 34, 64, 24, 34, 37, 2, 3, 7, 4, 0. Based on these scores, what will be the frequency of the class 0-10?",
+      "as": "এখন ক্ৰিকেট ছেমি ফাইনেল খেলত খেলুৱৈসকলে এই ৰাণবোৰ কৰিলে: 4, 34, 64, 24, 34, 37, 2, 3, 7, 4, 0। এই স্ক'ৰৰ ভিত্তিত ০-১০ শ্ৰেণীৰ বাৰংবাৰতা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "5",
+        "11",
+        "Infinite"
+      ],
+      "as": [
+        "6",
+        "5",
+        "11",
+        "অসীম"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For the class interval 0-10 (0 inclusive to 10 exclusive), we count all scores from 0 up to 9. From the given runs, these scores are 4, 2, 3, 7, 4, and 0, which gives 6 scores in total. Hence option (a) is correct.",
+      "as": "০-১০ শ্ৰেণী ব্যৱধানৰ বাবে (০ অন্তৰ্ভুক্ত আৰু ১০ বাদ দি) আমি ০-ৰ পৰা ৯-লৈকে ৰাণবোৰ গণনা কৰিম। প্ৰদত্ত ৰাণবোৰৰ ভিতৰত ৪, ২, ৩, ৭, ৪, আৰু ০ এই শ্ৰেণীত পৰে, অৰ্থাৎ মুঠ ৬ টা স্ক'ৰ। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004961",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Class interval and mid-value",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "How is the mid-point of a class interval calculated (where L is lower limit and H is upper limit)?",
+      "as": "এটা শ্ৰেণী ব্যৱধানৰ মধ্যবিন্দু কেনেকৈ নিৰ্ণয় কৰা হয় (য'ত L নিম্ন সীমা আৰু H উচ্চ সীমা)?"
+    },
+    "options": {
+      "en": [
+        "L + H",
+        "H - L",
+        "(L + H) / 2",
+        "(L - H) / 2"
+      ],
+      "as": [
+        "L + H",
+        "H - L",
+        "(L + H) / 2",
+        "(L - H) / 2"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The mid-point (or class mark) of a class interval is the average of its lower limit L and upper limit H. Therefore, it is always computed using the formula (L + H) / 2. Hence option (c) is correct.",
+      "as": "কোনো শ্ৰেণী ব্যৱধানৰ মধ্যবিন্দু (বা শ্ৰেণী চিহ্ন) হ'ল ইয়াৰ নিম্ন সীমা L আৰু উচ্চ সীমা H-ৰ গড়। সেয়েহে ইয়াক সদায় (L + H) / 2 সূত্ৰৰ দ্বাৰা নিৰ্ণয় কৰা হয়। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল (L + H) / 2। গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004962",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Class interval and mid-value",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a frequency distribution of age (years) and number of persons: 5-10 (3), 10-15 (4), 15-20 (5), 20-25 (5), 25-30 (3), what is the number of persons aged less than 20 years?",
+      "as": "বয়স (বছৰত) আৰু ব্যক্তিৰ সংখ্যাৰ বাৰংবাৰতা বণ্টনত: 5-10 (3), 10-15 (4), 15-20 (5), 20-25 (5), 25-30 (3), ২০ বছৰতকৈ কম বয়সৰ ব্যক্তিৰ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "12",
+        "10",
+        "15"
+      ],
+      "as": [
+        "5",
+        "12",
+        "10",
+        "15"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Persons aged less than 20 years belong to the three class intervals below 20: 5-10 (3 persons), 10-15 (4 persons), and 15-20 (5 persons, since 20 is excluded from 15-20). Adding these frequencies gives 3 + 4 + 5 = 12 persons. Hence option (b) is correct.",
+      "as": "২০ বছৰতকৈ কম বয়সৰ লোকসকল ৫-১০ (৩ জন), ১০-১৫ (৪ জন) আৰু ১৫-২০ (৫ জন) শ্ৰেণীত পৰে। এই তিনিওটা শ্ৰেণীৰ বাৰংবাৰতা যোগ কৰিলে ৩ + ৪ + ৫ = ১২ জন ব্যক্তি পোৱা যায়। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004963",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Class interval and mid-value",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the mid-value of the class 90-120?",
+      "as": "৯০-১২০ শ্ৰেণীৰ মধ্যমান কিমান?"
+    },
+    "options": {
+      "en": [
+        "90",
+        "105",
+        "115",
+        "120"
+      ],
+      "as": [
+        "90",
+        "105",
+        "115",
+        "120"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For the class interval 90-120, the lower limit is 90 and the upper limit is 120. The mid-value is the average of both limits: (90 + 120) / 2 = 210 / 2 = 105. Hence option (b) is correct.",
+      "as": "৯০-১২০ শ্ৰেণীৰ বাবে নিম্ন সীমা ৯০ আৰু উচ্চ সীমা ১২০। মধ্যমান হ'ল দুয়োটা সীমাৰ গড়, অৰ্থাৎ (৯০ + ১২০) / ২ = ২১০ / ২ = ১০৫। সেয়েহে বিকল্প (b) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 105। গতিকে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004964",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Class interval and mid-value",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a frequency distribution, if the class interval is 6 and the mid-value is 10, what will be the lower limit of that class?",
+      "as": "এটা বাৰংবাৰতা বণ্টনত যদি শ্ৰেণী ব্যৱধান ৬ আৰু মধ্যমান ১০ হয়, তেন্তে সেই শ্ৰেণীৰ নিম্ন সীমা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "7",
+        "8",
+        "13"
+      ],
+      "as": [
+        "6",
+        "7",
+        "8",
+        "13"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The lower limit of a class is obtained by subtracting half of the class interval width from the mid-value. Here, mid-value = 10 and half of class interval = 6 / 2 = 3. Thus, lower limit = 10 - 3 = 7. Hence option (b) is correct.",
+      "as": "মধ্যমানৰ পৰা শ্ৰেণী ব্যৱধানৰ আধা বিয়োগ কৰিলে নিম্ন সীমা পোৱা যায়। ইয়াত মধ্যমান = ১০ আৰু শ্ৰেণী ব্যৱধানৰ আধা = ৬ / ২ = ৩। গতিকে নিম্ন সীমা = ১০ - ৩ = ৭। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004965",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Class interval and mid-value",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a continuous frequency distribution, if the mid-value of a class is 15 and the class interval is 5, what will be its lower limit?",
+      "as": "এটা অবিচ্ছিন্ন বাৰংবাৰতা বণ্টনত যদি এটা শ্ৰেণীৰ মধ্যমান ১৫ আৰু শ্ৰেণী ব্যৱধান ৫ হয়, তেন্তে ইয়াৰ নিম্ন সীমা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "10.5",
+        "12.5",
+        "13.5",
+        "14.5"
+      ],
+      "as": [
+        "10.5",
+        "12.5",
+        "13.5",
+        "14.5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using the relation Lower Limit = Mid-value - (Class Interval / 2), we substitute mid-value = 15 and class interval = 5. This gives 15 - (5 / 2) = 15 - 2.5 = 12.5. Hence option (b) is correct.",
+      "as": "নিম্ন সীমা = মধ্যমান - (শ্ৰেণী ব্যৱধান / ২) সূত্ৰ ব্যৱহাৰ কৰি আমি পাওঁ ১৫ - (৫ / ২) = ১৫ - ২.৫ = ১২.৫। সেয়েহে বিকল্প (b) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 12.5। গতিকে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004966",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Class interval and mid-value",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the mid-value of a class interval is 42 and the class width is 10, what will be its lower and upper limits?",
+      "as": "যদি এটা শ্ৰেণী ব্যৱধানৰ মধ্যমান ৪২ আৰু শ্ৰেণী প্ৰস্থ ১০ হয়, তেন্তে ইয়াৰ নিম্ন আৰু উচ্চ সীমা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "47 and 37",
+        "37 and 47",
+        "37.5, 47.5",
+        "47.5, 37.5"
+      ],
+      "as": [
+        "47 আৰু 37",
+        "37 আৰু 47",
+        "37.5, 47.5",
+        "47.5, 37.5"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Half of the class width is 10 / 2 = 5. Subtracting 5 from the mid-value gives the lower limit: 42 - 5 = 37. Adding 5 to the mid-value gives the upper limit: 42 + 5 = 47. Hence option (b) is correct.",
+      "as": "শ্ৰেণী প্ৰস্থৰ আধা হ'ল ১০ / ২ = ৫। মধ্যমান ৪২-ৰ পৰা ৫ বিয়োগ কৰিলে নিম্ন সীমা = ৪২ - ৫ = ৩৭ পোৱা যায়, আৰু ৪২-ৰ লগত ৫ যোগ কৰিলে উচ্চ সীমা = ৪২ + ৫ = ৪৭ পোৱা যায়। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004967",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Class interval and mid-value",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a frequency series, if the lower limit of a class interval is l and the mid-value is m, what will be the upper limit?",
+      "as": "এটা বাৰংবাৰতা শ্ৰেণীত যদি শ্ৰেণী ব্যৱধানৰ নিম্ন সীমা l আৰু মধ্যমান m হয়, তেন্তে উচ্চ সীমা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "m + (l + m)/2",
+        "l + (m + l)/2",
+        "2m - l",
+        "m - 2l"
+      ],
+      "as": [
+        "m + (l + m)/2",
+        "l + (m + l)/2",
+        "2m - l",
+        "m - 2l"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let the upper limit be h. By definition, the mid-value m is the average of the lower limit l and upper limit h, so m = (l + h) / 2. Multiplying both sides by 2 gives l + h = 2m, which rearranges to h = 2m - l. Hence option (c) is correct.",
+      "as": "ধৰা হ'ল উচ্চ সীমা h। সংজ্ঞা অনুসৰি মধ্যমান m = (l + h) / 2। দুয়োফালে 2-ৰে পূৰণ কৰিলে l + h = 2m পোৱা যায়, যাৰ পৰা h = 2m - l হয়। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004968",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Class interval and mid-value",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the class intervals 10-20, 20-30, in which class interval does the number 20 lie?",
+      "as": "১০-২০, ২০-৩০ শ্ৰেণী ব্যৱধানত ২০ সংখ্যাটো কোনটো শ্ৰেণী ব্যৱধানত পৰে?"
+    },
+    "options": {
+      "en": [
+        "10-20",
+        "20-30",
+        "In both",
+        "In 30-40"
+      ],
+      "as": [
+        "10-20",
+        "20-30",
+        "দুয়োটাতে",
+        "30-40"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In standard exclusive continuous class intervals (10-20, 20-30), the upper limit of a class is excluded from that class and included in the next class where it serves as the lower limit. Therefore, 20 is placed in 20-30. Hence option (b) is correct.",
+      "as": "প্ৰচলিত অবিচ্ছিন্ন বৰ্জিত শ্ৰেণী ব্যৱধানত (১০-২০, ২০-৩০) কোনো এটা শ্ৰেণীৰ উচ্চ সীমা সেই শ্ৰেণীত অন্তৰ্ভুক্ত নহয়, বৰঞ্চ পৰৱৰ্তী শ্ৰেণীৰ নিম্ন সীমা হিচাপে তাতহে অন্তৰ্ভুক্ত হয়। সেয়েহে ২০ সংখ্যাটো ২০-৩০ শ্ৰেণীত থাকিব। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004969",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Class interval and mid-value",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The weights (in kg) of 35 persons are: 45, 51, 47, 62, 48, 40, 50, 62, 53, 56, 40, 48, 56, 53, 50, 42, 55, 52, 48, 46, 45, 54, 52, 50, 47, 44, 54, 55, 60, 63, 58, 55, 60, 58, 53. Using 40-45 as a class interval, how many persons fall in the 55-60 class interval?",
+      "as": "৩৫ জন ব্যক্তিৰ ওজন (কিঃগ্ৰাঃত) হ'ল: 45, 51, 47, 62, 48, 40, 50, 62, 53, 56, 40, 48, 56, 53, 50, 42, 55, 52, 48, 46, 45, 54, 52, 50, 47, 44, 54, 55, 60, 63, 58, 55, 60, 58, 53। ৪০-৪৫ শ্ৰেণী ব্যৱধান লৈ বনালে ৫৫-৬০ শ্ৰেণী ব্যৱধানত কিমানজন ব্যক্তি আহিব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "7",
+        "6",
+        "None of these"
+      ],
+      "as": [
+        "5",
+        "7",
+        "6",
+        "ইয়াৰে এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "With exclusive class intervals (40-45, 45-50, 50-55, 55-60), the class 55-60 includes weights from 55 up to 59 (excluding 60). Counting these in the data: 56, 56, 55, 55, 58, 55, and 58 gives 7 persons in total. Hence option (b) is correct.",
+      "as": "বৰ্জিত শ্ৰেণী ব্যৱধানত ৫৫-৬০ শ্ৰেণীটোৱে ৫৫-ৰ পৰা ৫৯ লৈকে ওজনবোৰ সামৰি লয় (৬০ বাদ দি)। তথ্যৰ পৰা এই ওজনবোৰ গণনা কৰিলে ৫৬, ৫৬, ৫৫, ৫৫, ৫৮, ৫৫, আৰু ৫৮ অৰ্থাৎ মুঠ ৭ জন ব্যক্তি পোৱা যায়। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004970",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Class interval and mid-value",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 5 balloons are represented by *, how many such symbols will have to be drawn for 60 balloons?",
+      "as": "যদি ৫ টা বেলুনক * চিহ্নৰে বুজোৱা হয়, তেন্তে ৬০ টা বেলুনৰ বাবে এনে কিমানটা চিহ্ন আঁকিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "60",
+        "10",
+        "12"
+      ],
+      "as": [
+        "5",
+        "60",
+        "10",
+        "12"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In a pictograph, each * symbol stands for 5 balloons. To represent a total of 60 balloons, we divide the total quantity by the value per symbol: 60 / 5 = 12 symbols. Hence option (d) is correct.",
+      "as": "চিত্ৰলেখত প্ৰতিটো * চিহ্নই ৫ টা বেলুন বুজায়। গতিকে মুঠ ৬০ টা বেলুন বুজাবলৈ প্ৰয়োজন হোৱা চিহ্নৰ সংখ্যা হ'ব ৬০ / ৫ = ১২ টা। সেয়েহে বিকল্প (d) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 12। গতিকে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004971",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Class interval and mid-value",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For the data 7, 2, 3, 5, 6, 2, 9, 3, 2, which frequency distribution table is correct: Table (a) [Score 2:3, 3:2, 4:0, 5:1, 6:1, 7:1, 8:0, 9:1] or Table (b) [Score 1:7, 2:2, 3:3, 4:5, 5:6, 6:2, 7:9, 8:3, 9:2]?",
+      "as": "তথ্য 7, 2, 3, 5, 6, 2, 9, 3, 2-ৰ বাবে কোনখন বাৰংবাৰতা বণ্টন তালিকা শুদ্ধ: তালিকা (a) [স্ক'ৰ 2:3, 3:2, 4:0, 5:1, 6:1, 7:1, 8:0, 9:1] নে তালিকা (b) [স্ক'ৰ 1:7, 2:2, 3:3, 4:5, 5:6, 6:2, 7:9, 8:3, 9:2]?"
+    },
+    "options": {
+      "en": [
+        "Table (a)",
+        "Both",
+        "Table (b)",
+        "Neither of the two"
+      ],
+      "as": [
+        "তালিকা (a)",
+        "দুয়োটা",
+        "তালিকা (b)",
+        "দুয়োটাৰ এটাও নহয়"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Counting frequencies in 7, 2, 3, 5, 6, 2, 9, 3, 2: 2 appears 3 times, 3 appears 2 times, 4 appears 0 times, 5 appears 1 time, 6 appears 1 time, 7 appears 1 time, 8 appears 0 times, and 9 appears 1 time. This matches Table (a) exactly. Hence option (a) is correct.",
+      "as": "তথ্য ৭, ২, ৩, ৫, ৬, ২, ৯, ৩, ২-ত বাৰংবাৰতা গণনা কৰিলে ২ আছে ৩ বাৰ, ৩ আছে ২ বাৰ, ৪ আছে ০ বাৰ, ৫ আছে ১ বাৰ, ৬ আছে ১ বাৰ, ৭ আছে ১ বাৰ, ৮ আছে ০ বাৰ আৰু ৯ আছে ১ বাৰ। ই তালিক‍া (a)-ৰ সৈতে সম্পূৰ্ণ মিলে। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004972",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Diagrams and graphs",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the method of representing ungrouped data using bars of equal width, varying heights, and equal spacing between them called?",
+      "as": "অবৰ্গীকৃত তথ্যসমূহ সমান প্ৰস্থ, ভিন্ন উচ্চতা আৰু সমান দূৰত্বত থকা স্তম্ভৰ দ্বাৰা প্ৰদৰ্শন কৰা পদ্ধতিক কি বোলে?"
+    },
+    "options": {
+      "en": [
+        "Histogram",
+        "Bar chart",
+        "Pie chart",
+        "None of these"
+      ],
+      "as": [
+        "আয়ত চিত্ৰ",
+        "দণ্ড চিত্ৰ",
+        "বৃত্তচিত্ৰ",
+        "ইয়াৰে এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A bar chart displays discrete or ungrouped categories using rectangular bars of uniform width separated by equal gaps, where the height of each bar represents the value or frequency. In contrast, a histogram has adjacent bars without gaps for continuous classes. Hence option (b) is correct.",
+      "as": "অবৰ্গীকৃত তথ্যসমূহ সমান প্ৰস্থ, ভিন্ন উচ্চতা আৰু মাজত সমান দূৰত্ব থকা স্তম্ভৰ জৰিয়তে প্ৰদৰ্শন কৰা পদ্ধতিক দণ্ড চিত্ৰ বা স্তম্ভচিত্ৰ (Bar chart) বোলে। আনহাতে, হিষ্ট'গ্ৰামত স্তম্ভসমূহৰ মাজত কোনো ফাঁক নাথাকে। সেয়েহে বিকল্প (b) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল দণ্ড চিত্ৰ। গতিকে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004973",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Diagrams and graphs",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A bar chart shows the percentage of non-electrified villages in six provinces: A=25%, B=45%, C=20%, D=60%, E=50%, F=30%. Compared to province D, which province has double the percentage of electrification in its villages?",
+      "as": "এটা স্তম্ভচিত্ৰই ছটা প্ৰান্তত বিদ্যুৎ সংযোগ নথকা গাঁৱৰ শতাংশ দেখুৱাইছে: A=25%, B=45%, C=20%, D=60%, E=50%, F=30%। প্ৰান্ত D-ৰ তুলনাত কোনটো প্ৰান্তৰ গাঁওসমূহত বিদ্যুৎকৰণৰ শতাংশ দুগুণ?"
+    },
+    "options": {
+      "en": [
+        "A",
+        "C",
+        "E",
+        "F"
+      ],
+      "as": [
+        "A",
+        "C",
+        "E",
+        "F"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since the chart gives non-electrified percentages, electrification percentage equals 100% minus the non-electrified percentage. For province D, electrification = 100 - 60 = 40%. Double of 40% is 80%, which corresponds to 100 - 80 = 20% non-electrified—matching province C. Hence option (b) is correct.",
+      "as": "লেখচিত্ৰত বিদ্যুৎ সংযোগ নথকা গাঁৱৰ শতাংশ দিয়া আছে। গতিকে প্ৰান্ত D-ত বিদ্যুৎ সংযোগ থকা গাঁৱৰ শতাংশ = ১০০ - ৬০ = ৪০%। ইয়াৰ দুগুণ অৰ্থাৎ ৮০% বিদ্যুৎ সংযোগ থকা মানে ১০০ - ৮০ = ২০% বিদ্যুৎ সংযোগ নথকা, যিটো প্ৰান্ত C-ত আছে। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004974",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Diagrams and graphs",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What does a Histogram represent?",
+      "as": "আয়ত চিত্ৰই (Histogram) কি প্ৰদৰ্শন কৰে?"
+    },
+    "options": {
+      "en": [
+        "Discrete grouped frequency distribution",
+        "Ungrouped frequency distribution",
+        "Continuous grouped frequency distribution",
+        "None of these"
+      ],
+      "as": [
+        "অসতত্ বৰ্গীকৃত বাৰংবাৰতা বণ্টন",
+        "অবৰ্গীকৃত বাৰংবাৰতা বণ্টন",
+        "অবিচ্ছিন্ন বৰ্গীকৃত বাৰংবাৰতা বণ্টন",
+        "ইয়াৰে এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A histogram consists of adjacent rectangles with no gaps between them, where the base of each rectangle corresponds to a continuous class interval on the horizontal axis. Therefore, a histogram specifically represents a continuous grouped frequency distribution. Hence option (c) is correct.",
+      "as": "আয়ত চিত্ৰ (Histogram)-ত মাজত কোনো ফাঁক নথকাকৈ সংলগ্ন আয়তক্ষেত্ৰ থাকে য'ত প্ৰতিটো আয়তক্ষেত্ৰৰ ভূমি অবিচ্ছিন্ন শ্ৰেণী ব্যৱধানৰ ওপৰত অৱস্থিত। সেয়েহে আয়ত চিত্ৰই অবিচ্ছিন্ন বৰ্গীকৃত বাৰংবাৰতা বণ্টন প্ৰদৰ্শন কৰে। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল অবিচ্ছিন্ন বৰ্গীকৃত বাৰংবাৰতা বণ্টন। গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004975",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Diagrams and graphs",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person's monthly income is ₹24,000 and his monthly travel expense is ₹2,500. What will be the central angle for this in a pie chart?",
+      "as": "এজন ব্যক্তিৰ মাহিলী আয় ₹২৪,০০০ আৰু তেওঁৰ মাহিলী যাত্ৰা খৰচ ₹২,৫০০। বৃত্তচিত্ৰত ইয়াৰ বাবে উৎপন্ন হোৱা কোণ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "30°",
+        "37.5°",
+        "45°",
+        "60°"
+      ],
+      "as": [
+        "30°",
+        "37.5°",
+        "45°",
+        "60°"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The total circle in a pie chart represents 360°. The central angle for travel expense is (2,500 / 24,000) * 360° = (25 / 240) * 360° = (5 / 48) * 360° = 37.5° (or 37½°). Hence option (b) is correct.",
+      "as": "বৃত্তচিত্ৰত সম্পূৰ্ণ বৃত্তটোৱে ৩৬০° বুজায়। যাত্ৰা খৰচৰ বাবে কেন্দ্ৰীয় কোণ হ'ব (২,৫০০ / ২৪,০০০) * ৩৬০° = (২৫ / ২৪০) * ৩৬০° = ৩৭.৫° (বা ৩৭½°)। সেয়েহে বিকল্প (b) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 37.5°। গতিকে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004976",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Diagrams and graphs",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a Histogram, what forms the base of each rectangle?",
+      "as": "আয়ত চিত্ৰত (Histogram) প্ৰতিটো আয়তক্ষেত্ৰৰ ভূমি কিহৰ ওপৰত আধাৰিত হয়?"
+    },
+    "options": {
+      "en": [
+        "Frequency",
+        "Class interval",
+        "Range",
+        "Class difference"
+      ],
+      "as": [
+        "বাৰংবাৰতা",
+        "শ্ৰেণী ব্যৱধান",
+        "পৰিসৰ",
+        "শ্ৰেণী অন্তৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In constructing a histogram, the class intervals are plotted along the horizontal x-axis and frequencies (or frequency densities) along the vertical y-axis. Thus, the base of every rectangle represents its corresponding class interval. Hence option (b) is correct.",
+      "as": "আয়ত চিত্ৰ (Histogram) অংকন কৰোঁতে শ্ৰেণী ব্যৱধানসমূহ অনুভূমিক x-অক্ষত আৰু বাৰংবাৰতাসমূহ উলম্ব y-অক্ষত ৰখা হয়। সেয়েহে প্ৰতিটো আয়তক্ষেত্ৰৰ ভূমি শ্ৰেণী ব্যৱধানৰ ওপৰত আধাৰিত হয়। সেয়েহে বিকল্প (b) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল শ্ৰেণী ব্যৱধান। গতিকে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004977",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Diagrams and graphs",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A histogram is drawn from the frequency distribution: 5-10 (6), 10-15 (12), 15-25 (10), 25-45 (8), 45-75 (15). What is the adjusted frequency of the class 25-45?",
+      "as": "বাৰংবাৰতা বণ্টন 5-10 (6), 10-15 (12), 15-25 (10), 25-45 (8), 45-75 (15)-ৰ পৰা এটা আয়ত চিত্ৰ অংকন কৰা হৈছে। ২৫-৪৫ শ্ৰেণীৰ সমায়োজিত বাৰংবাৰতা কিমান?"
+    },
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "5",
+        "6"
+      ],
+      "as": [
+        "2",
+        "3",
+        "5",
+        "6"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The minimum class width in the table is 5 (for 5-10 and 10-15). For the class 25-45, the width is 45 - 25 = 20 and frequency is 8. Adjusted frequency = (Frequency / Class width) * Minimum width = (8 / 20) * 5 = 2. Hence option (a) is correct.",
+      "as": "তালিকাত সৰ্বনিম্ন শ্ৰেণী প্ৰস্থ হ'ল ৫ (৫-১০ আৰু ১০-১৫-ৰ বাবে)। ২৫-৪৫ শ্ৰেণীৰ প্ৰস্থ হ'ল ৪৫ - ২৫ = ২০ আৰু বাৰংবাৰতা ৮। সমায়োজিত বাৰংবাৰতা = (বাৰংবাৰতা / শ্ৰেণী প্ৰস্থ) * সৰ্বনিম্ন প্ৰস্থ = (৮ / ২০) * ৫ = ২। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004978",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Diagrams and graphs",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a pie chart showing expenses on various items: Food 150°, House Rent 75°, Clothes 70°, Savings 35°, Education 30°, what is the descending order of expenditure?",
+      "as": "বিভিন্ন শিতানত কৰা খৰচ দেখুওৱা বৃত্তচিত্ৰত: খাদ্য ১৫০°, ঘৰ ভাড়া ৭৫°, কাপোৰ ৭০°, সঞ্চয় ৩৫°, শিক্ষা ৩০°, খৰচৰ অৱৰোহী ক্ৰম কি?"
+    },
+    "options": {
+      "en": [
+        "Education, Savings, Clothes, House Rent, Food",
+        "Food, House Rent, Clothes, Savings, Education",
+        "Food, House Rent, Education, Clothes, Savings",
+        "House Rent, Clothes, Food, Education, Savings"
+      ],
+      "as": [
+        "শিক্ষা, সঞ্চয়, কাপোৰ, ঘৰ ভাড়া, খাদ্য",
+        "খাদ্য, ঘৰ ভাড়া, কাপোৰ, সঞ্চয়, শিক্ষা",
+        "খাদ্য, ঘৰ ভাড়া, শিক্ষা, কাপোৰ, সঞ্চয়",
+        "ঘৰ ভাড়া, কাপোৰ, খাদ্য, শিক্ষা, সঞ্চয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Sorting the central angles from largest to smallest: Food (150°) > House Rent (75°) > Clothes (70°) > Savings (35°) > Education (30°). Therefore, the descending order of expenditure is Food, House Rent, Clothes, Savings, Education. Hence option (b) is correct.",
+      "as": "কেন্দ্ৰীয় কোণসমূহ ডাঙৰৰ পৰা সৰুলৈ সজালে: খাদ্য (১৫০°) > ঘৰ ভাড়া (৭৫°) > কাপোৰ (৭০°) > সঞ্চয় (৩৫°) > শিক্ষা (৩০°)। গতিকে খৰচৰ অৱৰোহী ক্ৰম হ'ল খাদ্য, ঘৰ ভাড়া, কাপোৰ, সঞ্চয়, শিক্ষা। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004979",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Diagrams and graphs",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A group of students went on summer vacation and their different activities—Cycling, Art, Dancing, Horse Riding, and Swimming—are shown as sectors of a circle. What is this representation called in statistics?",
+      "as": "ছাত্ৰ-ছাত্ৰীৰ এটা দল গৰমৰ বন্ধত গৈছিল আৰু তেওঁলোকৰ বিভিন্ন কাৰ্যকলাপ—চাইকেল চলোৱা, কলা, নৃত্য, ঘোঁৰা চলোৱা, সাঁতোৰ—বৃত্তৰ অংশ হিচাপে দেখুওৱা হৈছে। পৰিসংখ্যাত তথ্যৰ এই প্ৰদৰ্শনক কি বোলা হয়?"
+    },
+    "options": {
+      "en": [
+        "Histogram",
+        "Bar chart",
+        "Pie chart",
+        "Frequency polygon"
+      ],
+      "as": [
+        "আয়ত চিত্ৰ (হিষ্ট'গ্ৰাম)",
+        "দণ্ড চিত্ৰ",
+        "বৃত্তচিত্ৰ (পাই চিত্ৰ)",
+        "বাৰংবাৰতা বহুভুজ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "When categorical data or parts of a whole are represented as sectors (slices) of a circle proportional to their values or percentages, the circular diagram is called a pie chart. Hence option (c) is correct.",
+      "as": "যেতিয়া বিভিন্ন শ্ৰেণীৰ তথ্যসমূহ এটা বৃত্তৰ অংশ বা বৃত্তকলাৰ (sectors) জৰিয়তে দেখুওৱা হয়, তেতিয়া পৰিসংখ্যা বিজ্ঞানত তথ্যৰ এনে উপস্থাপনক বৃত্তচিত্ৰ বা পাই চিত্ৰ (Pie chart) বুলি কোৱা হয়। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল বৃত্তচিত্ৰ (পাই চিত্ৰ)। গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004980",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Diagrams and graphs",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a pie chart of annual agricultural production showing Sugar 80°, Wheat 100°, Rice 40°, and Others 140°, by what percent is the production of Wheat more than that of Rice?",
+      "as": "বাৰ্ষিক কৃষি উৎপাদনৰ বৃত্তচিত্ৰত চেনি ৮০°, ঘেঁহু ১০০°, চাউল ৪০° আৰু অন্যান্য ১৪০° দেখুওৱা হৈছে। ঘেঁহুৰ উৎপাদন চাউলতকৈ কিমান শতাংশ বেছি?"
+    },
+    "options": {
+      "en": [
+        "50%",
+        "75%",
+        "100%",
+        "150%"
+      ],
+      "as": [
+        "50%",
+        "75%",
+        "100%",
+        "150%"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The central angle for Wheat is 100° and for Rice is 40°. The difference is 100° - 40° = 60°. Percentage by which Wheat exceeds Rice = (60 / 40) * 100 = 150%. Hence option (d) is correct.",
+      "as": "বৃত্তচিত্ৰত ঘেঁহুৰ কোণ ১০০° আৰু চাউলৰ কোণ ৪০°। দুয়োটাৰ পাৰ্থক্য হ'ল ১০০° - ৪০° = ৬০°। গতিকে চাউলতকৈ ঘেঁহুৰ উৎপাদন (৬০ / ৪০) * ১০০ = ১৫০% বেছি। সেয়েহে বিকল্প (d) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 150%। গতিকে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004981",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Pie chart",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a pie chart of publishing expenses: Paper (A) 126°, Advertising (B) 54°, Binding (C) 45°, Printing (D) 90°, Royalty (E) 36°, Misc (F) 9°, by what percent is expenditure on Advertising more than Binding?",
+      "as": "প্ৰকাশন খৰচৰ বৃত্তচিত্ৰত: কাগজ (A) ১২৬°, বিজ্ঞাপন (B) ৫৪°, বাইণ্ডিং (C) ৪৫°, মুদ্ৰণ (D) ৯০°, ৰয়েল্টি (E) ৩৬°, বিবিধ (F) ৯°। বাইণ্ডিঙতকৈ বিজ্ঞাপনত কিমান শতাংশ বেছি খৰচ কৰা হৈছে?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "9",
+        "10",
+        "28"
+      ],
+      "as": [
+        "20",
+        "9",
+        "10",
+        "28"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Advertising (B) has a central angle of 54° and Binding (C) has 45°. The excess angle is 54° - 45° = 9°. The percentage more spent on Advertising compared to Binding is (9 / 45) * 100 = 20%. Hence option (a) is correct.",
+      "as": "বিজ্ঞাপন (B)-ৰ কেন্দ্ৰীয় কোণ ৫৪° আৰু বাইণ্ডিং (C)-ৰ কোণ ৪৫°। দুয়োটাৰ পাৰ্থক্য = ৫৪° - ৪৫° = ৯°। গতিকে বাইণ্ডিঙতকৈ বিজ্ঞাপনত (৯ / ৪৫) * ১০০ = ২০% বেছি খৰচ হৈছে। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004982",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Pie chart",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If 35% Sikhs reside in a colony, what will be the central angle made for the Sikh community in a pie chart?",
+      "as": "যদি এটা কলনীত ৩৫% শিখ লোকে বাস কৰে, তেন্তে বৃত্তচিত্ৰত শিখ সম্প্ৰদায়ৰ বাবে উৎপন্ন হোৱা কেন্দ্ৰীয় কোণ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "108°",
+        "115°",
+        "126°",
+        "135°"
+      ],
+      "as": [
+        "108°",
+        "115°",
+        "126°",
+        "135°"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since 100% of a pie chart corresponds to a full circle of 360°, 35% corresponds to (35 / 100) * 360° = (7 / 20) * 360° = 7 * 18° = 126°. Hence option (c) is correct.",
+      "as": "বৃত্তচিত্ৰত ১০০% মানে ৩৬০°। সেয়েহে ৩৫% শিখ সম্প্ৰদায়ৰ বাবে কেন্দ্ৰীয় কোণ হ'ব (৩৫ / ১০০) * ৩৬০° = (৭ / ২০) * ৩৬০° = ১২৬°। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 126°। গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004983",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Pie chart",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A pie chart shows angles of expenses on various items: Cement 72°, Bricks 54°, Misc 108°, Labour 90°, Steel 36°. What percentage was spent on Bricks?",
+      "as": "এটা বৃত্তচিত্ৰই বিভিন্ন শিতানৰ খৰচৰ কোণ দেখুৱাইছে: চিমেণ্ট ৭২°, ইটা ৫৪°, বিবিধ ১০৮°, শ্ৰমিক ৯০°, তীখা ৩৬°। ইটাত কিমান শতাংশ খৰচ কৰা হৈছে?"
+    },
+    "options": {
+      "en": [
+        "15%",
+        "20%",
+        "10%",
+        "25%"
+      ],
+      "as": [
+        "15%",
+        "20%",
+        "10%",
+        "25%"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The angle allocated to Bricks is 54° out of a total 360° in the pie chart. Converting this angle into a percentage gives (54 / 360) * 100 = (3 / 20) * 100 = 15%. Hence option (a) is correct.",
+      "as": "বৃত্তচিত্ৰত ইটাৰ বাবে আবণ্টিত কোণ হ'ল মুঠ ৩৬০°-ৰ ভিতৰত ৫৪°। ইয়াক শতাংশলৈ নিলে (৫৪ / ৩৬০) * ১০০ = ১৫% পোৱা যায়। সেয়েহে বিকল্প (a) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 15%। গতিকে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004984",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Pie chart",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A person's monthly income is ₹7,200, and his savings and expenses are shown in a pie chart: Food 103°, Clothes 85°, Other expenses 107°, Education 40°, Savings 25°. How much does he spend on Food?",
+      "as": "এজন মানুহৰ মাহিলী আয় ₹৭,২০০, আৰু তেওঁৰ সঞ্চয় আৰু খৰচ বৃত্তচিত্ৰত দেখুওৱা হৈছে: খাদ্য ১০৩°, কাপোৰ ৮৫°, অন্যান্য খৰচ ১০৭°, শিক্ষা ৪০°, সঞ্চয় ২৫°। তেওঁ খাদ্যত কিমান খৰচ কৰে?"
+    },
+    "options": {
+      "en": [
+        "₹2,060",
+        "₹2,000",
+        "₹1,700",
+        "₹2,140"
+      ],
+      "as": [
+        "₹2,060",
+        "₹2,000",
+        "₹1,700",
+        "₹2,140"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Food accounts for 103° out of 360° of the total income of ₹7,200. Therefore, expenditure on Food = (103 / 360) * 7,200 = 103 * 20 = ₹2,060. Hence option (a) is correct. Verifying each step of the calculation confirms the result matches ₹2,060. Therefore, option (a) is correct.",
+      "as": "মুঠ আয় ₹৭,২০০-ৰ ৩৬০°-ৰ ভিতৰত খাদ্যৰ বাবে ১০৩° ব্যয় হয়। সেয়েহে খাদ্যত খৰচ = (১০৩ / ৩৬০) * ৭,২০০ = ১০৩ * ২০ = ₹২,০৬০। সেয়েহে বিকল্প (a) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল ₹2,060। গতিকে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004985",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Pie chart",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the pie chart of a person with income ₹7,200 (Food 103°, Clothes 85°, Other expenses 107°, Education 40°, Savings 25°), on which item was the least amount spent?",
+      "as": "₹৭,২০০ আয় থকা ব্যক্তিজনৰ বৃত্তচিত্ৰত (খাদ্য ১০৩°, কাপোৰ ৮৫°, অন্যান্য খৰচ ১০৭°, শিক্ষা ৪০°, সঞ্চয় ২৫°), কোনটো শিতানত আটাইতকৈ কম ধন ব্যয় কৰা হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "Education",
+        "Clothes",
+        "Savings",
+        "Other expenses"
+      ],
+      "as": [
+        "শিক্ষা",
+        "কাপোৰ",
+        "সঞ্চয়",
+        "অন্যান্য খৰচ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Comparing the central angles across all five categories: Other expenses (107°), Food (103°), Clothes (85°), Education (40°), and Savings (25°). Since 25° is the smallest angle, Savings has the least amount. Hence option (c) is correct.",
+      "as": "আটাইকেইটা শিতানৰ কোণ তুলনা কৰিলে দেখা যায়: অন্যান্য খৰচ (১০৭°), খাদ্য (১০৩°), কাপোৰ (৮৫°), শিক্ষা (৪০°), আৰু সঞ্চয় (২৫°)। যিহেতু ২৫° আটাইতকৈ সৰু, সেয়ে সঞ্চয়ত আটাইতকৈ কম ধন ব্যয় কৰা হৈছে। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004986",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Pie chart",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the pie chart of a person with income ₹7,200 (Food 103°, Clothes 85°, Other expenses 107°, Education 40°, Savings 25°), on which item was the maximum expenditure made?",
+      "as": "₹৭,২০০ আয় থকা ব্যক্তিজনৰ বৃত্তচিত্ৰত (খাদ্য ১০৩°, কাপোৰ ৮৫°, অন্যান্য খৰচ ১০৭°, শিক্ষা ৪০°, সঞ্চয় ২৫°), কোনটো শিতানত সৰ্বাধিক ব্যয় কৰা হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "On food",
+        "On clothes",
+        "On education",
+        "On other expenses"
+      ],
+      "as": [
+        "খাদ্যত",
+        "কাপোৰত",
+        "শিক্ষাত",
+        "অন্যান্য খৰচত"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Among the five sectors in the pie chart—Other expenses (107°), Food (103°), Clothes (85°), Education (40°), and Savings (25°)—107° is the largest central angle, so the maximum expenditure was on Other expenses. Hence option (d) is correct.",
+      "as": "বৃত্তচিত্ৰৰ পাঁচোটা শিতানৰ ভিতৰত অন্যান্য খৰচ (১০৭°)-ৰ কোণ খাদ্য (১০৩°), কাপোৰ (৮৫°), শিক্ষা (৪০°) আৰু সঞ্চয় (২৫°)-তকৈ আটাইতকৈ ডাঙৰ। গতিকে সৰ্বাধিক খৰচ অন্যান্য খৰচত কৰা হৈছে। সেয়েহে বিকল্প (d) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল অন্যান্য খৰচত। গতিকে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004987",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Pie chart",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the pie chart of a person with income ₹7,200 (Food 103°, Clothes 85°, Other expenses 107°, Education 40°, Savings 25°), how much does he spend on Other expenses?",
+      "as": "₹৭,২০০ আয় থকা ব্যক্তিজনৰ বৃত্তচিত্ৰত (খাদ্য ১০৩°, কাপোৰ ৮৫°, অন্যান্য খৰচ ১০৭°, শিক্ষা ৪০°, সঞ্চয় ২৫°), তেওঁ অন্যান্য খৰচত কিমান ব্যয় কৰে?"
+    },
+    "options": {
+      "en": [
+        "₹1,700",
+        "₹2,140",
+        "₹2,060",
+        "₹800"
+      ],
+      "as": [
+        "₹1,700",
+        "₹2,140",
+        "₹2,060",
+        "₹800"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Other expenses represent 107° out of 360° of the total income ₹7,200. Calculating the amount: (107 / 360) * 7,200 = 107 * 20 = ₹2,140. Hence option (b) is correct. Verifying each step of the calculation confirms the result matches ₹2,140. Therefore, option (b) is correct.",
+      "as": "মুঠ আয় ₹৭,২০০-ৰ ৩৬০°-ৰ ভিতৰত অন্যান্য খৰচৰ কোণ হ'ল ১০৭°। গতিকে অন্যান্য খৰচত ব্যয় হোৱা ধন = (১০৭ / ৩৬০) * ৭,২০০ = ১০৭ * ২০ = ₹২,১৪০। সেয়েহে বিকল্প (b) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল ₹2,140। গতিকে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004988",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Pie chart",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A pie chart shows a student's marks in different subjects: Science 70, Maths 65, English 60, Hindi 60, Social Science 60, Sanskrit 45. In which subject did the student score the highest marks?",
+      "as": "এটা বৃত্তচিত্ৰই এজন ছাত্ৰৰ বিভিন্ন বিষয়ত পোৱা নম্বৰ দেখুৱাইছে: বিজ্ঞান ৭০, গণিত ৬৫, ইংৰাজী ৬০, হিন্দী ৬০, সমাজ বিজ্ঞান ৬০, সংস্কৃত ৪৫। ছাত্ৰজনে কোনটো বিষয়ত সৰ্বাধিক নম্বৰ পাইছে?"
+    },
+    "options": {
+      "en": [
+        "Science",
+        "Maths",
+        "Hindi",
+        "English"
+      ],
+      "as": [
+        "বিজ্ঞান",
+        "গণিত",
+        "হিন্দী",
+        "ইংৰাজী"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Comparing the marks across all six subjects—Science (70), Maths (65), English (60), Hindi (60), Social Science (60), and Sanskrit (45)—Science has the highest value of 70. Hence option (a) is correct. Verifying each step of the calculation confirms the result matches Science. Therefore, option (a) is correct.",
+      "as": "ছয়োটা বিষয়ৰ নম্বৰ তুলনা কৰিলে—বিজ্ঞান (৭০), গণিত (৬৫), ইংৰাজী (৬০), হিন্দী (৬০), সমাজ বিজ্ঞান (৬০) আৰু সংস্কৃত (৪৫)—বিজ্ঞানত সৰ্বাধিক ৭০ নম্বৰ পোৱা গৈছে। সেয়েহে বিকল্প (a) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল বিজ্ঞান। গতিকে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004989",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Pie chart",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the pie chart of a student's marks (Science 70, Maths 65, English 60, Hindi 60, Social Science 60, Sanskrit 45), in which subject did the student score the lowest marks?",
+      "as": "ছাত্ৰজনৰ নম্বৰৰ বৃত্তচিত্ৰত (বিজ্ঞান ৭০, গণিত ৬৫, ইংৰাজী ৬০, হিন্দী ৬০, সমাজ বিজ্ঞান ৬০, সংস্কৃত ৪৫), ছাত্ৰজনে কোনটো বিষয়ত আটাইতকৈ কম নম্বৰ পাইছে?"
+    },
+    "options": {
+      "en": [
+        "Sanskrit",
+        "Social Science",
+        "Maths",
+        "English"
+      ],
+      "as": [
+        "সংস্কৃত",
+        "সমাজ বিজ্ঞান",
+        "গণিত",
+        "ইংৰাজী"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Among the six subjects—Science (70), Maths (65), English (60), Hindi (60), Social Science (60), and Sanskrit (45)—Sanskrit has the smallest score of 45. Hence option (a) is correct. Verifying each step of the calculation confirms the result matches Sanskrit. Therefore, option (a) is correct.",
+      "as": "ছয়োটা বিষয়ৰ ভিতৰত—বিজ্ঞান (৭০), গণিত (৬৫), ইংৰাজী (৬০), হিন্দী (৬০), সমাজ বিজ্ঞান (৬০) আৰু সংস্কৃত (৪৫)—সংস্কৃতত আটাইতকৈ কম ৪৫ নম্বৰ পোৱা গৈছে। সেয়েহে বিকল্প (a) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল সংস্কৃত। গতিকে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004990",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Pie chart",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the pie chart of a student's marks (Science 70, Maths 65, English 60, Hindi 60, Social Science 60, Sanskrit 45), how many total marks were scored across all subjects?",
+      "as": "ছাত্ৰজনৰ নম্বৰৰ বৃত্তচিত্ৰত (বিজ্ঞান ৭০, গণিত ৬৫, ইংৰাজী ৬০, হিন্দী ৬০, সমাজ বিজ্ঞান ৬০, সংস্কৃত ৪৫), সকলো বিষয়ত মিলি মুঠ কিমান নম্বৰ লাভ কৰিছে?"
+    },
+    "options": {
+      "en": [
+        "200",
+        "300",
+        "350",
+        "360"
+      ],
+      "as": [
+        "200",
+        "300",
+        "350",
+        "360"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Adding the marks obtained in all six subjects: 70 (Science) + 65 (Maths) + 60 (English) + 60 (Hindi) + 60 (Social Science) + 45 (Sanskrit) = 360 marks. Hence option (d) is correct. Verifying each step of the calculation confirms the result matches 360. Therefore, option (d) is correct.",
+      "as": "সকলো বিষয়ৰ নম্বৰ যোগ কৰিলে পোৱা যায়: ৭০ (বিজ্ঞান) + ৬৫ (গণিত) + ৬০ (ইংৰাজী) + ৬০ (হিন্দী) + ৬০ (সমাজ বিজ্ঞান) + ৪৫ (সংস্কৃত) = ৩৬০ নম্বৰ। সেয়েহে বিকল্প (d) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 360। গতিকে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004991",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Pie chart",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the pie chart of a student's marks (Science 70, Maths 65, English 60, Hindi 60, Social Science 60, Sanskrit 45), which two subjects have the highest sum of marks?",
+      "as": "ছাত্ৰজনৰ নম্বৰৰ বৃত্তচিত্ৰত (বিজ্ঞান ৭০, গণিত ৬৫, ইংৰাজী ৬০, হিন্দী ৬০, সমাজ বিজ্ঞান ৬০, সংস্কৃত ৪৫), কোন দুটা বিষয়ৰ নম্বৰৰ যোগফল সৰ্বাধিক?"
+    },
+    "options": {
+      "en": [
+        "Maths + Sanskrit",
+        "Maths + Science",
+        "Science + English",
+        "English + Hindi"
+      ],
+      "as": [
+        "গণিত + সংস্কৃত",
+        "গণিত + বিজ্ঞান",
+        "বিজ্ঞান + ইংৰাজী",
+        "ইংৰাজী + হিন্দী"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Checking the sums of the pairs: Maths + Science = 65 + 70 = 135; Science + English = 70 + 60 = 130; English + Hindi = 60 + 60 = 120; Maths + Sanskrit = 65 + 45 = 110. Thus, Maths + Science is highest at 135. Hence option (b) is correct.",
+      "as": "বিষয়যোৰবোৰৰ যোগফল গণনা কৰিলে: গণিত + বিজ্ঞান = ৬৫ + ৭০ = ১৩৫; বিজ্ঞান + ইংৰাজী = ৭০ + ৬০ = ১৩০; ইংৰাজী + হিন্দী = ৬০ + ৬০ = ১২০; গণিত + সংস্কৃত = ৬৫ + ৪৫ = ১১০। গতিকে গণিত + বিজ্ঞান সৰ্বাধিক। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004992",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Pie chart",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the pie chart of a student's marks (Science 70, Maths 65, English 60, Hindi 60, Social Science 60, Sanskrit 45), which two subjects have the lowest sum of marks?",
+      "as": "ছাত্ৰজনৰ নম্বৰৰ বৃত্তচিত্ৰত (বিজ্ঞান ৭০, গণিত ৬৫, ইংৰাজী ৬০, হিন্দী ৬০, সমাজ বিজ্ঞান ৬০, সংস্কৃত ৪৫), কোন দুটা বিষয়ৰ নম্বৰৰ যোগফল আটাইতকৈ কম?"
+    },
+    "options": {
+      "en": [
+        "Social Science + Sanskrit",
+        "English + Sanskrit",
+        "Hindi + Sanskrit",
+        "All of the above"
+      ],
+      "as": [
+        "সমাজ বিজ্ঞান + সংস্কৃত",
+        "ইংৰাজী + সংস্কৃত",
+        "হিন্দী + সংস্কৃত",
+        "ওপৰৰ সকলোবোৰ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since Social Science, English, and Hindi each have 60 marks and Sanskrit has 45 marks, all three pairs equal 60 + 45 = 105 marks, which is the lowest possible pair sum. Therefore, all of the above are correct. Hence option (d) is correct.",
+      "as": "যিহেতু সমাজ বিজ্ঞান, ইংৰাজী আৰু হিন্দী তিনিওটাতে ৬০ নম্বৰকৈ আৰু সংস্কৃতত ৪৫ নম্বৰ আছে, সেয়ে তিনিওটা যোৰৰ যোগফল সমান অৰ্থাৎ ৬০ + ৪৫ = ১০৫ নম্বৰ, যিটো সৰ্বনিম্ন। গতিকে ওপৰৰ সকলোবোৰ শুদ্ধ। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004993",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Frequency table and line graph",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A survey of trains at a station records delays (in min) as: 0 min (Arrivals 1250, Departures 1400), 0-30 min (Arrivals 114, Departures 82), 30-60 min (Arrivals 31, Departures 5), Over 60 min (Arrivals 5, Departures 3). What is the total number of trains arriving late?",
+      "as": "এটা ৰেল ষ্টেচনৰ জৰীপত পলম (মিনিটত) এইদৰে লিপিবদ্ধ কৰা হৈছে: ০ মিনিট (আগমন ১২৫০, প্ৰস্থান ১৪০০), ০-৩০ মিনিট (আগমন ১১৪, প্ৰস্থান ৮২), ৩০-৬০ মিনিট (আগমন ৩১, প্ৰস্থান ৫), ৬০ মিনিটতকৈ বেছি (আগমন ৫, প্ৰস্থান ৩)। পলমকৈ অহা ৰেলগাড়ীৰ মুঠ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "90",
+        "95",
+        "145",
+        "150"
+      ],
+      "as": [
+        "90",
+        "95",
+        "145",
+        "150"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Trains arriving late are those with a delay greater than 0 minutes. Adding the late arrival counts: 114 (0-30 min) + 31 (30-60 min) + 5 (over 60 min) = 150 trains. Hence option (d) is correct.",
+      "as": "পলমকৈ অহা ৰেলগাড়ী মানে ০ মিনিটতকৈ বেছি পলম হোৱা গাড়ীসমূহ। পলমকৈ অহা ৰেলগাড়ীৰ সংখ্যা যোগ কৰিলে ১১৪ (০-৩০ মিনিট) + ৩১ (৩০-৬০ মিনিট) + ৫ (৬০ মিনিটতকৈ বেছি) = ১৫০ খন ৰেলগাড়ী পোৱা যায়। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004994",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Frequency table and line graph",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "From the station survey data—0 min delay (Arrivals 1250, Departures 1400), 0-30 min (Arrivals 114, Departures 82), 30-60 min (Arrivals 31, Departures 5), Over 60 min (Arrivals 5, Departures 3)—what is the total number of trains departing late?",
+      "as": "ষ্টেচন জৰীপৰ তথ্যৰ পৰা—০ মিনিট পলম (আগমন ১২৫০, প্ৰস্থান ১৪০০), ০-৩০ মিনিট (আগমন ১১৪, প্ৰস্থান ৮২), ৩০-৬০ মিনিট (আগমন ৩১, প্ৰস্থান ৫), ৬০ মিনিটতকৈ বেছি (আগমন ৫, প্ৰস্থান ৩)—পলমকৈ এৰা ৰেলগাড়ীৰ মুঠ সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "85",
+        "87",
+        "90",
+        "150"
+      ],
+      "as": [
+        "85",
+        "87",
+        "90",
+        "150"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Trains departing late are those with a delay greater than 0 minutes. Summing the late departure counts across the three delay intervals gives 82 (0-30 min) + 5 (30-60 min) + 3 (over 60 min) = 90 trains. Hence option (c) is correct.",
+      "as": "পলমকৈ এৰা ৰেলগাড়ীসমূহ হ'ল ০ মিনিটতকৈ বেছি পলম হোৱা গাড়ী। তিনিওটা পলম শ্ৰেণীৰ প্ৰস্থান সংখ্যা যোগ কৰিলে ৮২ (০-৩০ মিনিট) + ৫ (৩০-৬০ মিনিট) + ৩ (৬০ মিনিটতকৈ বেছি) = ৯০ খন ৰেলগাড়ী পোৱা যায়। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004995",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Frequency table and line graph",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the station survey (Total Arrivals 1400 with 1250 on time; Total Departures 1490 with 1400 on time), if punctuality is defined as on-time arrivals and departures as a percentage of total arrivals and departures, what is the punctuality?",
+      "as": "ষ্টেচন জৰীপত (মুঠ আগমন ১৪০০ যাৰ ১২৫০ সঠিক সময়ত; মুঠ প্ৰস্থান ১৪৯০ যাৰ ১৪০০ সঠিক সময়ত), যদি সময়নিষ্ঠাক মুঠ আগমন আৰু প্ৰস্থানৰ শতাংশ হিচাপে সঠিক সময়ত অহা আৰু যোৱা ঘটনা হিচাপে সংজ্ঞায়িত কৰা হয়, তেন্তে সময়নিষ্ঠা কিমান?"
+    },
+    "options": {
+      "en": [
+        "94.3%",
+        "91.7%",
+        "89.2%",
+        "75%"
+      ],
+      "as": [
+        "94.3%",
+        "91.7%",
+        "89.2%",
+        "75%"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total on-time events = 1250 + 1400 = 2650. Total arrival and departure events = 1400 + 1490 = 2890. Therefore, punctuality = (2650 / 2890) * 100 = 91.695%, which rounds to 91.7%. Hence option (b) is correct.",
+      "as": "সঠিক সময়ত অহা আৰু যোৱা মুঠ ঘটনা = ১২৫০ + ১৪০০ = ২৬৫০। মুঠ আগমন আৰু প্ৰস্থানৰ ঘটনা = ১৪০০ + ১৪৯০ = ২৮৯০। গতিকে সময়নিষ্ঠা = (২৬৫০ / ২৮৯০) * ১০০ = ৯১.৭%। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004996",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Frequency table and line graph",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A line graph shows coal production (in lakh tonnes) from 2006 to 2014: 2006 (10), 2007 (30), 2008 (20), 2009 (30), 2010 (40), 2011 (60), 2012 (20), 2013 (40), 2014 (60). How much coal was produced in the year 2010?",
+      "as": "এটা ৰেখা লেখচিত্ৰই ২০০৬-ৰ পৰা ২০১৪ চনলৈ কয়লা উৎপাদন (লাখ টনত) দেখুৱাইছে: ২০০৬ (১০), ২০০৭ (৩০), ২০০৮ (২০), ২০০৯ (৩০), ২০১০ (৪০), ২০১১ (৬০), ২০১২ (২০), ২০১৩ (৪০), ২০১৪ (৬০)। ২০১০ চনত কিমান কয়লা উৎপাদন হৈছিল?"
+    },
+    "options": {
+      "en": [
+        "30 lakh tonnes",
+        "50 lakh tonnes",
+        "40 lakh tonnes",
+        "45 lakh tonnes"
+      ],
+      "as": [
+        "৩০ লাখ টন",
+        "৫০ লাখ টন",
+        "৪০ লাখ টন",
+        "৪৫ লাখ টন"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Reading the value directly for the year 2010 from the given coal production series (2006: 10, 2007: 30, 2008: 20, 2009: 30, 2010: 40), the production in 2010 is 40 lakh tonnes. Hence option (c) is correct.",
+      "as": "প্ৰদত্ত কয়লা উৎপাদনৰ তথ্য (২০০৬: ১০, ২০০৭: ৩০, ২০০৮: ২০, ২০০৯: ৩০, ২০১০: ৪০)-ৰ পৰা পোনপটীয়াকৈ দেখা যায় যে ২০১০ চনত কয়লা উৎপাদন আছিল ৪০ লাখ টন। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল ৪০ লাখ টন। গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004997",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Frequency table and line graph",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the coal production data (2006: 10, 2007: 30, 2008: 20, 2009: 30, 2010: 40, 2011: 60, 2012: 20, 2013: 40, 2014: 60 lakh tonnes), in which two years was the highest coal production equal?",
+      "as": "কয়লা উৎপাদনৰ তথ্যত (২০০৬: ১০, ২০০৭: ৩০, ২০০৮: ২০, ২০০৯: ৩০, ২০১০: ৪০, ২০১১: ৬০, ২০১২: ২০, ২০১৩: ৪০, ২০১৪: ৬০ লাখ টন), কোন দুটা বছৰত সৰ্বোচ্চ কয়লা উৎপাদন সমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "2008 and 2012",
+        "2007 and 2009",
+        "2010 and 2011",
+        "2011 and 2014"
+      ],
+      "as": [
+        "২০০৮ আৰু ২০১২",
+        "২০০৭ আৰু ২০০৯",
+        "২০১০ আৰু ২০১১",
+        "২০১১ আৰু ২০১৪"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The peak coal production across the entire 2006-2014 period is 60 lakh tonnes. This maximum level was reached twice: once in 2011 (60 lakh tonnes) and again in 2014 (60 lakh tonnes). Hence option (d) is correct.",
+      "as": "২০০৬-২০১৪ চনৰ সমগ্ৰ সময়ছোৱাত সৰ্বোচ্চ কয়লা উৎপাদন হৈছে ৬০ লাখ টন। এই সৰ্বোচ্চ স্তৰটো দুটা বছৰত সমান আছিল: ২০১১ চনত (৬০ লাখ টন) আৰু ২০১৪ চনত (৬০ লাখ টন)। সেয়েহে বিকল্প (d) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল ২০১১ আৰু ২০১৪। গতিকে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004998",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Frequency table and line graph",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the coal production data (2008: 20, 2011: 60 lakh tonnes), by what percent is the total production in 2011 more or less than the total production in 2008?",
+      "as": "কয়লা উৎপাদনৰ তথ্যত (২০০৮: ২০, ২০১১: ৬০ লাখ টন), ২০১১ চনৰ মুঠ উৎপাদন ২০০৮ চনৰ মুঠ উৎপাদনতকৈ কিমান শতাংশ বেছি বা কম?"
+    },
+    "options": {
+      "en": [
+        "40% more",
+        "50% less",
+        "30% more",
+        "200% more"
+      ],
+      "as": [
+        "৪০% অধিক",
+        "৫০% কম",
+        "৩০% অধিক",
+        "২০০% অধিক"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Coal production was 20 lakh tonnes in 2008 and 60 lakh tonnes in 2011, an increase of 60 - 20 = 40 lakh tonnes. Percentage increase relative to 2008 = (40 / 20) * 100 = 200% more. Hence option (d) is correct.",
+      "as": "২০০৮ চনত কয়লা উৎপাদন আছিল ২০ লাখ টন আৰু ২০১১ চনত ৬০ লাখ টন, অৰ্থাৎ বৃদ্ধি = ৬০ - ২০ = ৪০ লাখ টন। ২০০৮ চনৰ তুলনাত শতাংশ বৃদ্ধি = (৪০ / ২০) * ১০০ = ২০০% অধিক। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-004999",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Frequency table and line graph",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the coal production data (2006: 10, 2007: 30, 2008: 20, 2009: 30, 2010: 40, 2011: 60, 2012: 20, 2013: 40, 2014: 60), in which year was the percentage decline in production compared to its preceding year the highest?",
+      "as": "কয়লা উৎপাদনৰ তথ্যত (২০০৬: ১০, ২০০৭: ৩০, ২০০৮: ২০, ২০০৯: ৩০, ২০১০: ৪০, ২০১১: ৬০, ২০১২: ২০, ২০১৩: ৪০, ২০১৪: ৬০), পূৰ্বৱৰ্তী বছৰৰ তুলনাত কোনটো বছৰত উৎপাদন হ্ৰাসৰ শতাংশ সৰ্বাধিক আছিল?"
+    },
+    "options": {
+      "en": [
+        "2008",
+        "2012",
+        "2013",
+        "2011"
+      ],
+      "as": [
+        "2008",
+        "2012",
+        "2013",
+        "2011"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Only two years saw a decline: in 2008, production fell from 30 to 20, a decline of (10 / 30) * 100 = 33.33%. In 2012, production dropped sharply from 60 to 20, a decline of (40 / 60) * 100 = 66.67%. Thus, 2012 had the highest percentage decline. Hence option (b) is correct.",
+      "as": "কেৱল দুটা বছৰত উৎপাদন হ্ৰাস পাইছিল: ২০০৮ চনত ৩০-ৰ পৰা ২০-লৈ অৰ্থাৎ (১০ / ৩০) * ১০০ = ৩৩.৩৩% হ্ৰাস, আৰু ২০১২ চনত ৬০-ৰ পৰা ২০-লৈ অৰ্থাৎ (৪০ / ৬০) * ১০০ = ৬৬.৬৭% হ্ৰাস। গতিকে ২০১২ চনত হ্ৰাসৰ শতাংশ সৰ্বাধিক আছিল। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005000",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Frequency table and line graph",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the coal production data from 2006 to 2014 (minimum 10 in 2006, maximum 60 in 2011 and 2014), what was the difference (in lakh tonnes) between maximum and minimum coal production?",
+      "as": "২০০৬-ৰ পৰা ২০১৪ চনলৈ কয়লা উৎপাদনৰ তথ্যত (২০০৬-ত সৰ্বনিম্ন ১০, ২০১১ আৰু ২০১৪-ত সৰ্বোচ্চ ৬০), সৰ্বোচ্চ আৰু সৰ্বনিম্ন কয়লা উৎপাদনৰ মাজত পাৰ্থক্য (লাখ টনত) কিমান আছিল?"
+    },
+    "options": {
+      "en": [
+        "40",
+        "50",
+        "70",
+        "60"
+      ],
+      "as": [
+        "40",
+        "50",
+        "70",
+        "60"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "From the 2006-2014 production figures, the maximum coal production is 60 lakh tonnes (in 2011 and 2014) and the minimum coal production is 10 lakh tonnes (in 2006). Their difference is 60 - 10 = 50 lakh tonnes. Hence option (b) is correct.",
+      "as": "২০০৬-ৰ পৰা ২০১৪ চনলৈ কয়লা উৎপাদনৰ তথ্যত সৰ্বোচ্চ উৎপাদন ৬০ লাখ টন (২০১১ আৰু ২০১৪-ত) আৰু সৰ্বনিম্ন উৎপাদন ১০ লাখ টন (২০০৬-ত)। গতিকে দুয়োটাৰ পাৰ্থক্য হ'ল ৬০ - ১০ = ৫০ লাখ টন। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005001",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Data collection and choice of average",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which method is suitable for collecting information only from literate persons?",
+      "as": "কেৱল শিক্ষিত লোকৰ পৰা তথ্য সংগ্ৰহ কৰাৰ বাবে কোনটো পদ্ধতি উপযুক্ত?"
+    },
+    "options": {
+      "en": [
+        "Interview",
+        "Personal training",
+        "Other documentary method",
+        "Questionnaire method"
+      ],
+      "as": [
+        "সাক্ষাৎকাৰ",
+        "ব্যক্তিগত প্ৰশিক্ষণ",
+        "অন্যান্য লেখ পদ্ধতি",
+        "প্ৰশ্নাৱলী পদ্ধতি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In the questionnaire method, a printed or digital list of questions is sent to respondents who must read the questions and write their answers themselves. Because it requires reading and writing ability, it can only be used with literate respondents. Hence option (d) is correct.",
+      "as": "প্ৰশ্নাৱলী পদ্ধতিত (Questionnaire method) প্ৰশ্নসমূহ উত্তৰদাতালৈ পঠিওৱা হয় আৰু তেওঁলোকে নিজেই পঢ়ি লিখি উত্তৰ দিব লাগে। যিহেতু ইয়াৰ বাবে পঢ়া-লিখা জনাটো আৱশ্যক, সেয়েহে এই পদ্ধতি কেৱল শিক্ষিত লোকৰ পৰা তথ্য সংগ্ৰহৰ বাবেহে উপযোগী। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005002",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Data collection and choice of average",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What type of diagram is a frequency polygon?",
+      "as": "বাৰংবাৰতা বহুভুজ কেনেকুৱা ধৰণৰ আৰেখ?"
+    },
+    "options": {
+      "en": [
+        "One-dimensional diagram",
+        "Histogram",
+        "Two-dimensional diagram",
+        "Three-dimensional diagram"
+      ],
+      "as": [
+        "এক-মাত্ৰিক আৰেখ",
+        "আয়ত চিত্ৰ",
+        "দ্বি-মাত্ৰিক আৰেখ",
+        "ত্ৰি-মাত্ৰিক আৰেখ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "A frequency polygon is plotted on a Cartesian plane using two variables—mid-values of class intervals along the horizontal x-axis and frequencies along the vertical y-axis—making it a two-dimensional graphical representation. Hence option (c) is correct.",
+      "as": "বাৰংবাৰতা বহুভুজ (Frequency polygon) এটা দ্বি-মাত্ৰিক সমতলত দুটা চলক—x-অক্ষত শ্ৰেণী মধ্যমান আৰু y-অক্ষত বাৰংবাৰতা—ব্যৱহাৰ কৰি অংকন কৰা হয়। সেয়েহে ই এটা দ্বি-মাত্ৰিক আৰেখ (Two-dimensional diagram)। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল দ্বি-মাত্ৰিক আৰেখ। গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005003",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Data collection and choice of average",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which measure is most commonly used in daily life?",
+      "as": "দৈনন্দিন জীৱনত কোনটো জোখ আটাইতকৈ বেছি ব্যৱহাৰ কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "Mean",
+        "Median",
+        "Mode",
+        "Standard deviation"
+      ],
+      "as": [
+        "মাধ্য",
+        "মধ্যমা",
+        "বহুলক",
+        "প্ৰমাণ বিচ্যুতি"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The arithmetic mean (commonly called average) is the simplest and most widely understood measure of central tendency, routinely used in daily life for exam marks, batting averages, monthly expenses, temperatures, and incomes. Hence option (a) is correct.",
+      "as": "সমান্তৰ মাধ্য (সাধাৰণ ভাষাত গড়) হৈছে কেন্দ্ৰীয় প্ৰৱণতাৰ আটাইতকৈ সহজ আৰু সৰ্বজনবিদিত জোখ, যাক দৈনন্দিন জীৱনত পৰীক্ষাৰ নম্বৰ, মাহিলী খৰচ, আয়, তাপমাত্ৰা আদি হিচাপ কৰিবলৈ সঘনাই ব্যৱহাৰ কৰা হয়। সেয়েহে বিকল্প (a) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল মাধ্য। গতিকে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005004",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Data collection and choice of average",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "On the basis of temperature, rainfall, and wind speed, which measure is used to determine the climate of places?",
+      "as": "তাপমাত্ৰা, বৰষুণ আৰু বতাহৰ বেগৰ ভিত্তিত ঠাইসমূহৰ জলবায়ু নিৰ্ধাৰণ কৰিবলৈ কোনটো জোখ ব্যৱহাৰ কৰা হয়?"
+    },
+    "options": {
+      "en": [
+        "Standard deviation",
+        "Range",
+        "Mode",
+        "Median"
+      ],
+      "as": [
+        "প্ৰমাণ বিচ্যুতি",
+        "পৰিসৰ",
+        "বহুলক",
+        "মধ্যমা"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Meteorological classifications of a place's typical weather—such as normal rainfall, prevailing wind direction, or most frequent temperature condition—rely on the mode, which identifies the most commonly occurring value in observations. Hence option (c) is correct.",
+      "as": "কোনো ঠাইৰ তাপমাত্ৰা, বৰষুণ আৰু বতাহৰ বেগৰ ভিত্তিত জলবায়ু নিৰ্ধাৰণ কৰোঁতে আটাইতকৈ সঘনাই হোৱা অৱস্থাটো বুজাবলৈ বহুলক (Mode) ব্যৱহাৰ কৰা হয়। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল বহুলক। গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005005",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Data collection and choice of average",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which average is most suitable for studying health, honesty, and intellectual level?",
+      "as": "স্বাস্থ্য, সততা আৰু বৌদ্ধিক স্তৰ অধ্যয়ন কৰাৰ বাবে কোনটো গড় আটাইতকৈ উপযুক্ত?"
+    },
+    "options": {
+      "en": [
+        "Mode",
+        "Mean",
+        "Median",
+        "Rank correlation"
+      ],
+      "as": [
+        "বহুলক",
+        "মাধ্য",
+        "মধ্যমা",
+        "কোটি সহসম্বন্ধ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Attributes like health, honesty, and intelligence are qualitative rather than directly measurable in exact numbers, though individuals can be ranked in order. The median, being a positional average based on rank order, is best suited for such qualitative studies. Hence option (c) is correct.",
+      "as": "স্বাস্থ্য, সততা আৰু বৌদ্ধিক স্তৰ আদি গুণগত বৈশিষ্ট্যবোৰ পোনপটীয়াকৈ সংখ্যাত জোখিব নোৱাৰি যদিও ক্ৰম অনুসৰি সজাব পাৰি। যিহেতু মধ্যমা ক্ৰমৰ ওপৰত আধাৰিত এটা অৱস্থানগত গড়, সেয়ে এনে অধ্যয়নৰ বাবে মধ্যমা সৰ্বাধিক উপযুক্ত। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005006",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Data collection and choice of average",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which measure is suitable for representing qualities such as ability, beauty, etc.?",
+      "as": "যোগ্যতা, সৌন্দৰ্য আদি গুণসমূহ প্ৰদৰ্শন কৰিবলৈ কোনটো জোখ উপযুক্ত?"
+    },
+    "options": {
+      "en": [
+        "Mode",
+        "Mean",
+        "Median",
+        "Standard deviation"
+      ],
+      "as": [
+        "বহুলক",
+        "মাধ্য",
+        "মধ্যমা",
+        "প্ৰমাণ বিচ্যুতি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Qualitative characteristics like ability and beauty cannot be summed or divided arithmetically, so the mean cannot be used. However, items can be arranged in ascending or descending order of merit, making the positional median the most suitable measure. Hence option (c) is correct.",
+      "as": "যোগ্যতা, সৌন্দৰ্য আদি গুণগত বৈশিষ্ট্যবোৰ যোগ বা ভাগ কৰিব নোৱাৰি বাবে মাধ্য ব্যৱহাৰ কৰিব নোৱাৰি। কিন্তু সেইবোৰক ক্ৰম অনুসৰি সজাই মাজৰ মান অৰ্থাৎ মধ্যমা নিৰ্ণয় কৰিব পাৰি, সেয়েহে মধ্যমা উপযুক্ত। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল মধ্যমা। গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005007",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Data collection and choice of average",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which measure is useful for studying social and economic problems?",
+      "as": "সামাজিক আৰু অৰ্থনৈতিক সমস্যা অধ্যয়ন কৰাৰ বাবে কোনটো জোখ উপযোগী?"
+    },
+    "options": {
+      "en": [
+        "Z (Mode)",
+        "M (Median)",
+        "x̄ (Mean)",
+        "Rank correlation"
+      ],
+      "as": [
+        "Z (বহুলক)",
+        "M (মধ্যমা)",
+        "x̄ (মাধ্য)",
+        "কোটি সহসম্বন্ধ"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Social and economic problems often involve examining relationships between qualitative or ranked variables (such as poverty and literacy, or income rank and living standard). Rank correlation measures the degree of association between such ranked series. Hence option (d) is correct.",
+      "as": "সামাজিক আৰু অৰ্থনৈতিক সমস্যাসমূহ অধ্যয়ন কৰোঁতে প্ৰায়ে দুটা গুণগত বা ক্ৰমবদ্ধ চলকৰ মাজৰ সম্পৰ্ক (যেনে দৰিদ্ৰতা আৰু সাক্ষৰতা) বিচাৰ কৰিবলগীয়া হয়, যাৰ বাবে কোটি সহসম্বন্ধ (Rank correlation) অতি উপযোগী। সেয়েহে বিকল্প (d) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল কোটি সহসম্বন্ধ। গতিকে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005008",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is NOT a property of the arithmetic mean?",
+      "as": "তলৰ কোনটো সমান্তৰ মাধ্যৰ গুণ নহয়?"
+    },
+    "options": {
+      "en": [
+        "Definiteness",
+        "Comparability",
+        "By inspection",
+        "Ordering is not necessary"
+      ],
+      "as": [
+        "নিশ্চিততা",
+        "তুলনাত্মকতা",
+        "নিৰীক্ষণৰ দ্বাৰা",
+        "ক্ৰমবদ্ধতা আৱশ্যক নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The arithmetic mean has a definite mathematical formula, allows easy comparison, and does not require sorting the data in ascending or descending order. However, unlike the mode, the mean cannot generally be determined merely by visual inspection. Hence option (c) is correct.",
+      "as": "সমান্তৰ মাধ্যৰ এটা নিৰ্দিষ্ট সূত্ৰ আছে, ই তুলনাযোগ্য আৰু ইয়াক গণনা কৰিবলৈ তথ্যবোৰ ক্ৰমবদ্ধ কৰাৰ প্ৰয়োজন নহয়। কিন্তু বহুলকৰ দৰে সমান্তৰ মাধ্য কেৱল চকুৰে চাই বা নিৰীক্ষণ কৰি নিৰ্ণয় কৰিব নোৱাৰি। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005009",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which graph is most suitable for representing a frequency distribution?",
+      "as": "বাৰংবাৰতা বণ্টন প্ৰদৰ্শন কৰিবলৈ কোনটো লেখচিত্ৰ আটাইতকৈ উপযুক্ত?"
+    },
+    "options": {
+      "en": [
+        "Bar diagram",
+        "Histogram",
+        "Pie diagram",
+        "Line graph"
+      ],
+      "as": [
+        "দণ্ড আৰেখ",
+        "আয়ত চিত্ৰ",
+        "পাই আৰেখ",
+        "ৰেখা লেখচিত্ৰ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "A histogram is specifically designed for grouped frequency distributions: class intervals are marked continuously along the x-axis and frequencies determine the areas/heights of adjacent rectangles, visually revealing the distribution's shape and concentration. Hence option (b) is correct.",
+      "as": "আয়ত চিত্ৰ (Histogram) বিশেষভাৱে বাৰংবাৰতা বণ্টন প্ৰদৰ্শন কৰিবলৈ নিৰ্মাণ কৰা হয়, য'ত অবিচ্ছিন্ন শ্ৰেণী ব্যৱধানসমূহ x-অক্ষত আৰু বাৰংবাৰতা আয়তক্ষেত্ৰৰ উচ্চতাত দেখুওৱা হয়। সেয়েহে বিকল্প (b) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল আয়ত চিত্ৰ। গতিকে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005010",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "For which measure of central tendency is the sum of deviations equal to zero?",
+      "as": "কেন্দ্ৰীয় প্ৰৱণতাৰ কোনটো জোখৰ পৰা বিচ্যুতিৰ যোগফল শূন্য হয়?"
+    },
+    "options": {
+      "en": [
+        "Mean",
+        "Median",
+        "Mode",
+        "All"
+      ],
+      "as": [
+        "মাধ্য",
+        "মধ্যমা",
+        "বহুলক",
+        "সকলো"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "A fundamental mathematical property of the arithmetic mean x̄ is that the algebraic sum of deviations of all observations from the mean, Σ(x - x̄), is always identically equal to zero, because positive and negative deviations balance out. Hence option (a) is correct.",
+      "as": "সমান্তৰ মাধ্য x̄-ৰ এটা মৌলিক গাণিতিক ধৰ্ম হ'ল সকলো তথ্যৰ পৰা মাধ্যৰ বিচ্যুতিৰ বীজগণিতীয় যোগফল Σ(x - x̄) সদায় শূন্য হয়, কাৰণ ধনাত্মক আৰু ঋণাত্মক বিচ্যুতিবোৰ পৰস্পৰ সমান হৈ যায়। সেয়েহে বিকল্প (a) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল মাধ্য। গতিকে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005011",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mode",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the mode value of any series?",
+      "as": "যিকোনো শ্ৰেণীৰ বহুলক মান কি?"
+    },
+    "options": {
+      "en": [
+        "Middle value",
+        "Value with the highest frequency",
+        "Extreme value",
+        "Value with the lowest frequency"
+      ],
+      "as": [
+        "মধ্যৱৰ্তী মান",
+        "সৰ্বাধিক বাৰংবাৰতা থকা মান",
+        "প্ৰান্তীয় মান",
+        "সৰ্বনিম্ন বাৰংবাৰতা থকা মান"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "By definition, the mode of a statistical series is the observation or value that occurs most frequently in the dataset—that is, the value possessing the highest frequency. Hence option (b) is correct. Verifying each step of the calculation confirms the result matches Value with the highest frequency. Therefore, option (b) is correct.",
+      "as": "সংজ্ঞা অনুসৰি, কোনো এটা পৰিসাংখ্যিক শ্ৰেণীৰ যিটো মান তথ্যসমূহৰ মাজত আটাইতকৈ বেছি বাৰ অৰ্থাৎ সৰ্বাধিক বাৰংবাৰতাৰে আহে, সেই মানটোকেই বহুলক বোলে। সেয়েহে বিকল্প (b) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল সৰ্বাধিক বাৰংবাৰতা থকা মান। গতিকে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005012",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A cumulative frequency distribution of marks scored by a group of students is: Less than 30 (19), Less than 40 (37), Less than 50 (60), Less than 60 (95), Less than 70 (120). How many students scored more than 50 marks?",
+      "as": "ছাত্ৰ-ছাত্ৰীৰ এটা দলে পোৱা নম্বৰৰ সঞ্চিত বাৰংবাৰতা বণ্টন হ'ল: ৩০-তকৈ কম (১৯), ৪০-তকৈ কম (৩৭), ৫০-তকৈ কম (৬০), ৬০-তকৈ কম (৯৫), ৭০-তকৈ কম (১২০)। কিমানজন ছাত্ৰ-ছাত্ৰীয়ে ৫০-তকৈ বেছি নম্বৰ পাইছে?"
+    },
+    "options": {
+      "en": [
+        "60",
+        "35",
+        "95",
+        "65"
+      ],
+      "as": [
+        "60",
+        "35",
+        "95",
+        "65"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The total number of students (less than 70) is 120. Since 60 students scored less than 50 marks, the remaining students scored 50 or more marks: 120 - 60 = 60 students (35 in 50-60 plus 25 in 60-70). Hence option (a) is correct.",
+      "as": "মুঠ ছাত্ৰ-ছাত্ৰীৰ সংখ্যা (৭০-তকৈ কম) হ'ল ১২০ জন। যিহেতু ৬০ জন ছাত্ৰ-ছাত্ৰীয়ে ৫০-তকৈ কম নম্বৰ পাইছে, সেয়ে ৫০ বা তাতোকৈ বেছি নম্বৰ পোৱা ছাত্ৰ-ছাত্ৰীৰ সংখ্যা হ'ব ১২০ - ৬০ = ৬০ জন। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005013",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the arithmetic mean of 3, 4, P, 7, 10 is 6, what is the value of P?",
+      "as": "যদি 3, 4, P, 7, 10-ৰ সমান্তৰ মাধ্য ৬ হয়, তেন্তে P-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "as": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The arithmetic mean of the 5 numbers is given as 6, so their total sum must be 5 * 6 = 30. Adding the numbers gives 3 + 4 + P + 7 + 10 = P + 24. Setting P + 24 = 30 yields P = 30 - 24 = 6. Hence option (c) is correct.",
+      "as": "পাঁচটা সংখ্যাৰ সমান্তৰ মাধ্য ৬ দিয়া আছে, গতিকে সিহঁতৰ মুঠ যোগফল হ'ব ৫ * ৬ = ৩০। সংখ্যাবোৰ যোগ কৰিলে পোৱা যায় ৩ + ৪ + P + ৭ + ১০ = P + ২৪। সেয়েহে P + ২৪ = ৩০ => P = ৩০ - ২৪ = ৬। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005014",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the arithmetic mean of the following data: Marks 5 (f=3), 6 (f=5), 7 (f=6), 8 (f=1), 9 (f=8), 10 (f=3)?",
+      "as": "তলৰ তথ্যৰ সমান্তৰ মাধ্য নিৰ্ণয় কৰা: নম্বৰ 5 (f=3), 6 (f=5), 7 (f=6), 8 (f=1), 9 (f=8), 10 (f=3)?"
+    },
+    "options": {
+      "en": [
+        "197/45",
+        "198/25",
+        "197/26",
+        "198/26"
+      ],
+      "as": [
+        "197/45",
+        "198/25",
+        "197/26",
+        "198/26"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Computing Σf: 3 + 5 + 6 + 1 + 8 + 3 = 26. Computing Σ(f * x): (5*3) + (6*5) + (7*6) + (8*1) + (9*8) + (10*3) = 15 + 30 + 42 + 8 + 72 + 30 = 197. Thus, the arithmetic mean is Σfx / Σf = 197 / 26. Hence option (c) is correct.",
+      "as": "মুঠ বাৰংবাৰতা Σf = ৩ + ৫ + ৬ + ১ + ৮ + ৩ = ২৬। এতিয়া Σ(fx) = (৫*৩) + (৬*৫) + (৭*৬) + (৮*১) + (৯*৮) + (১০*৩) = ১৫ + ৩০ + ৪২ + ৮ + ৭২ + ৩০ = ১৯৭। গতিকে সমান্তৰ মাধ্য = Σfx / Σf = ১৯৭ / ২৬। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005015",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The mean of a group of numbers is K. If each number is multiplied by T, what will be the mean of the new group?",
+      "as": "সংখ্যাৰ এটা গোটৰ মাধ্য K। যদি প্ৰতিটো সংখ্যাক T-ৰে পূৰণ কৰা হয়, তেন্তে নতুন গোটৰ মাধ্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "K + T",
+        "KT",
+        "K",
+        "K^T"
+      ],
+      "as": [
+        "K + T",
+        "KT",
+        "K",
+        "K^T"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let the n numbers have sum S, so K = S / n. When every number is multiplied by T, the new sum becomes T * S, while the count n stays the same. Thus, the new mean is (T * S) / n = K * T. Hence option (b) is correct.",
+      "as": "ধৰা হ'ল n টা সংখ্যাৰ যোগফল S, অৰ্থাৎ K = S / n। যেতিয়া প্ৰতিটো সংখ্যাক T-ৰে পূৰণ কৰা হয়, তেতিয়া নতুন যোগফল T * S হয় আৰু সংখ্যাৰ গণনা n একেই থাকে। গতিকে নতুন মাধ্য হ'ব (T * S) / n = KT। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005016",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the arithmetic mean of the grouped data: Marks 0-10 (10), 10-20 (12), 20-30 (6), 30-40 (4), 40-50 (4), 50-60 (4)?",
+      "as": "বৰ্গীকৃত তথ্যৰ সমান্তৰ মাধ্য নিৰ্ণয় কৰা: নম্বৰ 0-10 (10), 10-20 (12), 20-30 (6), 30-40 (4), 40-50 (4), 50-60 (4)?"
+    },
+    "options": {
+      "en": [
+        "25",
+        "28",
+        "23",
+        "33"
+      ],
+      "as": [
+        "25",
+        "28",
+        "23",
+        "33"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The class mid-values (x) are 5, 15, 25, 35, 45, and 55. Total frequency Σf = 10 + 12 + 6 + 4 + 4 + 4 = 40. Computing Σfx = (10*5) + (12*15) + (6*25) + (4*35) + (4*45) + (4*55) = 50 + 180 + 150 + 140 + 180 + 220 = 920. Mean = 920 / 40 = 23. Hence option (c) is correct.",
+      "as": "শ্ৰেণী মধ্যমান (x) বোৰ হ'ল ৫, ১৫, ২৫, ৩৫, ৪৫, ৫৫। মুঠ বাৰংবাৰতা Σf = ১০ + ১২ + ৬ + ৪ + ৪ + ৪ = ৪০। Σfx = (১০*৫) + (১২*১৫) + (৬*২৫) + (৪*৩৫) + (৪*৪৫) + (৪*৫৫) = ৫০ + ১৮০ + ১৫০ + ১৪০ + ১৮০ + ২২০ = ৯২০। গতিকে মাধ্য = ৯২০ / ৪০ = ২৩। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005017",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Four students scored 53, 75, 42, and 70 marks in Statistics. What is the arithmetic mean of their marks?",
+      "as": "চাৰিজন ছাত্ৰই পৰিসংখ্যা বিজ্ঞানত ৫৩, ৭৫, ৪২, আৰু ৭০ নম্বৰ পাইছে। তেওঁলোকৰ নম্বৰৰ সমান্তৰ মাধ্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "42",
+        "64",
+        "60",
+        "56"
+      ],
+      "as": [
+        "42",
+        "64",
+        "60",
+        "56"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The arithmetic mean equals the sum of all observations divided by the number of observations. Adding the four scores: 53 + 75 + 42 + 70 = 240. Dividing by 4 students gives Mean = 240 / 4 = 60. Hence option (c) is correct.",
+      "as": "সমান্তৰ মাধ্য হ'ল সকলো মানৰ যোগফলক মুঠ সংখ্যাৰে ভাগ কৰি পোৱা ফল। চাৰিজন ছাত্ৰৰ নম্বৰ যোগ কৰিলে: ৫৩ + ৭৫ + ৪২ + ৭০ = ২৪০। ইয়াক ৪-ৰে ভাগ কৰিলে মাধ্য = ২৪০ / ৪ = ৬০ পোৱা যায়। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005018",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A student scored 85, 87, and 83 marks in Mathematics, Physics, and Chemistry respectively. What is the mean of his marks in these subjects?",
+      "as": "এজন ছাত্ৰই গণিত, পদাৰ্থ বিজ্ঞান আৰু ৰসায়ন বিজ্ঞানত ক্ৰমে ৮৫, ৮৭, আৰু ৮৩ নম্বৰ পাইছে। এই বিষয়বোৰত তেওঁৰ নম্বৰৰ মাধ্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "86",
+        "84",
+        "85",
+        "85.5"
+      ],
+      "as": [
+        "86",
+        "84",
+        "85",
+        "85.5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Summing the student's marks in the three subjects gives 85 + 87 + 83 = 255. Dividing the total marks by the number of subjects (3) gives the arithmetic mean: 255 / 3 = 85. Hence option (c) is correct.",
+      "as": "তিনিওটা বিষয়ত ছাত্ৰজনে পোৱা নম্বৰ যোগ কৰিলে ৮৫ + ৮৭ + ৮৩ = ২৫৫ পোৱা যায়। মুঠ নম্বৰক বিষয়ৰ সংখ্যা ৩-ৰে ভাগ কৰিলে সমান্তৰ মাধ্য হ'ব ২৫৫ / ৩ = ৮৫। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005019",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the arithmetic mean of 5, 7, 9, x is 9, what is the value of x?",
+      "as": "যদি 5, 7, 9, x-ৰ সমান্তৰ মাধ্য ৯ হয়, তেন্তে x-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "11",
+        "15",
+        "18",
+        "16"
+      ],
+      "as": [
+        "11",
+        "15",
+        "18",
+        "16"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since the mean of the 4 numbers 5, 7, 9, and x is 9, their sum must equal 4 * 9 = 36. Adding the known numbers: 5 + 7 + 9 = 21. Thus, 21 + x = 36, which gives x = 36 - 21 = 15. Hence option (b) is correct.",
+      "as": "যিহেতু ৪ টা সংখ্যা ৫, ৭, ৯, আৰু x-ৰ সমান্তৰ মাধ্য ৯, সেয়ে সিহঁতৰ যোগফল হ'ব ৪ * ৯ = ৩৬। জনা সংখ্যাকেইটাৰ যোগফল = ৫ + ৭ + ৯ = ২১। গতিকে ২১ + x = ৩৬, যাৰ পৰা x = ৩৬ - ২১ = ১৫ পোৱা যায়। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005020",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the arithmetic mean of the distribution: x = 5 (f=4), 6 (f=8), 7 (f=14), 8 (f=11), 9 (f=3)?",
+      "as": "বণ্টনটোৰ সমান্তৰ মাধ্য নিৰ্ণয় কৰা: x = 5 (f=4), 6 (f=8), 7 (f=14), 8 (f=11), 9 (f=3)?"
+    },
+    "options": {
+      "en": [
+        "7.025",
+        "7.25",
+        "7",
+        "7.505"
+      ],
+      "as": [
+        "7.025",
+        "7.25",
+        "7",
+        "7.505"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total frequency Σf = 4 + 8 + 14 + 11 + 3 = 40. Computing Σfx = (5*4) + (6*8) + (7*14) + (8*11) + (9*3) = 20 + 48 + 98 + 88 + 27 = 281. Dividing Σfx by Σf gives Mean = 281 / 40 = 7.025. Hence option (a) is correct.",
+      "as": "মুঠ বাৰংবাৰতা Σf = ৪ + ৮ + ১৪ + ১১ + ৩ = ৪০। Σfx গণনা কৰিলে = (৫*৪) + (৬*৮) + (৭*১৪) + (৮*১১) + (৯*৩) = ২০ + ৪৮ + ৯৮ + ৮৮ + ২৭ = ২৮১। গতিকে সমান্তৰ মাধ্য = ২৮১ / ৪০ = ৭.০২৫। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005021",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the arithmetic mean of the distribution: x = 10 (f=5), 15 (f=10), 17 (f=2), 20 (f=8), 22 (f=3), 30 (f=6), 35 (f=6)?",
+      "as": "বণ্টনটোৰ সমান্তৰ মাধ্য নিৰ্ণয় কৰা: x = 10 (f=5), 15 (f=10), 17 (f=2), 20 (f=8), 22 (f=3), 30 (f=6), 35 (f=6)?"
+    },
+    "options": {
+      "en": [
+        "21.50",
+        "21.25",
+        "21",
+        "21.025"
+      ],
+      "as": [
+        "21.50",
+        "21.25",
+        "21",
+        "21.025"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total frequency Σf = 5 + 10 + 2 + 8 + 3 + 6 + 6 = 40. Computing Σfx = (10*5) + (15*10) + (17*2) + (20*8) + (22*3) + (30*6) + (35*6) = 50 + 150 + 34 + 160 + 66 + 180 + 210 = 850. Mean = 850 / 40 = 21.25. Hence option (b) is correct.",
+      "as": "মুঠ বাৰংবাৰতা Σf = ৫ + ১০ + ২ + ৮ + ৩ + ৬ + ৬ = ৪০। Σfx = (১০*৫) + (১৫*১০) + (১৭*২) + (২০*৮) + (২২*৩) + (৩০*৬) + (৩৫*৬) = ৫০ + ১৫০ + ৩৪ + ১৬০ + ৬৬ + ১৮০ + ২১০ = ৮৫০। গতিকে মাধ্য = ৮৫০ / ৪০ = ২১.২৫। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005022",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the arithmetic mean of the distribution: x = 19 (f=13), 21 (f=15), 23 (f=16), 25 (f=18), 27 (f=16), 29 (f=15), 31 (f=13)?",
+      "as": "বণ্টনটোৰ সমান্তৰ মাধ্য নিৰ্ণয় কৰা: x = 19 (f=13), 21 (f=15), 23 (f=16), 25 (f=18), 27 (f=16), 29 (f=15), 31 (f=13)?"
+    },
+    "options": {
+      "en": [
+        "27",
+        "24",
+        "26",
+        "25"
+      ],
+      "as": [
+        "27",
+        "24",
+        "26",
+        "25"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Total frequency Σf = 13 + 15 + 16 + 18 + 16 + 15 + 13 = 106. Computing Σfx = (19*13) + (21*15) + (23*16) + (25*18) + (27*16) + (29*15) + (31*13) = 247 + 315 + 368 + 450 + 432 + 435 + 403 = 2650. Mean = 2650 / 106 = 25. Hence option (d) is correct.",
+      "as": "মুঠ বাৰংবাৰতা Σf = ১৩ + ১৫ + ১৬ + ১৮ + ১৬ + ১৫ + ১৩ = ১০৬। Σfx = ২৪৭ + ৩১৫ + ৩৬৮ + ৪৫০ + ৪৩২ + ৪৩৫ + ৪০৩ = ২৬৫০। গতিকে সমান্তৰ মাধ্য = ২৬৫০ / ১০৬ = ২৫। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005023",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the arithmetic mean of the distribution: x = 1 (f=45), 2 (f=25), 3 (f=19), 4 (f=8), 5 (f=2), 6 (f=1)?",
+      "as": "বণ্টনটোৰ সমান্তৰ মাধ্য নিৰ্ণয় কৰা: x = 1 (f=45), 2 (f=25), 3 (f=19), 4 (f=8), 5 (f=2), 6 (f=1)?"
+    },
+    "options": {
+      "en": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "as": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Total frequency Σf = 45 + 25 + 19 + 8 + 2 + 1 = 100. Computing Σfx = (1*45) + (2*25) + (3*19) + (4*8) + (5*2) + (6*1) = 45 + 50 + 57 + 32 + 10 + 6 = 200. Therefore, Mean = 200 / 100 = 2. Hence option (c) is correct.",
+      "as": "মুঠ বাৰংবাৰতা Σf = ৪৫ + ২৫ + ১৯ + ৮ + ২ + ১ = ১০০। Σfx = (১*৪৫) + (২*২৫) + (৩*১৯) + (৪*৮) + (৫*২) + (৬*১) = ৪৫ + ৫০ + ৫৭ + ৩২ + ১০ + ৬ = ২০০। সেয়েহে সমান্তৰ মাধ্য = ২০০ / ১০০ = ২। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005024",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the arithmetic mean from the frequency distribution of weight (in kg) and number of persons: 40-44 (5), 44-48 (6), 48-52 (5), 52-56 (9), 56-60 (3), 60-64 (2)?",
+      "as": "ওজন (কিঃগ্ৰাঃত) আৰু ব্যক্তিৰ সংখ্যাৰ বাৰংবাৰতা বণ্টনৰ পৰা সমান্তৰ মাধ্য নিৰ্ণয় কৰা: 40-44 (5), 44-48 (6), 48-52 (5), 52-56 (9), 56-60 (3), 60-64 (2)?"
+    },
+    "options": {
+      "en": [
+        "50.67",
+        "50",
+        "50.06",
+        "50.5"
+      ],
+      "as": [
+        "50.67",
+        "50",
+        "50.06",
+        "50.5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Class mid-values (x) are 42, 46, 50, 54, 58, and 62. Total frequency Σf = 5 + 6 + 5 + 9 + 3 + 2 = 30. Computing Σfx = (5*42) + (6*46) + (5*50) + (9*54) + (3*58) + (2*62) = 210 + 276 + 250 + 486 + 174 + 124 = 1520. Mean = 1520 / 30 = 50.67. Hence option (a) is correct.",
+      "as": "শ্ৰেণী মধ্যমান (x) বোৰ হ'ল ৪২, ৪৬, ৫০, ৫৪, ৫৮, ৬২। মুঠ বাৰংবাৰতা Σf = ৫ + ৬ + ৫ + ৯ + ৩ + ২ = ৩০। Σfx = ২১০ + ২৭৬ + ২৫০ + ৪৮৬ + ১৭৪ + ১২৪ = ১৫২০। গতিকে সমান্তৰ মাধ্য = ১৫২০ / ৩০ = ৫০.৬৭। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005025",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The mean of 8 numbers is T. If each number is multiplied by 2, what will be the new mean?",
+      "as": "৮ টা সংখ্যাৰ মাধ্য T। যদি প্ৰতিটো সংখ্যাক ২-ৰে পূৰণ কৰা হয়, তেন্তে নতুন মাধ্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8T",
+        "2T",
+        "4T",
+        "T/2"
+      ],
+      "as": [
+        "8T",
+        "2T",
+        "4T",
+        "T/2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "If every observation in a dataset is multiplied by a constant factor c, the arithmetic mean is also multiplied by the same constant c. Here the original mean is T and each number is multiplied by 2, so the new mean is 2T. Hence option (b) is correct.",
+      "as": "যেতিয়া কোনো তথ্যসংহতিৰ প্ৰতিটো মানক এটা ধ্ৰুৱক c-ৰে পূৰণ কৰা হয়, তেতিয়া সমান্তৰ মাধ্যও সেই একেই ধ্ৰুৱক c-ৰে পূৰণ হয়। ইয়াত মূল মাধ্য T আৰু প্ৰতিটো সংখ্যাক ২-ৰে পূৰণ কৰা হৈছে, গতিকে নতুন মাধ্য হ'ব ২T। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005026",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The mean of 9 numbers is 15. If each number is divided by 3, what will be the new mean?",
+      "as": "৯ টা সংখ্যাৰ মাধ্য ১৫। যদি প্ৰতিটো সংখ্যাক ৩-ৰে ভাগ কৰা হয়, তেন্তে নতুন মাধ্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "27",
+        "45",
+        "5"
+      ],
+      "as": [
+        "3",
+        "27",
+        "45",
+        "5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "When every observation in a set is divided by a non-zero constant, the arithmetic mean is also divided by that same constant. Since the original mean is 15 and each number is divided by 3, the new mean is 15 / 3 = 5. Hence option (d) is correct.",
+      "as": "যেতিয়া কোনো তথ্যসংহতিৰ প্ৰতিটো মানক এটা অশূন্য ধ্ৰুৱকেৰে ভাগ কৰা হয়, তেতিয়া সমান্তৰ মাধ্যও সেই একেই ধ্ৰুৱকেৰে ভাগ হয়। যিহেতু মূল মাধ্য ১৫ আৰু প্ৰতিটো সংখ্যাক ৩-ৰে ভাগ কৰা হৈছে, সেয়ে নতুন মাধ্য হ'ব ১৫ / ৩ = ৫। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005027",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The mean of 15 numbers is x. If 2 is added to each number, what will be the new mean?",
+      "as": "১৫ টা সংখ্যাৰ মাধ্য x। যদি প্ৰতিটো সংখ্যাৰ লগত ২ যোগ কৰা হয়, তেন্তে নতুন মাধ্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "x + 2",
+        "17",
+        "15x + 2",
+        "2x"
+      ],
+      "as": [
+        "x + 2",
+        "17",
+        "15x + 2",
+        "2x"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Adding a constant k to every observation in a dataset shifts the arithmetic mean upward by the same constant k. Since the original mean of the 15 numbers is x and 2 is added to each number, the new mean becomes x + 2. Hence option (a) is correct.",
+      "as": "যেতিয়া কোনো তথ্যসংহতিৰ প্ৰতিটো মানৰ লগত এটা ধ্ৰুৱক k যোগ কৰা হয়, তেতিয়া সমান্তৰ মাধ্যও k পৰিমাণে বাঢ়ে। ইয়াত ১৫ টা সংখ্যাৰ মূল মাধ্য x আৰু প্ৰতিটো সংখ্যাৰ লগত ২ যোগ কৰা হৈছে, গতিকে নতুন মাধ্য হ'ব x + ২। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005028",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The mean of 20 numbers is 17. If 2 is subtracted from each number, what will be the new mean?",
+      "as": "২০ টা সংখ্যাৰ মাধ্য ১৭। যদি প্ৰতিটো সংখ্যাৰ পৰা ২ বিয়োগ কৰা হয়, তেন্তে নতুন মাধ্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "18",
+        "15",
+        "22"
+      ],
+      "as": [
+        "20",
+        "18",
+        "15",
+        "22"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Subtracting a constant k from every observation reduces the arithmetic mean by that same constant k. Here, the original mean is 17 and 2 is subtracted from each of the 20 numbers, so the new mean is 17 - 2 = 15. Hence option (c) is correct.",
+      "as": "যেতিয়া কোনো তথ্যসংহতিৰ প্ৰতিটো মানৰ পৰা এটা ধ্ৰুৱক k বিয়োগ কৰা হয়, তেতিয়া সমান্তৰ মাধ্যও k পৰিমাণে কমে। ইয়াত মূল মাধ্য ১৭ আৰু প্ৰতিটো সংখ্যাৰ পৰা ২ বিয়োগ কৰা হৈছে, সেয়ে নতুন মাধ্য হ'ব ১৭ - ২ = ১৫। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005029",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the mean of 10, 15, 13, 18, 9?",
+      "as": "10, 15, 13, 18, 9-ৰ মাধ্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "10",
+        "13",
+        "15"
+      ],
+      "as": [
+        "12",
+        "10",
+        "13",
+        "15"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "To find the arithmetic mean, sum the 5 numbers: 10 + 15 + 13 + 18 + 9 = 65. Then divide the total sum by the count of numbers (5): Mean = 65 / 5 = 13. Hence option (c) is correct.",
+      "as": "সমান্তৰ মাধ্য নিৰ্ণয় কৰিবলৈ পাঁচোটা সংখ্যা যোগ কৰিলে ১০ + ১৫ + ১৩ + ১৮ + ৯ = ৬৫ পোৱা যায়। এতিয়া মুঠ যোগফলক সংখ্যাৰ মুঠ গণনা ৫-ৰে ভাগ কৰিলে মাধ্য = ৬৫ / ৫ = ১৩। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005030",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the mean of 3, 5, 7, 10, 13, x, 0, 8 is 9, what will be the value of x?",
+      "as": "যদি 3, 5, 7, 10, 13, x, 0, 8-ৰ মাধ্য ৯ হয়, তেন্তে x-ৰ মান কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "26",
+        "17",
+        "8"
+      ],
+      "as": [
+        "9",
+        "26",
+        "17",
+        "8"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "There are 8 numbers in total and their mean is 9, so their sum must equal 8 * 9 = 72. Adding the known values gives 3 + 5 + 7 + 10 + 13 + 0 + 8 = 46. Thus, 46 + x = 72, giving x = 72 - 46 = 26. Hence option (b) is correct.",
+      "as": "মুঠ ৮ টা সংখ্যাৰ মাধ্য ৯ দিয়া আছে, গতিকে সিহঁতৰ যোগফল হ'ব ৮ * ৯ = ৭২। জনা সংখ্যাকেইটা যোগ কৰিলে ৩ + ৫ + ৭ + ১০ + ১৩ + ০ + ৮ = ৪৬। সেয়েহে ৪৬ + x = ৭২ => x = ৭২ - ৪৬ = ২৬। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005031",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Arithmetic mean",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the mean of the frequency table: Class 0-20 (5), 20-40 (8), 40-60 (10), 60-80 (12), 80-100 (5)?",
+      "as": "বাৰংবাৰতা তালিকাখনৰ মাধ্য কিমান হ'ব: শ্ৰেণী 0-20 (5), 20-40 (8), 40-60 (10), 60-80 (12), 80-100 (5)?"
+    },
+    "options": {
+      "en": [
+        "52",
+        "50",
+        "55",
+        "40"
+      ],
+      "as": [
+        "52",
+        "50",
+        "55",
+        "40"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The class mid-values (x) are 10, 30, 50, 70, and 90. Total frequency Σf = 5 + 8 + 10 + 12 + 5 = 40. Computing Σfx = (5*10) + (8*30) + (10*50) + (12*70) + (5*90) = 50 + 240 + 500 + 840 + 450 = 2080. Mean = 2080 / 40 = 52. Hence option (a) is correct.",
+      "as": "শ্ৰেণী মধ্যমান (x) বোৰ হ'ল ১০, ৩০, ৫০, ৭০, ৯০। মুঠ বাৰংবাৰতা Σf = ৫ + ৮ + ১০ + ১২ + ৫ = ৪০। Σfx = ৫০ + ২৪০ + ৫০০ + ৮৪০ + ৪৫০ = ২০৮০। গতিকে মাধ্য = ২০৮০ / ৪০ = ৫২। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005032",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mode",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the mode in the table of weight (kg) and number of students: 52 (8), 53 (12), 54 (15), 55 (33), 56 (23), 57 (9)?",
+      "as": "ওজন (কিঃগ্ৰাঃ) আৰু ছাত্ৰ-ছাত্ৰীৰ সংখ্যাৰ তালিকাত বহুলক নিৰ্ণয় কৰা: 52 (8), 53 (12), 54 (15), 55 (33), 56 (23), 57 (9)?"
+    },
+    "options": {
+      "en": [
+        "53",
+        "54",
+        "55",
+        "56"
+      ],
+      "as": [
+        "53",
+        "54",
+        "55",
+        "56"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The mode of a discrete frequency distribution is the value of the variable that corresponds to the maximum frequency. In the table, the highest frequency is 33 students, which corresponds to a weight of 55 kg. Therefore, the mode is 55. Hence option (c) is correct.",
+      "as": "বিচ্ছিন্ন বাৰংবাৰতা বণ্টনত সৰ্বাধিক বাৰংবাৰতা থকা মানটোৱেই বহুলক। তালিকাত সৰ্বাধিক বাৰংবাৰতা হ'ল ৩৩ জন ছাত্ৰ, যিটো ৫৫ কিঃগ্ৰাঃ ওজনৰ বিপৰীতে আছে। সেয়েহে বহুলক হ'ব ৫৫। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 55। গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005033",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mode",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the mode of the distribution 3, 5, 7, 4, 2, 1, 4, 3, 4?",
+      "as": "বণ্টন 3, 5, 7, 4, 2, 1, 4, 3, 4-ৰ বহুলক কিমান?"
+    },
+    "options": {
+      "en": [
+        "7",
+        "4",
+        "3",
+        "1"
+      ],
+      "as": [
+        "7",
+        "4",
+        "3",
+        "1"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Counting the frequency of each value in 3, 5, 7, 4, 2, 1, 4, 3, 4: 4 appears 3 times, 3 appears 2 times, while 1, 2, 5, and 7 appear once each. Since 4 occurs most frequently, the mode is 4. Hence option (b) is correct.",
+      "as": "প্ৰদত্ত বণ্টন ৩, ৫, ৭, ৪, ২, ১, ৪, ৩, ৪-ত প্ৰতিটো সংখ্যাৰ বাৰংবাৰতা গণনা কৰিলে: ৪ আহিছে ৩ বাৰ, ৩ আহিছে ২ বাৰ, আৰু ১, ২, ৫, ৭ এবাৰকৈ আহিছে। যিহেতু ৪ সৰ্বাধিক বাৰ আহিছে, সেয়ে বহুলক ৪। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005034",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mode",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The number of students in a school by age (years) is: 8 (15), 9 (25), 10 (40), 11 (36), 12 (41), 13 (37), 14 (20), 15 (13), 16 (5), 17 (3). What will be their mode?",
+      "as": "এখন বিদ্যালয়ৰ ছাত্ৰ-ছাত্ৰীৰ সংখ্যা বয়স (বছৰত) অনুসৰি হ'ল: 8 (15), 9 (25), 10 (40), 11 (36), 12 (41), 13 (37), 14 (20), 15 (13), 16 (5), 17 (3)। তেওঁলোকৰ বহুলক কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "41",
+        "12",
+        "3",
+        "17"
+      ],
+      "as": [
+        "41",
+        "12",
+        "3",
+        "17"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In the given age-frequency table, the highest number of students (maximum frequency) is 41. This maximum frequency corresponds to age 12 years. Remember that the mode is the value of the variate (12), not the frequency itself (41). Hence option (b) is correct.",
+      "as": "প্ৰদত্ত বয়স-বাৰংবাৰতা তালিকাত সৰ্বাধিক ছাত্ৰ-ছাত্ৰীৰ সংখ্যা (বাৰংবাৰতা) হ'ল ৪১, যিটো ১২ বছৰ বয়সৰ বিপৰীতে আছে। মনত ৰাখিব যে বহুলক মানে চলকৰ মান (১২), বাৰংবাৰতা (৪১) নহয়। সেয়েহে বিকল্প (b) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 12। গতিকে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005035",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mode",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the mode of the frequency distribution: Class 0-10 (4), 10-20 (7), 20-30 (13), 30-40 (9), 40-50 (3)?",
+      "as": "বাৰংবাৰতা বণ্টনটোৰ বহুলক নিৰ্ণয় কৰা: শ্ৰেণী 0-10 (4), 10-20 (7), 20-30 (13), 30-40 (9), 40-50 (3)?"
+    },
+    "options": {
+      "en": [
+        "24",
+        "25",
+        "26",
+        "27"
+      ],
+      "as": [
+        "24",
+        "25",
+        "26",
+        "27"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The modal class (highest frequency 13) is 20-30, so l = 20, h = 10, f1 = 13, f0 = 7, f2 = 9. Using Mode Z = l + [(f1 - f0) / (2f1 - f0 - f2)] * h = 20 + [(13 - 7) / (26 - 7 - 9)] * 10 = 20 + (6 / 10) * 10 = 26. Hence option (c) is correct.",
+      "as": "সৰ্বাধিক বাৰংবাৰতা ১৩ থকা বহুলক শ্ৰেণী হ'ল ২০-৩০, গতিকে l = ২০, h = ১০, f1 = ১৩, f0 = ৭, f2 = ৯। সূত্ৰ অনুসৰি Z = ২০ + [(১৩ - ৭) / (২৬ - ৭ - ৯)] * ১০ = ২০ + (৬ / ১০) * ১০ = ২৬। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005036",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mode",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the mode of the frequency distribution: Class 0-20 (3), 20-40 (15), 40-60 (24), 60-80 (8), 80-100 (5)?",
+      "as": "বাৰংবাৰতা বণ্টনটোৰ বহুলক নিৰ্ণয় কৰা: শ্ৰেণী 0-20 (3), 20-40 (15), 40-60 (24), 60-80 (8), 80-100 (5)?"
+    },
+    "options": {
+      "en": [
+        "47",
+        "47.2",
+        "47.4",
+        "47.3"
+      ],
+      "as": [
+        "47",
+        "47.2",
+        "47.4",
+        "47.3"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "The modal class (highest frequency 24) is 40-60, giving l = 40, h = 20, f1 = 24, f0 = 15, f2 = 8. Applying Mode Z = l + [(f1 - f0) / (2f1 - f0 - f2)] * h = 40 + [(24 - 15) / (48 - 15 - 8)] * 20 = 40 + (9 / 25) * 20 = 40 + 7.2 = 47.2. Hence option (b) is correct.",
+      "as": "সৰ্বাধিক বাৰংবাৰতা ২৪ থকা বহুলক শ্ৰেণী হ'ল ৪০-৬০, অৰ্থাৎ l = ৪০, h = ২০, f1 = ২৪, f0 = ১৫, f2 = ৮। সূত্ৰ অনুসৰি Z = ৪০ + [(২৪ - ১৫) / (৪৮ - ১৫ - ৮)] * ২০ = ৪০ + (৯ / ২৫) * ২০ = ৪০ + ৭.২ = ৪৭.২। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005037",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mode",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the mode of 7, 3, 5, 8, 3, 2, 4, 3, 5?",
+      "as": "7, 3, 5, 8, 3, 2, 4, 3, 5-ৰ বহুলক কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "5",
+        "2",
+        "4"
+      ],
+      "as": [
+        "3",
+        "5",
+        "2",
+        "4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Arranging the numbers in ascending order gives 2, 3, 3, 3, 4, 5, 5, 7, 8. Here 3 occurs 3 times, 5 occurs 2 times, and 2, 4, 7, 8 occur once each. Because 3 has the highest frequency, the mode is 3. Hence option (a) is correct.",
+      "as": "সংখ্যাবোৰ উৰ্দ্ধক্ৰমত সজালে ২, ৩, ৩, ৩, ৪, ৫, ৫, ৭, ৮ পোৱা যায়। ইয়াত ৩ আহিছে ৩ বাৰ, ৫ আহিছে ২ বাৰ আৰু বাকীবোৰ এবাৰকৈ আহিছে। যিহেতু ৩-ৰ বাৰংবাৰতা সৰ্বাধিক, সেয়ে বহুলক ৩। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005038",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mode",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the table with Class 0-20 (5), 20-40 (8), 40-60 (10), 60-80 (12), 80-100 (5), what will be the modal class?",
+      "as": "শ্ৰেণী 0-20 (5), 20-40 (8), 40-60 (10), 60-80 (12), 80-100 (5) থকা তালিকাত বহুলক শ্ৰেণী কোনটো হ'ব?"
+    },
+    "options": {
+      "en": [
+        "20-40",
+        "40-60",
+        "60-80",
+        "80-100"
+      ],
+      "as": [
+        "20-40",
+        "40-60",
+        "60-80",
+        "80-100"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "In a grouped frequency distribution, the modal class is the class interval that has the highest frequency. Scanning the frequencies (5, 8, 10, 12, 5), the maximum frequency is 12, which belongs to the class 60-80. Hence option (c) is correct.",
+      "as": "বৰ্গীকৃত বাৰংবাৰতা বণ্টনত সৰ্বাধিক বাৰংবাৰতা থকা শ্ৰেণী ব্যৱধানটোকে বহুলক শ্ৰেণী (modal class) বোলে। বাৰংবাৰতাবোৰ (৫, ৮, ১০, ১২, ৫) চালে দেখা যায় সৰ্বাধিক বাৰংবাৰতা ১২, যিটো ৬০-৮০ শ্ৰেণীত আছে। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 60-80। গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005039",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mode",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the table with Class 0-20 (5), 20-40 (8), 40-60 (10), 60-80 (12), 80-100 (5), what will be the class interval (width)?",
+      "as": "শ্ৰেণী 0-20 (5), 20-40 (8), 40-60 (10), 60-80 (12), 80-100 (5) থকা তালিকাত শ্ৰেণী ব্যৱধান (প্ৰস্থ) কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "12",
+        "8",
+        "20"
+      ],
+      "as": [
+        "10",
+        "12",
+        "8",
+        "20"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "The class interval (class width) is the difference between the upper limit and the lower limit of any class. Taking 0-20 or 60-80, the width is 20 - 0 = 20 (or 80 - 60 = 20). Hence option (d) is correct.",
+      "as": "শ্ৰেণী ব্যৱধান বা শ্ৰেণী প্ৰস্থ হ'ল যিকোনো শ্ৰেণীৰ উচ্চ সীমা আৰু নিম্ন সীমাৰ পাৰ্থক্য। ০-২০ বা ৬০-৮০ লৈ গণনা কৰিলে ইয়াৰ মান হ'ব ২০ - ০ = ২০ (বা ৮০ - ৬০ = ২০)। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005040",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mode",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the table with Class 0-20 (5), 20-40 (8), 40-60 (10), 60-80 (12), 80-100 (5), what will be the lower limit of the modal class?",
+      "as": "শ্ৰেণী 0-20 (5), 20-40 (8), 40-60 (10), 60-80 (12), 80-100 (5) থকা তালিকাত বহুলক শ্ৰেণীৰ নিম্ন সীমা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "40",
+        "60",
+        "80",
+        "20"
+      ],
+      "as": [
+        "40",
+        "60",
+        "80",
+        "20"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since the highest frequency is 12, the modal class is 60-80. For the class interval 60-80, the lower limit is 60 and the upper limit is 80. Therefore, the lower limit of the modal class is 60. Hence option (b) is correct.",
+      "as": "যিহেতু সৰ্বাধিক বাৰংবাৰতা ১২, সেয়ে বহুলক শ্ৰেণীটো হ'ল ৬০-৮০। ৬০-৮০ শ্ৰেণী ব্যৱধানৰ নিম্ন সীমা হ'ল ৬০ আৰু উচ্চ সীমা ৮০। গতিকে বহুলক শ্ৰেণীৰ নিম্ন সীমা ৬০। সেয়েহে বিকল্প (b) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 60। গতিকে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005041",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mode",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In the table with Class 0-20 (5), 20-40 (8), 40-60 (10), 60-80 (12), 80-100 (5), what will be the frequency of the modal class?",
+      "as": "শ্ৰেণী 0-20 (5), 20-40 (8), 40-60 (10), 60-80 (12), 80-100 (5) থকা তালিকাত বহুলক শ্ৰেণীৰ বাৰংবাৰতা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "10",
+        "8",
+        "5"
+      ],
+      "as": [
+        "12",
+        "10",
+        "8",
+        "5"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The modal class is the class interval with the maximum frequency, which in this table is 60-80. Looking at the table, the frequency corresponding to the class 60-80 is 12. Hence option (a) is correct.",
+      "as": "সৰ্বাধিক বাৰংবাৰতা থকা শ্ৰেণীটো হ'ল ৬০-৮০, যিটো এই তালিকাৰ বহুলক শ্ৰেণী। তালিকাৰ পৰা দেখা যায় যে ৬০-৮০ শ্ৰেণীৰ বাৰংবাৰতা হ'ল ১২। সেয়েহে বিকল্প (a) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 12। গতিকে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005042",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mode",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What will be the mode of the table: Class 0-20 (5), 20-40 (8), 40-60 (10), 60-80 (12), 80-100 (5)?",
+      "as": "তালিকাখনৰ বহুলক কিমান হ'ব: শ্ৰেণী 0-20 (5), 20-40 (8), 40-60 (10), 60-80 (12), 80-100 (5)?"
+    },
+    "options": {
+      "en": [
+        "60",
+        "62.22",
+        "64.44",
+        "65"
+      ],
+      "as": [
+        "60",
+        "62.22",
+        "64.44",
+        "65"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The modal class is 60-80, with l = 60, h = 20, f1 = 12, f0 = 10, f2 = 5. Using Mode Z = l + [(f1 - f0) / (2f1 - f0 - f2)] * h = 60 + [(12 - 10) / (24 - 10 - 5)] * 20 = 60 + (2 / 9) * 20 = 60 + 4.44 = 64.44. Hence option (c) is correct.",
+      "as": "ইয়াত বহুলক শ্ৰেণী ৬০-৮০, গতিকে l = ৬০, h = ২০, f1 = ১২, f0 = ১০, f2 = ৫। সূত্ৰ মতে Z = ৬০ + [(১২ - ১০) / (২৪ - ১০ - ৫)] * ২০ = ৬০ + ৪০ / ৯ = ৬০ + ৪.৪৪ = ৬৪.৪৪। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005043",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Median",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the median from the table: x = 1 (y=5), 5 (y=7), 10 (y=10), 15 (y=12), 20 (y=8), 25 (y=7)?",
+      "as": "তালিকাখনৰ পৰা মধ্যমা নিৰ্ণয় কৰা: x = 1 (y=5), 5 (y=7), 10 (y=10), 15 (y=12), 20 (y=8), 25 (y=7)?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "15",
+        "17",
+        "20"
+      ],
+      "as": [
+        "10",
+        "15",
+        "17",
+        "20"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Cumulative frequencies (cf) are: 5, 12, 22, 34, 42, 49, so N = 49. The median position is (N + 1) / 2 = 50 / 2 = 25th term (or N/2 = 24.5). Since cf = 22 ends at x = 10 and cf = 34 covers terms 23 to 34 at x = 15, the median is 15. Hence option (b) is correct.",
+      "as": "সঞ্চিত বাৰংবাৰতা (cf) সমূহ হ'ল ৫, ১২, ২২, ৩৪, ৪২, ৪৯, অৰ্থাৎ N = ৪৯। মধ্যমাৰ স্থান = (৪৯ + ১) / ২ = ২৫তম পদ। যিহেতু x = ১০-ত cf = ২২ শেষ হয় আৰু ২৩-ৰ পৰা ৩৪তম পদ x = ১৫-ত পৰে, সেয়ে মধ্যমা ১৫। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005044",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Median",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the median of 11, 6, 15, 18, 2, 23, 19?",
+      "as": "11, 6, 15, 18, 2, 23, 19-ৰ মধ্যমা কিমান?"
+    },
+    "options": {
+      "en": [
+        "15",
+        "23",
+        "18",
+        "11"
+      ],
+      "as": [
+        "15",
+        "23",
+        "18",
+        "11"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "First arrange the 7 observations in ascending order: 2, 6, 11, 15, 18, 19, 23. Since N = 7 is odd, the median is the (7 + 1) / 2 = 4th term in the sorted list, which is 15. Hence option (a) is correct.",
+      "as": "প্ৰথমে ৭ টা সংখ্যা উৰ্দ্ধক্ৰমত সজালে: ২, ৬, ১১, ১৫, ১৮, ১৯, ২৩। যিহেতু N = ৭ এটা অযুগ্ম সংখ্যা, সেয়ে মধ্যমা হ'ব (৭ + ১) / ২ = ৪ৰ্থ পদ, যিটো ১৫। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005045",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Median",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the median in 24, 23, 10, 37, 34, 98, 67, 8?",
+      "as": "24, 23, 10, 37, 34, 98, 67, 8-ত মধ্যমা কিমান?"
+    },
+    "options": {
+      "en": [
+        "34",
+        "29",
+        "98",
+        "39"
+      ],
+      "as": [
+        "34",
+        "29",
+        "98",
+        "39"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Sorting the 8 numbers in ascending order gives: 8, 10, 23, 24, 34, 37, 67, 98. Since N = 8 is even, the median is the average of the 4th and 5th terms: (24 + 34) / 2 = 58 / 2 = 29. Hence option (b) is correct.",
+      "as": "৮ টা সংখ্যা উৰ্দ্ধক্ৰমত সজালে পোৱা যায়: ৮, ১০, ২৩, ২৪, ৩৪, ৩৭, ৬৭, ৯৮। যিহেতু N = ৮ যুগ্ম, সেয়ে মধ্যমা হ'ব ৪ৰ্থ আৰু ৫ম পদৰ গড়: (২৪ + ৩৪) / ২ = ৫৮ / ২ = ২৯। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005046",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Median",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the median value of the series 520, 20, 340, 190, 35, 800, 1210, 50, 80?",
+      "as": "শ্ৰেণী 520, 20, 340, 190, 35, 800, 1210, 50, 80-ৰ মধ্যমা মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "1210",
+        "520",
+        "190",
+        "35"
+      ],
+      "as": [
+        "1210",
+        "520",
+        "190",
+        "35"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Arranging the 9 values in ascending order gives: 20, 35, 50, 80, 190, 340, 520, 800, 1210. Since N = 9 is odd, the median is the (9 + 1) / 2 = 5th term in order, which is 190. Hence option (c) is correct.",
+      "as": "৯ টা মান উৰ্দ্ধক্ৰমত সজালে: ২০, ৩৫, ৫০, ৮০, ১৯০, ৩৪০, ৫২০, ৮০০, ১২১০। যিহেতু N = ৯ অযুগ্ম, সেয়ে মধ্যমা হ'ব (৯ + ১) / ২ = ৫ম পদ, অৰ্থাৎ ১৯০। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005047",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Median",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the median of the distribution 2, 3, 4, 7, 5, 1?",
+      "as": "বণ্টন 2, 3, 4, 7, 5, 1-ৰ মধ্যমা কিমান?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "7",
+        "11",
+        "3.5"
+      ],
+      "as": [
+        "4",
+        "7",
+        "11",
+        "3.5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "First arrange the 6 observations in ascending order: 1, 2, 3, 4, 5, 7. Because N = 6 is even, the median is the average of the two middle values (3rd and 4th terms): (3 + 4) / 2 = 7 / 2 = 3.5. Hence option (d) is correct.",
+      "as": "প্ৰথমে ৬ টা সংখ্যা উৰ্দ্ধক্ৰমত সজালে: ১, ২, ৩, ৪, ৫, ৭। যিহেতু N = ৬ যুগ্ম সংখ্যা, সেয়ে মধ্যমা হ'ব মাজৰ দুটা সংখ্যা (৩য় আৰু ৪ৰ্থ পদ)-ৰ গড়: (৩ + ৪) / ২ = ৩.৫। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005048",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Median",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the median of the distribution 1, 3, 2, 5, 9?",
+      "as": "বণ্টন 1, 3, 2, 5, 9-ৰ মধ্যমা কিমান?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "4",
+        "2",
+        "20"
+      ],
+      "as": [
+        "3",
+        "4",
+        "2",
+        "20"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Sorting the 5 observations in ascending order gives: 1, 2, 3, 5, 9. Since the count N = 5 is odd, the median is the (5 + 1) / 2 = 3rd value in the ordered list, which is 3. Hence option (a) is correct.",
+      "as": "৫ টা সংখ্যা উৰ্দ্ধক্ৰমত সজালে পোৱা যায়: ১, ২, ৩, ৫, ৯। যিহেতু মুঠ সংখ্যা ৫ অযুগ্ম, সেয়ে মধ্যমা হ'ব (৫ + ১) / ২ = ৩য় পদ, অৰ্থাৎ ৩। সেয়েহে বিকল্প (a) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল 3। গতিকে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005049",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Median",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the median of the distribution: x = 0.1 (f=30), 0.2 (f=60), 0.3 (f=20), 0.4 (f=40), 0.5 (f=10), 0.6 (f=50), 0.7 (f=35)?",
+      "as": "বণ্টনটোৰ মধ্যমা নিৰ্ণয় কৰা: x = 0.1 (f=30), 0.2 (f=60), 0.3 (f=20), 0.4 (f=40), 0.5 (f=10), 0.6 (f=50), 0.7 (f=35)?"
+    },
+    "options": {
+      "en": [
+        "0.2",
+        "0.3",
+        "0.5",
+        "0.4"
+      ],
+      "as": [
+        "0.2",
+        "0.3",
+        "0.5",
+        "0.4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Cumulative frequencies (cf) are: 30, 90, 110, 150, 160, 210, 245, so N = 245. The median position is (245 + 1) / 2 = 123rd term (or N/2 = 122.5). Since cf = 110 ends at 0.3 and cf = 150 covers terms 111 to 150 at 0.4, the median is 0.4. Hence option (d) is correct.",
+      "as": "সঞ্চিত বাৰংবাৰতা (cf) সমূহ হ'ল ৩০, ৯০, ১১০, ১৫০, ১৬০, ২১০, ২৪৫, অৰ্থাৎ N = ২৪৫। মধ্যমাৰ স্থান = (২৪৫ + ১) / ২ = ১২৩তম পদ। যিহেতু ০.৩-ত cf = ১১০ শেষ হয় আৰু ১১১-ৰ পৰা ১৫০তম পদ ০.৪-ত পৰে, সেয়ে মধ্যমা ০.৪। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005050",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Median",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the median of shoe sizes from the table: Size 4.5 (1), 5.0 (2), 5.5 (4), 6.0 (5), 6.5 (15), 7.0 (30), 7.5 (60), 8.0 (95), 8.5 (82), 9.0 (75)?",
+      "as": "তালিকাৰ পৰা জোতাৰ জোখৰ মধ্যমা নিৰ্ণয় কৰা: জোখ 4.5 (1), 5.0 (2), 5.5 (4), 6.0 (5), 6.5 (15), 7.0 (30), 7.5 (60), 8.0 (95), 8.5 (82), 9.0 (75)?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "6",
+        "8",
+        "7"
+      ],
+      "as": [
+        "9",
+        "6",
+        "8",
+        "7"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Computing cumulative frequencies (cf): 1, 3, 7, 12, 27, 57, 117, 212, 294, 369, so N = 369. The median position is (369 + 1) / 2 = 185th term (N/2 = 184.5). Since cf = 117 ends at size 7.5 and cf = 212 covers up to 212 at size 8.0, the median is 8. Hence option (c) is correct.",
+      "as": "সঞ্চিত বাৰংবাৰতা (cf) গণনা কৰিলে: ১, ৩, ৭, ১২, ২৭, ৫৭, ১১৭, ২১২, ২৯৪, ৩৬৯, অৰ্থাৎ N = ৩৬৯। মধ্যমাৰ স্থান = (৩৬৯ + ১) / ২ = ১৮৫তম পদ। যিহেতু জোখ ৭.৫-ত ১১৭ শেষ হয় আৰু ১৮৫তম পদ জোখ ৮.০-ত পৰে, সেয়ে মধ্যমা ৮। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005051",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mean, median and mode relation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Runs scored by 11 players of a cricket team are: 57, 17, 26, 91, 115, 26, 83, 41, 57, 0, 26. What are its arithmetic mean, median, and mode?",
+      "as": "এটা ক্ৰিকেট দলৰ ১১ জন খেলুৱৈয়ে কৰা ৰাণবোৰ হ'ল: 57, 17, 26, 91, 115, 26, 83, 41, 57, 0, 26। ইয়াৰ সমান্তৰ মাধ্য, মধ্যমা আৰু বহুলক কিমান?"
+    },
+    "options": {
+      "en": [
+        "49, 51, 28",
+        "49, 41, 27",
+        "49, 41, 26",
+        "49, 40, 26"
+      ],
+      "as": [
+        "49, 51, 28",
+        "49, 41, 27",
+        "49, 41, 26",
+        "49, 40, 26"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Sum of runs = 57 + 17 + 26 + 91 + 115 + 26 + 83 + 41 + 57 + 0 + 26 = 539, so Mean = 539 / 11 = 49. Sorting in ascending order: 0, 17, 26, 26, 26, 41, 57, 57, 83, 91, 115. The 6th term (median) is 41, and 26 appears most often (3 times), so mode = 26. Hence option (c) is correct.",
+      "as": "মুঠ ৰাণ = ৫৭ + ১৭ + ২৬ + ৯১ + ১১৫ + ২৬ + ৮৩ + ৪১ + ৫৭ + ০ + ২৬ = ৫৩৯, গতিকে মাধ্য = ৫৩৯ / ১১ = ৪৯। উৰ্দ্ধক্ৰমত সজালে: ০, ১৭, ২৬, ২৬, ২৬, ৪১, ৫৭, ৫৭, ৮৩, ৯১, ১১৫। ৬ষ্ঠ পদ অৰ্থাৎ মধ্যমা ৪১, আৰু ২৬ সৰ্বাধিক ৩ বাৰ অহাত বহুলক ২৬। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005052",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mean, median and mode relation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the mode and mean of a moderately skewed distribution are 26 and 5 respectively, what will be the median?",
+      "as": "যদি এটা সাধাৰণ বণ্টনত বহুলক আৰু মাধ্য ক্ৰমে ২৬ আৰু ৫ হয়, তেন্তে মধ্যমা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "31",
+        "12",
+        "21",
+        "18"
+      ],
+      "as": [
+        "31",
+        "12",
+        "21",
+        "18"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Using the empirical relation Mode = 3 * Median - 2 * Mean, substitute Mode = 26 and Mean = 5: 26 = 3 * Median - 2 * 5, which gives 3 * Median = 26 + 10 = 36. Dividing by 3 yields Median = 12. Hence option (b) is correct.",
+      "as": "পৰিসংখ্যাৰ সূত্ৰ বহুলক = ৩ * মধ্যমা - ২ * মাধ্য অনুসৰি, বহুলক = ২৬ আৰু মাধ্য = ৫ বহুৱালে: ২৬ = ৩ * মধ্যমা - ২ * ৫, অৰ্থাৎ ৩ * মধ্যমা = ২৬ + ১০ = ৩৬। গতিকে মধ্যমা = ৩৬ / ৩ = ১২। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005053",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mean, median and mode relation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the mean of a distribution is 7 and the median is 10, what will be its mode?",
+      "as": "যদি এটা বণ্টনৰ মাধ্য ৭ আৰু মধ্যমা ১০ হয়, তেন্তে ইয়াৰ বহুলক কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "16",
+        "3",
+        "17",
+        "13"
+      ],
+      "as": [
+        "16",
+        "3",
+        "17",
+        "13"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "By the empirical relationship Mode = 3 * Median - 2 * Mean, substituting Median = 10 and Mean = 7 gives Mode = (3 * 10) - (2 * 7) = 30 - 14 = 16. Hence option (a) is correct.",
+      "as": "পৰিসংখ্যাৰ অভিজ্ঞতামূলক সূত্ৰ বহুলক = ৩ * মধ্যমা - ২ * মাধ্য ব্যৱহাৰ কৰি, মধ্যমা = ১০ আৰু মাধ্য = ৭ বহুৱালে পোৱা যায়: বহুলক = (৩ * ১০) - (২ * ৭) = ৩০ - ১৪ = ১৬। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005054",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mean, median and mode relation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the mode of a distribution is 10 and the mean is 7, what will be its median?",
+      "as": "যদি এটা বণ্টনৰ বহুলক ১০ আৰু মাধ্য ৭ হয়, তেন্তে ইয়াৰ মধ্যমা কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "12",
+        "8",
+        "17"
+      ],
+      "as": [
+        "6",
+        "12",
+        "8",
+        "17"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using Mode = 3 * Median - 2 * Mean with Mode = 10 and Mean = 7: 10 = 3 * Median - 2 * 7, so 3 * Median = 10 + 14 = 24. Dividing by 3 gives Median = 24 / 3 = 8. Hence option (c) is correct.",
+      "as": "বহুলক = ৩ * মধ্যমা - ২ * মাধ্য সূত্ৰত বহুলক = ১০ আৰু মাধ্য = ৭ বহুৱালে: ১০ = ৩ * মধ্যমা - ২ * ৭, অৰ্থাৎ ৩ * মধ্যমা = ১০ + ১৪ = ২৪। ইয়াক ৩-ৰে ভাগ কৰিলে মধ্যমা = ২৪ / ৩ = ৮ পোৱা যায়। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005055",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mean, median and mode relation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the mode of a distribution is 12 and the median is 16, what will be its mean?",
+      "as": "যদি এটা বণ্টনৰ বহুলক ১২ আৰু মধ্যমা ১৬ হয়, তেন্তে ইয়াৰ মাধ্য কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "18",
+        "20",
+        "14"
+      ],
+      "as": [
+        "8",
+        "18",
+        "20",
+        "14"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "From Mode = 3 * Median - 2 * Mean, substitute Mode = 12 and Median = 16: 12 = (3 * 16) - 2 * Mean = 48 - 2 * Mean. Rearranging gives 2 * Mean = 48 - 12 = 36, so Mean = 36 / 2 = 18. Hence option (b) is correct.",
+      "as": "বহুলক = ৩ * মধ্যমা - ২ * মাধ্য সূত্ৰত বহুলক = ১২ আৰু মধ্যমা = ১৬ বহুৱালে: ১২ = (৩ * ১৬) - ২ * মাধ্য = ৪৮ - ২ * মাধ্য। গতিকে ২ * মাধ্য = ৪৮ - ১২ = ৩৬, অৰ্থাৎ মাধ্য = ৩৬ / ২ = ১৮। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005056",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mean, median and mode relation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the difference between mean and median (Mean - Median) is 24, what will be the difference between mode and mean (Mean - Mode)?",
+      "as": "যদি মাধ্য আৰু মধ্যমাৰ পাৰ্থক্য (মাধ্য - মধ্যমা) ২৪ হয়, তেন্তে বহুলক আৰু মাধ্যৰ পাৰ্থক্য (মাধ্য - বহুলক) কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "72",
+        "48",
+        "12",
+        "8"
+      ],
+      "as": [
+        "72",
+        "48",
+        "12",
+        "8"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Given Mean - Median = 24, we have Median = Mean - 24. Substituting into Mode = 3 * Median - 2 * Mean gives Mode = 3(Mean - 24) - 2 * Mean = Mean - 72. Therefore, the difference between Mean and Mode is 72. Hence option (a) is correct.",
+      "as": "দিয়া আছে মাধ্য - মধ্যমা = ২৪, অৰ্থাৎ মধ্যমা = মাধ্য - ২৪। ইয়াক বহুলক = ৩ * মধ্যমা - ২ * মাধ্যত বহুৱালে: বহুলক = ৩(মাধ্য - ২৪) - ২ * মাধ্য = মাধ্য - ৭২। গতিকে মাধ্য আৰু বহুলকৰ মাজৰ পাৰ্থক্য হ'ল ৭২। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005057",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mean, median and mode relation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the difference between mean and median (Mean - Median) is 24, what will be the difference between mode and median (Median - Mode)?",
+      "as": "যদি মাধ্য আৰু মধ্যমাৰ পাৰ্থক্য (মাধ্য - মধ্যমা) ২৪ হয়, তেন্তে বহুলক আৰু মধ্যমাৰ পাৰ্থক্য (মধ্যমা - বহুলক) কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "8",
+        "12",
+        "72",
+        "48"
+      ],
+      "as": [
+        "8",
+        "12",
+        "72",
+        "48"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since Mean - Median = 24, we have Mean = Median + 24. Using Mode = 3 * Median - 2 * Mean gives Mode = 3 * Median - 2(Median + 24) = Median - 48. Thus, the difference between Median and Mode is 48. Hence option (d) is correct.",
+      "as": "যিহেতু মাধ্য - মধ্যমা = ২৪, সেয়ে মাধ্য = মধ্যমা + ২৪। বহুলক = ৩ * মধ্যমা - ২ * মাধ্য সূত্ৰত বহুৱালে: বহুলক = ৩ * মধ্যমা - ২(মধ্যমা + ২৪) = মধ্যমা - ৪৮। গতিকে মধ্যমা আৰু বহুলকৰ মাজৰ পাৰ্থক্য হ'ব ৪৮। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005058",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mean, median and mode relation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the difference between mode and median (Mode - Median) is 36, what will be the difference between mode and mean (Mode - Mean)?",
+      "as": "যদি বহুলক আৰু মধ্যমাৰ পাৰ্থক্য (বহুলক - মধ্যমা) ৩৬ হয়, তেন্তে বহুলক আৰু মাধ্যৰ পাৰ্থক্য (বহুলক - মাধ্য) কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "18",
+        "54",
+        "72",
+        "12"
+      ],
+      "as": [
+        "18",
+        "54",
+        "72",
+        "12"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Given Mode - Median = 36, so Median = Mode - 36. Substituting into Mode = 3 * Median - 2 * Mean gives Mode = 3(Mode - 36) - 2 * Mean = 3 * Mode - 108 - 2 * Mean. Rearranging gives 2 * Mode - 2 * Mean = 108, so Mode - Mean = 54. Hence option (b) is correct.",
+      "as": "দিয়া আছে বহুলক - মধ্যমা = ৩৬, অৰ্থাৎ মধ্যমা = বহুলক - ৩৬। বহুলক = ৩(বহুলক - ৩৬) - ২ * মাধ্য => ২ * বহুলক - ২ * মাধ্য = ১০৮ => বহুলক - মাধ্য = ৫৪। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005059",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mean, median and mode relation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the difference between mode and median (Mode - Median) is 36, what will be the difference between median and mean (Median - Mean)?",
+      "as": "যদি বহুলক আৰু মধ্যমাৰ পাৰ্থক্য (বহুলক - মধ্যমা) ৩৬ হয়, তেন্তে মধ্যমা আৰু মাধ্যৰ পাৰ্থক্য (মধ্যমা - মাধ্য) কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "18",
+        "54",
+        "72",
+        "12"
+      ],
+      "as": [
+        "18",
+        "54",
+        "72",
+        "12"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Given Mode - Median = 36, so Mode = Median + 36. Substituting into Mode = 3 * Median - 2 * Mean gives Median + 36 = 3 * Median - 2 * Mean. Rearranging gives 2 * Median - 2 * Mean = 36, so Median - Mean = 18. Hence option (a) is correct.",
+      "as": "দিয়া আছে বহুলক - মধ্যমা = ৩৬, অৰ্থাৎ বহুলক = মধ্যমা + ৩৬। ইয়াক বহুলক = ৩ * মধ্যমা - ২ * মাধ্যত বহুৱালে: মধ্যমা + ৩৬ = ৩ * মধ্যমা - ২ * মাধ্য => ২ * মধ্যমা - ২ * মাধ্য = ৩৬ => মধ্যমা - মাধ্য = ১৮। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005060",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Mean, median and mode relation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the difference between mode and mean (Mode - Mean) is 12, what will be the difference between median and mean (Median - Mean)?",
+      "as": "যদি বহুলক আৰু মাধ্যৰ পাৰ্থক্য (বহুলক - মাধ্য) ১২ হয়, তেন্তে মধ্যমা আৰু মাধ্যৰ পাৰ্থক্য (মধ্যমা - মাধ্য) কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "24",
+        "36",
+        "8",
+        "4"
+      ],
+      "as": [
+        "24",
+        "36",
+        "8",
+        "4"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Given Mode - Mean = 12, so Mode = Mean + 12. Substituting into Mode = 3 * Median - 2 * Mean gives Mean + 12 = 3 * Median - 2 * Mean. Rearranging gives 3 * Median - 3 * Mean = 12, so Median - Mean = 12 / 3 = 4. Hence option (d) is correct.",
+      "as": "দিয়া আছে বহুলক - মাধ্য = ১২, অৰ্থাৎ বহুলক = মাধ্য + ১২। ইয়াক বহুলক = ৩ * মধ্যমা - ২ * মাধ্যত বহুৱালে: মাধ্য + ১২ = ৩ * মধ্যমা - ২ * মাধ্য => ৩ * মধ্যমা - ৩ * মাধ্য = ১২ => মধ্যমা - মাধ্য = ৪। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005061",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Skewness",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If for a sample dataset Mean < Median < Mode, what type of distribution is it?",
+      "as": "যদি এটা নমুনা তথ্যৰ বাবে মাধ্য < মধ্যমা < বহুলক হয়, তেন্তে বণ্টনটো কেনেকুৱা?"
+    },
+    "options": {
+      "en": [
+        "Symmetric",
+        "Skewed to the right",
+        "Neither symmetric nor skewed",
+        "Skewed to the left"
+      ],
+      "as": [
+        "সমমিত",
+        "সোঁফালে বিষম",
+        "সমমিতও নহয় আৰু বিষমো নহয়",
+        "বাঁওফালে বিষম"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "In a symmetric distribution, Mean = Median = Mode. When Mean < Median < Mode, the long tail of extreme low values pulls the mean down to the left, which defines a negatively skewed distribution (skewed to the left). Hence option (d) is correct.",
+      "as": "সমমিত বণ্টনত মাধ্য = মধ্যমা = বহুলক হয়। যেতিয়া মাধ্য < মধ্যমা < বহুলক হয়, তেতিয়া সৰু মানৰ দীঘল নেজডালে মাধ্যক বাঁওফালে টানি আনে, যাক ঋণাত্মকভাৱে বিষম বা বাঁওফালে বিষম (skewed to the left) বণ্টন বোলে। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005062",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Properties of averages",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Data obtained from printed scripts/records are known as what?",
+      "as": "মুদ্ৰিত লিপি/নথিপত্ৰৰ পৰা পোৱা তথ্যক কি বুলি জনা যায়?"
+    },
+    "options": {
+      "en": [
+        "Primary data",
+        "Secondary data",
+        "Statistical data",
+        "None of these"
+      ],
+      "as": [
+        "প্ৰাথমিক তথ্য",
+        "দ্বিতীয়ক (গৌণ) তথ্য",
+        "পৰিসাংখ্যিক তথ্য",
+        "ইয়াৰে এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Primary data are collected firsthand by the investigator for the specific purpose at hand. Data extracted from already printed scripts, books, or published records were collected earlier by someone else, so they are called secondary data. Hence option (b) is correct.",
+      "as": "প্ৰাথমিক তথ্য অনুসন্ধানকাৰীয়ে নিজেই প্ৰথমবাৰৰ বাবে সংগ্ৰহ কৰে। আনহাতে মুদ্ৰিত লিপি, কিতাপ বা প্ৰকাশিত নথিপত্ৰৰ পৰা পোৱা তথ্য পূৰ্বেই আন কোনোবাই সংগ্ৰহ কৰি থোৱা বাবে সেইবোৰক দ্বিতীয়ক বা গৌণ তথ্য (Secondary data) বোলা হয়। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005063",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Properties of averages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following statements is true?",
+      "as": "তলৰ কোনটো উক্তি শুদ্ধ?"
+    },
+    "options": {
+      "en": [
+        "Mode is affected by extreme values",
+        "Median can be obtained from a frequency diagram",
+        "The value of mode does not depend on all observations",
+        "All of these are true"
+      ],
+      "as": [
+        "বহুলক প্ৰান্তীয় মানৰ দ্বাৰা প্ৰভাৱিত হয়",
+        "বাৰংবাৰতা চিত্ৰৰ পৰা মধ্যমা পাব পাৰি",
+        "বহুলকৰ মান সকলো তথ্যৰ ওপৰত নিৰ্ভৰ নকৰে",
+        "এই আটাইবোৰ শুদ্ধ"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "The mode is determined solely by the most frequent value (or modal class and its adjacent classes), so extreme values or non-modal observations do not affect it. Thus, the mode does not depend on all observations. Hence option (c) is correct.",
+      "as": "বহুলক কেৱল সৰ্বাধিক বাৰংবাৰতা থকা মান বা শ্ৰেণীৰ ওপৰত নিৰ্ভৰ কৰে, সেয়ে প্ৰান্তীয় মান বা আন সকলো তথ্যই ইয়াক প্ৰভাৱিত নকৰে। অৰ্থাৎ বহুলকৰ মান সকলো তথ্যৰ ওপৰত নিৰ্ভৰশীল নহয়। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল বহুলকৰ মান সকলো তথ্যৰ ওপৰত নিৰ্ভৰ নকৰে। গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005064",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Properties of averages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The arithmetic mean of two positive numbers 'x' and 'y' is 29.5. If a third number 'z' is also included, the combined arithmetic mean becomes 20.5. What is this third number?",
+      "as": "দুটা ধনাত্মক সংখ্যা 'x' আৰু 'y'-ৰ সমান্তৰ মাধ্য ২৯.৫। যদি তৃতীয় সংখ্যা 'z'-কো অন্তৰ্ভুক্ত কৰা হয়, তেন্তে সংযুক্ত সমান্তৰ মাধ্য ২০.৫ হয়। এই তৃতীয় সংখ্যাটো কিমান?"
+    },
+    "options": {
+      "en": [
+        "25",
+        "16.67",
+        "2.5",
+        "None of these"
+      ],
+      "as": [
+        "25",
+        "16.67",
+        "2.5",
+        "ইয়াৰে এটাও নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since the mean of x and y is 29.5, x + y = 2 * 29.5 = 59. With z included, the mean of all 3 numbers is 20.5, so x + y + z = 3 * 20.5 = 61.5. Subtracting gives z = 61.5 - 59 = 2.5. Hence option (c) is correct.",
+      "as": "x আৰু y-ৰ সমান্তৰ মাধ্য ২৯.৫ হোৱাত x + y = ২ * ২৯.৫ = ৫৯। তৃতীয় সংখ্যা z অন্তৰ্ভুক্ত কৰিলে তিনিওটাৰ মাধ্য ২০.৫ হয়, অৰ্থাৎ x + y + z = ৩ * ২০.৫ = ৬১.৫। গতিকে z = ৬১.৫ - ৫৯ = ২.৫। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005065",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Properties of averages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What is the median of the marks obtained by 10 students in an exam—22, 26, 14, 30, 18, 11, 35, 41, 12, 32—?",
+      "as": "এটা পৰীক্ষাত ১০ জন ছাত্ৰই পোৱা নম্বৰসমূহ—22, 26, 14, 30, 18, 11, 35, 41, 12, 32—ৰ মধ্যমা কিমান?"
+    },
+    "options": {
+      "en": [
+        "22",
+        "24",
+        "26",
+        "None of these"
+      ],
+      "as": [
+        "22",
+        "24",
+        "26",
+        "ইয়াৰে এটাও নহয়"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Sorting the 10 marks in ascending order: 11, 12, 14, 18, 22, 26, 30, 32, 35, 41. Since N = 10 is even, the median is the average of the 5th and 6th terms: (22 + 26) / 2 = 48 / 2 = 24. Hence option (b) is correct.",
+      "as": "১০ জন ছাত্ৰৰ নম্বৰ উৰ্দ্ধক্ৰমত সজালে পোৱা যায়: ১১, ১২, ১৪, ১৮, ২২, ২৬, ৩০, ৩২, ৩৫, ৪১। যিহেতু N = ১০ যুগ্ম, সেয়ে মধ্যমা হ'ব ৫ম আৰু ৬ষ্ঠ পদৰ গড়: (২২ + ২৬) / ২ = ৪৮ / ২ = ২৪। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005066",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Properties of averages",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the mean of x and 1/x is M, what is the mean of x^3 and 1/x^3?",
+      "as": "যদি x আৰু 1/x-ৰ মাধ্য M হয়, তেন্তে x^3 আৰু 1/x^3-ৰ মাধ্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "M(M^2 - 3) / 2",
+        "M(4M^2 - 3) / 2",
+        "M^3",
+        "M(4M^2 - 3)"
+      ],
+      "as": [
+        "M(M^2 - 3) / 2",
+        "M(4M^2 - 3) / 2",
+        "M^3",
+        "M(4M^2 - 3)"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Given (x + 1/x) / 2 = M, we have x + 1/x = 2M. Cubing both sides: x^3 + 1/x^3 + 3(x + 1/x) = 8M^3, so x^3 + 1/x^3 = 8M^3 - 6M. Dividing by 2 gives the mean: (8M^3 - 6M) / 2 = M(4M^2 - 3). Hence option (d) is correct.",
+      "as": "দিয়া আছে (x + 1/x) / 2 = M, অৰ্থাৎ x + 1/x = 2M। দুয়োফালে ঘন কৰিলে x^3 + 1/x^3 + 3(2M) = 8M^3 => x^3 + 1/x^3 = 8M^3 - 6M। ইয়াক ২-ৰে ভাগ কৰিলে মাধ্য = (8M^3 - 6M) / 2 = M(4M^2 - 3) পোৱা যায়। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005067",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Properties of averages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a month, the costs of sugar under raw material, labour, direct production, and other heads are 12, 20, 35, and 23 units respectively. What is the difference between the central angles of the largest and smallest sectors in a pie chart?",
+      "as": "এটা মাহত কেঁচামাল, শ্ৰম, প্ৰত্যক্ষ উৎপাদন আৰু অন্যান্য শিতানত চেনিৰ ব্যয় ক্ৰমে ১২, ২০, ৩৫ আৰু ২৩ একক। বৃত্তচিত্ৰত সৰ্ববৃহৎ আৰু ক্ষুদ্ৰতম অংশৰ কেন্দ্ৰীয় কোণৰ পাৰ্থক্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "92°",
+        "72°",
+        "56°",
+        "48°"
+      ],
+      "as": [
+        "92°",
+        "72°",
+        "56°",
+        "48°"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Total cost = 12 + 20 + 35 + 23 = 90 units. The largest cost is 35 units and the smallest is 12 units, so their difference is 35 - 12 = 23 units. In a pie chart of 360°, this difference corresponds to (23 / 90) * 360° = 23 * 4° = 92°. Hence option (a) is correct.",
+      "as": "মুঠ ব্যয় = ১২ + ২০ + ৩৫ + ২৩ = ৯০ একক। সৰ্ববৃহৎ ব্যয় ৩৫ একক আৰু ক্ষুদ্ৰতম ১২ একক, গতিকে দুয়োটাৰ পাৰ্থক্য = ৩৫ - ১২ = ২৩ একক। ৩৬০° বৃত্তচিত্ৰত এই পাৰ্থক্যৰ কেন্দ্ৰীয় কোণ হ'ব (২৩ / ৯০) * ৩৬০° = ২৩ * ৪° = ৯২°। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005068",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Properties of averages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the mean and median of a frequency distribution are 30 and 28 respectively, what is its mode?",
+      "as": "যদি এটা বাৰংবাৰতা বণ্টনৰ মাধ্য আৰু মধ্যমা ক্ৰমে ৩০ আৰু ২৮ হয়, তেন্তে ইয়াৰ বহুলক কিমান?"
+    },
+    "options": {
+      "en": [
+        "26",
+        "29",
+        "24",
+        "32"
+      ],
+      "as": [
+        "26",
+        "29",
+        "24",
+        "32"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Using the standard empirical formula Mode = 3 * Median - 2 * Mean, substitute Median = 28 and Mean = 30: Mode = (3 * 28) - (2 * 30) = 84 - 60 = 24. Hence option (c) is correct.",
+      "as": "পৰিসংখ্যাৰ সূত্ৰ বহুলক = ৩ * মধ্যমা - ২ * মাধ্য ব্যৱহাৰ কৰি, মধ্যমা = ২৮ আৰু মাধ্য = ৩০ বহুৱালে: বহুলক = (৩ * ২৮) - (২ * ৩০) = ৮৪ - ৬০ = ২৪। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005069",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Properties of averages",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the mean of a, b, c is M and ab + bc + ca = 0, what is the mean of a^2, b^2, c^2?",
+      "as": "যদি a, b, c-ৰ মাধ্য M আৰু ab + bc + ca = 0 হয়, তেন্তে a^2, b^2, c^2-ৰ মাধ্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "M^2",
+        "3M^2",
+        "5M^2",
+        "9M^2"
+      ],
+      "as": [
+        "M^2",
+        "3M^2",
+        "5M^2",
+        "9M^2"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since (a + b + c) / 3 = M, we have a + b + c = 3M. Squaring both sides gives a^2 + b^2 + c^2 + 2(ab + bc + ca) = 9M^2. Because ab + bc + ca = 0, a^2 + b^2 + c^2 = 9M^2. Therefore, the mean of a^2, b^2, c^2 is 9M^2 / 3 = 3M^2. Hence option (b) is correct.",
+      "as": "যিহেতু (a + b + c) / 3 = M, সেয়ে a + b + c = 3M। দুয়োফালে বৰ্গ কৰিলে a^2 + b^2 + c^2 + 2(ab + bc + ca) = 9M^2। যিহেতু ab + bc + ca = 0, সেয়ে a^2 + b^2 + c^2 = 9M^2। গতিকে মাধ্য হ'ব 9M^2 / 3 = 3M^2। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005070",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Properties of averages",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the ratio of mean and median of some data is 2 : 3, what is the ratio of mode and median of the same data?",
+      "as": "যদি কিছুমান তথ্যৰ মাধ্য আৰু মধ্যমাৰ অনুপাত ২ : ৩ হয়, তেন্তে সেই একেই তথ্যৰ বহুলক আৰু মধ্যমাৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "3 : 2",
+        "2 : 3",
+        "5 : 3",
+        "3 : 5"
+      ],
+      "as": [
+        "3 : 2",
+        "2 : 3",
+        "5 : 3",
+        "3 : 5"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Let Mean = 2k and Median = 3k. Using Mode = 3 * Median - 2 * Mean, we get Mode = 3(3k) - 2(2k) = 9k - 4k = 5k. Therefore, the ratio of Mode to Median is 5k : 3k = 5 : 3. Hence option (c) is correct.",
+      "as": "ধৰা হ'ল মাধ্য = ২k আৰু মধ্যমা = ৩k। সূত্ৰ অনুসৰি বহুলক = ৩ * মধ্যমা - ২ * মাধ্য = ৩(৩k) - ২(২k) = ৯k - ৪k = ৫k। গতিকে বহুলক আৰু মধ্যমাৰ অনুপাত হ'ব ৫k : ৩k = ৫ : ৩। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005071",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Properties of averages",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "If the mean of n numbers is x̄ and the sum of the first (n - 1) numbers is λ, what is the last number of the series?",
+      "as": "যদি n টা সংখ্যাৰ মাধ্য x̄ আৰু প্ৰথম (n - 1) টা সংখ্যাৰ যোগফল λ হয়, তেন্তে শ্ৰেণীটোৰ অন্তিম সংখ্যাটো কি?"
+    },
+    "options": {
+      "en": [
+        "n x̄",
+        "n x̄ - λ",
+        "n x̄ + λ",
+        "x̄ + n λ"
+      ],
+      "as": [
+        "n x̄",
+        "n x̄ - λ",
+        "n x̄ + λ",
+        "x̄ + n λ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since the arithmetic mean of n numbers is x̄, the total sum of all n numbers is n * x̄. The sum of the first (n - 1) numbers is given as λ. Subtracting this from the total sum gives the nth (last) number = n x̄ - λ. Hence option (b) is correct.",
+      "as": "n টা সংখ্যাৰ মাধ্য x̄ হোৱাৰ বাবে সকলো n টা সংখ্যাৰ মুঠ যোগফল হ'ব n * x̄। প্ৰথম (n - ১) টা সংখ্যাৰ যোগফল λ দিয়া আছে। গতিকে মুঠ যোগফলৰ পৰা λ বিয়োগ কৰিলে অন্তিম সংখ্যাটো পোৱা যাব = n x̄ - λ। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005072",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Properties of averages",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A pie chart shows valid votes obtained by four students: Student-1 (120°), Student-2 (60°), Student-3 (80°), Student-4 (100°). If total valid votes were 720, by how many votes did the winner defeat the nearest rival?",
+      "as": "এটা বৃত্তচিত্ৰই চাৰিজন ছাত্ৰই পোৱা বৈধ ভোট দেখুৱাইছে: ছাত্ৰ-১ (১২০°), ছাত্ৰ-২ (৬০°), ছাত্ৰ-৩ (৮০°), ছাত্ৰ-৪ (১০০°)। যদি মুঠ বৈধ ভোট ৭২০ আছিল, তেন্তে বিজয়ীয়ে নিকটতম প্ৰতিদ্বন্দ্বীক কিমান ভোটত পৰাস্ত কৰিলে?"
+    },
+    "options": {
+      "en": [
+        "40",
+        "60",
+        "80",
+        "120"
+      ],
+      "as": [
+        "40",
+        "60",
+        "80",
+        "120"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "The winner is Student-1 with 120° and the nearest rival is Student-4 with 100°, so the winning margin is 120° - 100° = 20°. Since 360° represents 720 votes (2 votes per degree), 20° equals (20 / 360) * 720 = 40 votes. Hence option (a) is correct.",
+      "as": "বিজয়ী ছাত্ৰ-১-এ ১২০° আৰু নিকটতম প্ৰতিদ্বন্দ্বী ছাত্ৰ-৪-এ ১০০° লাভ কৰিছে, গতিকে পাৰ্থক্য = ১২০° - ১০০° = ২০°। যিহেতু ৩৬০° মানে ৭২০ টা ভোট (প্ৰতি ডিগ্ৰীত ২ টা ভোট), সেয়ে ২০° মানে (২০ / ৩৬০) * ৭২০ = ৪০ টা ভোট। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005073",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Properties of averages",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is an established empirical relation between Mean, Median, and Mode?",
+      "as": "তলৰ কোনটো মাধ্য, মধ্যমা আৰু বহুলকৰ মাজৰ এটা প্ৰতিষ্ঠিত অভিজ্ঞতামূলক সম্পৰ্ক?"
+    },
+    "options": {
+      "en": [
+        "Mean - Median = (1/2)(Median - Mode)",
+        "Mean - Mode = (1/2)(Median - Mode)",
+        "Mode - Mean = (1/2)(Median - Mode)",
+        "Mean · Mode = (1/2)(Median - Mode)"
+      ],
+      "as": [
+        "মাধ্য - মধ্যমা = (১/২)(মধ্যমা - বহুলক)",
+        "মাধ্য - বহুলক = (১/২)(মধ্যমা - বহুলক)",
+        "বহুলক - মাধ্য = (১/২)(মধ্যমা - বহুলক)",
+        "মাধ্য · বহুলক = (১/২)(মধ্যমা - বহুলক)"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Starting from the empirical relation Mode = 3 * Median - 2 * Mean, rearrange terms: 2 * Mean - 2 * Median = Median - Mode, or 2(Mean - Median) = Median - Mode. Dividing both sides by 2 yields Mean - Median = (1/2)(Median - Mode). Hence option (a) is correct.",
+      "as": "অভিজ্ঞতামূলক সূত্ৰ বহুলক = ৩ * মধ্যমা - ২ * মাধ্যৰ পৰা পাওঁ: ২ * মাধ্য - ২ * মধ্যমা = মধ্যমা - বহুলক, অৰ্থাৎ ২(মাধ্য - মধ্যমা) = মধ্যমা - বহুলক। দুয়োফালে ২-ৰে ভাগ কৰিলে মাধ্য - মধ্যমা = (১/২)(মধ্যমা - বহুলক) পোৱা যায়। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005074",
+    "subject": "Mathematics",
+    "topic": "Statistics",
+    "subtopic": "Properties of averages",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Which of the following is NOT a two-dimensional diagram?",
+      "as": "তলৰ কোনটো দ্বি-মাত্ৰিক আৰেখ নহয়?"
+    },
+    "options": {
+      "en": [
+        "Square diagram",
+        "Multi-bar (3D) diagram",
+        "Rectangular diagram",
+        "Pie diagram"
+      ],
+      "as": [
+        "বৰ্গাকাৰ আৰেখ",
+        "বহুদণ্ডীয় আৰেখ",
+        "আয়তাকাৰ আৰেখ",
+        "পাই-আৰেখ"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Square diagrams, rectangular diagrams, and pie diagrams are plotted on a plane using area (two dimensions: length and width, or radius and angle), making them two-dimensional diagrams. A multi-bar / block diagram in 3D volume form is three-dimensional, not two-dimensional. Hence option (b) is correct.",
+      "as": "বৰ্গাকাৰ আৰেখ, আয়তাকাৰ আৰেখ আৰু পাই-আৰেখ সমতলত ক্ষেত্ৰফল (দুই মাত্ৰা) ব্যৱহাৰ কৰি অংকন কৰা হয়, সেয়ে এইবোৰ দ্বি-মাত্ৰিক আৰেখ। আনহাতে বহুদণ্ডীয় (ত্ৰিমাত্ৰিক) আৰেখ ত্ৰি-মাত্ৰিক হয়, দ্বি-মাত্ৰিক নহয়। সেয়েহে বিকল্প (b) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে পোৱা যায় যে সঠিক উত্তৰটো হ'ল বহুদণ্ডীয় আৰেখ। গতিকে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Statistics (statistics_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

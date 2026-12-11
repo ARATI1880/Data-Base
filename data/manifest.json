@@ -1,27 +1,27 @@
 {
   "version": 2,
-  "updated": "2026-12-10T18:47:33.056064+00:00",
-  "total": 5911,
-  "verified": 5911,
+  "updated": "2026-12-11T06:25:58.958851+00:00",
+  "total": 6048,
+  "verified": 6048,
   "chunk_size": 500,
-  "total_pages": 12,
+  "total_pages": 13,
   "languages": [
     "as",
     "en"
   ],
   "counts": {
     "difficulty": {
-      "easy": 224,
-      "medium": 5685,
-      "hard": 2
+      "easy": 259,
+      "medium": 5773,
+      "hard": 16
     },
     "language": {
-      "as": 5911,
-      "en": 5911
+      "as": 6048,
+      "en": 6048
     },
     "period": {
       "Medieval": 6,
-      "General": 5905
+      "General": 6042
     }
   },
   "health": {
@@ -33,8 +33,8 @@
   },
   "avg_words": 46.6,
   "subjects_count": 4,
-  "topics": 12,
-  "subtopics": 56,
+  "topics": 13,
+  "subtopics": 70,
   "subjects": [
     {
       "name": "Assam History",
@@ -183,8 +183,8 @@
     },
     {
       "name": "Mathematics",
-      "count": 4937,
-      "verified": 4937,
+      "count": 5074,
+      "verified": 5074,
       "first_page": 0,
       "first_index": 93,
       "topics": [
@@ -591,6 +591,127 @@
               "subsubtopics": []
             }
           ]
+        },
+        {
+          "name": "Statistics",
+          "count": 137,
+          "verified": 137,
+          "first_page": 10,
+          "first_index": 5030,
+          "subtopics": [
+            {
+              "name": "Arithmetic mean",
+              "count": 23,
+              "verified": 23,
+              "first_page": 10,
+              "first_index": 5030,
+              "subsubtopics": []
+            },
+            {
+              "name": "Basics of statistics",
+              "count": 8,
+              "verified": 8,
+              "first_page": 10,
+              "first_index": 5053,
+              "subsubtopics": []
+            },
+            {
+              "name": "Class interval and mid-value",
+              "count": 11,
+              "verified": 11,
+              "first_page": 10,
+              "first_index": 5061,
+              "subsubtopics": []
+            },
+            {
+              "name": "Data collection and choice of average",
+              "count": 7,
+              "verified": 7,
+              "first_page": 10,
+              "first_index": 5072,
+              "subsubtopics": []
+            },
+            {
+              "name": "Diagrams and graphs",
+              "count": 9,
+              "verified": 9,
+              "first_page": 10,
+              "first_index": 5079,
+              "subsubtopics": []
+            },
+            {
+              "name": "Frequency table and line graph",
+              "count": 8,
+              "verified": 8,
+              "first_page": 10,
+              "first_index": 5088,
+              "subsubtopics": []
+            },
+            {
+              "name": "Mean, median and mode relation",
+              "count": 10,
+              "verified": 10,
+              "first_page": 10,
+              "first_index": 5096,
+              "subsubtopics": []
+            },
+            {
+              "name": "Median",
+              "count": 8,
+              "verified": 8,
+              "first_page": 10,
+              "first_index": 5106,
+              "subsubtopics": []
+            },
+            {
+              "name": "Mode",
+              "count": 12,
+              "verified": 12,
+              "first_page": 10,
+              "first_index": 5114,
+              "subsubtopics": []
+            },
+            {
+              "name": "Pie chart",
+              "count": 12,
+              "verified": 12,
+              "first_page": 10,
+              "first_index": 5126,
+              "subsubtopics": []
+            },
+            {
+              "name": "Properties of averages",
+              "count": 13,
+              "verified": 13,
+              "first_page": 10,
+              "first_index": 5138,
+              "subsubtopics": []
+            },
+            {
+              "name": "Range",
+              "count": 6,
+              "verified": 6,
+              "first_page": 10,
+              "first_index": 5151,
+              "subsubtopics": []
+            },
+            {
+              "name": "Skewness",
+              "count": 1,
+              "verified": 1,
+              "first_page": 10,
+              "first_index": 5157,
+              "subsubtopics": []
+            },
+            {
+              "name": "Tally marks and frequency",
+              "count": 9,
+              "verified": 9,
+              "first_page": 10,
+              "first_index": 5158,
+              "subsubtopics": []
+            }
+          ]
         }
       ]
     },
@@ -599,29 +720,29 @@
       "count": 881,
       "verified": 881,
       "first_page": 10,
-      "first_index": 5030,
+      "first_index": 5167,
       "topics": [
         {
           "name": "Verbal Reasoning",
           "count": 881,
           "verified": 881,
           "first_page": 10,
-          "first_index": 5030,
+          "first_index": 5167,
           "subtopics": [
             {
               "name": "Alphabet test",
               "count": 340,
               "verified": 340,
               "first_page": 10,
-              "first_index": 5030,
+              "first_index": 5167,
               "subsubtopics": []
             },
             {
               "name": "Analogy",
               "count": 541,
               "verified": 541,
-              "first_page": 10,
-              "first_index": 5370,
+              "first_page": 11,
+              "first_index": 5507,
               "subsubtopics": []
             }
           ]
@@ -631,7 +752,7 @@
   ],
   "duplicate_ids": [],
   "search": {
-    "buckets": 3,
+    "buckets": 4,
     "dir": "search"
   }
 }

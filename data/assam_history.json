@@ -238533,6 +238533,1678 @@
     "verified": true
   },
   {
+    "id": "MATH-005075",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: 4.01 × (18.03 - 11.98) × 14.86 = ?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: 4.01 × (18.03 - 11.98) × 14.86 = ?"
+    },
+    "options": {
+      "en": [
+        "350",
+        "360",
+        "370",
+        "340"
+      ],
+      "as": [
+        "350",
+        "360",
+        "370",
+        "340"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rounding each number to the nearest integer gives 4 × (18 - 12) × 15. First evaluate the bracket: 18 - 12 = 6. Multiplying sequentially gives 4 × 6 × 15 = 24 × 15 = 360. Hence option (b) is correct.",
+      "as": "প্ৰতিটো সংখ্যাক নিকটতম পূৰ্ণ সংখ্যালৈ ল'লে ৪ × (১৮ - ১২) × ১৫ পোৱা যায়। প্ৰথমে বন্ধনীৰ ভিতৰৰ অংশ সমাধান কৰিলে ১৮ - ১২ = ৬ হয়। এতিয়া পূৰণ কৰিলে ৪ × ৬ × ১৫ = ২৪ × ১৫ = ৩৬০ হয়। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005076",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"15.8 × 18.02 - ? = 14²\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"15.8 × 18.02 - ? = 14²\"?"
+    },
+    "options": {
+      "en": [
+        "82",
+        "58",
+        "88",
+        "74"
+      ],
+      "as": [
+        "82",
+        "58",
+        "88",
+        "74"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Approximating 15.8 as 16 and 18.02 as 18 gives 16 x 18 = 288, and 14^2 = 196, so ? is about 288 - 196 = 92. Using the actual values, 15.8 x 18.02 = 284.7, so ? = 284.7 - 196 = 88.7. Both estimates point to 88, which is option (c).",
+      "as": "১৫.৮ ৰ সলনি ১৬ আৰু ১৮.০২ ৰ সলনি ১৮ ধৰিলে ১৬ × ১৮ = ২৮৮ হয়, আৰু ১৪² = ১৯৬। গতিকে ? ≈ ২৮৮ - ১৯৬ = ৯২। প্ৰকৃত মান ল'লে ১৫.৮ × ১৮.০২ = ২৮৪.৭, সেয়ে ? = ২৮৪.৭ - ১৯৬ = ৮৮.৭। দুয়োক্ষেত্ৰতে আটাইতকৈ ওচৰৰ বিকল্প ৮৮, গতিকে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005077",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"179.92 ÷ √(218.08 - ?) = 19.97\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"179.92 ÷ √(218.08 - ?) = 19.97\"?"
+    },
+    "options": {
+      "en": [
+        "129",
+        "137",
+        "144",
+        "121"
+      ],
+      "as": [
+        "129",
+        "137",
+        "144",
+        "121"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rounding to nearest integers: 180 ÷ √(218 - ?) ≈ 20. Dividing 180 by 20 gives √(218 - ?) ≈ 9. Squaring both sides yields 218 - ? ≈ 81, so ? ≈ 218 - 81 = 137. Hence option (b) is correct.",
+      "as": "নিকটতম পূৰ্ণ সংখ্যালৈ নিলে ১৮০ ÷ √(২১৮ - ?) ≈ ২০ হয়। ১৮০-ক ২০-ৰে ভাগ কৰিলে √(২১৮ - ?) ≈ ৯ পোৱা যায়। দুয়োফালে বৰ্গ কৰিলে ২১৮ - ? ≈ ৮১, গতিকে ? ≈ ২১৮ - ৮১ = ১৩৭। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005078",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"640.93 - ? + 874.95 = 590.92\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"640.93 - ? + 874.95 = 590.92\"?"
+    },
+    "options": {
+      "en": [
+        "885",
+        "905",
+        "915",
+        "925"
+      ],
+      "as": [
+        "885",
+        "905",
+        "915",
+        "925"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Approximating each number to the nearest integer gives 641 - ? + 875 ≈ 591. Adding 641 and 875 yields 1516 - ? ≈ 591. Rearranging gives ? ≈ 1516 - 591 = 925. Hence option (d) is correct.",
+      "as": "প্ৰতিটো সংখ্যাক নিকটতম পূৰ্ণ সংখ্যালৈ ল'লে ৬৪১ - ? + ৮৭৫ ≈ ৫৯১ পোৱা যায়। ৬৪১ আৰু ৮৭৫ যোগ কৰিলে ১৫১৬ - ? ≈ ৫৯১ হয়। সেয়েহে ? ≈ ১৫১৬ - ৫৯১ = ৯২৫। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005079",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"√1224 - √? = 16.03 - 8.97\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"√1224 - √? = 16.03 - 8.97\"?"
+    },
+    "options": {
+      "en": [
+        "576",
+        "676",
+        "784",
+        "841"
+      ],
+      "as": [
+        "576",
+        "676",
+        "784",
+        "841"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since 35² = 1225, √1224 ≈ 35. Rounding the right side gives 16 - 9 = 7. Thus 35 - √? ≈ 7, which gives √? ≈ 35 - 7 = 28. Squaring 28 gives ? ≈ 28² = 784. Hence option (c) is correct.",
+      "as": "যিহেতু ৩৫² = ১২২৫, সেয়ে √১২২৪ ≈ ৩৫। সোঁফালৰ মান সৰল কৰিলে ১৬ - ৯ = ৭ হয়। গতিকে ৩৫ - √? ≈ ৭, অৰ্থাৎ √? ≈ ৩৫ - ৭ = ২৮। ২৮-ৰ বৰ্গ কৰিলে ? ≈ ৭৮৪ পোৱা যায়। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005080",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"?% of 259.96 - 28.02 = 153.96\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"?% of 259.96 - 28.02 = 153.96\"?"
+    },
+    "options": {
+      "en": [
+        "50",
+        "55",
+        "70",
+        "60"
+      ],
+      "as": [
+        "50",
+        "55",
+        "70",
+        "60"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Approximating gives (? / 100) × 260 - 28 ≈ 154. Adding 28 to both sides: (? × 26) / 10 ≈ 154 + 28 = 182. Solving for ? gives ? ≈ (182 × 10) / 26 = 7 × 10 = 70. Hence option (c) is correct.",
+      "as": "প্ৰায় মান ল'লে (? / ১০০) × ২৬০ - ২৮ ≈ ১৫৪ পোৱা যায়। ইয়াৰ পৰা (? × ২৬) / ১০ ≈ ১৫৪ + ২৮ = ১৮২ হয়। গতিকে ? ≈ (১৮২ × ১০) / ২৬ = ৭০। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005081",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"151.04 - 118.95 ÷ 17.01 - ?² = 80.07\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"151.04 - 118.95 ÷ 17.01 - ?² = 80.07\"?"
+    },
+    "options": {
+      "en": [
+        "4",
+        "10",
+        "8",
+        "12"
+      ],
+      "as": [
+        "4",
+        "10",
+        "8",
+        "12"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rounding each number gives 151 - 119 ÷ 17 - ?² ≈ 80. Since 119 ÷ 17 = 7, we get 151 - 7 - ?² ≈ 80, or 144 - ?² ≈ 80. Thus ?² ≈ 64, giving ? ≈ 8. Hence option (c) is correct.",
+      "as": "প্ৰতিটো সংখ্যাক নিকটতম পূৰ্ণ সংখ্যালৈ ল'লে ১৫১ - ১১৯ ÷ ১৭ - ?² ≈ ৮০ পোৱা যায়। যিহেতু ১১৯ ÷ ১৭ = ৭, সেয়ে ১৫১ - ৭ - ?² ≈ ৮০, অৰ্থাৎ ১৪৪ - ?² ≈ ৮০ => ?² ≈ ৬৪ => ? ≈ ৮। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005082",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: (257)^(1/4) × 27.05 - 5.02² = ?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: (257)^(1/4) × 27.05 - 5.02² = ?"
+    },
+    "options": {
+      "en": [
+        "88",
+        "83",
+        "72",
+        "77"
+      ],
+      "as": [
+        "88",
+        "83",
+        "72",
+        "77"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Since 4⁴ = 256, the fourth root of 257 is approximately 4. Rounding the other terms gives 4 × 27 - 5² = 108 - 25 = 83. Therefore, the approximate value is 83. Hence option (b) is correct.",
+      "as": "যিহেতু ৪⁴ = ২৫৬, সেয়ে ২৫৭-ৰ চতুৰ্থ মূল প্ৰায় ৪। বাকী সংখ্যাবোৰৰ প্ৰায় মান ল'লে ৪ × ২৭ - ৫² = ১০৮ - ২৫ = ৮৩ পোৱা যায়। গতিকে প্ৰায় মান ৮৩। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005083",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"√? × (31.96 - 18.05) / 1.98 = 1120.09\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"√? × (31.96 - 18.05) / 1.98 = 1120.09\"?"
+    },
+    "options": {
+      "en": [
+        "6400",
+        "19600",
+        "28900",
+        "25600"
+      ],
+      "as": [
+        "6400",
+        "19600",
+        "28900",
+        "25600"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Approximating gives √? × (32 - 18) / 2 ≈ 1120, which simplifies to √? × 7 ≈ 1120. Dividing by 7 gives √? ≈ 1120 / 7 = 160. Squaring both sides gives ? ≈ 160² = 25,600. Hence option (d) is correct.",
+      "as": "প্ৰায় মান ল'লে √? × (৩২ - ১৮) / ২ ≈ ১১২০ হয়, অৰ্থাৎ √? × ৭ ≈ ১১২০। ইয়াৰ পৰা √? ≈ ১১২০ / ৭ = ১৬০ পোৱা যায়। দুয়োফালে বৰ্গ কৰিলে ? ≈ ১৬০² = ২৫,৬০০। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005084",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"352.04 - (? - √4220) = 2⁸\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"352.04 - (? - √4220) = 2⁸\"?"
+    },
+    "options": {
+      "en": [
+        "201",
+        "151",
+        "161",
+        "171"
+      ],
+      "as": [
+        "201",
+        "151",
+        "161",
+        "171"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Since 65² = 4225, √4220 ≈ 65, and 2⁸ = 256. Substituting into the expression gives 352 - (? - 65) ≈ 256, or 352 - ? + 65 ≈ 256. Combining 352 + 65 = 417 gives 417 - ? ≈ 256, so ? ≈ 161. Hence option (c) is correct.",
+      "as": "যিহেতু ৬৫² = ৪২২৫, সেয়ে √৪২২০ ≈ ৬৫ আৰু ২⁸ = ২৫৬। সমীকৰণত বহুৱালে ৩৫২ - (? - ৬৫) ≈ ২৫৬ => ৩৫২ - ? + ৬৫ ≈ ২৫৬ => ৪১৭ - ? ≈ ২৫৬ => ? ≈ ৪১৭ - ২৫৬ = ১৬১। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005085",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"? ÷ 4.02 + 4.97 × 9.09 = 131.92\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"? ÷ 4.02 + 4.97 × 9.09 = 131.92\"?"
+    },
+    "options": {
+      "en": [
+        "348",
+        "342",
+        "355",
+        "336"
+      ],
+      "as": [
+        "348",
+        "342",
+        "355",
+        "336"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rounding to nearest integers: ? ÷ 4 + 5 × 9 ≈ 132. Since 5 × 9 = 45, we get ? ÷ 4 + 45 ≈ 132, so ? ÷ 4 ≈ 132 - 45 = 87. Multiplying 87 by 4 gives ? ≈ 348. Hence option (a) is correct.",
+      "as": "নিকটতম পূৰ্ণ সংখ্যালৈ ল'লে ? ÷ ৪ + ৫ × ৯ ≈ ১৩২ হয়। যিহেতু ৫ × ৯ = ৪৫, সেয়ে ? ÷ ৪ ≈ ১৩২ - ৪৫ = ৮৭। ৮৭-ক ৪-ৰে পূৰণ কৰিলে ? ≈ ৩৪৮ পোৱা যায়। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005086",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: (13.91 × 25.03 + 58.08) / 4.04 = ?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: (13.91 × 25.03 + 58.08) / 4.04 = ?"
+    },
+    "options": {
+      "en": [
+        "84",
+        "120",
+        "102",
+        "108"
+      ],
+      "as": [
+        "84",
+        "120",
+        "102",
+        "108"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Approximating gives (14 × 25 + 58) / 4. First multiply 14 × 25 = 350, then add 58 to get 350 + 58 = 408. Dividing 408 by 4 yields 408 / 4 = 102. Hence option (c) is correct.",
+      "as": "প্ৰায় মান ল'লে (১৪ × ২৫ + ৫৮) / ৪ পোৱা যায়। প্ৰথমে ১৪ × ২৫ = ৩৫০ পূৰণ কৰি তাৰ লগত ৫৮ যোগ কৰিলে ৩৫০ + ৫৮ = ৪০৮ হয়। ৪০৮-ক ৪-ৰে ভাগ কৰিলে ১০২ পোৱা যায়। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005087",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"101.01 + 27.99 = √? × 42.99\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"101.01 + 27.99 = √? × 42.99\"?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "25",
+        "4",
+        "49"
+      ],
+      "as": [
+        "9",
+        "25",
+        "4",
+        "49"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rounding each number gives 101 + 28 ≈ √? × 43. Adding the left side gives 129 ≈ √? × 43. Dividing 129 by 43 yields √? ≈ 129 / 43 = 3. Squaring both sides gives ? ≈ 3² = 9. Hence option (a) is correct.",
+      "as": "প্ৰতিটো সংখ্যাক নিকটতম পূৰ্ণ সংখ্যালৈ ল'লে ১০১ + ২৮ ≈ √? × ৪৩ হয়। বাওঁফাল যোগ কৰিলে ১২৯ ≈ √? × ৪৩ পোৱা যায়। গতিকে √? ≈ ১২৯ / ৪৩ = ৩, আৰু বৰ্গ কৰিলে ? ≈ ৩² = ৯। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005088",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: 3.01 × 4.99 - 30.99 + 24.01 = ?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: 3.01 × 4.99 - 30.99 + 24.01 = ?"
+    },
+    "options": {
+      "en": [
+        "13",
+        "3",
+        "19",
+        "8"
+      ],
+      "as": [
+        "13",
+        "3",
+        "19",
+        "8"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Approximating each number to the nearest integer gives 3 × 5 - 31 + 24. Performing multiplication first gives 15 - 31 + 24. Adding 15 + 24 = 39 and subtracting 31 gives 39 - 31 = 8. Hence option (d) is correct.",
+      "as": "প্ৰতিটো সংখ্যাৰ প্ৰায় মান ল'লে ৩ × ৫ - ৩১ + ২৪ পোৱা যায়। প্ৰথমে পূৰণ কৰিলে ১৫ - ৩১ + ২৪ হয়। এতিয়া ১৫ + ২৪ = ৩৯-ৰ পৰা ৩১ বিয়োগ কৰিলে ৩৯ - ৩১ = ৮ পোৱা যায়। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005089",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: (3.99 × 7.99 × 31.99) / 127.99 + 29.99 = ?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: (3.99 × 7.99 × 31.99) / 127.99 + 29.99 = ?"
+    },
+    "options": {
+      "en": [
+        "33",
+        "38",
+        "28",
+        "43"
+      ],
+      "as": [
+        "33",
+        "38",
+        "28",
+        "43"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rounding to nearest integers gives (4 × 8 × 32) / 128 + 30. Since 4 × 32 = 128, the 128 in numerator and denominator cancel out, leaving 8 + 30 = 38. Hence option (b) is correct.",
+      "as": "নিকটতম পূৰ্ণ সংখ্যালৈ নিলে (৪ × ৮ × ৩২) / ১২৮ + ৩০ পোৱা যায়। যিহেতু ৪ × ৩২ = ১২৮, সেয়ে ওপৰ-তলৰ ১২৮ কটা যায় আৰু ৮ + ৩০ = ৩৮ থাকে। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005090",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"√100.01 + √121.01 + √63.99 - ? = (4.99)²\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"√100.01 + √121.01 + √63.99 - ? = (4.99)²\"?"
+    },
+    "options": {
+      "en": [
+        "20",
+        "28",
+        "4",
+        "16"
+      ],
+      "as": [
+        "20",
+        "28",
+        "4",
+        "16"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Approximating gives √100 + √121 + √64 - ? ≈ 5². Evaluating each square root and square: 10 + 11 + 8 - ? ≈ 25, so 29 - ? ≈ 25. Thus ? ≈ 29 - 25 = 4. Hence option (c) is correct.",
+      "as": "প্ৰায় মান ল'লে √১০০ + √১২১ + √৬৪ - ? ≈ ৫² পোৱা যায়। বৰ্গমূল আৰু বৰ্গ উলিয়ালে ১০ + ১১ + ৮ - ? ≈ ২৫, অৰ্থাৎ ২৯ - ? ≈ ২৫ => ? ≈ ২৯ - ২৫ = ৪। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005091",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"16.99 + 71.01 = ? × 2.01 × 3.99\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"16.99 + 71.01 = ? × 2.01 × 3.99\"?"
+    },
+    "options": {
+      "en": [
+        "6",
+        "31",
+        "25",
+        "11"
+      ],
+      "as": [
+        "6",
+        "31",
+        "25",
+        "11"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Rounding to nearest integers gives 17 + 71 ≈ ? × 2 × 4. Adding the left side gives 88 ≈ ? × 8. Dividing 88 by 8 yields ? ≈ 88 / 8 = 11. Hence option (d) is correct.",
+      "as": "নিকটতম পূৰ্ণ সংখ্যালৈ ল'লে ১৭ + ৭১ ≈ ? × ২ × ৪ পোৱা যায়। বাওঁফাল যোগ কৰিলে ৮৮ ≈ ? × ৮ হয়। গতিকে ? ≈ ৮৮ / ৮ = ১১। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005092",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: (√(25/9) - √(64/81)) ÷ √(16/324) = ?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: (√(25/9) - √(64/81)) ÷ √(16/324) = ?"
+    },
+    "options": {
+      "en": [
+        "4.5",
+        "2.5",
+        "1.5",
+        "3.5"
+      ],
+      "as": [
+        "4.5",
+        "2.5",
+        "1.5",
+        "3.5"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Evaluating each square root: √(25/9) = 5/3, √(64/81) = 8/9, and √(16/324) = 4/18 = 2/9. Subtracting inside the bracket gives 5/3 - 8/9 = 15/9 - 8/9 = 7/9. Dividing by 2/9 gives (7/9) × (9/2) = 7/2 = 3.5. Hence option (d) is correct.",
+      "as": "প্ৰতিটো বৰ্গমূল উলিয়ালে √(২৫/৯) = ৫/৩, √(৬৪/৮১) = ৮/৯, আৰু √(১৬/৩২৪) = ৪/১৮ = ২/৯ পোৱা যায়। বন্ধনীৰ ভিতৰত ৫/৩ - ৮/৯ = ৭/৯। ইয়াক ২/৯-ৰে ভাগ কৰিলে (৭/৯) × (৯/২) = ৩.৫। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005093",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"800.11 × √? - √99.99 = 3995\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"800.11 × √? - √99.99 = 3995\"?"
+    },
+    "options": {
+      "en": [
+        "9",
+        "1",
+        "25",
+        "36"
+      ],
+      "as": [
+        "9",
+        "1",
+        "25",
+        "36"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Approximating gives 800 × √? - √100 ≈ 3995, so 800 × √? - 10 ≈ 3995. Adding 10 gives 800 × √? ≈ 4005 ≈ 4000. Dividing by 800 yields √? ≈ 4000 / 800 = 5, so ? ≈ 5² = 25. Hence option (c) is correct.",
+      "as": "প্ৰায় মান ল'লে ৮০০ × √? - √১০০ ≈ ৩৯৯৫ অৰ্থাৎ ৮০০ × √? - ১০ ≈ ৩৯৯৫ হয়। ১০ যোগ কৰিলে ৮০০ × √? ≈ ৪০০৫ ≈ ৪০০০ পোৱা যায়। গতিকে √? ≈ ৪০০০ / ৮০০ = ৫, আৰু বৰ্গ কৰিলে ? ≈ ২৫। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005094",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"749.82 ÷ 14.89 × 4.99 = ?² × 10\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"749.82 ÷ 14.89 × 4.99 = ?² × 10\"?"
+    },
+    "options": {
+      "en": [
+        "5",
+        "2",
+        "10",
+        "3"
+      ],
+      "as": [
+        "5",
+        "2",
+        "10",
+        "3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rounding to nearest integers gives 750 ÷ 15 × 5 ≈ ?² × 10. Dividing 750 by 15 gives 50, and multiplying by 5 gives 250 ≈ ?² × 10. Dividing by 10 yields ?² ≈ 25, so ? ≈ 5. Hence option (a) is correct.",
+      "as": "নিকটতম পূৰ্ণ সংখ্যালৈ নিলে ৭৫০ ÷ ১৫ × ৫ ≈ ?² × ১০ পোৱা যায়। ৭৫০-ক ১৫-ৰে ভাগ কৰিলে ৫০ আৰু ৫০ × ৫ = ২৫০ হয়। গতিকে ?² × ১০ ≈ ২৫০ => ?² ≈ ২৫ => ? ≈ ৫। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005095",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"125% of 260 + ?% of 700 = 500\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"125% of 260 + ?% of 700 = 500\"?"
+    },
+    "options": {
+      "en": [
+        "32",
+        "25",
+        "23",
+        "46"
+      ],
+      "as": [
+        "32",
+        "25",
+        "23",
+        "46"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Calculating 125% of 260: (125 / 100) × 260 = (5 / 4) × 260 = 325. Substituting gives 325 + (? / 100) × 700 = 500, or 325 + 7 × ? = 500. Thus 7 × ? = 175, giving ? = 175 / 7 = 25. Hence option (b) is correct.",
+      "as": "২৬০-ৰ ১২৫% গণনা কৰিলে (১২৫ / ১০০) × ২৬০ = ৩২৫ পোৱা যায়। গতিকে ৩২৫ + (? / ১০০) × ৭০০ = ৫০০ অৰ্থাৎ ৩২৫ + ৭ × ? = ৫০০। ইয়াৰ পৰা ৭ × ? = ১৭৫ => ? = ১৭৫ / ৭ = ২৫। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005096",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"1728 ÷ ∛262144 × ? - 288 = 4491\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"1728 ÷ ∛262144 × ? - 288 = 4491\"?"
+    },
+    "options": {
+      "en": [
+        "148",
+        "156",
+        "173",
+        "177"
+      ],
+      "as": [
+        "148",
+        "156",
+        "173",
+        "177"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 64³ = 262,144, ∛262144 = 64. Adding 288 to 4491 gives 4779. Substituting gives (1728 / 64) × ? = 4779. Since 1728 / 64 = 27, we get 27 × ? = 4779, so ? = 4779 / 27 = 177. Hence option (d) is correct.",
+      "as": "যিহেতু ৬৪³ = ২৬২,১৪৪, সেয়ে ∛২৬২১৪৪ = ৬৪। ৪৪৯১ + ২৮৮ = ৪৭৭৯। গতিকে (১৭২৮ / ৬৪) × ? = ৪৭৭৯ অৰ্থাৎ ২৭ × ? = ৪৭৭৯, যাৰ পৰা ? = ৪৭৭৯ / ২৭ = ১৭৭ পোৱা যায়। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005097",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: √(22.01 × 4 + 52.02 + 58 × 1.99) = ?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: √(22.01 × 4 + 52.02 + 58 × 1.99) = ?"
+    },
+    "options": {
+      "en": [
+        "16",
+        "14",
+        "18",
+        "12"
+      ],
+      "as": [
+        "16",
+        "14",
+        "18",
+        "12"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Approximating inside the square root gives √(22 × 4 + 52 + 58 × 2) = √(88 + 52 + 116). Summing the three terms yields 88 + 52 + 116 = 256. Taking the square root gives √256 = 16. Hence option (a) is correct.",
+      "as": "বৰ্গমূলৰ ভিতৰৰ মানবোৰৰ প্ৰায় মান ল'লে √(২২ × ৪ + ৫২ + ৫৮ × ২) = √(৮৮ + ৫২ + ১১৬) পোৱা যায়। তিনিওটা যোগ কৰিলে ২৫৬ হয়, আৰু ২৫৬-ৰ বৰ্গমূল হ'ল ১৬। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005098",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: 79.98% of 300.12 ÷ 3.99 = ?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: 79.98% of 300.12 ÷ 3.99 = ?"
+    },
+    "options": {
+      "en": [
+        "80",
+        "240",
+        "60",
+        "120"
+      ],
+      "as": [
+        "80",
+        "240",
+        "60",
+        "120"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rounding to nearest integers gives (80 / 100) × 300 ÷ 4. First compute 80% of 300 = (80 × 300) / 100 = 240. Dividing 240 by 4 gives 240 / 4 = 60. Hence option (c) is correct.",
+      "as": "নিকটতম পূৰ্ণ সংখ্যালৈ নিলে (৮০ / ১০০) × ৩০০ ÷ ৪ পোৱা যায়। প্ৰথমে ৩০০-ৰ ৮০% = ২৪০ উলিয়াই তাৰ পাছত ২৪০-ক ৪-ৰে ভাগ কৰিলে ৬০ পোৱা যায়। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে সঠিক প্ৰায় মান 60 পোৱা যায়। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005099",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"?% of (449.86 - √36.07 ÷ 3.12) = 336\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"?% of (449.86 - √36.07 ÷ 3.12) = 336\"?"
+    },
+    "options": {
+      "en": [
+        "40",
+        "60",
+        "50",
+        "75"
+      ],
+      "as": [
+        "40",
+        "60",
+        "50",
+        "75"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Approximating gives (? / 100) × (450 - √36 ÷ 3) = 336. Since √36 ÷ 3 = 6 ÷ 3 = 2, the bracket becomes 450 - 2 = 448. Thus (? / 100) × 448 = 336, giving ? = (336 × 100) / 448 = 75. Hence option (d) is correct.",
+      "as": "প্ৰায় মান ল'লে (? / ১০০) × (৪৫০ - √৩৬ ÷ ৩) = ৩৩৬ হয়। যিহেতু √৩৬ ÷ ৩ = ৬ ÷ ৩ = ২, সেয়ে ৪৫০ - ২ = ৪৪৮। গতিকে (? / ১০০) × ৪৪৮ = ৩৩৬ => ? = (৩৩৬ × ১০০) / ৪৪৮ = ৭৫। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005100",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"316 ÷ 15.02 × √36.05 + ? = 11.99²\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"316 ÷ 15.02 × √36.05 + ? = 11.99²\"?"
+    },
+    "options": {
+      "en": [
+        "32",
+        "18",
+        "38",
+        "8"
+      ],
+      "as": [
+        "32",
+        "18",
+        "38",
+        "8"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rounding gives (316 ÷ 15) × 6 + ? ≈ 12² = 144. Since 6 / 15 = 2 / 5, (316 × 2) / 5 = 632 / 5 = 126.4. Thus 126.4 + ? ≈ 144, so ? ≈ 144 - 126.4 = 17.6 ≈ 18. Hence option (b) is correct.",
+      "as": "প্ৰায় মান ল'লে (৩১৬ ÷ ১৫) × ৬ + ? ≈ ১২² = ১৪৪ হয়। ইয়াত (৩১৬ × ৬) / ১৫ = ১২৬.৪। গতিকে ১২৬.৪ + ? ≈ ১৪৪ => ? ≈ ১৪৪ - ১২৬.৪ = ১৭.৬ ≈ ১৮। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005101",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"2430 ÷ 7.998 - 79.75 + ?² = 850\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"2430 ÷ 7.998 - 79.75 + ?² = 850\"?"
+    },
+    "options": {
+      "en": [
+        "30",
+        "25",
+        "9",
+        "20"
+      ],
+      "as": [
+        "30",
+        "25",
+        "9",
+        "20"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Rounding gives 2430 ÷ 8 - 80 + ?² ≈ 850. Since 2430 / 8 = 303.75 ≈ 304, we have 304 - 80 + ?² ≈ 850, or 224 + ?² ≈ 850. Thus ?² ≈ 626, whose nearest square root is 25 (25² = 625). Hence option (b) is correct.",
+      "as": "প্ৰায় মান ল'লে ২৪৩০ ÷ ৮ - ৮০ + ?² ≈ ৮৫০ হয়। ২৪৩০ / ৮ ≈ ৩০৪, গতিকে ৩০৪ - ৮০ + ?² ≈ ৮৫০ অৰ্থাৎ ২২৪ + ?² ≈ ৮৫০ => ?² ≈ ৬২৬। যিহেতু ২৫² = ৬২৫, সেয়ে ? ≈ ২৫। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005102",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: 4226 ÷ 5.01 × (2/9) + 232.15 = ?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: 4226 ÷ 5.01 × (2/9) + 232.15 = ?"
+    },
+    "options": {
+      "en": [
+        "420",
+        "320",
+        "360",
+        "460"
+      ],
+      "as": [
+        "420",
+        "320",
+        "360",
+        "460"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Approximating gives (4226 ÷ 5) × (2/9) + 232. First 4226 ÷ 5 ≈ 845. Multiplying 845 × 2 / 9 = 1690 / 9 ≈ 187.8. Adding 232 gives 187.8 + 232 = 419.8, which rounds to 420. Hence option (a) is correct.",
+      "as": "প্ৰায় মান ল'লে (৪২২৬ ÷ ৫) × (২/৯) + ২৩২ পোৱা যায়। ইয়াত ৪২২৬ ÷ ৫ ≈ ৮৪৫, আৰু ৮৪৫ × ২ / ৯ ≈ ১৮৭.৮। তাৰ লগত ২৩২ যোগ কৰিলে ১৮৭.৮ + ২৩২ = ৪১৯.৮ ≈ ৪২০। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005103",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What value will come in place of the question mark (?) in: \"[(15.5 × 28) ÷ 16 - 1230 ÷ 240] = ? × 5\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত কিমান মান আহিব: \"[(15.5 × 28) ÷ 16 - 1230 ÷ 240] = ? × 5\"?"
+    },
+    "options": {
+      "en": [
+        "4.4",
+        "4",
+        "5",
+        "4.2"
+      ],
+      "as": [
+        "4.4",
+        "4",
+        "5",
+        "4.2"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "First compute 15.5 × 28 = 434, then divide by 16: 434 / 16 = 27.125. Next compute 1230 / 240 = 5.125. Subtracting gives 27.125 - 5.125 = 22. Since 22 = ? × 5, we get ? = 22 / 5 = 4.4. Hence option (a) is correct.",
+      "as": "প্ৰথমে ১৫.৫ × ২৮ = ৪৩৪, আৰু ৪৩৪ ÷ ১৬ = ২৭.১২৫। তাৰ পাছত ১২৩০ ÷ ২৪০ = ৫.১২৫। বিয়োগ কৰিলে ২৭.১২৫ - ৫.১২৫ = ২২ পোৱা যায়। গতিকে ? × ৫ = ২২ => ? = ২২ / ৫ = ৪.৪। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005104",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What value will come in place of the question mark (?) in: (5² × 14 + 1450) / 5 = 1998 ÷ ?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত কিমান মান আহিব: (5² × 14 + 1450) / 5 = 1998 ÷ ?"
+    },
+    "options": {
+      "en": [
+        "5.55",
+        "55.5",
+        "50.5",
+        "5.05"
+      ],
+      "as": [
+        "5.55",
+        "55.5",
+        "50.5",
+        "5.05"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Evaluating the numerator: 5² × 14 + 1450 = 25 × 14 + 1450 = 350 + 1450 = 1800. Dividing by 5 gives 1800 / 5 = 360. Setting 360 = 1998 / ? gives ? = 1998 / 360 = 5.55. Hence option (a) is correct.",
+      "as": "লৱ গণনা কৰিলে ২৫ × ১৪ + ১৪৫০ = ৩৫০ + ১৪৫০ = ১৮০০ পোৱা যায়। ইয়াক ৫-ৰে ভাগ কৰিলে ১৮০০ / ৫ = ৩৬০ হয়। গতিকে ৩৬০ = ১৯৯৮ ÷ ? => ? = ১৯৯৮ / ৩৬০ = ৫.৫৫। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005105",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What value will come in place of the question mark (?) in: \"√625 × 12 - 864 ÷ 24 = ? + 71\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত কিমান মান আহিব: \"√625 × 12 - 864 ÷ 24 = ? + 71\"?"
+    },
+    "options": {
+      "en": [
+        "193",
+        "183",
+        "181",
+        "190"
+      ],
+      "as": [
+        "193",
+        "183",
+        "181",
+        "190"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Evaluating each term: √625 = 25, so 25 × 12 = 300; and 864 ÷ 24 = 36. Thus the left side equals 300 - 36 = 264. Setting 264 = ? + 71 yields ? = 264 - 71 = 193. Hence option (a) is correct.",
+      "as": "ইয়াত √৬২৫ = ২৫, গতিকে ২৫ × ১২ = ৩০০, আৰু ৮৬৪ ÷ ২৪ = ৩৬। সেয়েহে বাওঁফাল হ'ব ৩০০ - ৩৬ = ২৬৪। গতিকে ২৬৪ = ? + ৭১ => ? = ২৬৪ - ৭১ = ১৯৩। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005106",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What value will come in place of the question mark (?) in: \"104 - 21 × 448 ÷ 16 + 1013 = ?²\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত কিমান মান আহিব: \"104 - 21 × 448 ÷ 16 + 1013 = ?²\"?"
+    },
+    "options": {
+      "en": [
+        "17",
+        "21",
+        "33",
+        "23"
+      ],
+      "as": [
+        "17",
+        "21",
+        "33",
+        "23"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Following BODMAS, first divide 448 ÷ 16 = 28, then multiply 21 × 28 = 588. Substituting gives 104 - 588 + 1013 = 1117 - 588 = 529. Setting ?² = 529 and taking the square root gives ? = √529 = 23. Hence option (d) is correct.",
+      "as": "BODMAS নিয়ম অনুসৰি প্ৰথমে ৪৪৮ ÷ ১৬ = ২৮, তাৰ পাছত ২১ × ২৮ = ৫৮৮। এতিয়া ১০৪ - ৫৮৮ + ১০১৩ = ১১১৭ - ৫৮৮ = ৫২৯। গতিকে ?² = ৫২৯ => ? = √৫২৯ = ২৩। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005107",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What value will come in place of the question mark (?) in: \"1246 + (256)^(1/4) = (?² + 19 1/3) × 15\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত কিমান মান আহিব: \"1246 + (256)^(1/4) = (?² + 19 1/3) × 15\"?"
+    },
+    "options": {
+      "en": [
+        "16",
+        "24",
+        "32",
+        "8"
+      ],
+      "as": [
+        "16",
+        "24",
+        "32",
+        "8"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since 4⁴ = 256, (256)^(1/4) = 4, so the left side is 1246 + 4 = 1250. Also 19 1/3 = 58/3. Dividing 1250 by 15 gives 250/3 = ?² + 58/3. Subtracting gives ?² = (250 - 58)/3 = 192/3 = 64, so ? = 8. Hence option (d) is correct.",
+      "as": "যিহেতু ৪⁴ = ২৫৬, সেয়ে ২৫৬-ৰ চতুৰ্থ মূল = ৪, অৰ্থাৎ বাওঁফাল ১২৪৬ + ৪ = ১২৫০। আকৌ ১৯ ১/৩ = ৫৮/৩। ১২৫০-ক ১৫-ৰে ভাগ কৰিলে ২৫০/৩ = ?² + ৫৮/৩ => ?² = ১৯২/৩ = ৬৪ => ? = ৮। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005108",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"31.94 ÷ 1.98³ + 42.04 ÷ ? = 7\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"31.94 ÷ 1.98³ + 42.04 ÷ ? = 7\"?"
+    },
+    "options": {
+      "en": [
+        "21",
+        "7",
+        "14",
+        "18"
+      ],
+      "as": [
+        "21",
+        "7",
+        "14",
+        "18"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rounding to nearest integers gives 32 ÷ 2³ + 42 ÷ ? ≈ 7. Since 2³ = 8 and 32 ÷ 8 = 4, we get 4 + 42 ÷ ? ≈ 7, so 42 ÷ ? ≈ 3. Dividing 42 by 3 yields ? ≈ 42 / 3 = 14. Hence option (c) is correct.",
+      "as": "নিকটতম পূৰ্ণ সংখ্যালৈ নিলে ৩২ ÷ ২³ + ৪২ ÷ ? ≈ ৭ পোৱা যায়। যিহেতু ২³ = ৮ আৰু ৩২ ÷ ৮ = ৪, সেয়ে ৪ + ৪২ ÷ ? ≈ ৭ => ৪২ ÷ ? ≈ ৩ => ? ≈ ৪২ / ৩ = ১৪। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005109",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"7.02 × 4.99 - 3.09 × ? = 2.02³\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"7.02 × 4.99 - 3.09 × ? = 2.02³\"?"
+    },
+    "options": {
+      "en": [
+        "27",
+        "9",
+        "18",
+        "15"
+      ],
+      "as": [
+        "27",
+        "9",
+        "18",
+        "15"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Approximating each number gives 7 × 5 - 3 × ? ≈ 2³. Evaluating 7 × 5 = 35 and 2³ = 8 yields 35 - 3 × ? ≈ 8. Rearranging gives 3 × ? ≈ 35 - 8 = 27, so ? ≈ 27 / 3 = 9. Hence option (b) is correct.",
+      "as": "প্ৰায় মান ল'লে ৭ × ৫ - ৩ × ? ≈ ২³ পোৱা যায়। ইয়াত ৭ × ৫ = ৩৫ আৰু ২³ = ৮। গতিকে ৩৫ - ৩ × ? ≈ ৮ => ৩ × ? ≈ ৩৫ - ৮ = ২৭ => ? ≈ ২৭ / ৩ = ৯। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005110",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"(1.99 + 5.02)² - (1 + ?) = 10.93 × 3.05\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"(1.99 + 5.02)² - (1 + ?) = 10.93 × 3.05\"?"
+    },
+    "options": {
+      "en": [
+        "11",
+        "19",
+        "15",
+        "7"
+      ],
+      "as": [
+        "11",
+        "19",
+        "15",
+        "7"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rounding to nearest integers gives (2 + 5)² - (1 + ?) ≈ 11 × 3. Computing 7² = 49 and 11 × 3 = 33 gives 49 - 1 - ? ≈ 33, or 48 - ? ≈ 33. Thus ? ≈ 48 - 33 = 15. Hence option (c) is correct.",
+      "as": "নিকটতম পূৰ্ণ সংখ্যালৈ ল'লে (২ + ৫)² - (১ + ?) ≈ ১১ × ৩ পোৱা যায়। ইয়াত ৭² = ৪৯ আৰু ১১ × ৩ = ৩৩। গতিকে ৪৯ - ১ - ? ≈ ৩৩ অৰ্থাৎ ৪৮ - ? ≈ ৩৩ => ? ≈ ১৫। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005111",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: ((14.12 + 7.98) / (3.05 + 8.01)) × 2.98² = ?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: ((14.12 + 7.98) / (3.05 + 8.01)) × 2.98² = ?"
+    },
+    "options": {
+      "en": [
+        "12",
+        "30",
+        "24",
+        "18"
+      ],
+      "as": [
+        "12",
+        "30",
+        "24",
+        "18"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Approximating gives ((14 + 8) / (3 + 8)) × 3². Simplifying the fraction gives 22 / 11 = 2, and 3² = 9. Multiplying these together yields 2 × 9 = 18. Hence option (d) is correct.",
+      "as": "প্ৰায় মান ল'লে ((১৪ + ৮) / (৩ + ৮)) × ৩² পোৱা যায়। ভগ্নাংশটো সৰল কৰিলে ২২ / ১১ = ২ হয় আৰু ৩² = ৯। দুয়োটা পূৰণ কৰিলে ২ × ৯ = ১৮ পোৱা যায়। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005112",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"33.87 + 19.98 - ? - 8.97 = 6.11\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"33.87 + 19.98 - ? - 8.97 = 6.11\"?"
+    },
+    "options": {
+      "en": [
+        "39",
+        "46",
+        "26",
+        "32"
+      ],
+      "as": [
+        "39",
+        "46",
+        "26",
+        "32"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rounding each number to the nearest integer gives 34 + 20 - ? - 9 ≈ 6. Combining the known integers: 54 - 9 = 45, so 45 - ? ≈ 6. Subtracting 6 from 45 gives ? ≈ 45 - 6 = 39. Hence option (a) is correct.",
+      "as": "প্ৰতিটো সংখ্যাক নিকটতম পূৰ্ণ সংখ্যালৈ ল'লে ৩৪ + ২০ - ? - ৯ ≈ ৬ পোৱা যায়। জনা সংখ্যাবোৰ সৰল কৰিলে ৫৪ - ৯ = ৪৫ হয়, অৰ্থাৎ ৪৫ - ? ≈ ৬ => ? ≈ ৪৫ - ৬ = ৩৯। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005113",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"(44.97 / (2.99 + 2.03)) × 3^? = 1/81\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"(44.97 / (2.99 + 2.03)) × 3^? = 1/81\"?"
+    },
+    "options": {
+      "en": [
+        "-6",
+        "-5",
+        "-4",
+        "3"
+      ],
+      "as": [
+        "-6",
+        "-5",
+        "-4",
+        "3"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Approximating gives (45 / (3 + 2)) × 3^? ≈ 1/81. Since 45 / 5 = 9 = 3² and 1/81 = 3⁻⁴, we have 3² × 3^? = 3⁻⁴, which gives 3^(2+?) = 3⁻⁴. Equating exponents: 2 + ? = -4, so ? = -6. Hence option (a) is correct.",
+      "as": "প্ৰায় মান ল'লে (৪৫ / (৩ + ২)) × ৩^? ≈ ১/৮১ হয়। ইয়াত ৪৫ / ৫ = ৯ = ৩² আৰু ১/৮১ = ৩⁻⁴। গতিকে ৩² × ৩^? = ৩⁻⁴ => ২ + ? = -৪ => ? = -৬। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005114",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"61% of 744.79 - 54.02 = ?²\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"61% of 744.79 - 54.02 = ?²\"?"
+    },
+    "options": {
+      "en": [
+        "10",
+        "20",
+        "15",
+        "12"
+      ],
+      "as": [
+        "10",
+        "20",
+        "15",
+        "12"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Approximating gives (61 / 100) × 745 - 54 ≈ ?². Computing (61 × 745) / 100 = 45,445 / 100 ≈ 454. Subtracting 54 gives 454 - 54 = 400 ≈ ?². Taking the square root gives ? ≈ √400 = 20. Hence option (b) is correct.",
+      "as": "প্ৰায় মান ল'লে (৬১ / ১০০) × ৭৪৫ - ৫৪ ≈ ?² হয়। ইয়াত (৬১ × ৭৪৫) / ১০০ ≈ ৪৫৪। ৪৫৪-ৰ পৰা ৫৪ বিয়োগ কৰিলে ৪০০ পোৱা যায়। গতিকে ?² ≈ ৪০০ => ? ≈ √৪০০ = ২০। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005115",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"8.01² + 5.95 × ? = 82.13\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"8.01² + 5.95 × ? = 82.13\"?"
+    },
+    "options": {
+      "en": [
+        "3",
+        "1",
+        "6",
+        "4"
+      ],
+      "as": [
+        "3",
+        "1",
+        "6",
+        "4"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Rounding each number to the nearest integer gives 8² + 6 × ? ≈ 82. Evaluating 8² = 64 gives 64 + 6 × ? ≈ 82, so 6 × ? ≈ 82 - 64 = 18. Dividing by 6 yields ? ≈ 18 / 6 = 3. Hence option (a) is correct.",
+      "as": "প্ৰতিটো সংখ্যাক নিকটতম পূৰ্ণ সংখ্যালৈ নিলে ৮² + ৬ × ? ≈ ৮২ পোৱা যায়। যিহেতু ৮² = ৬৪, সেয়ে ৬৪ + ৬ × ? ≈ ৮২ => ৬ × ? ≈ ১৮ => ? ≈ ১৮ / ৬ = ৩। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005116",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: (4320.02 - 419.96) ÷ 12.99 = ?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: (4320.02 - 419.96) ÷ 12.99 = ?"
+    },
+    "options": {
+      "en": [
+        "350",
+        "250",
+        "300",
+        "100"
+      ],
+      "as": [
+        "350",
+        "250",
+        "300",
+        "100"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rounding to nearest integers gives (4320 - 420) ÷ 13. Subtracting inside the bracket gives 4320 - 420 = 3900. Dividing 3900 by 13 yields 3900 / 13 = 300. Hence option (c) is correct.",
+      "as": "নিকটতম পূৰ্ণ সংখ্যালৈ ল'লে (৪৩২০ - ৪২০) ÷ ১৩ পোৱা যায়। বন্ধনীৰ ভিতৰৰ বিয়োগ কৰিলে ৪৩২০ - ৪২০ = ৩৯০০ হয়। ৩৯০০-ক ১৩-ৰে ভাগ কৰিলে ৩০০ পোৱা যায়। সেয়েহে বিকল্প (c) শুদ্ধ। প্ৰতিটো গণনাৰ স্তৰ পুনৰ পৰীক্ষা কৰিলে সঠিক প্ৰায় মান 300 পোৱা যায়। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005117",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: \"80.11 × ? + 124.95 = 2125\"?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: \"80.11 × ? + 124.95 = 2125\"?"
+    },
+    "options": {
+      "en": [
+        "225",
+        "25",
+        "100",
+        "16"
+      ],
+      "as": [
+        "225",
+        "25",
+        "100",
+        "16"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Approximating gives 80 × ? + 125 ≈ 2125. Subtracting 125 from both sides gives 80 × ? ≈ 2125 - 125 = 2000. Dividing 2000 by 80 yields ? ≈ 2000 / 80 = 25. Hence option (b) is correct.",
+      "as": "প্ৰায় মান ল'লে ৮০ × ? + ১২৫ ≈ ২১২৫ পোৱা যায়। ১২৫ বিয়োগ কৰিলে ৮০ × ? ≈ ২১২৫ - ১২৫ = ২০০০ হয়। ২০০০-ক ৮০-ৰে ভাগ কৰিলে ? ≈ ২০০০ / ৮০ = ২৫ পোৱা যায়। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005118",
+    "subject": "Mathematics",
+    "topic": "Arithmetic",
+    "subtopic": "Approximation",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "What approximate value will come in place of the question mark (?) in: 780 + 11 × √144.01 + 59.75 = ?",
+      "as": "প্ৰশ্নবোধক চিন (?)-ৰ স্থানত প্ৰায় কিমান মান আহিব: 780 + 11 × √144.01 + 59.75 = ?"
+    },
+    "options": {
+      "en": [
+        "910",
+        "500",
+        "972",
+        "650"
+      ],
+      "as": [
+        "910",
+        "500",
+        "972",
+        "650"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Rounding to nearest integers gives 780 + 11 × √144 + 60. Since √144 = 12, multiplying gives 11 × 12 = 132. Adding all three terms: 780 + 132 + 60 = 972. Hence option (c) is correct.",
+      "as": "নিকটতম পূৰ্ণ সংখ্যালৈ ল'লে ৭৮০ + ১১ × √১৪৪ + ৬০ পোৱা যায়। যিহেতু √১৪৪ = ১২, সেয়ে ১১ × ১২ = ১৩২। এতিয়া তিনিওটা সংখ্যা যোগ কৰিলে ৭৮০ + ১৩২ + ৬০ = ৯৭২। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Approximation (approx_value_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

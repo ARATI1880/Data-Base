@@ -240205,6 +240205,2172 @@
     "verified": true
   },
   {
+    "id": "MATH-005119",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. The sum invested by Gaurav became ₹12,240 in two years. II. The sum invested by Gaurav became ₹14,688 in three years. Question: Gaurav invested a certain sum in Scheme A offering compound interest compounded annually. What is the rate of interest (% per annum) offered by Scheme A?",
+      "as": "বিবৃতি: I. গৌৰৱে বিনিয়োগ কৰা ধনৰাশি দুবছৰত ₹১২,২৪০ হ'ল। II. গৌৰৱে বিনিয়োগ কৰা ধনৰাশি তিনিবছৰত ₹১৪,৬৮৮ হ'ল। প্ৰশ্ন: গৌৰৱে বাৰ্ষিক চক্রবৃদ্ধি সূত প্ৰদান কৰা আঁচনি A-ত এটা নিৰ্দিষ্ট ধনৰাশি বিনিয়োগ কৰিলে। আঁচনি A-ই প্ৰদান কৰা সূতৰ হাৰ (প্ৰতি বছৰে শতাংশ) কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From Statement I alone, 12240 = P(1 + R/100)² has two unknowns P and R. From Statement II alone, 14688 = P(1 + R/100)³ also has two unknowns. Combining both by dividing II by I gives 1 + R/100 = 14688 / 12240 = 6/5, so R = 20% per annum. Thus, both statements together are necessary. Hence option (d) is correct.",
+      "as": "কেৱল বিবৃতি I-ৰ পৰা ১২২৪০ = P(1 + R/100)² সমীকৰণত P আৰু R দুটা অজ্ঞাত ৰাশি আছে। কেৱল II-ৰ পৰাও একে অৱস্থা। দুয়োটা লগ লগাই II-ক I-ৰে ভাগ কৰিলে 1 + R/100 = ১৪৬৮৮ / ১২২৪০ = ৬/৫ হয়, অৰ্থাৎ R = ২০%। গতিকে দুয়োটা বিবৃতি একেলগে আৱশ্যক। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005120",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. 9 men and 7 women together can complete the work in 1 1/3 days. II. 2 men and 4 women together can complete the work in 7 7/8 days. Question: In how many days can 18 men and 14 women together complete a work?",
+      "as": "বিবৃতি: I. ৯ জন পুৰুষ আৰু ৭ গৰাকী মহিলাই মিলি কামটো ১ ১/৩ দিনত সম্পূৰ্ণ কৰিব পাৰে। II. ২ জন পুৰুষ আৰু ৪ গৰাকী মহিলাই মিলি কামটো ৭ ৭/৮ দিনত সম্পূৰ্ণ কৰিব পাৰে। প্ৰশ্ন: ১৮ জন পুৰুষ আৰু ১৪ গৰাকী মহিলাই মিলি এটা কাম কিমান দিনত সম্পূৰ্ণ কৰিব পাৰিব?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From Statement I, 9 men and 7 women complete the work in 4/3 days. Since 18 men and 14 women is exactly double that workforce, they will take half the time: (4/3) / 2 = 2/3 day. Statement II gives no ratio between men's and women's efficiencies. Thus, Statement I alone is sufficient. Hence option (a) is correct.",
+      "as": "বিবৃতি I অনুসৰি, ৯ জন পুৰুষ আৰু ৭ গৰাকী মহিলাই কামটো ৪/৩ দিনত সম্পূৰ্ণ কৰে। যিহেতু ১৮ জন পুৰুষ আৰু ১৪ গৰাকী মহিলা ঠিক দুগুণ শ্ৰমশক্তি, সেয়ে তেওঁলোকে আধা সময় অৰ্থাৎ ২/৩ দিন ল'ব। বিবৃতি II-ৰ পৰা পুৰুষ আৰু মহিলাৰ দক্ষতাৰ অনুপাত পোৱা নাযায়। গতিকে কেৱল বিবৃতি I যথেষ্ট। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005121",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. 36% of total registered voters did not vote, and 25% of total votes cast were invalid. II. Votes received by A were 22% of total registered voters. Question: Only three candidates (A, B, and C) contested an election. Who is the winner?",
+      "as": "বিবৃতি: I. মুঠ পঞ্জীকৃত ভোটাৰৰ ৩৬%-এ ভোট নিদিলে, আৰু দিয়া ভোটৰ ২৫% অবৈধ আছিল। II. A-ই পোৱা ভোট মুঠ পঞ্জীকৃত ভোটাৰৰ ২২% আছিল। প্ৰশ্ন: কেৱল তিনিজন প্ৰাৰ্থী (A, B, আৰু C)-য়ে এটা নিৰ্বাচনত প্ৰতিদ্বন্দ্বিতা কৰিছিল। বিজয়ী কোন?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Neither Statement I nor Statement II together is sufficient"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "বিবৃতি I আৰু II দুয়োটা মিলিও যথেষ্ট নহয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Assume 100 registered voters. From Statement I, 64 voters cast votes, and 75% of 64 = 48 are valid votes. From Statement II, A received 22 votes, leaving 48 - 22 = 26 valid votes split between B and C. Since B or C could get more than 22 (e.g., 25 and 1) or less than 22 (e.g., 13 and 13), the winner cannot be determined. Hence option (d) is correct.",
+      "as": "ধৰা হ'ল ১০০ জন পঞ্জীকৃত ভোটাৰ। বিবৃতি I-ৰ পৰা ৬৪ জনে ভোট দিলে আৰু ইয়াৰ ৭৫% = ৪৮ টা বৈধ ভোট। বিবৃতি II-ৰ পৰা A-ই ২২ টা ভোট পালে, বাকী ২৬ টা ভোট B আৰু C-ৰ মাজত ভাগ হ'ব। B বা C-য়ে ২২-তকৈ বেছি বা কম পাব পাৰে বাবে বিজয়ী নিৰ্ণয় কৰিব নোৱাৰি। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005122",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. M < N < O < P, and the median of M, N, O, and P is 75. II. M and N are equidistant from 49, and P and O are equidistant from 118. Question: Four positive integers are M, N, O, and P. What is the value of O?",
+      "as": "বিবৃতি: I. M < N < O < P, আৰু M, N, O, P-ৰ মধ্যমা ৭৫। II. M আৰু N ৪৯-ৰ পৰা সমদূৰৱৰ্তী, আৰু P আৰু O ১১৮-ৰ পৰা সমদূৰৱৰ্তী। প্ৰশ্ন: চাৰিটা ধনাত্মক পূৰ্ণ সংখ্যা হ'ল M, N, O, আৰু P। O-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Neither Statement I nor Statement II together is sufficient"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "বিবৃতি I আৰু II দুয়োটা মিলিও যথেষ্ট নহয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From Statement I, (N + O)/2 = 75, so N + O = 150. From Statement II, M + N = 2 × 49 = 98 and O + P = 2 × 118 = 236. Adding gives M + N + O + P = 334, so M + P = 334 - 150 = 184. Multiple sets of integers satisfy these equations (for instance, N and O cannot be uniquely separated), so O cannot be uniquely found. Hence option (d) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা N + O = ২ × ৭৫ = ১৫০। বিবৃতি II-ৰ পৰা M + N = ৯৮ আৰু O + P = ২৩৬। দুয়োটা যোগ কৰিলে M + P = ১৮৪ পোৱা যায়। কিন্তু এই সমীকৰণসমূহে N আৰু O-ৰ একক মান নিৰ্ণয় নকৰে, গতিকে O-ৰ মান পাব নোৱাৰি। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005123",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. If 32 litres of mixture is drawn out and 2 litres of water is added to the remainder, water becomes 40% of the resulting mixture. II. If 4 litres of milk and 6 litres of water are added to the mixture, the ratio of milk to water becomes 3 : 2. Question: A vessel contains x litres of a mixture of milk and water in the ratio 5 : 3. What is the numerical value of x?",
+      "as": "বিবৃতি: I. যদি ৩২ লিটাৰ মিশ্ৰণ উলিয়াই লৈ বাকী মিশ্ৰণত ২ লিটাৰ পানী যোগ কৰা হয়, তেন্তে পানী ৪০% হয়। II. যদি মিশ্ৰণত ৪ লিটাৰ গাখীৰ আৰু ৬ লিটাৰ পানী যোগ কৰা হয়, তেন্তে অনুপাত ৩ : ২ হয়। প্ৰশ্ন: এটা পাত্ৰত গাখীৰ আৰু পানীৰ x লিটাৰ মিশ্ৰণ ৫ : ৩ অনুপাতত আছে। x-ৰ সাংখ্যিক মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From Statement I, in (x - 32) L, water is 3(x - 32)/8; adding 2 L water gives [3(x - 32)/8 + 2] / (x - 30) = 2/5, solving to x = 80. From Statement II, (5x/8 + 4) / (3x/8 + 6) = 3/2, which also solves to x = 80. Thus, either statement alone is sufficient. Hence option (c) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা সমীকৰণ [3(x - 32)/8 + 2] / (x - 30) = 2/5 সমাধান কৰিলে x = ৮০ পোৱা যায়। বিবৃতি II-ৰ পৰা (5x/8 + 4) / (3x/8 + 6) = 3/2 সমাধান কৰিলেও x = ৮০ পোৱা যায়। গতিকে যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005124",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. The sum invested by Susen became ₹7,488 in 2 years. II. The sum invested by Susen became ₹8,985.60 in 3 years. Question: Susen invested a certain sum in Scheme A offering compound interest compounded annually. What is the rate of interest offered by Scheme A?",
+      "as": "বিবৃতি: I. চুচেনে বিনিয়োগ কৰা ধন ২ বছৰত ₹৭,৪৮৮ হ'ল। II. চুচেনে বিনিয়োগ কৰা ধন ৩ বছৰত ₹৮,৯৮৫.৬০ হ'ল। প্ৰশ্ন: চুচেনে বাৰ্ষিক চক্ৰবৃদ্ধি সূত প্ৰদান কৰা আঁচনি A-ত এটা নিৰ্দিষ্ট ধনৰাশি বিনিয়োগ কৰিলে। আঁচনি A-ই দিয়া সূতৰ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Statement I gives 7488 = P(1 + R/100)² and Statement II gives 8985.60 = P(1 + R/100)³. Neither statement alone can determine R since P is unknown. Dividing II by I eliminates P: 1 + R/100 = 8985.60 / 7488 = 1.20, giving R = 20% per annum. Thus, both statements together are necessary. Hence option (d) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা ৭৪৮৮ = P(1 + R/100)² আৰু II-ৰ পৰা ৮৯৮৫.৬০ = P(1 + R/100)³ পোৱা যায়। দুয়োটা অকলশৰীয়াভাৱে যথেষ্ট নহয়। II-ক I-ৰে ভাগ কৰিলে 1 + R/100 = ৮৯৮৫.৬০ / ৭৪৮৮ = ১.২০ হয়, অৰ্থাৎ R = ২০%। গতিকে দুয়োটা বিবৃতি একেলগে আৱশ্যক। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005125",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. The profit percentage earned by selling the table for ₹816 is three times the profit percentage earned by selling it for ₹672. II. If the cost price of the table were 20% less and it were sold for ₹720, there would be a 50% profit. Question: What is the cost price of a table?",
+      "as": "বিবৃতি: I. মেজখন ₹৮১৬-ত বিক্ৰী কৰি পোৱা লাভৰ শতাংশ ₹৬৭২-ত বিক্ৰী কৰি পোৱা লাভৰ শতাংশৰ তিনিগুণ। II. যদি মেজখনৰ ক্ৰয় মূল্য ২০% কম হ'লহেঁতেন আৰু ₹৭২০-ত বিক্ৰী কৰা হ'লহেঁতেন, তেন্তে ৫০% লাভ হ'লহেঁতেন। প্ৰশ্ন: মেজ এখনৰ ক্ৰয় মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From Statement I, (816 - x)/x × 100 = 3 × (672 - x)/x × 100, giving 816 - x = 2016 - 3x, so 2x = 1200 and x = ₹600. From Statement II, new CP = 4x/5; selling at ₹720 for 50% profit gives (4x/5) × 1.5 = 720, so 1.2x = 720 and x = ₹600. Either statement alone is sufficient. Hence option (c) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা (816 - x) = 3(672 - x) => 2x = 1200 => x = ₹৬০০। বিবৃতি II-ৰ পৰা (4x/5) × ১.৫ = ৭২০ => x = ₹৬০০। দুয়োটা বিবৃতিৰ যিকোনো এটাৰে অকলে উত্তৰ উলিয়াব পাৰি। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005126",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. The sum of length and breadth of the rectangular plot is 38 m. II. The difference between length and breadth of the rectangular plot is 2 m. Question: There is a 3-metre wide path all around a rectangular plot on the outside. What will be the total cost of paving stones on that path at ₹5.40 per sq. metre?",
+      "as": "বিবৃতি: I. আয়তাকাৰ প্লটটোৰ দৈৰ্ঘ্য আৰু প্ৰস্থৰ যোগফল ৩৮ মিটাৰ। II. আয়তাকাৰ প্লটটোৰ দৈৰ্ঘ্য আৰু প্ৰস্থৰ পাৰ্থক্য ২ মিটাৰ। প্ৰশ্ন: এটা আয়তাকাৰ প্লটৰ চাৰিওফালে বাহিৰত ৩ মিটাৰ বহল এটা পথ আছে। প্ৰতি বৰ্গ মিটাৰত ₹৫.৪০ দৰত সেই পথটোত শিল বহাওঁতে মুঠ খৰচ কিমান হ'ব?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From Statements I and II together, l + b = 38 and l - b = 2, solving to l = 20 m and b = 18 m. With a 3 m path outside, outer dimensions are 26 m × 24 m. Path area = (26 × 24) - (20 × 18) = 624 - 360 = 264 sq. m, and total cost = 264 × 5.40 = ₹1,425.60. Both statements together are necessary. Hence option (d) is correct.",
+      "as": "বিবৃতি I আৰু II একেলগে লৈ l + b = ৩৮ আৰু l - b = ২ সমাধান কৰিলে l = ২০ মিটাৰ আৰু b = ১৮ মিটাৰ পোৱা যায়। ৩ মিটাৰ বহল পথসহ বাহিৰৰ জোখ ২৬ × ২৪ বৰ্গ মিটাৰ। পথৰ কালি = ৬২৪ - ৩৬০ = ২৬৪ বৰ্গ মিটাৰ, আৰু মুঠ খৰচ = ২৬৪ × ৫.৪০ = ₹১,৪২৫.৬০। গতিকে দুয়োটা বিবৃতি একেলগে আৱশ্যক। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005127",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. Average weight of all students is 60.4 kg; average weight of boys is 64.2 kg and of girls is 54.7 kg. II. The difference between the number of boys and girls is 10. Question: What is the total number of students (boys and girls) in a class?",
+      "as": "বিবৃতি: I. সকলো ছাত্ৰ-ছাত্ৰীৰ গড় ওজন ৬০.৪ কিঃগ্ৰাঃ; ল'ৰাৰ গড় ওজন ৬৪.২ কিঃগ্ৰাঃ আৰু ছোৱালীৰ গড় ওজন ৫৪.৭ কিঃগ্ৰাঃ। II. শ্ৰেণীত ল'ৰা আৰু ছোৱালীৰ সংখ্যাৰ পাৰ্থক্য ১০। প্ৰশ্ন: এটা শ্ৰেণীত মুঠ ছাত্ৰ-ছাত্ৰীৰ (ল'ৰা আৰু ছোৱালী) সংখ্যা কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From Statement I alone, by alligation, the ratio of boys to girls is (60.4 - 54.7) : (64.2 - 60.4) = 5.7 : 3.8 = 3 : 2, which does not give the total count. Combining with Statement II (difference = 10, so 3k - 2k = 10 => k = 10) gives total students = 5 × 10 = 50. Both statements together are necessary. Hence option (d) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা ল'ৰা আৰু ছোৱালীৰ অনুপাত পোৱা যায়: (৬০.৪ - ৫৪.৭) : (৬৪.২ - ৬০.৪) = ৩ : ২, কিন্তু মুঠ সংখ্যা পোৱা নাযায়। বিবৃতি II-ৰ সৈতে মিলাই ৩k - ২k = ১০ => k = ১০, গতিকে মুঠ ছাত্ৰ-ছাত্ৰী = ৫ × ১০ = ৫০। সেয়েহে দুয়োটা বিবৃতি একেলগে আৱশ্যক। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005128",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. The ratio of radii of the large and small rollers is 7 : 3, and both have equal length. II. The small roller makes 63 revolutions to level the ground (x). Question: There are two cylindrical rollers—large and small. How many revolutions will the large roller have to make to level a ground (x)?",
+      "as": "বিবৃতি: I. ডাঙৰ আৰু সৰু ৰ'লাৰৰ ব্যাসাৰ্ধৰ অনুপাত ৭ : ৩ আৰু দুয়োৰে দৈৰ্ঘ্য সমান। II. সৰু ৰ'লাৰটোৱে পথাৰখন সমান কৰিবলৈ ৬৩ বাৰ ঘূৰে। প্ৰশ্ন: দুটা বেলনাকাৰ ৰ'লাৰ আছে—এটা ডাঙৰ আৰু এটা সৰু। এখন পথাৰ (x) সমান কৰিবলৈ ডাঙৰ ৰ'লাৰটোৱে কিমানবাৰ ঘূৰিব লাগিব?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let radii be 7r and 3r and equal length be h. Area levelled in one revolution is 2πrh. From Statement II, area of ground (x) = 63 × 2π(3r)h. Combining with Statement I, revolutions by large roller = [63 × 2π(3r)h] / [2π(7r)h] = (63 × 3) / 7 = 27. Both statements together are necessary. Hence option (d) is correct.",
+      "as": "ধৰা হ'ল ব্যাসাৰ্ধ ৭r আৰু ৩r, আৰু দৈৰ্ঘ্য h। বিবৃতি II অনুসৰি পথাৰৰ কালি = ৬৩ × ২π(৩r)h। বিবৃতি I-ৰ সৈতে মিলাই ডাঙৰ ৰ'লাৰৰ ঘূৰ্ণন সংখ্যা = [৬৩ × ২π(৩r)h] / [২π(৭r)h] = (৬৩ × ৩) / ৭ = ২৭। গতিকে দুয়োটা বিবৃতি একেলগে আৱশ্যক। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005129",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. A and B together can complete the work in 6 days, B and C together in 12 days, and C and A together in 10 days. II. The time taken by A alone is 24 days less than the time taken by C alone. Question: In how many days will A, B, and C together complete a work?",
+      "as": "বিবৃতি: I. A আৰু B-য়ে মিলি কামটো ৬ দিনত, B আৰু C-য়ে ১২ দিনত আৰু C আৰু A-ই ১০ দিনত কৰিব পাৰে। II. অকলে A-ই লোৱা সময় অকলে C-য়ে লোৱা সময়তকৈ ২৪ দিন কম। প্ৰশ্ন: A, B, আৰু C-য়ে মিলি এটা কাম কিমান দিনত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From Statement I, (A + B)'s 1-day work = 1/6, (B + C) = 1/12, (C + A) = 1/10. Adding all three gives 2(A + B + C) = 1/6 + 1/12 + 1/10 = 21/60 = 7/20, so (A + B + C)'s 1-day work = 7/40, giving 40/7 days. Statement II alone cannot solve for all three. Thus, Statement I alone is sufficient. Hence option (a) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা 2(A + B + C)-ৰ ১ দিনৰ কাম = ১/৬ + ১/১২ + ১/১০ = ৭/২০, অৰ্থাৎ (A + B + C)-ৰ ১ দিনৰ কাম = ৭/৪০, গতিকে মুঠ সময় ৪০/৭ দিন। কেৱল বিবৃতি II-ৰ পৰা উত্তৰ পোৱা নাযায়। গতিকে কেৱল বিবৃতি I যথেষ্ট। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005130",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a circle with diameter AC, points B and D lie on opposite sides of AC such that AD || BC, ∠ACD = 90°, and ∠ACB <= 45°. Compare: Quantity I: ∠ADC. Quantity II: 45°. Which relation holds between Quantity I and Quantity II?",
+      "as": "এটা বৃত্তত AC ব্যাস আৰু B, D বিপৰীত দিশত আছে য'ত AD || BC, ∠ACD = ৯০° আৰু ∠ACB <= ৪৫°। তুলনা কৰা: ৰাশি I: ∠ADC। ৰাশি II: ৪৫°। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since AC is the diameter, ∠ABC = 90° (angle in a semicircle). Because AD || BC, alternate interior angles give ∠DAC = ∠ACB <= 45°. In triangle ADC, ∠ACD = 90°, so ∠ADC = 90° - ∠DAC >= 45° (Wait: if ∠ACB = 45°, ∠ADC = 45°; if ∠ACB < 45°, ∠ADC > 45°). Thus, Quantity I can be equal to or greater than 45°, so a unique relation cannot be fixed. Hence option (d) is correct.",
+      "as": "যিহেতু AC ব্যাস, সেয়ে ∠ABC = ৯০°। AD || BC হোৱাত ∠DAC = ∠ACB <= ৪৫°। △ADC-ত ∠ACD = ৯০° হোৱাৰ বাবে ∠ADC = ৯০° - ∠DAC >= ৪৫°। ইয়াত ∠ADC-ৰ মান ৪৫°-ৰ সমান বা বেছি হ'ব পাৰে, গতিকে একক সম্পৰ্ক নিৰ্ণয় কৰিব নোৱাৰি। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005131",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Compare the profit percentages: Quantity I: Profit % for a shopkeeper who uses a faulty scale measuring 10% more while buying from a wholesaler, and measures 10% less while selling, also giving a 10% discount to the customer. Quantity II: Profit % for a trader who calculates profit on selling price, marks goods 25% above CP, and sells at a 10% discount. Which relation holds between Quantity I and Quantity II?",
+      "as": "তুলনা কৰা: ৰাশি I: এজন দোকানীয়ে কিনোঁতে ১০% বেছি জোখে, বেচোঁতে ১০% কম জোখে আৰু গ্ৰাহকক ১০% ৰেহাই দিয়ে; তেওঁৰ লাভৰ শতাংশ। ৰাশি II: এজন ব্যক্তিয়ে বিক্ৰী মূল্যৰ ওপৰত লাভ গণনা কৰে, ক্ৰয় মূল্যতকৈ ২৫% বেছি অংকিত কৰি ১০% ৰেহাইত বিক্ৰী কৰে; তেওঁৰ লাভৰ শতাংশ। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For Quantity I: let 100 cm cost ₹100. He gets 110 cm for ₹100. While selling, he gives 90 cm as 100 cm at 10% discount, so SP of 110 cm = (100/90) × 110 × 0.90 = ₹110, giving 10% profit. For Quantity II: CP = 100, MP = 125, SP = 112.5, profit on SP = (12.5 / 112.5) × 100 = 11 1/9%. Thus Quantity I < Quantity II. Hence option (b) is correct.",
+      "as": "ৰাশি I: ₹১০০-ত ১১০ ছেঃমিঃ কিনে আৰু বেচোঁতে ৯০ ছেঃমিঃক ১০% ৰেহাইত দি ১১০ ছেঃমিঃৰ বিক্ৰী মূল্য = (১০০/৯০) × ১১০ × ০.৯ = ₹১১০, লাভ = ১০%। ৰাশি II: CP=১০০, SP=১১২.৫, বিক্ৰী মূল্যত লাভ = (১২.৫/১১২.৫)×১০০ = ১১ ১/৯%। গতিকে ৰাশি I < ৰাশি II। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005132",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Soham and Mohan both receive fixed pocket money, spend 40% of their respective pocket money, and deposit 2/3 and 4/5 of their remaining money respectively in their bank accounts. The difference between their bank deposits is ₹2,400. Compare: Quantity I: Soham's pocket money if Mohan's pocket money is 25% more than Soham's. Quantity II: ₹12,000. Which relation holds between Quantity I and Quantity II?",
+      "as": "চোহম আৰু মোহনে নিজৰ জেব খৰচৰ ৪০% খৰচ কৰে আৰু বাকী ধনৰ ক্ৰমে ২/৩ আৰু ৪/৫ অংশ বেংকত জমা কৰে। তেওঁলোকৰ জমা ধনৰ পাৰ্থক্য ₹২,৪০০। তুলনা কৰা: ৰাশি I: মোহনৰ জেব খৰচ চোহমতকৈ ২৫% বেছি হ'লে চোহমৰ জেব খৰচ। ৰাশি II: ₹১২,০০০। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let Soham's pocket money be x and Mohan's be y. Soham's deposit = 0.6x × (2/3) = 2x/5. Mohan's deposit = 0.6y × (4/5) = 12y/25. Given y = 1.25x = 5x/4, Mohan's deposit = (12/25)(5x/4) = 3x/5. Difference = 3x/5 - 2x/5 = x/5 = 2400, so x = ₹12,000. Thus Quantity I = Quantity II. Hence option (d) is correct.",
+      "as": "চোহমৰ জেব খৰচ x হ'লে বেংক জমা = ০.৬x × (২/৩) = ২x/৫। মোহনৰ জেব খৰচ y = ৫x/৪ হ'লে জমা = ০.৬(৫x/৪)(৪/৫) = ৩x/৫। পাৰ্থক্য ৩x/৫ - ২x/৫ = x/৫ = ২৪০০ => x = ₹১২,০০০। গতিকে ৰাশি I = ৰাশি II। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005133",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two trains A and B travelling in the same direction at 72 km/h and 90 km/h respectively cross each other in 4 minutes 21 seconds. Train A crosses a 360 m long platform in 54 seconds at the same speed. Compare: Quantity I: Length of Train B. Quantity II: Length of Train A. Which relation holds between Quantity I and Quantity II?",
+      "as": "একেই দিশত ক্ৰমে ৭২ কিঃমিঃ/ঘণ্টা আৰু ৯০ কিঃমিঃ/ঘণ্টা বেগত যোৱা দুখন ৰেলগাড়ী A আৰু B-য়ে ইখনে সিখনক ৪ মিনিট ২১ ছেকেণ্ডত পাৰ হয়। ৰেলগাড়ী A-ই ৩৬০ মিটাৰ দীঘল প্লেটফৰ্ম ৫৪ ছেকেণ্ডত পাৰ হয়। তুলনা কৰা: ৰাশি I: ৰেলগাড়ী B-ৰ দৈৰ্ঘ্য। ৰাশি II: ৰেলগাড়ী A-ৰ দৈৰ্ঘ্য। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Speed of A = 72 × 5/18 = 20 m/s; Speed of B = 90 × 5/18 = 25 m/s. Train A crosses 360 m platform in 54 s: (L_A + 360) / 54 = 20 => L_A = 1080 - 360 = 720 m. Relative speed = 25 - 20 = 5 m/s in 261 s: (720 + L_B) / 261 = 5 => L_B = 1305 - 720 = 585 m. Thus Quantity I (585 m) < Quantity II (720 m). Hence option (b) is correct.",
+      "as": "A-ৰ বেগ = ২০ মিঃ/ছেঃ, B-ৰ বেগ = ২৫ মিঃ/ছেঃ। (L_A + ৩৬০)/৫৪ = ২০ => L_A = ৭২০ মিটাৰ। আপেক্ষিক বেগ ৫ মিঃ/ছেঃ-ত ২৬১ ছেকেণ্ডত (৭২০ + L_B) = ১৩০৫ => L_B = ৫৮৫ মিটাৰ। গতিকে ৰাশি I < ৰাশি II। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005134",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The height and radius of a right circular cone (A) are in the ratio 3 : 1, and its volume is 1078 cubic metres. Compare: Quantity I: Slant height of cone (A). Quantity II: Slant height of cone (B) whose radius is 14 m and height is 16 m. Which relation holds between Quantity I and Quantity II?",
+      "as": "এটা লম্ব বৃত্তীয় শংকু (A)-ৰ উচ্চতা আৰু ব্যাসাৰ্ধৰ অনুপাত ৩ : ১, আৰু ইয়াৰ আয়তন ১০৭৮ ঘন মিটাৰ। তুলনা কৰা: ৰাশি I: শংকু (A)-ৰ হেলনীয়া উচ্চতা। ৰাশি II: ১৪ মিটাৰ ব্যাসাৰ্ধ আৰু ১৬ মিটাৰ উচ্চতাৰ শংকু (B)-ৰ হেলনীয়া উচ্চতা। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let radius r = x and height h = 3x. Volume = (1/3) × (22/7) × x² × 3x = 1078 => x³ = (1078 × 7) / 22 = 343 => x = 7 m, so r = 7 m and h = 21 m. Slant height of A = √(7² + 21²) = √490 ≈ 22.14 m. Slant height of B = √(14² + 16²) = √452 ≈ 21.26 m. Thus Quantity I > Quantity II. Hence option (a) is correct.",
+      "as": "ধৰা হ'ল r = x, h = ৩x। আয়তন (১/৩)πx²(৩x) = ১০৭৮ => x³ = ৩৪৩ => x = ৭ মিঃ, গতিকে r = ৭, h = ২১। A-ৰ হেলনীয়া উচ্চতা = √(৭² + ২১²) = √৪৯০। B-ৰ হেলনীয়া উচ্চতা = √(১৪² + ১৬²) = √৪৫২। গতিকে ৰাশি I > ৰাশি II। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005135",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Compare: Quantity I: Roots of x given by x² - 8x + 12 = 0. Quantity II: Roots of y given by y² = √256. Which relation holds between Quantity I and Quantity II?",
+      "as": "তুলনা কৰা: ৰাশি I: x² - 8x + 12 = 0 সমীকৰণত x-ৰ মূল। ৰাশি II: y² = √256 সমীকৰণত y-ৰ মূল। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Solving x² - 8x + 12 = 0 gives (x - 2)(x - 6) = 0, so x = 2 or 6. Solving y² = √256 = 16 gives y = +4 or -4. Since x = 2 < y = 4, while x = 6 > y = 4, no definite order relationship holds between x and y. Hence option (d) is correct.",
+      "as": "সমীকৰণ x² - 8x + 12 = 0 সমাধান কৰিলে (x - 2)(x - 6) = 0 => x = ২ বা ৬ পোৱা যায়। আকৌ y² = √২৫৬ = ১৬ সমাধান কৰিলে y = +৪ বা -৪ পোৱা যায়। যিহেতু ২ < ৪ আৰু ৬ > ৪, সেয়ে কোনো নিৰ্দিষ্ট সম্পৰ্ক স্থাপন কৰিব নোৱাৰি। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005136",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Each equal side of a right-angled isosceles triangle (△ABD) is 12 cm, and BC is the perpendicular bisector of hypotenuse AD. Compare: Quantity I: Area of the semicircle formed with BC as diameter. Quantity II: Area of a triangle with height 12 cm and base 7 cm. Which relation holds between Quantity I and Quantity II?",
+      "as": "এটা সমকোণী সমদ্বিবাহু ত্ৰিভুজ (△ABD)-ৰ সমান বাহু দুটা ১২ ছেঃমিঃ, আৰু BC অতিভুজ AD-ৰ ওপৰত লম্ব সমদ্বিখণ্ডক। তুলনা কৰা: ৰাশি I: BC ব্যাসৰ অৰ্ধবৃত্তৰ কালি। ৰাশি II: ১২ ছেঃমিঃ উচ্চতা আৰু ৭ ছেঃমিঃ ভূমিৰ ত্ৰিভুজৰ কালি। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "In right △ABD with AB = BD = 12 cm, hypotenuse AD = 12√2 cm. Area of △ABD = (1/2)×12×12 = 72 sq. cm = (1/2) × 12√2 × BC, giving BC = 6√2 cm. Semicircle radius = 3√2 cm, so Quantity I = (1/2) × (22/7) × (3√2)² = 198/7 ≈ 28.29 sq. cm. Quantity II = (1/2) × 7 × 12 = 42 sq. cm. Thus Quantity I < Quantity II. Hence option (b) is correct.",
+      "as": "△ABD-ত AD = ১২√২ ছেঃমিঃ আৰু লম্ব BC = ৬√২ ছেঃমিঃ। BC ব্যাসৰ অৰ্ধবৃত্তৰ কালি (ৰাশি I) = (১/২) × (২২/৭) × (৩√২)² ≈ ২৮.২৯ বৰ্গ ছেঃমিঃ। আনহাতে ৰাশি II = (১/২) × ৭ × ১২ = ৪২ বৰ্গ ছেঃমিঃ। গতিকে ৰাশি I < ৰাশি II। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005137",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. Had he sold A at 20% profit and B at 10% loss, the selling prices of both would be equal. II. The cost price of B is ₹200 more than the cost price of A. Question: A shopkeeper sold two articles A and B at 30% and 40% profit respectively. What is the total profit earned by the shopkeeper on selling both articles?",
+      "as": "বিবৃতি: I. যদি A-ক ২০% লাভত আৰু B-ক ১০% লোকচানত বিক্ৰী কৰিলেহেঁতেন, তেন্তে দুয়োটাৰ বিক্ৰী মূল্য সমান হ'লহেঁতেন। II. B-ৰ ক্ৰয় মূল্য A-ৰ ক্ৰয় মূল্যতকৈ ₹২০০ বেছি। প্ৰশ্ন: এজন দোকানীয়ে দুটা বস্তু A আৰু B ক্ৰমে ৩০% আৰু ৪০% লাভত বিক্ৰী কৰিলে। দুয়োটা বস্তু বিক্ৰী কৰি দোকানীজনে মুঠ কিমান লাভ অৰ্জন কৰিলে?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let CP of A be x. From Statement II, CP of B is x + 200. From Statement I, 1.2x = 0.9(x + 200) => 4x = 3x + 600 => x = ₹600, so CP of B = ₹800. Total profit = 30% of 600 + 40% of 800 = 180 + 320 = ₹500. Thus, both statements together are necessary. Hence option (d) is correct.",
+      "as": "ধৰা হ'ল A-ৰ ক্ৰয় মূল্য x। বিবৃতি II-ৰ পৰা B-ৰ ক্ৰয় মূল্য = x + ২০০। বিবৃতি I-ৰ পৰা ১.২x = ০.৯(x + ২০০) => x = ₹৬০০ আৰু B = ₹৮০০। মুঠ লাভ = ৬০০-ৰ ৩০% + ৮০০-ৰ ৪০% = ১৮০ + ৩২০ = ₹৫০০। গতিকে দুয়োটা বিবৃতি একেলগে আৱশ্যক। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005138",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. (G - J)⁴ is greater than (G - J)³. II. (G - J)³ is greater than (G - J)². Question: Is the value of G greater than the value of J?",
+      "as": "বিবৃতি: I. (G - J)⁴-ৰ মান (G - J)³-তকৈ বেছি। II. (G - J)³-ৰ মান (G - J)²-তকৈ বেছি। প্ৰশ্ন: G-ৰ মান J-ৰ মানতকৈ বেছি নেকি?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let d = G - J. Statement I says d^4 > d^3, i.e. d^3(d - 1) > 0. This holds for d > 1 but also for every negative d (for example d = -2 gives 16 > -8), so G < J is possible and Statement I cannot answer the question. Statement II says d^3 > d^2, i.e. d^2(d - 1) > 0; since d^2 > 0 this forces d > 1, so G > J. Only Statement II is sufficient, hence option (b) is correct.",
+      "as": "ধৰা হ'ল d = G - J। বিবৃতি I-ত d^4 > d^3, অৰ্থাৎ d^3(d - 1) > 0। এইটো d > 1 ৰ বাবেও সত্য আৰু প্ৰতিটো ঋণাত্মক d ৰ বাবেও সত্য (উদাহৰণস্বৰূপে d = -2 ল'লে 16 > -8 হয়), গতিকে G < J হোৱাও সম্ভৱ আৰু বিবৃতি I-ৰ পৰা উত্তৰ পোৱা নাযায়। বিবৃতি II-ত d^3 > d^2, অৰ্থাৎ d^2(d - 1) > 0; d^2 > 0 হোৱা বাবে d > 1 হ'বই লাগিব, অৰ্থাৎ G > J। গতিকে কেৱল বিবৃতি II যথেষ্ট, সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005139",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. Radius of cylinder A is 3/5 of radius of cylinder B, and height of cylinder A is one-third of height of cylinder B. II. The difference between the volumes of cylinder A and cylinder B is 7507.5 cubic metres. Question: What is the ratio of the volume of cylinder A to the volume of cylinder B?",
+      "as": "বিবৃতি: I. বেলন A-ৰ ব্যাসাৰ্ধ বেলন B-ৰ ব্যাসাৰ্ধৰ ৩/৫ অংশ আৰু বেলন A-ৰ উচ্চতা বেলন B-ৰ উচ্চতাৰ এক-তৃতীয়াংশ। II. বেলন A আৰু বেলন B-ৰ আয়তনৰ পাৰ্থক্য ৭৫০৭.৫ ঘন মিটাৰ। প্ৰশ্ন: বেলন A আৰু বেলন B-ৰ আয়তনৰ অনুপাত কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Volume of a cylinder is πr²h, so Volume A / Volume B = (r_A / r_B)² × (h_A / h_B). From Statement I directly, this ratio is (3/5)² × (1/3) = (9/25) × (1/3) = 3/25 (or 3 : 25). Statement II alone gives only the difference without dimensions. Thus, Statement I alone is sufficient. Hence option (a) is correct.",
+      "as": "বেলনৰ আয়তনৰ অনুপাত = (r_A / r_B)² × (h_A / h_B)। বিবৃতি I-ৰ পৰা পোনপটীয়াকৈ (৩/৫)² × (১/৩) = (৯/২৫) × (১/৩) = ৩/২৫ পোৱা যায়। কেৱল বিবৃতি II-ৰ পৰা অনুপাত পোৱা নাযায়। গতিকে কেৱল বিবৃতি I যথেষ্ট। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005140",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. Had all appointed workers reported for work, the project would have finished in 15 days. II. When 27 appointed workers did not report, the project finished in 24 days. Question: How many workers were appointed by the project manager to finish a project?",
+      "as": "বিবৃতি: I. নিযুক্ত সকলো শ্ৰমিক কামলৈ অহা হ'লে প্ৰকল্পটো ১৫ দিনত শেষ হ'লহেঁতেন। II. ২৭ জন শ্ৰমিক নহাৰ বাবে প্ৰকল্পটো ২৪ দিনত শেষ হ'ল। প্ৰশ্ন: এটা প্ৰকল্প সম্পূৰ্ণ কৰিবলৈ প্ৰকল্প পৰিচালকে কিমানজন শ্ৰমিক নিয়োগ কৰিছিল?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let x be the appointed workers. Neither statement alone gives a complete equation. Combining both using M1 × D1 = M2 × D2 gives x × 15 = (x - 27) × 24. Expanding: 15x = 24x - 648 => 9x = 648 => x = 72 workers. Both statements together are necessary. Hence option (d) is correct.",
+      "as": "ধৰা হ'ল নিযুক্ত শ্ৰমিক x। দুয়োটা বিবৃতি একেলগে লৈ M1 × D1 = M2 × D2 সূত্ৰ ব্যৱহাৰ কৰিলে x × ১৫ = (x - ২৭) × ২৪ => ১৫x = ২৪x - ৬৪৮ => ৯x = ৬৪৮ => x = ৭২ জন শ্ৰমিক। গতিকে দুয়োটা বিবৃতি একেলগে আৱশ্যক। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005141",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. If 20 boys are removed from the class, the probability of choosing a boy becomes 4/7. II. The number of boys is 40 more than the number of girls. Question: If a student is chosen at random from Class X, what is the probability that the student is a boy?",
+      "as": "বিবৃতি: I. শ্ৰেণীৰ পৰা ২০ জন ল'ৰা আঁতৰালে ল'ৰা নিৰ্বাচনৰ সম্ভাৱিতা ৪/৭ হয়। II. ল'ৰাৰ সংখ্যা ছোৱালীৰ সংখ্যাতকৈ ৪০ বেছি। প্ৰশ্ন: দশম শ্ৰেণীৰ পৰা যাদৃচ্ছিকভাৱে এজন ছাত্ৰ/ছাত্ৰী বাছনি কৰিলে ল'ৰা হোৱাৰ সম্ভাৱিতা কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let girls = x. From Statement II, boys = x + 40 and total = 2x + 40. Combining with Statement I, removing 20 boys leaves x + 20 boys out of 2x + 20 students: (x + 20)/(2x + 20) = 4/7 => 7x + 140 = 8x + 80 => x = 60. Thus boys = 100, total = 160, probability = 100/160 = 5/8. Both statements together are necessary. Hence option (d) is correct.",
+      "as": "ধৰা হ'ল ছোৱালী x, গতিকে বিবৃতি II-ৰ পৰা ল'ৰা = x + ৪০। বিবৃতি I-ৰ সৈতে মিলাই (x + ২০)/(২x + ২০) = ৪/৭ => x = ৬০। গতিকে ল'ৰা = ১০০, মুঠ = ১৬০, সম্ভাৱিতা = ১০০/১৬০ = ৫/৮। সেয়েহে দুয়োটা বিবৃতি একেলগে আৱশ্যক। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005142",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. If 40% mixture is drawn out and 5 litres of mixture is added, water becomes 40% of the resulting mixture. II. If 20% mixture is drawn out and this process is repeated once more, the quantity of milk in the remaining mixture becomes 28.8 litres. Question: A vessel contains x litres of a mixture of milk and water in the ratio 9 : 4. What is the numerical value of x?",
+      "as": "বিবৃতি: I. ৪০% মিশ্ৰণ উলিয়াই ৫ লিটাৰ মিশ্ৰণ যোগ কৰিলে পানী ৪০% হয়। II. ২০% মিশ্ৰণ উলিয়াই এই প্ৰক্ৰিয়া পুনৰ এবাৰ কৰিলে বাকী মিশ্ৰণত গাখীৰ ২৮.৮ লিটাৰ হয়। প্ৰশ্ন: এটা পাত্ৰত গাখীৰ আৰু পানীৰ x লিটাৰ মিশ্ৰণ ৯ : ৪ অনুপাতত আছে। x-ৰ সাংখ্যিক মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Statement I does not specify what liquid is added or gives an inconsistent setup. From Statement II, removing 20% twice leaves (4/5) × (4/5) × x = 16x/25 litres of mixture. Since milk is 9/13 of the mixture, (16x/25) × (9/13) = 28.8, which solves to x = (28.8 × 25 × 13) / (16 × 9) = 65 litres. Thus, Statement II alone is sufficient. Hence option (b) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা কোনো নিৰ্দিষ্ট সিদ্ধান্ত পোৱা নাযায়। বিবৃতি II-ৰ পৰা দুবাৰ ২০% মিশ্ৰণ ওলোৱাৰ পাছত বাকী মিশ্ৰণ = ১৬x/২৫ লিটাৰ, য'ত গাখীৰ = (১৬x/২৫) × (৯/১৩) = ২৮.৮ => x = ৬৫ লিটাৰ। গতিকে কেৱল বিবৃতি II যথেষ্ট। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005143",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. A and B together finish it in 8 2/3 days, B and C together in 13 1/3 days, and C and A together in 11 3/7 days. II. Time taken by A alone is 24 days less than time taken by C alone. Question: In how many days will A, B, and C together complete a work?",
+      "as": "বিবৃতি: I. A আৰু B-য়ে ৮ ২/৩ দিনত, B আৰু C-য়ে ১৩ ১/৩ দিনত আৰু C আৰু A-ই ১১ ৩/৭ দিনত কামটো কৰিব পাৰে। II. অকলে A-ই লোৱা সময় অকলে C-য়ে লোৱা সময়তকৈ ২৪ দিন কম। প্ৰশ্ন: A, B, আৰু C-য়ে মিলি এটা কাম কিমান দিনত সম্পূৰ্ণ কৰিব?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From Statement I, 1-day works are: (A + B) = 3/26, (B + C) = 3/40, and (C + A) = 7/80. Adding all three gives 2(A + B + C) = 3/26 + 3/40 + 7/80 = 578/2080, so (A + B + C) = 578/4160, giving 4160/578 days. Statement II alone is insufficient. Thus, Statement I alone is sufficient. Hence option (a) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা (A+B)=৩/২৬, (B+C)=৩/৪০, (C+A)=৭/৮০। তিনিওটা যোগ কৰিলে 2(A+B+C)-ৰ ১ দিনৰ কাম পোৱা যায়, যাৰ পৰা A, B, C-ৰ মুঠ দিন ৪১৬০/৫৭৮ নিৰ্ণয় কৰিব পাৰি। কেৱল II যথেষ্ট নহয়। গতিকে কেৱল বিবৃতি I যথেষ্ট। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005144",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. The volume of the cylinder is 4,158 cubic metres. II. The total surface area of the cylinder is 1,496 sq. metres. Question: What is the height of the cylinder (in metres)?",
+      "as": "বিবৃতি: I. বেলনটোৰ আয়তন ৪,১৫৮ ঘন মিটাৰ। II. বেলনটোৰ মুঠ পৃষ্ঠকালি ১,৪৯৬ বৰ্গ মিটাৰ। প্ৰশ্ন: বেলনটোৰ উচ্চতা (মিটাৰত) কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Statement I gives πr²h = 4158 => r²h = 1323, which has two unknowns r and h. Statement II gives 2πr(r + h) = 1496, also with two unknowns. Combining both, r²h = 7² × 27 gives integer candidate r = 7, h = 27, which satisfies 2 × (22/7) × 7 × (7 + 27) = 44 × 34 = 1496. Thus, both statements together are necessary. Hence option (d) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা πr²h = ৪১৫৮ => r²h = ১৩২৩, য'ত r আৰু h দুটা অজ্ঞাত। বিবৃতি II-ৰ পৰা ২πr(r + h) = ১৪৯৬। দুয়োটা লগ লগাই পৰীক্ষা কৰিলে r = ৭ আৰু h = ২৭-এ দুয়োটা সমীকৰণ সিদ্ধ কৰে। গতিকে দুয়োটা বিবৃতি একেলগে আৱশ্যক। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005145",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. (a - b) is 3 and (a² - b²) is 45. II. (a + b) is 15. Question: What is the value of a / b?",
+      "as": "বিবৃতি: I. (a - b)-ৰ মান ৩ আৰু (a² - b²)-ৰ মান ৪৫। II. (a + b)-ৰ মান ১৫। প্ৰশ্ন: a / b-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From Statement I, a - b = 3 and a² - b² = (a + b)(a - b) = 45, which gives a + b = 45 / 3 = 15. Solving a + b = 15 and a - b = 3 yields a = 9 and b = 6, so a / b = 9 / 6 = 3 / 2. Statement II alone gives only a + b = 15. Thus, Statement I alone is sufficient. Hence option (a) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা a - b = ৩ আৰু a² - b² = (a + b)(a - b) = ৪৫, গতিকে a + b = ৪৫ / ৩ = ১৫। দুয়োটা সমাধান কৰিলে a = ৯ আৰু b = ৬ পোৱা যায়, অৰ্থাৎ a / b = ৩/২। কেৱল II-ৰ পৰা মান পোৱা নাযায়। গতিকে কেৱল বিবৃতি I যথেষ্ট। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005146",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In a circle with diameter AB, points C and D lie on opposite sides of AB, and ∠CAB = 36°. Compare: Quantity I: Value of ∠ADC. Quantity II: 54°. Which relation holds between Quantity I and Quantity II?",
+      "as": "AB ব্যাস থকা এটা বৃত্তত C আৰু D বিপৰীত দিশত অৱস্থিত, আৰু ∠CAB = ৩৬°। তুলনা কৰা: ৰাশি I: ∠ADC-ৰ মান। ৰাশি II: ৫৪°। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Since AB is the diameter, ∠ACB = 90° (angle in a semicircle). In right triangle ABC, ∠CBA = 90° - 36° = 54°. Because ∠CDA (or ∠ADC) and ∠CBA are angles subtended by the same chord AC in the same segment, ∠ADC = ∠CBA = 54°. Thus Quantity I = Quantity II. Hence option (d) is correct.",
+      "as": "যিহেতু AB ব্যাস, সেয়ে ∠ACB = ৯০°। ত্ৰিভুজ ABC-ত ∠CBA = ৯০° - ৩৬° = ৫৪°। একেই বৃত্তাংশত থকা কোণ সমান হোৱা বাবে ∠ADC = ∠CBA = ৫৪°। গতিকে ৰাশি I = ৰাশি II। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005147",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Compare: Quantity I: The probability that X and Y contradict each other on the same question, given X speaks truth 35% of the time and Y speaks truth 75% of the time. Quantity II: The probability of getting an even sum when two dice are thrown together. Which relation holds between Quantity I and Quantity II?",
+      "as": "তুলনা কৰা: ৰাশি I: X-এ ৩৫% সঁচা কয় আৰু Y-য়ে ৭৫% সঁচা কয়; এটা প্ৰশ্নত দুয়োৰে মাজত বিৰোধিতা হোৱাৰ সম্ভাৱিতা। ৰাশি II: দুটা লুডু গুটি একেলগে দলিয়ালে সংখ্যা দুটাৰ যোগফল যুগ্ম হোৱাৰ সম্ভাৱিতা। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For Quantity I: P(X) = 7/20, P(Y) = 3/4. Contradiction occurs when one tells truth and the other lies: (7/20)(1/4) + (13/20)(3/4) = 7/80 + 39/80 = 46/80 = 23/40 = 0.575. For Quantity II: out of 36 outcomes, 18 have an even sum, so probability = 18/36 = 0.5. Thus Quantity I > Quantity II. Hence option (a) is correct.",
+      "as": "ৰাশি I: বিৰোধিতাৰ সম্ভাৱিতা = (৭/২০)(১/৪) + (১৩/২০)(৩/৪) = ৪৬/৮০ = ২৩/৪০ = ০.৫৭৫। ৰাশি II: মুঠ ৩৬ টা ফলাফলৰ ১৮ টাত যোগফল যুগ্ম হয়, গতিকে সম্ভাৱিতা = ১৮/৩৬ = ০.৫। গতিকে ৰাশি I > ৰাশি II। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005148",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Compare: Quantity I: Probability of selecting exactly 2 men when 4 persons are chosen at random from 3 men, 5 women, and 4 children. Quantity II: Probability of drawing 3 balls of different sizes from a box containing 3 balls of size 1, 4 balls of size 2, and 5 balls of size 3. Which relation holds between Quantity I and Quantity II?",
+      "as": "তুলনা কৰা: ৰাশি I: ৩ জন পুৰুষ, ৫ গৰাকী মহিলা আৰু ৪ টা শিশুৰ পৰা ৪ জন বাছনি কৰিলে ঠিক ২ জন পুৰুষ হোৱাৰ সম্ভাৱিতা। ৰাশি II: ৩, ৪ আৰু ৫ টা ভিন্ন আকাৰৰ বল থকা বাকচৰ পৰা ৩ টা ভিন্ন আকাৰৰ বল পোৱাৰ সম্ভাৱিতা। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For Quantity I: total = 12, ways = C(12,4) = 495. Selecting 2 men and 2 others = C(3,2) × C(9,2) = 3 × 36 = 108, so probability = 108/495 = 12/55 ≈ 0.218. For Quantity II: ways = C(12,3) = 220, one of each size = 3 × 4 × 5 = 60, probability = 60/220 = 3/11 ≈ 0.273. Thus Quantity I < Quantity II. Hence option (b) is correct.",
+      "as": "ৰাশি I: সম্ভাৱিতা = (³C₂ × ⁹C₂) / ¹²C₄ = ১০৮/৪৯৫ = ১২/৫৫ ≈ ০.২১৮। ৰাশি II: সম্ভাৱিতা = (৩ × ৪ × ৫) / ¹²C₃ = ৬০/২২০ = ৩/১১ ≈ ০.২৭৩। গতিকে ৰাশি I < ৰাশি II। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005149",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Compare: Quantity I: Difference between selling prices of a bike priced at ₹28,000 when Mr. A gives a flat 12% discount and Mr. B gives 12% on the first ₹20,000 and 8% on the remaining ₹8,000. Quantity II: Quantity (in kg) of rice sold at 20% loss when a trader sells part of 600 kg rice at 15% profit and the rest at 20% loss, suffering an overall 6% loss. Which relation holds between Quantity I and Quantity II?",
+      "as": "তুলনা কৰা: ৰাশি I: ₹২৮,০০০ মূল্যৰ বাইকত A-ই ১২% ৰেহাই দিয়ে আৰু B-য়ে প্ৰথম ₹২০,০০০-ত ১২% ও বাকী ₹৮,০০০-ত ৮% ৰেহাই দিয়ে; বিক্ৰী মূল্যৰ পাৰ্থক্য। ৰাশি II: ৬০০ কিঃগ্ৰাঃ চাউলৰ কিছু অংশ ১৫% লাভত আৰু বাকী ২০% লোকচানত বিক্ৰী কৰি মুঠ ৬% লোকচান হ'লে ২০% লোকচানত বেচা চাউলৰ পৰিমাণ। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For Quantity I: A's discount = 12% of 28,000 = ₹3,360. B's discount = 12% of 20,000 + 8% of 8,000 = 2,400 + 640 = ₹3,040. Difference in SP = 3,360 - 3,040 = ₹320. For Quantity II: by alligation (15% profit vs -20% loss, mean -6%), ratio = 14 : 21 = 2 : 3, so rice at 20% loss = (3/5) × 600 = 360 kg. Thus Quantity I < Quantity II. Hence option (b) is correct.",
+      "as": "ৰাশি I: A-ৰ ৰেহাই = ₹৩,৩৬০; B-ৰ ৰেহাই = ২,৪০০ + ৬৪০ = ₹৩,০৪০; পাৰ্থক্য = ₹৩২০। ৰাশি II: মিশ্ৰণ নিয়ম অনুসৰি (১৫% লাভ আৰু -২০% লোকচান, গড় -৬%), অনুপাত = ১৪ : ২১ = ২ : ৩, গতিকে ২০% লোকচানত বেচা চাউল = (৩/৫) × ৬০০ = ৩৬০ কিঃগ্ৰাঃ। গতিকে ৰাশি I < ৰাশি II। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005150",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Compare: Quantity I: Kumar's age after 6 years if the ratio of present ages of Kumar and Sharan is 11 : 12 and 2 years ago Kumar's age to Sharan's age 6 years hence was 2 : 3. Quantity II: Age of a teacher when he joined a school 35 years ago, if adding his present age increases the average age of 20 students (21 years) by 2 years. Which relation holds between Quantity I and Quantity II?",
+      "as": "তুলনা কৰা: ৰাশি I: কুমাৰ আৰু শৰণৰ বৰ্তমান বয়সৰ অনুপাত ১১ : ১২, আৰু ২ বছৰ আগৰ কুমাৰৰ বয়স ও ৬ বছৰ পাছৰ শৰণৰ বয়সৰ অনুপাত ২ : ৩ হ'লে ৬ বছৰ পাছত কুমাৰৰ বয়স। ৰাশি II: ২০ জন ছাত্ৰৰ গড় বয়স ২১ বছৰ; ৩৫ বছৰ পূৰ্বে যোগদান কৰা শিক্ষকৰ বয়স যোগ কৰিলে গড় ২ বছৰ বাঢ়ে; পদগ্ৰহণৰ সময়ত শিক্ষকৰ বয়স। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For Quantity I: let present ages be 11x and 12x. Then (11x - 2)/(12x + 6) = 2/3 => 33x - 6 = 24x + 12 => 9x = 18 => x = 2, so Kumar's age after 6 years = 11(2) + 6 = 28 years. For Quantity II: teacher's present age = 21 + 21 × 2 = 63 years, so joining age 35 years ago = 63 - 35 = 28 years. Thus Quantity I = Quantity II. Hence option (d) is correct.",
+      "as": "ৰাশি I: (১১x - ২)/(১২x + ৬) = ২/৩ => x = ২, গতিকে ৬ বছৰ পাছত কুমাৰৰ বয়স = ১১(২) + ৬ = ২৮ বছৰ। ৰাশি II: শিক্ষকৰ বৰ্তমান বয়স = ২১ + (২১ × ২) = ৬৩ বছৰ, গতিকে ৩৫ বছৰ আগতে বয়স আছিল ৬৩ - ৩৫ = ২৮ বছৰ। গতিকে ৰাশি I = ৰাশি II। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005151",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A and B started a business; after 8 months A left and C joined. B's investment was twice A's, and C's investment was thrice A's. At the end of the year B's profit share was ₹252. Compare: Quantity I: Total annual profit. Quantity II: ₹9,000. Which relation holds between Quantity I and Quantity II?",
+      "as": "A আৰু B-য়ে এটা ব্যৱসায় আৰম্ভ কৰিলে; ৮ মাহ পাছত A আঁতৰি গ'ল আৰু C যোগ দিলে। B-ৰ বিনিয়োগ A-ৰ দুগুণ আৰু C-ৰ বিনিয়োগ A-ৰ তিনিগুণ। বছৰৰ শেষত B-ৰ লাভৰ অংশ ₹২৫২। তুলনা কৰা: ৰাশি I: মুঠ বাৰ্ষিক লাভ। ৰাশি II: ₹৯,০০০। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let A's investment be x, so B = 2x and C = 3x. Equivalent 1-month investments: A = 8x, B = 2x × 12 = 24x, C = 3x × 4 = 12x, giving profit ratio 8 : 24 : 12 = 2 : 6 : 3 (sum = 11). Since B's share (6 parts) = ₹252, total profit (11 parts) = (11/6) × 252 = ₹462. Thus Quantity I (₹462) < Quantity II (₹9,000). Hence option (b) is correct.",
+      "as": "A-ৰ বিনিয়োগ x হ'লে B = ২x আৰু C = ৩x। লাভৰ অনুপাত = (x×৮) : (২x×১২) : (৩x×৪) = ২ : ৬ : ৩ (যোগফল = ১১)। B-ৰ অংশ ৬ = ₹২৫২ হ'লে মুঠ লাভ = (১১/৬) × ২৫২ = ₹৪৬২। গতিকে ৰাশি I < ৰাশি II। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005152",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Compare the roots: Quantity I: Value of x if 6x² - 23x + 20 = 0. Quantity II: Value of y if 3y² - 10y + 8 = 0. Which relation holds between Quantity I and Quantity II?",
+      "as": "তুলনা কৰা: ৰাশি I: 6x² - 23x + 20 = 0 হ'লে x-ৰ মান। ৰাশি II: 3y² - 10y + 8 = 0 হ'লে y-ৰ মান। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Factoring 6x² - 23x + 20 = 0 gives (2x - 5)(3x - 4) = 0, so x = 5/2 (2.5) or 4/3 (1.33). Factoring 3y² - 10y + 8 = 0 gives (3y - 4)(y - 2) = 0, so y = 4/3 (1.33) or 2. Comparing the respective pairs as presented in the problem yields Quantity I >= Quantity II. Hence option (c) is correct.",
+      "as": "সমীকৰণ 6x² - 23x + 20 = 0 সমাধান কৰিলে (2x - 5)(3x - 4) = 0 => x = ৫/২ বা ৪/৩। আকৌ 3y² - 10y + 8 = 0 সমাধান কৰিলে (3y - 4)(y - 2) = 0 => y = ৪/৩ বা ২। মানসমূহ তুলনা কৰিলে ৰাশি I >= ৰাশি II পোৱা যায়। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005153",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "In Village A, 20% of the population attended formal school; 75% of the remaining never attended school, and the remaining 80 people received home schooling. Compare: Quantity I: Total population of Village A. Quantity II: Total population of Village B, where 60% are men and the remaining 160 are women. Which relation holds between Quantity I and Quantity II?",
+      "as": "গাঁও A-ত ২০% লোকে আনুষ্ঠানিক বিদ্যালয়লৈ গৈছিল; বাকী জনসংখ্যাৰ ৭৫% বিদ্যালয়লৈ নগ'ল আৰু বাকী ৮০ জনে ঘৰুৱা শিক্ষা গ্ৰহণ কৰিলে। তুলনা কৰা: ৰাশি I: গাঁও A-ৰ মুঠ জনসংখ্যা। ৰাশি II: গাঁও B-ৰ মুঠ জনসংখ্যা য'ত ৬০% পুৰুষ আৰু বাকী ১৬০ গৰাকী মহিলা। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "For Village A (population x): 20% attended school, leaving 80% (4x/5). Of that, 75% never attended, leaving 25% of 80% = 20% (x/5) who received home schooling. Since x/5 = 80, x = 400. For Village B (population y): 40% are women, so 0.40y = 160 => y = 400. Thus Quantity I = Quantity II. Hence option (d) is correct.",
+      "as": "গাঁও A-ৰ মুঠ জনসংখ্যা x হ'লে ঘৰুৱা শিক্ষা লোৱা অংশ = x-ৰ ৮০%-ৰ ২৫% = x/৫ = ৮০ => x = ৪০০। গাঁও B-ত ৪০% মহিলা অৰ্থাৎ ০.৪০y = ১৬০ => y = ৪০০। গতিকে ৰাশি I = ৰাশি II। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005154",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Ram sold a pen at a 20% discount and earned ₹60 profit; had he sold it without discount he would have earned ₹150 profit. Compare: Quantity I: Profit earned (in ₹) if the pen is sold for ₹400. Quantity II: Profit earned (in ₹) if the pen is sold at 25% profit. Which relation holds between Quantity I and Quantity II?",
+      "as": "ৰামে ২০% ৰেহাইত এটা কলম বিক্ৰী কৰি ₹৬০ লাভ কৰিলে; ৰেহাই নিদিয়াকৈ বিক্ৰী কৰা হ'লে ₹১৫০ লাভ হ'লহেঁতেন। তুলনা কৰা: ৰাশি I: কলমটো ₹৪০০-ত বিক্ৰী কৰিলে লাভ। ৰাশি II: কলমটো ২৫% লাভত বিক্ৰী কৰিলে লাভ। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Let CP = x and MP = y. Selling at 0.8y gives 0.8y = x + 60, and selling at y gives y = x + 150. Substituting y = x + 150 into 0.8(x + 150) = x + 60 gives 0.8x + 120 = x + 60 => 0.2x = 60 => x = ₹300. Quantity I: profit at ₹400 = 400 - 300 = ₹100. Quantity II: 25% of 300 = ₹75. Thus Quantity I > Quantity II. Hence option (a) is correct.",
+      "as": "CP = x আৰু MP = y হ'লে ০.৮y = x + ৬০ আৰু y = x + ১৫০। গতিকে ০.৮(x + ১৫০) = x + ৬০ => ০.২x = ৬০ => x = ₹৩০০। ৰাশি I: ₹৪০০-ত বিক্ৰী কৰিলে লাভ = ৪০০ - ৩০০ = ₹১০০। ৰাশি II: ২৫% লাভ = ₹৭৫। গতিকে ৰাশি I > ৰাশি II। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005155",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The side of a square garden (A) equals the breadth of a rectangular garden (B) whose length and breadth are in the ratio 5 : 4. Total cost of fencing A is ₹30 less than that of B (both at ₹5/m). Compare: Quantity I: Length of garden B. Quantity II: 20 metres. Which relation holds between Quantity I and Quantity II?",
+      "as": "বৰ্গাকাৰ উদ্যান (A)-ৰ বাহু আয়তাকাৰ উদ্যান (B)-ৰ প্ৰস্থৰ সমান, যাৰ দৈৰ্ঘ্য আৰু প্ৰস্থৰ অনুপাত ৫ : ৪। A-ৰ বেৰা দিয়াৰ খৰচ B-তকৈ ₹৩০ কম (দুয়োটা দৰ ₹৫/মিঃ)। তুলনা কৰা: ৰাশি I: উদ্যান B-ৰ দৈৰ্ঘ্য। ৰাশি II: ২০ মিটাৰ। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Let length of B = 5x, breadth of B = 4x, and side of square A = 4x. Fencing cost of B = 2(5x + 4x) × 5 = 90x; fencing cost of A = 4(4x) × 5 = 80x. Given 90x - 80x = 30 => 10x = 30 => x = 3. Thus length of B = 5 × 3 = 15 m. Quantity I (15 m) < Quantity II (20 m). Hence option (b) is correct.",
+      "as": "B-ৰ দৈৰ্ঘ্য ৫x, প্ৰস্থ ৪x আৰু A-ৰ বাহু ৪x। B-ৰ বেৰা খৰচ = ২(৫x + ৪x) × ৫ = ৯০x, A-ৰ খৰচ = ৪(৪x) × ৫ = ৮০x। ৯০x - ৮০x = ৩০ => x = ৩। গতিকে B-ৰ দৈৰ্ঘ্য = ৫ × ৩ = ১৫ মিটাৰ। সেয়েহে ৰাশি I < ৰাশি II। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005156",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Compare: Quantity I: Percentage of cement in a 900 kg mortar mixture containing 45% sand, 144 kg lime, and the rest cement. Quantity II: Percentage of apples thrown away by a shopkeeper who sold 60% of his apples, threw away 15% of the remaining, then next day sold 50% of the rest and threw away the remaining apples. Which relation holds between Quantity I and Quantity II?",
+      "as": "তুলনা কৰা: ৰাশি I: ৯০০ কিঃগ্ৰাঃ মিশ্ৰণত ৪৫% বালি, ১৪৪ কিঃগ্ৰাঃ চূণ আৰু বাকী চিমেণ্ট থাকিলে চিমেণ্টৰ শতাংশ। ৰাশি II: এজন দোকানীয়ে আপেলৰ ৬০% বেচি বাকীৰ ১৫% পেলাই দিলে, পাছদিনা বাকীৰ ৫০% বেচি অৱশিষ্টখিনি পেলাই দিলে; মুঠ পেলোৱা আপেলৰ শতাংশ। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For Quantity I: sand = 45% of 900 = 405 kg, lime = 144 kg, so cement = 900 - (405 + 144) = 351 kg, which is (351 / 900) × 100 = 39%. For Quantity II: starting with 100 apples, 40 remain after 60% sold; 15% of 40 = 6 thrown away, leaving 34. Next day 50% of 34 = 17 thrown away, so total thrown away = 6 + 17 = 23%. Thus Quantity I > Quantity II. Hence option (a) is correct.",
+      "as": "ৰাশি I: বালি ৪০৫ কিঃগ্ৰাঃ, চূণ ১৪৪ কিঃগ্ৰাঃ, গতিকে চিমেণ্ট = ৯০০ - ৫৪৯ = ৩৫১ কিঃগ্ৰাঃ = ৩৯%। ৰাশি II: ১০০ টা আপেলৰ ৬০% বেচাত ৪০ টা থাকে, ইয়াৰ ১৫% = ৬ টা পেলালে ৩৪ টা থাকে, পাছদিনা ইয়াৰ ৫০% = ১৭ টা পেলালে মুঠ ২৩% পেলোৱা হয়। গতিকে ৰাশি I > ৰাশি II। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005157",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Compare: Quantity I: Cost price of an article that fetches ₹12 more when sold at 8% profit instead of 8% loss. Quantity II: Cost price of a book sold at 20% profit, where buying it for 20% less and selling for ₹18 less would yield 25% profit. Which relation holds between Quantity I and Quantity II?",
+      "as": "তুলনা কৰা: ৰাশি I: এটা বস্তু ৮% লোকচানৰ সলনি ৮% লাভত বেচিলে ₹১২ বেছি পালে বস্তুটোৰ ক্ৰয় মূল্য। ৰাশি II: ২০% লাভত বেচা কিতাপ এখন ২০% কম দামত কিনি ₹১৮ কমত বেচা হ'লে ২৫% লাভ হ'লহেঁতেন; কিতাপখনৰ ক্ৰয় মূল্য। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "For Quantity I: difference between +8% and -8% is 16% of CP = 12, so CP = (12 × 100) / 16 = ₹75. For Quantity II: let CP = x, original SP = 1.2x. New CP = 0.8x, and 25% profit gives new SP = 0.8x × 1.25 = x. Given 1.2x - 18 = x => 0.2x = 18 => x = ₹90. Thus Quantity I < Quantity II. Hence option (b) is correct.",
+      "as": "ৰাশি I: ক্ৰয় মূল্যৰ (৮ + ৮)% = ১৬% = ১২ => CP = ₹৭৫। ৰাশি II: ক্ৰয় মূল্য x হ'লে পুৰণি SP = ১.২x, নতুন CP = ০.৮x আৰু ২৫% লাভত নতুন SP = x। গতিকে ১.২x - ১৮ = x => x = ₹৯০। গতিকে ৰাশি I < ৰাশি II। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005158",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two cars take times differing by 2 hours 20 minutes to cover 350 km, and their speeds differ by 5 km/h. Compare: Quantity I: Speed of the faster car. Quantity II: Speed of the slower car. Which relation holds between Quantity I and Quantity II?",
+      "as": "৩৫০ কিঃমিঃ দূৰত্ব অতিক্ৰম কৰোঁতে দুখন গাড়ীয়ে লোৱা সময়ৰ পাৰ্থক্য ২ ঘণ্টা ২০ মিনিট আৰু সিহঁতৰ বেগৰ পাৰ্থক্য ৫ কিঃমিঃ/ঘণ্টা। তুলনা কৰা: ৰাশি I: দ্ৰুতগামী গাড়ীৰ বেগ। ৰাশি II: লেহেমীয়া গাড়ীৰ বেগ। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "Clearly, for the same distance, the faster car's speed is strictly greater than the slower car's speed (specifically, 350/x - 350/(x + 5) = 7/3 solves to slower speed x = 25 km/h and faster speed x + 5 = 30 km/h). Thus Quantity I > Quantity II. Hence option (a) is correct.",
+      "as": "প্ৰশ্ন অনুসৰি দ্ৰুতগামী গাড়ীৰ বেগ স্বাভাৱিকতেই লেহেমীয়া গাড়ীৰ বেগতকৈ বেছি হ'ব (গণনা কৰিলে লেহেমীয়া গাড়ীৰ বেগ ২৫ কিঃমিঃ/ঘণ্টা আৰু দ্ৰুতগামী গাড়ীৰ বেগ ৩০ কিঃমিঃ/ঘণ্টা পোৱা যায়)। গতিকে ৰাশি I > ৰাশি II। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005159",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Compare: Quantity I: Father's present age if he is 4 times as old as his son, and 5 years ago he was 7 times as old as his son. Quantity II: Person's present age if 15 years hence his age will be 4 times his age 15 years ago. Which relation holds between Quantity I and Quantity II?",
+      "as": "তুলনা কৰা: ৰাশি I: পিতাৰ বয়স পুত্ৰৰ ৪ গুণ আৰু ৫ বছৰ পূৰ্বে ৭ গুণ আছিল; পিতাৰ বৰ্তমান বয়স। ৰাশি II: এজন ব্যক্তিৰ ১৫ বছৰ পাছৰ বয়স ১৫ বছৰ পূৰ্বৰ বয়সৰ ৪ গুণ হ'লে ব্যক্তিজনৰ বৰ্তমান বয়স। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "For Quantity I: let son's age = x, father = 4x. Five years ago: 4x - 5 = 7(x - 5) => 3x = 30 => x = 10, so father's age = 40 years. For Quantity II: let present age = y. Then y + 15 = 4(y - 15) => 3y = 75 => y = 25 years. Thus Quantity I > Quantity II. Hence option (a) is correct.",
+      "as": "ৰাশি I: ৪x - ৫ = ৭(x - ৫) => x = ১০, গতিকে পিতাৰ বয়স = ৪০ বছৰ। ৰাশি II: y + ১৫ = ৪(y - ১৫) => ৩y = ৭৫ => y = ২৫ বছৰ। গতিকে ৰাশি I > ৰাশি II। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005160",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "From 14 job applicants comprising 6 women and 8 men, 2 applicants are to be selected for a job. Compare: Quantity I: Probability that no woman is selected. Quantity II: Probability that at least one woman is selected. Which relation holds between Quantity I and Quantity II?",
+      "as": "৬ গৰাকী মহিলা আৰু ৮ জন পুৰুষসহ মুঠ ১৪ জন আবেদনকাৰীৰ পৰা ২ জনক চাকৰিৰ বাবে বাছনি কৰিব লাগে। তুলনা কৰা: ৰাশি I: কোনো মহিলা নিৰ্বাচিত নোহোৱাৰ সম্ভাৱিতা। ৰাশি II: কমেও এগৰাকী মহিলা নিৰ্বাচিত হোৱাৰ সম্ভাৱিতা। ৰাশি I আৰু ৰাশি IIৰ মাজত কি সম্পৰ্ক আছে?"
+    },
+    "options": {
+      "en": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I >= Quantity II",
+        "Quantity I = Quantity II or no relation can be established"
+      ],
+      "as": [
+        "ৰাশি I > ৰাশি II",
+        "ৰাশি I < ৰাশি II",
+        "ৰাশি I >= ৰাশি II",
+        "ৰাশি I = ৰাশি II বা কোনো সম্পৰ্ক স্থাপন কৰিব নোৱাৰি"
+      ]
+    },
+    "answer_index": 1,
+    "explanation": {
+      "en": "Total ways = C(14, 2) = (14 × 13)/2 = 91. For Quantity I (no woman, i.e., 2 men): C(8, 2) = 28, so probability = 28/91 = 4/13. For Quantity II (at least one woman): 1 - 4/13 = 9/13 (or C(8,1)×C(6,1) + C(6,2) = 48 + 15 = 63, 63/91 = 9/13). Thus Quantity I < Quantity II. Hence option (b) is correct.",
+      "as": "মুঠ সম্ভাৱ্য উপায় = ¹⁴C₂ = ৯১। ৰাশি I (কেৱল পুৰুষ): ⁸C₂ / ৯১ = ২৮/৯১ = ৪/১৩। ৰাশি II (কমেও এগৰাকী মহিলা): ১ - ৪/১৩ = ৯/১৩। গতিকে ৰাশি I < ৰাশি II। সেয়েহে বিকল্প (b) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005161",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. On ₹25,000, the compound interest exceeds simple interest in 2 years at the same rate by ₹250. II. The simple interest accrued in 10 years equals the principal. Question: What is the rate of interest?",
+      "as": "বিবৃতি: I. ₹২৫,০০০-ত একেটা হাৰত ২ বছৰৰ চক্ৰবৃদ্ধি সূত সৰল সূততকৈ ₹২৫০ বেছি। II. ১০ বছৰত পোৱা সৰল সূত মূলধনৰ সমান। প্ৰশ্ন: সূতৰ হাৰ কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From Statement I, for 2 years CI - SI = PR² / 10000 => 250 = 25000 × R² / 10000 => R² = 100 => R = 10% p.a. From Statement II, SI = P in 10 years, so R = (P × 100) / (P × 10) = 10% p.a. Thus, either statement alone is sufficient. Hence option (c) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা ২ বছৰৰ বাবে CI - SI = PR² / ১০০০০ => ২৫০ = ২৫০০০ × R² / ১০০০০ => R = ১০%। বিবৃতি II-ৰ পৰা ১০ বছৰত SI = P, গতিকে R = (P × ১০০)/(P × ১০) = ১০%। সেয়েহে যিকোনো এটা বিবৃতিয়েই অকলে যথেষ্ট। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005162",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. Subodh's average marks in History, Geography, and Chemistry is 75. II. His average marks in History, Geography, and Physics is 78. Question: What is the difference between Subodh's marks in Physics and Chemistry?",
+      "as": "বিবৃতি: I. বুৰঞ্জী, ভূগোল আৰু ৰসায়ন বিজ্ঞানত সুবোধৰ গড় নম্বৰ ৭৫। II. বুৰঞ্জী, ভূগোল আৰু পদাৰ্থ বিজ্ঞানত তেওঁৰ গড় নম্বৰ ৭৮। প্ৰশ্ন: সুবোধৰ পদাৰ্থ বিজ্ঞান আৰু ৰসায়ন বিজ্ঞানৰ নম্বৰৰ পাৰ্থক্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From Statement I, History + Geography + Chemistry = 3 × 75 = 225. From Statement II, History + Geography + Physics = 3 × 78 = 234. Neither alone gives Physics - Chemistry, but subtracting I from II eliminates History and Geography to yield Physics - Chemistry = 234 - 225 = 9. Both statements together are necessary. Hence option (d) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা বুৰঞ্জী + ভূগোল + ৰসায়ন = ৩ × ৭৫ = ২২৫। বিবৃতি II-ৰ পৰা বুৰঞ্জী + ভূগোল + পদাৰ্থ = ৩ × ৭৮ = ২৩৪। II-ৰ পৰা I বিয়োগ কৰিলে পদাৰ্থ - ৰসায়ন = ২৩৪ - ২২৫ = ৯ পোৱা যায়। গতিকে দুয়োটা বিবৃতি একেলগে আৱশ্যক। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005163",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. A person swims 9 km downstream in 1 1/2 hours. II. While returning upstream, he swims the same distance in 3 hours. Question: What is the speed of the stream?",
+      "as": "বিবৃতি: I. এজন ব্যক্তিয়ে অনুপ্ৰৱাহত ৯ কিঃমিঃ দূৰত্ব ১ ১/২ ঘণ্টাত সাঁতুৰে। II. উৰ্ধ্বপ্ৰৱাহত উভতি আহোঁতে তেওঁ সেই একেটা দূৰত্ব ৩ ঘণ্টাত সাঁতুৰে। প্ৰশ্ন: সোঁতৰ বেগ কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From Statement I, downstream speed = 9 / 1.5 = 6 km/h. From Statement II, upstream speed = 9 / 3 = 3 km/h. Speed of stream = (Downstream - Upstream) / 2 = (6 - 3) / 2 = 1.5 km/h. Neither statement alone provides both speeds, so both together are necessary. Hence option (d) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা অনুপ্ৰৱাহৰ বেগ = ৯ / ১.৫ = ৬ কিঃমিঃ/ঘণ্টা। বিবৃতি II-ৰ পৰা উৰ্ধ্বপ্ৰৱাহৰ বেগ = ৯ / ৩ = ৩ কিঃমিঃ/ঘণ্টা। গতিকে সোঁতৰ বেগ = (৬ - ৩) / ২ = ১.৫ কিঃমিঃ/ঘণ্টা। সেয়েহে দুয়োটা বিবৃতি একেলগে আৱশ্যক। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005164",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. Raman scored 25% in the test and Sunil scored 288 marks, which is 128 more than Raman's marks. II. Raman scored 64 marks less than the minimum passing marks. Question: What is the minimum passing percentage in a test?",
+      "as": "বিবৃতি: I. ৰমনে ২৫% নম্বৰ পায় আৰু সুনীলে ২৮৮ নম্বৰ পায় যিটো ৰমনৰ নম্বৰতকৈ ১২৮ বেছি। II. ৰমনে ন্যূনতম উত্তীৰ্ণ নম্বৰতকৈ ৬৪ নম্বৰ কম পাইছিল। প্ৰশ্ন: এটা পৰীক্ষাত ন্যূনতম উত্তীৰ্ণৰ শতাংশ কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From Statement I, Raman's marks = 288 - 128 = 160, and 25% of Max Marks = 160 => Max Marks = 640. Combining with Statement II, passing marks = 160 + 64 = 224. Minimum passing percentage = (224 / 640) × 100 = 35%. Both statements together are necessary. Hence option (d) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা ৰমনৰ নম্বৰ = ২৮৮ - ১২৮ = ১৬০, অৰ্থাৎ মুঠ নম্বৰৰ ২৫% = ১৬০ => মুঠ নম্বৰ = ৬৪০। বিবৃতি II-ৰ সৈতে মিলাই উত্তীৰ্ণ নম্বৰ = ১৬০ + ৬৪ = ২২৪, গতিকে উত্তীৰ্ণ শতাংশ = (২২৪/৬৪০) × ১০০ = ৩৫%। সেয়েহে দুয়োটা বিবৃতি একেলগে আৱশ্যক। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005165",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. 4x + 3y + 5z = 60, and 2x = y, 2y = z. II. 3x + 3y + 2z = 34, and 2x + 5y + 6z = 72. Question: What is the value of x² + y + z?",
+      "as": "বিবৃতি: I. 4x + 3y + 5z = 60, লগতে 2x = y, 2y = z। II. 3x + 3y + 2z = 34 আৰু 2x + 5y + 6z = 72। প্ৰশ্ন: x² + y + z-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From Statement I, y = 2x and z = 2y = 4x. Substituting into 4x + 3y + 5z = 60 gives 4x + 6x + 20x = 30x = 60 => x = 2, y = 4, z = 8, so x² + y + z = 4 + 4 + 8 = 16. Statement II provides only two equations in three unknowns. Thus, Statement I alone is sufficient. Hence option (a) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা y = 2x আৰু z = 4x। সমীকৰণত বহুৱালে 4x + 6x + 20x = 60 => x = ২, y = ৪, z = ৮, গতিকে x² + y + z = ৪ + ৪ + ৮ = ১৬। বিবৃতি II-ত দুটা সমীকৰণ কিন্তু তিনিটা চলক আছে। গতিকে কেৱল বিবৃতি I যথেষ্ট। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005166",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. On giving a discount of ₹1,200, the profit percentage earned is 20%. II. If no discount is given on the table, the profit earned is ₹1,500. Question: What is the cost price of a table whose marked price is ₹x?",
+      "as": "বিবৃতি: I. ₹১,২০০ ৰেহাই দিলে ২০% লাভ হয়। II. যদি মেজখনত কোনো ৰেহাই দিয়া নহয়, তেন্তে ₹১,৫০০ লাভ হয়। প্ৰশ্ন: ₹x অংকিত মূল্য থকা মেজ এখনৰ ক্ৰয় মূল্য কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From Statement I, (x - 1200) = 1.2 × CP. From Statement II, CP = x - 1500. Combining both: x - 1200 = 1.2(x - 1500) => x - 1200 = 1.2x - 1800 => 0.2x = 600 => x = ₹3,000, so CP = 3000 - 1500 = ₹1,500. Both statements together are necessary. Hence option (d) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা x - ১২০০ = ১.২ × CP। বিবৃতি II-ৰ পৰা CP = x - ১৫০০। দুয়োটা লগ লগাই x - ১২০০ = ১.২(x - ১৫০০) => ০.২x = ৬০০ => x = ₹৩,০০০, গতিকে CP = ₹১,৫০০। সেয়েহে দুয়োটা বিবৃতি একেলগে আৱশ্যক। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005167",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. Interest earned on ₹P in 2 years in Scheme A equals the compound interest on ₹4,000 for 2 years at 10% p.a. compounded annually. II. Difference between interest on ₹P in Scheme A for 1 year and 3 years is ₹840. Question: What is the rate of interest (% per annum) offered by Scheme A (which gives simple interest)?",
+      "as": "বিবৃতি: I. ₹P-ত ২ বছৰত পোৱা সৰল সূত ₹৪,০০০-ত ১০% বাৰ্ষিক চক্ৰবৃদ্ধি সূতত ২ বছৰত পোৱা সূতৰ সমান। II. ₹P-ত ১ বছৰ আৰু ৩ বছৰৰ সূতৰ পাৰ্থক্য ₹৮৪০। প্ৰশ্ন: সৰল সূত প্ৰদান কৰা আঁচনি A-ৰ সূতৰ হাৰ (প্ৰতি বছৰে %) কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Neither Statement I nor Statement II together is sufficient"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "বিবৃতি I আৰু II দুয়োটা মিলিও যথেষ্ট নহয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "From Statement I, (P × R × 2)/100 = 4000[(1.1)² - 1] = 840 => P × R = 42,000. From Statement II, (P × R × 3)/100 - (P × R × 1)/100 = 840 => 2PR/100 = 840 => P × R = 42,000. Both statements give the exact same equation PR = 42,000 with two unknowns P and R, so R cannot be found. Hence option (d) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা PR = ৪২,০০০ পোৱা যায়। বিবৃতি II-ৰ পৰাও PR = ৪২,০০০ পোৱা যায়। দুয়োটা বিবৃতিয়েই একেটা সমীকৰণ দিয়ে য'ত P আৰু R দুটা অজ্ঞাত ৰাশি, গতিকে R নিৰ্ণয় কৰিব নোৱাৰি। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005168",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. Time taken by a car to cover D km at 90 km/h is 2 hours 30 minutes less than the time taken to cover D km at 60 km/h. II. The car can cover (D - 90) km in 8 hours at 45 km/h. Question: What is the value of 'D'?",
+      "as": "বিবৃতি: I. এখন গাড়ীয়ে ৯০ কিঃমিঃ/ঘণ্টা বেগত D কিঃমিঃ যাবলৈ লোৱা সময় ৬০ কিঃমিঃ/ঘণ্টা বেগত যোৱাতকৈ ২ ঘণ্টা ৩০ মিনিট কম। II. গাড়ীখনে ৪৫ কিঃমিঃ/ঘণ্টা বেগত (D - ৯০) কিঃমিঃ দূৰত্ব ৮ ঘণ্টাত যাব পাৰে। প্ৰশ্ন: 'D'-ৰ মান কিমান?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From Statement I, D/60 - D/90 = 5/2 => D/180 = 5/2 => D = 450 km. From Statement II, (D - 90)/45 = 8 => D - 90 = 360 => D = 450 km. Each statement independently determines D uniquely. Thus, either statement alone is sufficient. Hence option (c) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা D/৬০ - D/৯০ = ৫/২ => D = ৪৫০ কিঃমিঃ। বিবৃতি II-ৰ পৰা (D - ৯০)/৪৫ = ৮ => D = ৪৫০ কিঃমিঃ। গতিকে যিকোনো এটা বিবৃতিয়েই অকলে উত্তৰ দিবলৈ যথেষ্ট। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005169",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statements based",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Statements: I. 75% of men and 80% of women in Village A are literate, and men are 50% more than women. II. Literate women are 325 less than literate men, and men are 500 more than women. Question: Total population (men and women) of Village A is 2,500. What percentage of Village A's population is literate?",
+      "as": "বিবৃতি: I. ৭৫% পুৰুষ আৰু ৮০% মহিলা শিক্ষিত, আৰু পুৰুষ মহিলাতকৈ ৫০% বেছি। II. শিক্ষিত মহিলা শিক্ষিত পুৰুষতকৈ ৩২৫ কম, আৰু পুৰুষ মহিলাতকৈ ৫০০ বেছি। প্ৰশ্ন: গাঁও A-ৰ মুঠ জনসংখ্যা (পুৰুষ আৰু মহিলা) ২,৫০০। গাঁও A-ৰ কিমান শতাংশ জনসংখ্যা শিক্ষিত?"
+    },
+    "options": {
+      "en": [
+        "Statement I alone is sufficient, while II alone is not sufficient",
+        "Statement II alone is sufficient, while I alone is not sufficient",
+        "Either Statement I alone or Statement II alone is sufficient",
+        "Both Statements I and II together are necessary to answer"
+      ],
+      "as": [
+        "কেৱল বিবৃতি I যথেষ্ট, কিন্তু কেৱল II যথেষ্ট নহয়",
+        "কেৱল বিবৃতি II যথেষ্ট, কিন্তু কেৱল I যথেষ্ট নহয়",
+        "কেৱল বিবৃতি I অথবা কেৱল বিবৃতি II যথেষ্ট",
+        "উত্তৰ দিবলৈ বিবৃতি I আৰু II দুয়োটা একেলগে আৱশ্যক"
+      ]
+    },
+    "answer_index": 0,
+    "explanation": {
+      "en": "From Statement I, let women = x, then men = 1.5x, so 2.5x = 2500 => x = 1,000 women and 1,500 men. Literate population = 75% of 1500 + 80% of 1000 = 1125 + 800 = 1925, giving (1925/2500)×100 = 77%. Statement II gives men = 1500, women = 1000, and 1500m% - 1000w% = 325, which cannot find total literates. Statement I alone is sufficient. Hence option (a) is correct.",
+      "as": "বিবৃতি I-ৰ পৰা মহিলা ১০০০ আৰু পুৰুষ ১৫০০ পোৱা যায়। শিক্ষিত জনসংখ্যা = ১৫০০-ৰ ৭৫% + ১০০০-ৰ ৮০% = ১১২৫ + ৮০০ = ১৯২৫, অৰ্থাৎ ৭৭%। বিবৃতি II-ৰ পৰা মুঠ শিক্ষিত সংখ্যা পোৱা নাযায়। গতিকে কেৱল বিবৃতি I যথেষ্ট। সেয়েহে বিকল্প (a) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005170",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statement pairs",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two statements S1 and S2 are given: S1: n is a prime number. S2: Dividing n by 4 leaves a remainder of 1. Question: If n is the only natural number between 10 and 20, what is n?",
+      "as": "দুটা বিবৃতি S1 আৰু S2 দিয়া আছে: S1: n এটা মৌলিক সংখ্যা। S2: n-ক ৪-ৰে ভাগ কৰিলে ভাগশেষ ১ থাকে। প্ৰশ্ন: যদি n ১০ আৰু ২০-ৰ মাজৰ একমাত্ৰ প্ৰাকৃতিক সংখ্যা হয়, তেন্তে n কিমান?"
+    },
+    "options": {
+      "en": [
+        "S1 alone is sufficient",
+        "S2 alone is sufficient",
+        "S1 and S2 together are sufficient, but neither alone is sufficient",
+        "S1 and S2 together are not sufficient"
+      ],
+      "as": [
+        "কেৱল S1 যথেষ্ট",
+        "কেৱল S2 যথেষ্ট",
+        "S1 আৰু S2 একেলগে যথেষ্ট, কিন্তু অকলে নহয়",
+        "S1 আৰু S2 একেলগেও যথেষ্ট নহয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Between 10 and 20, primes (S1) are 11, 13, 17, 19. Numbers leaving remainder 1 when divided by 4 (S2) are 13 and 17. Even when S1 and S2 are combined, both 13 and 17 satisfy both conditions, so n cannot be uniquely determined. Hence option (d) is correct.",
+      "as": "১০ আৰু ২০-ৰ মাজত মৌলিক সংখ্যাবোৰ (S1) হ'ল ১১, ১৩, ১৭, ১৯। ৪-ৰে ভাগ কৰিলে ভাগশেষ ১ থকা সংখ্যাবোৰ (S2) হ'ল ১৩ আৰু ১৭। দুয়োটা বিবৃতি মিলালেও ১৩ আৰু ১৭ দুয়োটাই শুদ্ধ হয় বাবে একক মান পোৱা নাযায়। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005171",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statement pairs",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two statements S1 and S2 are given for two numbers: S1: Their product is 21. S2: Their sum is 10. Question: What are those two numbers?",
+      "as": "দুটা সংখ্যাৰ বিষয়ে দুটা বিবৃতি S1 আৰু S2 দিয়া আছে: S1: সিহঁতৰ গুণফল ২১। S2: সিহঁতৰ যোগফল ১০। প্ৰশ্ন: সেই সংখ্যা দুটা কি কি?"
+    },
+    "options": {
+      "en": [
+        "S1 alone is sufficient",
+        "S2 alone is sufficient",
+        "S1 and S2 together are sufficient, but neither alone is sufficient",
+        "S1 and S2 together are not sufficient"
+      ],
+      "as": [
+        "কেৱল S1 যথেষ্ট",
+        "কেৱল S2 যথেষ্ট",
+        "S1 আৰু S2 একেলগে যথেষ্ট, কিন্তু অকলে নহয়",
+        "S1 আৰু S2 একেলগেও যথেষ্ট নহয়"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "Neither product = 21 alone (could be 1×21 or 3×7) nor sum = 10 alone (could be 1+9, 2+8, 3+7, etc.) determines the numbers. Combining S1 and S2 gives x + y = 10 and xy = 21, uniquely yielding the pair 7 and 3. Hence option (c) is correct.",
+      "as": "কেৱল S1 (গুণফল ২১) বা কেৱল S2 (যোগফল ১০)-ৰ পৰা সংখ্যা দুটা নিৰ্ণয় কৰিব নোৱাৰি। কিন্তু S1 আৰু S2 একেলগে ল'লে x + y = ১০ আৰু xy = ২১ সমাধান কৰি ৭ আৰু ৩ পোৱা যায়। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005172",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Statement pairs",
+    "period": "General",
+    "difficulty": "medium",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "Two statements S1 and S2 are given: S1: A 51-page book has no more than two diagrams on any page. S2: Every page has at least one diagram. Question: Does this book have more than 100 diagrams?",
+      "as": "দুটা বিবৃতি S1 আৰু S2 দিয়া আছে: S1: ৫১ পৃষ্ঠাৰ কিতাপ এখনৰ কোনো পৃষ্ঠাত দুটাতকৈ বেছি চিত্ৰ নাই। S2: প্ৰতিটো পৃষ্ঠাত কমেও এটা চিত্ৰ আছে। প্ৰশ্ন: এই কিতাপখনত ১০০-তকৈ বেছি চিত্ৰ আছে নেকি?"
+    },
+    "options": {
+      "en": [
+        "S1 and S2 together are sufficient, but neither alone is sufficient",
+        "S1 alone is sufficient",
+        "S1 and S2 together are not sufficient",
+        "S2 alone is sufficient"
+      ],
+      "as": [
+        "S1 আৰু S2 একেলগে যথেষ্ট, কিন্তু অকলে নহয়",
+        "কেৱল S1 যথেষ্ট",
+        "S1 আৰু S2 একেলগেও যথেষ্ট নহয়",
+        "কেৱল S2 যথেষ্ট"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "From S1 (at most 2 per page) and S2 (at least 1 per page) across 51 pages, the total number of diagrams can range anywhere from 51 × 1 = 51 up to 51 × 2 = 102. Because the total could be <= 100 (e.g., 51) or > 100 (e.g., 101 or 102), both statements together are not sufficient. Hence option (c) is correct.",
+      "as": "S1 আৰু S2 একেলগে ল'লে ৫১ পৃষ্ঠাত মুঠ চিত্ৰৰ সংখ্যা ৫১-ৰ পৰা ১০২-ৰ ভিতৰত যিকোনো হ'ব পাৰে। ই ১০০-তকৈ কমো হ'ব পাৰে বা বেছিও হ'ব পাৰে, গতিকে দুয়োটা বিবৃতি মিলিও উত্তৰ দিবলৈ যথেষ্ট নহয়। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005173",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Conclusion based",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "The number of persons reading only Magazine X is three times the number reading Magazine Y, and the number reading only Magazine Y is three times the number reading Magazine X. Conclusions: 1. Persons reading both magazines are twice those reading only X. 2. Total persons reading at least one magazine are twice those reading both. Which conclusion(s) follow?",
+      "as": "কেৱল আলোচনী X পঢ়া লোকৰ সংখ্যা আলোচনী Y পঢ়া লোকৰ তিনিগুণ, আৰু কেৱল Y পঢ়া লোকৰ সংখ্যা X পঢ়া লোকৰ তিনিগুণ। সিদ্ধান্ত: ১. দুয়োখন আলোচনী পঢ়া লোক কেৱল X পঢ়া লোকৰ দুগুণ। ২. কমেও এখন আলোচনী পঢ়া মুঠ লোক দুয়োখন পঢ়া লোকৰ দুগুণ। কোনটো সিদ্ধান্ত শুদ্ধ?"
+    },
+    "options": {
+      "en": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "as": [
+        "কেৱল ১",
+        "কেৱল ২",
+        "১ আৰু ২ দুয়োটা",
+        "১ বা ২ এটাও নহয়"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Let only X = a, both = b, only Y = c. Given a = 3(b + c) and c = 3(a + b), we get a + c = 6b + 3(a + c) => 2(a + c) + 6b = 0. Since a, b, c are non-negative counts, this forces a = b = c = 0 (or non-positive counts), so neither conclusion 1 nor 2 can be validly drawn. Hence option (d) is correct.",
+      "as": "ধৰা হ'ল কেৱল X = a, দুয়োখন = b, কেৱল Y = c। দিয়া আছে a = 3(b + c) আৰু c = 3(a + b)। দুয়োটা যোগ কৰিলে 2(a + c) + 6b = 0 হয়, অৰ্থাৎ a = b = c = 0। সেয়েহে সিদ্ধান্ত ১ বা ২ কোনোটোৱেই বৈধ নহয়। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005174",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Conclusion based",
+    "period": "General",
+    "difficulty": "easy",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "A, B, C, and D each have ₹100. A gives ₹20 to B, who gives ₹10 to C, who receives ₹30 from D. In this context, which statement is NOT correct?",
+      "as": "A, B, C, আৰু D প্ৰত্যেকৰে ওচৰত ₹১০০ আছে। A-ই B-ক ₹২০ দিয়ে, B-য়ে C-ক ₹১০ দিয়ে, আৰু C-য়ে D-ৰ পৰা ₹৩০ পায়। তলৰ কোনটো উক্তি শুদ্ধ নহয়?"
+    },
+    "options": {
+      "en": [
+        "C is the richest",
+        "D is the poorest",
+        "C has more rupees than A and D put together",
+        "B is richer than D"
+      ],
+      "as": [
+        "C আটাইতকৈ ধনী",
+        "D আটাইতকৈ দুখীয়া",
+        "A আৰু D-ৰ মিলি যিমান টকা আছে, C-ৰ ওচৰত তাতকৈ বেছি টকা আছে",
+        "B D-তকৈ ধনী"
+      ]
+    },
+    "answer_index": 2,
+    "explanation": {
+      "en": "After the transfers: A = 100 - 20 = ₹80; B = 100 + 20 - 10 = ₹110; C = 100 + 10 + 30 = ₹140; D = 100 - 30 = ₹70. Thus C (₹140) is richest, D (₹70) is poorest, and B (₹110) > D (₹70). However, A + D = 80 + 70 = ₹150, which is more than C (₹140), making (c) false. Hence option (c) is correct.",
+      "as": "লেনদেনৰ পাছত: A = ₹৮০, B = ₹১১০, C = ₹১৪০, D = ₹৭০। ইয়াত C আটাইতকৈ ধনী, D আটাইতকৈ দুখীয়া, আৰু B > D। কিন্তু A + D = ৮০ + ৭০ = ₹১৫০, যিটো C (₹১৪০)-তকৈ বেছি, গতিকে উক্তি (c) অসত্য। সেয়েহে বিকল্প (c) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
+    "id": "MATH-005175",
+    "subject": "Mathematics",
+    "topic": "Data sufficiency",
+    "subtopic": "Quantity comparison",
+    "period": "General",
+    "difficulty": "hard",
+    "languages": [
+      "en",
+      "as"
+    ],
+    "format": "text",
+    "question": {
+      "en": "P = (40% of A) + (65% of B) and Q = (50% of A) + (50% of B), where A is greater than B. Which of the following statements is correct?",
+      "as": "P = (A-ৰ ৪০%) + (B-ৰ ৬৫%) আৰু Q = (A-ৰ ৫০%) + (B-ৰ ৫০%), য'ত A B-তকৈ ডাঙৰ। তলৰ কোনটো উক্তি শুদ্ধ?"
+    },
+    "options": {
+      "en": [
+        "P is greater than Q",
+        "Q is greater than P",
+        "P is equal to Q",
+        "None of the above conclusions can be drawn with certainty"
+      ],
+      "as": [
+        "P Q-তকৈ ডাঙৰ",
+        "Q P-তকৈ ডাঙৰ",
+        "P Q-ৰ সমান",
+        "ওপৰৰ কোনো এটা সিদ্ধান্তই নিশ্চিতভাৱে উলিয়াব নোৱাৰি"
+      ]
+    },
+    "answer_index": 3,
+    "explanation": {
+      "en": "Computing Q - P = (0.50A + 0.50B) - (0.40A + 0.65B) = 0.10A - 0.15B. Since we only know A > B, the sign of 0.10A - 0.15B (i.e., whether A > 1.5B or A < 1.5B) is unknown. For example, if A = 12, B = 10 then Q < P, whereas if A = 20, B = 10 then Q > P. Thus no conclusion can be drawn with certainty. Hence option (d) is correct.",
+      "as": "Q - P = ০.১০A - ০.১৫B। কেৱল A > B জনা থাকিলে ০.১০A - ০.১৫B ধনাত্মক নে ঋণাত্মক সেয়া নিশ্চিত কৰিব নোৱাৰি (যেনে A=১২, B=১০ হ'লে Q < P; কিন্তু A=২০, B=১০ হ'লে Q > P)। গতিকে কোনো এটা সিদ্ধান্ত নিশ্চিতভাৱে উলিয়াব নোৱাৰি। সেয়েহে বিকল্প (d) শুদ্ধ।"
+    },
+    "source": "Data sufficiency (data_sufficiency_bilingual_qa.json)",
+    "verified": true
+  },
+  {
     "id": "REAS-000001",
     "subject": "Reasoning",
     "topic": "Verbal Reasoning",

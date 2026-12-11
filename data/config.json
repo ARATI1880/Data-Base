@@ -1,6 +1,6 @@
 {
   "chunk_size": 500,
-  "search_buckets": 3,
+  "search_buckets": 4,
   "base_url": "",
   "search_base_url": ""
 }
